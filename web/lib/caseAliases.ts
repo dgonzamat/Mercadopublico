@@ -100,6 +100,13 @@ export const CASE_ALIASES: Readonly<Record<string, string>> = {
   "geipan-cnes-1977": "/researchers/poher",
 };
 
+/** Críptidos que pasaron a la parte UAP (28 nov 2026): la ruta vieja
+ *  /cryptids/<id>/ redirige a la ficha vigente, igual que CASE_ALIASES. */
+export const CRYPTID_ALIASES: Readonly<Record<string, string>> = {
+  // Relato de contacto, no críptido: un vidente que dice fotografiar seres (decisión del dueño).
+  "hoeven-van-den-broeke-2018": "/cases/hoeven-van-den-broeke-2018",
+};
+
 /** Ruta canónica (raíz inglesa) del destino de un alias. */
 export function aliasCanonical(target: string): string {
   return target.startsWith("/") ? `${target}/` : `/cases/${target}/`;

@@ -23,7 +23,7 @@ import { creatureOf, groupOf } from "@/lib/cryptidTaxonomy";
 import { caseJsonLd, serializeJsonLd } from "@/lib/jsonld";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { linkCaseRefs } from "@/lib/caseRefs";
-import { CASE_ALIASES, aliasCanonical, aliasHref } from "@/lib/caseAliases";
+import { CASE_ALIASES, CRYPTID_ALIASES, aliasCanonical, aliasHref } from "@/lib/caseAliases";
 
 export function generateStaticParams() {
   return [...cases.map((c) => c.id), ...Object.keys(CASE_ALIASES)].map((slug) => ({ slug }));
@@ -145,7 +145,7 @@ export async function CaseDetailPage(
   const locale = props.locale ?? "en";
   const isCryptidPage = props.collection === "cryptids";
   const pool = isCryptidPage ? cryptids : cases;
-  const alias = isCryptidPage ? undefined : CASE_ALIASES[params.slug];
+  const alias = isCryptidPage ? CRYPTID_ALIASES[params.slug] : CASE_ALIASES[params.slug];
   if (alias) {
     // Ficha fusionada: la ruta relativa conserva el basePath y el prefijo /es.
     return (
