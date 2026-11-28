@@ -1,6 +1,7 @@
 import { CaseDetailPage } from "@/app/cases/[slug]/page";
 import { cryptids } from "@/lib/data";
 import { metaDescription } from "@/lib/seo";
+import { CRYPTID_ALIASES, aliasCanonical } from "@/lib/caseAliases";
 
 /**
  * Detalle de un críptido (/cryptids/[slug]/): colección aparte, con su propio
@@ -15,12 +16,14 @@ export const PLACEHOLDER_SLUG = "_";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  const ids = cryptids.map((c) => c.id);
+  const ids = [...cryptids.map((c) => c.id), ...Object.keys(CRYPTID_ALIASES)];
   return (ids.length ? ids : [PLACEHOLDER_SLUG]).map((slug) => ({ slug }));
 }
 
 export async function generateMetadata(props: { params: Promise<{ slug: string }> }) {
   const params = await props.params;
+  const alias = CRYPTID_ALIASES[params.slug];
+  if (alias) return { title: "Entry moved", alternates: { canonical: aliasCanonical(alias) }, robots: { index: false, follow: true } };
   const c = cryptids.find((x) => x.id === params.slug);
   if (!c) return { title: "Cryptid file not found", robots: { index: false, follow: true } };
   const path = `/cryptids/${c.id}/`;
