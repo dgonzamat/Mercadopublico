@@ -38,6 +38,7 @@
     { "id": "ser-metepec", "group": "extraterrestres", "es": "Ser de Metepec", "en": "Metepec creature" },
     { "id": "pterodactilo-juarez", "group": "pterosaurios_vivos", "es": "Pterodáctilo de Ciudad Juárez", "en": "Ciudad Juárez pterodactyl" },
     { "id": "monstruo-casitas", "group": "globsters", "es": "Monstruo de Casitas", "en": "Casitas monster" },
-    { "id": "onza", "group": "felinos", "es": "Onza", "en": "Onza" }
+    { "id": "onza", "group": "felinos", "es": "Onza", "en": "Onza" },
+    { "id": "seres-van-den-broeke", "group": "extraterrestres", "es": "Seres fotografiados por Robbert van den Broeke", "en": "Beings photographed by Robbert van den Broeke" }
   ]
 }
