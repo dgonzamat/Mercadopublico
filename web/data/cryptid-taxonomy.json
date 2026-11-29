@@ -11,7 +11,8 @@
     { "id": "chupacabras", "es": "Chupacabras", "en": "Chupacabras", "origin": "chupacabra" },
     { "id": "extraterrestres", "es": "Seres presuntamente extraterrestres", "en": "Alleged extraterrestrial beings", "origin": "alleged extraterrestrial beings (Wikipedia, Category:Cryptids)" },
     { "id": "humanoides_alados", "es": "Humanoides alados", "en": "Winged humanoids", "origin": "winged humanoids (Fortean Times 156, 2002; Coleman, Mothman and Other Curious Encounters, 2002; Strickler, Mothman Dynasty: Chicago's Winged Humanoids, 2017)" },
-    { "id": "pterosaurios_vivos", "es": "Pterosaurios vivos", "en": "Living pterosaurs", "origin": "living pterosaurs (Wikipedia: Ropen; Kongamato)" }
+    { "id": "pterosaurios_vivos", "es": "Pterosaurios vivos", "en": "Living pterosaurs", "origin": "living pterosaurs (Wikipedia: Ropen; Kongamato)" },
+    { "id": "gigantes", "es": "Gigantes", "en": "Giants", "origin": "giants and giant hoaxes (Wikipedia: Cardiff Giant; Solid Muldoon; Lovelock Cave)" }
   ],
   "creatures": [
     { "id": "bigfoot", "group": "hominidos", "es": "Bigfoot", "en": "Bigfoot" },
@@ -38,6 +39,9 @@
     { "id": "ser-metepec", "group": "extraterrestres", "es": "Ser de Metepec", "en": "Metepec creature" },
     { "id": "pterodactilo-juarez", "group": "pterosaurios_vivos", "es": "Pterodáctilo de Ciudad Juárez", "en": "Ciudad Juárez pterodactyl" },
     { "id": "monstruo-casitas", "group": "globsters", "es": "Monstruo de Casitas", "en": "Casitas monster" },
-    { "id": "onza", "group": "felinos", "es": "Onza", "en": "Onza" }
+    { "id": "onza", "group": "felinos", "es": "Onza", "en": "Onza" },
+    { "id": "gigante-cardiff", "group": "gigantes", "es": "Gigante de Cardiff", "en": "Cardiff Giant" },
+    { "id": "solid-muldoon", "group": "gigantes", "es": "Solid Muldoon", "en": "Solid Muldoon" },
+    { "id": "gigantes-lovelock", "group": "gigantes", "es": "Gigantes pelirrojos de Lovelock", "en": "Lovelock red-haired giants" }
   ]
 }
