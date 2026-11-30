@@ -946,3 +946,11 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | colbun-2010 | clasificación | MEDIA: el párrafo de Júpiter dejaba abierto un astro como causa; por decisión del dueño el cálculo pasa solo a evidence, con la nota de que la luz se movió y se apagó a media altura del cerro | no |
 | colbun-2010 | atribución | BAJA (cinco): «Sí, impresionante» es de Palma, filmado por otra cámara; apagón de «vários minutos»; pasiva calcada en EN; la copia empieza a mitad de la nota; «aficionados» sin fuente | no |
 | colbun-2010 | lectura | Lector ciego: ES 6/10, EN 6/10. Fechas de emisión enredadas, la nota de 2020 y el radar sin presentar, Palma nombrado tres veces, «subió y bajó» sin contar que bajara y un párrafo que resumía lo ya leído; corregidos | no |
+| ubate-chupacabras-2015 | pendiente | Fila provisional del redactor (30 nov 2026); el orquestador la sustituye por los hallazgos del verificador | no |
+| la-chimba-chupacabras-2008 | ausencia | MEDIA (SAG, Informe de atención de denuncias 2008, pp. 2-3): «la visita del veterinario no figura» porque el registro incluye ataques de perros era deducción del redactor; el informe solo da 0 eventos en Antofagasta y no dice por qué; la nota tampoco afirma una visita | no |
+| la-chimba-chupacabras-2008 | ausencia | MEDIA: «cuyo resultado no se publicó» / «was never published» se apoyaba en una búsqueda; pasa a «no se conoce» | sí |
+| la-chimba-chupacabras-2008 | atribución | BAJA (Orbe en Emol, 11 jul 2008): «vio los cuerpos», «examinó» y «en el terreno» iban más allá de «después de realizar peritajes preliminares» | no |
+| la-chimba-chupacabras-2008 | cifra/hora | BAJA: summary y seoDescription fechaban el hallazgo («en los días previos al 11 de julio»); la nota solo da su fecha de publicación | no |
+| la-chimba-chupacabras-2008 | atribución | BAJA (Orbe en Emol): «para que avisara a Carabineros» decidía quién avisó; la nota dice «llamó a su marido para, dar aviso a Carabineros» | no |
+| colchane-chupacabras-2020 | pendiente | Fila provisional del redactor (30 nov 2026); el orquestador la sustituye por los hallazgos del verificador | no |
+| leon-nicaragua-chupacabras-2000 | pendiente | Fila provisional del redactor (30 nov 2026); el orquestador la sustituye por los hallazgos del verificador | no |
