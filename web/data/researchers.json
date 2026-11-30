@@ -6599,5 +6599,64 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Helene%20Cooper%20(47743127201).jpg?width=400",
     "photo_credit": "Ben P L (Flickr), 2019",
     "photo_license": "CC-BY-SA 2.0"
+  },
+  {
+    "id": "rossetti",
+    "name": "Stephen J. Rossetti",
+    "flag": "🇺🇸",
+    "born": 1951,
+    "section": "E",
+    "section_label": "Investigación ontológico-religiosa",
+    "section_label_en": "Ontological-religious research",
+    "credentials": "Sacerdote de la diócesis de Syracuse + psicólogo (PhD, Boston College) + exorcista y fundador del Centro San Miguel de Renovación Espiritual",
+    "credentials_en": "Priest of the Diocese of Syracuse + psychologist (PhD, Boston College) + exorcist and founder of the Saint Michael Center for Spiritual Renewal",
+    "bio_short": "Sacerdote católico y psicólogo, presidió el Saint Luke Institute de Maryland, que trata a sacerdotes, de 1996 a 2009, y fundó en Washington el Centro San Miguel de Renovación Espiritual, dedicado a la liberación y al exorcismo. En un video del 29 de mayo de 2026 dijo que, en su opinión, «probablemente muchos, si no la mayoría» de los avistamientos de ovnis son demonios. El 3 de junio, el cardenal Robert McElroy lo destituyó como exorcista de la Arquidiócesis de Washington y cortó la afiliación con el centro; Rossetti pidió perdón por el video.",
+    "bio_short_en": "A Catholic priest and psychologist, he headed Maryland's Saint Luke Institute, which treats priests, from 1996 to 2009, and founded the Saint Michael Center for Spiritual Renewal in Washington, devoted to deliverance and exorcism. In a May 29, 2026 video he said it was his personal belief that \"probably many if not most\" UFO sightings are demons. On June 3, Cardinal Robert McElroy removed him as an exorcist of the Archdiocese of Washington and ended its affiliation with the center; Rossetti apologized for the video.",
+    "works": [
+      {
+        "year": 2021,
+        "title": "Diary of an American Exorcist",
+        "contribution": "Memorias de su ministerio de exorcista (Sophia Institute Press)",
+        "contribution_en": "Memoir of his ministry as an exorcist (Sophia Institute Press)"
+      }
+    ],
+    "seoTitle": "Stephen Rossetti: el exorcista que ligó ovnis y demonios",
+    "seoDescription": "Monseñor Stephen Rossetti dijo en mayo de 2026 que muchos avistamientos de ovnis son demonios, y el cardenal McElroy lo destituyó como exorcista de Washington.",
+    "documents": [
+      {
+        "src": "https://adw.org/wp-content/uploads/sites/2/2026/06/26-PR-Statement-for-Msgr-Rosetti.pdf",
+        "type": "link",
+        "role": "documento",
+        "title": "Arquidiócesis de Washington · declaración del cardenal Robert McElroy sobre monseñor Stephen Rossetti (3 de junio de 2026)",
+        "title_en": "Archdiocese of Washington · statement from Cardinal Robert McElroy on Monsignor Stephen Rossetti (June 3, 2026)",
+        "description": "Comunicado de una página, en inglés y en español, que anuncia que el cardenal Robert McElroy destituyó a Rossetti como exorcista de la Arquidiócesis de Washington y puso fin a toda afiliación con el Centro San Miguel de Renovación Espiritual. Da como motivo que sus declaraciones que vinculan los ovnis con la presencia demoníaca, y el uso reciente de las redes sociales por parte del centro, socavan gravemente la enseñanza de la Iglesia sobre el diablo, los demonios y el exorcismo. No dice nada sobre los ovnis en sí.",
+        "description_en": "A one-page statement, in English and Spanish, announcing that Cardinal Robert McElroy removed Rossetti as an exorcist of the Archdiocese of Washington and ended all affiliation with the Saint Michael Center for Spiritual Renewal. It gives as the reason that his statements linking UFOs to demonic presence, and the center's recent use of social media, gravely undermine the Church's teaching on the devil, demons and exorcism. It says nothing about UFOs themselves."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Arquidiócesis de Washington, «Statement from Cardinal Robert McElroy, Archbishop of Washington, on Monsignor Stephen Rossetti», 3 de junio de 2026",
+        "name_en": "Archdiocese of Washington, \"Statement from Cardinal Robert McElroy, Archbishop of Washington, on Monsignor Stephen Rossetti,\" June 3, 2026",
+        "url": "https://adw.org/wp-content/uploads/sites/2/2026/06/26-PR-Statement-for-Msgr-Rosetti.pdf",
+        "note": "Comunicado oficial de la destitución, en inglés y en español.",
+        "note_en": "Official statement of the removal, in English and Spanish."
+      },
+      {
+        "name": "Associated Press en WTOP, «Washington archbishop removes priest as exorcist after comments on UFOs and demons», junio de 2026",
+        "name_en": "Associated Press via WTOP, \"Washington archbishop removes priest as exorcist after comments on UFOs and demons,\" June 2026",
+        "url": "https://wtop.com/dc/2026/06/washington-archbishop-removes-priest-as-exorcist-after-comments-on-ufos-and-demons/",
+        "note": "Cita el video del 29 de mayo en Facebook («probably many if not most of these UFO sightings are in fact demons») y la disculpa de Rossetti publicada en la web del centro.",
+        "note_en": "Quotes the May 29 Facebook video (\"probably many if not most of these UFO sightings are in fact demons\") and Rossetti's apology posted on the center's website."
+      },
+      {
+        "name": "Wikipedia, «Stephen Joseph Rossetti»",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Joseph_Rossetti",
+        "note": "Fecha de nacimiento, estudios, presidencia del Saint Luke Institute (1996–2009) y su libro de 2021; fuente secundaria.",
+        "note_en": "Date of birth, education, presidency of the Saint Luke Institute (1996–2009) and his 2021 book; a secondary source."
+      }
+    ],
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Joseph%20Rossetti.jpg?width=400",
+    "photo_credit": "Saint Luke Institute, 2009",
+    "photo_license": "GFDL"
   }
 ]
