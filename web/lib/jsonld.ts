@@ -2,6 +2,7 @@ import { SITE_URL } from "./site";
 import { countryEn } from "./i18n-geo";
 import type { UAPCase, Post, Researcher } from "./types";
 import { STATS } from "./siteStats";
+import { caseShareImage } from "./caseVisuals";
 
 /**
  * Schema.org JSON-LD helpers.
@@ -100,23 +101,25 @@ export type JsonLdLocale = "es" | "en";
 /** Prefijo de ruta del espejo: `/es` en español, raíz en inglés. */
 const localePrefix = (locale: JsonLdLocale) => (locale === "es" ? "/es" : "");
 
-export function caseJsonLd(c: UAPCase, locale: JsonLdLocale) {
+export function caseJsonLd(
+  c: UAPCase,
+  locale: JsonLdLocale,
+  dates?: { created: string; modified: string },
+) {
   // Los críptidos viven en su propia sección (25 nov 2026).
   const section = c.category === "cryptid" ? "cryptids" : "cases";
   const url = `${SITE_URL}${localePrefix(locale)}/${section}/${c.id}/`;
   const place =
     locale === "es" ? c.location.place : c.location.place_en ?? c.location.place;
-  // Article needs a year-anchored date. We don't track a real publish date
-  // per case, so we anchor on year_start (the historical year of the case)
-  // and treat the current build time as dateModified. Google accepts that
-  // and warnings on missing datePublished/dateModified go away.
-  const datePublished = `${c.year_start}-01-01`;
-  const dateModified = new Date().toISOString().slice(0, 10);
-  // Use the case's primary document image when available; otherwise the
-  // site-wide OG default. Either satisfies Google's "image" requirement.
-  const image = c.primaryDocument?.url
-    ? [c.primaryDocument.url]
-    : [`${SITE_URL}/og.png`];
+  // Fechas del artículo, no del suceso: alta y última modificación de la
+  // ficha según git (scripts/lib/seo-data.mjs). Antes la publicación era el
+  // 1 de enero del año del caso y la modificación, el día del build en todas
+  // las fichas a la vez. Sin historia de git (clon superficial) se omiten.
+  // Las pasa la página (`caseDates`, lib/seoData.ts): este módulo llega al
+  // navegador vía BreadcrumbJsonLd y no importa datos del build.
+  // La imagen propia de la ficha si la tiene; si no, la genérica del sitio.
+  const share = caseShareImage(c, locale)?.url;
+  const image = [share ? (share.startsWith("/") ? `${SITE_URL}${share}` : share) : `${SITE_URL}/og.png`];
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -129,8 +132,7 @@ export function caseJsonLd(c: UAPCase, locale: JsonLdLocale) {
         // Cada URL sirve un solo idioma (la inglesa cae al español sin traducción).
         inLanguage: locale === "en" && !c.whatHappened_en ? "es" : locale,
         url,
-        datePublished,
-        dateModified,
+        ...(dates ? { datePublished: dates.created, dateModified: dates.modified } : {}),
         image,
         author: {
           "@type": "Organization",

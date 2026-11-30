@@ -3,6 +3,7 @@ import DvidsVideo from "@/components/DvidsVideo";
 import FacebookVideo from "@/components/FacebookVideo";
 import { T } from "@/components/T";
 import { licenseLabel } from "@/lib/license";
+import { imageDims } from "@/lib/seoData";
 import type { DocEmbed } from "@/lib/types";
 import { splitLead } from "@/lib/splitLead";
 
@@ -42,7 +43,14 @@ function sourceLabel(doc: DocEmbed, locale: "es" | "en"): string | undefined {
   return locale === "en" ? doc.source_en ?? doc.source : doc.source;
 }
 
-export function DocumentsViewer({ docs, locale, heading }: { docs: DocEmbed[]; locale: "es" | "en"; heading?: { es: string; en: string } }) {
+export function DocumentsViewer({ docs, locale, heading, priority }: {
+  docs: DocEmbed[];
+  locale: "es" | "en";
+  heading?: { es: string; en: string };
+  /** El visor que abre la ficha: su primera imagen es el elemento más grande
+   *  de la primera pantalla (LCP), así que carga sin `lazy` y con prioridad. */
+  priority?: boolean;
+}) {
   if (docs.length === 0) return null;
   const docsVideo = docs.filter((d) => d.type === "video");
   const docsOther = docs.filter((d) => d.type !== "video" && d.type !== "link");
@@ -51,6 +59,7 @@ export function DocumentsViewer({ docs, locale, heading }: { docs: DocEmbed[]; l
   const docsRest = docsOther.slice(INLINE_NONVIDEO_MAX);
   const onlyContext = docs.every(isContextDoc);
   const onlyLinks = docsLink.length === docs.length;
+  const firstImage = docsInline.find((d) => d.type === "image");
   return (
     <section className="space-y-6">
       <p className="text-sm font-semibold text-accent">
@@ -85,7 +94,10 @@ export function DocumentsViewer({ docs, locale, heading }: { docs: DocEmbed[]; l
               <img
                 src={doc.src}
                 alt={locale === "es" ? doc.title : doc.title_en ?? doc.title}
-                loading="lazy"
+                {...imageDims(doc.src)}
+                {...(priority && doc === firstImage
+                  ? { fetchPriority: "high" as const }
+                  : { loading: "lazy" as const })}
                 className="w-full border border-text/15 bg-surface-2"
               />
             )}

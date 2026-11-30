@@ -35,6 +35,7 @@ Hogar de la categoría 8 del mapa de reglas de `CLAUDE.md`. Se carga solo al lee
 - **No** asumir `name_en` en `cases-client.json`: un `_en` nuevo en cliente va al dataset slim de la ruta que lo usa; en un `<select>`, `useLocale()`.
 - **No** desalinear el set `MIRRORED` de `LocaleLink.tsx` y los directorios `app/es/*`. *(E23)*
 - **No** agregar una ruta pública sin sumarla a `staticRoutes` de `app/sitemap.ts` o marcarla `noindex`. *(E27)*
+- **No** usar `primaryDocument.url` crudo como `og:image` ni como `image` del JSON-LD (cinco fichas compartían un PDF o un SVG, nov 2026): `caseShareImage` (`lib/caseVisuals.ts`). Y las fechas del `Article` son las de la ficha en git (`caseDates`), no el año del suceso ni el día del build.
 - **No** emitir `Event` JSON-LD en casos: `Article` + `contentLocation: Place`. *(E15)*
 - **No** proponer una vista nueva en `/innovar` sin listar `app/*/page.tsx` y grepear `lib/` (casi se duplicó `/cobertura`).
 - **No** medir prosa contando `<p>`: las landings usan `Lede`/`H1`/`Eyebrow`.

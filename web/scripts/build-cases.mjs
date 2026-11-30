@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { aggregateJsonFiles } from "./lib/aggregate-json.mjs";
+import { gitCaseDates, localImageDims } from "./lib/seo-data.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const casesDir = path.join(__dirname, "..", "data", "cases");
@@ -170,3 +171,13 @@ const siteStats = {
 const statsOutFile = path.join(dataDir, "site-stats.json");
 fs.writeFileSync(statsOutFile, JSON.stringify(siteStats, null, 2) + "\n");
 console.log(`build-cases: site stats → data/site-stats.json`);
+
+// Fechas de alta y modificación (git) y dimensiones de las imágenes locales:
+// las leen el JSON-LD y el visor de documentos. Ver scripts/lib/seo-data.mjs.
+const webDir = path.join(__dirname, "..");
+const seoData = {
+  dates: gitCaseDates(webDir),
+  dims: localImageDims(webDir, [...cases, ...cryptids]),
+};
+fs.writeFileSync(path.join(dataDir, "seo-data.json"), JSON.stringify(seoData) + "\n");
+console.log(`build-cases: seo data → data/seo-data.json (${Object.keys(seoData.dates).length} fechas, ${Object.keys(seoData.dims).length} imágenes)`);

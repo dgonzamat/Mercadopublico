@@ -14,7 +14,7 @@ export async function generateMetadata(props: {
   const r = researchers.find((x) => x.id === slug);
   if (!r) return { title: "No encontrado" };
   return esMeta({
-    title: r.name,
+    title: `${r.name}: perfil y fuentes UAP`,
     // `seoTitle` está en español: esta es su ruta (como /es/cases/[slug]).
     absoluteTitle: r.seoTitle,
     description: r.seoDescription ?? r.bio_short,

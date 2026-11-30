@@ -5,6 +5,7 @@ import type { MetadataRoute } from "next";
 import { cases, cryptids, researchers, entityMorphologies } from "@/lib/data";
 import { posts } from "@/lib/posts";
 import { SITE_URL } from "@/lib/site";
+import { groups as sourceGroups } from "@/components/FuentesCategoryView";
 
 // Requerido por Next 16 con output: "export" para rutas de metadata.
 export const dynamic = "force-static";
@@ -142,7 +143,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
+  // Categorías de /fuentes/ (su primera página; las siguientes de la
+  // paginación se descubren por enlace). Eran indexables y con canonical
+  // propio, pero no figuraban en el sitemap.
+  const sourceRoutes = sourceGroups().map((g) => ({
+    url: `${SITE_URL}/fuentes/${g.category}/`,
+    lastModified: corpusLatest,
+    changeFrequency: "weekly" as const,
+    priority: 0.4,
+  }));
+
   return withSpanishMirrors([
+    ...sourceRoutes,
     ...staticRoutes,
     ...caseRoutes,
     ...cryptidRoutes,
