@@ -41,6 +41,17 @@ export function metaDescription(text: string, max = 155): string {
   return `${cut}…`;
 }
 
+/**
+ * Título de una página de detalle sin pasarse del ancho de la SERP. El layout
+ * añade « · UAP Codex» a todo título; si con el sufijo pasa de 60 caracteres,
+ * se sirve solo (título absoluto): Google ya muestra el nombre del sitio
+ * encima del resultado, y lo que se cortaba era el final del título de la
+ * ficha. En nov 2026 pasaban de 60 con el sufijo 1.055 de 1.513 páginas.
+ */
+export function fitTitle(title: string): string | { absolute: string } {
+  return `${title} · UAP Codex`.length > 60 ? { absolute: title } : title;
+}
+
 export function pageMeta(opts: {
   title: string;
   description: string;
@@ -63,7 +74,9 @@ export function pageMeta(opts: {
       url: path,
       locale,
       alternateLocale,
-      images: [{ url: image, width: 1200, height: 630, alt: title }],
+      // 1200×630 es el tamaño de la tarjeta genérica; la imagen propia de una
+      // ficha tiene el suyo y no se declara uno falso.
+      images: [image === "/og.png" ? { url: image, width: 1200, height: 630, alt: title } : { url: image, alt: title }],
     },
     twitter: {
       card: "summary_large_image",
@@ -118,7 +131,7 @@ export function esMeta(opts: {
     }),
     // El título absoluto solo aplica al <title>; og/twitter ya reciben
     // `displayTitle` como texto plano desde pageMeta.
-    ...(opts.absoluteTitle ? { title: { absolute: opts.absoluteTitle } } : {}),
+    title: opts.absoluteTitle ? { absolute: opts.absoluteTitle } : fitTitle(opts.title),
     alternates: { canonical: esPath, languages: hreflangFor(opts.enPath) },
   };
 }

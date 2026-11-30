@@ -4,6 +4,7 @@ import {
 } from "@/app/cases/[slug]/page";
 import { cases } from "@/lib/data";
 import { esMeta } from "@/lib/seo";
+import { caseShareImage } from "@/lib/caseVisuals";
 import { CASE_ALIASES, aliasCanonical } from "@/lib/caseAliases";
 
 /**
@@ -32,6 +33,7 @@ export async function generateMetadata(props: {
     absoluteTitle: c.seoTitle,
     description: c.seoDescription ?? c.summary,
     enPath: `/cases/${c.id}/`,
+    image: caseShareImage(c, "es")?.url,
   });
 }
 

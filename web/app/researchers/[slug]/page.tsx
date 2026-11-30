@@ -30,7 +30,9 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
       // Ruta INGLESA: `seoTitle`/`seoDescription` están en español y van en
       // /es/researchers (nov 2026: siete perfiles servían su título SEO en
       // español aquí). Mismo arreglo que /cases/[slug].
-      title: r.name,
+      // Con descriptor: «Jake Barber · UAP Codex» era idéntico en inglés y en
+      // español (133 pares de títulos duplicados) y no decía qué es la página.
+      title: `${r.name} — UAP profile and sources`,
       description: r.bio_short_en ?? r.bio_short,
       path: `/researchers/${r.id}/`,
     }),

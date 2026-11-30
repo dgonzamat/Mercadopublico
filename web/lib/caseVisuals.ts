@@ -35,3 +35,24 @@ export function caseVisuals(c: UAPCase): { top: DocEmbed[]; paper: DocEmbed[]; c
     context: items.filter((d) => visualRole(d) === "contexto"),
   };
 }
+
+/** Imagen que identifica la ficha fuera del sitio: la tarjeta al compartirla
+ *  (og:image) y la `image` del JSON-LD. Es la primera imagen de mapa de bits
+ *  que registra el suceso o es un documento del caso; nunca una de contexto
+ *  (un avión del mismo modelo se leería como el objeto) ni un PDF o un SVG,
+ *  que las redes no pintan. Hasta nov 2026 solo se miraba `primaryDocument`:
+ *  17 fichas tenían tarjeta propia, 5 de ellas apuntando a un PDF o un SVG, y
+ *  más de 250 con imagen alojada compartían la tarjeta genérica del sitio. */
+export function caseShareImage(c: UAPCase, locale: "es" | "en"): { url: string; alt: string } | undefined {
+  const { top, paper } = caseVisuals(c);
+  const img = [...top, ...paper].find(
+    (d) => d.type === "image" && /\.(jpe?g|png|webp)(\?|$)/i.test(d.src),
+  );
+  if (!img) return undefined;
+  const p = c.primaryDocument;
+  const alt =
+    p && p.url === img.src
+      ? (locale === "es" ? p.alt : p.alt_en ?? p.alt)
+      : undefined;
+  return { url: img.src, alt: alt ?? (locale === "es" ? img.title : img.title_en ?? img.title) };
+}

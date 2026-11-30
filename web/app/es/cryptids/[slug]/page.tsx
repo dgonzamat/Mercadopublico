@@ -2,6 +2,7 @@ import { CaseDetailPage } from "@/app/cases/[slug]/page";
 import { generateStaticParams } from "@/app/cryptids/[slug]/page";
 import { cryptids } from "@/lib/data";
 import { esMeta } from "@/lib/seo";
+import { caseShareImage } from "@/lib/caseVisuals";
 import { CRYPTID_ALIASES, aliasCanonical } from "@/lib/caseAliases";
 
 /** Detalle de un críptido en español (/es/cryptids/[slug]/). */
@@ -19,6 +20,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     absoluteTitle: c.seoTitle,
     description: c.seoDescription ?? c.summary,
     enPath: `/cryptids/${c.id}/`,
+    image: caseShareImage(c, "es")?.url,
   });
 }
 

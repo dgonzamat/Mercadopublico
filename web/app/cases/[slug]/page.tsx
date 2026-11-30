@@ -1,5 +1,5 @@
 import { LocaleLink } from "@/components/LocaleLink";
-import { metaDescription } from "@/lib/seo";
+import { fitTitle, metaDescription } from "@/lib/seo";
 import { PrevNext } from "@/components/PrevNext";
 import { notFound } from "next/navigation";
 import { cases, cryptids, getEntityMorphology, getResearcher } from "@/lib/data";
@@ -16,7 +16,8 @@ import { ResearcherAvatar } from "@/components/ResearcherAvatar";
 import { researchersForCase } from "@/lib/researcherCases";
 import { DocumentsViewer } from "@/components/DocumentsViewer";
 import { RegionMap } from "@/components/RegionMap";
-import { caseVisuals } from "@/lib/caseVisuals";
+import { caseShareImage, caseVisuals } from "@/lib/caseVisuals";
+import { caseDates } from "@/lib/seoData";
 import { splitLead } from "@/lib/splitLead";
 import { Eyebrow, H1, Caption } from "@/lib/typography";
 import { creatureOf, groupOf } from "@/lib/cryptidTaxonomy";
@@ -96,11 +97,14 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   // Ruta INGLESA: solo campos _en. Antes usaba `seoDescription`/`seoTitle`, que
   // están en español, y los servía tal cual a la SERP anglófona.
   const description = metaDescription(c.seoDescription_en ?? c.summary_en ?? c.summary);
+  // Tarjeta social: la imagen propia del caso (foto, escaneo) lo identifica
+  // mejor que la genérica del sitio.
+  const share = caseShareImage(c, "en");
   return {
     // `seoTitle_en` (cuando existe) reemplaza el título completo, sin el sufijo
     // "· UAP Codex" del template, para controlar la longitud del snippet y
     // poner las keywords de la query primero. Si no, se usa el name + template.
-    title: c.seoTitle_en ? { absolute: c.seoTitle_en } : `${c.name_en ?? c.name}`,
+    title: c.seoTitle_en ? { absolute: c.seoTitle_en } : fitTitle(c.name_en ?? c.name),
     description,
     alternates: {
       canonical: path,
@@ -117,17 +121,13 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
       url: path,
       locale: "en_US",
       alternateLocale: ["es_ES"],
-      // Si el caso tiene documento primario (escaneo FOIA, foto oficial),
-      // úsalo como tarjeta social: identifica el caso mejor que el OG genérico.
-      images: c.primaryDocument?.url
-        ? [{ url: c.primaryDocument.url, alt: c.primaryDocument.alt_en ?? c.primaryDocument.caption_en ?? c.name_en ?? c.name }]
-        : [{ url: "/og.png", width: 1200, height: 630 }],
+      images: share ? [share] : [{ url: "/og.png", width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title: `${c.name_en ?? c.name} — UAP Codex`,
       description,
-      images: c.primaryDocument?.url ? [c.primaryDocument.url] : ["/og.png"],
+      images: [share?.url ?? "/og.png"],
     },
   };
 }
@@ -326,7 +326,7 @@ export async function CaseDetailPage(
         // (article cards in SERPs) and knowledge-graph entity linking on
         // the case's geographic location.
         dangerouslySetInnerHTML={{
-          __html: serializeJsonLd(caseJsonLd(c, locale)),
+          __html: serializeJsonLd(caseJsonLd(c, locale, caseDates(c.id))),
         }}
       />
       <BreadcrumbJsonLd
@@ -475,6 +475,7 @@ export async function CaseDetailPage(
         docs={visuals.top}
         locale={locale}
         heading={{ es: "Registro del suceso", en: "Record of the event" }}
+        priority
       />
 
       {/* EN-only disclaimer when no EN narrative available */}

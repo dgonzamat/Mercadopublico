@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { pageMeta, hreflangFor } from "@/lib/seo";
+import { fitTitle, pageMeta, hreflangFor } from "@/lib/seo";
 import { posts, getPost, tagLabel } from "@/lib/posts";
 import { postJsonLd, serializeJsonLd } from "@/lib/jsonld";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
@@ -23,6 +23,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
       description: p.summary_en ?? p.summary,
       path: `/blog/${p.id}/`,
     }),
+    title: fitTitle(p.title_en ?? p.title),
     alternates: {
       canonical: `/blog/${p.id}/`,
       languages: hreflangFor(`/blog/${p.id}/`),
