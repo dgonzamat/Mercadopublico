@@ -554,6 +554,9 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "arteaga-hombre-pajaro-2021": "la foto de La Prensa de Coahuila y el video de Vanguardia tienen derechos del medio; sin comunicado oficial con imagen; Commons solo trae fotos de usuarios del pueblo y archive.org nada del suceso",
   "plains-huellas-2003": "el único documento es un artículo del Clark Fork Valley Press con fotos de sus autores (copyright), que el Servicio Forestal publicó en su sala FOIA; va como enlace; Commons y archive.org secos, Openverse dio 429",
   "momias-lima-peritaje-2024": "las fotos del Ministerio de Cultura en gob.pe no declaran licencia y gob.pe no publica condiciones de reutilización; Andina, EFE, AP y la prensa tienen copyright; Commons solo trae momias antiguas de la cultura Nazca",
+  // Ficha nueva del 30 nov 2026 (detalle en docs/registros.md):
+  "leon-nicaragua-chupacabras-2000": "las fotos del esqueleto y de la finca son de La Prensa y de la televisión nicaragüense, con derechos del medio; Commons solo trae paisajes y mapas de Malpaisillo, Openverse tres fotos del pueblo sin relación con el caso y archive.org solo un libro en préstamo",
+  "ubate-chupacabras-2015": "las fotos de las notas son de cortesía, de un veterinario o de blogs, y la de Blu Radio es de AFP; el video de la CAR no está localizado; Commons solo trae fotos de contexto de Sutatausa, y Openverse y archive.org no dan nada del suceso",
   // Ficha nueva del 29 nov 2026 (detalle en docs/registros.md):
   "colbun-2010": "la grabación es de Meganoticias (Mega) y de Nippon Television Network, con copyright; solo circula en copias de YouTube y del blog Ufologia sin licencia; los fotogramas de AION en La Voz del Norte ya no cargan; Commons y archive.org sin nada del suceso",
   // Ficha nueva del 18 nov 2026 (detalle en docs/registros.md):
