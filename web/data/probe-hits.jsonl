@@ -64,3 +64,5 @@
 {"date":"2026-11-30","probe":"audit-consistency","rule":"E60","where":"data/cases"}
 {"date":"2026-12-01","probe":"audit-consistency","rule":"E63","where":"data/cases"}
 {"date":"2026-12-03","probe":"audit-consistency","rule":"sin-id","where":"components/WorldMap.tsx"}
+{"date":"2026-12-03","probe":"audit-consistency","rule":"E52","where":"data/cases"}
+{"date":"2026-12-03","probe":"audit-consistency","rule":"E63","where":"data/cases"}
