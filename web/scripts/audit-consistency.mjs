@@ -538,7 +538,6 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "vaddo-1956": "la foto de la pieza sale de UFO-Sverige y Nordic UFO Newsletter (copyright); Commons seco",
   // Ficha nueva del 16 nov 2026 (detalle en docs/registros.md):
   // Ficha nueva del 17 nov 2026 (detalle en docs/registros.md):
-  "malasia-reentrada-swift-2026": "MOSTI y MYSA no publicaron imagen ni video propios; los videos de Threads y de la prensa tienen copyright; la NASA solo tiene imágenes de contexto",
   // Ficha nueva del 24 nov 2026 (detalle en docs/registros.md):
   // Ficha nueva del 25 nov 2026 (detalle en docs/registros.md):
   // Ficha nueva del 25 nov 2026 (detalle en docs/registros.md):
