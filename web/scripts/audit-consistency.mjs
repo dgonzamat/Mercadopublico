@@ -537,11 +537,9 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "omdurman-2015": "solo prensa; no se publicaron fotos de los restos ni datos del radar; Commons seco con «Wadi Seidna»",
   "vaddo-1956": "la foto de la pieza sale de UFO-Sverige y Nordic UFO Newsletter (copyright); Commons seco",
   // Ficha nueva del 16 nov 2026 (detalle en docs/registros.md):
-  "victoria-soyuz-reentrada-2023": "el post de la ASA trae una foto de autor no identificado (no es video); el informe de la DFN no declara licencia; Commons seco",
   // Ficha nueva del 17 nov 2026 (detalle en docs/registros.md):
   "malasia-reentrada-swift-2026": "MOSTI y MYSA no publicaron imagen ni video propios; los videos de Threads y de la prensa tienen copyright; la NASA solo tiene imágenes de contexto",
   // Ficha nueva del 24 nov 2026 (detalle en docs/registros.md):
-  "bolido-centro-sur-chile-2026": "RedGeoChile, la seremi y Red de Emergencia no publicaron imagen propia; los videos de X y de la prensa son de usuarios, con copyright; la NOAA solo publica datos del GLM, no imagen; Commons seco",
   // Ficha nueva del 25 nov 2026 (detalle en docs/registros.md):
   // Ficha nueva del 25 nov 2026 (detalle en docs/registros.md):
   // Ficha nueva del 26 nov 2026 (detalle en docs/registros.md):
@@ -575,7 +573,6 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "plesetsk-medusa-2026": "los videos de la «medusa» son de particulares y prensa con copyright; el video del Ministerio de Defensa (solo el despegue) está en Telegram sin licencia y mil.ru no responde; Commons y archive.org secos",
   "hong-kong-2010": "las fotos de la cámara de Cheung Chau son del Observatorio de Hong Kong, que solo autoriza reproducirlas con fines no comerciales y previa aceptación de sus condiciones; quedan como enlace; Commons y archive.org secos",
   "angren-starlink-2025": "el clip de Angren es de suscriptores de Kun.uz, publicado por el diario con su logotipo y sin licencia; Uzbekcosmos no publicó imagen; Commons y archive.org secos",
-  "haifa-larga-marcha-2021": "los videos de Haifa, Al Qurayyat y Omán son de cuentas de X sin licencia; Space-Track, la CTBTO y la CMSE no publicaron imagen del paso; en Commons solo hay fotos del lanzamiento y un gráfico de un usuario; archive.org seco",
   // Ficha nueva del 24 nov 2026 (detalle en docs/registros.md):
   "soroca-globo-2023": "ni el Ministerio de Defensa rumano ni la Autoridad Aeronáutica Civil moldava publicaron imagen del objeto; el video que circuló no tiene autor ni licencia; Commons y archive.org secos",
 };
