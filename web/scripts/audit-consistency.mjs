@@ -574,6 +574,8 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "angren-starlink-2025": "el clip de Angren es de suscriptores de Kun.uz, publicado por el diario con su logotipo y sin licencia; Uzbekcosmos no publicó imagen; Commons y archive.org secos",
   // Ficha nueva del 24 nov 2026 (detalle en docs/registros.md):
   "soroca-globo-2023": "ni el Ministerio de Defensa rumano ni la Autoridad Aeronáutica Civil moldava publicaron imagen del objeto; el video que circuló no tiene autor ni licencia; Commons y archive.org secos",
+  // Ficha nueva del 3 dic 2026 (detalle en docs/registros.md):
+  "sabah-medusa-larga-marcha-2026": "los videos de Kota Kinabalu son de particulares en Threads y X, sin licencia; MYSA solo publicó en Facebook y mysa.gov.my no responde; la foto de la Armada filipina es de otro lugar y su licencia no está declarada; la foto del despegue es de CGTN (CMG) con copyright; Commons y archive.org secos",
 };
 
 // Guard: la exención no puede volverse un desván. Si un caso exento consiguió
