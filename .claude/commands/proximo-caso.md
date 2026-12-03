@@ -36,6 +36,7 @@ Cómo se aplica:
 - La **rapidez** es parte del valor: una ficha publicada en la semana del suceso compite cuando la búsqueda está viva. El proceso no se acorta por eso (fuente primaria, verificador aparte, `/redaccion`); se acorta la espera para empezar.
 - Título, resumen y `seoTitle_en` llevan las palabras con las que la gente lo busca (lugar, «UFO», el nombre del cohete o del fenómeno), sin romper la forma «Lugar · quién vio qué».
 - Un viral sin fuente primaria ni explicación oficial no entra por ser tendencia: la regla anti-relleno sigue mandando.
+- **Solo entra lo que alguien tomó por un UAP** (3 dic 2026, decisión del dueño): testigos, prensa o una autoridad lo trataron en su momento como ovni u objeto no identificado (en Chile 2026 se habló de chatarra espacial y de Starship). Un bólido, una reentrada o un lanzamiento que se informó desde el principio como meteoro o cohete se descarta aunque tenga fuente oficial, porque el archivo es de UAP y una ficha así no aporta nada al tema (el bólido de Michigan del 25 nov 2026, con página de NASA y más de 1.300 testigos, se propuso sin que nadie lo hubiera tomado por un ovni). Antes de proponerlo, busca «UFO»/«ovni» junto al suceso y cita dónde se le llamó así.
 
 ## 2. Proponer candidatos concretos (reales, no inventados)
 Para cada hueco de alto leverage, sugiere **eventos UAP históricos reales y documentados** que lo llenarían — con una línea de por qué encaja (país/década/tier que cubre) y una pista de fuente. Ejemplos de tipo de propuesta:
