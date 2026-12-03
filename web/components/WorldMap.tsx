@@ -97,7 +97,7 @@ export default function WorldMap({
   const assocResearchers =
     country === "all" ? [] : countryResearchers[country] ?? [];
   const depKey = `${country}|${active.S ? 1 : 0}${active.A ? 1 : 0}${active.B ? 1 : 0}|${showUap ? 1 : 0}${showCryptids ? 1 : 0}`;
-  // Cifra de un tier por colección encendida: «48 casos + 9 críptidos».
+  // Cifra de un tier por colección encendida: «N casos + M críptidos».
   const tierLabel = (t: Tier, lang: "es" | "en") => {
     const parts: string[] = [];
     if (showUap) parts.push(`${tierCount(cases, t)} ${lang === "es" ? "casos" : "cases"}`);
