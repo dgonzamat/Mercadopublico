@@ -576,6 +576,8 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "soroca-globo-2023": "ni el Ministerio de Defensa rumano ni la Autoridad Aeronáutica Civil moldava publicaron imagen del objeto; el video que circuló no tiene autor ni licencia; Commons y archive.org secos",
   // Ficha nueva del 3 dic 2026 (detalle en docs/registros.md):
   "sabah-medusa-larga-marcha-2026": "los videos de Kota Kinabalu son de particulares en Threads y X, sin licencia; MYSA solo publicó en Facebook y mysa.gov.my no responde; la foto de la Armada filipina es de otro lugar y su licencia no está declarada; la foto del despegue es de CGTN (CMG) con copyright; Commons y archive.org secos",
+  // Ficha nueva del 3 dic 2026 (detalle en docs/registros.md):
+  "zuiyo-maru-1977": "las cinco fotos y el dibujo de Michihiko Yano son de la tripulación y de la compañía Taiyo, sin licencia; el volumen de 1978 no está digitalizado y la figura de Tamura (1979) es de la revista Kagaku to Seibutsu, sin licencia libre; Commons, Openverse y archive.org sin nada del suceso con licencia",
 };
 
 // Guard: la exención no puede volverse un desván. Si un caso exento consiguió

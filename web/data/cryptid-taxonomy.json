@@ -33,6 +33,7 @@
     { "id": "gran-felino-britanico", "group": "felinos", "es": "Grandes felinos británicos", "en": "British big cats" },
     { "id": "serpiente-daedalus", "group": "serpientes_marinas", "es": "Serpiente marina del Daedalus", "en": "Daedalus sea serpent" },
     { "id": "globster-terranova", "group": "globsters", "es": "Monstruo marino de Terranova", "en": "Newfoundland sea monster" },
+    { "id": "nueva-nessie", "group": "globsters", "es": "Nueva Nessie (cadáver del Zuiyō Maru)", "en": "New Nessie (Zuiyo Maru carcass)" },
     { "id": "pez-remo", "group": "serpientes_marinas", "es": "Pez remo («serpiente marina»)", "en": "Oarfish (\"sea serpent\")" },
     { "id": "ser-metepec", "group": "extraterrestres", "es": "Ser de Metepec", "en": "Metepec creature" },
     { "id": "pterodactilo-juarez", "group": "pterosaurios_vivos", "es": "Pterodáctilo de Ciudad Juárez", "en": "Ciudad Juárez pterodactyl" },
