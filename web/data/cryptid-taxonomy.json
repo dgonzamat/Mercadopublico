@@ -23,6 +23,8 @@
     { "id": "celacanto", "group": "lazaro", "es": "Celacanto", "en": "Coelacanth" },
     { "id": "okapi", "group": "descubiertos", "es": "Okapi", "en": "Okapi" },
     { "id": "takahe", "group": "lazaro", "es": "Takahē", "en": "Takahē" },
+    { "id": "pecari-del-chaco", "group": "lazaro", "es": "Pecarí del Chaco (taguá)", "en": "Chacoan peccary (taguá)" },
+    { "id": "insecto-palo-lord-howe", "group": "lazaro", "es": "Insecto palo de Lord Howe", "en": "Lord Howe Island stick insect" },
     { "id": "chupacabras", "group": "chupacabras", "es": "Chupacabras", "en": "Chupacabra" },
     { "id": "mothman", "group": "humanoides_alados", "es": "Mothman (hombre polilla)", "en": "Mothman" },
     { "id": "hombre-pajaro", "group": "humanoides_alados", "es": "Hombre pájaro", "en": "Birdman" },
