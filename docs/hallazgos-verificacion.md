@@ -1013,3 +1013,4 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | lord-howe-insecto-palo-2001 | cifra/hora | BAJA (dos): «anteriores a la desaparición» frente a «fecha de captura desconocida» sin conciliar; la figura se recomprimió («sin otros cambios») | no |
 | lord-howe-insecto-palo-2001 | léxico/voz | BAJA: «pasó la especie a en peligro crítico» | no |
 | lord-howe-insecto-palo-2001 | lectura | Lector ciego EN 6/10: los enlaces al takahē y al celacanto quedaban sin nombre («like the ↗ or the ↗»); la frase de Honan con la UICN y la ley de 1995; «did not settle the question» se leía como que el estudio no resolvió la especie; corregidos en ES y EN. Anotado sin tocar: las cuatro distancias y las dos fechas de extinción son de las fuentes; repeticiones del hallazgo de 2001 | no |
+| red-bluff-1960 | pendiente | Fila provisional del redactor (3 dic 2026): sustituir por los hallazgos del verificador y del lector | no |
