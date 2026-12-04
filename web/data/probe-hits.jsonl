@@ -80,3 +80,4 @@
 {"date":"2026-12-04","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}
 {"date":"2026-12-04","probe":"audit-consistency","rule":"E54","where":"data/cases"}
 {"date":"2026-12-04","probe":"validate-schema","rule":"JSON inválido: Expected ',' or '}' after property value in J","where":"cases/lydd-alitalia-1991.json"}
+{"date":"2026-12-04","probe":"audit-consistency","rule":"E7","where":"data/cases/tern-hill-2008.json"}

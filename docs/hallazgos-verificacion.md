@@ -1098,5 +1098,14 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | nueva-delhi-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | north-bay-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | lago-erie-1954 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| guanarito-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| guanarito-1952 | ausencia | MEDIA (IR-172-52, p. 2): «es todo el relato que se conserva» afirmaba que la noticia no existe en otra parte; solo es lo que el informe recoge del diario sin nombre | sí |
+| guanarito-1952 | ausencia | MEDIA (p. 2): «sin entrevistar a nadie»: el informe no dice si hubo entrevistas; además contradecía el párrafo que admite otra información no archivada | no |
+| guanarito-1952 | atribución | MEDIA (p. 1, casilla 11): que la tarjeta convirtiera la declaración de agosto en un hecho del 19 de noviembre es una inferencia; la tarjeta no fecha su comentario | no |
+| guanarito-1952 | omisión | MEDIA (p. 1): el classBasis decía que ningún documento habla de vuelos del 19 nov, pero el comentario de la tarjeta sí lo afirma | no |
+| guanarito-1952 | omisión | MEDIA (p. 2): el resumen daba por buena la confirmación venezolana sin decir que la única declaración en el expediente es de agosto | no |
+| guanarito-1952 | cifra/hora | BAJA (p. 2): «at the time of the sighting», en singular | no |
+| guanarito-1952 | atribución | BAJA (p. 2): lo de los Vampire lo dijo Moreno en agosto y el agregado lo cita | no |
+| guanarito-1952 | atribución | BAJA (p. 2): el informe no habla de una «oleada de agosto» sino de la última vez que la prensa habló de platillos | no |
+| guanarito-1952 | léxico/voz | BAJA: «flap» es jerga en EN | no |
+| guanarito-1952 | omisión | El redactor corrigió la fecha del encargo: 19 nov 1952, no 9 nov (el «9» salía del identificador de archive.org) | no |
 | tern-hill-2008 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
