@@ -1154,7 +1154,13 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mayaguez-1952 | léxico/voz | BAJA: doble negación «no revelaron «no natural circumstance»» en ES | no |
 | mayaguez-1952 | clasificación | Verificador: tier A (informe de primera mano a los 5 días con testigos identificados por cargo; regla 8) y sin_propuesta coherentes con las fuentes | no |
 | mayaguez-1952 | lectura | Lector ciego ES, 7/10 (4 dic 2026). Corregido: Ramey y «M-2» sin presentar; cita en inglés sin traducir. Anotado sin tocar: la fecha del formulario, «Attorney-expilot» (así lo escribe la tarjeta), la cuenta de minutos tras la puesta de sol | no |
-| colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| colombia-globo-2023 | cifra/hora | MEDIA (comunicado FAC 003/2023, punto 1): «sobre los 55.000 pies» se tradujo como «más de»; Reuters da «at an altitude of 55,000 feet» | no |
+| colombia-globo-2023 | omisión | MEDIA (El Colombiano, 4 feb 2023): el periódico cita videos de CNN con personas que vieron el globo; «sin decir quién lo vio» exageraba | no |
+| colombia-globo-2023 | omisión | MEDIA (VOA/Reuters, 6 feb 2023): China pidió disculpas a Costa Rica por un globo que cruzó el país el 2 feb, la víspera; pasa a evidence y sources y a la revisión de clase en dos pasos | no |
+| colombia-globo-2023 | cifra/hora | BAJA: «Esa noche» en el resumen se leía como la del 4; la declaración del Pentágono es del viernes 3 | no |
+| colombia-globo-2023 | atribución | BAJA (VOA): «por escrito» no está en la fuente («a statement to media outlets») | no |
+| colombia-globo-2023 | omisión | BAJA (cancillería china, 6 feb): «will not pose any threat to any country» | no |
+| colombia-globo-2023 | léxico/voz | BAJA: calco de pasiva en EN | no |
 | nueva-delhi-1951 | ausencia | MEDIA: «que nadie contrastó con un registro de vuelos»; lo verificable es que el expediente no lo contrasta | sí |
 | nueva-delhi-1951 | omisión | MEDIA (declaración, p. 6): los testigos no vieron el objeto «a la vez»: salieron del hangar avisados unos por otros | no |
 | nueva-delhi-1951 | atribución | BAJA (IR-24-51, p. 4): igualar al firmante de la declaración con el individuo que «describe» es una inferencia entre dos tachaduras | no |
