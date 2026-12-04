@@ -1155,7 +1155,16 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mayaguez-1952 | clasificación | Verificador: tier A (informe de primera mano a los 5 días con testigos identificados por cargo; regla 8) y sin_propuesta coherentes con las fuentes | no |
 | colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | nueva-delhi-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| north-bay-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| north-bay-1952 | atribución | MEDIA (p. 16): la crónica del Globe and Mail va fechada «North Bay, April 15» sin «(CP)»; la ficha la atribuía a Canadian Press | no |
+| north-bay-1952 | omisión | MEDIA (p. 10, Ottawa Journal): McRae aparece como «a visitor from Weston, Ont.», no como suboficial de la base | no |
+| north-bay-1952 | cifra/hora | MEDIA (p. 5, ítem 12): «alto en el cielo»; el informe dice 35° sobre el horizonte | no |
+| north-bay-1952 | cifra/hora | BAJA (p. 11): los meteoros más brillantes «no more than three seconds» | no |
+| north-bay-1952 | omisión | BAJA (p. 9): la embajada no creía que la actitud oficial hubiera cambiado | no |
+| north-bay-1952 | atribución | BAJA (pp. 3 y 14): «los mismos oficiales» de inteligencia es una inferencia | no |
+| north-bay-1952 | atribución | BAJA (p. 20): no es un mensaje del agregado, sino la hoja de recepción del informe de la embajada | no |
+| north-bay-1952 | léxico/voz | BAJA (p. 16): «reddish-orange» traducido «rojiza»; «seemed to stop» perdió el «pareció» | no |
+| north-bay-1952 | omisión | BAJA (AARO FY2024, p. 3): la tasa base callaba los 118 casos del periodo | no |
+| north-bay-1952 | clasificación | El redactor propuso B y no A (regla 8: dos testigos juntos; informe de la RCAF sin fecha, unas tres semanas después; regla 10 y plazo); el verificador lo confirma, y sin_propuesta | no |
 | lago-erie-1954 | léxico/voz | MEDIA: la primera frase del resumen no tenía verbo principal (ES y EN) | no |
 | lago-erie-1954 | cifra/hora | MEDIA (FBI 62-1204, p. 4 del informe): Hauser habló de «some small form of tidal wave», no de una ola cualquiera; pesa en la clase | no |
 | lago-erie-1954 | atribución | MEDIA (pp. 3 y 4 del informe): el coronel no descarta los blancos ni da los motivos; la hélice, que se hunden y que estaban recogidos a las 19:00 son de King | no |
