@@ -1161,6 +1161,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | colombia-globo-2023 | atribución | BAJA (VOA): «por escrito» no está en la fuente («a statement to media outlets») | no |
 | colombia-globo-2023 | omisión | BAJA (cancillería china, 6 feb): «will not pose any threat to any country» | no |
 | colombia-globo-2023 | léxico/voz | BAJA: calco de pasiva en EN | no |
+| colombia-globo-2023 | clasificación | Dos pasos: con el dato de Costa Rica (un globo chino reconocido pasó a unos 1.000 km la víspera, compatible con 25 nudos), un segundo agente subió adversaria de 0,65 a 0,72 y rehízo classBasis y el párrafo 2 de whyMatters; tier A sin cambio | no |
 | nueva-delhi-1951 | ausencia | MEDIA: «que nadie contrastó con un registro de vuelos»; lo verificable es que el expediente no lo contrasta | sí |
 | nueva-delhi-1951 | omisión | MEDIA (declaración, p. 6): los testigos no vieron el objeto «a la vez»: salieron del hangar avisados unos por otros | no |
 | nueva-delhi-1951 | atribución | BAJA (IR-24-51, p. 4): igualar al firmante de la declaración con el individuo que «describe» es una inferencia entre dos tachaduras | no |
