@@ -1187,3 +1187,4 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | villers-luxeuil-2019 | atribución | BAJA: la comparación con la ola belga de 1989 no la hace ninguna fuente; se suaviza | no |
 | villers-luxeuil-2019 | clasificación | Tier B confirmado (precisiones 8 y 10, Plazo; el radar del CNOA registra el Robin y el Mirage, no el triángulo, regla 1). Clase `aeronave`/`avion` (Robin DR400, fiabilidad 0,45) confirmada como propuesta débil y no refutada: D1 es el umbral de identificación del GEIPAN, no una refutación por el registro. Reparto sin cambios | no |
 | porto-alegre-1954 | pendiente | Ficha en redacción o verificación (tanda 4, 4 dic 2026); a la espera del verificador independiente | no |
+| uruguay-cilindro-1955 | pendiente | Ficha en redacción o verificación (tanda 4, 4 dic 2026); a la espera del verificador independiente | no |
