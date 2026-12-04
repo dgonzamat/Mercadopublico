@@ -1153,6 +1153,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mayaguez-1952 | omisión | BAJA (AARO FY2024, p. 3): la tasa base callaba los 118 casos resueltos en el periodo además de los 174; fórmula repetida en 117 fichas del corpus | no |
 | mayaguez-1952 | léxico/voz | BAJA: doble negación «no revelaron «no natural circumstance»» en ES | no |
 | mayaguez-1952 | clasificación | Verificador: tier A (informe de primera mano a los 5 días con testigos identificados por cargo; regla 8) y sin_propuesta coherentes con las fuentes | no |
+| mayaguez-1952 | lectura | Lector ciego ES, 7/10 (4 dic 2026). Corregido: Ramey y «M-2» sin presentar; cita en inglés sin traducir. Anotado sin tocar: la fecha del formulario, «Attorney-expilot» (así lo escribe la tarjeta), la cuenta de minutos tras la puesta de sol | no |
 | colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | nueva-delhi-1951 | ausencia | MEDIA: «que nadie contrastó con un registro de vuelos»; lo verificable es que el expediente no lo contrasta | sí |
 | nueva-delhi-1951 | omisión | MEDIA (declaración, p. 6): los testigos no vieron el objeto «a la vez»: salieron del hangar avisados unos por otros | no |
@@ -1162,6 +1163,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | nueva-delhi-1951 | léxico/voz | BAJA (pp. 4 y 7): «estimate» y «Research and Development Laboratory» | no |
 | nueva-delhi-1951 | omisión | MEDIA, no aplicado: la portada lista «Mr. Floate's statement» sin tachar; no se usa el nombre porque está tachado en el resto del informe y la otra sesión advirtió del cruce con el ingeniero jefe (regla de nombres tachados) | no |
 | nueva-delhi-1951 | clasificación | Verificador: tier A defendible en el límite del plazo (informe a los 11 días, información del día siguiente, regla 5; regla 8); misid aeronave como causa discutida, no refutada | no |
+| nueva-delhi-1951 | lectura | Lector ciego EN, 7/10 (4 dic 2026). Corregido: Fournet y Parker sin presentar y el año del télex; «la tarjeta baja la altura» sin cifra. Anotado sin tocar: si el autor de la declaración es el ingeniero jefe (la ficha no lo empareja a propósito), «fecha de la información», la velocidad de un Vampire | no |
 | north-bay-1952 | atribución | MEDIA (p. 16): la crónica del Globe and Mail va fechada «North Bay, April 15» sin «(CP)»; la ficha la atribuía a Canadian Press | no |
 | north-bay-1952 | omisión | MEDIA (p. 10, Ottawa Journal): McRae aparece como «a visitor from Weston, Ont.», no como suboficial de la base | no |
 | north-bay-1952 | cifra/hora | MEDIA (p. 5, ítem 12): «alto en el cielo»; el informe dice 35° sobre el horizonte | no |
@@ -1172,6 +1174,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | north-bay-1952 | léxico/voz | BAJA (p. 16): «reddish-orange» traducido «rojiza»; «seemed to stop» perdió el «pareció» | no |
 | north-bay-1952 | omisión | BAJA (AARO FY2024, p. 3): la tasa base callaba los 118 casos del periodo | no |
 | north-bay-1952 | clasificación | El redactor propuso B y no A (regla 8: dos testigos juntos; informe de la RCAF sin fecha, unas tres semanas después; regla 10 y plazo); el verificador lo confirma, y sin_propuesta | no |
+| north-bay-1952 | lectura | Lector ciego EN, 6/10 (4 dic 2026). Corregido: la frase del rumbo de 225 grados. Anotado sin tocar: las 4 pulgadas de diámetro (así lo dice el informe), la trayectoria «30 grados por encima», el F-86 «a baja altura», el subrayado, y las repeticiones de las tres horas | no |
 | lago-erie-1954 | léxico/voz | MEDIA: la primera frase del resumen no tenía verbo principal (ES y EN) | no |
 | lago-erie-1954 | cifra/hora | MEDIA (FBI 62-1204, p. 4 del informe): Hauser habló de «some small form of tidal wave», no de una ola cualquiera; pesa en la clase | no |
 | lago-erie-1954 | atribución | MEDIA (pp. 3 y 4 del informe): el coronel no descarta los blancos ni da los motivos; la hélice, que se hunden y que estaban recogidos a las 19:00 son de King | no |
@@ -1179,6 +1182,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | lago-erie-1954 | atribución | BAJA (p. 3 del informe): los hombres de las lanchas «have never reported seeing», no que nunca lo vieran | no |
 | lago-erie-1954 | omisión | El redactor halló que no hay informe propio del depósito: el expediente es un informe del FBI que conoce el aviso por un informante | no |
 | lago-erie-1954 | clasificación | ALTA, dos pasos: el verificador propuso y un segundo agente confirmó bajar de A a B (aviso del 26 jul solo de segunda mano, vía T-1; primer testimonio el 21 sep; precisiones 2, 4, 5 y 10 y plazo). La clase natural se mantiene, pero el viento de menos de 3 mph dejó de oponérsele: la fuente habla de «tidal wave» y la relación no la hace el registro | no |
+| lago-erie-1954 | lectura | Lector ciego ES, 7,5/10 (4 dic 2026). Anotado sin tocar: la frase de las dos horas GMT es densa; «ola de marea» en un lago desconcierta (es la palabra de Hauser, citada); T-1 se entiende al releer | no |
 | guanarito-1952 | ausencia | MEDIA (IR-172-52, p. 2): «es todo el relato que se conserva» afirmaba que la noticia no existe en otra parte; solo es lo que el informe recoge del diario sin nombre | sí |
 | guanarito-1952 | ausencia | MEDIA (p. 2): «sin entrevistar a nadie»: el informe no dice si hubo entrevistas; además contradecía el párrafo que admite otra información no archivada | no |
 | guanarito-1952 | atribución | MEDIA (p. 1, casilla 11): que la tarjeta convirtiera la declaración de agosto en un hecho del 19 de noviembre es una inferencia; la tarjeta no fecha su comentario | no |
@@ -1189,5 +1193,6 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | guanarito-1952 | atribución | BAJA (p. 2): el informe no habla de una «oleada de agosto» sino de la última vez que la prensa habló de platillos | no |
 | guanarito-1952 | léxico/voz | BAJA: «flap» es jerga en EN | no |
 | guanarito-1952 | omisión | El redactor corrigió la fecha del encargo: 19 nov 1952, no 9 nov (el «9» salía del identificador de archive.org) | no |
+| guanarito-1952 | lectura | Lector ciego ES, 6/10 (4 dic 2026). Corregido: «agosto» sin situar en el resumen; «así como si». Anotado sin tocar: la escala D-5 algo enredada, los enlaces ↗ (en el sitio son enlaces), «dos a cuatro» frente a cuatro (lo dice la tarjeta) | no |
 | tern-hill-2008 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | yukon-derribo-2023 | lectura | Lector ES (6/10): releyó «Esa misma tarde» tras «al día siguiente» (pasa a «la tarde de ese mismo viernes») y no situó las 00:48 UTC (se añade la hora de Alaska); dudó de «primera vez que una operación del NORAD derribaba» frente al derribo de Alaska del día 10, que ahora se atribuye a Estados Unidos según CTV (11 feb 2023: «the United States shot down another unknown high-altitude object»). Anotado sin tocar: cargos encadenados y recapitulación final | no |
