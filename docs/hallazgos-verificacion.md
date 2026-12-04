@@ -1176,3 +1176,4 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | goose-f94-1953 | léxico/voz | BAJA (hoja de ATIC, p. 8): la aposición convertía las tres notas en cuatro | no |
 | goose-f94-1953 | clasificación | BAJA (p. 8): el classBasis callaba la segunda causa que anota el ATIC, «Moon in the eastern sky»; pasa a la revisión en dos pasos | no |
 | goose-f94-1953 | omisión | El redactor separó los dos episodios (F-94 a las 03:05 GMT y aerolínea a las 08:25 GMT, a unos 190 km) y corrigió el OCR («0525Z» era 0825Z) | no |
+| goose-f94-1953 | clasificación | Dos pasos: un segundo agente pasó la clase de natural (meteorológico, Meyerson) a misid/astronómico/luna para la capa del F-94: la hoja del ATIC anota «Moon in the eastern sky» y las efemérides la ponen visible desde 24.000 pies al empezar la persecución; el color rojo en que se apoyaba Meyerson lo niega el piloto. Posterior: mundano 0,55→0,60, indet 0,32→0,27 | no |
