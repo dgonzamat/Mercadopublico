@@ -1170,4 +1170,9 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | condamine-1951 | omisión | El redactor corrigió el encargo: el informe es el IR-202-53 (17 jul 1953), no el IR-202-55, y la tarjeta concluye «Aircraft», no sin propuesta | no |
 | condamine-1951 | clasificación | Verificador: tier B (regla 8 y regla 10) y misid/aeronave coherentes; tras los parches el classBasis sigue tratándola como causa discutida, sin cambio de clase | no |
 | condamine-1951 | lectura | Lector ciego EN, 7/10 (4 dic 2026). Corregido: la frase de los «which… it… its» sobre cómo llegó el archivo; «his signature» ambiguo. Anotado sin tocar: «willy-nilly» (así lo escribe el informe), la fecha deducida del formulario y las repeticiones sobre la esposa | no |
-| goose-f94-1953 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| goose-f94-1953 | omisión | MEDIA (IR-27-53, pp. 6-7): el piloto se inclinaba por un reactor (lectura probable) y la velocidad «precludes» un avión de hélice y hace dudar de un reactor | no |
+| goose-f94-1953 | cifra/hora | MEDIA (cálculo de efemérides): la Luna salía a las 03:12 GMT con refracción, no a las 03:18, y desde 24.000 pies asomaba antes del primer avistamiento; «en mitad de la persecución» inducía a error | no |
+| goose-f94-1953 | cifra/hora | BAJA (mensaje, p. 4): las 08:25 GMT son la hora de la llamada de la torre; la tarjeta y el IR-28-53 la dan como la del avistamiento de la aerolínea | no |
+| goose-f94-1953 | léxico/voz | BAJA (hoja de ATIC, p. 8): la aposición convertía las tres notas en cuatro | no |
+| goose-f94-1953 | clasificación | BAJA (p. 8): el classBasis callaba la segunda causa que anota el ATIC, «Moon in the eastern sky»; pasa a la revisión en dos pasos | no |
+| goose-f94-1953 | omisión | El redactor separó los dos episodios (F-94 a las 03:05 GMT y aerolínea a las 08:25 GMT, a unos 190 km) y corrigió el OCR («0525Z» era 0825Z) | no |
