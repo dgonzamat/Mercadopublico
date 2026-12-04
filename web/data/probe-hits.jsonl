@@ -71,3 +71,5 @@
 {"date":"2026-12-03","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/pecari-del-chaco-1975.json"}
 {"date":"2026-12-03","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/lord-howe-insecto-palo-2001.json"}
 {"date":"2026-12-03","probe":"audit-consistency","rule":"E48","where":"data/cases/lord-howe-insecto-palo-2001.json"}
+{"date":"2026-12-04","probe":"audit-consistency","rule":"E52","where":"data/cases"}
+{"date":"2026-12-04","probe":"audit-consistency","rule":"E59","where":"data/cases"}
