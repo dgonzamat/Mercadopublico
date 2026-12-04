@@ -48,7 +48,7 @@ const SUB_KEYS = {
   sources: ["name", "name_en", "url", "note", "note_en"],
   primaryDocument: ["role", "url", "alt", "alt_en", "caption", "caption_en", "source", "source_en", "license", "href"],
   featuredDoc: ["role", "label", "label_en", "url", "note", "note_en"],
-  researcher: ["id", "name", "flag", "born", "death", "section", "section_label", "section_label_en", "credentials", "credentials_en", "framework", "bio_short", "bio_short_en", "bio", "bio_en", "works", "sources", "documents", "photo", "photo_credit", "photo_license", "seoTitle", "seoDescription"],
+  researcher: ["id", "name", "flag", "born", "death", "role", "skeptic", "credentials", "credentials_en", "framework", "bio_short", "bio_short_en", "bio", "bio_en", "works", "sources", "documents", "photo", "photo_credit", "photo_license", "seoTitle", "seoDescription"],
   works: ["year", "title", "title_en", "contribution", "contribution_en"],
 };
 function onlyKeys(w, obj, kind) {
@@ -156,7 +156,8 @@ const morphSlugs = new Set(read("data/entity-morphology.json").map((m) => m.slug
 
 // ─── 2. researchers.json ─────────────────────────────────────────────────
 
-const SECTIONS = new Set(["A", "B", "C", "D", "E", "F"]);
+// Papeles de los actores: único hogar en data/researcher-roles.json (dic 2026).
+const ROLES = new Set(read("data/researcher-roles.json").roles.map((r) => r.id));
 const researchers = read("data/researchers.json");
 const seenResearcherIds = new Set();
 
@@ -176,9 +177,8 @@ researchers.forEach((r, i) => {
     err(w, `flag debe ser un emoji de bandera de país (indicadores regionales): "${r.flag}"`);
   if (r.born !== undefined && !isNum(r.born)) err(w, "born debe ser number");
   if (r.death !== undefined && !isNum(r.death)) err(w, "death debe ser number");
-  if (!SECTIONS.has(r.section)) err(w, `section inválida "${r.section}" (A–F)`);
-  if (!isStr(r.section_label)) err(w, "section_label obligatorio (string)");
-  if (!isStr(r.section_label_en)) err(w, "section_label_en obligatorio (string)");
+  if (!ROLES.has(r.role)) err(w, `role inválido "${r.role}" (ver data/researcher-roles.json)`);
+  if (r.skeptic !== undefined && r.skeptic !== true) err(w, "skeptic solo admite true (se omite si no aplica)");
   if (!isStr(r.credentials)) err(w, "credentials obligatorio (string)");
   if (!isStr(r.credentials_en)) err(w, "credentials_en obligatorio (string)");
   if (!isStr(r.bio_short)) err(w, "bio_short obligatorio (string)");

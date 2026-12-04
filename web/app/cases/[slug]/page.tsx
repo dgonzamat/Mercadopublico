@@ -15,6 +15,7 @@ import { ShareButton } from "@/components/ShareButton";
 import { ResearcherAvatar } from "@/components/ResearcherAvatar";
 import { researchersForCase } from "@/lib/researcherCases";
 import { DocumentsViewer } from "@/components/DocumentsViewer";
+import { roleOf } from "@/lib/researcherRoles";
 import { RegionMap } from "@/components/RegionMap";
 import { caseShareImage, caseVisuals } from "@/lib/caseVisuals";
 import { caseDates } from "@/lib/seoData";
@@ -908,7 +909,7 @@ export async function CaseDetailPage(
                     {r.name}
                   </span>
                   <span className="block truncate text-xs text-muted">
-                    <T locale={locale} es={r.section_label} en={r.section_label_en} />
+                    <T locale={locale} es={roleOf(r.role).es} en={roleOf(r.role).en} />
                   </span>
                 </span>
               </LocaleLink>
