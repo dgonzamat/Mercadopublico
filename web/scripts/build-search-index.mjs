@@ -108,17 +108,13 @@ const cryptidEntries = allCases
 // ── RESEARCHERS ──────────────────────────────────────────────────────────
 const researchers = JSON.parse(fs.readFileSync(researchersFile, "utf-8"));
 
-// Papel del actor (data/researcher-roles.json, dic 2026).
-const roleById = new Map(
-  JSON.parse(fs.readFileSync(path.join(dataDir, "researcher-roles.json"), "utf-8")).roles.map((x) => [x.id, x]),
-);
 const researcherEntries = researchers.map((r) => ({
   type: "researcher",
   id: r.id,
   num: 0,
   name: r.name,
-  subtitle: roleById.get(r.role)?.es || "Actor",
-  subtitle_en: roleById.get(r.role)?.en || "Actor",
+  subtitle: r.section_label || "Investigador",
+  subtitle_en: r.section_label_en || "Researcher",
   meta:
     [r.born ? String(r.born) : null, r.death ? `–${r.death}` : null]
       .filter(Boolean)
@@ -129,7 +125,7 @@ const researcherEntries = researchers.map((r) => ({
   year_start: r.born || 0,
   summary: r.bio_short || r.credentials || "",
   summary_en: r.bio_short_en || r.credentials_en || "",
-  keywords: [r.credentials, r.framework, roleById.get(r.role)?.es, r.skeptic ? "escéptico skeptic" : ""]
+  keywords: [r.credentials, r.framework, r.section_label]
     .filter(Boolean)
     .join(" "),
 }));

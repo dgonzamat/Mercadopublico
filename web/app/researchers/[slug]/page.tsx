@@ -15,7 +15,6 @@ import { PrevNext } from "@/components/PrevNext";
 import { ResearcherAvatar } from "@/components/ResearcherAvatar";
 import { Eyebrow, H1, Body, Caption } from "@/lib/typography";
 import { DocumentsViewer } from "@/components/DocumentsViewer";
-import { roleOf, roleOrder } from "@/lib/researcherRoles";
 import { licenseLabel } from "@/lib/license";
 
 export function generateStaticParams() {
@@ -63,11 +62,11 @@ export async function ResearcherDetailPage({
     : "";
   const relatedCases = casesForResearcher(r.id);
 
-  // Fisionomía que describió el testigo, derivada de sus casos. Solo en los
-  // testigos de contacto: ahí el actor ES quien reportó la entidad. En los
-  // demás papeles el mismo bloque se leería como si la hubiera visto él.
+  // Fisionomía que describió el testigo, derivada de sus casos. Solo en la
+  // sección F: ahí el actor ES quien reportó la entidad. En A–E el mismo
+  // bloque se leería como si el investigador la hubiera visto él.
   const describedForms =
-    r.role === "contacto"
+    r.section === "F"
       ? [
           ...new Set(relatedCases.flatMap((c) => c.entityMorphology ?? [])),
         ]
@@ -75,9 +74,9 @@ export async function ResearcherDetailPage({
           .filter((f): f is NonNullable<typeof f> => Boolean(f))
       : [];
 
-  // Orden secuencial = mismo del índice (por papel, estable dentro de cada uno).
-  const ordered = [...researchers].sort(
-    (a, b) => roleOrder(a.role) - roleOrder(b.role),
+  // Orden secuencial = mismo del índice (secciones A–F, estable dentro de cada una).
+  const ordered = [...researchers].sort((a, b) =>
+    a.section.localeCompare(b.section),
   );
   const idx = ordered.findIndex((x) => x.id === r.id);
   const prev = idx > 0 ? ordered[idx - 1] : null;
@@ -120,13 +119,8 @@ export async function ResearcherDetailPage({
           <ResearcherAvatar researcher={r} size="lg" />
           <div className="space-y-4">
             <Eyebrow>
-              <T es={roleOf(r.role).es} en={roleOf(r.role).en} locale={locale} />
-              {r.skeptic ? (
-                <>
-                  {" · "}
-                  <T es="escéptico" en="skeptic" locale={locale} />
-                </>
-              ) : null}
+              <T es="Sección" en="Section" locale={locale} /> {r.section} ·{" "}
+              <T es={r.section_label} en={r.section_label_en} locale={locale} />
               {lifespan ? ` · ${lifespan}` : ""}
             </Eyebrow>
             <H1>{r.name}</H1>

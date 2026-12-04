@@ -11,7 +11,6 @@ import { ContractorsShowcase } from "@/components/ContractorsShowcase";
 import { regionOf, flagToCountry, type Region } from "@/lib/regions";
 import { searchKey } from "@/lib/searchKey";
 import { Eyebrow, H1, Lede } from "@/lib/typography";
-import { ROLES } from "@/lib/researcherRoles";
 
 export const metadata = {
   ...pageMeta({
@@ -26,17 +25,64 @@ export const metadata = {
   },
 };
 
+type SectionDef = {
+  code: string;
+  es: string;
+  en: string;
+  /** Nota editorial opcional bajo el título (solo la usa F). */
+  noteEs?: string;
+  noteEn?: string;
+};
+
+const sections: SectionDef[] = [
+  {
+    code: "A",
+    es: "Los que estudian con instrumentos",
+    en: "Those who study with instruments",
+  },
+  {
+    code: "B",
+    es: "Los que estuvieron adentro",
+    en: "Those who were inside",
+  },
+  {
+    code: "C",
+    es: "Los que pelean en el Capitolio",
+    en: "Those who fight on Capitol Hill",
+  },
+  {
+    code: "D",
+    es: "Los que publican el documento",
+    en: "Those who publish the document",
+  },
+  {
+    code: "E",
+    es: "Los que se preguntan qué clase de cosa es esto",
+    en: "Those who ask what kind of thing this is",
+  },
+  {
+    code: "F",
+    es: "Los que dicen que les pasó a ellos",
+    en: "Those who say it happened to them",
+    // Única sección con nota: acá el sujeto no investiga el fenómeno, dice
+    // haberlo vivido. Sin ese encuadre, listar a un experiencer junto a un
+    // investigador de la sección A se lee como aval del relato.
+    noteEs:
+      "Quienes dicen haber vivido el fenómeno: abducidos, contactados y testigos de una entidad de cerca, ordenados por el peso documental de su expediente.",
+    noteEn:
+      "People who say they lived the phenomenon: abductees, contactees and witnesses of an entity up close, ordered by the documentary weight of their file.",
+  },
+];
+
 export default function ResearchersPage() {
   return <ResearchersView locale="en" />;
 }
 
 export function ResearchersView({ locale }: { locale: "es" | "en" }) {
-  // Un grupo por papel, en el orden de data/researcher-roles.json (dic 2026:
-  // sustituye a las secciones A–F, que mezclaban papeles).
-  const sectionList = ROLES
-    .map((role) => ({
-      section: role,
-      people: researchers.filter((r) => r.role === role.id),
+  const sectionList = sections
+    .map((section) => ({
+      section,
+      people: researchers.filter((r) => r.section === section.code),
     }))
     .filter(({ people }) => people.length > 0);
 
@@ -69,13 +115,13 @@ export function ResearchersView({ locale }: { locale: "es" | "en" }) {
             es={
               <>
                 Investigadores, pilotos, congresistas, periodistas y filósofos,
-                más quienes dicen haber vivido el fenómeno.
+                más quienes dicen haber vivido el fenómeno (sección F).
               </>
             }
             en={
               <>
                 Researchers, pilots, congresspeople, journalists and philosophers,
-                plus those who say they lived the phenomenon.
+                plus those who say they lived the phenomenon (section F).
               </>
             }
           />
@@ -84,11 +130,11 @@ export function ResearchersView({ locale }: { locale: "es" | "en" }) {
 
       <CategoryNav
         locale={locale}
-        label={{ es: "Saltar a un papel", en: "Jump to a role" }}
+        label={{ es: "Saltar a una sección", en: "Jump to a section" }}
         items={sectionList.map(({ section, people }) => ({
-          anchor: `papel-${section.id}`,
-          es: section.es,
-          en: section.en,
+          anchor: `seccion-${section.code.toLowerCase()}`,
+          es: `${section.code} · ${section.es}`,
+          en: `${section.code} · ${section.en}`,
           count: people.length,
         }))}
       />
@@ -97,17 +143,23 @@ export function ResearchersView({ locale }: { locale: "es" | "en" }) {
       {sectionList.map(({ section, people: sectionResearchers }) => {
         return (
           <section
-            key={section.id}
-            id={`papel-${section.id}`}
-            data-group={section.id}
+            key={section.code}
+            id={`seccion-${section.code.toLowerCase()}`}
+            data-group={section.code}
             className="scroll-mt-20"
           >
             <h2 className="font-mono text-xs text-muted">
-              <T es={section.es} en={section.en} locale={locale} />
+              <T
+                es={`Sección ${section.code} · ${section.es}`}
+                en={`Section ${section.code} · ${section.en}`}
+                locale={locale}
+              />
             </h2>
-            <p className="mt-2 max-w-2xl border-l-2 border-border pl-3 text-xs leading-relaxed text-muted">
-              <T es={section.desc_es} en={section.desc_en} locale={locale} />
-            </p>
+            {section.noteEs && section.noteEn && (
+              <p className="mt-2 max-w-2xl border-l-2 border-border pl-3 text-xs leading-relaxed text-muted">
+                <T es={section.noteEs} en={section.noteEn} locale={locale} />
+              </p>
+            )}
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               {sectionResearchers.map((r) => {
                 const fw = r.framework ? getFramework(r.framework) : undefined;
@@ -118,7 +170,6 @@ export function ResearchersView({ locale }: { locale: "es" | "en" }) {
                     data-search={searchKey(
                       r.name,
                       locale === "es" ? r.credentials : r.credentials_en,
-                      r.skeptic ? (locale === "es" ? "escéptico" : "skeptic") : "",
                     )}
                     className="contents"
                   >
@@ -142,11 +193,6 @@ export function ResearchersView({ locale }: { locale: "es" | "en" }) {
                           ) : null}
                         </span>
                       </div>
-                      {r.skeptic && (
-                        <p className="mt-1 font-mono text-xs text-muted">
-                          <T es="Escéptico" en="Skeptic" locale={locale} />
-                        </p>
-                      )}
                       {fw && (
                         <p className="mt-1 text-xs text-accent">
                           <T es={fw.name} en={fw.name_en} locale={locale} />
@@ -170,7 +216,7 @@ export function ResearchersView({ locale }: { locale: "es" | "en" }) {
                 delegación — así no hace falta un client component por sección. */}
             <button
               type="button"
-              data-toggle={section.id}
+              data-toggle={section.code}
               hidden
               className="mt-3 inline-flex min-h-[44px] items-center gap-2 border border-border bg-panel px-3 py-1.5 font-mono text-xs text-muted transition hover:border-accent/50 hover:text-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
