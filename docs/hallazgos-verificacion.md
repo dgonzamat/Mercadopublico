@@ -1096,3 +1096,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mayaguez-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | nueva-delhi-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| north-bay-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| lago-erie-1954 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| guanarito-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| tern-hill-2008 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
