@@ -109,6 +109,9 @@ export interface DocEmbed {
   source?: string;
   /** Pie de atribución en inglés; el visor lo usa en la ruta inglesa. */
   source_en?: string;
+  /** Fecha del documento (AAAA o AAAA-MM-DD). En los perfiles de actores
+   *  ordena los documentos y la narrativa la menciona (E66, E67; dic 2026). */
+  date?: string;
   license?: string;
   fallbackUrl?: string;
   /** Página en la que abre el visor de un PDF (1 = la primera). Para documentos
