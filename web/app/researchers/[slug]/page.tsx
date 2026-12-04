@@ -170,12 +170,6 @@ export async function ResearcherDetailPage({
         )}
       </section>
 
-      {r.documents && r.documents.length > 0 && (
-        <section className="border-t border-border pt-10">
-          <DocumentsViewer docs={r.documents} locale={locale} />
-        </section>
-      )}
-
       {/* Zone C — Apparatus: works as timeline */}
       {r.works.length > 0 && (
         <section className="space-y-3 border-t border-border pt-10">
@@ -206,6 +200,66 @@ export async function ResearcherDetailPage({
               </li>
             ))}
           </ol>
+        </section>
+      )}
+
+      {relatedCases.length > 0 ? (
+        <section className="space-y-3 border-t border-border pt-10">
+          <Eyebrow>
+            <T
+              es={`Casos asociados (${relatedCases.length})`}
+              en={`Associated cases (${relatedCases.length})`}
+              locale={locale}
+            />
+          </Eyebrow>
+          <div>
+            {relatedCases.map((c) => (
+              <CaseRow key={c.id} caseData={c} locale={locale} section={c.category === "cryptid" ? "cryptids" : "cases"} />
+            ))}
+          </div>
+        </section>
+      ) : (
+        <p className="border-t border-border pt-6 font-mono text-xs text-muted">
+          <T
+            es="Aporta un marco teórico, sin un caso concreto del archivo."
+            en="Contributes a theoretical framework, with no specific case in the archive."
+            locale={locale}
+          />
+        </p>
+      )}
+
+      {describedForms.length > 0 && (
+        <section className="space-y-3 border-t border-border pt-10">
+          <Eyebrow>
+            <T
+              es={`Fisionomía que describió (${describedForms.length})`}
+              en={`Form they described (${describedForms.length})`}
+              locale={locale}
+            />
+          </Eyebrow>
+          <div className="flex flex-wrap gap-2">
+            {describedForms.map((f) => (
+              <LocaleLink
+                key={f.slug}
+                href={`/entities/${f.slug}`}
+                className="inline-flex min-h-[44px] items-center border-2 px-3 py-1.5 text-xs hover:bg-text hover:text-bg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                style={{ borderColor: f.color }}
+                title={locale === "es" ? f.description : f.description_en}
+              >
+                {/* Solo el nombre: el slug interno («gris», «sin-forma») es español
+                    y salía como rótulo duplicado en el sitio inglés (nov 2026). */}
+                <T es={f.name} en={f.name_en} locale={locale} />
+              </LocaleLink>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Documentos después de la trayectoria y los casos (dic 2026, decisión del
+          dueño): antes ocupaban cuatro pantallas entre la biografía y lo demás. */}
+      {r.documents && r.documents.length > 0 && (
+        <section className="border-t border-border pt-10">
+          <DocumentsViewer docs={r.documents} locale={locale} />
         </section>
       )}
 
@@ -243,66 +297,6 @@ export async function ResearcherDetailPage({
           </ul>
         </section>
       )}
-
-      {describedForms.length > 0 && (
-        <section className="space-y-3 border-t border-border pt-10">
-          <Eyebrow>
-            <T
-              es={`Fisionomía que describió (${describedForms.length})`}
-              en={`Form they described (${describedForms.length})`}
-              locale={locale}
-            />
-          </Eyebrow>
-          <div className="flex flex-wrap gap-2">
-            {describedForms.map((f) => (
-              <LocaleLink
-                key={f.slug}
-                href={`/entities/${f.slug}`}
-                className="inline-flex min-h-[44px] items-center border-2 px-3 py-1.5 text-xs hover:bg-text hover:text-bg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                style={{ borderColor: f.color }}
-                title={locale === "es" ? f.description : f.description_en}
-              >
-                {/* Solo el nombre: el slug interno («gris», «sin-forma») es español
-                    y salía como rótulo duplicado en el sitio inglés (nov 2026). */}
-                <T es={f.name} en={f.name_en} locale={locale} />
-              </LocaleLink>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {relatedCases.length > 0 ? (
-        <section className="space-y-3 border-t border-border pt-10">
-          <Eyebrow>
-            <T
-              es={`Casos asociados (${relatedCases.length})`}
-              en={`Associated cases (${relatedCases.length})`}
-              locale={locale}
-            />
-          </Eyebrow>
-          <div>
-            {relatedCases.map((c) => (
-              <CaseRow key={c.id} caseData={c} locale={locale} section={c.category === "cryptid" ? "cryptids" : "cases"} />
-            ))}
-          </div>
-        </section>
-      ) : (
-        <p className="border-t border-border pt-6 font-mono text-xs text-muted">
-          <T
-            es="Aporta un marco teórico, sin un caso concreto del archivo."
-            en="Contributes a theoretical framework, with no specific case in the archive."
-            locale={locale}
-          />
-        </p>
-      )}
-
-      <Caption className="border-t border-border pt-6">
-        <T
-          es="Biografía resumida a partir de fuentes públicas, clasificada por sección (A-F)."
-          en="Biography summarized from public sources, classified by section (A-F)."
-          locale={locale}
-        />
-      </Caption>
 
       <PrevNext
         label={locale === "es" ? "Navegación entre investigadores" : "Researcher navigation"}

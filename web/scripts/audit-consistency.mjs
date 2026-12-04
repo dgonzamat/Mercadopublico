@@ -616,6 +616,38 @@ if (accionables.length > 0) {
   );
 }
 
+// ─── 9f1. RULE E64: forma de los perfiles de actores (ERROR) ──────────────
+//
+// Los perfiles no pasaban por ninguna sonda de prosa, y el de Burlison llegó a
+// tener las credenciales en inglés en la página española, títulos de documento
+// de 370 a 473 caracteres (el visor los muestra enteros, como un párrafo) y
+// comillas simples rectas, que estaban en 48 de 141 resúmenes (dic 2026,
+// decisión del dueño). Vigila tres cosas: credenciales ES idénticas a las EN,
+// comillas simples rectas de apertura en credenciales y resúmenes, y títulos
+// de documento de más de 200 caracteres (el detalle va en `description`).
+{
+  const TITULO_MAX = 200;
+  const comillaSimple = /(?<![\w'])'[A-Za-zÀ-ÿ0-9]/;
+  const fallos = [];
+  for (const r of researchers) {
+    if (r.credentials && r.credentials === r.credentials_en)
+      fallos.push(`${r.id}: credentials (ES) igual a credentials_en`);
+    for (const k of ["credentials", "credentials_en", "bio_short", "bio_short_en"])
+      if (r[k] && comillaSimple.test(r[k])) fallos.push(`${r.id}: comilla simple recta en ${k}`);
+    for (const d of r.documents ?? [])
+      for (const k of ["title", "title_en"])
+        if (d[k] && d[k].length > TITULO_MAX)
+          fallos.push(`${r.id}: ${k} de documento con ${d[k].length} caracteres`);
+  }
+  if (fallos.length)
+    record(
+      "ERROR",
+      path.join(root, "data", "researchers.json"),
+      0,
+      `E64 perfiles de actores: ${fallos.length} fallo(s) de forma: ${fallos.slice(0, 8).join("; ")}. Credenciales en español en el campo ES, comillas «» (ES) o "" (EN) y títulos de documento de ${TITULO_MAX} caracteres o menos, con el detalle en description.`,
+    );
+}
+
 // ─── 9f2. RULE E63: proceso de las fichas nuevas (ERROR) ──────────────────
 //
 // Dos pasos de /nuevo-caso dependían de que alguien se acordara, y los dos
