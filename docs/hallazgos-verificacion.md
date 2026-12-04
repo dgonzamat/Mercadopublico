@@ -1194,5 +1194,14 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | guanarito-1952 | léxico/voz | BAJA: «flap» es jerga en EN | no |
 | guanarito-1952 | omisión | El redactor corrigió la fecha del encargo: 19 nov 1952, no 9 nov (el «9» salía del identificador de archive.org) | no |
 | guanarito-1952 | lectura | Lector ciego ES, 6/10 (4 dic 2026). Corregido: «agosto» sin situar en el resumen; «así como si». Anotado sin tocar: la escala D-5 algo enredada, los enlaces ↗ (en el sitio son enlaces), «dos a cuatro» frente a cuatro (lo dice la tarjeta) | no |
-| tern-hill-2008 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| tern-hill-2008 | ausencia | MEDIA (DEFE 24/2625/1, p. 107): «el Ministerio la aceptó sin comprobarla»; el responsable de ovnis pidió el video y lo miró antes de aceptarla | no |
+| tern-hill-2008 | omisión | MEDIA (DEFE 24/2625/1, p. 143): la carta del 17 jun dice que el Ministerio no había recibido otros avisos de ese día en el Reino Unido; respalda que no hubo parte | no |
+| tern-hill-2008 | atribución | BAJA (DEFE 24/2624/1, pp. 220-222): no todos los correos del 27 son del batallón; el portavoz del Ejército dio la explicación por «pretty sound» | no |
+| tern-hill-2008 | cifra/hora | BAJA (DEFE 24/2624/1): mapa de páginas de fax, copias y hojas en blanco mal descrito | no |
+| tern-hill-2008 | atribución | BAJA (nota de prensa de TNA 2013): Clarke, «author of the book», no «periodista asesor» | no |
+| tern-hill-2008 | atribución | BAJA (p. 109): «Another soldier saw them too» lo dice el soldado de 19 años, no el artículo | no |
+| tern-hill-2008 | léxico/voz | BAJA: «public holidays», no «fiestas»; The Sun sin nombrar en ES; «could have had nothing to do» ambiguo en EN | no |
+| tern-hill-2008 | omisión | BAJA (p. 111): la nota del 3 jul manda guardar la copia del Ministerio, que el 26 jun no iba a guardarse | no |
+| tern-hill-2008 | omisión | El redactor halló el segundo legajo (DEFE 24/2624/1, pp. 211-230) y corrigió las dos erratas de la guía de 2013: el suceso fue el 7 jun 2008 y la portada de The Sun del 25 jun 2008 | no |
+| tern-hill-2008 | clasificación | Verificador: tier A (prec. 6, regla 8) y misid/desechos_aereos coherentes con las fuentes | no |
 | yukon-derribo-2023 | lectura | Lector ES (6/10): releyó «Esa misma tarde» tras «al día siguiente» (pasa a «la tarde de ese mismo viernes») y no situó las 00:48 UTC (se añade la hora de Alaska); dudó de «primera vez que una operación del NORAD derribaba» frente al derribo de Alaska del día 10, que ahora se atribuye a Estados Unidos según CTV (11 feb 2023: «the United States shot down another unknown high-altitude object»). Anotado sin tocar: cargos encadenados y recapitulación final | no |
