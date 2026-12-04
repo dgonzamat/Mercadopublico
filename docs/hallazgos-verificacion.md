@@ -1152,5 +1152,13 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | guantanamo-1960 | atribución | BAJA (hoja DD 95, p. 3): el soldado no notó «el objeto en forma de disco», no «nada» | no |
 | guantanamo-1960 | clasificación | Verificador: tier B discutible (reglas 3 y 6 permitirían A: diapositiva de procedencia conocida y fotógrafo identificado; la 11 y que nadie viera el objeto sostienen B); se mantiene B. Instrumento/película y classBasis coherentes | no |
 | volos-f84g-1958 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| condamine-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| condamine-1951 | omisión | ALTA (entrevista a la esposa, p. 5): no miraron a la vez (ella alzó la vista cuando él señalaba) y sí afirmó la formación («Yes») antes de decir que se puso de acuerdo con él | no |
+| condamine-1951 | omisión | MEDIA (p. 5): la ficha usaba contra la clase «aviones» su frase sobre la forma y callaba que dijo no poder describirla | no |
+| condamine-1951 | atribución | MEDIA (p. 4): el informe no dice quién hizo los dibujos; el testigo «is not quite sure» de la cola punteada | no |
+| condamine-1951 | atribución | MEDIA (carta del agregado, p. 2): «no por un canal regular» y la generalización a otros casos australianos no salen de la fuente | no |
+| condamine-1951 | cifra/hora | BAJA (p. 4): «at an angle of 45°», sin «unos» y sin decir si es elevación o actitud | no |
+| condamine-1951 | omisión | BAJA (pp. 3-5): el apellido queda legible una vez; «tachados en casi todas sus apariciones» | no |
+| condamine-1951 | léxico/voz | BAJA: «make repairs to a belt», no «cambiar una correa»; «cattle station» por «Woodlands Station», donde se bañaban ovejas | no |
+| condamine-1951 | omisión | El redactor corrigió el encargo: el informe es el IR-202-53 (17 jul 1953), no el IR-202-55, y la tarjeta concluye «Aircraft», no sin propuesta | no |
+| condamine-1951 | clasificación | Verificador: tier B (regla 8 y regla 10) y misid/aeronave coherentes; tras los parches el classBasis sigue tratándola como causa discutida, sin cambio de clase | no |
 | goose-f94-1953 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
