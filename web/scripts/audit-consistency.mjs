@@ -647,6 +647,70 @@ if (accionables.length > 0) {
     record("ERROR", casesDir, 0, `E63 fichas nuevas sin visual: ${sinVisual.join(", ")}. Embebe un documento o imagen de la fuente, o anota el barrido agotado en docs/registros.md y la exención en VISUAL_CERRADO_POR_LICENCIA.`);
 }
 
+// ─── 9f3. RULES E64–E67: documentos de los actores con base narrativa ─────
+//
+// 4 dic 2026, decisión del dueño: los perfiles de actores acumulaban
+// documentos sin narrativa que los conectara (Ruppelt: 12 documentos, seis sin
+// descripción, con un resumen de 411 caracteres y sin orden; Burlison: su
+// resumen no mencionaba la investigación de 2026). Ninguna sonda lo vigilaba.
+//   E64 (ERROR) · toda tarjeta de documento de un actor lleva description y
+//        description_en. Las siete que faltaban quedan en DOC_ACTOR_SIN_DESC
+//        hasta que se escriban; un guard avisa cuando una deja de faltar.
+//   E65 (WARN agregado) · un actor con 3 documentos o más necesita narrativa:
+//        `bio` y `bio_en` de al menos 1.500 caracteres.
+//   E66 (WARN agregado) · en un actor con `bio`, cada documento lleva `date`
+//        (AAAA o AAAA-MM-DD) y su año aparece en la narrativa: ningún
+//        documento suelto.
+//   E67 (WARN agregado) · los documentos con `date` van en orden cronológico.
+{
+  const DOC_ACTOR_SIN_DESC = new Set([
+    "ruppelt|/pursue/DOW-UAP-D154_ruppelt-transcript-1952.pdf",
+    "ruppelt|/pursue/burlison-mit-lincoln-lab-ruppelt-tape-2026.pdf",
+    "ruppelt|/pursue/DOW-UAP-D084_USArmy-Flying-Saucer-Study_1949.pdf",
+    "ruppelt|/pursue/DOW-UAP-D087_US-AirForce_Analysis-of-Flying-Objects-in-the-US_1-100.pdf",
+    "ruppelt|/pursue/DOW-UAP-D088_US-AirForce_Analysis-of-Flying-Objects-in-the-US_101-172.pdf",
+    "ruppelt|/pursue/DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953.pdf",
+    "burlison|/pursue/burlison-mitre-ffrdc-interrogatories-2026.pdf",
+  ]);
+  const rFile = "data/researchers.json";
+  const sinDesc = [], yaDescritos = [], sinNarrativa = [], sueltos = [], desordenados = [];
+  const BIO_MIN = 1500;
+  for (const r of researchers) {
+    const docs = Array.isArray(r.documents) ? r.documents : [];
+    for (const d of docs) {
+      const key = `${r.id}|${d.src}`;
+      const ok = typeof d.description === "string" && d.description.trim() && typeof d.description_en === "string" && d.description_en.trim();
+      if (!ok && !DOC_ACTOR_SIN_DESC.has(key)) sinDesc.push(key);
+      if (ok && DOC_ACTOR_SIN_DESC.has(key)) yaDescritos.push(key);
+    }
+    if (docs.length >= 3 && (!(r.bio && r.bio.length >= BIO_MIN) || !(r.bio_en && r.bio_en.length >= BIO_MIN)))
+      sinNarrativa.push(`${r.id} (${docs.length} docs)`);
+    if (r.bio) {
+      const n = docs.filter((d) => !(typeof d.date === "string" && /^\d{4}(-\d{2}(-\d{2})?)?$/.test(d.date) && r.bio.includes(d.date.slice(0, 4)))).length;
+      if (n) sueltos.push(`${r.id} (${n})`);
+    }
+    const dated = docs.map((d) => d.date).filter((x) => typeof x === "string");
+    if (dated.some((x, i) => i && x < dated[i - 1])) desordenados.push(r.id);
+  }
+  for (const k of DOC_ACTOR_SIN_DESC) {
+    const [id, src] = k.split("|");
+    const r = researchers.find((x) => x.id === id);
+    if (!r || !(r.documents || []).some((d) => d.src === src)) yaDescritos.push(`${k} (ya no existe)`);
+  }
+  if (sinDesc.length)
+    record("ERROR", rFile, 0, `E64 documentos de actores sin description/description_en: ${sinDesc.join(", ")}. Di qué es el documento y qué prueba, en los dos idiomas.`);
+  if (yaDescritos.length)
+    record("WARN", rFile, 0, `E64 guard: ya tienen descripción o ya no existen, sácalos de DOC_ACTOR_SIN_DESC: ${yaDescritos.join(", ")}.`);
+  if (DOC_ACTOR_SIN_DESC.size - yaDescritos.length > 0)
+    record("WARN", rFile, 0, `E64 backlog: ${DOC_ACTOR_SIN_DESC.size - yaDescritos.length} documentos de actores aún sin descripción (DOC_ACTOR_SIN_DESC).`);
+  if (sinNarrativa.length)
+    record("WARN", rFile, 0, `E65 actores con 3 documentos o más sin narrativa (bio y bio_en ≥ ${BIO_MIN}): ${sinNarrativa.length} — ${sinNarrativa.join(", ")}.`);
+  if (sueltos.length)
+    record("WARN", rFile, 0, `E66 documentos sin date o cuyo año no aparece en la narrativa: ${sueltos.join(", ")}.`);
+  if (desordenados.length)
+    record("WARN", rFile, 0, `E67 documentos fuera de orden cronológico: ${desordenados.join(", ")}.`);
+}
+
 // ─── 9g. RULE M2 + agregado MECE (posterior) ──────────────────────────────
 //
 // Modelo MECE (lib/meceModel.ts): cada caso reparte el 100% sobre 6 narrativas

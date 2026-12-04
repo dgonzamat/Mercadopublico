@@ -44,7 +44,7 @@ const err = (where, msg) => errors.push(`${where}: ${msg}`);
 // aquí y en lib/types.ts a la vez, junto con quien la lee.
 const SUB_KEYS = {
   location: ["lat", "lng", "place", "place_en", "precision"],
-  documents: ["role", "src", "type", "title", "title_en", "description", "description_en", "source", "source_en", "license", "fallbackUrl", "page"],
+  documents: ["role", "src", "type", "title", "title_en", "description", "description_en", "source", "source_en", "license", "fallbackUrl", "page", "date"],
   sources: ["name", "name_en", "url", "note", "note_en"],
   primaryDocument: ["role", "url", "alt", "alt_en", "caption", "caption_en", "source", "source_en", "license", "href"],
   featuredDoc: ["role", "label", "label_en", "url", "note", "note_en"],
