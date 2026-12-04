@@ -1093,7 +1093,13 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | goose-gca-1951 | clasificación | Tier A sostenido por el segundo agente: el testimonio solo daría B (reglas 8 y 10), pero el plano del GCA con horas es registro instrumental sin testigos en plazo (reglas 3 y 11; el plazo no mide el registro); el redactor había propuesto A citando la 11 sobre la 7 y el encargo, S provisional | no |
 | goose-gca-1951 | lectura | Lector ciego EN, 7/10 (4 dic 2026). Corregido: la hora local «que anota Grudge» cuando Grudge da el día 10; «that group» de Condon; «the fact that discussion turns on». Anotado sin tocar: los rumbos sin el plano (el plano va en el visor), el rumbo 060/080 de C, y las repeticiones sobre el calentamiento | no |
 | rogue-river-1949 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| mayaguez-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| mayaguez-1952 | atribución | MEDIA (IR-24-52, p. 2, §f): el informe transmite que el tiempo «were described as clear» y las nubes como altoestratos, sin decir quién; la ficha le atribuía la contradicción | no |
+| mayaguez-1952 | ausencia | MEDIA (p. 4, §j; tarjeta p. 1): «ningún radar ni avión siguió los objetos»: el informe solo dice que no fue posible interceptarlos y no menciona radar | sí |
+| mayaguez-1952 | cifra/hora | BAJA (p. 2, §f): «Sighting appeared to be situated near the second layer of clouds»: se perdió el «parecía» | no |
+| mayaguez-1952 | cifra/hora | BAJA (p. 2, §a): «seemed to dart away»: se perdió el «parecía» en el relato | no |
+| mayaguez-1952 | omisión | BAJA (AARO FY2024, p. 3): la tasa base callaba los 118 casos resueltos en el periodo además de los 174; fórmula repetida en 117 fichas del corpus | no |
+| mayaguez-1952 | léxico/voz | BAJA: doble negación «no revelaron «no natural circumstance»» en ES | no |
+| mayaguez-1952 | clasificación | Verificador: tier A (informe de primera mano a los 5 días con testigos identificados por cargo; regla 8) y sin_propuesta coherentes con las fuentes | no |
 | colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | nueva-delhi-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | north-bay-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
