@@ -1075,4 +1075,16 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | leary-carter-1969 | omisión | BAJA (hoja 78-1, p. 1): las cartas iban a la Casa Blanca «as well as NASA» | no |
 | leary-carter-1969 | léxico/voz | BAJA: dos relativos ambiguos en el resumen ES y EN | no |
 | leary-carter-1969 | clasificación | Verificador: tier B y espacial/cohete_misil coherentes con las fuentes; tras los parches la clase se mantiene (el «right after sundown» y las luces de Greenwood hacia las 19:00 sostienen el bario; el contorno nítido y la hora del formulario se le oponen) | no |
-| goose-gca-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| goose-gca-1951 | atribución | MEDIA (IR-18-51, p. 7): lo de la torre «controlled by Canadians» es comentario del oficial que preparó el informe (Cantrell), no de la Dirección de Comunicaciones | no |
+| goose-gca-1951 | atribución | MEDIA (IR-231-51, p. 9): el resumen atribuye a los dos operadores que una señal «obeyed an instruction from the tower»; no lo afirma el informe por su cuenta | no |
+| goose-gca-1951 | omisión | MEDIA (IR-18-51, p. 7): la fuente da la información por «completely reliable» antes de plantear el calentamiento | no |
+| goose-gca-1951 | omisión | MEDIA (IR-231-51, p. 10): los dos informes dicen que acababan de encender el radar; la contradicción es solo si seguía calentándose | no |
+| goose-gca-1951 | cifra/hora | MEDIA (tarjeta p. 1; pp. 6, 9-10): la tarjeta da 13 sep (hora local) y 14/0100Z; los informes, «the night of 14 September»; la ficha no explicaba la diferencia | no |
+| goose-gca-1951 | atribución | BAJA (pp. 7 y 11): la rebaja a 140 mph está en el cuerpo de los dos informes, no en el comentario del oficial | no |
+| goose-gca-1951 | cifra/hora | BAJA (Grudge, pp. 3-4): la falta de información aparece en el segundo informe de situación, no se «repite» | no |
+| goose-gca-1951 | cifra/hora | BAJA (Gross): los informes de Grudge son del 30 nov y el 31 dic 1951; el 10 sep es la fecha que dan al suceso | no |
+| goose-gca-1951 | cifra/hora | BAJA (Condon, tabla 1, fila II-B): de 9 casos, 6 explicados, 1 «No UFO» y 2 desconocidos, no «explicó 7» | no |
+| goose-gca-1951 | omisión | BAJA (copia NARA, NAID 28939635): lee IR-18-51 con claridad y muestra las aprobaciones de Paulsen y Travis | no |
+| goose-gca-1951 | léxico/voz | BAJA: paridad ES/EN en la ausencia de parte firmado | no |
+| goose-gca-1951 | clasificación | MEDIA, dos pasos: el verificador propuso y un segundo agente confirmó pasar de sin_propuesta a instrumento/sensor_radar: el calentamiento del radar está discutido, no refutado (nadie responde a la objeción del centro de la pantalla; precedente corea-f94-1952); posterior sin cambio | no |
+| goose-gca-1951 | clasificación | Tier A sostenido por el segundo agente: el testimonio solo daría B (reglas 8 y 10), pero el plano del GCA con horas es registro instrumental sin testigos en plazo (reglas 3 y 11; el plazo no mide el registro); el redactor había propuesto A citando la 11 sobre la 7 y el encargo, S provisional | no |

@@ -18,7 +18,8 @@
   },
   "tier": "A",
   "epistemicStatus": "documented",
-  "mundanoType": "sin_propuesta",
+  "mundanoType": "instrumento",
+  "objectDetail": "sensor_radar",
   "posterior": {
     "mundano_natural": 0.55,
     "humana_clasificada": 0.04,
@@ -103,10 +104,10 @@
     }
   ],
   "classBasis": {
-    "es": "Ninguna fuente propone una causa convencional que se sostenga. La única que plantean los documentos, una falla del radar recién encendido, la sugirió la fuente del informe IR-18-51 del NEAC y la rechazó el propio registro: la Dirección de Comunicaciones del NEAC, el operador de guardia en el informe IR-231-51 del MATS («completely warmed up») y la tarjeta de Blue Book, que deja el caso como no identificado porque las señales siguieron un rumbo definido. Que falte una explicación no prueba nada contra una causa ordinaria: de los 9 casos de radar con señales como las de un objeto sólido, el estudio de Condon (1969) atribuyó 6 a propagación anómala o a objetos fabricados, en 1 no halló ovni y dejó 2 como desconocidos.",
-    "en": "No source proposes a conventional cause that holds up. The only one raised in the documents, a fault in the newly switched-on radar, was suggested by the source of NEAC report IR-18-51 and rejected by the record itself: the NEAC Directorate of Communications, the operator on duty in MATS report IR-231-51 (\"completely warmed up\"), and the Blue Book card, which leaves the case unidentified because the blips followed a definite course. The lack of an explanation is not evidence against an ordinary cause: of the 9 radar cases with blips like those of a solid object, the Condon study (1969) attributed 6 to anomalous propagation or man-made devices, found no UFO in 1 and left 2 as unknowns.",
-    "source": "Project Blue Book, expediente 1951-09-7009325, Goose AFB (tarjeta, p. 1; IR-18-51, p. 7; IR-231-51, p. 11) · Condon (1969), sección III, cap. 5, tabla 1, tasa base",
-    "source_en": "Project Blue Book, file 1951-09-7009325, Goose AFB (card, p. 1; IR-18-51, p. 7; IR-231-51, p. 11) · Condon (1969), Section III, Ch. 5, Table 1, base rate",
+    "es": "La fuente del informe IR-18-51 del NEAC pidió considerar «erratic electrical currents» del radar, que estaba calentándose, porque las tres señales aparecieron y desaparecieron cerca del centro de la pantalla mientras el C-54 daba una señal clara. Es una causa discutida, no refutada: la Dirección de Comunicaciones del NEAC respondió que eran «true targets», y la tarjeta de Blue Book, que el calentamiento no habría dado un rumbo tan definido; en el informe IR-231-51 del MATS, el operador de guardia dice que el equipo estaba «completely warmed up», aunque los dos informes cuentan que acababan de encenderlo. Nadie respondió a la objeción del centro de la pantalla.",
+    "en": "The source of NEAC report IR-18-51 asked that \"erratic electrical currents\" from the radar, which was warming up, be considered, because all three blips appeared and disappeared near the center of the screen while the C-54 gave a clear return. The cause is disputed, not refuted: the NEAC Directorate of Communications replied that they were \"true targets,\" and the Blue Book card that warm-up would not have produced such a definite course; in MATS report IR-231-51, the operator on duty says the equipment was \"completely warmed up,\" though both reports say the operators had just switched it on. No one answered the point about the center of the screen.",
+    "source": "Project Blue Book, expediente 1951-09-7009325, Goose AFB (IR-18-51, p. 7; tarjeta, p. 1; IR-231-51, p. 11)",
+    "source_en": "Project Blue Book, file 1951-09-7009325, Goose AFB (IR-18-51, p. 7; card, p. 1; IR-231-51, p. 11)",
     "url": "https://archive.org/details/1951-09-7009325-GooseAFB-Labrador"
   },
   "evidenceReviewed": "2026-12-04"
