@@ -1146,6 +1146,73 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | goose-gca-1951 | clasificación | MEDIA, dos pasos: el verificador propuso y un segundo agente confirmó pasar de sin_propuesta a instrumento/sensor_radar: el calentamiento del radar está discutido, no refutado (nadie responde a la objeción del centro de la pantalla; precedente corea-f94-1952); posterior sin cambio | no |
 | goose-gca-1951 | clasificación | Tier A sostenido por el segundo agente: el testimonio solo daría B (reglas 8 y 10), pero el plano del GCA con horas es registro instrumental sin testigos en plazo (reglas 3 y 11; el plazo no mide el registro); el redactor había propuesto A citando la 11 sobre la 7 y el encargo, S provisional | no |
 | goose-gca-1951 | lectura | Lector ciego EN, 7/10 (4 dic 2026). Corregido: la hora local «que anota Grudge» cuando Grudge da el día 10; «that group» de Condon; «the fact that discussion turns on». Anotado sin tocar: los rumbos sin el plano (el plano va en el visor), el rumbo 060/080 de C, y las repeticiones sobre el calentamiento | no |
+| mayaguez-1952 | atribución | MEDIA (IR-24-52, p. 2, §f): el informe transmite que el tiempo «were described as clear» y las nubes como altoestratos, sin decir quién; la ficha le atribuía la contradicción | no |
+| mayaguez-1952 | ausencia | MEDIA (p. 4, §j; tarjeta p. 1): «ningún radar ni avión siguió los objetos»: el informe solo dice que no fue posible interceptarlos y no menciona radar | sí |
+| mayaguez-1952 | cifra/hora | BAJA (p. 2, §f): «Sighting appeared to be situated near the second layer of clouds»: se perdió el «parecía» | no |
+| mayaguez-1952 | cifra/hora | BAJA (p. 2, §a): «seemed to dart away»: se perdió el «parecía» en el relato | no |
+| mayaguez-1952 | omisión | BAJA (AARO FY2024, p. 3): la tasa base callaba los 118 casos resueltos en el periodo además de los 174; fórmula repetida en 117 fichas del corpus | no |
+| mayaguez-1952 | léxico/voz | BAJA: doble negación «no revelaron «no natural circumstance»» en ES | no |
+| mayaguez-1952 | clasificación | Verificador: tier A (informe de primera mano a los 5 días con testigos identificados por cargo; regla 8) y sin_propuesta coherentes con las fuentes | no |
+| mayaguez-1952 | lectura | Lector ciego ES, 7/10 (4 dic 2026). Corregido: Ramey y «M-2» sin presentar; cita en inglés sin traducir. Anotado sin tocar: la fecha del formulario, «Attorney-expilot» (así lo escribe la tarjeta), la cuenta de minutos tras la puesta de sol | no |
+| colombia-globo-2023 | cifra/hora | MEDIA (comunicado FAC 003/2023, punto 1): «sobre los 55.000 pies» se tradujo como «más de»; Reuters da «at an altitude of 55,000 feet» | no |
+| colombia-globo-2023 | omisión | MEDIA (El Colombiano, 4 feb 2023): el periódico cita videos de CNN con personas que vieron el globo; «sin decir quién lo vio» exageraba | no |
+| colombia-globo-2023 | omisión | MEDIA (VOA/Reuters, 6 feb 2023): China pidió disculpas a Costa Rica por un globo que cruzó el país el 2 feb, la víspera; pasa a evidence y sources y a la revisión de clase en dos pasos | no |
+| colombia-globo-2023 | cifra/hora | BAJA: «Esa noche» en el resumen se leía como la del 4; la declaración del Pentágono es del viernes 3 | no |
+| colombia-globo-2023 | atribución | BAJA (VOA): «por escrito» no está en la fuente («a statement to media outlets») | no |
+| colombia-globo-2023 | omisión | BAJA (cancillería china, 6 feb): «will not pose any threat to any country» | no |
+| colombia-globo-2023 | léxico/voz | BAJA: calco de pasiva en EN | no |
+| colombia-globo-2023 | clasificación | Dos pasos: con el dato de Costa Rica (un globo chino reconocido pasó a unos 1.000 km la víspera, compatible con 25 nudos), un segundo agente subió adversaria de 0,65 a 0,72 y rehízo classBasis y el párrafo 2 de whyMatters; tier A sin cambio | no |
+| colombia-globo-2023 | lectura | Lector ciego EN, 6,5/10 (4 dic 2026). Corregido: «had placed» (el Pentágono «situó», no «puso» el globo); «the day before» sin referente; «Costa Rica got more»; de quién es el cálculo. Anotado sin tocar: la etiqueta del lugar (es la cabecera de la ficha), los ↗ (enlaces), y las repeticiones de que nadie nombró a Colombia | no |
+| nueva-delhi-1951 | ausencia | MEDIA: «que nadie contrastó con un registro de vuelos»; lo verificable es que el expediente no lo contrasta | sí |
+| nueva-delhi-1951 | omisión | MEDIA (declaración, p. 6): los testigos no vieron el objeto «a la vez»: salieron del hangar avisados unos por otros | no |
+| nueva-delhi-1951 | atribución | BAJA (IR-24-51, p. 4): igualar al firmante de la declaración con el individuo que «describe» es una inferencia entre dos tachaduras | no |
+| nueva-delhi-1951 | cifra/hora | BAJA (p. 4; télex p. 2): «no outer visible control surfaces», no «alas ni timones» | no |
+| nueva-delhi-1951 | cifra/hora | BAJA (p. 3): el 16 de marzo es la fecha de la información, no la de las entrevistas | no |
+| nueva-delhi-1951 | léxico/voz | BAJA (pp. 4 y 7): «estimate» y «Research and Development Laboratory» | no |
+| nueva-delhi-1951 | omisión | MEDIA, no aplicado: la portada lista «Mr. Floate's statement» sin tachar; no se usa el nombre porque está tachado en el resto del informe y la otra sesión advirtió del cruce con el ingeniero jefe (regla de nombres tachados) | no |
+| nueva-delhi-1951 | clasificación | Verificador: tier A defendible en el límite del plazo (informe a los 11 días, información del día siguiente, regla 5; regla 8); misid aeronave como causa discutida, no refutada | no |
+| nueva-delhi-1951 | lectura | Lector ciego EN, 7/10 (4 dic 2026). Corregido: Fournet y Parker sin presentar y el año del télex; «la tarjeta baja la altura» sin cifra. Anotado sin tocar: si el autor de la declaración es el ingeniero jefe (la ficha no lo empareja a propósito), «fecha de la información», la velocidad de un Vampire | no |
+| north-bay-1952 | atribución | MEDIA (p. 16): la crónica del Globe and Mail va fechada «North Bay, April 15» sin «(CP)»; la ficha la atribuía a Canadian Press | no |
+| north-bay-1952 | omisión | MEDIA (p. 10, Ottawa Journal): McRae aparece como «a visitor from Weston, Ont.», no como suboficial de la base | no |
+| north-bay-1952 | cifra/hora | MEDIA (p. 5, ítem 12): «alto en el cielo»; el informe dice 35° sobre el horizonte | no |
+| north-bay-1952 | cifra/hora | BAJA (p. 11): los meteoros más brillantes «no more than three seconds» | no |
+| north-bay-1952 | omisión | BAJA (p. 9): la embajada no creía que la actitud oficial hubiera cambiado | no |
+| north-bay-1952 | atribución | BAJA (pp. 3 y 14): «los mismos oficiales» de inteligencia es una inferencia | no |
+| north-bay-1952 | atribución | BAJA (p. 20): no es un mensaje del agregado, sino la hoja de recepción del informe de la embajada | no |
+| north-bay-1952 | léxico/voz | BAJA (p. 16): «reddish-orange» traducido «rojiza»; «seemed to stop» perdió el «pareció» | no |
+| north-bay-1952 | omisión | BAJA (AARO FY2024, p. 3): la tasa base callaba los 118 casos del periodo | no |
+| north-bay-1952 | clasificación | El redactor propuso B y no A (regla 8: dos testigos juntos; informe de la RCAF sin fecha, unas tres semanas después; regla 10 y plazo); el verificador lo confirma, y sin_propuesta | no |
+| north-bay-1952 | lectura | Lector ciego EN, 6/10 (4 dic 2026). Corregido: la frase del rumbo de 225 grados. Anotado sin tocar: las 4 pulgadas de diámetro (así lo dice el informe), la trayectoria «30 grados por encima», el F-86 «a baja altura», el subrayado, y las repeticiones de las tres horas | no |
+| lago-erie-1954 | léxico/voz | MEDIA: la primera frase del resumen no tenía verbo principal (ES y EN) | no |
+| lago-erie-1954 | cifra/hora | MEDIA (FBI 62-1204, p. 4 del informe): Hauser habló de «some small form of tidal wave», no de una ola cualquiera; pesa en la clase | no |
+| lago-erie-1954 | atribución | MEDIA (pp. 3 y 4 del informe): el coronel no descarta los blancos ni da los motivos; la hélice, que se hunden y que estaban recogidos a las 19:00 son de King | no |
+| lago-erie-1954 | ausencia | MEDIA: «Nadie la contrastó» en el classBasis; lo verificable es que el informe del FBI no la contrasta | sí |
+| lago-erie-1954 | atribución | BAJA (p. 3 del informe): los hombres de las lanchas «have never reported seeing», no que nunca lo vieran | no |
+| lago-erie-1954 | omisión | El redactor halló que no hay informe propio del depósito: el expediente es un informe del FBI que conoce el aviso por un informante | no |
+| lago-erie-1954 | clasificación | ALTA, dos pasos: el verificador propuso y un segundo agente confirmó bajar de A a B (aviso del 26 jul solo de segunda mano, vía T-1; primer testimonio el 21 sep; precisiones 2, 4, 5 y 10 y plazo). La clase natural se mantiene, pero el viento de menos de 3 mph dejó de oponérsele: la fuente habla de «tidal wave» y la relación no la hace el registro | no |
+| lago-erie-1954 | lectura | Lector ciego ES, 7,5/10 (4 dic 2026). Anotado sin tocar: la frase de las dos horas GMT es densa; «ola de marea» en un lago desconcierta (es la palabra de Hauser, citada); T-1 se entiende al releer | no |
+| guanarito-1952 | ausencia | MEDIA (IR-172-52, p. 2): «es todo el relato que se conserva» afirmaba que la noticia no existe en otra parte; solo es lo que el informe recoge del diario sin nombre | sí |
+| guanarito-1952 | ausencia | MEDIA (p. 2): «sin entrevistar a nadie»: el informe no dice si hubo entrevistas; además contradecía el párrafo que admite otra información no archivada | no |
+| guanarito-1952 | atribución | MEDIA (p. 1, casilla 11): que la tarjeta convirtiera la declaración de agosto en un hecho del 19 de noviembre es una inferencia; la tarjeta no fecha su comentario | no |
+| guanarito-1952 | omisión | MEDIA (p. 1): el classBasis decía que ningún documento habla de vuelos del 19 nov, pero el comentario de la tarjeta sí lo afirma | no |
+| guanarito-1952 | omisión | MEDIA (p. 2): el resumen daba por buena la confirmación venezolana sin decir que la única declaración en el expediente es de agosto | no |
+| guanarito-1952 | cifra/hora | BAJA (p. 2): «at the time of the sighting», en singular | no |
+| guanarito-1952 | atribución | BAJA (p. 2): lo de los Vampire lo dijo Moreno en agosto y el agregado lo cita | no |
+| guanarito-1952 | atribución | BAJA (p. 2): el informe no habla de una «oleada de agosto» sino de la última vez que la prensa habló de platillos | no |
+| guanarito-1952 | léxico/voz | BAJA: «flap» es jerga en EN | no |
+| guanarito-1952 | omisión | El redactor corrigió la fecha del encargo: 19 nov 1952, no 9 nov (el «9» salía del identificador de archive.org) | no |
+| guanarito-1952 | lectura | Lector ciego ES, 6/10 (4 dic 2026). Corregido: «agosto» sin situar en el resumen; «así como si». Anotado sin tocar: la escala D-5 algo enredada, los enlaces ↗ (en el sitio son enlaces), «dos a cuatro» frente a cuatro (lo dice la tarjeta) | no |
+| tern-hill-2008 | ausencia | MEDIA (DEFE 24/2625/1, p. 107): «el Ministerio la aceptó sin comprobarla»; el responsable de ovnis pidió el video y lo miró antes de aceptarla | no |
+| tern-hill-2008 | omisión | MEDIA (DEFE 24/2625/1, p. 143): la carta del 17 jun dice que el Ministerio no había recibido otros avisos de ese día en el Reino Unido; respalda que no hubo parte | no |
+| tern-hill-2008 | atribución | BAJA (DEFE 24/2624/1, pp. 220-222): no todos los correos del 27 son del batallón; el portavoz del Ejército dio la explicación por «pretty sound» | no |
+| tern-hill-2008 | cifra/hora | BAJA (DEFE 24/2624/1): mapa de páginas de fax, copias y hojas en blanco mal descrito | no |
+| tern-hill-2008 | atribución | BAJA (nota de prensa de TNA 2013): Clarke, «author of the book», no «periodista asesor» | no |
+| tern-hill-2008 | atribución | BAJA (p. 109): «Another soldier saw them too» lo dice el soldado de 19 años, no el artículo | no |
+| tern-hill-2008 | léxico/voz | BAJA: «public holidays», no «fiestas»; The Sun sin nombrar en ES; «could have had nothing to do» ambiguo en EN | no |
+| tern-hill-2008 | omisión | BAJA (p. 111): la nota del 3 jul manda guardar la copia del Ministerio, que el 26 jun no iba a guardarse | no |
+| tern-hill-2008 | omisión | El redactor halló el segundo legajo (DEFE 24/2624/1, pp. 211-230) y corrigió las dos erratas de la guía de 2013: el suceso fue el 7 jun 2008 y la portada de The Sun del 25 jun 2008 | no |
+| tern-hill-2008 | clasificación | Verificador: tier A (prec. 6, regla 8) y misid/desechos_aereos coherentes con las fuentes | no |
+| tern-hill-2008 | lectura | Lector ciego ES, 6/10 (4 dic 2026). Corregido: de quién era «segundo jefe»; qué era el retén y quién entraba de guardia; qué «se acercaba» (el zoom); la 5.ª División sin situar; «esa década». Anotado sin tocar: si el soldado de 19 años es el soldado raso (la ficha no lo empareja a propósito), las fechas erradas de la guía de 2013 (se corrigen en el texto) y las repeticiones de la portada | no |
 | yukon-derribo-2023 | lectura | Lector ES (6/10): releyó «Esa misma tarde» tras «al día siguiente» (pasa a «la tarde de ese mismo viernes») y no situó las 00:48 UTC (se añade la hora de Alaska); dudó de «primera vez que una operación del NORAD derribaba» frente al derribo de Alaska del día 10, que ahora se atribuye a Estados Unidos según CTV (11 feb 2023: «the United States shot down another unknown high-altitude object»). Anotado sin tocar: cargos encadenados y recapitulación final | no |
 | rogue-river-1949 | clasificación | ALTA (NICAP BB p. 21, Rivera: «no engines or motors, no landing gear, no other protruding parts other than the fin»; NACA p. 8, Heaphy: «I looked very close for propellers or a jet stream but could see none»): el `classBasis` daba el «AIRCRAFT» de la tarjeta como propuesta débil; el registro lo refuta. Queda débil la cometa de radar de Brooks («testing devices aloft on the date in question», sinopsis del 9 ago, NICAP BB p. 6) y se añade el dirigible que Maccabee recoge y rechaza. Contrastado sobre la imagen | no |
 | rogue-river-1949 | atribución | ALTA (SR14 pp. 77 y 91–92): la conclusión de la p. 77 se refiere a los UNKNOWNS en general; del caso X dice que satisface las condiciones 1 a 3, entre ellas la que excluye un objeto conocido. Contrastado en el texto del SR14 | no |
