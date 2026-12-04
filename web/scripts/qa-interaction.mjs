@@ -95,12 +95,14 @@ const perSectionSrc = fs.readFileSync("components/RegionFilter.tsx", "utf-8").ma
 if (!perSectionSrc) { console.error("✗ no se pudo leer PER_SECTION en components/RegionFilter.tsx"); process.exit(2); }
 const PER_SECTION = Number(perSectionSrc[1]);
 const bySection = {};
-for (const r of RESEARCHERS) bySection[r.section] = (bySection[r.section] || 0) + 1;
+for (const r of RESEARCHERS) bySection[r.role] = (bySection[r.role] || 0) + 1;
 const TOTAL = Object.values(bySection).reduce((a, b) => a + b, 0);
 const SECTIONS = Object.keys(bySection).length;
 const INITIAL = Object.values(bySection).reduce((a, n) => a + Math.min(n, PER_SECTION), 0);
 const TOGGLES = Object.values(bySection).filter((n) => n > PER_SECTION).length;
-const REST_A = Math.max(0, (bySection.A || 0) - PER_SECTION);
+// El primer papel de /researchers (data/researcher-roles.json) hace de grupo de prueba.
+const FIRST = JSON.parse(fs.readFileSync("data/researcher-roles.json", "utf-8")).roles[0].id;
+const REST_A = Math.max(0, (bySection[FIRST] || 0) - PER_SECTION);
 
 check(`truncado inicial: ${INITIAL} visibles de ${TOTAL}`, await evalJs(visible), INITIAL);
 check(`las ${TOTAL} siguen en el HTML (SEO)`, await evalJs(`document.querySelectorAll('[data-search]').length`), TOTAL);
@@ -108,10 +110,10 @@ check(`${TOGGLES} secciones ofrecen 'ver todos'`, await evalJs(toggles), TOGGLES
 check("conteo cuenta el TOTAL, no lo visible", await evalJs(countText), `${TOTAL} actors`);
 check("sin secciones vacías", await evalJs(emptyGroups), 0);
 
-await clickToggle("A");
-check(`desplegar A suma sus ${REST_A} restantes`, await evalJs(visible), INITIAL + REST_A);
-await clickToggle("A");
-check(`plegar A vuelve a ${INITIAL}`, await evalJs(visible), INITIAL);
+await clickToggle(FIRST);
+check(`desplegar ${FIRST} suma sus ${REST_A} restantes`, await evalJs(visible), INITIAL + REST_A);
+await clickToggle(FIRST);
+check(`plegar ${FIRST} vuelve a ${INITIAL}`, await evalJs(visible), INITIAL);
 
 await type("zamora");
 check("busca 'zamora' → 1 visible", await evalJs(visible), 1);

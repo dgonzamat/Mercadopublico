@@ -90,7 +90,7 @@ web/
     probabilidades/     # transparencia del juicio ICD-203
     atlas/              # Leaflet map (client)
     (patterns/ retirada en oct 2026 por decisión del dueño: etiquetado irregular; el campo `patterns` sigue en los datos y en el laboratorio)
-    researchers/        # ecosistema disclosure (5 secciones)
+    researchers/        # actores, agrupados por 9 papeles fijos (data/researcher-roles.json, dic 2026)
     frameworks/         # 11 frameworks teóricos comparados
     about/, resumen/    # metodología + 10-min summary
   components/           # MobileNav, MeceChart, CorpusStats, WorldMap...

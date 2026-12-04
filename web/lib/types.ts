@@ -1,3 +1,4 @@
+import type { ResearcherRoleId } from "./researcherRoles";
 export type Tier = "S" | "A" | "B";
 export type EpistemicStatus = "documented";
 export type Category = "incident" | "document" | "contactee" | "crop_circle" | "cryptid";
@@ -342,11 +343,12 @@ export interface Researcher {
   flag: string;           // bandera de nacionalidad (emoji regional, p. ej. 🇦🇷)
   born?: number;
   death?: number;
-  // F = experiencers (abducidos/contactados): el sujeto del fenómeno, no un
-  // actor de disclosure. Mantener en sync con SECTIONS de validate-schema.mjs.
-  section: "A" | "B" | "C" | "D" | "E" | "F";
-  section_label: string;
-  section_label_en: string;
+  // Papel por el que el actor es relevante (data/researcher-roles.json; dic
+  // 2026, sustituye a las secciones A–F). `contacto` = abducidos, contactados y
+  // testigos de entidad: el sujeto del fenómeno, no un actor de la divulgación.
+  role: ResearcherRoleId;
+  // Postura escéptica: etiqueta aparte, no un papel.
+  skeptic?: boolean;
   credentials: string;
   credentials_en: string;
   framework?: string;
