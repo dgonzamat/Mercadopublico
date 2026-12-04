@@ -1282,3 +1282,5 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | uruguay-cilindro-1958 | omisión | BAJA (pp. 2–3): faltaban el color «BLANCO» y la opinión del radiotécnico en su ítem de evidencia; recortado después a menos de 600 caracteres (E52) | no |
 | uruguay-cilindro-1958 | clasificación | Tier A confirmado (tres grupos independientes a unos 200 km, cada uno un testimonio por la precisión 8; precedente `uruguay-bola-luminosa-1958`). El verificador corrige el razonamiento: no todas las fichas traen cédula ni firma visible. `sin_propuesta` confirmado; reparto sin cambios | no |
 | devon-cruz-1967 | pendiente | Ficha en redacción o verificación (tanda 4, 4 dic 2026); a la espera del verificador independiente | no |
+| kolmjarv-1946 | pendiente | Ficha en redacción o verificación (tanda 4, 4 dic 2026); a la espera del verificador independiente | no |
+| sheppey-platillos-1967 | pendiente | Ficha en redacción o verificación (tanda 4, 4 dic 2026); a la espera del verificador independiente | no |
