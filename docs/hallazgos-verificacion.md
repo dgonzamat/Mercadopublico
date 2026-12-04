@@ -1064,5 +1064,15 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | uruguay-bola-luminosa-1958 | léxico/voz | BAJA (p. 4, conclusión 5): «propulsión electromagnética» sin presentar; la comisión cita el electromagnetismo solo para el cambio de color | no |
 | uruguay-bola-luminosa-1958 | omisión | BAJA (pp. 1 y 5): no todos los nombres están tachados (la tarjeta da un apellido; otro legible junto a la declaración 11); se escribe «casi todos», sin nombrar a nadie | no |
 | uruguay-bola-luminosa-1958 | clasificación | Tier A discutido por el verificador sin propuesta de cambio (regla 9 y plazo: informe civil transmitido casi cuatro meses después, testigos en declaraciones tachadas fuera del expediente); se mantiene A por la definición (varios testigos independientes identificados en 14 declaraciones) | no |
-| leary-carter-1969 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| leary-carter-1969 | omisión | ALTA (Sheaffer 2017, grabación de 1973): Carter ya decía en 1973 «about twenty of us» y «right after sundown»; la ficha presentaba el formulario como único relato de primera mano y los veinte testigos como un cambio posterior | no |
+| leary-carter-1969 | omisión | MEDIA (NAID 6277769, p. 26, Enquirer 8 jun 1976): el periódico cita sobre todo a Carter y a W. Asbury Stembridge y su esposa, que dice haber visto el mismo objeto; la ficha solo nombraba a Jeff Carter | no |
+| leary-carter-1969 | omisión | MEDIA (Sheaffer 2017): la objeción del propio Sheaffer al bario, el contorno «sharply outlined», faltaba en el classBasis | no |
+| leary-carter-1969 | atribución | MEDIA (Sheaffer 2020, cita de Justus): la hora de 19:35 de Justus sale del informe al COSPAR de 1970, que da AG 7.626 como bario; AFCRL-70-0691 lo da como TMA: dos documentos oficiales divergen | no |
+| leary-carter-1969 | omisión | MEDIA (AFCRL-70-0691, p. 2): «All barium and diborane releases are at twilight; all others at night»; el TMA también era visible de noche | no |
+| leary-carter-1969 | omisión | MEDIA (Sheaffer 2020; Index-Journal, 7 ene 1969): luces vistas «about 7 p.m.» en Greenwood (de 6:30 a 7:15) y el APRO Bulletin, en que Sheaffer apoya el bario | no |
+| leary-carter-1969 | atribución | BAJA (AFCRL, portada): el informe va fechado, no «firmado» | no |
+| leary-carter-1969 | cifra/hora | BAJA: el formulario de 1973 no es «de la época» de un suceso de 1969 | no |
+| leary-carter-1969 | omisión | BAJA (hoja 78-1, p. 1): las cartas iban a la Casa Blanca «as well as NASA» | no |
+| leary-carter-1969 | léxico/voz | BAJA: dos relativos ambiguos en el resumen ES y EN | no |
+| leary-carter-1969 | clasificación | Verificador: tier B y espacial/cohete_misil coherentes con las fuentes; tras los parches la clase se mantiene (el «right after sundown» y las luces de Greenwood hacia las 19:00 sostienen el bario; el contorno nítido y la hora del formulario se le oponen) | no |
 | goose-gca-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
