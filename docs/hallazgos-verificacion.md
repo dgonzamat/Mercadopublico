@@ -1214,7 +1214,18 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | tern-hill-2008 | clasificación | Verificador: tier A (prec. 6, regla 8) y misid/desechos_aereos coherentes con las fuentes | no |
 | tern-hill-2008 | lectura | Lector ciego ES, 6/10 (4 dic 2026). Corregido: de quién era «segundo jefe»; qué era el retén y quién entraba de guardia; qué «se acercaba» (el zoom); la 5.ª División sin situar; «esa década». Anotado sin tocar: si el soldado de 19 años es el soldado raso (la ficha no lo empareja a propósito), las fechas erradas de la guía de 2013 (se corrigen en el texto) y las repeticiones de la portada | no |
 | yukon-derribo-2023 | lectura | Lector ES (6/10): releyó «Esa misma tarde» tras «al día siguiente» (pasa a «la tarde de ese mismo viernes») y no situó las 00:48 UTC (se añade la hora de Alaska); dudó de «primera vez que una operación del NORAD derribaba» frente al derribo de Alaska del día 10, que ahora se atribuye a Estados Unidos según CTV (11 feb 2023: «the United States shot down another unknown high-altitude object»). Anotado sin tocar: cargos encadenados y recapitulación final | no |
-| el-paso-juarez-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| el-paso-juarez-1952 | omisión | ALTA (IR-147-52, pp. 4 y 6): el nombre del ingeniero se lee sin tachar en el resumen; «tachado» pasa a «tachado en casi todo el expediente» (sin nombrarlo) | no |
+| el-paso-juarez-1952 | ausencia | MEDIA (carta, p. 23; plano, p. 13; IR-147-52, p. 7): los otros tres testigos firmaron los planos y el informe dice que corroboran; «una sola voz» callaba eso | sí |
+| el-paso-juarez-1952 | cifra/hora | MEDIA (carta, p. 24; plano, p. 11): faltaba el grupo 5 (00:30) en el recuento de ocho; el grupo 7 movía las luces delanteras, no un ala | no |
+| el-paso-juarez-1952 | léxico/voz | MEDIA (teletipo, p. 8): la precedencia «P» es prioridad, no urgente | no |
+| el-paso-juarez-1952 | omisión | MEDIA (hoja del ATIC, p. 19): dos globos con luz (El Paso y Las Cruces), y las 3 h 30 min son un campo único de la hoja | no |
+| el-paso-juarez-1952 | atribución | MEDIA (carta, pp. 23-24): la «absolute assumption» es la longitud aparente del trayecto (75-100 millas), no la velocidad, que el testigo afirma | no |
+| el-paso-juarez-1952 | cifra/hora | BAJA (IR-147-52, p. 7; carta, pp. 22-23): 165° y 65° en la versión telefónica frente al este y noreste de la carta | no |
+| el-paso-juarez-1952 | cifra/hora | BAJA (tarjeta, p. 1; teletipo, p. 9): tres civiles frente a fuente y tres testigos | no |
+| el-paso-juarez-1952 | atribución | BAJA (pp. 4, 6 y 7): Coulehan figura en la portada; el cuerpo lo firma un teniente primero de nombre ilegible | no |
+| el-paso-juarez-1952 | atribución | BAJA: «vistos desde El Paso» es del teletipo; el IR-147-52 dice la zona El Paso-Juárez | no |
+| el-paso-juarez-1952 | omisión | El redactor corrigió el encargo: país MX (los planos y la carta sitúan la escena en Ciudad Juárez), cuatro testigos y conclusión «Unknown» con comentario óptico | no |
+| el-paso-juarez-1952 | clasificación | Verificador: tier A (reglas 5 y 8) y natural/óptico coherentes | no |
 | santiago-1950 | omisión | MEDIA (expediente 9614148, p. 1): la tarjeta «Astro (VENUS)» lleva a mano la fecha (11), la hora (16:00Z) y el rumbo (SW) de Punta Arenas; mezcla ese caso con Santiago | no |
 | santiago-1950 | cifra/hora | BAJA (recorte del LA Times en 9614148): Punta Arenas el 10 de marzo, de 10:00 a 13:00 y de este a oeste, frente al 11 a mediodía del informe | no |
 | santiago-1950 | cifra/hora | BAJA (IR-42-50, p. 2): el informe mete a Patterson en la franja de 13:30-14:10 de la multitud; su declaración dice 15:15 | no |
