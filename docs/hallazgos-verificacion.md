@@ -1103,7 +1103,12 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | nueva-delhi-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | north-bay-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| lago-erie-1954 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| lago-erie-1954 | léxico/voz | MEDIA: la primera frase del resumen no tenía verbo principal (ES y EN) | no |
+| lago-erie-1954 | cifra/hora | MEDIA (FBI 62-1204, p. 4 del informe): Hauser habló de «some small form of tidal wave», no de una ola cualquiera; pesa en la clase | no |
+| lago-erie-1954 | atribución | MEDIA (pp. 3 y 4 del informe): el coronel no descarta los blancos ni da los motivos; la hélice, que se hunden y que estaban recogidos a las 19:00 son de King | no |
+| lago-erie-1954 | ausencia | MEDIA: «Nadie la contrastó» en el classBasis; lo verificable es que el informe del FBI no la contrasta | sí |
+| lago-erie-1954 | atribución | BAJA (p. 3 del informe): los hombres de las lanchas «have never reported seeing», no que nunca lo vieran | no |
+| lago-erie-1954 | omisión | El redactor halló que no hay informe propio del depósito: el expediente es un informe del FBI que conoce el aviso por un informante | no |
 | guanarito-1952 | ausencia | MEDIA (IR-172-52, p. 2): «es todo el relato que se conserva» afirmaba que la noticia no existe en otra parte; solo es lo que el informe recoge del diario sin nombre | sí |
 | guanarito-1952 | ausencia | MEDIA (p. 2): «sin entrevistar a nadie»: el informe no dice si hubo entrevistas; además contradecía el párrafo que admite otra información no archivada | no |
 | guanarito-1952 | atribución | MEDIA (p. 1, casilla 11): que la tarjeta convirtiera la declaración de agosto en un hecho del 19 de noviembre es una inferencia; la tarjeta no fecha su comentario | no |
