@@ -1092,3 +1092,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | goose-gca-1951 | clasificación | MEDIA, dos pasos: el verificador propuso y un segundo agente confirmó pasar de sin_propuesta a instrumento/sensor_radar: el calentamiento del radar está discutido, no refutado (nadie responde a la objeción del centro de la pantalla; precedente corea-f94-1952); posterior sin cambio | no |
 | goose-gca-1951 | clasificación | Tier A sostenido por el segundo agente: el testimonio solo daría B (reglas 8 y 10), pero el plano del GCA con horas es registro instrumental sin testigos en plazo (reglas 3 y 11; el plazo no mide el registro); el redactor había propuesto A citando la 11 sobre la 7 y el encargo, S provisional | no |
 | goose-gca-1951 | lectura | Lector ciego EN, 7/10 (4 dic 2026). Corregido: la hora local «que anota Grudge» cuando Grudge da el día 10; «that group» de Condon; «the fact that discussion turns on». Anotado sin tocar: los rumbos sin el plano (el plano va en el visor), el rumbo 060/080 de C, y las repeticiones sobre el calentamiento | no |
+| rogue-river-1949 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| mayaguez-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| nueva-delhi-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
