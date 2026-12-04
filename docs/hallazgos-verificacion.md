@@ -1154,7 +1154,14 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mayaguez-1952 | léxico/voz | BAJA: doble negación «no revelaron «no natural circumstance»» en ES | no |
 | mayaguez-1952 | clasificación | Verificador: tier A (informe de primera mano a los 5 días con testigos identificados por cargo; regla 8) y sin_propuesta coherentes con las fuentes | no |
 | colombia-globo-2023 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| nueva-delhi-1951 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| nueva-delhi-1951 | ausencia | MEDIA: «que nadie contrastó con un registro de vuelos»; lo verificable es que el expediente no lo contrasta | sí |
+| nueva-delhi-1951 | omisión | MEDIA (declaración, p. 6): los testigos no vieron el objeto «a la vez»: salieron del hangar avisados unos por otros | no |
+| nueva-delhi-1951 | atribución | BAJA (IR-24-51, p. 4): igualar al firmante de la declaración con el individuo que «describe» es una inferencia entre dos tachaduras | no |
+| nueva-delhi-1951 | cifra/hora | BAJA (p. 4; télex p. 2): «no outer visible control surfaces», no «alas ni timones» | no |
+| nueva-delhi-1951 | cifra/hora | BAJA (p. 3): el 16 de marzo es la fecha de la información, no la de las entrevistas | no |
+| nueva-delhi-1951 | léxico/voz | BAJA (pp. 4 y 7): «estimate» y «Research and Development Laboratory» | no |
+| nueva-delhi-1951 | omisión | MEDIA, no aplicado: la portada lista «Mr. Floate's statement» sin tachar; no se usa el nombre porque está tachado en el resto del informe y la otra sesión advirtió del cruce con el ingeniero jefe (regla de nombres tachados) | no |
+| nueva-delhi-1951 | clasificación | Verificador: tier A defendible en el límite del plazo (informe a los 11 días, información del día siguiente, regla 5; regla 8); misid aeronave como causa discutida, no refutada | no |
 | north-bay-1952 | atribución | MEDIA (p. 16): la crónica del Globe and Mail va fechada «North Bay, April 15» sin «(CP)»; la ficha la atribuía a Canadian Press | no |
 | north-bay-1952 | omisión | MEDIA (p. 10, Ottawa Journal): McRae aparece como «a visitor from Weston, Ont.», no como suboficial de la base | no |
 | north-bay-1952 | cifra/hora | MEDIA (p. 5, ítem 12): «alto en el cielo»; el informe dice 35° sobre el horizonte | no |
@@ -1171,6 +1178,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | lago-erie-1954 | ausencia | MEDIA: «Nadie la contrastó» en el classBasis; lo verificable es que el informe del FBI no la contrasta | sí |
 | lago-erie-1954 | atribución | BAJA (p. 3 del informe): los hombres de las lanchas «have never reported seeing», no que nunca lo vieran | no |
 | lago-erie-1954 | omisión | El redactor halló que no hay informe propio del depósito: el expediente es un informe del FBI que conoce el aviso por un informante | no |
+| lago-erie-1954 | clasificación | ALTA, dos pasos: el verificador propuso y un segundo agente confirmó bajar de A a B (aviso del 26 jul solo de segunda mano, vía T-1; primer testimonio el 21 sep; precisiones 2, 4, 5 y 10 y plazo). La clase natural se mantiene, pero el viento de menos de 3 mph dejó de oponérsele: la fuente habla de «tidal wave» y la relación no la hace el registro | no |
 | guanarito-1952 | ausencia | MEDIA (IR-172-52, p. 2): «es todo el relato que se conserva» afirmaba que la noticia no existe en otra parte; solo es lo que el informe recoge del diario sin nombre | sí |
 | guanarito-1952 | ausencia | MEDIA (p. 2): «sin entrevistar a nadie»: el informe no dice si hubo entrevistas; además contradecía el párrafo que admite otra información no archivada | no |
 | guanarito-1952 | atribución | MEDIA (p. 1, casilla 11): que la tarjeta convirtiera la declaración de agosto en un hecho del 19 de noviembre es una inferencia; la tarjeta no fecha su comentario | no |
