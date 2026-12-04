@@ -1233,7 +1233,20 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | santiago-1950 | cifra/hora | BAJA (pp. 3 y 6): las 1.570 mph salen de 5°/s a 5 millas, no de los 4°/s anotados | no |
 | santiago-1950 | omisión | El redactor corrigió el encargo: Venus fue la explicación del objeto inmóvil de la multitud, no del objeto de Patterson (tarjeta «UNIDENTIFIED»; efemérides: Venus a 15° al oeste a las 15:15); «Frederico Rutland» era Federico Rutllant | no |
 | santiago-1950 | clasificación | Verificador: tier A (reglas 4 y 5, plazo) y sin_propuesta coherentes; el classBasis se matiza para la tarjeta que mezcla Punta Arenas, sin cambio de clase | no |
-| tasmania-qantas-1965 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| tasmania-qantas-1965 | omisión | ALTA (AIR 244/10/1, p. 111): la nota de la entrevista que dice «no cloud above» propone en la misma página hielo a la altura de las estelas en el crepúsculo («Ice particles @ contrail ht»); la ficha daba por total el choque con la explicación del hielo | no |
+| tasmania-qantas-1965 | atribución | ALTA (A0302, p. 104): el avión de patrulla buscaba los barcos de los ecos de radar del segundo piloto, no aviones | no |
+| tasmania-qantas-1965 | omisión | MEDIA (p. 107, «Copy given to USAIRA»): la RNZAF dio el mensaje completo al agregado de EE. UU.; lo que llegó sin el párrafo del tiempo fue la copia que pasó por Canberra | no |
+| tasmania-qantas-1965 | cifra/hora | MEDIA (pp. 101 y 114): el acta y el formulario de Aviación Civil dan 08:50Z y 41 S 168 E, frente a 08:45Z y 41 S 167 E del mensaje; divergencia sin comentar | no |
+| tasmania-qantas-1965 | omisión | MEDIA (Basterfield, nota de Molczan): Molczan no descarta la reentrada de un objeto sin registro público y avisa de errores de ±1–2 días en el catálogo | no |
+| tasmania-qantas-1965 | cifra/hora | MEDIA (GCAT, auxcat): las cápsulas de OPS 3358 se recuperaron en diciembre de 1964; el 14 cayeron el satélite, la Agena D 1607 y el BIT 7054 | no |
+| tasmania-qantas-1965 | ausencia | BAJA: «ningún instrumento registró» sin superficie enumerable; el boletín de Blue Book cita una confirmación por radar sin precisar | sí |
+| tasmania-qantas-1965 | cifra/hora | BAJA (launch.tsv): diez lanzamientos de enero de 1965 sin día; «ningún lanzamiento» pasa a «ningún lanzamiento fechado» | no |
+| tasmania-qantas-1965 | omisión | BAJA (Blue Book, p. 2): el boletín da 250 millas de la costa, estelas a 25.000 pies y ningún informe del radar de Brookvale | no |
+| tasmania-qantas-1965 | atribución | BAJA (pp. 106 y 112): el teléfono a la RNZAF lo pasó el control de Auckland | no |
+| tasmania-qantas-1965 | atribución | BAJA (Blue Book, pp. 5-8): la p. 5 es la retransmisión del Estado Mayor de la Fuerza Aérea del día 14; el reenvío para Quintanilla es el del 15 | no |
+| tasmania-qantas-1965 | léxico/voz | BAJA: «cuatrimotor de hélice» frente a «four-engine turboprop» | no |
+| tasmania-qantas-1965 | atribución | BAJA: las pp. 97–118 incluyen avistamientos ajenos (Canopus, Makara Beach, Stokes Valley); Molczan es astrónomo aficionado y dice «may have been» | no |
+| tasmania-qantas-1965 | omisión | BAJA: «queda por ver si la RAAF guardó más papeles» cuando la nota cita el expediente RAAF 580/1/1; Gill ordenó decir que el asunto «se había investigado» antes de la entrevista | no |
 | gales-helicoptero-2008 | atribución | MEDIA (DEFE 24/2624/1, p. 203): el corresponsal habitual era de la oficina («our regular correspondents»), no de The Sun, y preguntaba si la sección había recibido un aviso | no |
 | gales-helicoptero-2008 | atribución | MEDIA (DEFE 24/2625/1, p. 109): el recorte es una doble página interior; no consta que fuera portada; el párrafo del 25 iba antes que el de la BBC del 24 | no |
 | gales-helicoptero-2008 | cifra/hora | MEDIA (p. 202): las estaciones de radar no «informaron de» actividad inusual; no consta que no la «registraran» | no |
