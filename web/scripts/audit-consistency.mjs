@@ -670,7 +670,6 @@ if (accionables.length > 0) {
     "ruppelt|/pursue/DOW-UAP-D087_US-AirForce_Analysis-of-Flying-Objects-in-the-US_1-100.pdf",
     "ruppelt|/pursue/DOW-UAP-D088_US-AirForce_Analysis-of-Flying-Objects-in-the-US_101-172.pdf",
     "ruppelt|/pursue/DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953.pdf",
-    "burlison|/pursue/burlison-mitre-ffrdc-interrogatories-2026.pdf",
   ]);
   const rFile = "data/researchers.json";
   const sinDesc = [], yaDescritos = [], sinNarrativa = [], sueltos = [], desordenados = [];
