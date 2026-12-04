@@ -1234,4 +1234,16 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | santiago-1950 | omisión | El redactor corrigió el encargo: Venus fue la explicación del objeto inmóvil de la multitud, no del objeto de Patterson (tarjeta «UNIDENTIFIED»; efemérides: Venus a 15° al oeste a las 15:15); «Frederico Rutland» era Federico Rutllant | no |
 | santiago-1950 | clasificación | Verificador: tier A (reglas 4 y 5, plazo) y sin_propuesta coherentes; el classBasis se matiza para la tarjeta que mezcla Punta Arenas, sin cambio de clase | no |
 | tasmania-qantas-1965 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| gales-helicoptero-2008 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| gales-helicoptero-2008 | atribución | MEDIA (DEFE 24/2624/1, p. 203): el corresponsal habitual era de la oficina («our regular correspondents»), no de The Sun, y preguntaba si la sección había recibido un aviso | no |
+| gales-helicoptero-2008 | atribución | MEDIA (DEFE 24/2625/1, p. 109): el recorte es una doble página interior; no consta que fuera portada; el párrafo del 25 iba antes que el de la BBC del 24 | no |
+| gales-helicoptero-2008 | cifra/hora | MEDIA (p. 202): las estaciones de radar no «informaron de» actividad inusual; no consta que no la «registraran» | no |
+| gales-helicoptero-2008 | atribución | MEDIA (RTÉ, 20 jun 2008): la policía negó la persecución y dio a entender que no hubo peligro; no desmintió el ataque | no |
+| gales-helicoptero-2008 | atribución | MEDIA (carpeta, p. 201): no hay nota de paginación de los Archivos Nacionales; el desfase lo crea la portada añadida por el escaneo | no |
+| gales-helicoptero-2008 | atribución | BAJA: «la versión que recorrió el mundo» no sale de ninguna fuente | no |
+| gales-helicoptero-2008 | atribución | BAJA (pp. 206-207): la consulta del 25 fue a un teniente coronel del estado mayor de control aéreo, no a «el jefe» | no |
+| gales-helicoptero-2008 | cifra/hora | BAJA (METAR de EGFF): el viento empujaba hacia el sureste y el sur, no solo hacia el sur | no |
+| gales-helicoptero-2008 | cifra/hora | BAJA (News Sniffer): las versiones de la BBC del 20 jun pasaron por las 12:40 BST antes de fijar las 00:40 | no |
+| gales-helicoptero-2008 | ausencia | BAJA: «nadie fijó la hora de cada suelta» en el classBasis, en forma personal | sí |
+| gales-helicoptero-2008 | omisión | BAJA (RTÉ): The Sun decía que el objeto siguió al helicóptero varias millas sobre el canal de Bristol | no |
+| gales-helicoptero-2008 | omisión | El redactor corrigió el encargo: «nada en el radar» era que las estaciones no informaron de nada; «objeto pequeño» es solo de la guía de 2013; páginas 201-209 del escaneo | no |
+| gales-helicoptero-2008 | clasificación | Verificador: tier B (regla 8, sin instrumento, declaración policial a los 12 días) y misid/desechos_aereos coherentes | no |
