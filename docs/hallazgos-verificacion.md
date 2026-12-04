@@ -1151,6 +1151,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | guantanamo-1960 | cifra/hora | MEDIA (pp. 1, 7 y 8): la nota de la p. 8 habla de una foto y tres negativos de 4 × 5; el escaneo trae la foto y no los negativos | no |
 | guantanamo-1960 | atribución | BAJA (hoja DD 95, p. 3): el soldado no notó «el objeto en forma de disco», no «nada» | no |
 | guantanamo-1960 | clasificación | Verificador: tier B discutible (reglas 3 y 6 permitirían A: diapositiva de procedencia conocida y fotógrafo identificado; la 11 y que nadie viera el objeto sostienen B); se mantiene B. Instrumento/película y classBasis coherentes | no |
+| guantanamo-1960 | lectura | Lector ciego ES, 6/10 (4 dic 2026). Corregido: la pasiva de la solicitud a nombre de Shoop; la frase larga de Ortiz; qué estaba «fechado ese día». Anotado sin tocar: Salem aparece sin contexto (es un enlace), y las repeticiones de que el soldado no notó el objeto y del reflejo | no |
 | volos-f84g-1958 | omisión | MEDIA (hoja del ATIC, p. 4): la anotación a mano «P A/C» (primera letra dudosa) en la línea de aviones; va a evidence y description | no |
 | volos-f84g-1958 | atribución | MEDIA (IR-702-58, p. 2): el informe no dice que el piloto calculara la altura «a ojo»; solo le atribuye la velocidad de 500 nudos | no |
 | volos-f84g-1958 | cifra/hora | BAJA (p. 3): «Radar Analysis … None» no prueba que no se hiciera análisis | no |
@@ -1158,6 +1159,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | volos-f84g-1958 | omisión | BAJA (tarjeta, p. 1): mancha tenue junto a «Was Aircraft»; «sin casilla marcada con claridad» | no |
 | volos-f84g-1958 | omisión | El redactor corrigió el OCR: la evaluación es B-3, no B-5; la ficha 2 del informe es otro caso (20 nov, meteoro frente a Omán) | no |
 | volos-f84g-1958 | clasificación | Verificador: tier B (reglas 9 y 10) y misid/aeronave coherentes; «P A/C», si es «Probable aircraft», va en el mismo sentido que la clase | no |
+| volos-f84g-1958 | lectura | Lector ciego ES, 7/10 (4 dic 2026). Corregido: la frase sin verbo sobre la ficha 1; por qué un caso archivado como griego acaba frente a Omán; «subía de noreste a sur»; «las casillas que se distinguen». Anotado sin tocar: la repetición del primer párrafo y de que el radar no lo captó | no |
 | condamine-1951 | omisión | ALTA (entrevista a la esposa, p. 5): no miraron a la vez (ella alzó la vista cuando él señalaba) y sí afirmó la formación («Yes») antes de decir que se puso de acuerdo con él | no |
 | condamine-1951 | omisión | MEDIA (p. 5): la ficha usaba contra la clase «aviones» su frase sobre la forma y callaba que dijo no poder describirla | no |
 | condamine-1951 | atribución | MEDIA (p. 4): el informe no dice quién hizo los dibujos; el testigo «is not quite sure» de la cola punteada | no |
@@ -1167,4 +1169,5 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | condamine-1951 | léxico/voz | BAJA: «make repairs to a belt», no «cambiar una correa»; «cattle station» por «Woodlands Station», donde se bañaban ovejas | no |
 | condamine-1951 | omisión | El redactor corrigió el encargo: el informe es el IR-202-53 (17 jul 1953), no el IR-202-55, y la tarjeta concluye «Aircraft», no sin propuesta | no |
 | condamine-1951 | clasificación | Verificador: tier B (regla 8 y regla 10) y misid/aeronave coherentes; tras los parches el classBasis sigue tratándola como causa discutida, sin cambio de clase | no |
+| condamine-1951 | lectura | Lector ciego EN, 7/10 (4 dic 2026). Corregido: la frase de los «which… it… its» sobre cómo llegó el archivo; «his signature» ambiguo. Anotado sin tocar: «willy-nilly» (así lo escribe el informe), la fecha deducida del formulario y las repeticiones sobre la esposa | no |
 | goose-f94-1953 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
