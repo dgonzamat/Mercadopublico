@@ -514,6 +514,7 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "bulawayo-1985": "la única fuente es el boletín de BUFORA n.º 21 (1986), con derechos; no se conoce documento oficial publicado de la Fuerza Aérea de Zimbabue ni hemeroteca accesible de The Herald o The Chronicle; archive.org seco",
   "colombia-globo-2023": "la FAC solo publicó un comunicado de texto con su escudo y su sitio prohíbe la reproducción; el Pentágono no difundió imagen del globo sobre Latinoamérica; DVIDS, Commons y archive.org secos",
   "ariel-school-1994": "artefactos con copyright (dibujos, footage BBC 1994); sin contextual libre no engañosa",
   "bosque-chile-2010": "Commons seco; sin imagen libre del incidente",
