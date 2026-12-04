@@ -551,6 +551,8 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "arteaga-hombre-pajaro-2021": "la foto de La Prensa de Coahuila y el video de Vanguardia tienen derechos del medio; sin comunicado oficial con imagen; Commons solo trae fotos de usuarios del pueblo y archive.org nada del suceso",
   "plains-huellas-2003": "el único documento es un artículo del Clark Fork Valley Press con fotos de sus autores (copyright), que el Servicio Forestal publicó en su sala FOIA; va como enlace; Commons y archive.org secos, Openverse dio 429",
   "momias-lima-peritaje-2024": "las fotos del Ministerio de Cultura en gob.pe no declaran licencia y gob.pe no publica condiciones de reutilización; Andina, EFE, AP y la prensa tienen copyright; Commons solo trae momias antiguas de la cultura Nazca",
+  // Ficha nueva del 4 dic 2026 (detalle en docs/registros.md):
+  "villers-luxeuil-2019": "el informe de encuesta y los cuestionarios del GEIPAN son © CNES y su aviso legal solo permite la copia privada o educativa (van como enlace); Commons solo tiene fotos del pueblo de 2016, y archive.org y Openverse no dan nada del suceso",
   // Ficha nueva del 1 dic 2026 (detalle en docs/registros.md):
   "nalchik-1989": "el único documento es la traducción por fax del informe soviético, en un PDF de KLAS-TV sin licencia, sin los dibujos 1 a 3 que cita; Commons, archive.org y Openverse no tienen nada del suceso",
   // Ficha nueva del 30 nov 2026 (detalle en docs/registros.md):
