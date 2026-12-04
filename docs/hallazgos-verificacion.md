@@ -1215,6 +1215,12 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | tern-hill-2008 | lectura | Lector ciego ES, 6/10 (4 dic 2026). Corregido: de quién era «segundo jefe»; qué era el retén y quién entraba de guardia; qué «se acercaba» (el zoom); la 5.ª División sin situar; «esa década». Anotado sin tocar: si el soldado de 19 años es el soldado raso (la ficha no lo empareja a propósito), las fechas erradas de la guía de 2013 (se corrigen en el texto) y las repeticiones de la portada | no |
 | yukon-derribo-2023 | lectura | Lector ES (6/10): releyó «Esa misma tarde» tras «al día siguiente» (pasa a «la tarde de ese mismo viernes») y no situó las 00:48 UTC (se añade la hora de Alaska); dudó de «primera vez que una operación del NORAD derribaba» frente al derribo de Alaska del día 10, que ahora se atribuye a Estados Unidos según CTV (11 feb 2023: «the United States shot down another unknown high-altitude object»). Anotado sin tocar: cargos encadenados y recapitulación final | no |
 | el-paso-juarez-1952 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| santiago-1950 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| santiago-1950 | omisión | MEDIA (expediente 9614148, p. 1): la tarjeta «Astro (VENUS)» lleva a mano la fecha (11), la hora (16:00Z) y el rumbo (SW) de Punta Arenas; mezcla ese caso con Santiago | no |
+| santiago-1950 | cifra/hora | BAJA (recorte del LA Times en 9614148): Punta Arenas el 10 de marzo, de 10:00 a 13:00 y de este a oeste, frente al 11 a mediodía del informe | no |
+| santiago-1950 | cifra/hora | BAJA (IR-42-50, p. 2): el informe mete a Patterson en la franja de 13:30-14:10 de la multitud; su declaración dice 15:15 | no |
+| santiago-1950 | léxico/voz | BAJA (p. 3): «approx 300°» no puede ser una altura | no |
+| santiago-1950 | cifra/hora | BAJA (pp. 3 y 6): las 1.570 mph salen de 5°/s a 5 millas, no de los 4°/s anotados | no |
+| santiago-1950 | omisión | El redactor corrigió el encargo: Venus fue la explicación del objeto inmóvil de la multitud, no del objeto de Patterson (tarjeta «UNIDENTIFIED»; efemérides: Venus a 15° al oeste a las 15:15); «Frederico Rutland» era Federico Rutllant | no |
+| santiago-1950 | clasificación | Verificador: tier A (reglas 4 y 5, plazo) y sin_propuesta coherentes; el classBasis se matiza para la tarjeta que mezcla Punta Arenas, sin cambio de clase | no |
 | tasmania-qantas-1965 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
 | gales-helicoptero-2008 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
