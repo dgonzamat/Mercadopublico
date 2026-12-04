@@ -1783,6 +1783,62 @@ if (fs.existsSync(regionsPath)) {
   }
 }
 
+// ─── 9w. RULE E65: tope por fichero en /pursue (ERROR) ───────────────────
+//
+// E38 avisa cuando el sitio se acerca al gigabyte de GitHub Pages, pero no frena
+// lo que lo llena: el 4 dic 2026 public/ estaba al 83 % y crecía unos 50 MB por
+// semana, casi todo PDF enteros de PURSUE. Fase 2 del plan de almacenamiento
+// (decisión del dueño, 4 dic 2026): un fichero nuevo de /pursue de más de 5 MB
+// es ERROR. Se sube el extracto de las páginas que la ficha cita, con el
+// documento entero en `fallbackUrl` (espejo de archive.org); si de verdad hace
+// falta entero, se recomprime con tools/bucket-regray/regray_pursue.py o va al
+// bucket. Los que ya pasaban de 5 MB ese día quedan en la lista: la regla mira
+// hacia adelante. Una entrada que baja del tope o desaparece se avisa, para que
+// la lista no esconda espacio ganado.
+{
+  const TOPE = 5_000_000;
+  const PREVIOS_A_LA_REGLA = new Set([
+    "255_413270_ufos_and_defense_what_should_we_prepare_for.pdf",
+    "65_hs1-834228961_62-hq-83894_serial_130.pdf",
+    "65_hs1-834228961_62-hq-83894_serial_164.pdf",
+    "CIA-UAP-D025-Proposal_to_Consider_Psychological_Warfare_Implications_of_UFO_Related_Issues-1952.pdf",
+    "DOW-UAP-D017_General_Correspondence_Of_Sandia.pdf",
+    "DOW-UAP-D084_USArmy-Flying-Saucer-Study_1949.pdf",
+    "DOW-UAP-D087_US-AirForce_Analysis-of-Flying-Objects-in-the-US_1-100.pdf",
+    "DOW-UAP-D088_US-AirForce_Analysis-of-Flying-Objects-in-the-US_101-172.pdf",
+    "DOW-UAP-D111_aawsap-solicitation-original-order-2008.pdf",
+    "FBI-UAP-D012_Newark-Field-Office_1952-1967.pdf",
+    "FBI-UAP-D013_WA-UFO-Investigation_1952-1960.pdf",
+    "NASA-UAP-D015_Astronaut-Scientific-Debriefings_1962-1963.pdf",
+    "NASA-UAP-D016_Preliminary-Gemini-4-Crew-Debriefing_Part1_1965.pdf",
+    "NASA-UAP-D017_Preliminary-Gemini-4-Crew-Debriefing_Part2_1965.pdf",
+    "NASA-UAP-D018_Gemini-4_Experiment-Debriefing_1967.pdf",
+    "NASA-UAP-D019_Gemini-5-Technical-Debriefing_Part1_1965.pdf",
+    "NASA-UAP-D020_Gemini-5-Technical-Debriefing_Part2_1965.pdf",
+    "NASA-UAP-D021_Gemini-7-Technical-Debriefing_1965.pdf",
+    "NASA-UAP-Independent-Study-Team-Final-Report-2023.pdf",
+    "USG-UAP-D002-Interagency_Correspondence_Concerning_Space_Fragments-1962_1964.pdf",
+    "NASA-UAP-D022_Gemini-9-Debriefing_1966.pdf",
+    "USG-UAP-D001_Congress-WhiteHouse-UFO-Correspondence_1998.pdf",
+  ]);
+  const dir = path.join(root, "public", "pursue");
+  if (fs.existsSync(dir)) {
+    const nuevos = [];
+    const sobran = [];
+    const presentes = new Set(fs.readdirSync(dir));
+    for (const f of presentes) {
+      const size = fs.statSync(path.join(dir, f)).size;
+      if (size > TOPE && !PREVIOS_A_LA_REGLA.has(f)) nuevos.push(`${f} (${(size / 1e6).toFixed(1)} MB)`);
+      if (size <= TOPE && PREVIOS_A_LA_REGLA.has(f)) sobran.push(f);
+    }
+    for (const f of PREVIOS_A_LA_REGLA) if (!presentes.has(f)) sobran.push(f);
+    if (nuevos.length)
+      record("ERROR", "public/pursue", 0, `E65 tope por fichero: ${nuevos.length} fichero(s) de /pursue pasan de 5 MB: ${nuevos.join("; ")}. Sube el extracto de las páginas que la ficha cita (documento entero en fallbackUrl), recomprime con tools/bucket-regray/regray_pursue.py o llévalo al bucket.`);
+    if (sobran.length)
+      record("WARN", "public/pursue", 0, `E65 tope por fichero: ${sobran.length} entrada(s) de PREVIOS_A_LA_REGLA ya no pasan de 5 MB o no existen: ${sobran.join("; ")}. Sácalas de la lista.`);
+  }
+}
+
 // ─── 9x. RULE E39: toda release presente en los datos tiene copy propio ──
 //
 // `LABELS` (app/releases/page.tsx) y `RELEASE_META` (app/releases/[release]/
