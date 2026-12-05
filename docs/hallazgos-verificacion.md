@@ -1417,7 +1417,17 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | artico-dew-1959 | cifra/hora | BAJA (p. 3): el mensaje se fechó a las 07:56 GMT del 19, unas tres horas y media después, no «al día siguiente» | no |
 | artico-dew-1959 | omisión | El redactor corrigió el encargo: el suceso no fue en Edmonton (domicilio de los testigos) sino en la costa ártica, sector DEW de Cape Parry; el id pasó de edmonton-1959 a artico-dew-1959 | no |
 | artico-dew-1959 | clasificación | Verificador: tier A (reglas 8 y 4/5) y sin_propuesta coherentes; el cambio de lugar no afecta al posterior | no |
-| ivdel-1959 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| ivdel-1959 | atribución | ALTA (hojas 167 y 209 dorso): Maslénnikov no estaba en el grupo de Karelin; la explicación del cohete no la dieron «dos personas que estaban allí» | no |
+| ivdel-1959 | atribución | MEDIA (hojas 260 y 227 dorso): sin fuente para «Vladímir Avenburg, el teniente que dirigía la partida» ni para «Valentina» Piguzova | no |
+| ivdel-1959 | omisión | MEDIA (hoja 167): el radiograma cita el cohete visto en Ivdel el 1 de febrero, además del 17 | no |
+| ivdel-1959 | omisión | MEDIA (hojas 379 dorso, 291 y 212): Skórykh lo vio unos segundos, Karelin y Atmanaki poco más de un minuto; «un cuarto de hora» exageraba las duraciones de los militares (8 a 15 min) | no |
+| ivdel-1959 | omisión | MEDIA (hojas 264 y 266 dorso): las declaraciones de Savkin y Nóvikov son casi idénticas (regla 8) | no |
+| ivdel-1959 | cifra/hora | MEDIA: Skórykh no era «el quinto» testigo | no |
+| ivdel-1959 | otra | MEDIA (licencia): el recorte de Kissel (hoja 344) es prensa firmada, no documento oficial; se sacó del extracto y queda enlazado | no |
+| ivdel-1959 | cifra/hora | BAJA (hoja 212): «todavía era de noche» frente a «Начинался рассвет»; dos a dos lunas y media; apogeos del GCAT con «?» | no |
+| ivdel-1959 | atribución | BAJA (hoja 344): la nube apareció junto a la bola, no la envolvió; la cita de Sogrin venía de la traducción inglesa; no todos los relatos se escribieron para la causa penal | no |
+| ivdel-1959 | léxico/voz | BAJA: «otro anillo de fuego» sin referente; Vishnevski sin presentar | sí |
+| ivdel-1959 | clasificación | Orquestador: tier B por el plazo (declaraciones de 7 a 15 semanas después; el redactor proponía A); el verificador nota que el episodio del 31 de marzo tiene radiograma del mismo día; misid/espacial/cohete_misil coherente con la hoja 167 y el GCAT (1959-S32 y S281) | no |
 | bulawayo-1985 | omisión | MEDIA (BUFORA Bulletin 21, p. 9): Hind enumera más objeciones que dos (la larga inmovilidad, el paso rápido desde Sudáfrica, por qué no se volvió a ver) | no |
 | bulawayo-1985 | omisión | MEDIA (Stratocat PRY-19850721): el globo del 21 partió hacia el este y cayó en el Índico, rumbo que no lleva a Bulawayo; la ficha lo presentaba solo a favor | no |
 | bulawayo-1985 | ausencia | MEDIA: «el único informe de investigación publicado» sin superficie enumerable | sí |
