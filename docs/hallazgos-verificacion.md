@@ -1374,7 +1374,25 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | puerto-maldonado-1951 | léxico/voz | BAJA: doble negación en ES; falta «más o menos» en la altura; ausencia absoluta en classBasis («ninguna fuente propone»); título de la tesis de la PUCP | sí |
 | puerto-maldonado-1951 | cifra/hora | BAJA (1952-08-6997230): «5 Aug 52» es la fecha del suceso, no de la tarjeta | no |
 | puerto-maldonado-1951 | clasificación | Verificador: tier B (regla 9) y fraude sobre las fotos coherentes; los hallazgos 3 y 4 matizan la atribución del examen sin cambiar la clase (la tarjeta dice «HOAX» y el IR-46-51 «trick photography»); el orquestador la mantiene | no |
-| monte-maiz-1963 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| artico-dew-1959 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| monte-maiz-1963 | cifra/hora | MEDIA (Blue Book 1963-10-9735589, p. 13): Saucer News escribió de los aterrizajes argentinos en marzo de 1964, no en octubre de 1963 | no |
+| monte-maiz-1963 | atribución | MEDIA (p. 16): la confusión de dos o tres horas la anota el médico, y el camionero la atribuyó a la intensidad de las luces; no la «reconoció» sin causa | no |
+| monte-maiz-1963 | omisión | MEDIA (p. 10): el oficio de la FTD parte de que el caso sigue la pauta de otros supuestos contactos que nunca aportaron pruebas | no |
+| monte-maiz-1963 | ausencia | MEDIA: «los informes médico y policial se conocen únicamente por la transcripción del C.E.M.»; la prensa (La Liberté de l'Est, Saucer News) recoge el examen médico | sí |
+| monte-maiz-1963 | omisión | BAJA (La Razón vía Gross): el titular presenta a Mecchio como quien ratifica el relato; la ficha lo leía al revés | no |
+| monte-maiz-1963 | omisión | BAJA (p. 16): el médico anota mareos en el momento de la lesión | no |
+| monte-maiz-1963 | cifra/hora | BAJA (p. 14): Cavanagh está en Santa Fe, junto al límite con Córdoba | no |
+| monte-maiz-1963 | atribución | BAJA (p. 4): la traducción inglesa omite la frase del choque, pero luego habla de «shock»; coma de fecha en EN | no |
+| monte-maiz-1963 | clasificación | Verificador: tier B (regla 9) y psicosocial (FTD, p. 10) coherentes; los hallazgos 2, 3 y 6 matizan el classBasis sin refutar la propuesta; el orquestador mantiene la clase | no |
+| artico-dew-1959 | cifra/hora | MEDIA (Blue Book 1959-06-8406826, p. 3): solo la longitud 118° 40′ O deja mar y niebla al norte, como dice el mensaje; 113° 40′ O cae tierra adentro en la isla Victoria; location pasa a −118,67 | no |
+| artico-dew-1959 | cifra/hora | BAJA: 1.700 km son unas 1.050 millas, no 1.100 | no |
+| artico-dew-1959 | cifra/hora | BAJA (pp. 1 y 3): elevación de 40–50° en la tarjeta frente a 45–50° en el mensaje, sin comentar | no |
+| artico-dew-1959 | cifra/hora | BAJA (p. 3): el mensaje se fechó a las 07:56 GMT del 19, unas tres horas y media después, no «al día siguiente» | no |
+| artico-dew-1959 | omisión | El redactor corrigió el encargo: el suceso no fue en Edmonton (domicilio de los testigos) sino en la costa ártica, sector DEW de Cape Parry; el id pasó de edmonton-1959 a artico-dew-1959 | no |
+| artico-dew-1959 | clasificación | Verificador: tier A (reglas 8 y 4/5) y sin_propuesta coherentes; el cambio de lugar no afecta al posterior | no |
 | ivdel-1959 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
-| bulawayo-1985 | pendiente | Fila provisional del redactor; la sustituyen los hallazgos del verificador | no |
+| bulawayo-1985 | omisión | MEDIA (BUFORA Bulletin 21, p. 9): Hind enumera más objeciones que dos (la larga inmovilidad, el paso rápido desde Sudáfrica, por qué no se volvió a ver) | no |
+| bulawayo-1985 | omisión | MEDIA (Stratocat PRY-19850721): el globo del 21 partió hacia el este y cayó en el Índico, rumbo que no lleva a Bulawayo; la ficha lo presentaba solo a favor | no |
+| bulawayo-1985 | ausencia | MEDIA: «el único informe de investigación publicado» sin superficie enumerable | sí |
+| bulawayo-1985 | atribución | MEDIA (p. 7): «brillaba como el metal al sol» es una frase de Peter Ferraz, no de los granjeros de Underberg | no |
+| bulawayo-1985 | atribución | BAJA (pp. 5 y 9): Bull no dice «contra el viento»; el radar en mantenimiento era el de la oficina meteorológica; la perspectiva de van der Riet viene de la p. 5, no de la carta de Barnard | no |
+| bulawayo-1985 | clasificación | Verificador: tier A (pilotos como un testimonio por la regla 8, más Bull) con la reserva de que los relatos llegan por un informe de mayo de 1986; misid/globo (Hind) discutido, no refutado; el orquestador mantiene tier y clase | no |
