@@ -259,8 +259,8 @@ export function SiteSearch({ variant = "default", onSelect, dark = false }: Prop
     ? "p-4 font-mono text-xs uppercase tracking-widest text-bg/60"
     : "p-4 font-mono text-xs uppercase tracking-widest text-muted";
   const footerClass = isMobile
-    ? "border-t border-bg/15 bg-text px-4 py-2 font-mono text-[10px] uppercase tracking-widest text-bg/60"
-    : "border-t border-border bg-panel px-4 py-2 font-mono text-[10px] uppercase tracking-widest text-muted";
+    ? "border-t border-bg/15 bg-text px-4 py-2 font-mono text-xs uppercase tracking-widest text-bg/60"
+    : "border-t border-border bg-panel px-4 py-2 font-mono text-xs uppercase tracking-widest text-muted";
 
   const placeholder =
     locale === "es"
@@ -314,7 +314,7 @@ export function SiteSearch({ variant = "default", onSelect, dark = false }: Prop
                   </span>
                 </p>
                 <p
-                  className={`mt-1 line-clamp-1 font-mono text-[11px] ${
+                  className={`mt-1 line-clamp-1 font-mono text-xs ${
                     i === selected ? metaActive : metaIdle
                   }`}
                 >

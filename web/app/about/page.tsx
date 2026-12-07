@@ -88,7 +88,7 @@ export function AboutView({ locale }: { locale: "es" | "en" }) {
     <div className="mx-auto grid max-w-6xl gap-12 py-4 lg:grid-cols-[14rem_1fr]">
       <aside className="hidden lg:block">
         <div className="sticky top-20 space-y-3">
-          <p className="font-mono text-[11px] text-muted">
+          <p className="font-mono text-xs text-muted">
             <T es="Capítulos" en="Chapters" locale={locale} />
           </p>
           <ol className="space-y-2">
@@ -121,7 +121,7 @@ export function AboutView({ locale }: { locale: "es" | "en" }) {
         </header>
 
         <nav aria-label={locale === "es" ? "Índice de capítulos" : "Chapter index"} className="space-y-3 border-y-2 border-text/15 py-6 lg:hidden">
-          <p className="font-mono text-[11px] text-muted">
+          <p className="font-mono text-xs text-muted">
             <T es="Saltar a capítulo" en="Jump to chapter" locale={locale} />
           </p>
           <ol className="space-y-2">

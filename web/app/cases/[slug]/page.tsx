@@ -771,7 +771,7 @@ export async function CaseDetailPage(
                   href={`/cases/${d.id}`}
                   className="group flex w-full flex-col gap-1 bg-bg p-4 hover:bg-text hover:text-bg"
                 >
-                  <p className="font-display text-lg font-medium leading-tight text-text group-hover:text-bg">
+                  <p className="font-display text-lg font-medium leading-snug text-text group-hover:text-bg">
                     <T locale={locale} es={d.name} en={d.name_en ?? d.name} />
                   </p>
                   <p className="mt-auto font-mono text-xs tabular-nums text-muted group-hover:text-bg/60">
@@ -804,7 +804,7 @@ export async function CaseDetailPage(
                   href={hrefFor(b.id)}
                   className="group flex w-full flex-col gap-1 bg-bg p-4 hover:bg-text hover:text-bg"
                 >
-                  <p className="font-display text-lg font-medium leading-tight text-text group-hover:text-bg">
+                  <p className="font-display text-lg font-medium leading-snug text-text group-hover:text-bg">
                     <T locale={locale} es={b.name} en={b.name_en ?? b.name} />
                   </p>
                   <p className="mt-auto font-mono text-xs tabular-nums text-muted group-hover:text-bg/60">

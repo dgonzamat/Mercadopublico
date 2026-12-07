@@ -32,7 +32,7 @@ export function HypothesesSnapshot({ locale }: { locale: "es" | "en" }) {
           totalLabelEn=""
         />
       </div>
-      <p className="mt-8 font-mono text-[11px] text-bg/50">
+      <p className="mt-8 font-mono text-xs text-bg/50">
         <T
           locale={locale}
           es={<>Cada incidente cuenta una vez, en su explicación más probable. <LocaleLink href="/about#non-exclusive" className="underline underline-offset-4 hover:text-bg">Cómo se calcula →</LocaleLink></>}

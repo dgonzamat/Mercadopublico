@@ -64,7 +64,7 @@ export function ContractorsShowcase({ locale }: { locale: "es" | "en" }) {
               <div className="flex items-baseline gap-2">
                 <h3 className="text-sm font-medium text-text">{c.name}</h3>
               </div>
-              <p className="mt-1 font-mono text-[11px] text-muted">
+              <p className="mt-1 font-mono text-xs text-muted">
                 <T es={c.country_name} en={countryEn(c.country_name)} locale={locale} /> ·{" "}
                 {c.year_start}
               </p>
@@ -87,7 +87,7 @@ export function ContractorsShowcase({ locale }: { locale: "es" | "en" }) {
                 <T es={p.es} en={p.en} locale={locale} />
               </h3>
             </div>
-            <p className="mt-1 font-mono text-[11px] text-muted">
+            <p className="mt-1 font-mono text-xs text-muted">
               <T es={p.country_name} en={countryEn(p.country_name)} locale={locale} /> · {p.year}
             </p>
             <p className="mt-2 text-xs text-muted">{getResearcher(p.researcherId)!.name}</p>

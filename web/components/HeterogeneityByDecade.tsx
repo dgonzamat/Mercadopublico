@@ -20,7 +20,7 @@ const MUTED = "#615a4d";
 // Plano de dibujo (viewBox de aspecto fijo → escala uniforme, sin distorsión).
 const W = 360;
 const H = 150;
-const X0 = 22;
+const X0 = 36;
 const X1 = 340;
 const Y_TOP = 12; // heterogeneidad = 1.0
 const Y_BOT = 120; // heterogeneidad = 0.0
@@ -70,7 +70,7 @@ export function HeterogeneityByDecade({ locale = "en" }: { locale?: "es" | "en" 
               strokeDasharray={h === 0.5 ? "3 3" : undefined}
             />
             <text x={0} y={yFor(h) + 3} fontSize={8} fill={MUTED} className="font-mono">
-              {h * 100}
+              {h === 1 ? "100 %" : h * 100}
             </text>
           </g>
         ))}
@@ -94,7 +94,7 @@ export function HeterogeneityByDecade({ locale = "en" }: { locale?: "es" | "en" 
                 textAnchor="middle"
                 className="font-mono tabular-nums"
               >
-                {(p.heterogeneity * 100).toFixed(0)}
+                {`${(p.heterogeneity * 100).toFixed(0)} %`}
               </text>
             )}
             <text x={p.x} y={H - 4} fontSize={8} fill={MUTED} textAnchor="middle" className="font-mono">
@@ -103,7 +103,11 @@ export function HeterogeneityByDecade({ locale = "en" }: { locale?: "es" | "en" 
           </g>
         ))}
       </svg>
-
+      <figcaption className="max-w-2xl text-sm leading-relaxed text-muted">
+        {es
+          ? "Porcentaje medio, en los casos de cada década, que no se atribuye a una confusión ni a un fenómeno natural: suma la tecnología humana clasificada, la de otro Estado, lo no humano y lo indeterminado."
+          : "Average share, across each decade's cases, not attributed to a mistaken object or a natural phenomenon: it adds classified human technology, another state's technology, non-human and indeterminate."}
+      </figcaption>
     </figure>
   );
 }

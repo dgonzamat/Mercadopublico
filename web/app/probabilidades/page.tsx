@@ -209,7 +209,7 @@ export function ProbabilidadesView({ locale }: { locale: "es" | "en" }) {
                 {total > 0 && OBJECT_DETAILS[c.key as ProsaicKey] && (
                   <ul className="mt-3 grid grid-cols-1 gap-x-6 gap-y-1 sm:grid-cols-2">
                     {[...OBJECT_DETAILS[c.key as ProsaicKey]!, SOURCED_DETAIL, PENDING_REVIEW].filter((d) => (detailCount[c.key]?.[d.key] ?? 0) > 0).map((d) => (
-                      <li key={d.key} className="flex items-baseline justify-between gap-3 border-b border-border/60 py-1 font-mono text-[11px]">
+                      <li key={d.key} className="flex items-baseline justify-between gap-3 border-b border-border/60 py-1 font-mono text-xs">
                         <span className="text-text">
                           <T es={d.label} en={d.labelEn} locale={locale} />
                         </span>

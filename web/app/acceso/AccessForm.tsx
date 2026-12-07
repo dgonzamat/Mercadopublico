@@ -86,7 +86,7 @@ export function AccessForm() {
 
       <form onSubmit={submit} className="space-y-4">
         <label className="block space-y-1.5">
-          <span className="font-mono text-[11px] uppercase tracking-widest text-muted">
+          <span className="font-mono text-xs uppercase tracking-widest text-muted">
             <T es="Email" en="Email" />
           </span>
           <input
@@ -101,7 +101,7 @@ export function AccessForm() {
 
         {mode !== "magic" && (
           <label className="block space-y-1.5">
-            <span className="font-mono text-[11px] uppercase tracking-widest text-muted">
+            <span className="font-mono text-xs uppercase tracking-widest text-muted">
               <T es="Contraseña" en="Password" />
             </span>
             <input

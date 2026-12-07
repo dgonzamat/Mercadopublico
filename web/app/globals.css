@@ -51,6 +51,12 @@ body {
 html {
   overflow-x: hidden;
 }
+
+/* Sin palabras viudas: el navegador reparte las últimas líneas del párrafo y
+   equilibra los títulos (crítica Impeccable, dic 2026). Navegadores sin
+   soporte lo ignoran. */
+p, li, figcaption { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
 body {
   overflow-x: hidden;
 }

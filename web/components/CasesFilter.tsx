@@ -384,7 +384,7 @@ export function CasesFilter({
                   <span aria-hidden>{s.flag}</span>
                   <span className="min-w-0">
                     <span className="block truncate">{s.title}</span>
-                    {s.meta && <span className="block truncate font-mono text-[11px] text-muted">{s.meta}</span>}
+                    {s.meta && <span className="block truncate font-mono text-xs text-muted">{s.meta}</span>}
                   </span>
                 </a>
               </li>
