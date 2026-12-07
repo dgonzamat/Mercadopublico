@@ -105,7 +105,7 @@ export function MeceDonut({ rows, N, tone = "light", locale }: { rows: DonutDatu
                   <T es={activeRow.label} en={activeRow.labelEn} locale={locale} />
                 </span>
               </div>
-              <div className="mt-1 font-mono text-[11px] text-muted">
+              <div className="mt-1 font-mono text-xs text-muted">
                 <span className="font-semibold tabular-nums" style={{ color: activeRow.color }}>
                   {shares[activeRow.key]}%
                 </span>{" "}
@@ -205,14 +205,14 @@ export function MeceDonut({ rows, N, tone = "light", locale }: { rows: DonutDatu
               >
                 {shares[activeRow.key]}%
               </span>
-              <span className={`mt-1 font-mono text-[10px] leading-tight ${muted}`}>
+              <span className={`mt-1 font-mono text-xs leading-tight ${muted}`}>
                 <T es={activeRow.label} en={activeRow.labelEn} locale={locale} />
               </span>
             </>
           ) : (
             <>
               <span className={`font-mono text-4xl font-semibold tabular-nums ${txt}`}>{N}</span>
-              <span className={`mt-1 font-mono text-[10px] ${muted}`}>
+              <span className={`mt-1 font-mono text-xs ${muted}`}>
                 <T es="casos" en="cases" locale={locale} />
               </span>
             </>

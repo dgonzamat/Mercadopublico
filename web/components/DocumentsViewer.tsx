@@ -106,7 +106,7 @@ export function DocumentsViewer({ docs, locale, heading, priority }: {
                 <T locale={locale} es={doc.title} en={doc.title_en ?? doc.title} />
               </p>
               <DocDescription doc={doc} locale={locale} />
-              <p className="font-mono text-[11px] text-muted">
+              <p className="font-mono text-xs text-muted">
                 {[sourceLabel(doc, locale), licenseLabel(doc.license, locale)].filter(Boolean).join(" · ")}
                 {doc.fallbackUrl && (
                   <>
@@ -146,7 +146,7 @@ export function DocumentsViewer({ docs, locale, heading, priority }: {
                   <T locale={locale} es={doc.title} en={doc.title_en ?? doc.title} />
                 </p>
                 <DocDescription doc={doc} locale={locale} />
-                <p className="font-mono text-[11px] text-muted">
+                <p className="font-mono text-xs text-muted">
                   {[sourceLabel(doc, locale), licenseLabel(doc.license, locale)].filter(Boolean).join(" · ")}
                   {" · "}
                   <a
@@ -171,7 +171,7 @@ export function DocumentsViewer({ docs, locale, heading, priority }: {
             <T locale={locale} es={doc.title} en={doc.title_en ?? doc.title} />
           </p>
           <DocDescription doc={doc} locale={locale} />
-          <p className="font-mono text-[11px] text-muted">
+          <p className="font-mono text-xs text-muted">
             {doc.source && <>{sourceLabel(doc, locale)} · </>}
             <a
               href={doc.src}

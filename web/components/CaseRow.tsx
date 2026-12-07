@@ -58,8 +58,13 @@ export function CaseRow({
       <span className="cr-year">
         {year}
       </span>
+      {/* Letra y palabra: solo con el color, el tier no se leía (revisión
+          Impeccable, dic 2026). */}
       <span className={`cr-tier ${tierColor}`}>
-        {caseData.tier}
+        <strong className="font-semibold">{caseData.tier}</strong>{" "}
+        <span className="text-muted">
+          <T es={TIER_META[caseData.tier].plain} en={TIER_META[caseData.tier].plain_en} locale={locale} />
+        </span>
       </span>
     </LocaleLink>
   );

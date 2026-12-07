@@ -98,7 +98,7 @@ export function EntitiesView({ locale }: { locale: "es" | "en" }) {
                       <T es={f.name} en={f.name_en} locale={locale} />
                     </h3>
                   </div>
-                  <span className="bg-bg px-2 py-0.5 font-mono text-[10px] text-muted">
+                  <span className="bg-bg px-2 py-0.5 font-mono text-xs text-muted">
                     <T
                       es={`${count} ${count === 1 ? "caso" : "casos"}`}
                       en={`${count} ${count === 1 ? "case" : "cases"}`}
@@ -109,7 +109,7 @@ export function EntitiesView({ locale }: { locale: "es" | "en" }) {
                 <p className="mt-2 text-xs text-muted">
                   <T es={f.description} en={f.description_en} locale={locale} />
                 </p>
-                <p className="mt-2 font-mono text-[10px] text-tierB">
+                <p className="mt-2 font-mono text-xs text-tierB">
                   {origins.length === 0 ? (
                     <T
                       es="sin lectura de origen"
@@ -157,7 +157,7 @@ export function EntitiesView({ locale }: { locale: "es" | "en" }) {
                 <h3 className="text-base font-medium text-muted">
                   <T es={f.name} en={f.name_en} locale={locale} />
                 </h3>
-                <span className="bg-panel px-2 py-0.5 font-mono text-[10px] text-accent">
+                <span className="bg-panel px-2 py-0.5 font-mono text-xs text-accent">
                   <T es="0 casos" en="0 cases" locale={locale} />
                 </span>
               </div>

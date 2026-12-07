@@ -1,12 +1,11 @@
 import { TimelineByYear } from "@/components/TimelineByYear";
 import { Cta } from "@/components/Cta";
 import { HeroRadar } from "@/components/HeroRadar";
-import { CountUp } from "@/components/CountUp";
 import { HypothesesSnapshot } from "@/components/HypothesesSnapshot";
 import { InstagramLink } from "@/components/InstagramLink";
 import { PinterestLink } from "@/components/PinterestLink";
 import { T } from "@/components/T";
-import { Eyebrow, Lede, DisplayNumber } from "@/lib/typography";
+import { Lede } from "@/lib/typography";
 import { STATS } from "@/lib/siteStats";
 
 export const metadata = {
@@ -30,26 +29,19 @@ export default function HomePage() {
 
 export function HomeView({ locale }: { locale: "es" | "en" }) {
   return (
-    <div className="space-y-24 md:space-y-40">
+    <div className="space-y-16 md:space-y-24">
       {/* ────────── 1 · HERO (radar oscuro + count-up) ────────── */}
       <section className="full-bleed relative -mt-8 overflow-hidden bg-text">
         <HeroRadar contacts={STATS.cases} />
         <div className="relative z-10 mx-auto grid min-h-[100svh] max-w-6xl grid-cols-1 items-end gap-12 px-4 pb-20 pt-16 md:pt-28">
           <div className="max-w-2xl space-y-8">
-            <Eyebrow className="!text-bg/55">
-              <T
-                locale={locale}
-                es="UAP Codex · investigación abierta"
-                en="UAP Codex · open research"
-              />
-            </Eyebrow>
             <h1 className="font-display text-[clamp(2.75rem,7vw,5rem)] font-medium leading-[1.05] tracking-tight text-bg">
               <T
                 locale={locale}
                 es={
                   <>
                     <span className="text-accent-bright italic">
-                      <CountUp to={STATS.years} /> años
+                      {STATS.years} años
                     </span>{" "}
                     sin explicación oficial.
                   </>
@@ -57,7 +49,7 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
                 en={
                   <>
                     <span className="text-accent-bright italic">
-                      <CountUp to={STATS.years} /> years
+                      {STATS.years} years
                     </span>{" "}
                     without an official explanation.
                   </>
@@ -86,13 +78,12 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
                   es="Cuántos casos siguen sin explicación"
                   en="How likely each explanation is"
                 />
-                <span aria-hidden>→</span>
               </Cta>
             </div>
             {/* Social · Instagram. Tono "dark" por el hero oscuro (D1 contraste);
                 target 44px en el componente (D4). */}
             <div className="flex items-center gap-3 pt-2">
-              <span className="font-mono text-[11px] text-bg/55">
+              <span className="text-xs text-bg/55">
                 <T locale={locale} es="Síguenos" en="Follow" />
               </span>
               <InstagramLink tone="dark" locale={locale} />
@@ -102,65 +93,27 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
         </div>
       </section>
 
-      {/* ────────── 2 · EL ALCANCE (big numbers + CTA) ────────── */}
+      {/* ────────── 2 · EL ALCANCE (una frase con las cifras, sin franja de números) ────────── */}
       <section className="border-y-2 border-text/15 py-16 md:py-24">
-        <div className="space-y-4">
-          <Eyebrow>
-            <T locale={locale} es="El alcance" en="The scope" />
-          </Eyebrow>
-          <h2 className="max-w-3xl font-display text-2xl font-medium leading-snug text-text md:text-3xl">
+        <div className="max-w-3xl space-y-6">
+          <h2 className="font-display text-2xl font-medium leading-snug text-text md:text-3xl">
             <T
               locale={locale}
               es="Una colección documentada de evidencia, caso por caso."
               en="A documented collection of evidence, case by case."
             />
           </h2>
-        </div>
-        <div className="mt-10 grid grid-cols-3 gap-4 md:mt-12 md:gap-8">
-          <BigStat
-            locale={locale}
-            number={STATS.cases}
-            es={{
-              label: "Casos institucionales",
-              sub: `Y ${STATS.documents} documentos oficiales que los respaldan`,
-            }}
-            en={{
-              label: "Institutional cases",
-              sub: `Plus ${STATS.documents} official documents that back them`,
-            }}
-          />
-          <BigStat
-            locale={locale}
-            number={STATS.years}
-            es={{
-              label: "Años de fenómeno",
-              sub: "Más tiempo del que duró toda la Guerra Fría (1947–1991)",
-            }}
-            en={{
-              label: "Years of phenomenon",
-              sub: "Longer than the entire Cold War (1947–1991)",
-            }}
-          />
-          <BigStat
-            locale={locale}
-            number={STATS.countries}
-            es={{
-              label: "Países con registros",
-              sub: "Todos los continentes salvo la Antártida",
-            }}
-            en={{
-              label: "Countries with records",
-              sub: "Every continent except Antarctica",
-            }}
-          />
-        </div>
-        <div className="mt-12 flex flex-wrap gap-4">
-          <Cta href="/atlas" variant="secondary">
+          <Lede>
             <T
               locale={locale}
-              es={`Ver el mapa global · ${STATS.countries} países →`}
-              en={`See the global map · ${STATS.countries} countries →`}
+              es={`${STATS.cases} casos de ${STATS.countries} países, de ${STATS.startYear} a ${STATS.endYear}, respaldados por ${STATS.documents} documentos oficiales. Hay registros en todos los continentes salvo la Antártida.`}
+              en={`${STATS.cases} cases from ${STATS.countries} countries, from ${STATS.startYear} to ${STATS.endYear}, backed by ${STATS.documents} official documents. There are records on every continent except Antarctica.`}
             />
+          </Lede>
+        </div>
+        <div className="mt-10 flex flex-wrap gap-4">
+          <Cta href="/atlas" variant="secondary">
+            <T locale={locale} es="Ver el mapa global" en="See the global map" />
           </Cta>
         </div>
       </section>
@@ -174,20 +127,12 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
                 locale={locale}
                 es={
                   <>
-                    Los UAP{" "}
-                    <span className="pr-[0.12em] text-accent-bright italic">
-                      no son una sola cosa
-                    </span>
-                    : son varias, mezcladas bajo la misma etiqueta.
+                    Los UAP no son una sola cosa: son varias, mezcladas bajo la misma etiqueta.
                   </>
                 }
                 en={
                   <>
-                    UAP{" "}
-                    <span className="pr-[0.12em] text-accent-bright italic">
-                      are not one single thing
-                    </span>
-                    : they are several, mixed under the same label.
+                    UAP are not one single thing: they are several, mixed under the same label.
                   </>
                 }
               />
@@ -206,8 +151,8 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
             >
               <T
                 locale={locale}
-                es="Cómo se reparte el archivo entre explicaciones →"
-                en="How the archive splits among the explanations →"
+                es="Cómo se reparte el archivo entre explicaciones"
+                en="How the archive splits among the explanations"
               />
             </Cta>
           </div>
@@ -217,26 +162,17 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
             separada por un border sutil en vez de un hueco crema entre dos bloques negros. */}
         <div className="mx-auto mt-20 max-w-6xl space-y-10 border-t border-bg/20 px-4 pt-16 md:mt-28 md:pt-20">
           <div className="space-y-6">
-            <p className="font-mono text-xs text-bg/60">
-              <T
-                locale={locale}
-                es="Distribución temporal"
-                en="Temporal distribution"
-              />
-            </p>
             <h2 className="font-display text-3xl font-medium leading-tight text-bg md:text-5xl">
               <T
                 locale={locale}
                 es={
                   <>
-                    El archivo es más denso donde los gobiernos{" "}
-                    <span className="text-accent-bright italic">abrieron</span> sus expedientes.
+                    El archivo es más denso donde los gobiernos abrieron sus expedientes.
                   </>
                 }
                 en={
                   <>
-                    The archive is densest where governments{" "}
-                    <span className="text-accent-bright italic">opened</span> their files.
+                    The archive is densest where governments opened their files.
                   </>
                 }
               />
@@ -246,12 +182,12 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
                 locale={locale}
                 es={
                   <>
-                    En los años <strong className="text-accent-bright">cincuenta</strong>, la mayoría de los casos sale de los expedientes de Blue Book, el proyecto de la Fuerza Aérea de EE. UU.; desde <strong className="text-accent-bright">2020</strong>, de las entregas de la AARO y de PURSUE. Por eso la altura de cada barra mide, sobre todo, cuántos registros se han publicado de esa década.
+                    En los años <strong className="font-semibold text-bg">cincuenta</strong>, la mayoría de los casos sale de los expedientes de Blue Book, el proyecto de la Fuerza Aérea de EE. UU.; desde <strong className="font-semibold text-bg">2020</strong>, de las entregas de la AARO y de PURSUE. Por eso la altura de cada barra mide, sobre todo, cuántos registros se han publicado de esa década.
                   </>
                 }
                 en={
                   <>
-                    In the <strong className="text-accent-bright">1950s</strong>, most cases come from the files of Project Blue Book, the US Air Force project; since <strong className="text-accent-bright">2020</strong>, from AARO and the PURSUE releases. So the height of each bar mostly measures how many records from that decade have been published.
+                    In the <strong className="font-semibold text-bg">1950s</strong>, most cases come from the files of Project Blue Book, the US Air Force project; since <strong className="font-semibold text-bg">2020</strong>, from AARO and the PURSUE releases. So the height of each bar mostly measures how many records from that decade have been published.
                   </>
                 }
               />
@@ -261,41 +197,13 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
           <Cta href="/cases" variant="secondary" onDark>
             <T
               locale={locale}
-              es={`Caminar los ${STATS.cases} casos en orden cronológico →`}
-              en={`Walk the ${STATS.cases} cases chronologically →`}
+              es={`Recorrer los ${STATS.cases} casos en orden cronológico`}
+              en={`Walk the ${STATS.cases} cases chronologically`}
             />
           </Cta>
         </div>
       </section>
 
-    </div>
-  );
-}
-
-function BigStat({
-  number,
-  es,
-  en,
-  locale,
-}: {
-  number: number;
-  es: { label: string; sub: string };
-  en: { label: string; sub: string };
-  locale: "es" | "en";
-}) {
-  return (
-    <div className="space-y-3">
-      <DisplayNumber className="text-[clamp(2.5rem,12vw,9rem)] text-accent">
-        {number}
-      </DisplayNumber>
-      <div className="space-y-1 border-t border-text/20 pt-2">
-        <p className="text-sm font-semibold leading-snug text-text md:text-lg">
-          <T locale={locale} es={es.label} en={en.label} />
-        </p>
-        <p className="hidden font-mono text-xs text-muted md:block">
-          <T locale={locale} es={es.sub} en={en.sub} />
-        </p>
-      </div>
     </div>
   );
 }

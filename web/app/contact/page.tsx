@@ -47,7 +47,7 @@ export default function ContactPage() {
         href={`mailto:${CONTACT_EMAIL}`}
         className="group flex min-h-[160px] flex-col justify-between border-2 border-text p-6 hover:bg-text hover:text-bg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
       >
-        <span className="font-mono text-[11px] text-muted group-hover:text-bg/70">
+        <span className="font-mono text-xs text-muted group-hover:text-bg/70">
           <T es="Email" en="Email" />
         </span>
         <span className="font-display text-2xl font-medium leading-tight text-text group-hover:text-bg md:text-3xl">
@@ -67,7 +67,7 @@ export default function ContactPage() {
         rel="me noopener noreferrer"
         className="group flex min-h-[160px] flex-col justify-between border-2 border-text p-6 hover:bg-text hover:text-bg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
       >
-        <span className="font-mono text-[11px] text-muted group-hover:text-bg/70">
+        <span className="font-mono text-xs text-muted group-hover:text-bg/70">
           Instagram
         </span>
         <span className="font-display text-2xl font-medium leading-tight text-text group-hover:text-bg md:text-3xl">
@@ -87,7 +87,7 @@ export default function ContactPage() {
         rel="me noopener noreferrer"
         className="group flex min-h-[160px] flex-col justify-between border-2 border-text p-6 hover:bg-text hover:text-bg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
       >
-        <span className="font-mono text-[11px] text-muted group-hover:text-bg/70">
+        <span className="font-mono text-xs text-muted group-hover:text-bg/70">
           Pinterest
         </span>
         <span className="font-display text-2xl font-medium leading-tight text-text group-hover:text-bg md:text-3xl">

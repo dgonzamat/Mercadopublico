@@ -144,10 +144,10 @@ export function ProbabilidadesView({ locale }: { locale: "es" | "en" }) {
       <H1>
         <T es="Qué explica cada caso" en="What explains each case" locale={locale} />
       </H1>
-      <Lede>
+      <Lede className="mt-6">
         <T
-          es={<>Los {incidents} incidentes del archivo, cada uno en su explicación más probable. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">Cómo se calcula →</LocaleLink></span></>}
-          en={<>The archive&apos;s {incidents} incidents, each under its most likely explanation. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">How it is calculated →</LocaleLink></span></>}
+          es={<>Los {incidents} incidentes del archivo, cada uno en su explicación más probable. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">Cómo se calcula</LocaleLink></span></>}
+          en={<>The archive&apos;s {incidents} incidents, each under its most likely explanation. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">How it is calculated</LocaleLink></span></>}
           locale={locale}
         />
       </Lede>
@@ -209,7 +209,7 @@ export function ProbabilidadesView({ locale }: { locale: "es" | "en" }) {
                 {total > 0 && OBJECT_DETAILS[c.key as ProsaicKey] && (
                   <ul className="mt-3 grid grid-cols-1 gap-x-6 gap-y-1 sm:grid-cols-2">
                     {[...OBJECT_DETAILS[c.key as ProsaicKey]!, SOURCED_DETAIL, PENDING_REVIEW].filter((d) => (detailCount[c.key]?.[d.key] ?? 0) > 0).map((d) => (
-                      <li key={d.key} className="flex items-baseline justify-between gap-3 border-b border-border/60 py-1 font-mono text-[11px]">
+                      <li key={d.key} className="flex items-baseline justify-between gap-3 border-b border-border/60 py-1 font-mono text-xs">
                         <span className="text-text">
                           <T es={d.label} en={d.labelEn} locale={locale} />
                         </span>

@@ -107,15 +107,14 @@ export function SiteFooter() {
         </div>
 
         <p
-          className="border-t border-text/15 pt-6 font-mono text-xs text-muted"
-          title={locale === "es" ? "Versión desplegada (número de PR mergeado)" : "Deployed version (merged PR number)"}
+          className="border-t border-text/15 pt-6 text-xs text-muted"
+          title={locale === "es" ? `Versión desplegada: ${BUILD_VERSION} (número de PR mergeado)` : `Deployed version: ${BUILD_VERSION} (merged PR number)`}
         >
           <T
             es="UAP Codex · análisis institucional · 1947–2026"
             en="UAP Codex · institutional analysis · 1947–2026"
             locale={locale}
-          />{" "}
-          · {BUILD_VERSION}
+          />
         </p>
       </div>
     </footer>

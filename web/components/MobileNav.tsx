@@ -341,14 +341,14 @@ export function MobileNav({ dark = false }: { dark?: boolean } = {}) {
               {/* SOCIAL — Instagram visible en mobile (el del hero queda bajo
                   el pliegue). Drawer oscuro → tono "dark". */}
               <div className="mt-12 flex items-center gap-3 border-t border-bg/15 pt-5">
-                <span className="font-mono text-[11px] uppercase tracking-widest text-bg/60">
+                <span className="font-mono text-xs uppercase tracking-widest text-bg/60">
                   <T es="Síguenos" en="Follow" locale={tLocale} />
                 </span>
                 <InstagramLink tone="dark" locale={locale} />
                 <PinterestLink tone="dark" locale={locale} />
               </div>
 
-              <p className="mt-6 font-mono text-[11px] uppercase tracking-widest text-bg/60">
+              <p className="mt-6 font-mono text-xs uppercase tracking-widest text-bg/60">
                 <T
                   es="UAP Codex · análisis institucional · 1947–2026"
                   en="UAP Codex · institutional analysis · 1947–2026"
