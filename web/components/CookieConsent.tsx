@@ -73,8 +73,8 @@ export function CookieConsent() {
       aria-label={chromeLocale(pathname) === "es" ? "Consentimiento de cookies" : "Cookie consent"}
       className="fixed inset-x-0 bottom-0 z-50 border-t-2 border-text bg-panel"
     >
-      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm leading-snug text-muted">
+      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-2 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-xs leading-snug text-muted sm:text-sm">
           <T
             es="Usamos Google Analytics para medir visitas. No guardamos cookies ni datos personales hasta que aceptes; tu decisión se guarda en este dispositivo."
             en="We use Google Analytics to measure visits. We store no cookies or personal data until you accept; your choice is saved on this device."

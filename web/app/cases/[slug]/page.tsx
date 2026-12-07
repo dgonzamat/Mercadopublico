@@ -337,6 +337,9 @@ export async function CaseDetailPage(
         ]}
       />
     <article className="mx-auto max-w-3xl space-y-16 py-4 md:space-y-32">
+      {/* Ruta y cabecera juntas: con el space-y-32 del artículo quedaban ~130 px
+          vacíos entre «Inicio › Casos» y el título (revisiones de diseño, dic 2026). */}
+      <div className="space-y-8">
       <div className="flex items-center justify-between gap-4">
         <Breadcrumb
           locale={locale}
@@ -362,7 +365,7 @@ export async function CaseDetailPage(
             {c.category === "document" ? "" : String(c.num).padStart(2, "0")}
           </span>
           <div className="space-y-3">
-            <p className="font-mono text-xs text-muted">
+            <p className="text-sm text-muted">
               {c.flag && <span aria-hidden className="mr-2 tracking-normal">{c.flag}</span>}
               {year}
               <span className="mx-2 text-text/30">·</span>
@@ -440,7 +443,7 @@ export async function CaseDetailPage(
           )}
           {!isLinkedDoc && (
             <LocaleLink href="/about#tiers" className="ml-auto font-sans text-xs text-accent underline-offset-4 hover:underline">
-              <T locale={locale} es="¿Qué significan? →" en="What do they mean? →" />
+              <T locale={locale} es="¿Qué significan?" en="What do they mean?" />
             </LocaleLink>
           )}
         </p>
@@ -468,6 +471,7 @@ export async function CaseDetailPage(
           </section>
         )}
       </header>
+      </div>
 
       {/* Bloque 4 · la prueba del caso: lo que registró el suceso (vídeo del
           sensor, foto o dibujo del objeto), hasta dos, antes del relato. */}
@@ -736,8 +740,8 @@ export async function CaseDetailPage(
                   className="inline-flex min-h-[44px] items-center border-2 border-accent bg-bg px-4 py-2 font-mono text-sm text-accent transition-colors hover:bg-accent hover:text-bg"
                 >
                   <T locale={locale}
-                    es={`Caso similar expandido →`}
-                    en={`Expanded similar case →`}
+                    es={`Caso similar expandido`}
+                    en={`Expanded similar case`}
                   />
                 </LocaleLink>
               )}

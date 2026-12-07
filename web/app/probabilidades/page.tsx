@@ -144,10 +144,10 @@ export function ProbabilidadesView({ locale }: { locale: "es" | "en" }) {
       <H1>
         <T es="Qué explica cada caso" en="What explains each case" locale={locale} />
       </H1>
-      <Lede>
+      <Lede className="mt-6">
         <T
-          es={<>Los {incidents} incidentes del archivo, cada uno en su explicación más probable. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">Cómo se calcula →</LocaleLink></span></>}
-          en={<>The archive&apos;s {incidents} incidents, each under its most likely explanation. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">How it is calculated →</LocaleLink></span></>}
+          es={<>Los {incidents} incidentes del archivo, cada uno en su explicación más probable. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">Cómo se calcula</LocaleLink></span></>}
+          en={<>The archive&apos;s {incidents} incidents, each under its most likely explanation. <span className="text-base"><LocaleLink href="/about#non-exclusive" className="text-accent underline-offset-4 hover:underline">How it is calculated</LocaleLink></span></>}
           locale={locale}
         />
       </Lede>

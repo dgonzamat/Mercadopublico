@@ -204,8 +204,8 @@ export function CasesView({ locale }: { locale: "es" | "en" }) {
             <span className="hidden w-16 text-right sm:inline">
               <T es="Año" en="Year" locale={locale} />
             </span>
-            <span className="w-12 text-right">
-              <T es="Evid." en="Evid." locale={locale} />
+            <span className="w-20 text-right sm:w-24">
+              <T es="Evidencia" en="Evidence" locale={locale} />
             </span>
           </div>
           {eras.map(({ era, eraCases }) => {

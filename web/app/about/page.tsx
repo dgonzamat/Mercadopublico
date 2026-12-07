@@ -108,7 +108,7 @@ export function AboutView({ locale }: { locale: "es" | "en" }) {
       </aside>
 
       <article className="space-y-16">
-        <header className="space-y-4">
+        <header className="space-y-6">
           <Eyebrow><T es="Metodología" en="Method" locale={locale} /></Eyebrow>
           <H1><T es="Las reglas del juego" en="The rules of the game" locale={locale} /></H1>
           <Lede className="text-muted">
