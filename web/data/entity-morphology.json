@@ -75,7 +75,7 @@
     "name_en": "Asserted, not described",
     "description": "El caso sostiene que hubo una entidad (un cuerpo recuperado, un ocupante en custodia), pero no describe ninguna forma. Es la respuesta más común cuando la afirmación llega por vía institucional o de segunda mano, y por eso vale la pena poder listarla.",
     "description_en": "The case asserts there was an entity (a recovered body, an occupant in custody) but describes no form at all. It is the most common answer when the claim arrives through institutional or secondhand channels, which is why it is worth being able to list.",
-    "color": "#615a4d",
+    "color": "#545a60",
     "present": true,
     "readsToward": []
   },

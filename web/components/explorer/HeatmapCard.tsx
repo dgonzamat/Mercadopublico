@@ -18,10 +18,10 @@ import { CardActions } from "./KpiCard";
 function cellColor(value: number, max: number): string {
   if (max <= 0 || value <= 0) return "transparent";
   const t = value / max; // 0..1
-  // bg #f7f2e8 → accent #c41e3a
-  const r = Math.round(247 + (196 - 247) * t);
-  const g = Math.round(242 + (30 - 242) * t);
-  const b = Math.round(232 + (58 - 232) * t);
+  // bg #f2f3f1 → accent #c41e3a
+  const r = Math.round(242 + (196 - 242) * t);
+  const g = Math.round(243 + (30 - 243) * t);
+  const b = Math.round(241 + (58 - 241) * t);
   return `rgb(${r}, ${g}, ${b})`;
 }
 
@@ -107,7 +107,7 @@ export function HeatmapCard({
                       <td
                         key={x}
                         className="h-7 min-w-7 border border-bg/40 text-center tabular-nums"
-                        style={{ backgroundColor: cellColor(v, max), color: v / max > 0.55 ? "#f7f2e8" : "#1a1a1a" }}
+                        style={{ backgroundColor: cellColor(v, max), color: v / max > 0.55 ? "#f2f3f1" : "#1a1a1a" }}
                         title={`${y} · ${x}: ${v}`}
                       >
                         {v > 0 ? v : ""}

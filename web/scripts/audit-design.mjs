@@ -102,7 +102,7 @@ for (const [key, token] of [["S", "tierS"], ["A", "tierA"], ["B", "tierB"]]) {
 // Subsume el guard del viejo #b86b1f: cualquier hex no-token rompe el build.
 const TOKEN_VALUES = new Set(Object.values(tokens));
 const HEX_ALLOWLIST = new Set([
-  "#e8e4da", // fondo del canvas Leaflet (WorldMap) — base de mapa decorativa, no es token de texto
+  "#e4e6e3", // fondo del canvas Leaflet (WorldMap) — base de mapa decorativa, no es token de texto
   // Paleta categórica de data-viz (ChartCard): tras los tokens de marca se
   // necesitan colores distinguibles adicionales para series múltiples.
   "#3a7d44", // verde — serie 6

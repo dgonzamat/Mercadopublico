@@ -15,7 +15,7 @@ import { meceByDecade } from "@/lib/meceModel";
  */
 const ACCENT = "#c41e3a";
 const INK = "#1a1a1a";
-const MUTED = "#615a4d";
+const MUTED = "#545a60";
 
 // Plano de dibujo (viewBox de aspecto fijo → escala uniforme, sin distorsión).
 const W = 360;
