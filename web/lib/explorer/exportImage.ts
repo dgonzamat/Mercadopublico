@@ -4,7 +4,7 @@
  * bundle inicial y sin romper el export estático.
  */
 
-const BG = "#f7f2e8"; // token `bg` del tema
+const BG = "#f2f3f1"; // token `bg` del tema
 
 function triggerDownload(dataUrl: string, filename: string) {
   const a = document.createElement("a");

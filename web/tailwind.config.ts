@@ -8,15 +8,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#f7f2e8",
-        panel: "#ede6d4",
-        "surface-2": "#dfd5be",
-        border: "#c4b89d",
+        bg: "#f2f3f1",
+        panel: "#e7e9e5",
+        "surface-2": "#d9dcd6",
+        border: "#bcc1b9",
         text: "#1a1a1a",
-        // Oscurecido desde #6b6356: en surface-2 daba 4.06:1 (bajo AA). Ahora
-        // 4.68:1 sobre surface-2, 5.48 panel, 6.11 bg — AA en las tres
-        // superficies, manteniendo la jerarquía muted (2.55:1 vs text).
-        muted: "#615a4d",
+        // Gris neutro (dic 2026, fondo gris claro en vez de crema): 5.04:1
+        // sobre surface-2, 5.71 panel, 6.27 bg — AA en las tres superficies,
+        // manteniendo la jerarquía muted (2.49:1 vs text).
+        muted: "#545a60",
         accent: "#c41e3a",
         // CC-1 · mismo matiz, más luz — para text-accent sobre bg-text (5.4:1 AA)
         "accent-bright": "#ee6075",

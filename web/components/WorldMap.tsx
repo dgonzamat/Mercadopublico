@@ -231,7 +231,7 @@ export default function WorldMap({
           // vez de un nodo SVG por marcador. Baja drásticamente el uso de
           // memoria/DOM y evita el crash del renderer en móviles con poca RAM.
           preferCanvas
-          style={{ height: "100%", width: "100%", background: "#e8e4da" }}
+          style={{ height: "100%", width: "100%", background: "#e4e6e3" }}
         >
           {/* Basemap gris claro de Esri, sin clave de API.
             *
@@ -294,7 +294,7 @@ export default function WorldMap({
               key={`cryptid-${c.id}`}
               center={[c.location.lat, c.location.lng]}
               radius={7}
-              pathOptions={{ color: "#c41e3a", fillColor: "#f7f2e8", fillOpacity: 1, weight: 3 }}
+              pathOptions={{ color: "#c41e3a", fillColor: "#f2f3f1", fillOpacity: 1, weight: 3 }}
               eventHandlers={{
                 click: () => {
                   router.push(`${locale === "es" ? "/es" : ""}/cryptids/${c.id}/`);

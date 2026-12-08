@@ -17,7 +17,7 @@ export default function manifest(): MetadataRoute.Manifest {
     // "browser" (no "standalone"): es un sitio de lectura, no una app.
     // Evita el prompt de instalación PWA en móvil; conserva ícono y theme-color.
     display: "browser",
-    background_color: "#f7f2e8",
+    background_color: "#f2f3f1",
     theme_color: "#c41e3a",
     lang: "en",
     icons: [

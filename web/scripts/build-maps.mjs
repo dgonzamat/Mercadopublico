@@ -66,7 +66,7 @@ const cases = fs.readdirSync(casesDir).filter((f) => f.endsWith(".json"))
   .map((f) => JSON.parse(fs.readFileSync(path.join(casesDir, f), "utf8")));
 
 // Tokens del sitio (tailwind.config.ts).
-const C = { bg: "#f7f2e8", panel: "#ede6d4", border: "#c4b89d", text: "#1a1a1a", muted: "#615a4d", accent: "#c41e3a", sea: "#dde3e1" };
+const C = { bg: "#f2f3f1", panel: "#e7e9e5", border: "#bcc1b9", text: "#1a1a1a", muted: "#545a60", accent: "#c41e3a", sea: "#dde3e1" };
 const R_EARTH = 6371;
 const W = 640, H = 360;
 const RADIUS_KM = 450;

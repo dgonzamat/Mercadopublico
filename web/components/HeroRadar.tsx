@@ -85,11 +85,11 @@ export function HeroRadar({
       for (let k = 1; k <= 5; k++) {
         ctx.beginPath();
         ctx.arc(cx, cy, (maxR * k) / 5, 0, Math.PI * 2);
-        ctx.strokeStyle = `rgba(247,242,232,${0.05 * appear})`;
+        ctx.strokeStyle = `rgba(242,243,241,${0.05 * appear})`;
         ctx.stroke();
       }
       // crosshair
-      ctx.strokeStyle = `rgba(247,242,232,${0.05 * appear})`;
+      ctx.strokeStyle = `rgba(242,243,241,${0.05 * appear})`;
       ctx.beginPath();
       ctx.moveTo(cx - maxR, cy);
       ctx.lineTo(cx + maxR, cy);
@@ -151,7 +151,7 @@ export function HeroRadar({
           const on = 0.12 + 0.85 * c.lit;
           ctx.beginPath();
           ctx.arc(x, y, 1.7 + 1.8 * c.lit, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(247,242,232,${on * appear})`;
+          ctx.fillStyle = `rgba(242,243,241,${on * appear})`;
           ctx.fill();
         }
       }

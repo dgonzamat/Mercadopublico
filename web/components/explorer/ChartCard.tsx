@@ -41,10 +41,10 @@ const COLORS = {
   tierS: "#8b0000",
   tierA: "#9c5a18",
   tierB: "#1e4f8b",
-  muted: "#615a4d",
+  muted: "#545a60",
   text: "#1a1a1a",
-  border: "#c4b89d",
-  panel: "#ede6d4",
+  border: "#bcc1b9",
+  panel: "#e7e9e5",
 };
 // Colores categóricos extra para series (más allá de los tokens de marca).
 // Allowlisteados en scripts/audit-design.mjs como paleta de data-viz.
