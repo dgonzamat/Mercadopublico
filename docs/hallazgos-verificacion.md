@@ -1449,3 +1449,15 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kolmjarv-1946 | cifra/hora | BAJA (000718): Malmberg no fijó el punto de impacto (área de unos 20 × 20 m); las piedras con lodo son observación suya, no del FOA ni de los ingenieros | no |
 | kolmjarv-1946 | clasificación | Dos pasos (8 dic 2026): el orquestador propuso indet 0,28→0,24 y adversaria 0,06→0,10 por el perfil V-1 de D099; el segundo agente acepta bajar indet pero reparte: adversaria 0,08 y mundano_natural 0,62, porque la búsqueda descartó con «största säkerhet» metal de más de 0,25 m², la tasa de D099 es ~1 % de casi mil avisos y hay trombas documentadas en el valle el mismo día. Tier A y `sin_propuesta` confirmados; probability 32→28 | no |
 | kolmjarv-1946 | lectura | Pendiente: el lector ciego no pudo correr en la nube (Claude Code sin credencial en el contenedor, 8 dic 2026) | no |
+| pereslavl-1990 | atribución | La pregunta sobre el predecesor destituido tras Rust era del entrevistador Moroz, no un recuerdo de Tretiak; «formidable capacities for retaliation», no «capacidades desconocidas» (FB PN 91-003, p. 2) | no |
+| pereslavl-1990 | omisión | La FBIS dice que Tretiak afirmó que el objeto «could be observed on a radar screen»; la ficha quitaba «de radar» y alisaba la contradicción (FB PN 91-003, p. 2) | no |
+| pereslavl-1990 | omisión | Máltsev no solo se dijo no especialista: escribió que «terrestrial machines could hardly have any such capabilities» (FB PN 90-123, p. 4) | no |
+| pereslavl-1990 | omisión | Tretiak negó que la PVO detectara los ovnis de cinco casos de observación masiva justo antes de citar este (FB PN 91-003, p. 1) | no |
+| pereslavl-1990 | cifra/hora | «Las mismas horas» seguido de que las horas difieren | no |
+| pereslavl-1990 | cifra/hora | Distancias del objeto de 40 a 100 km (30 a 50 era el avión; 20 km, el acercamiento) | no |
+| pereslavl-1990 | cifra/hora | El viraje y el resplandor como de aurora fueron antes del acercamiento a 500-600 m, no después (FB PN 90-123, p. 3) | no |
+| pereslavl-1990 | cifra/hora | La FB PN 90-123 no fue desclasificada: era UNCLASSIFIED, «Approved for Release 2/2010», con la fecha en blanco | no |
+| pereslavl-1990 | atribución | Huneeus dice que la foto es «of» la carretera de Yaroslavl, no tomada en ella | no |
+| pereslavl-1990 | atribución | En Huneeus, las 21:38 son la orden de alerta, no la de despegue | no |
+| pereslavl-1990 | omisión | «Militares identificados en varios puestos» choca con que los extractos no dicen desde dónde miraba cada capitán | no |
+| pereslavl-1990 | clasificación | El verificador ve un argumento para S (precisiones 3 y 11: mira fijada en la radiación a las 22:05, el mismo minuto que el puesto de radar); se mantiene A porque Tretiak niega el registro y los partes solo se conocen por extractos traducidos (precisión 2) | no |
