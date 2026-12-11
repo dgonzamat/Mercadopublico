@@ -1501,3 +1501,18 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | londres-aeropuerto-1959 | atribución | No consta a quién responde Ward: entre la réplica de De Freitas y su respuesta está la línea de Bennett | no |
 | londres-aeropuerto-1959 | cifra/hora | «Dos frases de un ministro»: son tres más la réplica | no |
 | londres-aeropuerto-1959 | léxico/voz | Inglés: «7.25 to 7.45» al estilo británico → «7:25 to 7:45 p.m.» | no |
+| sendai-globo-2020 | atribución | MEDIA (whyMatters): daba al ministerio el vínculo con Sendai, que hacen Jiji y The Japan Times; el comunicado del 14 feb 2023 no nombra Sendai | no |
+| sendai-globo-2020 | atribución | MEDIA (AFP): Suga «descartó que fuera de fabricación extranjera»; AFP dice que desestimó que fuera obra de gobiernos extranjeros, y «the government was aware», no «he» | no |
+| sendai-globo-2020 | cifra/hora | MEDIA (Reuters, ITmedia): el resumen invertía la estructura; la cruz con hélices cuelga del globo | no |
+| sendai-globo-2020 | cifra/hora | MEDIA (JMA): «今朝の夜が明ける頃» fecha la bola al amanecer, no las consultas; la divergencia de horas con The Japan Times nacía de esa lectura | no |
+| sendai-globo-2020 | omisión | MEDIA (ITmedia, JBpress): faltaban el Observatorio y el observatorio meteorológico («観測気球») y la tesis de un aparato de EE. UU.; «encaja» pasa a «es compatible, aunque no la prueba» | no |
+| sendai-globo-2020 | atribución | MEDIA (AFP): la cita de Higashino omitía «scientific observations» y quedaba inclinada al espionaje | no |
+| sendai-globo-2020 | atribución | BAJA: coronavirus y Godzilla los menciona el mismo usuario, que no bromea | no |
+| sendai-globo-2020 | atribución | BAJA: «no se había intentado recuperarlo» es de Reuters, no del funcionario | no |
+| sendai-globo-2020 | ausencia | BAJA (JBpress): «porque había derivado» no está en la fuente; se perdió en parte por las nubes | no |
+| sendai-globo-2020 | léxico/voz | BAJA (transcripción de Miyagi, 29 jun): Murai dijo «気味が悪かった», no «mala espina»; se añade la transcripción como fuente | no |
+| sendai-globo-2020 | atribución | BAJA: whyMatters decía que The Japan Times nombró Sendai; la ficha dice Miyagi | no |
+| sendai-globo-2020 | léxico/voz | BAJA (MoD): «lanzados» → «que China hizo volar» (飛行させた) | no |
+| sendai-globo-2020 | cifra/hora | BAJA (AFP): la etiqueta dice «otros», no «muchos», y no reproduce caracteres japoneses | no |
+| sendai-globo-2020 | léxico/voz | BAJA: citas en inglés sin glosa en el ES de evidence 2 y 8 | no |
+| sendai-globo-2020 | cifra/hora | BAJA: «lo vio una ciudad entera»; las fuentes dicen «residents» | no |
