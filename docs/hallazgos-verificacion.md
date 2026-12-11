@@ -1516,3 +1516,22 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | sendai-globo-2020 | cifra/hora | BAJA (AFP): la etiqueta dice «otros», no «muchos», y no reproduce caracteres japoneses | no |
 | sendai-globo-2020 | léxico/voz | BAJA: citas en inglés sin glosa en el ES de evidence 2 y 8 | no |
 | sendai-globo-2020 | cifra/hora | BAJA: «lo vio una ciudad entera»; las fuentes dicen «residents» | no |
+| rincon-del-doll-1991 | omisión | ALTA (LIMF, tablas 1–3, pp. 102–103): se presentaba como objeción a la Salyut que el LIMF la encuadre también en ASTM A 693 S46500, pero la muestra cae dentro de la GOST y fuera de la ASTM en Ni, Mo y Ti | no |
+| rincon-del-doll-1991 | atribución | MEDIA (CIAE pp. 91–92): el CIAE pone las dos muestras junto a la GOST; solo dice que encaja la de Brussa | no |
+| rincon-del-doll-1991 | atribución | MEDIA (CIAE p. 88): la recogida de Salcedo en el cráter es condicional («habría sido recogida») y viene del libro de Agostinelli (2009); El Heraldo no nombra paraje ni a Salcedo | no |
+| rincon-del-doll-1991 | atribución | MEDIA (Visión Ovni): «no se ve a simple vista» es un pie sin firma; Pérez Simondini escribió que no depende de la cámara, en tensión con la frase de los megapíxeles | no |
+| rincon-del-doll-1991 | léxico/voz | BAJA (INTEMA): «no se ajusta exactamente a ningún grado», no «no coincide con ningún grado» | no |
+| rincon-del-doll-1991 | atribución | BAJA (Inexplicata): Burgos no dice expresamente que el fragmento analizado fuera el del museo | no |
+| rincon-del-doll-1991 | atribución | BAJA (CIAE): que Llorente leyó el informe del INTEMA lo cuenta el CIAE («nos comentó»), no el anexo 2 | no |
+| rincon-del-doll-1991 | cifra/hora | BAJA: afiliación de McDowell en presente; se retiró en mayo de 2026 | no |
+| rincon-del-doll-1991 | omisión | BAJA (El Heraldo): «no se rompe ni raya» y las «varillitas, como si fueran antenas», en evidence | no |
+| espiral-h2a-2017 | cifra/hora | MEDIA (CEFAe p. 39, captura a 300 ppp): el punto brillante solo está en el centro de la espiral en la foto de Montevideo; en el video es una mancha junto a un punto aparte | no |
+| espiral-h2a-2017 | cifra/hora | MEDIA (MHI, Elonce, CEFAe): ligaba las 19:30 a la separación del satélite; ninguna fuente lo hace, y la divergencia 19:30/19:40 queda declarada | no |
+| espiral-h2a-2017 | atribución | MEDIA (satcat): el VRSS-2 no lo descarta la hora de lanzamiento (órbita baja, pasa a cualquier hora); lo identificó la trayectoria de Molczan (p. 42) | no |
+| espiral-h2a-2017 | omisión | MEDIA (CEFAe p. 43): el cálculo del Sol en Santiago contradecía en silencio que la comisión incluyera gran parte de Chile; la tensión queda explícita | no |
+| espiral-h2a-2017 | omisión | BAJA (Guioteca): Tancredi también apuntó al H-2A | no |
+| espiral-h2a-2017 | atribución | BAJA (Elonce): el tuit de Haedo seguía con «Tampoco era Superman»; recortado se leía como afirmación de ovni | no |
+| espiral-h2a-2017 | atribución | BAJA (CEFAe p. 42): los 1.500 km son de la trayectoria del satélite 2017-062A, no de la etapa | no |
+| espiral-h2a-2017 | cifra/hora | BAJA (CEFAe p. 39): la foto es de «aprox.» la misma hora | no |
+| espiral-h2a-2017 | cifra/hora | BAJA (GCAT): la órbita de 306 × 35.288 km de la etapa es la medida el 10 dic 2017, no la inicial | no |
+| espiral-h2a-2017 | léxico/voz | BAJA: paridad ES/EN en «el diario uruguayo El Observador» | no |
