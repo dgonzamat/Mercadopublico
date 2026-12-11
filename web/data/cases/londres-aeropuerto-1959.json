@@ -1,0 +1,129 @@
+{
+  "id": "londres-aeropuerto-1959",
+  "num": 690,
+  "name": "Aeropuerto de Londres · luz amarilla vista sobre una pista",
+  "seoTitle": "Ovni del aeropuerto de Londres (1959) · la luz que llegó a los Comunes",
+  "name_en": "London Airport · pale yellow light seen above a runway",
+  "seoTitle_en": "London Airport UFO, 1959 · the light raised in the Commons",
+  "year_start": 1959,
+  "country": "GB",
+  "country_name": "Reino Unido",
+  "flag": "🇬🇧",
+  "location": {
+    "lat": 51.47,
+    "lng": -0.4543,
+    "place": "Aeropuerto de Londres (hoy Heathrow), Inglaterra, Reino Unido",
+    "place_en": "London Airport (now Heathrow), England, United Kingdom",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.72,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.2
+  },
+  "probability": 23,
+  "summary": "El 25 de febrero de 1959, entre las 19:25 y las 19:45, empleados del aeropuerto de Londres, hoy Heathrow, vieron una luz amarilla pálida sobre una de las pistas. Lo dijo en los Comunes el 11 de marzo el secretario de Estado del Aire, George Ward: ni los radares del aeropuerto ni los de la defensa aérea mostraron nada que correspondiera a la luz, que quedó sin identificar por falta de pruebas. Los testigos no tienen nombre. Según una guía de los Archivos Nacionales británicos, el Comité Conjunto de Inteligencia trató los fenómenos aéreos en marzo de 1959 tras un avistamiento en ese aeropuerto que la guía no fecha.",
+  "summary_en": "On February 25, 1959, between 7:25 and 7:45 p.m., staff at London Airport, now Heathrow, saw a pale yellow light above one of the runways. The Secretary of State for Air, George Ward, said in the Commons on March 11 that neither the airport radars nor the air defense radars showed anything matching the light, which remained unidentified for lack of evidence. The witnesses are unnamed. According to a British National Archives guide, the Joint Intelligence Committee discussed aerial phenomena in March 1959 following a sighting at that airport, which the guide does not date.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/londres-aeropuerto-1959-hansard.pdf",
+      "type": "pdf",
+      "title": "Hansard: la respuesta del secretario de Estado del Aire y la de Transporte sobre la luz del aeropuerto de Londres (11 de marzo de 1959)",
+      "title_en": "Hansard: the answers of the Secretary of State for Air and of the transport ministry on the London Airport light (March 11, 1959)",
+      "description": "Las dos intervenciones de la Cámara de los Comunes del 11 de marzo de 1959 sobre el suceso, que son el registro de la época que se conserva en línea. En la pregunta oral 39, George Ward da la hora (de 7.25 a 7.45 de la tarde del 25 de febrero), el lugar (sobre una de las pistas), los testigos («officials at London Airport») y el resultado de los radares, y cierra el intercambio diciendo que no había pruebas suficientes para saber la causa. En la respuesta escrita 67, John Hay dice a Albert Hunter que los controladores no hicieron ningún informe al Ministerio de Transporte y Aviación Civil. El PDF reproduce el texto de la edición digital de Hansard (api.parliament.uk), no es un escaneo del volumen impreso; la línea atribuida a F. M. Bennett se copia tal como figura allí.",
+      "description_en": "The two House of Commons items of March 11, 1959, on the sighting, which are the record from the time that survives online. In oral question 39, George Ward gives the time (7:25 to 7:45 p.m. on February 25), the place (above one of the runways), the witnesses (\"officials at London Airport\") and the radar result, and closes the exchange by saying there was not enough evidence to determine the cause. In written answer 67, John Hay tells Albert Hunter that the air traffic controllers made no report to the Ministry of Transport and Civil Aviation. The PDF reproduces the text of the digital edition of Hansard (api.parliament.uk); it is not a scan of the printed volume. The line attributed to F. M. Bennett is copied as it appears there.",
+      "source": "Hansard, HC Deb 11 March 1959 vol 601 c1247 y c113W (api.parliament.uk)",
+      "source_en": "Hansard, HC Deb 11 March 1959 vol 601 c1247 and c113W (api.parliament.uk)",
+      "license": "Open Parliament Licence v3.0",
+      "fallbackUrl": "https://api.parliament.uk/historic-hansard/commons/1959/mar/11/london-airport-unidentified-light"
+    }
+  ],
+  "whatHappened": "El miércoles 25 de febrero de 1959, entre las 19:25 y las 19:45, personal del aeropuerto de Londres, el actual Heathrow, vio una luz de color amarillo pálido sobre una de las pistas. Lo contó dos semanas después en la Cámara de los Comunes George Ward, secretario de Estado del Aire, el ministro del que dependía la Fuerza Aérea británica (RAF). Ward no dio nombres ni cargos: habló solo de «officials at London Airport», empleados del aeropuerto. Su respuesta no describe la forma ni la altura de la luz, ni cómo terminó la observación.\n\nPara entonces el caso ya circulaba con otra imagen. Las dos preguntas parlamentarias del 11 de marzo de 1959 hablan de un «disco amarillo pálido» que había estado «suspendido» sobre el aeropuerto unos 20 minutos, palabras que Ward no repitió. La primera la hizo en el pleno el diputado laborista por Lincoln Geoffrey de Freitas, que pidió a Ward una declaración sobre los informes oficiales recibidos en el Ministerio del Aire y sobre lo que habían mostrado las pantallas de radar.\n\nWard respondió que ni los radares del aeropuerto ni los de la defensa aérea habían registrado nada que correspondiera a la luz, y que no se había identificado. De Freitas le reprochó entonces que su ministerio no hubiera señalado que ciertas «condiciones naturales» podían explicar fácilmente la aparición, en vez de dar a entender que había un «platillo marciano» suspendido en el aire y «esperando permiso para aterrizar». No dijo qué condiciones. Ward contestó que no había pruebas suficientes para determinar cuál pudo ser la causa de la luz.\n\nEl mismo día, por escrito, el diputado Albert Hunter, que representaba a Feltham, en el oeste de Londres, preguntó al ministro de Transporte y Aviación Civil qué informes le habían hecho los controladores de tráfico aéreo sobre el disco. John Hay, secretario parlamentario del ministerio, respondió con una palabra: «None», ninguno. La respuesta no dice si los controladores vieron la luz, solo que no informaron al ministro del que dependía la aviación civil; la versión oficial del suceso vino del Ministerio del Aire.\n\nEs posible que el caso llegara más arriba. Según la guía de investigación sobre ovnis que el investigador David Clarke, del departamento de Periodismo de la Universidad Sheffield Hallam, redactó para los Archivos Nacionales británicos (revisada en agosto de 2011), el Comité Conjunto de Inteligencia, el órgano que coordinaba las evaluaciones de inteligencia para el Gobierno, trató los «fenómenos aéreos» en marzo de 1959 «tras un avistamiento en el aeropuerto de Londres». El acta está en el legajo CAB 159/31. La guía no da la fecha de ese avistamiento; por el lugar y el mes, encaja con la luz del 25 de febrero, que los Comunes discutieron ese mismo mes.\n\nLa guía añade que hay más copias de las actas de 1957 y 1959, junto con un informe de antecedentes que preparó el Ministerio del Aire y que se publicó en el «Red Book», en el legajo DEFE 24/2013/1. El catálogo de los Archivos Nacionales describe ese legajo como correspondencia sobre ovnis de septiembre a diciembre de 1999, con partes tachadas, y lo ofrece en descarga. La guía no resume qué se dijo en la reunión del comité ni qué concluyó el informe del ministerio.",
+  "whatHappened_en": "On Wednesday, February 25, 1959, between 7:25 and 7:45 p.m., staff at London Airport, today's Heathrow, saw a pale yellow light above one of the runways. George Ward, the Secretary of State for Air, the minister in charge of the Royal Air Force (RAF), reported it two weeks later in the House of Commons. Ward gave no names or posts: he spoke only of \"officials at London Airport,\" meaning airport staff. His answer does not describe the shape or height of the light, or how the sighting ended.\n\nBy then the story was already circulating with a different picture. The two parliamentary questions of March 11, 1959, speak of a \"pale yellow disc\" that had \"hovered\" over the airport for about 20 minutes, words Ward did not repeat. The first came on the floor of the House from Geoffrey de Freitas, the Labour MP for Lincoln, who asked Ward for a statement on the official reports received at the Air Ministry and on what the radar screens had shown.\n\nWard answered that neither the airport radars nor the air defense radars had picked up anything matching the light, and that it had not been identified. De Freitas then rebuked him because his ministry had not pointed out that \"natural conditions\" could easily explain the apparition, instead of implying that \"some Martian saucer\" was hovering and \"waiting for permission to land.\" He did not say which conditions. Ward replied that there was not enough evidence to determine what had caused the light.\n\nThe same day, in a written question, Albert Hunter, the MP for Feltham in west London, asked the Minister of Transport and Civil Aviation what reports the air traffic control officers had made to him about the disc. John Hay, the ministry's parliamentary secretary, answered with one word: \"None.\" The answer does not say whether the controllers saw the light, only that they made no report to the minister in charge of civil aviation; the official account of the sighting came from the Air Ministry.\n\nThe case may have gone higher. According to the UFO research guide that researcher David Clarke, of the journalism department at Sheffield Hallam University, wrote for the British National Archives (revised in August 2011), the Joint Intelligence Committee, the body that coordinated intelligence assessments for the government, discussed \"aerial phenomena\" in March 1959 \"following a sighting made at London airport.\" The minutes are in file CAB 159/31. The guide does not give the date of that sighting; by place and month it fits the light of February 25, which the Commons discussed that same month.\n\nThe guide adds that further copies of the 1957 and 1959 minutes, together with a background briefing prepared by the Air Ministry and published in the \"Red Book,\" are in file DEFE 24/2013/1. The National Archives catalog describes that file as UFO correspondence from September to December 1999, with redactions, and offers it for download. The guide does not summarize what was said at the committee meeting or what the ministry's briefing concluded.",
+  "whyMatters": "Según la guía de Clarke, el Comité Conjunto de Inteligencia se ocupó de los ovnis dos veces a finales de los años cincuenta. La primera fue en abril de 1957, cuando el Ministerio del Aire informó al comité de que no podía explicar cuatro incidentes recientes, tras las noticias de prensa sobre los radares de la base de West Freugh, en Escocia ([[west-freugh-1957]]). La segunda, en marzo de 1959, siguió a un avistamiento en el aeropuerto de Londres que la guía no fecha. Si fue la luz del 25 de febrero, bastó una luz sin eco en los radares para que el asunto volviera a esa mesa.\n\nEl registro de la época es corto. Todo lo que se sabe del suceso cabe en la breve respuesta de un ministro: la hora, el color, el lugar sobre una pista, los radares sin respuesta y la luz sin identificar. Los testigos no tienen nombre, y Ward no dijo qué cargo tenían. Entre las preguntas de los diputados y la respuesta oficial, el «disco suspendido» quedó en «una luz».\n\nLas crónicas posteriores añadieron detalles. La cronología de 1959 del grupo estadounidense NICAP, que cita su recopilación The UFO Evidence (1964), sitúa el suceso el 26 de febrero, atribuye la observación a «controladores de tráfico aéreo y otros» y dice que el disco, tras 20 minutos inmóvil, «se alejó subiendo a gran velocidad». Ward dio el 25 de febrero, y su respuesta no menciona ninguna salida rápida.\n\nLa respuesta de Ward siguió la línea que el Ministerio del Aire mantenía desde hacía años. En mayo de 1955, siendo aún subsecretario del Aire, el mismo Ward había dicho en los Comunes que cerca del 90 % de los informes de «platillos volantes» correspondían a meteoros, globos, bengalas y otros objetos, y que el 10 % restante quedaba sin explicar solo por falta de datos. En enero de 1959, cinco semanas antes del suceso, había explicado que las unidades de la RAF tenían orden de informar de los objetos que no pudieran explicar enseguida, y que se investigaban los que podían afectar a la defensa aérea. La luz del aeropuerto quedó en esa categoría: sin datos suficientes para saber qué fue.",
+  "whyMatters_en": "According to Clarke's guide, the Joint Intelligence Committee took up UFOs twice in the late 1950s. The first time was in April 1957, when the Air Ministry told the committee it could not explain four recent incidents, after press reports about the radars at RAF West Freugh in Scotland ([[west-freugh-1957]]). The second, in March 1959, followed a sighting at London Airport that the guide does not date. If it was the light of February 25, a light with no echo on the radars was enough to put the subject back on that table.\n\nThe record from the time is short. Everything known about the sighting fits in a minister's brief answer: the time, the color, the position above a runway, the radars with nothing on them and the light left unidentified. The witnesses have no names, and Ward did not say what posts they held. Between the MPs' questions and the official answer, the \"hovering disc\" became \"a light.\"\n\nLater chronicles added details. The 1959 chronology of the American group NICAP, which cites its compilation The UFO Evidence (1964), puts the sighting on February 26, credits it to \"Air Traffic Controllers, others\" and says the disc, after hovering for 20 minutes, \"then climbed away at high speed.\" Ward gave February 25, and his answer mentions no fast departure.\n\nWard's answer followed the line the Air Ministry had held for years. In May 1955, while still Under-Secretary of State for Air, the same Ward said in the Commons that about 90 percent of \"flying saucer\" reports had been found to relate to meteors, balloons, flares and other objects, and that the other 10 percent were unexplained only for lack of data. In January 1959, five weeks before the sighting, he had explained that RAF units had standing instructions to report unusual flying objects they could not readily explain, and that reports with a possible bearing on air defense were investigated. The airport light ended up in that category: not enough data to say what it was.",
+  "evidence": [
+    "Hansard, Cámara de los Comunes, 11 de marzo de 1959, vol. 601, col. 1247 (pregunta oral 39 de Geoffrey de Freitas): George Ward, secretario de Estado del Aire, dice que «officials at London Airport» vieron una luz amarillo pálido sobre una de las pistas de 7.25 a 7.45 de la tarde del 25 de febrero, que no hubo respuesta correspondiente en los radares del aeropuerto ni en los de la defensa aérea y que la luz no se identificó.",
+    "Misma intervención: De Freitas reprocha que el ministerio no señalara que «natural conditions» podían haber producido la aparición, sin decir cuáles; Ward responde que no había pruebas suficientes para determinar la causa.",
+    "Hansard, 11 de marzo de 1959, vol. 601, col. 113W (respuesta escrita 67): Albert Hunter pregunta al ministro de Transporte y Aviación Civil qué informes le hicieron los controladores de tráfico aéreo sobre el «pale yellow disc» que estuvo unos 20 minutos sobre el aeropuerto; John Hay responde «None».",
+    "Guía de investigación sobre ovnis de los Archivos Nacionales británicos, de David Clarke (revisión de agosto de 2011), p. 5: el Comité Conjunto de Inteligencia trató los fenómenos aéreos en marzo de 1959 tras un avistamiento en el aeropuerto de Londres (CAB 159/31); más copias del acta y un informe de antecedentes del Ministerio del Aire publicado en el «Red Book» están en DEFE 24/2013/1.",
+    "Catálogo de los Archivos Nacionales, DEFE 24/2013/1: copia digital de DEFE 24/2013, correspondencia sobre ovnis del 1 de septiembre al 31 de diciembre de 1999, con partes tachadas; registro abierto y descargable.",
+    "Cronología de 1959 de NICAP: fecha el suceso el 26 de febrero, cita a «Air Traffic Controllers, others» y añade que el disco «then climbed away at high speed», con la referencia de The UFO Evidence (1964), sección X."
+  ],
+  "evidence_en": [
+    "Hansard, House of Commons, March 11, 1959, vol. 601, col. 1247 (oral question 39 from Geoffrey de Freitas): George Ward, Secretary of State for Air, says \"officials at London Airport\" saw a pale yellow light above one of the runways from 7:25 to 7:45 p.m. on February 25, that there was no corresponding response on the airport radars or on air defense radars, and that the light was not identified.",
+    "Same exchange: De Freitas complains that the ministry did not point out that \"natural conditions\" could have produced the apparition, without saying which; Ward replies there was insufficient evidence to determine the cause.",
+    "Hansard, March 11, 1959, vol. 601, col. 113W (written answer 67): Albert Hunter asks the Minister of Transport and Civil Aviation what reports the air traffic control officers made to him about the \"pale yellow disc\" that hovered over the airport for about 20 minutes; John Hay answers \"None.\"",
+    "British National Archives UFO research guide by David Clarke (August 2011 revision), p. 5: the Joint Intelligence Committee discussed aerial phenomena in March 1959 following a sighting at London airport (CAB 159/31); further copies of the minutes and an Air Ministry background briefing published in the \"Red Book\" are in DEFE 24/2013/1.",
+    "National Archives catalog, DEFE 24/2013/1: digital copy of DEFE 24/2013, UFO correspondence from September 1 to December 31, 1999, with redactions; open and downloadable.",
+    "NICAP 1959 chronology: dates the sighting February 26, credits \"Air Traffic Controllers, others\" and adds that the disc \"then climbed away at high speed,\" citing The UFO Evidence (1964), section X."
+  ],
+  "sources": [
+    {
+      "name": "Hansard, HC Deb 11 March 1959 vol 601 c1247, «London Airport (Unidentified Light)»",
+      "name_en": "Hansard, HC Deb 11 March 1959 vol 601 c1247, \"London Airport (Unidentified Light)\"",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1959/mar/11/london-airport-unidentified-light",
+      "note": "Pregunta oral de Geoffrey de Freitas y respuestas de George Ward: hora, lugar, testigos sin nombre, radares sin respuesta y causa sin determinar.",
+      "note_en": "Oral question from Geoffrey de Freitas and George Ward's answers: time, place, unnamed witnesses, radars with no response and cause undetermined."
+    },
+    {
+      "name": "Hansard, HC Deb 11 March 1959 vol 601 c113W, «London Airport (Unidentified Object)»",
+      "name_en": "Hansard, HC Deb 11 March 1959 vol 601 c113W, \"London Airport (Unidentified Object)\"",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1959/mar/11/london-airport-unidentified-object",
+      "note": "Pregunta escrita de Albert Hunter al Ministerio de Transporte y Aviación Civil; respuesta de John Hay: «None».",
+      "note_en": "Written question from Albert Hunter to the Ministry of Transport and Civil Aviation; John Hay's answer: \"None.\""
+    },
+    {
+      "name": "Hansard, HC Deb 21 January 1959 vol 598 c37W, «Unidentified Flying Objects»",
+      "name_en": "Hansard, HC Deb 21 January 1959 vol 598 c37W, \"Unidentified Flying Objects\"",
+      "url": "https://api.parliament.uk/historic-hansard/written_answers/1959/jan/21/unidentified-flying-objects",
+      "note": "Ward explica las instrucciones permanentes de la RAF para informar de objetos que no se pueden explicar enseguida.",
+      "note_en": "Ward explains the RAF's standing instructions to report objects that cannot readily be explained."
+    },
+    {
+      "name": "Hansard, HC Deb 04 May 1955 vol 540 cc1681-2, «Flying Saucers»",
+      "name_en": "Hansard, HC Deb 04 May 1955 vol 540 cc1681-2, \"Flying Saucers\"",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1955/may/04/flying-saucers",
+      "note": "Ward, entonces subsecretario del Aire: cerca del 90 % de los informes eran meteoros, globos, bengalas y otros objetos, y el 10 % restante quedaba sin explicar por falta de datos. Tasa base de la clase.",
+      "note_en": "Ward, then Under-Secretary of State for Air: about 90 percent of reports were meteors, balloons, flares and other objects, and the other 10 percent were unexplained for lack of data. Base rate for the class."
+    },
+    {
+      "name": "The National Archives, guía de investigación «Unidentified Flying Objects (UFOs)», de David Clarke, revisión de agosto de 2011",
+      "name_en": "The National Archives, research guide \"Unidentified Flying Objects (UFOs),\" by David Clarke, August 2011 revision",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/aug-2011-research-guide.pdf",
+      "note": "Página 5: las dos consultas del Comité Conjunto de Inteligencia sobre fenómenos aéreos (abril de 1957, CAB 157/27; marzo de 1959, CAB 159/31) y las copias en DEFE 24/2013/1. La última página dice que Clarke la redactó para los Archivos Nacionales en 2008.",
+      "note_en": "Page 5: the two Joint Intelligence Committee inquiries into aerial phenomena (April 1957, CAB 157/27; March 1959, CAB 159/31) and the copies in DEFE 24/2013/1. The last page says Clarke wrote it for The National Archives in 2008."
+    },
+    {
+      "name": "The National Archives, catálogo: DEFE 24/2013/1",
+      "name_en": "The National Archives, catalog: DEFE 24/2013/1",
+      "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C10651787/",
+      "note": "Copia digital de DEFE 24/2013, correspondencia sobre ovnis de septiembre a diciembre de 1999, con partes tachadas.",
+      "note_en": "Digital copy of DEFE 24/2013, UFO correspondence from September to December 1999, with redactions."
+    },
+    {
+      "name": "NICAP, cronología de 1959",
+      "name_en": "NICAP, 1959 chronology",
+      "url": "https://www.nicap.org/chronos/1959fullrep.htm",
+      "note": "Fuente posterior: da el 26 de febrero y añade una salida a gran velocidad que no figura en Hansard.",
+      "note_en": "Later source: gives February 26 and adds a fast departure that is not in Hansard."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente propone qué fue la luz: el Ministerio del Aire respondió el 11 de marzo de 1959 que no había pruebas suficientes para determinar su causa, y el diputado Geoffrey de Freitas solo aludió a unas «condiciones naturales» sin decir cuáles. La falta de identificación no es prueba contra una causa ordinaria: en mayo de 1955 el mismo George Ward, entonces subsecretario del Aire, dijo en los Comunes que cerca del 90 % de los informes correspondían a meteoros, globos, bengalas y otros objetos, y que el 10 % sin explicar se debía a la falta de datos.",
+    "en": "No source proposes what the light was: the Air Ministry answered on March 11, 1959, that there was insufficient evidence to determine its cause, and MP Geoffrey de Freitas only alluded to \"natural conditions\" without saying which. The lack of an identification is not evidence against an ordinary cause: in May 1955 the same George Ward, then Under-Secretary of State for Air, said in the Commons that about 90 percent of reports related to meteors, balloons, flares and other objects, and that the unexplained 10 percent was down to \"lack of data.\"",
+    "source": "Hansard, HC Deb 11 March 1959 vol 601 c1247 · Hansard, HC Deb 04 May 1955 vol 540 cc1681-2, tasa base",
+    "source_en": "Hansard, HC Deb 11 March 1959 vol 601 c1247 · Hansard, HC Deb 04 May 1955 vol 540 cc1681-2, base rate",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1959/mar/11/london-airport-unidentified-light"
+  },
+  "evidenceReviewed": "2026-12-11"
+}

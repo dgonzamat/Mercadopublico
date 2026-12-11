@@ -1479,3 +1479,25 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | laguna-del-sauce-1958 | omisión | El CIOVI dice que «es poco» lo que puede agregar, «ya que la Ficha la describe con suma nitidéz» (p. 9) | no |
 | laguna-del-sauce-1958 | léxico/voz | «muy brillante» entre comillas era el texto impreso del formulario; el piloto solo contestó «Sí» | no |
 | laguna-del-sauce-1958 | léxico/voz | Inglés: «He told it» → «He described it»; «slide the window» → «slide the window open» | no |
+| san-juan-fragmento-1962 | clasificación | ALTA (p. 4): «Space Objects Reported from Argentina» es el asunto del aerograma y «considered to be from the United States» un origen, no una causa; la clase espacial no la nombra ninguna fuente (E48) → sin_propuesta, revisado en dos pasos | no |
+| san-juan-fragmento-1962 | cifra/hora | MEDIA (p. 1): «sin ningún análisis»; la tarjeta dice «No rpt of analysis», que nadie informó de uno | no |
+| san-juan-fragmento-1962 | atribución | MEDIA (p. 1 y 4): «Rptd Physical Specimens» y «was reported taken»; la ficha decía que ningún papel dice que alguien los viera | no |
+| san-juan-fragmento-1962 | cifra/hora | MEDIA (p. 4): falso que el despacho describa un solo objeto frente a varios de la tarjeta | no |
+| san-juan-fragmento-1962 | omisión | MEDIA (p. 5): un recorte con crédito a NICAP dice que el gobierno anunció los aterrizajes por radio el 24 may; la ficha los daba a prensa y aficionados | no |
+| san-juan-fragmento-1962 | omisión | MEDIA: el despacho de Reuters en el NYT cita a La Prensa y La Nación y dice que La Prensa recibía informes desde San Juan | no |
+| san-juan-fragmento-1962 | omisión | MEDIA (p. 24): la foto de Córdoba no es material ajeno; la carta de 1967 la sitúa en «19?2», «MAY– JUL» | no |
+| san-juan-fragmento-1962 | cifra/hora | Discoverer 21, 23 y 39 son satélites en el GCAT, no cápsulas; las cápsulas cayeron en el Pacífico | no |
+| san-juan-fragmento-1962 | atribución | seoTitle atribuía «caído del cielo» a la embajada; es de la tarjeta | no |
+| san-juan-fragmento-1962 | lectura | «La estación» de la nota de Tingle aparecía sin presentar | no |
+| san-juan-fragmento-1962 | atribución | Un recorte de la p. 5 llamado «despacho de Reuters» sin que nombre a Reuters | no |
+| londres-aeropuerto-1959 | atribución | ALTA (guía TNA ago 2011, p. 5): whyMatters daba por hecho que esta luz llevó el tema al JIC; la guía solo dice «following a sighting made at London airport», sin fecha | no |
+| londres-aeropuerto-1959 | atribución | MEDIA: «El caso llegó más arriba» afirmaba lo mismo como hecho en whatHappened | no |
+| londres-aeropuerto-1959 | atribución | MEDIA: seoTitle «la luz que llegó a la inteligencia británica» | no |
+| londres-aeropuerto-1959 | atribución | MEDIA: el summary juntaba el avistamiento del comité con el suceso sin la salvedad de que la guía no lo fecha | no |
+| londres-aeropuerto-1959 | atribución | MEDIA (HC Deb 11 Mar 1959): «la prensa que citaban los diputados»; ninguna pregunta menciona la prensa | no |
+| londres-aeropuerto-1959 | atribución | «Más copias de esa acta»: la guía habla de las actas de 1957 y 1959 juntas | no |
+| londres-aeropuerto-1959 | cifra/hora | «Seis semanas antes»: del 21 ene al 25 feb son cinco semanas | no |
+| londres-aeropuerto-1959 | atribución | David Clarke presentado como historiador; la guía (p. 15) lo sitúa en el Department of Journalism | no |
+| londres-aeropuerto-1959 | atribución | No consta a quién responde Ward: entre la réplica de De Freitas y su respuesta está la línea de Bennett | no |
+| londres-aeropuerto-1959 | cifra/hora | «Dos frases de un ministro»: son tres más la réplica | no |
+| londres-aeropuerto-1959 | léxico/voz | Inglés: «7.25 to 7.45» al estilo británico → «7:25 to 7:45 p.m.» | no |
