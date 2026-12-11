@@ -205,6 +205,18 @@ Etiqueta `AARO112026`, publicados el 20 nov 2026 (la página de DVIDS da «Date 
 
 **PR167 no aparece**: `/unit/AARO` lista solo los tres; los IDs 1030255–1030300 (y 1030100–1030450 por título) se recorrieron uno a uno; 1030271, 1030272 y 1030275 dan 404 y 1030273 y 1030276 son videos ajenos. El buscador de DVIDS no indexa la etiqueta, así que su silencio no prueba nada.
 
+## Release 09 — 11 dic 2026 (3 audios)
+
+Publicados el 11 dic 2026 en DVIDS como «Briefings» (Date Taken 07.29.1952): son las tres partes del audio de la rueda de prensa del general Samford del 29 jul 1952, no vídeos de sensor. Van en el visor de `washington-dc-1952` (type `video`, role `documento`), junto a su transcripción nueva DOW-UAP-D267.
+
+| Código | DVIDS | Ficha |
+|---|---|---|
+| DOW-UAP-PR171 (rueda de Samford, parte 1) | 1032655 | `washington-dc-1952` |
+| DOW-UAP-PR172 (parte 2) | 1032660 | `washington-dc-1952` |
+| DOW-UAP-PR173 (parte 3) | 1032662 | `washington-dc-1952` |
+
+La entrega trae 78 PDF (D214–D277, FAA-UAP-D001–D012, NARA-UAP-D001–D002). Montados en fichas: D215, D216, D225, D235, D267 y extractos de D265 y D266 en `washington-dc-1952`; D233 en `nash-fortenberry-1952`; D268–D273, D275 y FAA-UAP-D001–D004 en `roosevelt-2014`; D250 y un extracto de D221 en la ficha nueva `newport-news-langley-1952`. Los 59 restantes se listan en `/releases/09` (`data/release-documents.json`) con enlace a war.gov hasta que el espejo `pursue-uap-documents-2026` de archive.org sume la carpeta Release_09. El listado oficial fecha D276 el 18 jul 2005; el memorando sitúa el suceso en 2026.
+
 ## Serie separada · AARO Case Resolution Reports (hallada vía `q=Anomaly+Resolution+Office`)
 
 Búsqueda más amplia que `q=DOW-UAP` destapó **27 videos adicionales**, ninguno relacionado con PURSUE: son la serie propia de la AARO (`PR-001`…`PR-018`, EUCOM/AFRICOM) más metraje de audiencias públicas (Senado, panel de la NASA). Todos con evaluación oficial adjunta como texto.
