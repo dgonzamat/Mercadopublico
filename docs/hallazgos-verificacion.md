@@ -1461,3 +1461,14 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | pereslavl-1990 | atribución | En Huneeus, las 21:38 son la orden de alerta, no la de despegue | no |
 | pereslavl-1990 | omisión | «Militares identificados en varios puestos» choca con que los extractos no dicen desde dónde miraba cada capitán | no |
 | pereslavl-1990 | clasificación | El verificador ve un argumento para S (precisiones 3 y 11: mira fijada en la radiación a las 22:05, el mismo minuto que el puesto de radar); se mantiene A porque Tretiak niega el registro y los partes solo se conocen por extractos traducidos (precisión 2) | no |
+| sheppey-platillos-1967 | atribución | MEDIA (p. 285 y 287): la sección histórica de la RAF no «atribuye» el engaño a los aprendices; acusa recibo y repite lo que decía la carta del productor | no |
+| sheppey-platillos-1967 | cifra/hora | MEDIA (p. 126): «anotado ese mismo día» no consta; la transcripción da la fecha del vuelo, no la de redacción del diario | no |
+| sheppey-platillos-1967 | licencia | MEDIA: el campo license omitía la carta privada del capitán de grupo retirado; el extracto se rehízo solo con páginas de la Corona | no |
+| sheppey-platillos-1967 | omisión | MEDIA (pp. 126-127): la minuta dice que AIR 2/18117 contiene «DIS's more substantial responses» y le faltan documentos; la ficha decía que no se conservaron | no |
+| sheppey-platillos-1967 | léxico/voz | «EW» traducido como «sistemas electrónicos»; faltaba «no formal assessment and investigation» | no |
+| sheppey-platillos-1967 | omisión | Orden invertido en la minuta de los rayos X / «not classified»: es el origen de la condición del 3 de junio, no un permiso | no |
+| sheppey-platillos-1967 | léxico/voz | «El uso normal del equipo», no «el equipo»; NICAP ofreció «su equipo», no «sus equipos» | no |
+| sheppey-platillos-1967 | atribución | La BBC presenta a David Clarke como experto en derecho de los medios, no como «profesor»; paridad EN | no |
+| sheppey-platillos-1967 | atribución | El platillo de Welford «se llevó» a Newbury; la fuente no dice que lo llevara la policía | no |
+| sheppey-platillos-1967 | cifra/hora | «Folios» por páginas del PDF de UFOScans; el rango 255-312 incluía páginas ajenas y dejaba fuera 172, 173 y 313-314 | no |
+| sheppey-platillos-1967 | omisión | «Quien estaba más cerca» sin fuente; el borrador del ministerio dice que en los platillos 3, 4 y 6 no intervinieron el ministerio, la RAF ni el Ejército | no |
