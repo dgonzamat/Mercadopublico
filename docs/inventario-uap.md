@@ -56,7 +56,7 @@ Comprobación del orquestador (4 dic 2026), sobre una muestra de tres fuentes «
 | Base aérea Boiso Lanza (Uruguay), 1980 | La búsqueda no halló el caso ni un informe del CRIDOVNI; solo notas sobre la comisión. |
 | Beverly (Massachusetts), 22 abr 1966 | Ningún identificador de `project-blue-book` lleva Beverly en 1966 (`1966-04-7102613-Salem-Mass` es otro suceso, «AIRCRAFT»); no está en la lista de Berliner. Pista sin expediente. |
 | Arrey (Nuevo México), 24 abr 1949, Charles B. Moore | Berliner lo da como «unknown», pero no hay identificador con Arrey ni entre los 44 de abril de 1949; queda como pista (buscar en el informe de Grudge). |
-| Informes de la CEFAE y el CIAE argentinos (2015–2024) | Los PDF de `desafiospublicos.argentina.gob.ar` devuelven 0 bytes desde el contenedor; además resuelven casos mundanos sin suceso célebre. |
+| Informes de la CEFAE y el CIAE argentinos (2015–2024) | Se leen desde el 11 dic 2026 (red sin restricciones; la URL redirige a www.argentina.gob.ar). Casi todo son casos mundanos sin suceso célebre; salieron la **ficha 693** (`espiral-h2a-2017`, informe 2017) y la **694** (`rincon-del-doll-1991`, informe 2021). Campo de Mayo 1972, Bariloche 1995 y Aguadilla 2013 ya estaban. |
 
 ### Ya en el archivo
 
