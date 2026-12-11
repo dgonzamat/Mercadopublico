@@ -158,6 +158,14 @@ const RELEASE_META: Record<
     blurbEn:
       "Forty documents and three videos: the CIA Office of Scientific Intelligence's 1952 series that led to the Robertson Panel, 2008-2010 papers from the AAWSAP program with Senator Harry Reid's correspondence, Air Force air intelligence reports from 1956 and 1957 (Levelland, White Sands, Kirtland, Peru, Iran, Japan), California files from 1949 to 1966, an AARO slide on a 2023 radar detection, and three CENTCOM sensor clips.",
   },
+  9: {
+    es: "PURSUE · Novena entrega",
+    en: "PURSUE · Ninth release",
+    blurbEs:
+      "Setenta y ocho documentos y tres audios: los papeles de la Fuerza Aérea sobre la oleada de Washington de julio y agosto de 1952 (informes de inteligencia aérea, partes de objetos voladores, expedientes y carpetas de Blue Book y la transcripción y el audio de la rueda de prensa del general Samford del 29 de julio), un archivo del Ejército de 1948 a 1952, ocho partes de riesgo aéreo de la Armada frente a Virginia (2013 a 2019), doce informes SkyWatch de la FAA (2015 a 2024), un memorando de la AARO de 2026 y dos correos de la Biblioteca Presidencial de George W. Bush.",
+    blurbEn:
+      "Seventy-eight documents and three audio recordings: Air Force papers on the July and August 1952 Washington wave (air intelligence reports, flying object reports, Blue Book case files and folders, and the transcript and audio of General Samford's July 29 press conference), a 1948-1952 Army file, eight Navy aviation hazard reports off Virginia (2013 to 2019), twelve FAA SkyWatch reports (2015 to 2024), a 2026 AARO memorandum, and two emails from the George W. Bush Presidential Library.",
+  },
 };
 
 export function generateStaticParams() {
@@ -217,7 +225,7 @@ export async function ReleasePage({
         rel="noopener noreferrer"
         className="inline-flex min-h-[44px] items-center text-sm leading-snug text-text underline decoration-dotted hover:text-accent"
       >
-        {d.code} · <T es={d.type} en={d.type_en} locale={locale} /> {d.src.startsWith("http") ? "(PDF, archive.org)" : "(PDF)"}
+        {d.code} · <T es={d.type} en={d.type_en} locale={locale} /> {d.src.startsWith("http") ? `(PDF, ${new URL(d.src).hostname.replace(/^www\./, "")})` : "(PDF)"}
       </a>
       <span className="block font-mono text-xs text-muted">
         {d.date ? `${videoDate(d.date, locale)} · ` : ""}

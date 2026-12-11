@@ -1535,3 +1535,27 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | espiral-h2a-2017 | cifra/hora | BAJA (CEFAe p. 39): la foto es de «aprox.» la misma hora | no |
 | espiral-h2a-2017 | cifra/hora | BAJA (GCAT): la órbita de 306 × 35.288 km de la etapa es la medida el 10 dic 2017, no la inicial | no |
 | espiral-h2a-2017 | léxico/voz | BAJA: paridad ES/EN en «el diario uruguayo El Observador» | no |
+| newport-news-langley-1952 | omisión | MEDIA (D250 p. 8, mensaje del 771.º): el civil vio los objetos moverse unas cinco millas al noreste y a 2.000 pies; la ficha solo daba la deriva al este del informe de Langley | no |
+| newport-news-langley-1952 | omisión | MEDIA (D250 p. 7): el mensaje del 771.º lo resume todo como «at least four objects», quizá en V, que cambiaban de rojo a azul y a blanco; la ficha separaba la luz de los cuatro objetos sin decirlo | no |
+| newport-news-langley-1952 | cifra/hora | MEDIA: el resumen daba «más de dos horas» (informe del 30 jul) y callaba la hora del mensaje de la base; ahora da las dos duraciones | no |
+| newport-news-langley-1952 | léxico/voz | MEDIA: «reúne lo que suele faltar en los avisos de aquella oleada» generalizaba sin fuente y realzaba el caso; reescrita en neutro | no |
+| newport-news-langley-1952 | atribución | BAJA (ficha nash-fortenberry-1952): el vuelo de Pan American fue sobre la bahía de Chesapeake, cerca de Norfolk, no «cerca de Langley» | no |
+| newport-news-langley-1952 | omisión | BAJA: hoja del ATIC (D250 p. 17) responde «No» a si el objeto cambió de dirección; informe de los pilotos a las 0701Z (2:01) y «146» escrito a mano sobre el 148.º escuadrón (D250 p. 8); blanco de la tarde visto desde unas 15 millas (D222). Añadido a `evidence` y al relato | no |
+| newport-news-langley-1952 | clasificación | Tier A discutido sin cambio: el episodio de la tarde (radar de aproximación de Langley con Moore y Rasner como operadores identificados, TAC IR-8-52) podría ser S por las reglas 7 y 11 si se cuenta como parte del caso; la noche queda en A por la regla 1. Decisión del orquestador | no |
+| roosevelt-2014 | omisión | «Ningún otro parte describe dos cazas… ni una misión suspendida»: D272 tiene dos F/A-18F que interrumpen el ejercicio de combate para identificar el objeto | no |
+| roosevelt-2014 | atribución | VFA-143: «dos pilotos» y «otro piloto»; D268 y D269 dicen «Hazard Pilot» sin nombre, puede ser el mismo; igual el «otro piloto» de FAA-D002 | no |
+| roosevelt-2014 | atribución | Resumen, evidencia, classBasis y whyMatters: «drones»; D270, D272 y D275 hablan de «UADs» (aparatos aéreos no identificados), y los SkyWatch de 2016 no proponen causa | no |
+| roosevelt-2014 | cifra/hora | «El VFA-11 envió tres partes en cinco días»: son tres sucesos en cinco días (comentario del jefe del escuadrón en D275), no la fecha de envío | no |
+| roosevelt-2014 | cifra/hora | D275 «sin número de aviones»: el extracto enumera un F/A-18F y un aparato desconocido | no |
+| roosevelt-2014 | cifra/hora | 2016: «esta vez el radar del control vio los objetos»; solo en FAA-D003 y D004, no en D002 | no |
+| roosevelt-2014 | cifra/hora | D269: «pasó a 0,7 NM»; el parte dice «no closer than 0.7 NM» | no |
+| roosevelt-2014 | clasificación | classBasis omitía lo que en el mismo registro pesa contra el dron: D270 y D272 dan objetos a 0.0 Mach a 11.000–15.000 pies (propuesta débil, no refutada) | no |
+| roosevelt-2014 | atribución | D273: el aviso de «multiple UAS sightings» es una nota del parte en la recomendación a FACSFAC, no un comentario del control; coordenadas «XX XX XX», no tachadas | no |
+| nash-fortenberry-1952 | atribución | D233: el cable AFOIN 53722 lo envió el cuartel general a sus mandos (ADC, AMC, TAC); la ficha decía «el primer aviso que llegó al cuartel general» | no |
+| nash-fortenberry-1952 | cifra/hora | «La hora coincide con las 20:12» si el cable usaba hora de verano: 21:00 aprox. EDT son 20:00 EST, cerca y no igual | no |
+| nash-fortenberry-1952 | omisión | D233: «se distribuyó al Ejército, la Marina, la CIA y el JCS»; la lista incluye además AFSA, OSD y OOP | no |
+| washington-dc-1952 | omisión | D215: «las declaraciones ya hablaban de una estrella»; dos de las siete (Goodman, Davenport) describen luces anaranjadas a 1.000–2.000 mph y quedaban fuera, también en la descripción del documento | no |
+| washington-dc-1952 | omisión | D216: los controladores de la torre de National vieron un disco anaranjado a unos 3.000 pies; faltaba en el relato y en la descripción | no |
+| washington-dc-1952 | atribución | D247: «el FBI pasó el aviso a la Fuerza Aérea, que no actuó»; la OSI no actuaba salvo petición y lo remitió al Mando del Cuartel General | no |
+| washington-dc-1952 | atribución | D265 p. 1 y p. 117: «la versión que cerró el caso» (FTD); el índice de la misma carpeta mantiene el 26 de julio como «Unknown» | no |
+| washington-dc-1952 | atribución | D235: «dos días antes de que el ATIC se enterara por los periódicos»; el cable iba dirigido al ATIC; quienes lo leyeron en la prensa el 22 fueron Bower y Ruppelt en Washington | no |
