@@ -1472,3 +1472,10 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | sheppey-platillos-1967 | atribución | El platillo de Welford «se llevó» a Newbury; la fuente no dice que lo llevara la policía | no |
 | sheppey-platillos-1967 | cifra/hora | «Folios» por páginas del PDF de UFOScans; el rango 255-312 incluía páginas ajenas y dejaba fuera 172, 173 y 313-314 | no |
 | sheppey-platillos-1967 | omisión | «Quien estaba más cerca» sin fuente; el borrador del ministerio dice que en los platillos 3, 4 y 6 no intervinieron el ministerio, la RAF ni el Ejército | no |
+| laguna-del-sauce-1958 | atribución | MEDIA (pp. 9, 11, 13): «en esa copia el nombre está tachado» generalizaba; Blue Book lo tachó en el cuestionario y la traducción, el informe del CIOVI lo deja legible | no |
+| laguna-del-sauce-1958 | ausencia | MEDIA (GCAT auxcat A00006–A00008): «no cayó nada» entre abril y junio; la cofia del Sputnik 3 (15 may 1958) tiene reentrada «1958?» sin día; queda «ninguna reentrada con fecha» | no |
+| laguna-del-sauce-1958 | cifra/hora | MEDIA (IANA southamerica): Uruguay pasó a −3 h el 1 ago 1941 y a −2:30 entre el 14 dic 1942 y el 14 mar 1943; la conclusión (16:20 locales) se sostiene | no |
+| laguna-del-sauce-1958 | atribución | MEDIA (pp. 14–15): no consta que el piloto llenara el cuestionario; una respuesta en tercera persona y la firma en blanco | no |
+| laguna-del-sauce-1958 | omisión | El CIOVI dice que «es poco» lo que puede agregar, «ya que la Ficha la describe con suma nitidéz» (p. 9) | no |
+| laguna-del-sauce-1958 | léxico/voz | «muy brillante» entre comillas era el texto impreso del formulario; el piloto solo contestó «Sí» | no |
+| laguna-del-sauce-1958 | léxico/voz | Inglés: «He told it» → «He described it»; «slide the window» → «slide the window open» | no |
