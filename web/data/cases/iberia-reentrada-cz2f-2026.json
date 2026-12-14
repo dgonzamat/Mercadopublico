@@ -1,0 +1,167 @@
+{
+  "id": "iberia-reentrada-cz2f-2026",
+  "num": 703,
+  "name": "Portugal y Galicia · una hilera de luces naranjas cruza la noche",
+  "seoTitle": "Portugal y Galicia · luces de un cohete chino tomadas por un ovni (2026)",
+  "name_en": "Portugal and Galicia · a string of orange lights crosses the sky",
+  "seoTitle_en": "Portugal and Galicia · Chinese rocket stage reentry mistaken for a UFO",
+  "year_start": 2026,
+  "country": "PT",
+  "country_name": "Portugal",
+  "flag": "🇵🇹",
+  "location": {
+    "lat": 41.7,
+    "lng": -8.4,
+    "place": "Norte y centro de Portugal y Galicia (España)",
+    "place_en": "Northern and central Portugal and Galicia (Spain)",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "probability": 2,
+  "posterior": {
+    "mundano_natural": 0.96,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.01
+  },
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "reentrada",
+  "classBasis": {
+    "es": "La Fuerza Aérea Portuguesa atribuyó el fenómeno, en un comunicado de prensa del 10 de diciembre de 2026, a la reentrada atmosférica de una etapa de cohete, que identificó «con elevada probabilidad» como el CZ-2F R/B (NORAD 101513). La Red de Investigación sobre Bólidos y Meteoritos (SPMN), cuyo registro publica el Instituto de Ciencias del Espacio (ICE-CSIC), anotó el suceso SPMN101226ART, grabado por dos de sus cámaras entre las 21:53 y las 21:56 UTC, con el mismo origen: la segunda etapa del cohete Larga Marcha 2F de la misión Shenzhou 24. Ninguna de las dos fuentes publica la hora de reentrada calculada con la órbita del objeto.",
+    "en": "The Portuguese Air Force attributed the phenomenon, in a press release dated December 10, 2026, to the atmospheric reentry of a rocket stage, which it identified \"with high probability\" as CZ-2F R/B (NORAD 101513). The Fireball and Meteorite Research Network (SPMN), whose log is published by the Institute of Space Sciences (ICE-CSIC), recorded the event SPMN101226ART, filmed by two of its cameras between 21:53 and 21:56 UTC, with the same origin: the second stage of the Long March 2F rocket of the Shenzhou 24 mission. Neither source publishes a reentry time calculated from the object's orbit.",
+    "source": "Força Aérea Portuguesa, comunicado de prensa del 10 dic 2026; Red SPMN (ICE-CSIC), registro de bólidos 2026, suceso SPMN101226ART",
+    "source_en": "Portuguese Air Force, press release of Dec 10, 2026; SPMN Network (ICE-CSIC), 2026 fireball log, event SPMN101226ART",
+    "url": "https://www.emfa.pt/paginas/fap/ficheiros/comunicados/2026/12/reentradaatmosfericadeobjetoespacial_1796944985.pdf"
+  },
+  "summary": "Hacia las 21:53 UTC del jueves 10 de diciembre de 2026, la misma hora en Portugal y una más en Galicia, una hilera de fragmentos de luz naranja cruzó el cielo del norte y el centro de Portugal y de Galicia, y los videos corrieron por las redes como los de un meteorito. En un comunicado de ese mismo día, la Fuerza Aérea Portuguesa atribuyó el fenómeno, «con elevada probabilidad», a la reentrada de una etapa de un cohete chino Larga Marcha 2F. Dos cámaras de la red española de bólidos SPMN la grabaron desde Andalucía, y la red la identificó como la etapa que había lanzado la nave Shenzhou 24 el 25 de noviembre.",
+  "summary_en": "At around 21:53 UTC on Thursday, December 10, 2026, the same clock time in Portugal and an hour later in Galicia, a string of glowing orange fragments crossed the sky over northern and central Portugal and Galicia, and the videos spread on social media as those of a meteor. In a press release dated the same day, the Portuguese Air Force attributed the phenomenon, \"with high probability,\" to the reentry of a stage of a Chinese Long March 2F rocket. Two cameras of SPMN, a Spanish fireball network, filmed it from Andalusia, and the network identified it as the stage that had launched the Shenzhou 24 spacecraft on November 25.",
+  "patterns": ["8e"],
+  "category": "incident",
+  "epistemicStatus": "documented",
+  "whatHappened": "El miércoles 25 de noviembre de 2026, a las 8:18, hora de Pekín (las 0:18 UTC), un cohete Larga Marcha 2F despegó del centro de lanzamiento de satélites de Jiuquan, en el noroeste de China, con la nave tripulada Shenzhou 24 rumbo a la estación espacial china Tiangong. A bordo viajaban los astronautas chinos Tang Hongbo y Wu Yi y el piloto pakistaní Muhammad Zeeshan Ali, el primer extranjero en subir a esa estación, según las agencias AP y Reuters. El cuerpo del cohete quedó en una órbita baja, a una altitud media de 166 km, según Euronews.\n\nQuince días después, la noche del jueves 10 de diciembre, una hilera de puntos de luz naranja cruzó el cielo del noroeste de la península ibérica. En Portugal continental, donde en invierno rige la hora UTC, eran poco antes de las 22:00; en Galicia, que usa la hora de España, casi las 23:00. A las 22:04 UTC, un usuario de X que firma Ricardo publicó un video con el texto «Avistado 21:53 GMT do dia de hoje - norte de Portugal» («visto a las 21:53 GMT de hoy, norte de Portugal»). A las 22:19 UTC, otro usuario, Alberto Padín, publicó otro con el texto «Meteorito desde Ponte Caldelas- Pontevedra».\n\nSegún Euronews, los relatos se concentraron en el norte de Portugal y en Galicia, de gente que vio el cielo iluminarse con lo que parecían rastros de chispas. El diario deportivo portugués A Bola escribió que el fenómeno llamó la atención de norte a sur del país. El semanario Euro Weekly News, que se publica en inglés en España, recogió avistamientos en Coímbra, Leiria, Aveiro y Lisboa, y un video grabado desde un auto que viajaba entre A Coruña y Santiago de Compostela. La página de Instagram de Meteo Trás-os-Montes, dedicada al tiempo en la región de Trás-os-Montes, en el nordeste de Portugal, se llenó de grabaciones cuando aún no se sabía qué era; la propia página escribió que «podría ser basura espacial o algún otro objeto cósmico», según recogió Euronews.\n\nLa Protección Civil, según la edición portuguesa de Euronews, empezó a recibir esa noche relatos de objetos que se desintegraban en la atmósfera, pero no tenía registro de incidencias ligadas al fenómeno. En un comunicado de prensa fechado el mismo 10 de diciembre, la Fuerza Aérea Portuguesa (FAP) informó que el fenómeno luminoso estaría asociado a la reentrada en la atmósfera de un objeto espacial, en concreto una etapa de cohete. Según A Bola, la aclaración llegó poco después del avistamiento.\n\nEl comunicado de la FAP identificó el objeto «con elevada probabilidad» como el CZ-2F R/B, el cuerpo de un cohete Larga Marcha 2F, con el número 101513 del catálogo NORAD de objetos en órbita. Según el texto, la reentrada había ocurrido en el periodo previsto, al comienzo de su ventana de predicción, un intervalo que la FAP no publica. Por la estructura de la etapa, la FAP esperaba que la mayor parte de sus piezas se hubiera destruido por el calor y los esfuerzos de la reentrada, así que no se preveía ningún riesgo significativo de impacto en el suelo. El comunicado no da la hora ni el lugar de la reentrada, ni la ventana que se había previsto.\n\nLa Red de Investigación sobre Bólidos y Meteoritos (SPMN), una red española de cámaras cuyo registro publica el Instituto de Ciencias del Espacio (ICE-CSIC), anotó el paso con el código SPMN101226ART, entre las 21:53 y las 21:56 UTC. Lo grabaron dos de sus estaciones de video en Andalucía, a más de 600 km en línea recta de la costa gallega según la posición de las dos localidades: la de Estepa, en Sevilla, que opera Antonio J. Robles, y la de Sanlúcar de Barrameda, en Cádiz, que opera Miguel A. García. El registro le asigna una magnitud absoluta de -9 (cuanto más negativo el número, más brillante) y como origen la reentrada de la segunda etapa del Larga Marcha 2F de la misión Shenzhou 24, el objeto CZ-2F R/B (NORAD 101513).\n\nEl mismo registro reúne videos caseros grabados en A Guarda, Cambados, Nigrán y O Porriño, en la provincia de Pontevedra, y en Vieira do Minho, en el norte de Portugal. Suma fotos tomadas desde El Bierzo, en León, y desde Cáceres, y los relatos visuales de once personas con nombre. A las 8:01 UTC del 11 de diciembre, la red publicó en X el video de Estepa y escribió que la ablación de la segunda etapa, el desgaste por el calor con que se deshace un objeto al entrar en la atmósfera, «comenzó sobre el Atlántico frente a Galicia, sobrevolando Portugal». Añadió que había «cientos de reportes» y que «podrían haber sobrevivido fragmentos».\n\nEuro Weekly News, que citó ese mensaje, escribió el 11 de diciembre que, según datos de seguimiento de la Aerospace Corporation, un centro de investigación estadounidense que publica predicciones de reentradas, el objeto era la etapa del Larga Marcha 2F de la Shenzhou 24. El semanario añadió que hasta entonces no había informes verificados de heridos, daños ni fragmentos recuperados.",
+  "whatHappened_en": "On Wednesday, November 25, 2026, at 8:18 a.m. Beijing time (0:18 UTC), a Long March 2F rocket lifted off from the Jiuquan Satellite Launch Center in northwestern China, carrying the crewed Shenzhou 24 spacecraft to China's Tiangong space station. On board were Chinese astronauts Tang Hongbo and Wu Yi and Pakistani pilot Muhammad Zeeshan Ali, the first foreigner to fly to that station, according to the AP and Reuters news agencies. The rocket body stayed in a low orbit, at an average altitude of 166 km, according to Euronews.\n\nFifteen days later, on the night of Thursday, December 10, a string of orange points of light crossed the sky over the northwest of the Iberian Peninsula. In mainland Portugal, which keeps UTC in winter, it was shortly before 10:00 p.m.; in Galicia, which uses Spanish time, it was nearly 11:00 p.m. At 22:04 UTC, an X user who signs as Ricardo posted a video with the caption \"Avistado 21:53 GMT do dia de hoje - norte de Portugal\" (\"seen at 21:53 GMT today, northern Portugal\"). At 22:19 UTC, another user, Alberto Padín, posted another with the caption \"Meteorito desde Ponte Caldelas- Pontevedra\" (\"meteorite from Ponte Caldelas, Pontevedra\").\n\nAccording to Euronews, most reports came from northern Portugal and Galicia, from people who saw the sky light up with what looked like streaks of sparks. The Portuguese sports daily A Bola wrote that the phenomenon drew attention from the north to the south of the country. Euro Weekly News, an English-language weekly published in Spain, reported sightings in Coimbra, Leiria, Aveiro and Lisbon, and a video filmed from a car traveling between A Coruña and Santiago de Compostela. The Instagram page of Meteo Trás-os-Montes, which covers the weather in the Trás-os-Montes region of northeastern Portugal, filled up with footage while it was still unclear what it was; the page itself wrote that it \"could be space junk or some other cosmic object,\" as Euronews reported.\n\nCivil Protection, according to the Portuguese edition of Euronews, began receiving reports that night of objects breaking up in the atmosphere, but it had no record of incidents linked to the phenomenon. In a press release dated the same December 10, the Portuguese Air Force (FAP) said the luminous phenomenon was likely associated with the atmospheric reentry of a space object, specifically a rocket stage. According to A Bola, the explanation came shortly after the sighting.\n\nThe Air Force release identified the object \"with high probability\" as CZ-2F R/B, the body of a Long March 2F rocket, number 101513 in the NORAD catalog of objects in orbit. According to the text, the reentry had taken place within the predicted period, at the start of its forecast window, an interval the Air Force does not publish. Given the stage's structure, the Air Force expected most of its parts to have been destroyed by the heat and stress of reentry, so no significant risk of impact on the ground had been anticipated. The release gives neither the time nor the place of the reentry, nor the window that had been forecast.\n\nThe Fireball and Meteorite Research Network (SPMN), a Spanish camera network whose log is published by the Institute of Space Sciences (ICE-CSIC), recorded the passage under the code SPMN101226ART, between 21:53 and 21:56 UTC. Two of its video stations in Andalusia, more than 600 km in a straight line from the Galician coast by the towns' positions, filmed it: the one in Estepa, in Seville province, operated by Antonio J. Robles, and the one in Sanlúcar de Barrameda, in Cádiz province, operated by Miguel A. García. The log gives it an absolute magnitude of -9 (the more negative the number, the brighter the object) and lists its origin as the reentry of the second stage of the Long March 2F from the Shenzhou 24 mission, the object CZ-2F R/B (NORAD 101513).\n\nThe same log gathers home videos filmed in A Guarda, Cambados, Nigrán and O Porriño, in Pontevedra province, and in Vieira do Minho, in northern Portugal. It adds photos taken from El Bierzo, in León province, and from Cáceres, and the visual reports of eleven named people. At 8:01 UTC on December 11, the network posted the Estepa video on X and wrote that the ablation of the second stage, the wearing away by heat that breaks up an object as it enters the atmosphere, \"began over the Atlantic off Galicia, passing over Portugal.\" It added that there had been \"hundreds of reports\" and that \"fragments could have survived.\"\n\nEuro Weekly News, which quoted that post, wrote on December 11 that, according to tracking data from the Aerospace Corporation, a U.S. research center that publishes reentry predictions, the object was the Long March 2F stage from Shenzhou 24. The weekly added that so far there had been no verified reports of injuries, property damage or recovered fragments.",
+  "whyMatters": "La identificación llegó en menos de un día desde tres fuentes. La FAP la dio el mismo día 10 y añadió que la reentrada había ocurrido en el periodo previsto. La red SPMN situó el comienzo de la ablación sobre el Atlántico frente a Galicia. Y Euro Weekly News atribuyó la misma identificación a la Aerospace Corporation. Ninguna de las fuentes citadas publica la hora de reentrada calculada con la órbita del objeto ni su trayectoria completa, y la propia FAP la presenta como muy probable, no como segura.\n\nLa hora encaja con lo que grabaron las cámaras. El intervalo de SPMN, de 21:53 a 21:56 UTC, coincide con el minuto que dio el usuario de X del norte de Portugal y con las «cerca de las 22 horas» de A Bola, que en Portugal continental es la misma hora UTC. En Galicia eran casi las 23:00, porque España va una hora por delante de Portugal en invierno.\n\nEl registro de SPMN también distingue la reentrada de un bólido natural. Su lista de diciembre anota cada bólido con una sola hora, al segundo, y la reentrada con un intervalo de tres minutos. Esa misma noche, a las 21:52:33 UTC, justo antes del comienzo de ese intervalo, la red registró con otras tres cámaras, en Valencia, Murcia y Castellón, un bólido distinto, de magnitud -10, que atribuyó a la lluvia de meteoros de las Monocerótidas. La red sitúa ese bólido sobre el sur de la península y la reentrada, sobre el noroeste. Dos luces casi simultáneas tenían orígenes diferentes, y la red de cámaras las separó.\n\nSobre los fragmentos, las dos fuentes técnicas no dicen lo mismo. La FAP esperaba que la mayor parte de la etapa se destruyera y no preveía riesgo de impacto; SPMN escribió que podrían haber sobrevivido fragmentos, sin decir dónde caerían. Las dos frases son compatibles, porque que la mayor parte se destruya no excluye que queden piezas. Hasta el 11 de diciembre, según Euro Weekly News, no se conocían fragmentos recuperados.\n\nLa escena se parece a otras de 2026 en las que un cohete chino o ruso pasó por un ovni en las redes, como la «medusa» de luz de Sabah, en Malasia, en noviembre [[sabah-medusa-larga-marcha-2026]], o la de Kírov y Perm, en Rusia, en septiembre [[plesetsk-medusa-2026]]. Aquellas eran lanzamientos: el gas de un cohete que subía, iluminado por el Sol. Aquí se vio el final de una etapa que se deshacía en fragmentos al volver a la atmósfera, como la tercera etapa de un cohete soviético Protón que en noviembre de 1990 cruzó el cielo de Francia [[france-wave-1990]]. Esta vez, la explicación la dio el mismo día la fuerza aérea de un país que no había lanzado el cohete.",
+  "whyMatters_en": "The identification came from three sources in less than a day. The Air Force gave it on December 10 and added that the reentry had occurred within the predicted period. The SPMN network placed the start of the ablation over the Atlantic off Galicia. And Euro Weekly News credited the same identification to the Aerospace Corporation. None of the sources cited publishes a reentry time calculated from the object's orbit or its full trajectory, and the Air Force itself presents the identification as highly probable, not certain.\n\nThe timing fits what the cameras recorded. SPMN's window, 21:53 to 21:56 UTC, matches the minute given by the X user in northern Portugal and A Bola's \"around 10 p.m.,\" which in mainland Portugal is the same as UTC. In Galicia it was nearly 11:00 p.m., because Spain runs an hour ahead of Portugal in winter.\n\nThe SPMN log also tells the reentry apart from a natural fireball. Its December list records each fireball with a single time, to the second, and the reentry with a three-minute window. That same night, at 21:52:33 UTC, just before that window began, the network recorded with three other cameras, in Valencia, Murcia and Castellón, a different fireball, of magnitude -10, which it attributed to the Monocerotid meteor shower. The network places that fireball over the south of the peninsula and the reentry over the northwest. Two nearly simultaneous lights had different origins, and the camera network told them apart.\n\nOn fragments, the two technical sources do not say the same thing. The Air Force expected most of the stage to be destroyed and anticipated no impact risk; SPMN wrote that fragments could have survived, without saying where they might have fallen. The two statements are compatible, because most of a stage burning up does not rule out pieces surviving. As of December 11, according to Euro Weekly News, no recovered fragments had been reported.\n\nThe scene resembles others in 2026 in which a Chinese or Russian rocket passed for a UFO on social media, such as the glowing \"jellyfish\" over Sabah, Malaysia, in November [[sabah-medusa-larga-marcha-2026]], or the one over Kirov and Perm, Russia, in September [[plesetsk-medusa-2026]]. Those were launches: the gas of a climbing rocket, lit by the Sun. Here people saw the end of a stage breaking into fragments as it fell back into the atmosphere, like the third stage of a Soviet Proton rocket that crossed the sky of France in November 1990 [[france-wave-1990]]. This time, the explanation came the same day from the air force of a country that had not launched the rocket.",
+  "evidence": [
+    "Força Aérea Portuguesa, comunicado de prensa «Reentrada atmosférica de objeto espacial» (10 de diciembre de 2026, una página): el fenómeno luminoso estaría asociado a la reentrada de una etapa de cohete; el objeto observado corresponde «com elevada probabilidade» al CZ-2F R/B (NORAD 101513); la reentrada ocurrió al comienzo de la ventana de predicción; no se preveía riesgo significativo de impacto. No da hora ni lugar. Portavoz: teniente coronel Elisabete Rocha de Carvalho.",
+    "Red SPMN, registro de bólidos 2026 (ICE-CSIC), suceso SPMN101226ART: 10 de diciembre de 2026, de 21:53 a 21:56 UTC; estaciones de video de Estepa (Antonio J. Robles) y Sanlúcar de Barrameda (Miguel A. García); videos caseros de cinco lugares de Pontevedra y el norte de Portugal y de una sexta persona, fotos desde El Bierzo y Cáceres, relatos visuales de once personas; magnitud absoluta -9 ± 1; origen: reentrada de la segunda etapa del Larga Marcha 2F de la misión Shenzhou 24, CZ-2F R/B (NORAD 101513).",
+    "Red SPMN, publicación en X (11 de diciembre de 2026, 8:01 UTC): video de la estación de Estepa; la ablación de la segunda etapa «comenzó sobre el Atlántico frente a Galicia, sobrevolando Portugal»; «cientos de reportes»; «podrían haber sobrevivido fragmentos».",
+    "Publicaciones en X del 10 de diciembre de 2026: un usuario que firma Ricardo (22:04 UTC) escribe «Avistado 21:53 GMT do dia de hoje - norte de Portugal», con video; Alberto Padín (22:19 UTC), «Meteorito desde Ponte Caldelas- Pontevedra», con video.",
+    "Euronews (11 de diciembre de 2026, ediciones en portugués, español e inglés): relatos sobre todo en el norte de Portugal y en Galicia; la Protección Civil recibió relatos pero no tenía registro de incidencias; el CZ-2F R/B se lanzó el 25 de noviembre desde Jiuquan en la misión Shenzhou 24 y orbitaba a una altitud media de 166 km.",
+    "Euro Weekly News (11 de diciembre de 2026): avistamientos en Coímbra, Leiria, Aveiro y Lisboa y un video desde un auto entre A Coruña y Santiago; según la Aerospace Corporation, el objeto era el CZ-2F R/B de la Shenzhou 24; sin informes verificados de heridos, daños ni fragmentos recuperados hasta esa fecha.",
+    "Reuters en Arab News y AP (25 de noviembre de 2026): la Shenzhou 24 despegó de Jiuquan a las 8:18 (0:18 GMT) con Tang Hongbo, Wu Yi y el piloto pakistaní Muhammad Zeeshan Ali; Global Times identifica el cohete como el Larga Marcha 2F Y24."
+  ],
+  "evidence_en": [
+    "Portuguese Air Force, press release \"Reentrada atmosférica de objeto espacial\" (December 10, 2026, one page): the luminous phenomenon was likely associated with the reentry of a rocket stage; the observed object corresponds \"com elevada probabilidade\" (with high probability) to CZ-2F R/B (NORAD 101513); the reentry occurred at the start of the forecast window; no significant impact risk had been anticipated. It gives no time or place. Spokesperson: Lt. Col. Elisabete Rocha de Carvalho.",
+    "SPMN Network, 2026 fireball log (ICE-CSIC), event SPMN101226ART: December 10, 2026, 21:53 to 21:56 UTC; video stations at Estepa (Antonio J. Robles) and Sanlúcar de Barrameda (Miguel A. García); home videos from five places in Pontevedra and northern Portugal and from a sixth person, photos from El Bierzo and Cáceres, visual reports from eleven people; absolute magnitude -9 ± 1; origin: reentry of the second stage of the Long March 2F from the Shenzhou 24 mission, CZ-2F R/B (NORAD 101513).",
+    "SPMN Network, post on X (December 11, 2026, 8:01 UTC): video from the Estepa station; the ablation of the second stage \"began over the Atlantic off Galicia, passing over Portugal\"; \"hundreds of reports\"; \"fragments could have survived.\"",
+    "Posts on X from December 10, 2026: a user who signs as Ricardo (22:04 UTC) wrote \"Avistado 21:53 GMT do dia de hoje - norte de Portugal\" (seen at 21:53 GMT today, northern Portugal), with a video; Alberto Padín (22:19 UTC), \"Meteorito desde Ponte Caldelas- Pontevedra,\" with a video.",
+    "Euronews (December 11, 2026, Portuguese, Spanish and English editions): reports mainly from northern Portugal and Galicia; Civil Protection received reports but had no record of incidents; CZ-2F R/B was launched on November 25 from Jiuquan on the Shenzhou 24 mission and orbited at an average altitude of 166 km.",
+    "Euro Weekly News (December 11, 2026): sightings in Coimbra, Leiria, Aveiro and Lisbon and a video from a car between A Coruña and Santiago; according to the Aerospace Corporation, the object was the CZ-2F R/B from Shenzhou 24; no verified reports of injuries, damage or recovered fragments as of that date.",
+    "Reuters in Arab News and AP (November 25, 2026): Shenzhou 24 lifted off from Jiuquan at 8:18 a.m. (0018 GMT) with Tang Hongbo, Wu Yi and Pakistani pilot Muhammad Zeeshan Ali; Global Times identifies the rocket as the Long March 2F Y24."
+  ],
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/iberia-reentrada-cz2f-2026-fap.pdf",
+      "type": "pdf",
+      "title": "Fuerza Aérea Portuguesa · comunicado de prensa sobre la reentrada (10 dic 2026, 1 pág.)",
+      "title_en": "Portuguese Air Force · press release on the reentry (Dec 10, 2026, 1 p.)",
+      "description": "Comunicado con el que la Fuerza Aérea Portuguesa atribuyó a la reentrada de una etapa de cohete, el CZ-2F R/B (NORAD 101513) «com elevada probabilidade», el fenómeno luminoso del 10 de diciembre de 2026. Fechado ese mismo día, dice que la reentrada ocurrió al comienzo de la ventana de predicción y que no se preveía riesgo significativo de impacto en el suelo, sin dar la hora ni el lugar. Lo firma como contacto la portavoz, teniente coronel Elisabete Rocha de Carvalho. Copia íntegra del PDF publicado en emfa.pt.",
+      "description_en": "The release in which the Portuguese Air Force attributed the luminous phenomenon of December 10, 2026, to the reentry of a rocket stage, CZ-2F R/B (NORAD 101513), \"com elevada probabilidade\" (with high probability). Dated the same day, it says the reentry occurred at the start of the forecast window and that no significant risk of impact on the ground had been anticipated, without giving the time or the place. The contact named is the spokesperson, Lt. Col. Elisabete Rocha de Carvalho. Full copy of the PDF published on emfa.pt.",
+      "source": "Força Aérea Portuguesa (emfa.pt), comunicados de imprensa, diciembre de 2026",
+      "license": "Comunicado oficial de simple información, excluido de protección por el Código do Direito de Autor portugués (art. 7.º, 1, a)",
+      "fallbackUrl": "https://www.emfa.pt/paginas/fap/ficheiros/comunicados/2026/12/reentradaatmosfericadeobjetoespacial_1796944985.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Força Aérea Portuguesa, «Reentrada atmosférica de objeto espacial», comunicado de imprensa (10 dic 2026)",
+      "name_en": "Portuguese Air Force, \"Reentrada atmosférica de objeto espacial,\" press release (Dec 10, 2026)",
+      "url": "https://www.emfa.pt/paginas/fap/ficheiros/comunicados/2026/12/reentradaatmosfericadeobjetoespacial_1796944985.pdf",
+      "note": "Una página. Atribuye el fenómeno a la reentrada del CZ-2F R/B (NORAD 101513) «com elevada probabilidade»; no da hora ni lugar.",
+      "note_en": "One page. Attributes the phenomenon to the reentry of CZ-2F R/B (NORAD 101513) \"com elevada probabilidade\" (with high probability); gives no time or place."
+    },
+    {
+      "name": "Red SPMN (ICE-CSIC), «Listado de bólidos Red SPMN 2026», suceso SPMN101226ART",
+      "name_en": "SPMN Network (ICE-CSIC), \"Listado de bólidos Red SPMN 2026\" (2026 fireball list), event SPMN101226ART",
+      "url": "https://ice.csic.es/?view=article&id=895&catid=14",
+      "note": "Registro de la red de cámaras: intervalo de 21:53 a 21:56 UTC, estaciones y operadores, videos caseros y testigos con nombre, magnitud y origen atribuido. La misma página registra el bólido SPMN101226Q a las 21:52:33 UTC, de las Monocerótidas.",
+      "note_en": "The camera network's log: 21:53 to 21:56 UTC window, stations and operators, home videos and named witnesses, magnitude and attributed origin. The same page lists fireball SPMN101226Q at 21:52:33 UTC, a Monocerotid."
+    },
+    {
+      "name": "Red Investigación Bólidos y Meteoritos (@RedSpmn), publicación en X (11 dic 2026)",
+      "name_en": "Red Investigación Bólidos y Meteoritos (@RedSpmn), post on X (Dec 11, 2026)",
+      "url": "https://x.com/RedSpmn/status/2131298436104515993",
+      "note": "Publicada a las 8:01 UTC con el video de la estación de Estepa; sitúa el comienzo de la ablación sobre el Atlántico frente a Galicia.",
+      "note_en": "Posted at 8:01 UTC with the video from the Estepa station; places the start of the ablation over the Atlantic off Galicia."
+    },
+    {
+      "name": "Euronews, «Restos de foguetão chinês avistados nos céus de Portugal» (11 dic 2026)",
+      "name_en": "Euronews, \"Restos de foguetão chinês avistados nos céus de Portugal\" (Dec 11, 2026)",
+      "url": "https://pt.euronews.com/2026/12/11/restos-de-foguetao-chines-avistados-nos-ceus-de-portugal",
+      "note": "Edición original en portugués: relatos en el norte de Portugal y en Galicia, la Protección Civil sin incidencias, el comunicado de la FAP y la órbita del objeto.",
+      "note_en": "Original Portuguese edition: reports in northern Portugal and Galicia, Civil Protection with no incidents, the Air Force release and the object's orbit."
+    },
+    {
+      "name": "Euronews, «Restos de un cohete chino iluminan el cielo de Portugal y Galicia» (11 dic 2026)",
+      "name_en": "Euronews, \"Chinese CZ-2F rocket stage re-entry spotted over Portugal and Galicia\" (Dec 11, 2026)",
+      "url": "https://es.euronews.com/2026/12/11/restos-de-un-cohete-chino-iluminan-el-cielo-de-portugal-y-galicia",
+      "note": "Traducción al español de la nota portuguesa, publicada a las 8:23 CET; la versión inglesa está en euronews.com.",
+      "note_en": "Spanish translation of the Portuguese report, published at 8:23 CET; the English version is at euronews.com/2026/12/11/chinese-cz-2f-rocket-stage-re-entry-spotted-over-portugal-and-galicia."
+    },
+    {
+      "name": "A Bola, «Meteorito? Força Aérea esclarece que rasto de luz nos céus de Portugal era um foguetão» (11 dic 2026)",
+      "name_en": "A Bola, \"Meteorito? Força Aérea esclarece que rasto de luz nos céus de Portugal era um foguetão\" (Dec 11, 2026)",
+      "url": "https://www.abola.pt/noticias/meteorito-forca-aerea-esclarece-que-rasto-de-luz-nos-ceus-de-portugal-era-um-foguetao-2026121107410284658",
+      "note": "Sitúa el fenómeno «cerca das 22 horas», que llamó la atención de norte a sur de Portugal, y la aclaración de la FAP «pouco depois».",
+      "note_en": "Places the phenomenon \"cerca das 22 horas\" (around 10 p.m.), drawing attention from north to south in Portugal, and the Air Force's explanation \"pouco depois\" (shortly afterward)."
+    },
+    {
+      "name": "Euro Weekly News, «Chinese rocket debris lights up Spain and Portugal» (11 dic 2026)",
+      "name_en": "Euro Weekly News, \"Chinese rocket debris lights up Spain and Portugal\" (Dec 11, 2026)",
+      "url": "https://euroweeklynews.com/2026/12/11/chinese-rocket-debris-lights-up-spain-and-portugal/",
+      "note": "Avistamientos en Portugal y Galicia, la identificación que atribuye a la Aerospace Corporation y la ausencia, hasta esa fecha, de heridos, daños o fragmentos recuperados; inserta las publicaciones de X de Ricardo, Alberto Padín y la red SPMN.",
+      "note_en": "Sightings in Portugal and Galicia, the identification it credits to the Aerospace Corporation, and no injuries, damage or recovered fragments reported as of that date; embeds the X posts by Ricardo, Alberto Padín and the SPMN network."
+    },
+    {
+      "name": "Ricardo (@RicardowGMR), publicación en X (10 dic 2026)",
+      "name_en": "Ricardo (@RicardowGMR), post on X (Dec 10, 2026)",
+      "url": "https://x.com/RicardowGMR/status/2131148119391997973",
+      "note": "Publicada a las 22:04 UTC con un video; da la hora del avistamiento, 21:53 GMT, en el norte de Portugal.",
+      "note_en": "Posted at 22:04 UTC with a video; gives the time of the sighting, 21:53 GMT, in northern Portugal."
+    },
+    {
+      "name": "Alberto Padín (@albertopadin), publicación en X (10 dic 2026)",
+      "name_en": "Alberto Padín (@albertopadin), post on X (Dec 10, 2026)",
+      "url": "https://x.com/albertopadin/status/2131151769522839696",
+      "note": "Publicada a las 22:19 UTC con un video desde Ponte Caldelas (Pontevedra).",
+      "note_en": "Posted at 22:19 UTC with a video from Ponte Caldelas (Pontevedra)."
+    },
+    {
+      "name": "Arab News, «China's Shenzhou-24 space flight takes off with Pakistani national as first foreign astronaut» (25 nov 2026)",
+      "name_en": "Arab News, \"China's Shenzhou-24 space flight takes off with Pakistani national as first foreign astronaut\" (Nov 25, 2026)",
+      "url": "https://www.arabnews.pk/world/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-as-first-foreign-astronaut-3007991",
+      "note": "Hora del despegue: 8:18 (0:18 GMT).",
+      "note_en": "Liftoff time: 8:18 a.m. (0018 GMT)."
+    },
+    {
+      "name": "AP, «China launches Shenzhou 24 spacecraft carrying 2 Chinese and a Pakistani astronaut», en Gulf Today (25 nov 2026)",
+      "name_en": "AP, \"China launches Shenzhou 24 spacecraft carrying 2 Chinese and a Pakistani astronaut,\" in Gulf Today (Nov 25, 2026)",
+      "url": "https://www.gulftoday.ae/news/2026/11/25/china-launches-shenzhou-24-spacecraft-carrying-2-chinese-and-a-pakistani-astronaut",
+      "note": "Tripulación y lugar del lanzamiento.",
+      "note_en": "Crew and launch site."
+    },
+    {
+      "name": "Global Times, galería del lanzamiento de la Shenzhou 24 (25 nov 2026)",
+      "name_en": "Global Times, Shenzhou 24 launch gallery (Nov 25, 2026)",
+      "url": "https://www.globaltimes.cn/galleries/6432.html",
+      "note": "Identifica el cohete como el Larga Marcha 2F Y24.",
+      "note_en": "Identifies the rocket as the Long March 2F Y24."
+    }
+  ],
+  "evidenceReviewed": "2026-12-14"
+}
