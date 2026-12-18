@@ -10,6 +10,7 @@ const COUNTRY_EN: Record<string, string> = {
   Argentina: "Argentina",
   Australia: "Australia",
   Austria: "Austria",
+  Bangladés: "Bangladesh",
   Bolivia: "Bolivia",
   Brasil: "Brazil",
   Bélgica: "Belgium",
