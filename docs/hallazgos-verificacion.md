@@ -1602,3 +1602,18 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | faridpur-objeto-derribado-2026 | atribución | BAJA: la policía no confirmó que el derribo fuera sobre Faridpur, no «el vínculo»; «la primera explicación» (ThePrint la dio antes); el Observer presenta el globo como identificación, no probabilidad | no |
 | faridpur-objeto-derribado-2026 | léxico/voz | BAJA: «pasajeros extranjeros» → expatriados; «vigilaba con nervios» sin fuente; «separarlas» → «decidir entre ellas» | no |
 | faridpur-objeto-derribado-2026 | longitud | Orquestador: al añadir el helicóptero el resumen pasó de 650 (E52); reescrito y además «causaron las víctimas» → «vincularon … con las víctimas» (las fuentes dicen «believed linked») | no |
+| wright-patterson-drones-2024 | omisión | MEDIA: el resumen dejaba sin identificar solo el 13; quedan también los 6 drones que vieron agentes de la AFOSI y los 4 de la cámara térmica el 16 (FBI p. 11: «at least 6 sUAS loitering over Area A»; «a flight of 4 sUAS») | no |
+| wright-patterson-drones-2024 | atribución | MEDIA: whyMatters daba como hecho la lectura de Ferriter (todos o casi todos los avisos del 16 eran aviones); pasa a «según los foristas» (Metabunk p. 2) | no |
+| wright-patterson-drones-2024 | clasificación | MEDIA: classBasis no decía que la identificación de Metabunk tampoco cubre el resto de la persecución del 11 ni los drones de la AFOSI y la térmica del 16 (AF p. 30; FBI p. 11) | no |
+| wright-patterson-drones-2024 | omisión | MEDIA: «solo la fecha une el cubo negro a la base»; la FAA dice que el avión hacía un vuelo de ida y vuelta desde FFO, la base (FAA p. 8: «round robin flight from/to FFO»); posición codificada APE275009 frente a «5NM W» | no |
+| wright-patterson-drones-2024 | omisión | MEDIA: «ningún organismo dijo qué vieron los guardias»; el parte del 13 atribuye otros avisos a aviones autorizados y a meteoros (AF p. 66) y la AFOSI dice que un guardia se equivocó (FBI p. 9) | no |
+| wright-patterson-drones-2024 | omisión | MEDIA: la declaración del Flightradar24 se citaba solo por los aviones; la misma dice que el dron sobre 26A flotaba a miles de pies y añade dos más estacionarios (AF p. 22, manuscrita, contrastada sobre imagen) | no |
+| wright-patterson-drones-2024 | cifra/hora | BAJA: «volaban más de veinte aviones» → «probablemente», en ±10 min de 04:45Z (Metabunk p. 2: «probably over 20») | no |
+| wright-patterson-drones-2024 | atribución | BAJA: IMG_9511 lo emparejó con el 717 Mick West; Ferriter dio el vuelo DAL3167 (Metabunk p. 1 #12–13, p. 2) | no |
+| wright-patterson-drones-2024 | cifra/hora | BAJA: los siete segundos son solo de la formación; los 80 pies valen para los dos avistamientos (FBI p. 9) | no |
+| wright-patterson-drones-2024 | omisión | BAJA: altura del dron de las 22:08: 20 pies en el parte (AF p. 66) frente a 50–75 en la AFOSI (FBI p. 8); añadido en evidence | no |
+| wright-patterson-drones-2024 | léxico/voz | BAJA: «supuestamente» traducía mal «assumed as UAS activity» (FAA p. 4) → «que se daban por drones» | no |
+| wright-patterson-drones-2024 | léxico/voz | BAJA: cita de Purtiman «sin daño para la base» → «sin afectar a los residentes, las instalaciones ni los medios» (TWZ) | no |
+| wright-patterson-drones-2024 | cifra/hora | BAJA: classBasis.source fechaba la declaración el 16; se juró el 17 (AF p. 22) | no |
+| wright-patterson-drones-2024 | cifra/hora | BAJA: descripción del PDF del FBI: son cinco páginas previas, la quinta la portada de The Black Vault | no |
+| wright-patterson-drones-2024 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52) y un párrafo de 900 (E59); se recortó el classBasis y se partió el párrafo | sí |
