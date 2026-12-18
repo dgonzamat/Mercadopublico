@@ -84,3 +84,4 @@
 {"date":"2026-12-04","probe":"audit-consistency","rule":"E7","where":"data/cases/tern-hill-2008.json"}
 {"date":"2026-12-18","probe":"audit-consistency","rule":"E63","where":"data/cases"}
 {"date":"2026-12-18","probe":"audit-consistency","rule":"E52","where":"data/cases"}
+{"date":"2026-12-18","probe":"audit-consistency","rule":"E59","where":"data/cases"}
