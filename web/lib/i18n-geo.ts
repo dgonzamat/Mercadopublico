@@ -139,6 +139,7 @@ const COUNTRY_EN: Record<string, string> = {
   "Unión Soviética (Bielorrusia)": "Soviet Union (Belarus)",
   "Kenia": "Kenya",
   "Somalia": "Somalia",
+  "Etiopía": "Ethiopia",
   "Estados Unidos (ubicación exacta no revelada)": "United States (exact location undisclosed)",
   "Noreste de Estados Unidos (ubicación exacta no revelada)": "Northeastern United States (exact location undisclosed)",
   "Océano Pacífico (ubicación exacta no revelada)": "Pacific Ocean (exact location undisclosed)",
