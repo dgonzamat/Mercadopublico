@@ -85,3 +85,5 @@
 {"date":"2026-12-18","probe":"audit-consistency","rule":"E63","where":"data/cases"}
 {"date":"2026-12-18","probe":"audit-consistency","rule":"E52","where":"data/cases"}
 {"date":"2026-12-18","probe":"audit-consistency","rule":"E59","where":"data/cases"}
+{"date":"2026-12-20","probe":"audit-consistency","rule":"E63","where":"data/cases"}
+{"date":"2026-12-20","probe":"audit-consistency","rule":"E59","where":"data/cases"}
