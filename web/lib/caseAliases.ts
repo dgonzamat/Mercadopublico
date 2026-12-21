@@ -92,12 +92,35 @@ export const CASE_ALIASES: Readonly<Record<string, string>> = {
   // sus URL viejas cayendo en el 404 (unas 140 vistas entre las 31 sin alias).
   // Solo los que tienen destino: las tres fichas de Campeche se fusionaron en una
   // (#939), las órbitas del FBI en su suceso (4 oct) y las dos fusiones de 2026
-  // anotadas en retired-nums. Los documentos «borrados sin caso» siguen en el 404.
+  // anotadas en retired-nums. Los documentos «borrados sin caso» van en el bloque del final.
   "campeche-fam-2004": "campeche-2004",
   "mexico-flir-2004": "campeche-2004",
   "fbi-northeast-orbs-2024": "northeastern-us-orbs-2021-2025",
   "pampa-joya-1980": "la-joya-arequipa-1980",
   "geipan-cnes-1977": "/researchers/poher",
+  // Documentos y programas «borrados sin caso» cuyo tema sí trata otra página
+  // (21 dic 2026, decisión del dueño): seguían recibiendo visitas y daban 404.
+  // Los que no tienen una página afín (los bólidos y animales del 3 dic, Pine
+  // Gap, el protocolo SETI, Ecuador…) siguen en el 404: Google trata como error
+  // una redirección a un destino que no habla de lo mismo.
+  "mitre-ffrdc-2026": "/researchers/burlison",
+  "grusch-drphil-interview-2026": "/researchers/grusch",
+  "grusch-rogan-2560-2026": "/researchers/grusch",
+  "japan-diet-uap-questions-2022": "/researchers/kono",
+  "dow-uap-disclosure-waiver-2026": "/researchers/luna",
+  "bigelow-oval-office-2026": "/researchers/bigelow",
+  "uap-science-advisory-council-2026": "/researchers/loeb",
+  "usaf-amc-early-disc-records-1946-1950": "/researchers/ruppelt",
+  "odni-preliminary-assessment-2021": "roosevelt-2014",
+  "kona-blue-2011": "aawsap-skinwalker-2008",
+  "skinwalker-experiments": "aawsap-skinwalker-2008",
+  "china-ufo-research-1979": "china-spiral-1981",
+  "state-cable-mexico-congreso-2003": "maussan-congreso-mexico-2023",
+  "nasc-alien-race-memo-1963": "/releases/01",
+  "state-dept-misc-uap-cables": "/releases/01",
+  "pursue-rocketry-reference-docs": "/releases/01",
+  "gov-misc-uap-records-1949-1998": "/releases/03",
+  "fbi-bryant-inquiry-1974": "/releases/04",
 };
 
 /** Críptidos que pasaron a la parte UAP (28 nov 2026): la ruta vieja
