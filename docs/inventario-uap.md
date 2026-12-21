@@ -142,6 +142,6 @@ Comprobación del orquestador (4 dic 2026), sobre una muestra de tres fuentes «
 
 ## Tanda del 21 dic 2026 (fuera de las tablas de arriba)
 
-Clásicos con expediente abierto en `collection:project-blue-book` que faltaban en el archivo, y dos sucesos recientes. Con ficha (706-714): Fort Belvoir 1957, SOHO 2026, Emmett 1947, vuelo 139 de 1959, Loch Raven 1958, Redlands 1968, Sioux City 1951, Hokkaido 1952 y Santa María (Azores) 1954.
+Clásicos con expediente abierto en `collection:project-blue-book` que faltaban en el archivo, y dos sucesos recientes. Con ficha (706-715): Fort Belvoir 1957, SOHO 2026, Emmett 1947, vuelo 139 de 1959, Loch Raven 1958, Redlands 1968, Sioux City 1951, Hokkaido 1952, Santa María (Azores) 1954 y el cohete del norte de Chile 2026.
 
 Localizados y sin leer enteros, para la próxima tanda (id de archive.org): Durban 1951 (`1951-02-7006842`), Saigón 1952 (`1952-05-9614241`), Miyako Jima 1961 (`1961-06-8689151`) y la foto de Tulsa 1965 (`1965-08-6977940`). La playa de Praia da Vitória (Terceira, 29 oct 1954) figura como contexto en `santa-maria-azores-1954`.
