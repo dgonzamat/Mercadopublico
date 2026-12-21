@@ -103,6 +103,32 @@
       "source_en": "The Illustrated London News, vol. 128, no. 3506, June 30, 1906, p. 970",
       "license": "Dominio público",
       "fallbackUrl": "https://archive.org/details/sim_illustrated-london-news_1906-06-30_128_3506/page/n13/"
+    },
+    {
+      "role": "contexto",
+      "type": "image",
+      "src": "/pursue/valhalla-serpiente-marina-1905-yate.jpg",
+      "title": "El yate Valhalla, desde el que se vio el animal",
+      "title_en": "The yacht Valhalla, from which the animal was seen",
+      "description": "Foto de Debenham que abre el libro de Nicoll de 1908. El libro no dice cuándo ni dónde se tomó, y no muestra el suceso. Escaneo de archive.org, girado, recortado y reducido a 960 píxeles de ancho.",
+      "description_en": "Photograph by Debenham, the frontispiece of Nicoll's 1908 book. The book does not say when or where it was taken, and it does not show the event. The archive.org scan, rotated, cropped and reduced to 960 pixels wide.",
+      "source": "M. J. Nicoll, Three Voyages of a Naturalist (1908), frontispicio",
+      "source_en": "M. J. Nicoll, Three Voyages of a Naturalist (1908), frontispiece",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/threevoyagesofna00nico/page/n7/mode/1up"
+    },
+    {
+      "role": "contexto",
+      "type": "image",
+      "src": "/pursue/valhalla-serpiente-marina-1905-cubierta.jpg",
+      "title": "El conde de Crawford en la cubierta del Valhalla, 1906",
+      "title_en": "The Earl of Crawford on the deck of the Valhalla, 1906",
+      "description": "El dueño del yate junto a las jaulas con las aves y otros animales vivos reunidos en 1906, según el pie del libro de Nicoll. No muestra el suceso del 7 de diciembre de 1905. Escaneo de archive.org, girado, recortado y reducido a 960 píxeles de ancho.",
+      "description_en": "The yacht's owner beside the cages holding the live birds and animals collected in 1906, according to the caption in Nicoll's book. It does not show the event of December 7, 1905. The archive.org scan, rotated, cropped and reduced to 960 pixels wide.",
+      "source": "M. J. Nicoll, Three Voyages of a Naturalist (1908), lámina frente a la pág. xvi",
+      "source_en": "M. J. Nicoll, Three Voyages of a Naturalist (1908), plate facing p. xvi",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/threevoyagesofna00nico/page/n22/mode/1up"
     }
   ],
   "sources": [

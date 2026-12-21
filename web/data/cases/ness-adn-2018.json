@@ -80,6 +80,19 @@
       "fallbackUrl": "https://theconversation.com/monster-hunt-using-environmental-dna-to-survey-life-in-loch-ness-98721"
     },
     {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/ness-adn-2018-envases.jpg",
+      "title": "Dos miembros del equipo con envases de muestras, junio de 2018",
+      "title_en": "Two members of the team with sample containers, June 2018",
+      "description": "Dos miembros del equipo, con guantes y varios envases de plástico, a bordo de un barco en el lago. Foto de Kieran Hennigan publicada con el artículo de Neil Gemmell del 26 de junio de 2018, cuyo pie dice que el equipo tomó agua en varios puntos del lago y a gran profundidad. Licencia CC BY-SA 4.0; se aloja reducida a 960 píxeles de ancho, sin otros cambios.",
+      "description_en": "Two members of the team, wearing gloves and with several plastic containers, on board a boat on the loch. Photograph by Kieran Hennigan, published with Neil Gemmell's article of June 26, 2018, whose caption says the team took water at several sites on the loch and from deep water. CC BY-SA 4.0 license; hosted reduced to 960 pixels wide, with no other changes.",
+      "source": "Kieran Hennigan, en The Conversation",
+      "source_en": "Kieran Hennigan, in The Conversation",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://theconversation.com/monster-hunt-using-environmental-dna-to-survey-life-in-loch-ness-98721"
+    },
+    {
       "role": "documento",
       "type": "link",
       "src": "https://www.otago.ac.nz/news/newsroom/first-edna-study-of-loch-ness-points-to-something-fishy",
