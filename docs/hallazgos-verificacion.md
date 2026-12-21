@@ -1711,3 +1711,12 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | tilacino-avisos-tasmania-2019 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | mapinguari-oren-1993 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | valhalla-serpiente-marina-1905 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| delta-dl500-oklahoma-2026 | cifra/hora | ALTA: «el GCAT no registra ningún lanzamiento de Starlink entre el 31 oct y el 17 dic» era falso: 2026-256 (13 nov, Starship Flight 15, Starlink Group 31-2, suborbital, perigeo −40 km). → ningún lanzamiento que dejara Starlink en órbita | no |
+| delta-dl500-oklahoma-2026 | cifra/hora | MEDIA: alcance del cálculo sgp4: la muestra es de 7.000 de ~10.500 Starlink en órbita (no «los únicos»); 7–18 iluminados, no 7–17; hasta ~3,4° sobre el horizonte visible; 463–487 km | no |
+| delta-dl500-oklahoma-2026 | omisión | MEDIA: «Mystery to us, too» llega tras un corte de 12 s del video (8:55:48 → 8:56:00); no consta que responda a la pregunta del piloto | no |
+| delta-dl500-oklahoma-2026 | atribución | MEDIA: Metabunk (Trailblazer) dice con reservas que el sector «doesn't actually seem to be a real ATC sector» y que ningún canal archivado en LiveATC parece ser el de la grabación; la ficha lo daba como hecho | no |
+| delta-dl500-oklahoma-2026 | léxico/voz | MEDIA: títulos de Tech Times y Above The Norm News no literales contra el h1 | no |
+| delta-dl500-oklahoma-2026 | omisión | MEDIA: «not long after sunset» citado como apoyo de la causa; el Sol se puso hacia las 17:25 CST, 3,5 h antes, a −42° | no |
+| delta-dl500-oklahoma-2026 | atribución | BAJA: Paposo/SEFAA concluyó tres Starlink y restos del Fengyun 1C; «otro canal» sin fuente; Flightdrama no atribuye el audio a FlightDeck (lo hace AirLive); «not artificially generated»; Tech Times vs AirLive sobre la identificación | no |
+| delta-dl500-oklahoma-2026 | cifra/hora | BAJA: classBasis sin fecha para «ningún organismo»; el clip empieza con la conversación ya iniciada; transcripciones con tres modelos difieren en muletillas | no |
+| delta-dl500-oklahoma-2026 | longitud | Orquestador: tras los parches un ítem de evidence pasó de 600 (E52); partido en dos | no |

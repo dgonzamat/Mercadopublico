@@ -586,6 +586,8 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "bluff-creek-patterson-gimlin-1967": "la película es de Patterson, que la registró en 1967, y sus derechos se disputaron después; los fotogramas de Commons están propuestos para borrado (12 nov 2026) por dudas sobre el dominio público, los ítems de archive.org no tienen licencia verificable y la foto del molde es del Museo Estatal de Arizona, sin licencia; Openverse dio 429",
   // Ficha nueva del 18 dic 2026 (detalle en docs/registros.md):
   "faridpur-objeto-derribado-2026": "el mensaje de la ISPR es solo texto y las obras del Gobierno de Bangladés tienen derechos; las fotos de los restos y de Charkumari son de Prothom Alo y otros diarios, con copyright; isprbd.mil.bd no responde; Commons y archive.org secos",
+  // Ficha nueva del 18 dic 2026 (detalle en docs/registros.md):
+  "delta-dl500-oklahoma-2026": "no hay imagen de las luces: el audio del control aéreo es de FlightDeck y Flightdrama, sin licencia, sobre una animación del avión; ni Delta ni la FAA publicaron nada; Commons solo tiene fotos del avión en otros vuelos (contexto) y archive.org está seco",
 };
 
 // Guard: la exención no puede volverse un desván. Si un caso exento consiguió
