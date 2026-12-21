@@ -1,0 +1,128 @@
+{
+  "id": "desvergers-west-palm-beach-1952",
+  "num": 719,
+  "name": "West Palm Beach · la gorra quemada de un jefe de exploradores",
+  "seoTitle": "Ovni de West Palm Beach (1952) · la gorra quemada",
+  "name_en": "West Palm Beach · a scoutmaster's burned cap",
+  "seoTitle_en": "West Palm Beach UFO, 1952 · the scoutmaster's burned cap",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 26.578,
+    "lng": -80.122,
+    "place": "Military Trail, al sur de Lantana Road, cerca de West Palm Beach",
+    "place_en": "Military Trail, south of Lantana Road, near West Palm Beach",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "fraude",
+  "posterior": {
+    "mundano_natural": 0.7,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.05,
+    "indet": 0.2
+  },
+  "probability": 27,
+  "summary": "La noche del 19 de agosto de 1952, el jefe de exploradores D. S. DesVergers entró solo en un bosque cercano a West Palm Beach (Florida) y salió diciendo que un objeto redondo le había lanzado una bola roja. Tenía el vello de los brazos chamuscado y la gorra quemada, y los tres exploradores que lo esperaban en el auto dijeron haber visto luces rojas. El FBI examinó la gorra y halló indicios de que quizá no la llevaba puesta cuando se quemó. El capitán Edward Ruppelt, jefe de Blue Book, lo llamó «el mejor fraude de la historia de los ovnis», pero admitió que no pudo probarlo.",
+  "summary_en": "On the night of August 19, 1952, scoutmaster D. S. DesVergers walked alone into the woods near West Palm Beach, Florida, and came out saying that a round object had shot a red ball at him. The hair on his arms was singed and his cap was burned, and the three Scouts waiting in the car said they had seen red lights. The FBI examined the cap and found signs that he may not have been wearing it when it burned. Capt. Edward Ruppelt, head of Blue Book, called it \"the best hoax in UFO history,\" but admitted he could not prove it.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/desvergers-west-palm-beach-1952-gorra-fbi.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/pursue-uap-documents-2026",
+      "title": "Memorando del FBI sobre la gorra de DesVergers, 29 de agosto de 1952",
+      "title_en": "FBI memorandum on DesVergers's cap, August 29, 1952",
+      "description": "Una página que D. J. Parsons dirigió al señor Harbo, del FBI, con el resultado del examen de la gorra que pidió la Fuerza Aérea: ningún residuo identificable, un punto quemado que atribuye probablemente a una pequeña brasa, un chamuscado desigual, más fuerte en el borde de la visera, y ninguna quemadura bajo el pliegue de la tela. Una nota a mano dice que se leyó por teléfono al teniente coronel Free, de la oficina de investigaciones especiales de la Fuerza Aérea, a las 18:30 del mismo día. Es la página 44 de la sección 7 del archivo 62-HQ-83894.",
+      "description_en": "One page from D. J. Parsons to Mr. Harbo of the FBI with the result of the cap examination the Air Force had asked for: no identifiable residue, one burned spot it attributes probably to a small hot ember, uneven singeing that is worst on the front edge of the bill, and no singeing under the fold of the cloth. A handwritten note says it was read by telephone to Lt. Col. Free of the Air Force Office of Special Investigations at 6:30 p.m. the same day. It is page 44 of Section 7 of file 62-HQ-83894.",
+      "source": "FBI, archivo 62-HQ-83894, sección 7, p. 44 (copia en archive.org)",
+      "source_en": "FBI, file 62-HQ-83894, Section 7, p. 44 (copy on archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/desvergers-west-palm-beach-1952-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1952-08-7275004-WestPalmBeach-Florida-1981-",
+      "title": "Fotos de Blue Book: la hierba, el claro del bosque y la gorra",
+      "title_en": "Blue Book photos: the grass, the clearing and the cap",
+      "description": "Cuatro de las diez páginas del expediente fotográfico 1981 de Project Blue Book. La primera muestra dos filas de matas de hierba con sus raíces, rotuladas «GRASS 75 YARDS OUT» (hierba a 75 yardas) y «GRASS IMMEDIATE AREA» (hierba de la zona inmediata). La segunda, un hombre que señala el suelo y otro de pie en el claro con las manos sobre la cara. La tercera, el camino, con una nota cortada que dice que los ocupantes de una casa vieron bengalas que salían de otra cercana. La cuarta, la gorra, con un agujero marcado con un círculo.",
+      "description_en": "Four of the ten pages of Project Blue Book photo file 1981. The first shows two rows of grass clumps with their roots, labeled \"GRASS 75 YARDS OUT\" and \"GRASS IMMEDIATE AREA.\" The second shows a man pointing at the ground and another standing in the clearing with his hands over his face. The third shows the road, with a cut-off note saying that the people in a house saw flares coming from another house nearby. The fourth shows the cap, with one hole circled.",
+      "source": "Project Blue Book, expediente 1981, pp. 2, 7, 9 y 10 (archive.org)",
+      "source_en": "Project Blue Book, file 1981, pp. 2, 7, 9 and 10 (archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "D. S. DesVergers, empleado de una ferretería y jefe de un grupo de exploradores, llevaba a tres de ellos en su auto la noche del martes 19 de agosto de 1952. Iban hacia el sur por Military Trail, un camino entre pinos y palmitos al sudoeste de West Palm Beach. Hacia las 21:45, contó tres días después a la Fuerza Aérea, vio de reojo una serie de luces borrosas, como las ventanillas de un avión, que bajaban en ángulo hacia el bosque. Pensó que podía ser un avión accidentado y dio la vuelta.\n\nDijo a los chicos que pidieran ayuda si no volvía en diez minutos y entró con un machete y dos linternas. Según su relato, llegó a un claro, notó un olor penetrante y un calor «como caminar cerca de un horno», miró hacia arriba y no vio las estrellas: un objeto oscuro y redondo, con cúpula, estaba justo sobre los pinos. Retrocedió, oyó un ruido como de escotilla y vio que una luz roja, como una bengala, avanzaba despacio hacia él. Se tapó la cara con los puños, lo envolvió una niebla roja y perdió el conocimiento.\n\nLos exploradores corrieron a una casa a pedir ayuda. Dos agentes contaron a los investigadores que hacia las 22:30 vieron salir a DesVergers de entre los palmitos, sin luz y con el machete en la mano, y que en toda su experiencia no habían visto a nadie tan asustado. En el lugar que él indicó hallaron su linterna encendida, boca abajo, y una marca que les pareció la de una persona tendida. Tenía un brazo enrojecido, el vello de los brazos chamuscado y la gorra quemada.\n\nEl capitán Edward J. Ruppelt, jefe del Proyecto Blue Book de la Fuerza Aérea, voló a Florida el 21 de agosto. Su memorando del día 27 dice que el médico de la base, que examinó a DesVergers 46 horas después del suceso, encontró el vello de los antebrazos algo chamuscado, sin ampollas ni enrojecimiento. En 50 yardas a la redonda, unos 45 metros, el equipo no halló radiación, hierba quemada, ramas rotas ni restos de bengalas. El agente Mott Partin había dicho otra cosa a un diario: que al día siguiente la hierba del claro estaba «chamuscada y con ampollas» y olía a quemado.\n\nLa gorra pasó por dos exámenes. El del FBI, del 29 de agosto, no halló residuos que indicaran qué la había quemado; atribuyó uno de los puntos, demasiado pequeño para ser intencional, a una brasa. También observó que el chamuscado era desigual y más fuerte en el borde de la visera, lo que no se esperaría de una llama situada justo encima, y que bajo un pliegue de la tela no había quemadura. Como ese pliegue se alisa al ponerse la gorra, sugirió la posibilidad de que no la llevara puesta.\n\nLos expertos en bengalas de la base Wright-Patterson dijeron el 28 de agosto que una bengala podía haber quemado la gorra, y que una con paracaídas podía parecer una bola lenta. Pero las dos que encendieron como prueba prendieron la hierba, y en el claro no se había visto señal de fuego. La torre del aeropuerto no había visto bengalas en dos semanas. En cambio, un oficial de la base oyó que otros las habían visto por la zona, y una nota del expediente fotográfico dice que los ocupantes de una casa vieron bengalas que salían de otra cercana.\n\nRuppelt volvió en septiembre. Los tres exploradores, de 11 y 12 años, dieron versiones distintas entre sí, pero todos dijeron haber visto luces rojas después de que su jefe entrara. La noche del 9, los investigadores repitieron la escena y comprobaron que desde el camino no se veía a una persona en el claro, aunque el mayor decía haberlo visto caer. Varios conocidos describieron a DesVergers como un hombre dado a contar historias increíbles; el dueño de la ferretería solo tuvo elogios para él.",
+  "whatHappened_en": "D. S. DesVergers, a hardware store employee and scoutmaster, was driving three of his Scouts on the night of Tuesday, August 19, 1952. They were heading south on Military Trail, a road through pines and palmettos southwest of West Palm Beach. At about 9:45 p.m., he told the Air Force three days later, he caught sight of a series of fuzzy lights, like the cabin windows of an airliner, coming down at an angle into the woods. He thought it might be a plane crash and turned back.\n\nHe told the boys to go for help if he was not back in ten minutes and went in with a machete and two flashlights. By his account he reached a clearing, noticed a sharp smell and heat \"like walking close to an oven,\" looked up and could not see the stars: a dark, round object with a dome was just above the pines. He backed away, heard a sound like a hatch and saw a red light, like a flare, moving slowly toward him. He covered his face with his fists, a red mist surrounded him and he passed out.\n\nThe Scouts ran to a house for help. Two officers told investigators that at about 10:30 p.m. they saw DesVergers come out of the palmettos with no light, machete in hand, and that in all their experience they had never seen anyone so frightened. At the spot he pointed out they found his flashlight, still on, face down, and a mark that they took for that of a person lying down. One of his arms was reddened, the hair on his arms was singed and his cap was burned.\n\nCapt. Edward J. Ruppelt, head of the Air Force's Project Blue Book, flew to Florida on August 21. His memorandum of the 27th says that the base medical officer, who examined DesVergers 46 hours after the event, found the hair on his forearms slightly singed, with no blisters or redness. Within 50 yards, about 45 meters, the team found no radiation, burned grass, broken branches or flare debris. Deputy Mott Partin had told a newspaper something different: that the next day the grass in the clearing was \"scorched and blistered\" and the place smelled burned.\n\nThe cap went through two examinations. The FBI's, dated August 29, found no residue to show what had burned it; it put one of the spots, too small to have been made on purpose, down to a hot ember. It also noted that the singeing was uneven and worst on the front edge of the bill, which would not be expected of a flame directly overhead, and that there was no singeing under a fold of the cloth. Since that fold smooths out when the cap is worn, it suggested the possibility that he did not have it on.\n\nFlare experts at Wright-Patterson said on August 28 that a flare could have burned the cap, and that one on a parachute could look like a slow-moving ball. But the two they fired as a test set the grass alight, and no sign of fire had been seen in the clearing. The airport tower had seen no flares in two weeks. On the other hand, an officer at the base heard that others had seen them in the area, and a note in the photo file says that the people in one house saw flares coming from another nearby.\n\nRuppelt returned in September. The three Scouts, aged 11 and 12, gave accounts that differed from one another, but all said they had seen red lights after their leader went in. On the night of the 9th the investigators re-enacted the scene and found that a person in the clearing could not be seen from the road, although the oldest boy said he had seen him fall. Several acquaintances described DesVergers as a man given to tall tales; the owner of the hardware store had nothing but praise for him.",
+  "whyMatters": "El 6 de noviembre de 1952 la Fuerza Aérea anunció que el caso seguía sin explicar por falta de pruebas para llegar a una conclusión. Cuatro años después, ya fuera del servicio, Ruppelt publicó otra lectura en su libro: el equipo lo había descartado como un fraude, «el mejor fraude de la historia de los ovnis». Se basaba en los relatos fantasiosos que le atribuían sus conocidos, en unos antecedentes que no le favorecían y en que el médico había imitado el chamuscado en su propio brazo con un encendedor. En el mismo capítulo reconoce que no lograron probarlo.\n\nDos indicios le parecían inexplicados. Uno eran los agujeros de la gorra, que según el libro hizo «muy probablemente» una chispa eléctrica; el memorando del FBI, en cambio, habla de una brasa. El otro era la hierba: cuenta que el laboratorio halló las raíces carbonizadas y las hojas intactas salvo en las puntas, y que solo pudo repetirlo calentando la tierra desde abajo a unos 300 °F (150 °C). Ese informe de laboratorio no figura en el expediente fotográfico publicado, que sí conserva las muestras, así que el dato depende de su libro.\n\nHay una explicación que no exige ni fraude ni nave. Un boletín de la Sociedad Astronómica de Grand Rapids, en Míchigan, del 1 de noviembre de 1952, dice que según la compañía eléctrica, en ese lugar y a esa hora se quemaron una línea de alta tensión y un transformador, porque falló el relé que debía cortar la corriente. Eso podría dar cuenta de la bola de fuego, la ropa y la hierba. Los expertos en bengalas también habían mencionado un arco eléctrico de los cables cercanos. No se conoce el informe de la compañía, y el memorando de agosto no menciona daños en la línea.\n\nEl fraude tampoco cierra todas las preguntas. Exige que un hombre preparara a oscuras una luz roja que vieron tres chicos, y Ruppelt no creía que ellos participaran, aunque sí que, impresionados, imaginaron algunas cosas. Partin dijo en 1953 que, si aquello era una actuación, era la mejor que había visto. En contra pesan la gorra, que pudo quemarse fuera de su cabeza, y la intención de vender la historia, que él mismo reconoció a la prensa a fines de agosto; en noviembre declaró que aún no la había vendido y que la experiencia le había costado 800 dólares. También en las fotos de Phoenix de 1947 ([[phoenix-rhodes-1947]]) la sospecha oficial alcanzó a la persona y no solo al objeto.",
+  "whyMatters_en": "On November 6, 1952, the Air Force announced that the case remained unexplained for lack of evidence on which to base a conclusion. Four years later, out of the service, Ruppelt published a different reading in his book: the team had written it off as a hoax, \"the best hoax in UFO history.\" He relied on the tall tales acquaintances attributed to DesVergers, on a past record that did not favor him, and on the fact that the medical officer had copied the singeing on his own arm with a cigarette lighter. In the same chapter he admits that they never managed to prove it.\n\nTwo clues seemed to him unexplained. One was the holes in the cap, which according to the book were \"very probably\" made by an electrical spark; the FBI memorandum speaks instead of a hot ember. The other was the grass: he says the laboratory found the roots charred and the blades intact except at the tips, and could reproduce this only by heating the soil from below to about 300 °F (150 °C). That laboratory report is not in the published photo file, which does show the samples, so the claim rests on his book.\n\nOne explanation requires neither a hoax nor a craft. A bulletin of the Grand Rapids Astronomical Society, in Michigan, dated November 1, 1952, says that according to the power company a high-voltage line and a transformer burned out at that place and time, because the relay that should have cut the current failed. That could account for the ball of fire, the clothing and the grass. The flare experts had also mentioned arcing from the nearby lines. No report from the company is known, and the August memorandum mentions no damage to the line.\n\nA hoax does not close every question either. It requires a man to have set up in the dark a red light that three boys saw, and Ruppelt did not believe they were in on it, though he thought that, impressed as they were, they imagined a few things. Partin said in 1953 that if it was acting, it was the best he had ever seen. Against DesVergers weigh the cap, which may have burned off his head, and the intention to sell the story, which he himself acknowledged to the press in late August; in November he said that he had not sold it yet and that the experience had cost him $800. In the 1947 Phoenix photos ([[phoenix-rhodes-1947]]), too, official suspicion fell on the person and not only on the object.",
+  "evidence": [
+    "Memorando del FBI, 29 de agosto de 1952: «The bill and a large part of the edges of the cap are singed but the singeing is not uniform as would be expected if it had been caused at one time by a single flash of flame» (el chamuscado no es uniforme, como se esperaría de un solo fogonazo).",
+    "El mismo memorando: la falta de chamuscado bajo un pliegue sugiere «the possibility that the cap was not being worn when the singeing took place» (la posibilidad de que la gorra no estuviera puesta cuando se chamuscó). Según el libro de Ruppelt, los exploradores dijeron que en la reunión de esa noche aún no tenía quemaduras. Los expertos en bengalas creían que partículas fundidas podían haber hecho los tres agujeros.",
+    "Memorando de Ruppelt, 27 de agosto de 1952: 50 yardas a la redonda, sin radiación, vegetación quemada ni restos de bengalas; el médico halló el vello algo chamuscado, sin ampollas ni enrojecimiento, 46 horas después. Su libro de 1956 atribuye al médico otra cosa: quemaduras leves en brazos y manos.",
+    "Los tres exploradores hablaron de luces rojas a la familia de la casa y al agente antes de volver a ver a su jefe, según las respuestas de la base del 28 de agosto. Uno las describió a la prensa como bengalas de ferrocarril que crepitaban; Ruppelt juzgó contradictorios sus relatos de septiembre, salvo en esas luces. Según ese memorando, antes de entrar él les habló de un avión estrellado o de un platillo volante. En 1997, dos de ellos no creían que lo hubiera fingido.",
+    "Fotografías de Blue Book (expediente 1981): matas de hierba de la zona inmediata y de 75 yardas más allá, el claro, el camino y la gorra con un agujero señalado.",
+    "Comunicado de la Fuerza Aérea, 6 de noviembre de 1952, sobre este y otro caso del verano: «In neither case was sufficient evidence available upon which to base a conclusion. The incidents remain unexplained» (en ninguno hubo pruebas suficientes para una conclusión; siguen sin explicar)."
+  ],
+  "evidence_en": [
+    "FBI memorandum, August 29, 1952: \"The bill and a large part of the edges of the cap are singed but the singeing is not uniform as would be expected if it had been caused at one time by a single flash of flame.\"",
+    "The same memorandum: the lack of singeing under a fold suggests \"the possibility that the cap was not being worn when the singeing took place.\" According to Ruppelt's book, the Scouts said it had no burns at that night's meeting. The flare experts thought that molten particles could have made the three holes.",
+    "Ruppelt memorandum, August 27, 1952: within 50 yards, no radiation, burned vegetation or flare debris; the medical officer found the hair slightly singed, with no blisters or redness, 46 hours later. His 1956 book has the doctor say something different: minor burns on the arms and hands.",
+    "The three Scouts told the family at the house and the deputy about red lights before they saw their leader again, according to the base's answers of August 28. One described them to the press as like railroad flares that crackled; Ruppelt judged their September accounts conflicting, except about those lights. According to that memorandum, before going in he spoke to them of a plane crash or a flying saucer. In 1997, two of them did not believe he had faked it.",
+    "Blue Book photographs (file 1981): grass clumps from the immediate area and from 75 yards out, the clearing, the road and the cap with one hole marked.",
+    "Air Force statement, November 6, 1952, on this and another case from that summer: \"In neither case was sufficient evidence available upon which to base a conclusion. The incidents remain unexplained.\""
+  ],
+  "sources": [
+    {
+      "name": "Memorando de D. J. Parsons al señor Harbo sobre la gorra, FBI, 29 de agosto de 1952",
+      "name_en": "D. J. Parsons to Mr. Harbo, memorandum on the cap, FBI, August 29, 1952",
+      "url": "https://archive.org/details/pursue-uap-documents-2026",
+      "note": "Archivo 62-HQ-83894, sección 7, p. 44 del PDF. Es el resultado del examen de la gorra.",
+      "note_en": "File 62-HQ-83894, Section 7, p. 44 of the PDF. It is the result of the examination of the cap."
+    },
+    {
+      "name": "Project Blue Book, expediente fotográfico 1981, West Palm Beach, 19 de agosto de 1952",
+      "name_en": "Project Blue Book, photo file 1981, West Palm Beach, August 19, 1952",
+      "url": "https://archive.org/details/1952-08-7275004-WestPalmBeach-Florida-1981-",
+      "note": "Diez páginas con 17 fotos; no contiene los informes escritos.",
+      "note_en": "Ten pages with 17 photos; it does not contain the written reports."
+    },
+    {
+      "name": "Saturday Night Uforia, «The Scoutmaster's Tale»",
+      "name_en": "Saturday Night Uforia, \"The Scoutmaster's Tale\"",
+      "url": "https://www.saturdaynightuforia.com/html/articles/articlehtml/thescoutmasterstale.html",
+      "note": "Transcribe los memorandos de Blue Book del 27 y 28 de agosto y del 12 de septiembre de 1952 y la prensa de la época, y señala dónde se contradicen con el libro de Ruppelt. Incluye una entrevista de abril de 1953 en la que DesVergers añadió que había visto un ser vivo en la escotilla.",
+      "note_en": "Transcribes the Blue Book memoranda of August 27 and 28 and September 12, 1952, and press of the time, and points out where they contradict Ruppelt's book. It includes an April 1953 interview in which DesVergers added that he had seen a living creature in the hatch."
+    },
+    {
+      "name": "Edward J. Ruppelt, «The Report on Unidentified Flying Objects» (1956), capítulo 13",
+      "name_en": "Edward J. Ruppelt, \"The Report on Unidentified Flying Objects\" (1956), chapter 13",
+      "url": "https://www.gutenberg.org/cache/epub/17346/pg17346.txt",
+      "note": "Texto completo en Project Gutenberg. Única fuente conocida del resultado del laboratorio sobre las raíces.",
+      "note_en": "Full text at Project Gutenberg. The only known source for the laboratory result on the roots."
+    },
+    {
+      "name": "Loren E. Gross, «UFOs: A History. 1952, September–October», p. 24",
+      "name_en": "Loren E. Gross, \"UFOs: A History. 1952, September–October,\" p. 24",
+      "url": "https://mail.sohp.us/collections/ufos-a-history/pdf/GROSS-1952-Sept-Oct.pdf",
+      "note": "Cita en una nota el boletín 52-1 de la Sociedad Astronómica de Grand Rapids sobre la avería eléctrica.",
+      "note_en": "Quotes in a footnote Bulletin 52-1 of the Grand Rapids Astronomical Society on the power failure."
+    }
+  ],
+  "classBasis": {
+    "es": "Ruppelt, que dirigió la investigación, escribió en 1956: «we wrote off the incident as a hoax. The best hoax in UFO history» (lo descartamos como un fraude). El FBI añadió un indicio: la gorra quizá no estaba puesta al chamuscarse. En contra: el propio Ruppelt dice que no dieron ni el primer paso para probarlo y que las raíces carbonizadas siguen siendo un misterio, no creía que los exploradores participaran, y la Fuerza Aérea declaró el caso sin explicar en noviembre de 1952. Otra fuente propone una avería de la línea eléctrica.",
+    "en": "Ruppelt, who led the investigation, wrote in 1956: \"we wrote off the incident as a hoax. The best hoax in UFO history.\" The FBI added a clue: the cap may not have been worn when it was singed. Against this, Ruppelt himself says that they never made the first step toward proving it and that the charred roots are still a mystery, he did not believe the Scouts took part, and the Air Force declared the case unexplained in November 1952. Another source proposes a power line failure.",
+    "source": "Edward J. Ruppelt, «The Report on Unidentified Flying Objects» (1956), capítulo 13",
+    "source_en": "Edward J. Ruppelt, \"The Report on Unidentified Flying Objects\" (1956), chapter 13",
+    "url": "https://www.gutenberg.org/cache/epub/17346/pg17346.txt"
+  },
+  "evidenceReviewed": "2026-12-21"
+}

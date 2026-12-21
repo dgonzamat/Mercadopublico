@@ -1254,6 +1254,7 @@ if (fs.existsSync(localeLinkPath) && fs.existsSync(esDir)) {
   const EXTERNAL_CTX = /Condon|Committee|Comit[ée]|Archives|Archivo Nacional|A13693|A136|University of Colorado|Universidad de Colorado|Final Report|Informe Final/i;
   for (const c of cases) {
     const brokenSlugs = new Set();
+    const rawRefs = new Set();
     let strictHits = 0;
     let looseHits = 0;
     for (const k of PROSE) {
@@ -1261,6 +1262,8 @@ if (fs.existsSync(localeLinkPath) && fs.existsSync(esDir)) {
       for (const v of vals) {
         if (typeof v !== "string") continue;
         for (const m of v.matchAll(SLUG_REF)) if (!validIds.has(m[1])) brokenSlugs.add(m[1]);
+        // Lo que lib/caseRefs.tsx no interpreta ([[slug|texto]], mayúsculas) sale crudo en la página.
+        for (const m of v.matchAll(/\[\[[^\]]*\]\]/g)) if (!/^\[\[[a-z0-9-]+\]\]$/.test(m[0])) rawRefs.add(m[0]);
         strictHits += (v.match(STRICT_REF) || []).length;
         for (const m of v.matchAll(LOOSE_REF)) {
           const isStrict = v[m.index - 1] === "(" && v[m.index + m[0].length] === ")";
@@ -1273,6 +1276,9 @@ if (fs.existsSync(localeLinkPath) && fs.existsSync(esDir)) {
     }
     if (brokenSlugs.size > 0) {
       record("ERROR", path.join(casesDir, `${c.id}.json`), 0, `E25 xref: ${brokenSlugs.size} referencia(s) [[slug]] a un caso inexistente (enlace a 404): ${[...brokenSlugs].join(", ")}. Corregir el slug o crear el caso.`);
+    }
+    if (rawRefs.size > 0) {
+      record("ERROR", path.join(casesDir, `${c.id}.json`), 0, `E25 xref: ${[...rawRefs].join(", ")} sale crudo en la página: el detalle solo interpreta [[slug]].`);
     }
     if (strictHits > 0) {
       record("ERROR", path.join(casesDir, `${c.id}.json`), 0, `E25 xref: ${strictHits} referencia(s) numérica(s) estricta(s) "(caso N)"/"(case N)" — forma frágil que driftea al renumerar. Migrar a "[[slug]]" (ver lib/caseRefs.tsx).`);

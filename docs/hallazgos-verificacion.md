@@ -1667,3 +1667,47 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | norte-chile-cohete-2026 | atribución | ALTA/MEDIA: las 22:42 son de La Voz del Norte y los testimonios los recibió el Museo OVNI; la segunda etapa es hipótesis del diario | no |
 | norte-chile-cohete-2026 | omisión | BAJA: Madero dice que falta una verificación independiente de la trayectoria | no |
 | norte-chile-cohete-2026 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| bellefontaine-f86-1952 | atribución | MEDIA: explicaba la hora del recorte de AP con conjeturas propias; se quitaron | no |
+| bellefontaine-f86-1952 | omisión | MEDIA: el eco de las 10:51 también queda al oeste de la sonda; los lanzamientos previos y la ganancia de altura favorecen el globo (p. 15) | no |
+| bellefontaine-f86-1952 | clasificación | MEDIA: el verificador propuso S por la regla 3; queda en A porque la película es «too indistinct for further analysis» (p. 15) y no corrobora más que una mancha (reglas 1 y 13) | no |
+| bellefontaine-f86-1952 | léxico/voz | MEDIA: cuatro enlaces [[slug&#124;texto]], que la página no interpreta; ahora los frena E25 | sí |
+| carpio-minot-radar-1966 | omisión | ALTA: el informe de la base sitúa el objeto al sudeste de Mike 6 (p. 9), lejos de Capella; la ficha solo daba el nordeste | no |
+| carpio-minot-radar-1966 | omisión | MEDIA: el informe Condon admite que a 45 grados no podía ser Capella | no |
+| oak-ridge-1950 | omisión | MEDIA: no había brisa en Kerr Hollow (p. 19); primera explicación atmosférica o técnica del mismo 13 de octubre; señales del 14 de diciembre | no |
+| oak-ridge-1950 | atribución | MEDIA: fundía dos relatos del 18 de diciembre; el ejemplo del F-82 es del especialista en radar que cita Ruppelt | no |
+| desvergers-west-palm-beach-1952 | atribución | MEDIA: la intención de vender la historia la reconoció él mismo, no solo su agente | no |
+| desvergers-west-palm-beach-1952 | omisión | MEDIA: lo que dijo a los exploradores antes de entrar, y que dos de ellos no lo creían un fraude en 1997 | no |
+| tulsa-foto-1965 | atribución | MEDIA: la negación de 1985 se leía como respuesta a un texto de 2006; el informe 66-21 solo se conoce por citas | no |
+| tulsa-foto-1965 | omisión | MEDIA: el autor no recordaba a nadie con un árbol de aluminio | no |
+| port-moresby-film-1953 | atribución | ALTA: atribuía a Blue Book un error de un día que nace en el memorando australiano (p. 2) | no |
+| port-moresby-film-1953 | omisión | MEDIA: «no conocían ninguna aeronave con esas prestaciones» (p. 2); la esposa negó haber visto la nube; los expertos no negaban una estela de vapor | no |
+| salt-lake-city-1961 | omisión | ALTA: la nota de la p. 47 sopesa un globo de Holloman; la ficha solo contaba el final negativo | no |
+| salt-lake-city-1961 | cifra/hora | BAJA: las alturas dadas desde tierra van de 1 a 14 grados, no a 11 | no |
+| longview-1949 | omisión | MEDIA: el tercer objeto llevaba en buena parte el rumbo del viento; Taylor habló en 1957 de reactores en el aire | no |
+| manila-medico-1954 | omisión | BAJA: palabras exactas de la hora contradictoria (p. 4) | no |
+| camp-hood-1949 | omisión | MEDIA: la luz del 7 de mayo estaba a 3 grados y Betelgeuse a entre 16 y 7; 32 bengalas de trampa en la zona | no |
+| ness-policia-1938 | omisión | ALTA: Harmer pensaba que el animal filmado sería una foca, no solo «no probado» | no |
+| ness-policia-1938 | léxico/voz | MEDIA: «gobierno escocés» en 1938; el destinatario era la Oficina Escocesa | no |
+| ness-adn-2018 | clasificación | ALTA: el classBasis apoyaba «ordinaria» en la anguila gigante, que no es una causa corriente; ahora en Gemmell (CBC) | no |
+| ness-adn-2018 | cifra/hora | MEDIA: el muestreo empezó el 4 de junio; las otras anguilas de Foxon son de un estuario belga | no |
+| tilacino-avisos-tasmania-2019 | atribución | ALTA: ABC y CNN dan en febrero la fecha del aviso, no la del encuentro | no |
+| tilacino-avisos-tasmania-2019 | omisión | ALTA: la misma página oficial cita un estudio que daba por buenos casi la mitad de 320 avistamientos | no |
+| tilacino-avisos-tasmania-2019 | clasificación | MEDIA: no_catalogada .04 para una especie descrita; pasó a indet | no |
+| mapinguari-oren-1993 | omisión | ALTA: el classBasis callaba la tesis del engaño de Louise Emmons (Discover); fraude pasó de .03 a .06 | no |
+| valhalla-serpiente-marina-1905 | atribución | ALTA/MEDIA: atribuía a France una objeción que no hace; suavizaba que Nicoll creía haber visto un mamífero | no |
+| valhalla-serpiente-marina-1905 | cifra/hora | MEDIA: las 14 millas a la costa del libro de 1908 no cuadran con sus coordenadas | no |
+| bellefontaine-f86-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| carpio-minot-radar-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| oak-ridge-1950 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| desvergers-west-palm-beach-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| tulsa-foto-1965 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| port-moresby-film-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| salt-lake-city-1961 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| longview-1949 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| manila-medico-1954 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| camp-hood-1949 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| ness-policia-1938 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| ness-adn-2018 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| tilacino-avisos-tasmania-2019 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| mapinguari-oren-1993 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| valhalla-serpiente-marina-1905 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |

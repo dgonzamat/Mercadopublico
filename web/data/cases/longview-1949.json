@@ -1,0 +1,141 @@
+{
+  "id": "longview-1949",
+  "num": 723,
+  "name": "Longview · tres discos cruzan el cielo antes de un festival aéreo",
+  "seoTitle": "Ovnis de Longview (1949) · tres discos en un festival aéreo",
+  "name_en": "Longview · three discs cross the sky before an air show",
+  "seoTitle_en": "Longview UFOs, 1949 · three discs before a Washington show",
+  "year_start": 1949,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 46.1,
+    "lng": -122.93,
+    "place": "Aeropuerto de Longview, junto al río Columbia (Washington)",
+    "place_en": "Longview airport, by the Columbia River, Washington",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.63,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.03,
+    "indet": 0.27
+  },
+  "probability": 32,
+  "summary": "La mañana del 3 de julio de 1949, unas 150 personas que preparaban un festival aéreo en Longview (Washington) vieron pasar tres objetos pequeños y brillantes, a las 10:40, las 10:49 y las 11:25. Moulton Taylor, ingeniero, administrador del aeropuerto y creador del Aerocar, un auto volador, los describió como discos que se mecían con un ritmo regular y dibujó sus trayectorias para la Marina. Según su croquis, cada uno llegó de una dirección distinta. La Fuerza Aérea los clasificó como globos, aunque el testigo que habló de un globo lo dijo solo del primero.",
+  "summary_en": "On the morning of July 3, 1949, about 150 people getting ready for an air show in Longview, Washington, saw three small, bright objects go over, at 10:40, 10:49 and 11:25. Moulton Taylor, an engineer, the airport's manager and the creator of the Aerocar, a flying car, described them as discs rocking with a regular beat and sketched their paths for the Navy. In his sketch, each came from a different direction. The Air Force filed them as balloons, although the one witness who spoke of a balloon meant only the first.",
+  "patterns": [
+    "8h"
+  ],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/longview-1949-sketch.jpg",
+      "type": "image",
+      "fallbackUrl": "https://archive.org/details/1949-07-6309662-Longview-Washington-389-",
+      "title": "Croquis de las tres trayectorias, enviado a la Marina con la carta del 5 de julio de 1949",
+      "title_en": "Sketch of the three paths, sent to the Navy with the letter of July 5, 1949",
+      "description": "Muestra tres objetos que llegaron de tres lados mientras el viento iba hacia otro. El primero (Path 1) va de noroeste a sudeste y se pierde detrás del humo; el segundo, de norte a sur, y el tercero, de oeste a este, se pierden en el Sol. Las flechas indican hacia dónde derivaban las letras «AIR SHOW TODAY», escritas con humo a 10.000 pies (3.050 m). Una nota dice que se hizo después del segundo objeto y que el tercero se añadió. Los bordes están cortados en la copia del archivo (p. 12 del expediente), aquí recortada por abajo.",
+      "description_en": "It shows three objects arriving from three sides while the wind blew another way. The first (Path 1) runs northwest to southeast and is lost behind smoke; the second, north to south, and the third, west to east, are lost in the sun. The arrows show which way the letters \"AIR SHOW TODAY,\" written in smoke at 10,000 ft, were drifting. A note says it was made after the second object and the third was added. The edges are cut off in the archive copy (p. 12 of the file), cropped here at the bottom.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/longview-1949-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1949-07-6309662-Longview-Washington-389-",
+      "title": "Expediente de Blue Book sobre Longview: tarjeta, carta a la Marina e informes de julio de 1949, 6 págs.",
+      "title_en": "Blue Book file on Longview: record card, letter to the Navy and reports of July 1949, 6 pp.",
+      "description": "Seis de las 14 páginas del expediente, donde se ve de dónde sale la conclusión «Balloon». En orden: la tarjeta, en un formulario impreso en 1963 (p. 1 del original); la nota de la inteligencia naval, con «Balloon» escrito a mano (p. 3); la carta del 5 de julio de 1949 (pp. 4 y 5), que dice que «definitely were not balloons»; el cuestionario del incidente 389 (p. 7); y la segunda página del informe de la 25.ª División Aérea, del 6 de julio (p. 14), con la opinión de un empleado de Taylor que alguien subrayó: el primero pudo ser un globo, los otros dos no. Los nombres están tachados.",
+      "description_en": "Six of the file's 14 pages, showing where the \"Balloon\" conclusion comes from. In order: the card, on a form printed in 1963 (p. 1 of the original); the naval intelligence note, with \"Balloon\" written by hand (p. 3); the letter of July 5, 1949 (pp. 4 and 5), which says they \"definitely were not balloons\"; the questionnaire for incident 389 (p. 7); and the second page of the 25th Air Division's report of July 6 (p. 14), with the opinion of an employee of Taylor's that someone underlined: the first could have been a balloon, the other two could not. Names are blacked out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El domingo 3 de julio de 1949, la Cámara Júnior de Comercio de Longview, una ciudad papelera a orillas del río Columbia, tenía preparado un festival aéreo para la tarde. Por la mañana ya había unas 150 personas en el aeropuerto. Miraban a un avión que escribía con humo, a 10.000 pies (3.050 m), el anuncio «AIR SHOW TODAY».\n\nEl administrador del aeropuerto era Moulton B. Taylor, de 36 años. Durante la guerra había trabajado para la Marina en aviones sin piloto y misiles guiados, y ese año terminaba el Aerocar, un auto que se convertía en avión.\n\nA las 10:40, según el informe militar, apareció por el noroeste, a unos 30 grados sobre el horizonte, un objeto metálico del tamaño aparente de una cabeza de alfiler a un brazo de distancia. Taylor lo describió como un círculo que se mecía a un lado y a otro, con un destello en cada vaivén. Le calculó 30.000 pies (9.100 m) de altura y 300 millas por hora (480 km/h). Cruzó en unos tres minutos, sin estela.\n\nA las 10:49 pasó un segundo objeto y a las 11:25, un tercero; Taylor los dio por idénticos al primero. En el tercero alguien midió el vaivén: 48 oscilaciones por minuto. El croquis que se mandó a la Marina traza tres rumbos distintos. El primero va de noroeste a sudeste, el segundo de norte a sur y el tercero de oeste a este. Los dos últimos se perdieron de vista en el resplandor del Sol. El informe militar difiere en dos puntos: hace llegar al segundo también del oeste y pierde al primero en el Sol, cuando el croquis lo deja tapado por el humo de una fábrica de pulpa de papel.\n\nLa inteligencia naval fue a verlo el 5 de julio, y la Fuerza Aérea envió su primer informe al día siguiente. Un piloto acrobático que estaba en el campo confirmó las observaciones de Taylor. Un ingeniero empleado suyo discrepó: calculó la altura en solo 7.000 pies (2.100 m), los vio amarillentos y creyó que el primero pudo ser un globo. Los otros dos, opinó, no podían serlo.\n\nLa carta del 5 de julio que acompaña al croquis niega que fueran globos, pájaros, aviones corrientes, papeles o nubes. También recoge otros avisos de ese día: grupos que vieron tres objetos más esa mañana y un hombre de negocios de Astoria, en la costa, que hacia las 13:00 vio uno del tamaño de un DC-3. Su autor quiso que la radio local pidiera a los oyentes ángulos y direcciones para calcular la altura. En la emisora, escribió, creyeron que era un truco publicitario.\n\nEl mismo expediente lleva la palabra «Balloon», globo, escrita a mano y sin fecha. La tarjeta que resume el caso, en un formulario impreso en 1963, la adoptó como conclusión: afirma que el observador había dicho que el primero pudo ser un globo y que los otros eran idénticos a él. Junta así a dos personas, porque lo del globo lo dijo el empleado y lo de idénticos, Taylor, que estaba seguro de que no eran globos.",
+  "whatHappened_en": "On Sunday, July 3, 1949, the Junior Chamber of Commerce of Longview, a paper-mill city on the Columbia River, had an air show planned for the afternoon. By morning there were already about 150 people at the airport. They were watching a plane write the announcement \"AIR SHOW TODAY\" in smoke at 10,000 ft.\n\nThe airport's manager was Moulton B. Taylor, 36. During the war he had worked for the Navy on pilotless aircraft and guided missiles, and that year he was finishing the Aerocar, a car that turned into an airplane.\n\nAt 10:40, according to the military report, a metallic object the apparent size of a pinhead held at arm's length appeared in the northwest, about 30 degrees above the horizon. Taylor described it as a circle that rocked from side to side, flashing with each swing. He estimated its altitude at 30,000 ft and its speed at 300 mph. It crossed in about three minutes, leaving no trail.\n\nAt 10:49 a second object went over, and at 11:25 a third; Taylor called them identical to the first. During the third pass someone timed the rocking: 48 oscillations per minute. The sketch sent to the Navy traces three different courses. The first runs northwest to southeast, the second north to south and the third west to east. The last two were lost in the glare of the sun. The military report differs on two points: it has the second coming from the west as well, and it loses the first in the sun, whereas in the sketch it is hidden by smoke from a pulp mill.\n\nNaval intelligence called on July 5, and the Air Force sent its first report the next day. A stunt pilot who was at the field confirmed Taylor's observations. An engineer who worked for Taylor disagreed: he put the altitude at only 7,000 ft, saw the objects as yellowish and thought the first could have been a balloon. The other two, in his opinion, could not.\n\nThe letter of July 5 that came with the sketch says they were not balloons, birds, common aircraft, paper or clouds. It also passes on other reports from that day: groups who saw three more objects that morning, and a businessman in Astoria, on the coast, who at about 1 p.m. saw one the size of a DC-3. Its author wanted the local radio station to ask listeners for angles and directions so the altitude could be worked out. The station, he wrote, thought it was a publicity stunt.\n\nThe same file carries the word \"Balloon,\" handwritten and undated. The card that sums up the case, on a form printed in 1963, adopted it as the conclusion: it states that the observer had said the first could have been a balloon and that the others were identical to it. That merges two people, because it was the employee who mentioned a balloon and Taylor, who was sure they were not balloons, who called them identical.",
+  "whyMatters": "La explicación del globo choca con el croquis del propio expediente. Un globo va con el viento, y ese día soplaba del sudoeste: lo mostraban el humo de la fábrica y las letras escritas a 10.000 pies, que derivaban hacia el nordeste. El primer objeto cruzó ese viento en ángulo recto y el segundo avanzó en parte contra él; el tercero, en cambio, llevaba en buena parte su misma dirección. El físico James E. McDonald, que llevó el caso al Congreso en 1968, consultó los mapas del tiempo y halló también viento del sudoeste entre 10.000 y 20.000 pies. Añadió que cerca, en la dirección del viento, no había estaciones que soltaran globos.\n\nNadie midió la altura, y de ella depende casi todo. Según un cálculo con los ángulos y los tres minutos del informe, el primer objeto iría a unos 320 km/h si volaba a 30.000 pies, como creía Taylor. A los 7.000 pies que estimó su empleado bastarían unos 75 km/h, y su tamaño sería cuatro veces menor. La cifra de 480 km/h es una impresión, igual que la altura.\n\nLos recuerdos de Taylor cambiaron. En una carta de enero de 1957 al director del comité privado NICAP, Donald Keyhoe, escribió que en el festival habían visto un solo objeto, que venía del oeste, giró al sur y luego en ángulo agudo al nordeste. Contó que casi no había viento y que las letras de humo apenas se movieron. El informe y el croquis de 1949 dicen lo contrario en los tres puntos. Con McDonald, en 1968, volvió a los tres objetos, llegados de tres direcciones.\n\nLa prensa añade otra duda. Un despacho publicado el lunes por un diario de Olympia dice que Taylor avisó al aeropuerto «from his home», desde su casa, y que la gente del campo comunicó poco después haber visto lo mismo. Según el informe militar estaba en el aeropuerto, y a McDonald le contó que alguien se lo señaló y que él lo anunció por los altavoces.\n\nPese a esas grietas, hay un relato firmado a los dos días por un ingeniero que conocía los aviones sin piloto, con dibujo, horas y un ritmo cronometrado. Lo que falta son los demás: aparte de Taylor, el expediente solo recoge la opinión de dos de las 150 personas.",
+  "whyMatters_en": "The balloon explanation collides with the sketch in the file itself. A balloon goes with the wind, and that day it was blowing from the southwest: the mill's smoke showed it, and so did the letters written at 10,000 ft, which were drifting northeast. The first object crossed that wind at a right angle, and the second moved partly against it; the third, however, largely went the same way as the wind. The physicist James E. McDonald, who took the case to Congress in 1968, checked the weather charts and also found southwest winds between 10,000 and 20,000 ft. He added that there were no balloon-launching stations close by in the direction the wind came from.\n\nNobody measured the altitude, and almost everything depends on it. By a calculation from the report's angles and its three minutes, the first object would have been doing about 200 mph if it was at 30,000 ft, as Taylor believed. At the 7,000 ft his employee estimated, about 45 mph would be enough, and the object would be a quarter of the size. The figure of 300 mph is an impression, and so is the altitude.\n\nTaylor's memories changed. In a letter of January 1957 to Donald Keyhoe, the director of the private committee NICAP, he wrote that at the show they had seen a single object, which came from the west, turned south and then sharply northeast. He said there was hardly any wind and that the smoke letters barely moved. The report and the sketch of 1949 say the opposite on all three points. With McDonald, in 1968, he went back to three objects, coming from three directions.\n\nThe press adds another doubt. A dispatch printed that Monday by a newspaper in Olympia says Taylor notified the airport \"from his home,\" and that the people at the field soon reported seeing the same thing. According to the military report he was at the airport, and he told McDonald that someone pointed it out to him and he announced it over the loudspeakers.\n\nFor all those cracks, there is an account signed two days later by an engineer who knew pilotless aircraft, with a drawing, times and a rhythm someone clocked. What is missing is everyone else: apart from Taylor, the file records the opinions of only two of the 150 people.",
+  "evidence": [
+    "Informe de la 25.ª División Aérea, 6 de julio de 1949 (expediente, pp. 13, 14 y 2): 10:40, disco a unos 30 grados sobre el noroeste, hacia el sudeste, a 30.000 pies y 300 mph estimados; 48 oscilaciones por minuto; circular, metálico; tres minutos; otros a las 10:49 y a las 11:25, desde el oeste a 45 grados. Un vecino dijo haber visto un disco parecido hacia el 19 de junio.",
+    "El mismo informe (p. 14): «All of those present saw the objects», unas 150 personas; un piloto acrobático de California confirma a Taylor; un ingeniero empleado suyo da 7.000 pies y color amarillento, «felt the first one could have been a balloon» y excluye a los dos últimos. Junto a ese pasaje hay una nota al margen casi borrada que parece decir «Contradicting».",
+    "Carta del 5 de julio de 1949 a la inteligencia del 13.º Distrito Naval (pp. 4 y 5): más de 150 testigos, entre ellos pilotos y policías; «They definitely were not balloons, birds, common aircraft, parachutes, stars, meterors, paper, clouds, or other common objects»; rumbos rectos o curvos; oscilaciones cronometradas en la tercera pasada.",
+    "Croquis (p. 12): primero, de 30 a 80 grados de elevación en tres minutos, «Lost Behind Smoke»; segundo, desde el norte a 45 grados, dos minutos, «Lost in Sun»; tercero, desde el oeste, dos minutos, perdido en el Sol. Humo de la fábrica y letras a 10.000 pies, con deriva al nordeste; cirros escasos. El tercer objeto, de oeste a este, llevaba en buena parte el rumbo del viento, y McDonald (p. 49) sitúa el de superficie en el oeste. McDonald añadió el tamaño: un globo piloto de un metro solo se vería como una cabeza de alfiler a menos de unos 2.500 pies.",
+    "Tarjeta de Blue Book (p. 1): conclusión «Balloon»; hora, 18:40 en hora universal, una más que las 17:40 que salen de las 10:40 T del informe; objetos amarillos. «Balloon» figura también a mano en la nota naval del 12 de julio (p. 3).",
+    "The Daily Olympian, 4 de julio de 1949, despacho de Longview: «Flying Discs Seen By Longview Flier»; Taylor avisó «from his home»; más de 150 socios de la Cámara Júnior, bomberos y empleados del campo dijeron haber visto lo mismo; tres objetos, «definitely not meteoroligical balloons, stars or planes as we know them».",
+    "Carta de Taylor a Donald Keyhoe, 28 de enero de 1957: más de 200 personas; un solo objeto visto en el festival y hasta una docena según otros; giro al sur y luego al nordeste; altura de 20.000 pies «easily», aunque algunos testigos lo situaron a menos de 1.000; sin ruido, con todos callados por los altavoces. Diez días antes, a Delmer Fahrney le había escrito que hubo reactores y otros aviones en el aire a la misma hora o poco después.",
+    "Efemérides de JPL Horizons para Longview, 3 de julio de 1949: a las 10:49 T (17:49 en hora universal), el Sol estaba al estesudeste y a unos 52 grados de altura; a las 11:25 T, a unos 58. El informe dice que los objetos se perdieron en el Sol «directly overhead», justo encima, y el Sol no estaba en lo alto."
+  ],
+  "evidence_en": [
+    "Report of the 25th Air Division, July 6, 1949 (file, pp. 13, 14 and 2): 10:40, a disc about 30 degrees up in the northwest, heading southeast, at an estimated 30,000 ft and 300 mph; 48 oscillations per minute; circular, metallic; three minutes; others at 10:49 and 11:25, from the west at 45 degrees. A local resident reported seeing a similar disc about June 19.",
+    "The same report (p. 14): \"All of those present saw the objects,\" about 150 people; a stunt pilot from California confirms Taylor; an engineer employed by him gives 7,000 ft and a yellowish color, \"felt the first one could have been a balloon\" and excludes the last two. Next to that passage is an almost erased margin note that appears to read \"Contradicting.\"",
+    "Letter of July 5, 1949 to the intelligence office of the 13th Naval District (pp. 4 and 5): more than 150 witnesses, among them pilots and police; \"They definitely were not balloons, birds, common aircraft, parachutes, stars, meterors, paper, clouds, or other common objects\"; straight or curved courses; oscillations timed on the third pass.",
+    "Sketch (p. 12): first, from 30 to 80 degrees of elevation in three minutes, \"Lost Behind Smoke\"; second, from the north at 45 degrees, two minutes, \"Lost in Sun\"; third, from the west, two minutes, lost in the sun. Mill smoke and letters at 10,000 ft, drifting northeast; slight cirrus. The third object, going west to east, largely followed the wind, and McDonald (p. 49) puts the surface wind in the west. McDonald added the size: a one-meter pilot balloon would look as large as a pinhead only below about 2,500 ft.",
+    "Blue Book card (p. 1): conclusion \"Balloon\"; time, 18:40 Universal Time, an hour later than the 17:40 that follows from the report's 10:40 T; yellow objects. \"Balloon\" is also handwritten on the naval note of July 12 (p. 3).",
+    "The Daily Olympian, July 4, 1949, dispatch from Longview: \"Flying Discs Seen By Longview Flier\"; Taylor gave notice \"from his home\"; more than 150 Junior Chamber members, firemen and field attendants reported seeing the same; three objects, \"definitely not meteoroligical balloons, stars or planes as we know them.\"",
+    "Letter from Taylor to Donald Keyhoe, January 28, 1957: more than 200 people; a single object seen at the show and up to a dozen according to others; a turn to the south and then to the northeast; \"easily\" at 20,000 ft, although some witnesses put it below 1,000; no sound, with everyone hushed over the loudspeakers. Ten days earlier he had written to Delmer Fahrney that there were jets and other aircraft in the air at the same time or shortly after.",
+    "JPL Horizons ephemerides for Longview, July 3, 1949: at 10:49 T (17:49 Universal Time) the sun was in the east-southeast, about 52 degrees up; at 11:25 T, about 58. The report says the objects were lost in the sun \"directly overhead,\" and the sun was not overhead."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1949-07-6309662, «Longview, Washington», incidente 389 (archive.org)",
+      "name_en": "Project Blue Book — file 1949-07-6309662, \"Longview, Washington,\" incident 389 (archive.org)",
+      "url": "https://archive.org/details/1949-07-6309662-Longview-Washington-389-",
+      "note": "14 páginas: tarjeta, p. 1; informe de la 25.ª División Aérea del 6 de julio, pp. 13, 14 y 2; nota naval del 12 de julio, p. 3; carta del 5 de julio, pp. 4 y 5; recorte de NICAP, p. 6; cuestionario y resumen del incidente 389, pp. 7-9; informe del 13 de julio, pp. 10 y 11; croquis, p. 12.",
+      "note_en": "14 pages: card, p. 1; 25th Air Division report of July 6, pp. 13, 14 and 2; naval note of July 12, p. 3; letter of July 5, pp. 4 and 5; NICAP clipping, p. 6; questionnaire and summary for incident 389, pp. 7–9; report of July 13, pp. 10 and 11; sketch, p. 12."
+    },
+    {
+      "name": "Cámara de Representantes de EE. UU., Symposium on Unidentified Flying Objects (29 de julio de 1968), declaración de James E. McDonald, pp. 25, 48 y 49",
+      "name_en": "U.S. House of Representatives, Symposium on Unidentified Flying Objects (July 29, 1968), statement of James E. McDonald, pp. 25, 48 and 49",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-90hhrg97818/pdf/CHRG-90hhrg97818.pdf",
+      "note": "Caso 10. McDonald entrevistó a Taylor, consultó los mapas de viento en altura y rechazó los globos. Sitúa el primer objeto perdido en el humo de la fábrica, como el croquis.",
+      "note_en": "Case 10. McDonald interviewed Taylor, checked upper-wind charts and rejected the balloons. He has the first object lost in the mill smoke, as in the sketch."
+    },
+    {
+      "name": "The Daily Olympian (Olympia), 4 de julio de 1949, p. 1, «Flying Discs Seen By Longview Flier», y cartas de Moulton Taylor de enero de 1957 (reproducciones)",
+      "name_en": "The Daily Olympian (Olympia), July 4, 1949, p. 1, \"Flying Discs Seen By Longview Flier,\" and Moulton Taylor's letters of January 1957 (reproductions)",
+      "url": "https://uapdiscovery.discourse.group/t/july-3-1949-longview-wa-inventor-of-flying-car-sees-metallic-discus-object-observed-by-150-200-observers-at-air-show-mcdonald-case/223",
+      "note": "Imágenes del recorte y de las cartas a Delmer Fahrney (18 de enero) y a Donald Keyhoe (28 de enero). El pie del recorte da dos fechas, 1 y 4 de julio; el texto habla del lunes, que fue el 4.",
+      "note_en": "Images of the clipping and of the letters to Delmer Fahrney (January 18) and Donald Keyhoe (January 28). The clipping is captioned with two dates, July 1 and July 4; the text refers to Monday, which was the 4th."
+    },
+    {
+      "name": "HistoryLink.org, ensayo 20929, «Taylor, Moulton “Molt” (1912-1995)»",
+      "name_en": "HistoryLink.org, Essay 20929, \"Taylor, Moulton 'Molt' (1912-1995)\"",
+      "url": "https://www.historylink.org/file/20929",
+      "note": "Biografía: nacido el 29 de septiembre de 1912; el Aerocar voló en público por primera vez el 8 de diciembre de 1949.",
+      "note_en": "Biography: born September 29, 1912; the Aerocar made its first public flight on December 8, 1949."
+    },
+    {
+      "name": "JPL Horizons (NASA) — efemérides del Sol, 3 de julio de 1949, 17:40-19:30 UTC, para 46,10° N, 122,93° O",
+      "name_en": "JPL Horizons (NASA) — Sun ephemeris, July 3, 1949, 17:40–19:30 UTC, for 46.10° N, 122.93° W",
+      "url": "https://ssd.jpl.nasa.gov/horizons/",
+      "note": "Acimut y altura del Sol. Con la hora de la tarjeta (18:40 UTC) el Sol estaría a unos 60 grados.",
+      "note_en": "Azimuth and elevation of the sun. With the card's time (18:40 UTC) the sun would be about 60 degrees up."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "La única causa propuesta, el globo de la tarjeta de Blue Book, no se sostiene con el propio expediente. Sale de un ingeniero que lo dijo solo del primer objeto y lo excluyó para los otros dos (p. 14). El croquis muestra tres rumbos distintos en 45 minutos y el viento hacia el nordeste (p. 12), y McDonald halló el mismo viento hasta 20.000 pies y ninguna estación de globos cerca. Que no se hallara una causa no prueba que no fuera ordinaria: en su informe del año fiscal 2024, la AARO del Pentágono dio por resueltos 174 casos, todos como objetos convencionales, aunque «muchos otros casos siguen sin resolver».",
+    "en": "The only cause proposed, the balloon on the Blue Book card, does not survive the file itself. It comes from an engineer who said it only of the first object and excluded it for the other two (p. 14). The sketch shows three different courses within 45 minutes and the wind blowing to the northeast (p. 12), and McDonald found the same wind up to 20,000 ft and no balloon station nearby. Failing to find a cause does not prove it was not an ordinary one: in its fiscal year 2024 report, the Pentagon's AARO resolved \"all 174 cases\" to \"prosaic objects,\" though \"many other cases remain unresolved.\"",
+    "source": "Project Blue Book, expediente 1949-07-6309662 (pp. 1, 12 y 14) · McDonald, Symposium (1968), pp. 48-49 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Project Blue Book, file 1949-07-6309662 (pp. 1, 12 and 14) · McDonald, Symposium (1968), pp. 48–49 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://archive.org/details/1949-07-6309662-Longview-Washington-389-"
+  },
+  "evidenceReviewed": "2026-12-21"
+}

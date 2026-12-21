@@ -7,6 +7,7 @@
     { "id": "globsters", "es": "Globsters", "en": "Globsters", "origin": "globsters (Sanderson, 1962)" },
     { "id": "felinos", "es": "Grandes felinos fuera de su zona", "en": "Alien big cats", "origin": "alien big cats" },
     { "id": "lazaro", "es": "Taxones Lázaro", "en": "Lazarus taxa", "origin": "Lazarus taxa" },
+    { "id": "extintos_recientes", "es": "Supervivencias de especies extintas", "en": "Survivals of recently extinct species", "origin": "survivals of recently extinct species (Eberhart, Journal of Scientific Exploration 19(1), 2005, p. 106): especies extintas en tiempos históricos que se siguen avistando sin que reaparezcan" },
     { "id": "descubiertos", "es": "Especies descubiertas", "en": "Discovered species", "origin": "former cryptids confirmed as species, or known to science only from remains until seen alive (okapi, giant squid, mountain gorilla)" },
     { "id": "chupacabras", "es": "Chupacabras", "en": "Chupacabras", "origin": "chupacabra" },
     { "id": "bestias_devoradoras", "es": "Bestias devoradoras", "en": "Man-eating beasts", "origin": "bêtes féroces ou dévorantes, término de la historiografía de los ataques a personas en Francia (siglos XVII-XVIII), citado por Pelissier 2024 (4 dic 2026, decisión del dueño)" },
@@ -46,6 +47,9 @@
     { "id": "onza", "group": "felinos", "es": "Onza", "en": "Onza" },
     { "id": "gigante-cardiff", "group": "gigantes", "es": "Gigante de Cardiff", "en": "Cardiff Giant" },
     { "id": "solid-muldoon", "group": "gigantes", "es": "Solid Muldoon", "en": "Solid Muldoon" },
-    { "id": "gigantes-lovelock", "group": "gigantes", "es": "Gigantes pelirrojos de Lovelock", "en": "Lovelock red-haired giants" }
+    { "id": "gigantes-lovelock", "group": "gigantes", "es": "Gigantes pelirrojos de Lovelock", "en": "Lovelock red-haired giants" },
+    { "id": "mapinguari", "group": "hominidos", "es": "Mapinguari", "en": "Mapinguari" },
+    { "id": "serpiente-valhalla", "group": "serpientes_marinas", "es": "Serpiente marina del Valhalla", "en": "Valhalla sea serpent" },
+    { "id": "tilacino", "group": "extintos_recientes", "es": "Tilacino (tigre de Tasmania)", "en": "Thylacine (Tasmanian tiger)" }
   ]
 }

@@ -1,0 +1,135 @@
+{
+  "id": "tulsa-foto-1965",
+  "num": 720,
+  "name": "Tulsa · un repartidor de diarios fotografía un disco de colores",
+  "seoTitle": "Ovni de Tulsa (1965) · la foto en color de un repartidor",
+  "name_en": "Tulsa · a paperboy photographs a disc of colored lights",
+  "seoTitle_en": "Tulsa UFO, 1965 · the paperboy's color photograph",
+  "year_start": 1965,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 36.1,
+    "lng": -96.0,
+    "place": "Patio de una casa de Tulsa, Oklahoma",
+    "place_en": "Backyard of a house in Tulsa, Oklahoma",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "luces_tierra",
+  "posterior": {
+    "mundano_natural": 0.78,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.15
+  },
+  "probability": 19,
+  "summary": "En la madrugada del 2 de agosto de 1965, en plena oleada de luces sobre Oklahoma, un repartidor de diarios de 14 años apuntó una cámara sencilla al cielo desde el patio de su casa en Tulsa. Uno de los negativos mostró un óvalo dividido en sectores de colores, y un diario lo publicó en octubre como la primera foto nocturna en color de un platillo volante. El laboratorio de la Fuerza Aérea vio parecido con una lámpara de filtros giratorios para árboles de Navidad, aunque no la dio por idéntica.",
+  "summary_en": "In the early hours of August 2, 1965, during a wave of lights over Oklahoma, a 14-year-old paperboy pointed a simple camera at the sky from the backyard of his home in Tulsa. One of the negatives showed an oval divided into colored sectors, and a newspaper published it in October as the first night color photo of a flying saucer. The Air Force laboratory saw a resemblance to a revolving-filter lamp made for Christmas trees, though it did not call the two identical.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/tulsa-foto-1965-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1965-08-6977940-Tulsa-Oklahoma-9666-",
+      "title": "Fotos de laboratorio de la Fuerza Aérea en el expediente de Tulsa",
+      "title_en": "Air Force laboratory photos in the Tulsa file",
+      "description": "Cinco de las 22 fotos del expediente 9666 de Project Blue Book, rotuladas por la División de Tecnología Extranjera de la Fuerza Aérea. Ninguna es la foto de Tulsa. Las tres primeras muestran un objeto metálico pequeño, con un disco reflectante, sobre una tela oscura extendida en un suelo de baldosas. Las dos últimas muestran a oscuras un objeto parecido, del que solo se ven los reflejos. El expediente publicado no trae ningún texto que explique el montaje.",
+      "description_en": "Five of the 22 photos in Project Blue Book file 9666, labeled by the Air Force's Foreign Technology Division. None is the Tulsa photo. The first three show a small metal object with a reflective disc on a dark cloth spread over a tiled floor. The last two show a similar object in the dark, with only its reflections visible. The published file contains no text explaining the setup.",
+      "source": "Project Blue Book, expediente 9666, pp. 3, 5, 7, 2 y 18 (archive.org)",
+      "source_en": "Project Blue Book, file 9666, pp. 3, 5, 7, 2 and 18 (archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "A comienzos de agosto de 1965 mucha gente de Oklahoma y de los estados vecinos informó de luces en el cielo. El Oklahoma Journal del día 2 contaba que varios patrulleros las habían visto la noche anterior, y que una de ellas resultó ser una bengala con paracaídas. En Tulsa, un repartidor de diarios de 14 años y su padre dijeron haber visto, una noche antes de la foto, una luz muy rápida que iba de norte a sur, «unas 25 veces el tamaño de una estrella».\n\nLa segunda noche, según el relato que el chico dio al diario, la familia estaba preparada. Había cargado con película en color su cámara de los Boy Scouts, un modelo sencillo de rollo 620, y esperaba en el patio trasero con su padre, su hermana y un vecino. Hacia la 1:45 del 2 de agosto apareció otra luz. Según la revista Look, contó que iba de oeste a este, más despacio que la anterior, que cambiaba de blanco a rojo y a azul verdoso y que emitía un silbido agudo. Le pareció del tamaño de un balón de baloncesto.\n\nTomó una sola foto, según las dos publicaciones, aunque un análisis posterior habla de una serie. Luego siguió usando el rollo para fotos corrientes y lo llevó a revelar. Entre las copias no había ninguna luz, pero la familia revisó la tira y encontró un negativo sin imprimir, con un objeto en una esquina. Lo mandaron ampliar. En la copia se ve un óvalo partido por líneas oscuras en sectores amarillos, azules y blanquecinos, con tres pequeñas puntas que sobresalen.\n\nEl Oklahoma Journal compró la foto y el negativo por 15 dólares, según el escritor Dave Farris, y la publicó en portada el 5 de octubre como la que se creía la primera foto nocturna en color de un platillo volante. Sus fotógrafos calcularon que el objeto medía unos 50 pies de diámetro, 15 metros, y estaba a menos de una milla. La imagen dio la vuelta al mundo y salió en la revista Life en abril de 1966.\n\nSegún Farris, la Fuerza Aérea había respondido que sin el negativo original no podía analizarla. Tras la publicación en Life lo pidió, y su división de análisis fotográfico firmó un informe el 9 de junio de 1966, que solo se conoce por citas. Con la distancia que daba el diario, el tamaño bajaba a unos 30 pies. El informe añadía que la imagen se parecía, sin ser idéntica, a la que se obtiene al fotografiar un foco de filtros de colores giratorios, de los que iluminaban los árboles navideños de aluminio. Según otra cita del mismo informe, no podía «ni confirmar ni negar» que fuera un objeto no identificado.",
+  "whatHappened_en": "In early August 1965 many people in Oklahoma and neighboring states reported lights in the sky. The Oklahoma Journal of August 2 told how several patrolmen had seen them the night before, and how one turned out to be a flare on a parachute. In Tulsa, a 14-year-old paperboy and his father said that, one night before the photo, they had seen a very fast light heading from north to south, \"about 25 times the size of a star.\"\n\nOn the second night, according to the account the boy gave the newspaper, the family was ready. He had loaded color film into his Boy Scout camera, a simple model that took 620 roll film, and was waiting in the backyard with his father, his sister and a neighbor. At about 1:45 a.m. on August 2 another light appeared. According to Look magazine, he said it was moving from west to east, more slowly than the first, that it changed from white to red to blue-green and that it gave off a high whine. To him it looked the size of a basketball.\n\nHe took a single photo, according to both publications, although a later analysis speaks of a series. He then went on using the roll for ordinary pictures and took it in to be developed. None of the prints showed a light, but the family checked the strip and found one negative that had not been printed, with an object in a corner. They had it enlarged. The print shows an oval split by dark lines into yellow, blue and whitish sectors, with three small points sticking out.\n\nThe Oklahoma Journal bought the photo and the negative for $15, according to the writer Dave Farris, and ran it on the front page on October 5 as what was believed to be the first night color photo of a flying saucer. Its photographers calculated that the object was about 50 feet across, or 15 meters, and less than a mile away. The picture went around the world and appeared in Life magazine in April 1966.\n\nAccording to Farris, the Air Force had replied that it could not analyze the photo without the original negative. After publication in Life it asked for it, and its photo analysis division signed a report on June 9, 1966, known only through quotations. Using the distance given by the newspaper, the size came down to about 30 feet. The report added that the image resembled, without being identical to, the one obtained by photographing a floodlight with revolving colored filters, of the type used to light aluminum Christmas trees. According to another quotation from the same report, it could \"neither confirm or deny\" that this was an unidentified object.",
+  "whyMatters": "La foto de Tulsa enfrenta a un relato con varios testigos y a una imagen que se parece demasiado a un adorno doméstico. En los años sesenta muchas casas de Estados Unidos tenían árboles de Navidad de aluminio, que no admitían luces y se iluminaban desde el suelo con una lámpara delante de la cual giraba un disco con filtros de colores. El disco tiene brazos oscuros entre los filtros, y un óvalo de colores partido por líneas oscuras es lo que daría visto de lado.\n\nLarry Robinson, un ingeniero que ha estudiado la foto, sostiene que se imprimió el negativo equivocado. Calcula que la imagen ocupa unos cinco grados, diez veces la Luna llena, demasiado para una luz lejana tomada con una cámara sin teleobjetivo, y observa que está en una esquina y no en el centro, donde el chico habría apuntado. Su hipótesis es una foto navideña en la que falló el flash y solo quedó la lámpara. Robinson cree que el chico pudo fotografiar una luz de verdad, pero que esa quedó en los negativos que parecían vacíos.\n\nLa hipótesis tiene un punto débil. Robinson recuerda un libro donde la tira mostraba el negativo entre fotos navideñas, lo que casi zanjaría el caso, pero admite que no ha vuelto a encontrarlo. El autor de la foto contó en 1985 que había comprado el rollo al día siguiente de ver la primera luz, para una cámara que le habían regalado la Navidad anterior; según Robinson, también dijo que la tira se había cortado. El investigador español Vicente-Juan Ballester Olmos, que divulgó el informe de la Fuerza Aérea, va más lejos y habla de fraude. El autor ya había negado en 1985 ser un farsante: dijo haber fotografiado un objeto que nadie ha identificado. Creía que era tecnología militar secreta.\n\nA favor de un objeto en el cielo se cita el análisis por computadora que el grupo civil Ground Saucer Watch hizo en 1977. Según Farris, concluyó que era un objeto único, sólido y tridimensional, de 30 a 40 pies, a menos de una milla, y que las líneas oscuras eran más densas que el cielo. Farris añade que varios fotógrafos intentaron repetir la imagen con una lámpara navideña y no lo lograron. No se conoce la publicación original de ese análisis, y una sola foto sin referencias no permite medir la distancia, de la que depende el tamaño.\n\nLa prueba que decidiría, la tira completa de negativos, no se conoce. Farris cuenta que una copia del negativo se prestó a un programa de televisión y se perdió. Lo que queda es una noche en que mucha gente vio luces en Oklahoma y una imagen cuyo vínculo con esa noche depende de la palabra de una familia. Al día siguiente, en California, un inspector de tráfico tomó con una cámara instantánea otras fotos muy discutidas ([[rex-heflin-1965]]).",
+  "whyMatters_en": "The Tulsa photo sets an account with several witnesses against an image that looks a great deal like a household ornament. In the 1960s many American homes had aluminum Christmas trees, which could not carry lights and were lit from the floor by a lamp with a disc of colored filters revolving in front of it. The disc has dark arms between the filters, and an oval of colors split by dark lines is what it would give when seen at an angle.\n\nLarry Robinson, an engineer who has studied the photo, holds that the wrong negative was printed. He calculates that the image spans about five degrees, ten times the full Moon, too much for a distant light taken with a camera that had no telephoto lens, and notes that it sits in a corner and not in the center, where the boy would have aimed. His hypothesis is a Christmas photo in which the flash failed and only the lamp registered. Robinson thinks the boy may have photographed a real light, but that it was left on the negatives that looked empty.\n\nThe hypothesis has a weak point. Robinson recalls a book in which the strip showed the negative between Christmas photos, which would all but settle the case, but he admits he has not been able to find it again. The photographer said in 1985 that he had bought the roll the day after seeing the first light, for a camera he had been given the Christmas before; according to Robinson, he also said that the strip had been cut. The Spanish researcher Vicente-Juan Ballester Olmos, who made the Air Force report known, goes further and speaks of a hoax. The photographer had already denied being a hoaxer in 1985: he said he had photographed an object that no one has identified. He believed it was secret military technology.\n\nIn favor of an object in the sky, people cite the computer analysis done in 1977 by the civilian group Ground Saucer Watch. According to Farris, it concluded that this was a single, solid, three-dimensional object, 30 to 40 feet across and less than a mile away, and that the dark lines were denser than the sky. Farris adds that several photographers tried to repeat the image with a Christmas lamp and failed. The original publication of that analysis is not known, and a single photo with no reference points does not allow the distance to be measured, on which the size depends.\n\nThe evidence that would decide the matter, the full strip of negatives, is not known to survive. Farris says that a copy of the negative was lent to a television program and lost. What remains is a night when many people saw lights over Oklahoma and an image whose link to that night depends on the word of one family. The next day, in California, a highway inspector took another much-disputed set of photos with an instant camera ([[rex-heflin-1965]]).",
+  "evidence": [
+    "Informe de análisis fotográfico 66-21 de la Fuerza Aérea, 9 de junio de 1966, citado por Ballester Olmos: la imagen «bears a resemblance, although doesn't appear identical, to the effect they have observed obtained by photographing a multi-colored revolving filter flood light» (se parece, sin ser idéntica, al efecto de fotografiar un foco de filtros giratorios de varios colores).",
+    "Oklahoma Journal, 5 de octubre de 1965: cámara de los Boy Scouts de formato 620, película Kodacolor X, una sola exposición hacia la 1:45 del 2 de agosto, con el padre, la hermana y un vecino presentes. Farris (2014) añade a un cuñado.",
+    "Look, número especial de 1967: el negativo, con el objeto en una esquina, no se había impreso; los fotógrafos consultados estimaron 50 pies de diámetro y un brillo doble que el de la Luna llena.",
+    "Expediente 9666 de Blue Book: 22 fotos, en su mayoría de un objeto metálico pequeño con un disco reflectante sobre tela oscura, a plena luz y a oscuras, sin texto que las explique.",
+    "Las versiones difieren en el rumbo de la luz: de oeste a este en Look (1967), hacia el nordeste en el artículo de Farris (2014) y del sudoeste al sudeste en el relato de 1985. En ese relato, el objeto era en el negativo «a small speck», una mancha pequeña en una esquina. Según Robinson, el autor no recordaba a nadie con un árbol de aluminio, y también cabe que el laboratorio le entregara el negativo de otro cliente."
+  ],
+  "evidence_en": [
+    "Air Force Photo Analysis Report 66-21, June 9, 1966, quoted by Ballester Olmos: the image \"bears a resemblance, although doesn't appear identical, to the effect they have observed obtained by photographing a multi-colored revolving filter flood light.\"",
+    "Oklahoma Journal, October 5, 1965: Boy Scout 620 camera, Kodacolor X film, a single exposure at about 1:45 a.m. on August 2, with the father, sister and a neighbor present. Farris (2014) adds a brother-in-law.",
+    "Look, 1967 special issue: the negative, with the object in a corner, had not been printed; the photographers consulted estimated a diameter of 50 feet and twice the brightness of the full Moon.",
+    "Blue Book file 9666: 22 photos, most of them of a small metal object with a reflective disc on dark cloth, in full light and in the dark, with no text to explain them.",
+    "The versions differ on the light's heading: west to east in Look (1967), toward the northeast in Farris's article (2014) and from southwest to southeast in the 1985 account. In that account, the object on the negative was \"a small speck\" in a corner. According to Robinson, the photographer did not remember anyone with an aluminum tree, and the processor may also have handed him another customer's negative."
+  ],
+  "sources": [
+    {
+      "name": "Oklahoma Journal, «First Night Color Shot of Flying Saucer Bared», 5 de octubre de 1965",
+      "name_en": "Oklahoma Journal, \"First Night Color Shot of Flying Saucer Bared,\" October 5, 1965",
+      "url": "https://ufologie.patrickgross.org/press/oklahomajournal5oct1965.htm",
+      "note": "Transcripción de Patrick Gross. Primera publicación de la foto y del relato.",
+      "note_en": "Transcription by Patrick Gross. First publication of the photo and the account."
+    },
+    {
+      "name": "Oklahoma Journal, artículo del 2 de agosto de 1965 sobre la oleada",
+      "name_en": "Oklahoma Journal, article of August 2, 1965, on the wave",
+      "url": "https://ufologie.patrickgross.org/press/oklahomajournal2aug1965.htm",
+      "note": "Transcripción de Patrick Gross. Los patrulleros y la bengala con paracaídas.",
+      "note_en": "Transcription by Patrick Gross. The patrolmen and the flare on a parachute."
+    },
+    {
+      "name": "Look, número especial sobre ovnis (1967), pp. 33-34",
+      "name_en": "Look, special UFO issue (1967), pp. 33–34",
+      "url": "https://archive.org/details/look-magazine-ufo-special-1967",
+      "note": "Relato de las dos noches, del revelado y de la estimación de los fotógrafos.",
+      "note_en": "Account of the two nights, the developing and the photographers' estimate."
+    },
+    {
+      "name": "Project Blue Book, expediente fotográfico 9666, Tulsa, 2 de agosto de 1965",
+      "name_en": "Project Blue Book, photo file 9666, Tulsa, August 2, 1965",
+      "url": "https://archive.org/details/1965-08-6977940-Tulsa-Oklahoma-9666-",
+      "note": "Portadilla y 22 fotos; el informe escrito no figura en él.",
+      "note_en": "Cover sheet and 22 photos; the written report is not in it."
+    },
+    {
+      "name": "Vicente-Juan Ballester Olmos, blog de Fotocat, abril de 2006",
+      "name_en": "Vicente-Juan Ballester Olmos, Fotocat blog, April 2006",
+      "url": "http://fotocat.blogspot.com/2006_04_19_archive.html",
+      "note": "Cita el informe 66-21 y las observaciones de Larry Robinson y Joel Carpenter sobre la lámpara.",
+      "note_en": "Quotes Report 66-21 and the remarks by Larry Robinson and Joel Carpenter on the lamp."
+    },
+    {
+      "name": "Larry Robinson, «The Tulsa Photo»",
+      "name_en": "Larry Robinson, \"The Tulsa Photo\"",
+      "url": "https://midimagic.sgc-hosting.com/howituls.htm",
+      "note": "Comparación con las lámparas de filtros giratorios y cálculo del tamaño aparente.",
+      "note_en": "Comparison with revolving-filter lamps and calculation of the apparent size."
+    },
+    {
+      "name": "Dave Farris, Edmond Life & Leisure, 25 de septiembre de 2014",
+      "name_en": "Dave Farris, Edmond Life & Leisure, September 25, 2014",
+      "url": "https://edmondlifeandleisure.com/tulsa-paperboy-made-ufo-history-in-p10411-87.htm",
+      "note": "Historia de la foto, segunda cita del informe de 1966 y resumen del análisis de Ground Saucer Watch.",
+      "note_en": "History of the photo, second quotation from the 1966 report and summary of the Ground Saucer Watch analysis."
+    },
+    {
+      "name": "Technoprophecy, página sobre la foto de Tulsa",
+      "name_en": "Technoprophecy, page on the Tulsa photo",
+      "url": "http://www.technoprophecy.com/firstnightcolor.html",
+      "note": "Defiende la foto. Trae la cita de que la Fuerza Aérea no podía confirmar ni negar, y el relato de 1985.",
+      "note_en": "Defends the photo. Carries the quotation that the Air Force could neither confirm nor deny, and the 1985 account."
+    }
+  ],
+  "classBasis": {
+    "es": "El laboratorio de la Fuerza Aérea (informe 66-21, 1966) escribió que la imagen se parece, «aunque no parece idéntica», a la de un foco de filtros giratorios para árboles navideños de aluminio. Larry Robinson lo desarrolla: por el tamaño, la posición en una esquina y el dibujo de los sectores, el negativo sería una foto navideña con el flash fallido. En contra: el mismo informe dice que no puede confirmar ni negar; el autor aseguró que el rollo era nuevo; los intentos civiles de repetir la imagen con una lámpara no dieron el mismo resultado, según Dave Farris; y no se conoce la tira completa. Ballester Olmos prefiere hablar de fraude.",
+    "en": "The Air Force laboratory (Report 66-21, 1966) wrote that the image bears a resemblance, \"although doesn't appear identical,\" to that of a revolving-filter floodlight for aluminum Christmas trees. Larry Robinson develops the idea: given its size, its place in a corner and the pattern of the sectors, the negative would be a Christmas photo with a failed flash. Against this, the same report says it can neither confirm nor deny; the photographer said the roll was new; civilian attempts to repeat the image with a lamp did not match, according to Dave Farris; and the full strip is not known to survive. Ballester Olmos prefers to speak of a hoax.",
+    "source": "Informe 66-21 de la Fuerza Aérea, citado por V. J. Ballester Olmos (Fotocat, 2006)",
+    "source_en": "Air Force Report 66-21, quoted by V. J. Ballester Olmos (Fotocat, 2006)",
+    "url": "http://fotocat.blogspot.com/2006_04_19_archive.html"
+  },
+  "evidenceReviewed": "2026-12-21"
+}
