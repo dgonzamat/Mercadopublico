@@ -1626,3 +1626,40 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | rata-agua-etiope-2026 | léxico/voz | BAJA: «villages» en inglés (Osgood no dice que Sakalla y Njabarra lo sean); «galt als verschollen» sin glosa en evidence | no |
 | rata-agua-etiope-2026 | longitud | Orquestador: tras los parches y las adiciones, un párrafo de whatHappened superó los 900 (E59); se partió igual en ES y EN | sí |
 | rata-agua-etiope-2026 | lectura | Lector ciego EN (Opus, nota 6/10): releyó la frase del sendero y el islote, no situó el Pequeño Abbai ni el takahē, y le descolocó «No one saw a mysterious creature»; se corrigieron las cuatro y la frase del ADN de referencia. Sin corregir (mantenimiento): repeticiones de la clasificación de la UICN y de la verificación pendiente, atribuciones frecuentes, aire de traducción | no |
+| soho-objeto-brillante-2026 | cifra/hora | ALTA: comparaba 770 m (21:06) con 170 m (20:18) como si fueran la misma hora; a las 20:18 el cálculo de guillochon da unos 200 m | no |
+| soho-objeto-brillante-2026 | atribución | ALTA/MEDIA: decía que EarthSky favorecía el origen en la nave; solo habla de un resto cercano y deja abierto el origen | no |
+| soho-objeto-brillante-2026 | atribución | MEDIA: «algunos medios se preguntaron si había vuelto»: el medio citado advertía lo contrario | no |
+| soho-objeto-brillante-2026 | omisión | MEDIA: un chorro de gas dibujaría la misma curva (Sidor); el margen de medio minuto es solo estadístico; la distancia angular baja antes de crecer | no |
+| emmett-united-105-1947 | cifra/hora | ALTA: el segundo grupo de Stevens suma cinco objetos, no cuatro (FBI pp. 108-109) | no |
+| emmett-united-105-1947 | omisión | MEDIA: cada grupo estaba a un lado del rumbo; el parte militar habla de «four or five»; el resumen de 1949 deduce unos diez minutos; los pilotos discrepan en tamaño y altura | no |
+| vuelo-139-killian-1959 | cifra/hora | ALTA: el rechazo de Killian se fechaba un mes después; está en la prensa del 25 de febrero, al día siguiente | no |
+| vuelo-139-killian-1959 | omisión | ALTA: luces blanco azuladas en el vuelo 937 (p. 40) y avión cisterna más lento que el DC-6 (p. 8 frente a p. 13); se añadió al classBasis | no |
+| vuelo-139-killian-1959 | atribución | MEDIA/BAJA: los 30 minutos son del grupo de Akron para el vuelo 937; el cargo del pasajero no era de una fábrica concreta | no |
+| loch-raven-1958 | atribución | ALTA: la ficha señalaba dónde estaban publicados los nombres que el expediente tacha; las 22:30 son solo del conductor | no |
+| loch-raven-1958 | omisión | MEDIA: el restaurante quedaba a 4 o 5 millas; Staples confirmó por teléfono la llamada y la visita al hospital | no |
+| loch-raven-1958 | clasificación | MEDIA: indet .33 no tenía base en la evidencia frente a casos parecidos; quedó en .30 y «sin explicar» en 36 | no |
+| redlands-1968 | cifra/hora | ALTA: daba el noroeste como rumbo final; las versiones publicadas no coinciden (APRO, mayo-junio de 1968: nordeste) | no |
+| redlands-1968 | omisión | MEDIA: un testigo dijo que el objeto pasó «pretty high», bastante alto, frente a los 90 m calculados | no |
+| redlands-1968 | clasificación | ALTA: tier A propuesto; un solo testigo ocular con nombre y parte oficial a los nueve días: bajó a B | no |
+| hokkaido-f84-1952 | atribución | ALTA: cruzaba el nombre tachado del piloto con dos recortes de prensa; se quitaron los nombres y el ala | no |
+| hokkaido-f84-1952 | cifra/hora | ALTA: el caso posterior se atribuyó a Arturo; la hoja dice REGULUS dos veces | no |
+| hokkaido-f84-1952 | omisión | ALTA/MEDIA: el piloto del B-26 declaró otro rumbo (p. 22); las luces marinas de Tsugaru, los reflejos y el descarte de Rivkind faltaban | no |
+| sioux-city-1951 | atribución | ALTA: daba nombre al coronel que el expediente tacha; McDonald contó, no «localizó y contó» en el mismo acto | no |
+| sioux-city-1951 | omisión | MEDIA: el objeto no llevaba luces al volar al lado (p. 13); un vecino avisó de un avión con luces brillantes (p. 25); la nota a mano solo supone el B-36 (p. 32) | no |
+| santa-maria-azores-1954 | atribución | ALTA: daba el nombre del guardia que el informe declara desconocido, junto a una clase de engaño | no |
+| santa-maria-azores-1954 | atribución | ALTA/MEDIA: la hipótesis del engaño es de Gross (1994) y en forma de pregunta; el empleado habló con un hombre de Gammell; el supuesto autor de la carta del diario negó haberla escrito | no |
+| fort-belvoir-anillo-1957 | atribución | ALTA: el lector de la revista dijo haber visto nacer ese mismo anillo, no «lo mismo»; los salientes son de la cuarta foto y las rayas, de la segunda | no |
+| fort-belvoir-anillo-1957 | omisión | ALTA/MEDIA: el soldado sí enseñó las fotos a sus amigos; el relato recogido por NICAP habla de cinco o seis hombres y uno o dos minutos | no |
+| soho-objeto-brillante-2026 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| emmett-united-105-1947 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| vuelo-139-killian-1959 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| loch-raven-1958 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| redlands-1968 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| hokkaido-f84-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| sioux-city-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| santa-maria-azores-1954 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| fort-belvoir-anillo-1957 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| soho-objeto-brillante-2026 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52); se recortó en ES y EN | sí |
+| emmett-united-105-1947 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52); se recortó en ES y EN | sí |
+| redlands-1968 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52); se recortó en ES y EN | sí |
+| fort-belvoir-anillo-1957 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52); se recortó en ES y EN | sí |

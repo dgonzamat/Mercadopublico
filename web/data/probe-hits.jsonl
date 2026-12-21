@@ -87,3 +87,7 @@
 {"date":"2026-12-18","probe":"audit-consistency","rule":"E59","where":"data/cases"}
 {"date":"2026-12-20","probe":"audit-consistency","rule":"E63","where":"data/cases"}
 {"date":"2026-12-20","probe":"audit-consistency","rule":"E59","where":"data/cases"}
+{"date":"2026-12-21","probe":"audit-consistency","rule":"E63","where":"data/cases"}
+{"date":"2026-12-21","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}
+{"date":"2026-12-21","probe":"audit-consistency","rule":"E50","where":"lib/i18n-geo.ts"}
+{"date":"2026-12-21","probe":"audit-consistency","rule":"E52","where":"data/cases"}

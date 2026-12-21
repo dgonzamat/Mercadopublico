@@ -189,6 +189,10 @@ El protocolo de captura sigue en `CLAUDE.md` → *Protocolo de aprendizaje*. Al 
 
 **Registro (NO re-buscar) · ZW, Bulawayo, 22 jul 1985 → `bulawayo-1985` (4 dic 2026, sin fuente nueva no re-buscar)**: la única fuente es el informe de Cynthia Hind en el BUFORA Bulletin n.º 21 (mayo de 1986), con derechos de BUFORA, enlazado como tarjeta (archive.org `BUFORA_Bulletin_No_21_May_1986`; copia en ufoscans.com). No se conoce documento oficial publicado de la Fuerza Aérea de Zimbabue; The Herald y The Chronicle de 1985 no tienen hemeroteca accesible. Barrido: archive.org «Bulawayo AND UFO» (solo un libro sin relación) y «Zimbabwe AND UFO AND 1985» (0); los BUFORA Bulletin n.º 20, 22, 23 y 24 no tratan el caso; Openverse y Commons («Bulawayo 1985 UFO») no respondieron en JSON desde el contenedor; Stratocat solo trae fichas de vuelo, sin foto del globo del 21 jul. Exenta en `VISUAL_CERRADO_POR_LICENCIA`.
 
+### Registro (NO re-buscar) · fotos del anillo de Fort Belvoir 1957 (21 dic 2026)
+
+Las seis fotos solo circulan en las láminas del Informe Condon, cuyo derecho de autor es de los regentes de la Universidad de Colorado; no se alojan. La ficha `fort-belvoir-anillo-1957` lleva como documento la carta del Ejército de 1968.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».

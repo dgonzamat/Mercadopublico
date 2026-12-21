@@ -1,0 +1,149 @@
+{
+  "id": "soho-objeto-brillante-2026",
+  "num": 707,
+  "name": "SOHO · un punto brillante cambia de rumbo junto al Sol",
+  "name_en": "SOHO · a bright dot changes course beside the Sun",
+  "seoTitle": "Ovni junto al Sol en SOHO (2026): qué era el punto",
+  "seoTitle_en": "SOHO UFO near the Sun (2026): what the bright dot was",
+  "seoDescription": "El 15 de diciembre de 2026, una cámara del observatorio SOHO registró un punto brillante que giró junto al Sol durante casi dos horas. Los análisis apuntan a un resto diminuto cercano a la nave.",
+  "seoDescription_en": "On December 15, 2026, a camera on the SOHO observatory recorded a bright dot that turned beside the Sun for nearly two hours. Analyses point to a tiny piece of debris close to the spacecraft.",
+  "year_start": 2026,
+  "country": "US",
+  "country_name": "Espacio · SOHO (ESA/NASA)",
+  "flag": "🌍",
+  "location": {
+    "lat": 38.9916,
+    "lng": -76.8526,
+    "place": "Centro de operaciones de SOHO, NASA Goddard (Greenbelt, Maryland)",
+    "place_en": "SOHO operations center, NASA Goddard (Greenbelt, Maryland)",
+    "precision": "none"
+  },
+  "tier": "A",
+  "probability": 4,
+  "posterior": {
+    "mundano_natural": 0.95,
+    "humana_clasificada": 0.005,
+    "adversaria": 0.005,
+    "nohumano_encubierto": 0.005,
+    "nohumano_abierto": 0.005,
+    "indet": 0.03
+  },
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "classBasis": {
+    "es": "El análisis publicado en GitHub por el usuario guillochon concluye que el objeto era una escama de material de la propia nave, probablemente pintura, empujada por la luz del Sol: la trayectoria llevada hacia atrás empieza en SOHO a las 20:05:30 UTC. El informe de Matt Sidor llega a la misma explicación, y Shane Ross, de Virginia Tech, la favorece, según la prensa. EarthSky habla de un resto cercano a la nave, pero no pudo ligarlo a ninguna de las trazas de la imagen anterior y deja abierto su origen. No se conoce revisión por pares, ni quedan fijados la distancia y el material. No se conoce un dictamen de la NASA, la ESA ni el Laboratorio de Investigación Naval sobre este episodio.",
+    "en": "The analysis published on GitHub by the user guillochon concludes that the object was a flake of material from the spacecraft itself, probably paint, pushed by sunlight: traced backward, the path starts at SOHO at 20:05:30 UTC. Matt Sidor's report reaches the same explanation, and Shane Ross, of Virginia Tech, also favors it, according to press reports. EarthSky speaks of debris near the spacecraft, but could not tie it to any of the streaks in the preceding image and leaves its origin open. No peer review is known, and the distance and material remain unsettled. NASA, ESA and the Naval Research Laboratory are not known to have issued a finding on this episode.",
+    "source": "guillochon, «The moving object in SOHO LASCO C3, 2026-12-15» (17 dic 2026); Matt Sidor, informe sobre el objeto (dic 2026)",
+    "source_en": "guillochon, \"The moving object in SOHO LASCO C3, 2026-12-15\" (Dec 17, 2026); Matt Sidor, report on the object (Dec 2026)",
+    "url": "https://github.com/guillochon/soho-c3-debris-2026-12-15"
+  },
+  "summary": "El 15 de diciembre de 2026, una cámara del observatorio solar SOHO, de la ESA y la NASA, registró un punto muy brillante que apareció cerca del Sol, giró y se fue apagando en nueve imágenes, entre las 20:18 y las 22:06 UTC. Un video de la secuencia se hizo viral dos días después como posible nave. La imagen anterior, de las 20:06, muestra una lluvia de trazas. Dos análisis públicos de las imágenes apuntan a un fragmento diminuto desprendido de la propia nave y empujado por la luz del Sol. No se conoce un dictamen oficial.",
+  "summary_en": "On December 15, 2026, a camera on the ESA-NASA solar observatory SOHO recorded a very bright dot that appeared near the Sun, turned and faded over nine images, between 20:18 and 22:06 UTC. A video of the sequence went viral two days later as a possible spacecraft. The image just before, from 20:06, shows a shower of streaks. Two public analyses of the images point to a tiny fragment shed by the spacecraft itself and pushed by sunlight. No official finding is known.",
+  "patterns": [
+    "8e"
+  ],
+  "category": "incident",
+  "epistemicStatus": "documented",
+  "whatHappened": "SOHO es un observatorio de la ESA y la NASA que vigila el Sol desde 1995, a un millón y medio de kilómetros de la Tierra. Una de sus cámaras, LASCO C3, tapa el disco solar para ver lo que lo rodea y toma una imagen cada doce minutos, más o menos. Todas se publican en internet casi al momento, y cualquiera puede revisarlas.\n\nEl 15 de diciembre de 2026, la imagen de las 19:54 UTC no muestra nada llamativo. La de las 20:06 aparece cruzada por una lluvia de trazas finas, algunas curvas, repartidas por todo el campo. En la siguiente, a las 20:18, hay un punto muy brillante abajo a la derecha del Sol, atravesado por una línea horizontal que parece un par de alas. En las imágenes que siguen el punto sube, tuerce hacia la derecha, se aleja del Sol y pierde brillo. A las 22:06 es apenas una mota junto al borde derecho, y a las 22:18 ya no está.\n\nDos días después, el 17 de diciembre, el geofísico y divulgador Stefan Burns publicó la secuencia en X con el aviso de que la NASA acababa de detectar «a mysterious space object» (un misterioso objeto espacial). La publicación superó el millón y medio de vistas. En un video de YouTube bromeó: «I'm not saying it was the aliens, but it was the aliens» (no digo que fueran los extraterrestres, pero fueron los extraterrestres). El canal ruso RT y otros medios repitieron la frase, y la secuencia circuló como la maniobra de un ovni junto al Sol.\n\nEl video comprime casi dos horas en segundo y medio, y por eso el giro parece brusco. Las alas son un efecto de la cámara: la luz del punto satura el sensor y la carga eléctrica se derrama a lo largo de una fila de píxeles. A los planetas brillantes les pasa lo mismo.\n\nUn usuario de GitHub que firma como guillochon publicó un análisis hecho con los archivos originales, con las posiciones del punto medidas contra las estrellas del fondo. Concluye que el objeto no podía estar cerca del Sol: avanzaba unos dos grados por hora, unas diez veces más rápido de lo que puede verse moverse algo a esa distancia. Tampoco era una mota dentro del telescopio, porque se veía nítido. La curva se explica con un empuje constante en la dirección opuesta al Sol, y la trayectoria llevada hacia atrás empieza en la propia nave a las 20:05:30, con medio minuto de margen, casi a la vez que la lluvia de trazas.\n\nEl mismo análisis buscó el objeto en otras dos cámaras que miraban al Sol a esa hora, las de los satélites GOES-19 y SWFO-L1. No había nada en ninguno de los lugares donde se habría visto un objeto lejano, lo que descarta cualquier distancia mayor que unos dos o tres millones de kilómetros. Su conclusión es que se trataba de una escama pequeña, probablemente de pintura, arrancada quizá por el impacto de un micrometeorito.\n\nMatt Sidor, autor de otro informe público sobre las mismas imágenes, llegó a un resultado parecido: la trayectoria sale de la nave entre las 19:58 y las 20:07. También comprobó otros 917 fotogramas de esos días y no halló ninguna otra lluvia de trazas como la de las 20:06. El 18 de diciembre, Shane Ross, profesor de ingeniería aeroespacial en Virginia Tech, propuso en X la misma explicación, según International Business Times: un fragmento que primero avanzó hacia el Sol y luego fue frenado y devuelto por la presión de la luz.\n\nEl sitio de divulgación EarthSky, con el heliofísico Alex Young, contó 24 trazas en la imagen de las 20:06, frente a las 25 de Sidor, y concluyó que lo más probable era un resto iluminado por el Sol cerca de la nave, según el diario digital The Express Gazette. Añadió dos reservas: no pudo relacionar el punto con ninguna traza concreta, y los datos de orientación de la nave no mostraban una señal clara de impacto.\n\nEl 18 de diciembre apareció otro punto con alas por el borde derecho. International Business Times advirtió que el parecido no probaba que el objeto hubiera vuelto. La posición corresponde a Mercurio: las efemérides de la NASA lo sitúan ese día a 7,8 grados del Sol visto desde SOHO, justo donde está el punto en la imagen de las 18:06.",
+  "whatHappened_en": "SOHO is an ESA-NASA observatory that has watched the Sun since 1995 from a point about 1.5 million kilometers from Earth. One of its cameras, LASCO C3, blocks the solar disk to see what surrounds it and takes an image roughly every twelve minutes. All of them go online almost at once, and anyone can check them.\n\nOn December 15, 2026, the 19:54 UTC image shows nothing striking. The 20:06 image is crossed by a shower of thin streaks, some of them curved, spread over the whole field. In the next one, at 20:18, there is a very bright dot to the lower right of the Sun, crossed by a horizontal line that looks like a pair of wings. In the images that follow, the dot climbs, bends to the right, moves away from the Sun and fades. By 22:06 it is barely a speck near the right edge, and by 22:18 it is gone.\n\nTwo days later, on December 17, geophysicist and online commentator Stefan Burns posted the sequence on X, announcing that NASA had just detected \"a mysterious space object.\" The post passed a million and a half views. In a YouTube video he joked: \"I'm not saying it was the aliens, but it was the aliens.\" The Russian channel RT and other outlets repeated the line, and the sequence spread as a UFO maneuvering beside the Sun.\n\nThe video squeezes nearly two hours into a second and a half, which is why the turn looks sharp. The wings are a camera effect: the dot's light saturates the sensor and electric charge spills along a row of pixels. The same happens with bright planets.\n\nA GitHub user who signs as guillochon published an analysis based on the original files, with the dot's positions measured against the background stars. It concludes that the object could not have been near the Sun: it moved about two degrees per hour, some ten times faster than anything at that distance can appear to move. Nor was it a speck inside the telescope, because it was in sharp focus. A steady push directed away from the Sun explains the curve, and the path traced backward starts at the spacecraft itself at 20:05:30, give or take half a minute, almost at the same moment as the shower of streaks.\n\nThe same analysis looked for the object in two other cameras that were watching the Sun at that time, on the GOES-19 and SWFO-L1 satellites. There was nothing at any of the places where a distant object would have shown up, which rules out any distance beyond about two or three million kilometers. Its conclusion is that this was a small flake, probably of paint, perhaps knocked loose by a micrometeoroid.\n\nMatt Sidor, the author of another public report on the same images, reached a similar result: the path leaves the spacecraft between 19:58 and 20:07. He also checked 917 other frames from those days and found no other shower of streaks like the one at 20:06. On December 18, Shane Ross, a professor of aerospace engineering at Virginia Tech, proposed the same explanation on X, according to International Business Times: a fragment that first drifted toward the Sun and was then slowed and pushed back by the pressure of sunlight.\n\nThe science site EarthSky, working with heliophysicist Alex Young, counted 24 streaks in the 20:06 image, against Sidor's 25, and concluded that the dot was most likely sunlit debris near the spacecraft, according to the online newspaper The Express Gazette. It added two reservations: it could not link the dot to any particular streak, and the spacecraft's pointing data showed no clear sign of an impact.\n\nOn December 18 another winged dot appeared at the right edge. International Business Times cautioned that the resemblance did not prove the object had come back. The position matches Mercury: NASA's ephemeris puts the planet 7.8 degrees from the Sun that day as seen from SOHO, exactly where the dot sits in the 18:06 image.",
+  "whyMatters": "En una imagen de este tipo no hay nada que indique la distancia. Un planeta, una nave y una escama de pintura a cien metros pueden verse como el mismo punto, y el error de casi todas las lecturas virales fue suponer que lo que aparece junto al Sol está junto al Sol. Aquí los datos permiten resolverlo: la velocidad, la nitidez y el silencio de las otras dos cámaras colocan el objeto cerca de SOHO.\n\nHabía un precedente muy parecido. El 20 de diciembre de 2022, la misma cámara vio otro punto que se curvaba alejándose del Sol, también después de una lluvia de trazas, y el equipo de la misión lo atribuyó a una mota de polvo muy próxima a la nave ([[stereo-soho-2011]]). Ese equipo escribió que los impactos de micrometeoritos levantan restos del aislamiento de SOHO al menos varias veces al año. La causa del giro no es la misma en los dos casos: en 2022 se propuso la electricidad estática, y Sidor comprobó que esa fuerza no reproduce la curva de 2026, mientras que la presión de la luz sí.\n\nLo que sigue abierto es el detalle. Según las cifras de guillochon, una escama de pintura habría estado a unos 200 metros de la cámara a las 20:18 y a unos 770 a las 21:06. Sidor da un máximo de unos 170 metros para las 20:18, si partió de la propia nave, y cree posible que estuviera a menos de 50. Los dos advierten que las imágenes fijan la forma de la trayectoria, pero no su escala. Un tercer análisis, de James Hussar, se inclina por polvo o restos cercanos, pero no da por probado que salieran de SOHO, según lo resume Sidor. Tampoco se sabe qué desprendió el fragmento. Sidor declara que hizo su informe con ayuda de inteligencia artificial y que no ha pasado por revisión científica; los dos autores publicaron sus datos y su código para que otros los repitan.",
+  "whyMatters_en": "Nothing in an image like this shows distance. A planet, a spacecraft and a flake of paint a hundred meters away can all look like the same dot, and the mistake in almost every viral reading was to assume that what appears beside the Sun is beside the Sun. Here the data can settle it: the speed, the sharp focus and the blank images from the other two cameras place the object close to SOHO.\n\nThere was a very similar precedent. On December 20, 2022, the same camera saw another dot curving away from the Sun, also after a shower of streaks, and the mission team attributed it to a speck of dust very close to the spacecraft ([[stereo-soho-2011]]). That team wrote that micrometeorite impacts throw up debris from SOHO's insulation at least several times a year. The cause of the turn is not the same in both cases: in 2022 static electricity was proposed, and Sidor found that such a force does not reproduce the 2026 curve, while the pressure of sunlight does.\n\nWhat remains open is the detail. By guillochon's figures, a paint flake would have been about 200 meters from the camera at 20:18 and about 770 at 21:06. Sidor gives a maximum of about 170 meters at 20:18, if it came off the spacecraft itself, and thinks it may have been within 50. Both warn that the images fix the shape of the path but not its scale. A third analysis, by James Hussar, favors nearby dust or debris but does not establish that it came from SOHO, as Sidor summarizes it. Nor is it known what knocked the fragment loose. Sidor states that he made his report with the help of artificial intelligence and that it has not been peer reviewed; both authors published their data and code so that others can repeat the work.",
+  "evidence": [
+    "Imágenes de LASCO C3 del 15 de diciembre de 2026: trazas a las 20:06 UTC; punto brillante en nueve imágenes, de las 20:18 a las 22:06; ausente a las 22:18",
+    "Análisis de guillochon: el punto pasa de magnitud −2,9 a +1,5 mientras su distancia angular al Sol baja de 5,8 a 5,4 grados y luego crece hasta 7,8",
+    "Búsqueda en otras cámaras solares (CCOR-1, en GOES-19, y CCOR-2, en SWFO-L1): nada en las posiciones previstas para un objeto lejano",
+    "Informe de Matt Sidor: el objeto salió de SOHO entre las 19:58 y las 20:07 UTC; la imagen de la lluvia de trazas se expuso de las 20:06:26 a las 20:06:43. Sidor advierte que un chorro constante de gas del propio fragmento dibujaría la misma curva que la luz del Sol",
+    "Sidor anota también un punto saturado en una sola imagen, la de las 19:06, cerca del lugar de la primera aparición; lo considera probablemente un rayo cósmico o una partícula vista de frente",
+    "Posición de Mercurio visto desde SOHO, según JPL Horizons: a 7,8 grados del Sol el 18 de diciembre a las 18:00 UTC",
+    "Equipo de SOHO y Laboratorio de Investigación Naval, diciembre de 2022: los episodios de restos levantados por micrometeoritos ocurren «at least several times per year» (al menos varias veces al año)"
+  ],
+  "evidence_en": [
+    "LASCO C3 images from December 15, 2026: streaks at 20:06 UTC; bright dot in nine images, from 20:18 to 22:06; absent at 22:18",
+    "Guillochon's analysis: the dot goes from magnitude −2.9 to +1.5 while its angular distance from the Sun drops from 5.8 to 5.4 degrees and then grows to 7.8",
+    "Search in other solar cameras (CCOR-1, on GOES-19, and CCOR-2, on SWFO-L1): nothing at the positions predicted for a distant object",
+    "Matt Sidor's report: the object left SOHO between 19:58 and 20:07 UTC; the image with the shower of streaks was exposed from 20:06:26 to 20:06:43. Sidor cautions that a steady jet of gas from the fragment itself would draw the same curve as sunlight",
+    "Sidor also notes a saturated point in a single image, at 19:06, near the place of the first appearance; he considers it probably a cosmic ray or a particle seen head-on",
+    "Position of Mercury seen from SOHO, according to JPL Horizons: 7.8 degrees from the Sun on December 18 at 18:00 UTC",
+    "SOHO team and Naval Research Laboratory, December 2022: episodes of debris thrown up by micrometeorites happen \"at least several times per year\""
+  ],
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/soho-objeto-brillante-2026-lasco-c3.jpg",
+      "type": "image",
+      "title": "SOHO LASCO C3, 15 de diciembre de 2026 · seis imágenes de la secuencia",
+      "title_en": "SOHO LASCO C3, December 15, 2026 · six images from the sequence",
+      "description": "Seis imágenes de la cámara C3, de las 20:06 a las 22:06 UTC: primero la lluvia de trazas y después el punto brillante, que sube, gira a la derecha y se apaga. El círculo blanco marca el tamaño del Sol, tapado por el disco; la banda oscura es el soporte de ese disco. Composición de los archivos publicados por SOHO, reducidos y sin otro retoque.",
+      "description_en": "Six images from the C3 camera, from 20:06 to 22:06 UTC: first the shower of streaks and then the bright dot, which climbs, turns right and fades. The white circle marks the size of the Sun, hidden by the disk; the dark band is the arm that holds the disk. Composite of the files published by SOHO, reduced in size and not otherwise altered.",
+      "source": "SOHO (ESA & NASA) · LASCO",
+      "license": "Uso educativo y no comercial, con crédito «SOHO (ESA & NASA)»",
+      "fallbackUrl": "https://soho.nascom.nasa.gov/data/REPROCESSING/Completed/2026/c3/20261215/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "SOHO (ESA/NASA), archivo de imágenes de LASCO C3 del 15 de diciembre de 2026",
+      "name_en": "SOHO (ESA/NASA), LASCO C3 image archive for December 15, 2026",
+      "url": "https://soho.nascom.nasa.gov/data/REPROCESSING/Completed/2026/c3/20261215/",
+      "note": "Fuente primaria: todas las imágenes del día, con la hora impresa. La del 18 de diciembre a las 18:06, en la carpeta de ese día, muestra a Mercurio en el borde derecho.",
+      "note_en": "Primary source: every image from that day, with the time printed on it. The December 18 image at 18:06, in that day's folder, shows Mercury at the right edge."
+    },
+    {
+      "name": "guillochon, «The moving object in SOHO LASCO C3, 2026-12-15», GitHub (17 dic 2026)",
+      "name_en": "guillochon, \"The moving object in SOHO LASCO C3, 2026-12-15,\" GitHub (Dec 17, 2026)",
+      "url": "https://github.com/guillochon/soho-c3-debris-2026-12-15",
+      "note": "Análisis astrométrico con datos y código: trayectoria, distancia, búsqueda en otras cámaras y límites del modelo. El margen de medio minuto en la hora de salida es solo estadístico; con las seis imágenes no saturadas, la hora calculada es las 19:55.",
+      "note_en": "Astrometric analysis with data and code: path, distance, search in other cameras and limits of the model. The half-minute margin on the departure time is statistical only; using just the six unsaturated images, the calculated time is 19:55."
+    },
+    {
+      "name": "Matt Sidor, «The bright object in SOHO's view of the Sun, 15 December 2026» (dic 2026)",
+      "name_en": "Matt Sidor, \"The bright object in SOHO's view of the Sun, 15 December 2026\" (Dec 2026)",
+      "url": "https://mattsidor.github.io/soho-object-2026-12-15/",
+      "note": "Informe con mediciones propias. El autor declara que usó inteligencia artificial y que no tiene revisión por pares. Dice que una búsqueda del 17 de diciembre no halló ninguna declaración oficial.",
+      "note_en": "Report with its own measurements. The author states that he used artificial intelligence and that it is not peer reviewed. It says a December 17 search found no official statement."
+    },
+    {
+      "name": "ESA/NASA/NRL, equipos de SOHO y Sungrazer, «Dashing through the sky...» (23 dic 2022)",
+      "name_en": "ESA/NASA/NRL, SOHO and Sungrazer teams, \"Dashing through the sky...\" (Dec 23, 2022)",
+      "url": "https://soho.nascom.nasa.gov/hotshots/2022_12_23/",
+      "note": "La explicación oficial del episodio casi idéntico de 2022.",
+      "note_en": "The official explanation of the nearly identical 2022 episode."
+    },
+    {
+      "name": "Stefan Burns, publicación en X (17 dic 2026, 19:47 UTC)",
+      "name_en": "Stefan Burns, post on X (Dec 17, 2026, 19:47 UTC)",
+      "url": "https://x.com/StefanBurnsGeo/status/2133650278994092222",
+      "note": "La publicación que hizo viral la secuencia.",
+      "note_en": "The post that made the sequence go viral."
+    },
+    {
+      "name": "International Business Times UK, «UFO Near the Sun? NASA's SOHO Footage Sparks Alien Speculation as Scientists Offer Space Debris Theory» (dic 2026)",
+      "name_en": "International Business Times UK, \"UFO Near the Sun? NASA's SOHO Footage Sparks Alien Speculation as Scientists Offer Space Debris Theory\" (Dec 2026)",
+      "url": "https://www.ibtimes.co.uk/soho-images-aliens-speculation-spacecraft-debris-1840127",
+      "note": "Resume el análisis de Shane Ross del 18 de diciembre y reproduce la publicación de RT con la frase de Burns.",
+      "note_en": "Summarizes Shane Ross's December 18 analysis and embeds RT's post with Burns's line."
+    },
+    {
+      "name": "International Business Times UK, «Glowing Object Spotted by NASA-ESA SOHO Probe Near the Sun Prompts 'It Was the Aliens' Remark and Debate» (dic 2026)",
+      "name_en": "International Business Times UK, \"Glowing Object Spotted by NASA-ESA SOHO Probe Near the Sun Prompts 'It Was the Aliens' Remark and Debate\" (Dec 2026)",
+      "url": "https://www.ibtimes.co.uk/glowing-object-spotted-nasa-esa-soho-probe-near-sun-prompts-it-was-aliens-remark-debate-1839686",
+      "note": "El punto del 18 de diciembre y el aviso previo del proyecto Sungrazer de que Mercurio entraría en el campo de la cámara hacia esa fecha.",
+      "note_en": "The December 18 dot and the Sungrazer project's earlier notice that Mercury would enter the camera's field around that date."
+    },
+    {
+      "name": "The Express Gazette, «Scientists say the bright 'UFO' near the sun is debris drifting past a spacecraft» (dic 2026)",
+      "name_en": "The Express Gazette, \"Scientists say the bright 'UFO' near the sun is debris drifting past a spacecraft\" (Dec 2026)",
+      "url": "https://www.express-gazette.com/science-space/scientists-say-the-bright-ufo-near-the-sun-is-debris-drifting-past-a-spacecraft-301297",
+      "note": "Resume el análisis de EarthSky y Alex Young, con sus dos reservas.",
+      "note_en": "Summarizes the analysis by EarthSky and Alex Young, with its two reservations."
+    },
+    {
+      "name": "NASA JPL, sistema de efemérides Horizons (consulta: Mercurio visto desde SOHO)",
+      "name_en": "NASA JPL, Horizons ephemeris system (query: Mercury seen from SOHO)",
+      "url": "https://ssd.jpl.nasa.gov/horizons/",
+      "note": "Da la distancia angular de Mercurio al Sol, vista desde la nave, del 15 al 19 de diciembre de 2026.",
+      "note_en": "Gives Mercury's angular distance from the Sun, as seen from the spacecraft, from December 15 to 19, 2026."
+    }
+  ],
+  "evidenceReviewed": "2026-12-21"
+}

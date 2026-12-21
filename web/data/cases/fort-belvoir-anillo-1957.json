@@ -1,0 +1,143 @@
+{
+  "id": "fort-belvoir-anillo-1957",
+  "num": 706,
+  "name": "Fort Belvoir · seis fotos de un anillo negro que se vuelve nube",
+  "seoTitle": "Ovni de Fort Belvoir (1957) · fotos de un anillo negro",
+  "name_en": "Fort Belvoir · six photos of a black ring that turns into cloud",
+  "seoTitle_en": "Fort Belvoir UFO, 1957 · the black ring photos",
+  "year_start": 1957,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 38.703,
+    "lng": -77.143,
+    "place": "Fort Belvoir, Virginia (Estados Unidos)",
+    "place_en": "Fort Belvoir, Virginia, United States",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "luces_tierra",
+  "objectDetail": "bengala",
+  "posterior": {
+    "mundano_natural": 0.95,
+    "humana_clasificada": 0.01,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.03
+  },
+  "probability": 4,
+  "summary": "Una mañana de septiembre de 1957, un soldado destinado en Fort Belvoir, una base del Ejército cerca de Washington, tomó seis fotos de un anillo negro que cruzaba el cielo y que una nube blanca acabó por envolver. No dijo nada en la base, por miedo a meterse en problemas, y durante años solo enseñó las copias a sus amigos. En 1967, el estudio de la Universidad de Colorado las llevó a la base, donde un sargento mayor las reconoció enseguida: era el humo de una demostración que simulaba una bomba atómica con bidones de combustible y explosivos. Otro militar tenía fotos de una prueba con un anillo parecido.",
+  "summary_en": "One morning in September 1957, a soldier stationed at Fort Belvoir, an Army base near Washington, took six photos of a black ring that crossed the sky until a white cloud swallowed it. He said nothing at the base, afraid of getting into trouble, and for years showed the prints only to friends. In 1967, the University of Colorado study took them to the base, where a sergeant major recognized them at once: it was the smoke from a demonstration that simulated an atomic bomb with drums of fuel and explosives. Another soldier had photos of a test with a similar ring.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "https://files.ncas.org/condon/text/pl-23-40.htm",
+      "type": "link",
+      "title": "Las seis fotos del anillo y tres de una prueba, láminas 32 a 40 del Informe Condon",
+      "title_en": "The six photos of the ring and three of a test, plates 32 to 40 of the Condon Report",
+      "description": "Las seis fotos del soldado en el orden en que las tomó (láminas 32 a 37) y tres de una demostración de Fort Belvoir, cedidas por el sargento James O'Dell (láminas 38 a 40): la bola de fuego, el hongo de humo y el anillo ya suelto. En la edición digital del Informe Condon están al final de la página, tras las láminas de otros casos. El informe lleva copyright de la Universidad de Colorado, y las fotos eran de quienes las tomaron.",
+      "description_en": "The soldier's six photos in the order he took them (plates 32 to 37) and three of a Fort Belvoir demonstration, provided by Sgt. James O'Dell (plates 38 to 40): the fireball, the mushroom of smoke and the ring once it had broken free. In the digital edition of the Condon Report they are at the bottom of the page, after the plates from other cases. The report is copyrighted by the University of Colorado, and the photos belonged to the people who took them.",
+      "source": "Informe Condon (1968), vol. 2, pp. 775-783, edición digital del NCAS",
+      "source_en": "Condon Report (1968), vol. 2, pp. 775–783, NCAS digital edition"
+    },
+    {
+      "role": "documento",
+      "src": "https://archive.org/details/DTIC_AD0680976",
+      "type": "link",
+      "title": "Informe Condon (1968), Fort Belvoir, Virginia, septiembre de 1957",
+      "title_en": "Condon Report (1968), Case 50: Fort Belvoir, Virginia, September 1957",
+      "description": "Investigación de William K. Hartmann, el astrónomo que estudió los casos fotográficos para la Universidad de Colorado: entrevista al soldado, análisis geométrico de las seis fotos, visita a la base y conclusión. Está en las páginas 655 a 666 del volumen 2, que son las páginas 234 a 245 del archivo digital.",
+      "description_en": "The investigation by William K. Hartmann, the astronomer who studied the photographic cases for the University of Colorado: interview with the soldier, geometric analysis of the six photos, visit to the base and conclusion. It is on pages 655 to 666 of volume 2, which are pages 234 to 245 of the digital file.",
+      "source": "Defense Technical Information Center, AD0680976, vol. 2, vía archive.org",
+      "source_en": "Defense Technical Information Center, AD0680976, vol. 2, via archive.org"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/fort-belvoir-anillo-1957-carta-ejercito.jpg",
+      "type": "image",
+      "fallbackUrl": "https://archive.org/details/druffel_firestorm_james_mcdonald_fight_ufo_science",
+      "title": "Carta del Ejército sobre el simulador de Fort Belvoir, 13 de febrero de 1968",
+      "title_en": "Army letter on the Fort Belvoir simulator, February 13, 1968",
+      "description": "El coronel J. H. Jackson, subjefe de Estado Mayor de Fort Belvoir para operaciones, confirma por escrito que el simulador de explosión nuclear se usó muchas veces en la base y que estaba en uso en la época del incidente. Lo describe como un recipiente grande de cartón, parecido a un petardo gigante, que a veces se metía en un bidón de petróleo, y dice que ha visto a menudo el efecto del anillo. Responde a Ralph Rankow, el fotógrafo que publicó las imágenes. Reproducción incluida en un libro de 2003.",
+      "description_en": "Col. J. H. Jackson, Fort Belvoir's Deputy Chief of Staff for Operations, confirms in writing that the nuclear explosion simulator was used many times at the base and was in use at the time of the incident. He describes it as a large cardboard container, something like a giant firecracker, sometimes placed in a drum of oil, and says he has often seen the ring effect. He is replying to Ralph Rankow, the photographer who published the pictures. Reproduction included in a 2003 book.",
+      "source": "Ejército de EE. UU.; reproducida en Ann Druffel, «Firestorm» (2003), p. 565",
+      "source_en": "U.S. Army; reproduced in Ann Druffel, \"Firestorm\" (2003), p. 565",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "Hacia las nueve de la mañana de un día de septiembre de 1957, un soldado que trabajaba como dibujante en Fort Belvoir oyó que alguien llamaba desde fuera a los hombres de su edificio. Salieron unos quince. Sobre los árboles, y por debajo de unas nubes dispersas, avanzaba un anillo muy negro. El soldado corrió a su auto, tomó una cámara Kodak Brownie que había comprado ese año y disparó desde el estacionamiento, mirando hacia el norte y el nordeste.\n\nLo que contó diez años después quedó en el informe de la Universidad de Colorado, que lo llama solo «Private X» («soldado X»). El anillo le pareció sólido, no de humo, y sin reflejos. Le calculó unos 18 metros de diámetro y algo menos de 2 de grosor. Se movía sin detenerse, según él más rápido que las nubes. Entre la segunda foto y la tercera, mientras pasaba el rollo, empezó a cubrirlo una nube blanca; no vio cómo. En menos de un minuto lo había envuelto. Todo duró cinco minutos como mucho, y los hombres volvieron al trabajo sin esperar el final.\n\nAl menos dos de los presentes tomaron fotos, pero el estudio no localizó a ningún otro testigo. El soldado creyó haber visto una prueba secreta. «I was only a private in the Army... I didn't want to get in trouble so when I came home I had the pictures developed then» («Yo solo era un soldado raso... No quería meterme en problemas, así que revelé las fotos cuando volví a casa»), explicó. Los negativos se perdieron en alguna mudanza.\n\nEn la primavera de 1966 un amigo suyo envió las copias al NICAP, una asociación civil que estudiaba ovnis. Las vio James McDonald, físico de la atmósfera de la Universidad de Arizona y defensor de que el tema se investigara en serio, y las hizo llegar al estudio que la Fuerza Aérea había encargado a la Universidad de Colorado, dirigido por Edward Condon. Allí se consideraron un caso prioritario.\n\nEl astrónomo William K. Hartmann midió las seis imágenes. El follaje demostraba que se habían tomado desde un mismo punto, y las nubes confirmaban el orden. El anillo iba casi horizontal, paralelo al suelo y en la misma dirección que las nubes, con igual velocidad aparente: lo llevaba el viento. Era, escribió, un objeto real, grande y poco común.\n\nLa respuesta llegó por un lector. En el otoño de 1967 el fotógrafo Ralph Rankow publicó las imágenes en la revista Flying Saucers, y Jack Strong, estudiante de posgrado en Wisconsin, escribió que, mientras servía en Fort Belvoir, había visto nacer ese mismo anillo: lo producía un «simulador de bomba atómica», una carga que imitaba el hongo de una explosión nuclear.\n\nHartmann fue a la base el 21 de diciembre de 1967. El sargento mayor A. M. Wagner reconoció las fotos en el acto y señaló en un mapa el sitio de las demostraciones, frecuentes entonces para visitantes oficiales y cadetes. El anillo de las fotos se alejaba justo de ese punto. Otro sargento mayor, A. Husted, describió el montaje: cinco bidones de 208 litros con gasolina, diésel, TNT y fósforo blanco, puestos en círculo. La explosión levantaba una bola de fuego y un hongo de humo negro, y su parte alta podía desprenderse como un anillo giratorio estable, igual que los que hace un fumador. El humo blanco del fósforo lo cubría después.\n\nUn tercer militar, el sargento James O'Dell, tenía fotos de una de esas pruebas, con un anillo de entre 80 y 90 metros. Con la distancia al sitio marcado en el mapa, Hartmann calculó que el de 1957 medía unos 150 metros, ocho veces más de lo que creyó el soldado, que no tenía con qué comparar.",
+  "whatHappened_en": "At about nine in the morning one day in September 1957, a soldier working as a draftsman at Fort Belvoir heard someone outside calling the men in his building. About fifteen of them went out. Above the trees, and below some scattered clouds, a very black ring was moving along. The soldier ran to his car, grabbed a Kodak Brownie he had bought that year and took pictures from the parking lot, looking north and northeast.\n\nWhat he said ten years later is in the University of Colorado report, which calls him only \"Private X.\" The ring looked solid to him, not like smoke, and it had no reflections. He judged it to be about 60 feet across and 5 or 6 feet thick. It moved without stopping, faster than the clouds in his view. Between the second photo and the third, while he was winding the film, a white cloud began to cover it; he did not see how. In less than a minute it had wrapped the ring completely. The whole thing lasted five minutes at most, and the men went back to work without waiting for the end.\n\nAt least two of the men there took photos, but the study could not find any other witness. The soldier believed he had seen a secret test. \"I was only a private in the Army... I didn't want to get in trouble so when I came home I had the pictures developed then,\" he explained. The negatives were lost in one move or another.\n\nIn the spring of 1966 a friend of his sent the prints to NICAP, a civilian group that studied UFOs. They were seen by James McDonald, an atmospheric physicist at the University of Arizona who argued that the subject deserved serious research, and he got them to the study the Air Force had commissioned from the University of Colorado, led by Edward Condon. There they were treated as a high-priority case.\n\nThe astronomer William K. Hartmann measured the six pictures. The foliage showed that they had been taken from a single spot, and the clouds confirmed the order. The ring was nearly level, moving parallel to the ground in the same direction as the clouds and at the same apparent speed: the wind was carrying it. It was, he wrote, a large, unusual, real object.\n\nThe answer came from a reader. In the fall of 1967 the photographer Ralph Rankow published the pictures in the magazine Flying Saucers, and Jack Strong, a graduate student in Wisconsin, wrote that, while serving at Fort Belvoir, he had seen that very ring from the moment it formed: it was made by an \"atomic bomb simulator,\" a charge that imitated the mushroom cloud of a nuclear explosion.\n\nHartmann went to the base on December 21, 1967. Sgt. Maj. A. M. Wagner recognized the photos immediately and pointed out on a map the site of the demonstrations, which were frequent then for visiting officials and cadets. The ring in the photos was moving directly away from that point. Another sergeant major, A. Husted, described the setup: five 55-gallon drums of gasoline, diesel fuel, TNT and white phosphorus, placed in a circle. The blast raised a fireball and a mushroom of black smoke, and the top could break away as a stable spinning ring, like the ones a smoker blows. White smoke from the phosphorus then covered it.\n\nA third soldier, Sgt. James O'Dell, had photos of one of those tests, with a ring 260 to 300 feet across. Using the distance to the site marked on the map, Hartmann worked out that the 1957 ring was about 500 feet wide, eight times what the soldier had thought, with nothing in the sky to compare it to.",
+  "whyMatters": "Las fotos eran auténticas y mostraban algo real, y aun así no enseñaban nada desconocido. Quince hombres de la propia base lo vieron sin saber qué era. El soldado calló por miedo al ridículo o a una sanción, y Hartmann usó el caso para mostrar que un dato decisivo puede quedar oculto cuando el testigo teme a la autoridad.\n\nLa explicación tuvo un crítico serio. En enero de 1968 McDonald escribió a Hartmann cinco páginas de dudas: los anillos de humo suelen deshacerse pronto por la turbulencia, el fósforo no le parecía capaz de formar aquella nube, y nadie había aportado informes escritos. La historia, decía, no le sonaba verdadera. Días después habló por teléfono con Strong y con Andrew Taylor, que en mayo de 1959 había participado en una demostración parecida en la base aérea Andrews, con diez bidones de diésel, un anillo y una nube. McDonald cambió de opinión: las confirmaciones independientes eran «quite convincing» («bastante convincentes»).\n\nEn febrero de 1968 llegó una respuesta oficial. El coronel J. H. Jackson escribió que el simulador se había usado muchas veces en Fort Belvoir, también en la época del incidente, y que él mismo había visto a menudo el anillo. A finales de ese año, un colega de McDonald le envió desde Australia 16 fotos de un anillo negro duradero, nacido al destruir explosivos en un foso de una base militar cercana a Sídney.\n\nAlgunas piezas no encajan del todo. Strong recordaba una mañana sin viento y atribuía la nube a la humedad del aire; Husted la atribuía al fósforo, y las fotos muestran un anillo que deriva con las nubes. El coronel habla de un recipiente de cartón y Husted, de cinco bidones: pudo haber más de un montaje. Hartmann notó además unas rayas en la segunda foto, que podían ser un retoque o parte del anillo, y no las estudió más.\n\nEl soldado no recordaba el día, así que la demostración concreta quedó sin identificar. Sobre esa falta de papeles insistieron en el año 2000 Ann Druffel, Robert Wood y Eric Kelson, partidarios de investigar los ovnis, que pedían también una explicación de unos salientes, separados a distancias regulares, que veían en el anillo de la cuarta foto. El caso les interesaba porque la cuarta foto de Rex Heflin, tomada en California en 1965 ([[rex-heflin-1965]]), muestra otro anillo oscuro.",
+  "whyMatters_en": "The photos were genuine and showed something real, and still they showed nothing unknown. Fifteen men from the base itself saw it without knowing what it was. The soldier kept quiet for fear of ridicule or a reprimand, and Hartmann used the case to show that a decisive fact can stay hidden when a witness is afraid of the authorities.\n\nThe explanation had one serious critic. In January 1968 McDonald sent Hartmann five pages of doubts: smoke rings usually break up quickly in turbulence, he did not think phosphorus could form that cloud, and no one had produced written reports. The story, he said, did not ring true to him. Days later he spoke by phone with Strong and with Andrew Taylor, who in May 1959 had taken part in a similar demonstration at Andrews Air Force Base, with ten drums of diesel fuel, a ring and a cloud. McDonald changed his mind: the independent confirmations were \"quite convincing.\"\n\nIn February 1968 an official reply arrived. Col. J. H. Jackson wrote that the simulator had been used many times at Fort Belvoir, including at the time of the incident, and that he himself had often seen the ring. Late that year a colleague sent McDonald 16 photos from Australia of a long-lasting black ring, produced when explosives were destroyed in a pit at an army base near Sydney.\n\nSome pieces do not quite fit. Strong remembered a windless morning and put the cloud down to moisture in the air; Husted put it down to phosphorus, and the photos show a ring drifting with the clouds. The colonel speaks of a cardboard container and Husted of five drums: there may have been more than one setup. Hartmann also noticed some streaks in the second photo, which could be retouching or part of the ring, and did not look into them further.\n\nThe soldier did not remember the day, so the specific demonstration was never pinned down. The missing paperwork was the point pressed in 2000 by Ann Druffel, Robert Wood and Eric Kelson, who favored UFO research and also wanted an explanation for the evenly spaced projections they saw on the ring in the fourth photo. The case interested them because Rex Heflin's fourth photo, taken in California in 1965 ([[rex-heflin-1965]]), shows another dark ring.",
+  "evidence": [
+    "Seis fotos tomadas por el soldado con una Kodak Brownie desde un mismo punto de Fort Belvoir (láminas 32 a 37 del Informe Condon). Las reveló un mes después, y los negativos se extraviaron en sus mudanzas.",
+    "Relato del soldado (Informe Condon, pp. 655-657): hacia las 9:00, septiembre de 1957, día desconocido; unos 15 presentes; anillo muy negro, de aspecto sólido, por debajo de las nubes; entre 30 y 60 segundos hasta quedar envuelto. Según el relato que recogió el NICAP, eran él y cinco o seis más, y lo miraron uno o dos minutos.",
+    "Análisis de Hartmann: inclinación del anillo entre 0 y 11 grados, trayectoria paralela al suelo con un margen del 7 %, igual dirección y velocidad angular que las nubes; con un viento supuesto de 32 km/h, un tamaño de entre 9 y 180 metros.",
+    "Visita a Fort Belvoir, 21 de diciembre de 1967: el sargento mayor A. M. Wagner identificó las fotos como «atomic bomb simulation demonstrations» y marcó el sitio en un mapa; el sargento mayor A. Husted dijo que el anillo a veces no se formaba y otras salía perfecto, y que la nube podía durar hasta 40 minutos.",
+    "Láminas 38 a 40, del sargento James O'Dell: bola de fuego de unos 60 metros y anillo de 260 a 300 pies (80 a 90 metros) en una demostración de la misma base.",
+    "Conclusión del Informe Condon (p. 665): el suceso queda «positively identified as an atomic bomb simulation demonstration» («identificado con certeza como una demostración que simula una bomba atómica»).",
+    "Carta del coronel J. H. Jackson a Ralph Rankow, 13 de febrero de 1968: el simulador «has been used many times at Fort Belvoir and, at the time of this incident, it was being used in field training exercises»; «I have often seen the ring effect from these simulators. I do not have any pictures of the device».",
+    "Correspondencia de James McDonald, enero de 1968: el día 12, «the whole story just does not ring true to me», a Hartmann, y objeta que unos trabajadores de la base, preguntados por el escritor Philip Klass, lo atribuyeron a la fumigación de mosquitos, como si no conocieran el simulador; el 16, a Rankow, acepta la explicación tras hablar con Jack Strong y Andrew Taylor."
+  ],
+  "evidence_en": [
+    "Six photos taken by the soldier with a Kodak Brownie from a single spot at Fort Belvoir (plates 32 to 37 of the Condon Report). He had them developed a month later, and the negatives were misplaced as he moved.",
+    "The soldier's account (Condon Report, pp. 655–657): about 9 a.m., September 1957, day unknown; some 15 men present; a very black, solid-looking ring below the clouds; 30 to 60 seconds until it was wrapped in cloud. In the account NICAP collected, it was he and five or six others, and they watched for one or two minutes.",
+    "Hartmann's analysis: ring tilted between 0 and 11 degrees, path parallel to the ground within 7 percent, same direction and angular speed as the clouds; assuming a 20 mph wind, a size between 30 and 600 feet.",
+    "Visit to Fort Belvoir, December 21, 1967: Sgt. Maj. A. M. Wagner identified the photos as \"atomic bomb simulation demonstrations\" and marked the site on a map; Sgt. Maj. A. Husted said the ring sometimes failed to form and sometimes came out perfect, and that the cloud could last up to 40 minutes.",
+    "Plates 38 to 40, by Sgt. James O'Dell: a fireball of about 200 feet and a ring 260 to 300 feet across in a demonstration at the same base.",
+    "Conclusion of the Condon Report (p. 665): the event is \"positively identified as an atomic bomb simulation demonstration.\"",
+    "Letter from Col. J. H. Jackson to Ralph Rankow, February 13, 1968: the simulator \"has been used many times at Fort Belvoir and, at the time of this incident, it was being used in field training exercises\"; \"I have often seen the ring effect from these simulators. I do not have any pictures of the device.\"",
+    "James McDonald's correspondence, January 1968: on the 12th, \"the whole story just does not ring true to me,\" to Hartmann, objecting that some workmen asked by the writer Philip Klass had put it down to mosquito spraying, as if they did not know of the simulator; on the 16th, to Rankow, he accepts the explanation after speaking with Jack Strong and Andrew Taylor."
+  ],
+  "sources": [
+    {
+      "name": "Informe Condon (1968), caso 50, texto en la edición digital del NCAS",
+      "name_en": "Condon Report (1968), Case 50, text in the NCAS digital edition",
+      "url": "https://files.ncas.org/condon/text/case50.htm",
+      "note": "Investigador: William K. Hartmann. Páginas 655-666 del original; el soldado es anónimo por decisión del estudio.",
+      "note_en": "Investigator: William K. Hartmann. Pages 655–666 of the original; the study chose to keep the soldier anonymous."
+    },
+    {
+      "name": "Informe Condon (1968), vol. 2, copia del Defense Technical Information Center, AD0680976 (archive.org)",
+      "name_en": "Condon Report (1968), vol. 2, Defense Technical Information Center copy, AD0680976 (archive.org)",
+      "url": "https://archive.org/details/DTIC_AD0680976",
+      "note": "Escaneo del original; caso 50 en las páginas 234-245 del archivo.",
+      "note_en": "Scan of the original; Case 50 is on pages 234–245 of the file."
+    },
+    {
+      "name": "William K. Hartmann, Informe Condon, sección III, capítulo 2, sobre las pruebas fotográficas",
+      "name_en": "William K. Hartmann, Condon Report, Section III, Chapter 2, on photographic evidence",
+      "url": "https://files.ncas.org/condon/text/s3chap02.htm",
+      "note": "Incluye Fort Belvoir entre los casos identificados y lo cita como ejemplo de datos ocultos por temor a la autoridad.",
+      "note_en": "Lists Fort Belvoir among the identified cases and cites it as an example of data hidden out of fear of the authorities."
+    },
+    {
+      "name": "Ann Druffel, «Firestorm: Dr. James E. McDonald's Fight for UFO Science» (2003), apéndice 12, pp. 562-565",
+      "name_en": "Ann Druffel, \"Firestorm: Dr. James E. McDonald's Fight for UFO Science\" (2003), Appendix 12, pp. 562–565",
+      "url": "https://archive.org/details/druffel_firestorm_james_mcdonald_fight_ufo_science",
+      "note": "Reproduce la carta de Jack Strong del 23 de octubre de 1967, el memorando de McDonald y la carta del coronel Jackson. Las fotos australianas, en las pp. 318-320.",
+      "note_en": "Reproduces Jack Strong's letter of October 23, 1967, McDonald's memo and Col. Jackson's letter. The Australian photos are on pp. 318–320."
+    },
+    {
+      "name": "Druffel, Wood y Kelson, «Reanalysis of the 1965 Heflin UFO Photos», Journal of Scientific Exploration 14(4), 2000, pp. 583-622",
+      "name_en": "Druffel, Wood and Kelson, \"Reanalysis of the 1965 Heflin UFO Photos,\" Journal of Scientific Exploration 14(4), 2000, pp. 583–622",
+      "url": "https://tustinhistory.com/wp-content/uploads/2019/01/Reanalysis-of-the-1965-Heflin-UFO-Photos-Society-for-Scientific-.pdf",
+      "note": "Objeta la falta de documentación escrita y los salientes sin explicar del anillo. Uno de los autores, Wood, pregunta en una nota si podían deberse a los bidones, colocados a distancias regulares; Strong los había atribuido a pequeñas diferencias de velocidad dentro del anillo.",
+      "note_en": "Objects to the lack of written documentation and to the unexplained projections on the ring. One of the authors, Wood, asks in a footnote whether the evenly spaced drums could account for them; Strong had put them down to small differences in speed within the ring."
+    }
+  ],
+  "classBasis": {
+    "es": "El Informe Condon concluyó que el anillo era el humo de una demostración que simulaba una bomba atómica («positively identified as an atomic bomb simulation demonstration»). Un sargento mayor de la base lo reconoció en las fotos, otro describió el montaje, un tercer militar tenía fotos de otra prueba con un anillo parecido y un coronel de Fort Belvoir confirmó por carta que el simulador se usaba en esa época. James McDonald, que al principio lo rechazó, lo aceptó tras hablar con un exsoldado que decía haber visto nacer ese mismo anillo y con otro que participó en una demostración parecida. En contra: no se conoce un registro de la prueba de esa mañana.",
+    "en": "The Condon Report concluded that the ring was smoke from a demonstration simulating an atomic bomb (\"positively identified as an atomic bomb simulation demonstration\"). A sergeant major at the base recognized it in the photos, another described the setup, a third soldier had photos of another test with a similar ring, and a Fort Belvoir colonel confirmed by letter that the simulator was in use at the time. James McDonald, who at first rejected the idea, accepted it after speaking with a former soldier who said he had seen that very ring form and with another who had taken part in a similar demonstration. Against it: there is no known record of a test that morning.",
+    "source": "Informe Condon (1968), caso 50, pp. 655-666 · Ejército de EE. UU., carta del coronel J. H. Jackson, 13 de febrero de 1968",
+    "source_en": "Condon Report (1968), Case 50, pp. 655–666 · U.S. Army, letter from Col. J. H. Jackson, February 13, 1968",
+    "url": "https://files.ncas.org/condon/text/case50.htm"
+  },
+  "evidenceReviewed": "2026-12-21"
+}
