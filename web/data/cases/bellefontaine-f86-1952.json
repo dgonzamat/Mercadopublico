@@ -1,0 +1,123 @@
+{
+  "id": "bellefontaine-f86-1952",
+  "num": 716,
+  "name": "Bellefontaine · dos cazas F-86 filman una esfera plateada",
+  "seoTitle": "Ovni de Bellefontaine, Ohio, 1952: dos F-86 y una filmación",
+  "name_en": "Bellefontaine · two F-86 fighters film a silver sphere",
+  "seoTitle_en": "Bellefontaine, Ohio UFO, 1952: two F-86s and a gun camera",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 40.09,
+    "lng": -84.18,
+    "place": "Al norte de Dayton, Ohio",
+    "place_en": "North of Dayton, Ohio",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "globo",
+  "posterior": {
+    "mundano_natural": 0.78,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.13
+  },
+  "probability": 17,
+  "summary": "La mañana del 1 de agosto de 1952, un radar militar cercano a Bellefontaine (Ohio) detectó un eco rápido al norte de Dayton y envió hacia él a dos cazas F-86. Los pilotos vieron muy por encima una esfera plateada que no pudieron alcanzar, y uno la filmó con la cámara de sus ametralladoras. La película solo muestra una mancha pequeña. La Fuerza Aérea anotó primero «desconocido» y después separó el caso en dos: el radar había seguido a un avión y los pilotos habían visto un globo. El propio expediente da dos versiones distintas de ese globo.",
+  "summary_en": "On the morning of August 1, 1952, a military radar near Bellefontaine, Ohio, detected a fast echo north of Dayton and sent two F-86 fighters toward it. Far above them the pilots saw a silver sphere they could not reach, and one of them filmed it with his gun camera. The film shows only a small blur. The Air Force first wrote \"Unknown\" and later split the case in two: the radar had tracked an aircraft, and the pilots had seen a balloon. The file itself gives two different versions of that balloon.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/bellefontaine-f86-1952-foto.jpg",
+      "type": "image",
+      "fallbackUrl": "https://archive.org/details/1952-08-7274944-Bellafontaine-Ohio-1779-",
+      "title": "El objeto en una ampliación del archivo de Blue Book",
+      "title_en": "The object in an enlargement from the Blue Book files",
+      "description": "Copia del caso archivada con el número 1779: un punto oscuro, rodeado a mano con un círculo, sobre un cielo sin detalles. Una nota indica «17X magnification», una ampliación de 17 veces, y las flechas de la izquierda señalan hacia dónde estaba el Sol. El resto de las anotaciones es difícil de leer. El archivo no dice de qué fotograma procede.",
+      "description_en": "Print of the case filed under number 1779: a dark dot, circled by hand, against a featureless sky. A note reads \"17X magnification,\" and the arrows on the left mark the direction of the Sun. The rest of the handwriting is hard to read. The file does not say which frame it comes from.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/bellefontaine-f86-1952-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/xxxx-xx-6998302-BELLEFONTAINE-OHIO",
+      "title": "Expediente de Blue Book: el informe del radar, el interrogatorio de los pilotos y las conclusiones sucesivas",
+      "title_en": "Blue Book file: the radar report, the pilots' interrogation and the successive conclusions",
+      "description": "Ocho páginas del expediente. Contiene la tarjeta con la conclusión final, avión para el radar y globo para los pilotos (p. 1); el resumen que concluye «Unknown», desconocido (p. 2); el informe del escuadrón de radar (p. 3); la nota sobre cuatro globos con una carga de 500 libras (p. 4); el interrogatorio de los dos pilotos (p. 5); el resumen que concluye «globo» (p. 6), y el cuestionario del radar, donde se lee que el objeto interceptado no era el de la pantalla (pp. 7-8).",
+      "description_en": "Eight pages from the file. It includes the card with the final conclusion, aircraft for the radar and balloon for the pilots (p. 1); the summary that concludes \"Unknown\" (p. 2); the radar squadron's report (p. 3); the note about four balloons with a 500-pound load (p. 4); the interrogation of the two pilots (p. 5); the summary that concludes it was a balloon (p. 6); and the radar questionnaire, which says the object intercepted was not the one on the scope (pp. 7–8).",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El verano de 1952 trajo a la Fuerza Aérea de Estados Unidos una avalancha de avisos de platillos volantes, y su punto más conocido fueron los ecos de radar sobre Washington de julio ([[washington-dc-1952]]). La oficina que los investigaba, el Proyecto Blue Book, trabajaba en la base de Wright-Patterson, junto a Dayton (Ohio). El 1 de agosto el aviso llegó de sus propios vecinos.\n\nA las 10:51, hora del este, el radar del escuadrón 664, cerca de Bellefontaine, captó un eco a 20 millas de la base, unos 32 km al noroeste. Iba hacia el suroeste a unos 400 nudos, 740 km/h, la velocidad de un reactor. Dos cazas F-86 del escuadrón 97 ya volaban por la zona bajo control de ese radar, y el controlador los dirigió hacia el eco. El equipo no medía la altura, así que les pidió que lo buscaran a la vista.\n\nA las 10:55, el mayor James B. Smith, que mandaba la pareja, avisó de que lo veía: un objeto redondo y plateado, muy por encima de ellos. Smith y el teniente Hemmer subieron hasta 48.000 pies, unos 14.600 metros. Allí los aviones perdieron sustentación y cayeron, y repitieron el ascenso sin alcanzarlo. En el segundo intento, Smith accionó la cámara de sus ametralladoras y el radar de su mira dio una señal débil. El de Hemmer estaba bloqueado y no marcó nada.\n\nLos dos volvieron a las 11:13, escasos de combustible, cuando el objeto quedaba cerca de Springfield, al nordeste de la base. Smith calculó que estaba entre 12.000 y 20.000 pies más arriba que él. Según esa distancia y el tamaño que tenía en la mira, mediría entre 7 y 12 metros. La película mostró una imagen pequeña y borrosa en una esquina, con un movimiento apreciable.\n\nUn cable de la agencia AP publicado con fecha del mismo día cuenta otra cosa. Cita a los mismos pilotos, pero sitúa el vuelo hacia las 01:45 de la madrugada, a unos 17.000 pies y ante una luz roja y blanca que vieron unos diez segundos antes de que se alejara a gran velocidad. El expediente guarda el recorte sin explicar la diferencia. Los pilotos dicen en él que estaba oscuro, así que no se trata solo de una hora mal impresa.\n\nLos tenientes Flues y Olsson interrogaron a los pilotos, y el primer resumen de Blue Book concluyó «Unknown», desconocido. Descartaba el globo porque el objeto iba demasiado rápido y contra el viento, y un avión conocido porque volaba demasiado alto. Daba por hecho que el radar y los pilotos habían seguido lo mismo. En el margen, alguien escribió a mano una salvedad: la velocidad era relativa.",
+  "whatHappened_en": "The summer of 1952 brought the U.S. Air Force a flood of flying saucer reports, the best known being the radar echoes over Washington in July ([[washington-dc-1952]]). The office that investigated them, Project Blue Book, worked at Wright-Patterson Air Force Base, beside Dayton, Ohio. On August 1 the report came from its own neighbors.\n\nAt 10:51 a.m. Eastern Standard Time, the radar of the 664th squadron, near Bellefontaine, picked up an echo 20 miles north-northwest of the base. It was heading southwest at about 400 knots, or 460 mph, the speed of a jet. Two F-86 fighters of the 97th squadron were already flying in the area under that radar's control, and the controller steered them toward the echo. The set could not measure altitude, so he asked them to look for it by eye.\n\nAt 10:55, Maj. James B. Smith, who led the pair, reported that he saw it: a round, silver object far above them. Smith and Lt. Hemmer climbed to 48,000 feet. There the aircraft lost lift and fell off, and they repeated the climb without reaching it. On the second try, Smith ran his gun camera and the radar in his gunsight gave a weak return. Hemmer's sight was locked and showed nothing.\n\nThe two turned back at 11:13, low on fuel, when the object was near Springfield, northeast of the base. Smith estimated that it was 12,000 to 20,000 feet higher than he was. At that distance, and given its size in the gunsight, it would have measured 24 to 40 feet across. The film showed a small, fuzzy image in one corner, with noticeable motion.\n\nAn Associated Press story datelined the same day tells it differently. It quotes the same pilots but puts the flight at about 1:45 a.m., at some 17,000 feet, with a red and white light that they watched for about ten seconds before it left at high speed. The file keeps the clipping without explaining the difference. In it the pilots say that it was dark, so this is not just a misprinted hour.\n\nLts. Flues and Olsson interrogated the pilots, and Blue Book's first summary concluded \"Unknown.\" It ruled out a balloon because the object was going too fast and against the wind, and a known aircraft because it was flying too high. It took for granted that the radar and the pilots had followed the same thing. In the margin, someone wrote a caveat by hand: the speed was relative.",
+  "whyMatters": "Radar, dos pilotos y una película: sobre el papel, el caso reunía tres pruebas del mismo objeto. Todo dependía de que lo que marcó la pantalla y lo que vieron los pilotos fueran una sola cosa. El propio escuadrón de radar acabó negándolo. En el cuestionario que devolvió a Blue Book se lee que el objeto interceptado no era el de la pantalla, y que debió de volar con el mismo rumbo al mismo tiempo.\n\nEdward J. Ruppelt, jefe de Blue Book en aquellos años, contó la solución en su libro de 1956. El teniente Flues averiguó que un reactor salido de Cleveland aterrizó en Memphis hacia las 11:40; a las 10:45 habría pasado al norte de Dayton, sin que el radar recibiera su plan de vuelo. Según esta versión, los pilotos miraban hacia arriba y no lo vieron. Lo que encontraron fue un globo sonda de seis metros lanzado desde Wright-Patterson. Según Ruppelt, el transmisor de esos globos activaba la mira de los F-86.\n\nFlues preguntó además al laboratorio fotográfico qué tamaño tendría un globo así a 30.000 pies de la cámara. La respuesta fue que el mismo que la mancha de la película. El dato encaja, pero no prueba que fuera un globo, porque la distancia era supuesta: un objeto más grande y más lejano dejaría la misma imagen.\n\nLa explicación tiene cabos sueltos. Una nota del expediente dice que eran cuatro globos unidos a una carga de 500 libras, unos 227 kilos, y otra mano pregunta si eso se ha conciliado con el primer resumen. Este último decía que la sonda lanzada a las 10:00 se había ido hacia el este. Ruppelt habla de un reactor a baja altura; el cuestionario sitúa el eco por encima de los 10.000 pies. Tampoco menciona la avería del radar que cuentan Ruppelt y la tarjeta final, solo que el eco se desvaneció un minuto después de la interceptación.\n\nEl astrónomo Donald Menzel, el escéptico más conocido de la época, repitió en 1963 la versión del avión y el globo. Ruppelt la había presentado como ejemplo de un caso que parece imposible de resolver y se deshace al investigarlo. La lección sirve para otros encuentros con radar y testigos, como el del F-94 de Goose ([[goose-f94-1953]]): antes de sumar las pruebas hay que comprobar que hablan del mismo objeto.",
+  "whyMatters_en": "Radar, two pilots and a film: on paper, the case had three pieces of evidence for the same object. Everything depended on the radar echo and the pilots' sphere being one thing. The radar squadron itself ended up denying it. The questionnaire it returned to Blue Book says that the object intercepted was not the one on the scope, and that it must have been flying the same course at the same time.\n\nEdward J. Ruppelt, the head of Blue Book in those years, told the solution in his 1956 book. Lt. Flues found that a jet out of Cleveland landed in Memphis at about 11:40; at 10:45 it would have been north of Dayton, and the radar had never received its flight plan. In this account the pilots were looking up and missed it. What they found was a 20-foot weather balloon released from Wright-Patterson. According to Ruppelt, the transmitter on those balloons set off the F-86 gunsight.\n\nFlues also asked the photo lab how large such a balloon would look 30,000 feet from the camera. The answer was: the same size as the blob on the film. The figure fits, but it does not prove it was a balloon, because the distance was assumed. A larger object farther away would leave the same image.\n\nThe explanation has loose ends. A note in the file says there were four balloons attached to a 500-pound load, and another hand asks whether that has been reconciled with the first summary. That summary said the balloon released at 10 a.m. had moved off to the east. Ruppelt speaks of a low-flying jet; the questionnaire puts the echo above 10,000 feet. Nor does it mention the radar breakdown described by Ruppelt and the final card, only that the echo faded a minute after the intercept.\n\nAstronomer Donald Menzel, the best-known skeptic of the time, repeated the aircraft-and-balloon account in 1963. Ruppelt had offered it as an example of a case that looks impossible to solve and falls apart under investigation. The lesson applies to other encounters with radar and witnesses, such as the Goose F-94 ([[goose-f94-1953]]): before adding up the evidence, someone has to check that it all concerns the same object.",
+  "evidence": [
+    "Informe del escuadrón de radar 664 (agosto de 1952): eco a las 15:51 GMT a 20 millas al nor-noroeste de Wright-Patterson, rumbo 240°, 450 nudos, seguido durante 15 millas; contacto visual a las 10:55, hora del este; regreso a las 11:13. Anota que el jefe de los cazas subió a 40.000 pies y estimó el objeto a 70.000.",
+    "Interrogatorio del mayor Smith y el teniente Hemmer: dos ascensos a 48.000 pies, señal débil en la mira de radar de Smith y ninguna en la de Hemmer, bloqueada. El objeto quedaba justo cubierto por el punto de la mira, de dos milésimas de radián.",
+    "Cuestionario del radar, un equipo de búsqueda AN/FPS-3: eco de tamaño normal, por encima de 10.000 pies, a unos 400 nudos y nítido hasta desvanecerse; sin averías recientes, sin otro radar que lo viera y sin registro permanente. Afirma que el objeto interceptado no era el de la pantalla. El eco se tomó por otro reactor hasta que el jefe de los cazas vio el objeto.",
+    "Película de 16 mm de la cámara de ametralladoras. El cuartel general la devolvió a Blue Book en septiembre de 1952, tras hacer copias de cuatro fotogramas desclasificados; dos iban a entregarse a la revista True, que los había pedido. Junto a la conclusión «Unknown», una nota a mano (p. 3) deja abierta otra posibilidad: que se hubiera filmado el escape de un reactor.",
+    "Dos globos distintos en las fuentes: una sonda de seis metros lanzada desde Wright-Patterson (Ruppelt, 1956) y cuatro globos con una carga metálica de unas 500 libras que daría eco de radar (nota sin fecha del expediente). El resumen que concluye «globo» (p. 15) añade que hubo lanzamientos locales antes del suceso y que el objeto parecía ganar altura cuando los cazas regresaron; niega, en cambio, que hubiera contacto con el radar de a bordo.",
+    "Según un cálculo hecho para este caso con los vientos medidos en la base y un ascenso supuesto de 300 metros por minuto, la sonda de las 10:00 estaría a las 10:55 a unos 55.000 pies, altura parecida a la que estimó Smith, pero unos 40 km al este de la base. El eco de las 10:51 estaba al nor-noroeste de la base y el objeto, a las 11:13, unos 20 km al nordeste; los dos quedan al oeste de la sonda."
+  ],
+  "evidence_en": [
+    "Report of the 664th radar squadron (August 1952): echo at 15:51 GMT, 20 miles north-northwest of Wright-Patterson, course 240°, 450 knots, tracked for 15 miles; visual contact at 10:55 Eastern time; return to base at 11:13. It notes that the flight leader climbed to 40,000 feet and estimated the object at 70,000.",
+    "Interrogation of Maj. Smith and Lt. Hemmer: two climbs to 48,000 feet, a weak return on Smith's radar gunsight and none on Hemmer's, which was locked. The object was just covered by the dot of the sight, two mils in diameter.",
+    "Radar questionnaire, for an AN/FPS-3 search set: echo of normal size, above 10,000 feet, at about 400 knots and clear until it faded; no recent faults, no other radar that saw it and no permanent record. It states that the object intercepted was not the one on the scope. The echo was taken for another jet until the flight leader saw the object.",
+    "16 mm gun camera film. Headquarters returned it to Blue Book in September 1952 after making prints of four declassified frames; two were to go to True magazine, which had asked for them. Beside the conclusion \"Unknown,\" a handwritten note (p. 3) leaves another possibility open: that the film caught the back end of a jet's exhaust.",
+    "Two different balloons in the sources: a 20-foot weather balloon released from Wright-Patterson (Ruppelt, 1956) and four balloons with a metal load of about 500 pounds that would give a radar return (undated note in the file). The summary that concludes it was a balloon (p. 15) adds that there were local releases before the sighting and that the object seemed to be gaining altitude when the fighters went home; it denies, however, that there was any airborne radar contact.",
+    "According to a calculation made for this case from the winds measured at the base, and assuming a climb of 1,000 feet per minute, the 10 a.m. balloon would have been at about 55,000 feet at 10:55, close to the altitude Smith estimated, but some 25 miles east of the base. The 10:51 echo was north-northwest of the base, and the object, at 11:13, about 14 miles northeast of it; both are west of the balloon."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 6998302, «Bellefontaine, Ohio» (archive.org)",
+      "name_en": "Project Blue Book — file 6998302, \"Bellefontaine, Ohio\" (archive.org)",
+      "url": "https://archive.org/details/xxxx-xx-6998302-BELLEFONTAINE-OHIO",
+      "note": "21 páginas: tarjeta, p. 1; vientos, p. 2; resúmenes con la conclusión «Unknown», pp. 3, 5, 16 y 17; película, p. 4; informe del radar, p. 6; recorte de AP, p. 10; cuatro globos, p. 12; interrogatorio, p. 13; «Was a balloon», p. 15; carta de Blue Book del 2 de octubre de 1952 y cuestionario del radar, pp. 19-21. La p. 14 es de un caso de Ecuador.",
+      "note_en": "21 pages: card, p. 1; winds, p. 2; summaries concluding \"Unknown,\" pp. 3, 5, 16 and 17; film, p. 4; radar report, p. 6; AP clipping, p. 10; four balloons, p. 12; interrogation, p. 13; \"Was a balloon,\" p. 15; Blue Book letter of October 2, 1952, and radar questionnaire, pp. 19–21. Page 14 belongs to a case in Ecuador."
+    },
+    {
+      "name": "Project Blue Book — foto 1779, «Bellafontaine, Ohio», 1 de agosto de 1952 (archive.org)",
+      "name_en": "Project Blue Book — photo 1779, \"Bellafontaine, Ohio,\" August 1, 1952 (archive.org)",
+      "url": "https://archive.org/details/1952-08-7274944-Bellafontaine-Ohio-1779-",
+      "note": "Dos páginas: carátula y ampliación anotada. El nombre del lugar está mal escrito en el original.",
+      "note_en": "Two pages: cover sheet and annotated enlargement. The place name is misspelled in the original."
+    },
+    {
+      "name": "Edward J. Ruppelt, «The Report on Unidentified Flying Objects» (1956)",
+      "name_en": "Edward J. Ruppelt, \"The Report on Unidentified Flying Objects\" (1956)",
+      "url": "https://www.gutenberg.org/ebooks/17346",
+      "note": "Da las 10:45 y 525 millas por hora, y dice que los cazas despegaron para la ocasión; el informe del radar los sitúa ya en vuelo.",
+      "note_en": "Gives 10:45 a.m. and 525 mph, and says the fighters were scrambled for the occasion; the radar report has them already in the air."
+    },
+    {
+      "name": "Donald H. Menzel y Lyle G. Boyd, «The World of Flying Saucers» (1963)",
+      "name_en": "Donald H. Menzel and Lyle G. Boyd, \"The World of Flying Saucers\" (1963)",
+      "url": "https://www.gutenberg.org/ebooks/66639",
+      "note": "Capítulo VIII. El expediente guarda las pruebas de imprenta de este pasaje.",
+      "note_en": "Chapter VIII. The file keeps the galley proofs of this passage."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book concluye «Radar: aircraft. Visual: balloon» y dice que el objeto de los pilotos fue identificado como un globo de investigación. Ruppelt atribuye la solución al teniente Flues: sonda de Wright-Patterson y, en el radar, un reactor de Cleveland. La clase cubre lo que vieron y filmaron los pilotos. En contra: el primer resumen descartó el globo por la velocidad y el viento, aunque la velocidad era la del eco de radar; la sonda de las 10:00 se fue al este, y una nota habla de cuatro globos y no de uno. El escuadrón de radar negó que el objeto interceptado fuera el de su pantalla, lo que apoya separar los dos hechos.",
+    "en": "The Blue Book card concludes \"Radar: aircraft. Visual: balloon\" and says the pilots' object was identified as a research balloon. Ruppelt credits the solution to Lt. Flues: a weather balloon from Wright-Patterson and, on radar, a jet out of Cleveland. The class covers what the pilots saw and filmed. Against it: the first summary ruled out a balloon because of speed and wind, although the speed was that of the radar echo; the 10 a.m. balloon went east; and a note speaks of four balloons, not one. The radar squadron denied that the object intercepted was the one on its scope, which supports separating the two events.",
+    "source": "Project Blue Book, expediente 6998302 (tarjeta, p. 1; resumen, p. 5; nota, p. 12; cuestionario, p. 21) · Ruppelt (1956)",
+    "source_en": "Project Blue Book, file 6998302 (card, p. 1; summary, p. 5; note, p. 12; questionnaire, p. 21) · Ruppelt (1956)",
+    "url": "https://archive.org/details/xxxx-xx-6998302-BELLEFONTAINE-OHIO"
+  },
+  "evidenceReviewed": "2026-12-21"
+}

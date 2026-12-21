@@ -1,0 +1,141 @@
+{
+  "id": "carpio-minot-radar-1966",
+  "num": 717,
+  "name": "Silos de Minot · guardias de misiles ven una luz de colores",
+  "seoTitle": "Ovni de Minot, 1966: luz y radar sobre los silos nucleares",
+  "name_en": "Minot silos · missile guards watch a color-changing light",
+  "seoTitle_en": "Minot UFO, 1966: light and radar over the missile silos",
+  "year_start": 1966,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 48.55,
+    "lng": -101.68,
+    "place": "Silos de misiles entre Carpio y Grano, Dakota del Norte",
+    "place_en": "Missile sites between Carpio and Grano, North Dakota",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "planeta_estrella",
+  "posterior": {
+    "mundano_natural": 0.7,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.04,
+    "indet": 0.2
+  },
+  "probability": 25,
+  "summary": "La noche del 24 de agosto de 1966, guardias de los silos nucleares de la base de Minot (Dakota del Norte) avisaron por radio de una luz alta que pasaba del rojo al blanco y al verde. Un capitán, bajo tierra, dijo que la estática le cortaba la radio cuando el objeto se acercaba. Un radar mostraba algo inmóvil a 95 millas al norte, y el caza que voló hasta allí no encontró nada. El astrónomo J. Allen Hynek lo presentó ese año como un caso desconcertante. El estudio de la Universidad de Colorado, que lo revisó con él, creyó probable que fueran tres cosas distintas: la estrella Capella, aviones y un eco falso.",
+  "summary_en": "On the night of August 24, 1966, guards at the nuclear missile silos of Minot Air Force Base, North Dakota, radioed in a high light that changed from red to white to green. A captain underground said static cut off his radio whenever the object came close. A radar showed something motionless 95 miles to the north, and the fighter that flew there found nothing. Astronomer J. Allen Hynek presented it that year as a puzzling case. The University of Colorado study, which reviewed it with him, thought it was probably three separate things: the star Capella, aircraft and a false echo.",
+  "patterns": [
+    "8f",
+    "8k"
+  ],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/carpio-minot-1966-radar.jpg",
+      "type": "image",
+      "fallbackUrl": "https://archive.org/details/1966-08-8286729-CarpioGrano-NorthDakota",
+      "title": "Lo que mostraba el radar, dibujado por su operador, el sargento Ángel Camacho",
+      "title_en": "What the radar showed, drawn by its operator, Staff Sgt. Angel Camacho",
+      "description": "Dibujo del sargento Camacho con el objeto (un círculo) y los giros del caza a su alrededor (línea de guiones). El punto central es la estación de radar; «MAFB» es la base de Minot, y el anillo interior marca 100 millas. El objeto queda justo dentro de ese anillo, casi al norte exacto. Es el anexo 3 de la carta del 4 de enero de 1967 (p. 5 del expediente).",
+      "description_en": "Drawing by Staff Sgt. Camacho with the object (a circle) and the fighter's turns around it (dashed line). The center dot is the radar station; \"MAFB\" is Minot Air Force Base, and the inner ring marks 100 miles. The object sits just inside that ring, almost due north. It is Attachment 3 to the letter of January 4, 1967 (p. 5 of the file).",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
+      "src": "/pursue/carpio-minot-1966-turner.jpg",
+      "type": "image",
+      "fallbackUrl": "https://archive.org/details/1966-08-8286729-CarpioGrano-NorthDakota",
+      "title": "El primer objeto, según el dibujo del guardia John M. Turner",
+      "title_en": "The first object, as drawn by guard John M. Turner",
+      "description": "Silueta del objeto tal como el soldado Turner dijo haberlo visto al pasar ante unas nubes. La nota a mano dice que, sin nubes detrás, cambiaba en secuencia del rojo al blanco y al verde, y que la luz parecía salir de la parte posterior. Se adjuntó a la carta del 4 de enero de 1967, más de cuatro meses después del suceso (p. 14 del expediente).",
+      "description_en": "Outline of the object as Airman Turner said he saw it passing in front of some clouds. The handwritten note says that, with no cloud behind it, it changed in sequence from red to white to green, and that the light seemed to radiate from its back side. It was attached to the letter of January 4, 1967, more than four months after the event (p. 14 of the file).",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/carpio-minot-1966-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1966-08-8286729-CarpioGrano-NorthDakota",
+      "title": "Expediente de Blue Book: el informe de la base, el registro del radar y las entrevistas a los guardias",
+      "title_en": "Blue Book file: the base report, the radar log and the interviews with the guards",
+      "description": "Diez páginas del expediente con el informe enviado seis días después, la transcripción del libro del radar y la investigación posterior en el silo Mike 6. Contiene la tarjeta, que concluye «Aircraft (possible)», posible avión (p. 1); el informe del mayor Chester A. Shaw, del 30 de agosto de 1966, con las posiciones de Saturno y Capella anotadas a mano al pie (pp. 2-4); el registro del radar (pp. 5-6); la carta del teniente Roger D. Meyer a Hynek, del 4 de enero de 1967 (pp. 7-9), y la respuesta de los técnicos de electrónica, sin explicación (p. 10).",
+      "description_en": "Ten pages from the file with the report sent six days later, the transcript of the radar log and the later investigation at the Mike 6 silo. It includes the card, which concludes \"Aircraft (possible)\" (p. 1); the report by Maj. Chester A. Shaw, dated August 30, 1966, with the positions of Saturn and Capella handwritten at the foot (pp. 2–4); the radar log (pp. 5–6); Lt. Roger D. Meyer's letter to Hynek, dated January 4, 1967 (pp. 7–9); and the reply from the electronics specialists, who had no explanation (p. 10).",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "En 1966, los campos al noroeste de Minot, en Dakota del Norte, escondían decenas de misiles nucleares Minuteman en silos subterráneos separados por varios kilómetros. Cada grupo de diez dependía de una cápsula de mando a 18 metros bajo tierra. En la superficie, cuando hacía falta, los custodiaban guardias de la base aérea de Minot.\n\nHacia las 22:00 del 24 de agosto, hora central estándar, el soldado John M. Turner hacía guardia en el silo Mike 6 y avisó por radio de un objeto luminoso, muy alto, hacia el nordeste. Cambiaba del rojo al blanco y al verde. Se movía a un lado y a otro, pero casi siempre estaba en la misma dirección. Según el estudio de la Universidad de Colorado, el guardia se asustó y despertó a su compañero.\n\nEl capitán Smith, que mandaba la cápsula del grupo Mike, comunicó que la estática cortaba la radio cuando el objeto se acercaba y cesaba cuando subía. A las 23:12, según el informe de la base, el objeto ascendió después de un cuarto de hora detenido; luego bajó en picado y pareció posarse a entre 10 y 15 millas al sur. Salió una patrulla armada, que también perdió la radio por la estática. Entre cinco y ocho minutos después, según el informe, el resplandor disminuyó y el objeto despegó. El informe añade un segundo objeto, que pasó por encima del primero.\n\nA las 23:20, el sargento Ángel Camacho, operador del radar militar situado al sur de Minot, recibió la consulta. Le dijeron que el objeto estaba a unas 30 millas de altura, unos 48 km, y contestó que su equipo no medía tan alto. Buscó con el otro radar y halló algo a 95 millas, casi al norte exacto. No cambiaba de distancia; solo su altura oscilaba, entre 2.400 y 8.200 pies.\n\nUn caza F-106 despegó a las 00:19. Guiado desde tierra, el capitán Burg pasó por el lugar a cinco alturas distintas, de 1.000 a 5.000 pies. En la pantalla del radar estaba justo encima del objeto, pero él no vio nada, y tampoco lo hicieron su radar ni su detector de infrarrojos. Para entonces ningún silo veía ya objetos. Un avión cisterna KC-135 que volaba por la zona tampoco encontró nada. La búsqueda terminó a las 00:45.\n\nMeses después, el teniente Roger D. Meyer llevó a los testigos de vuelta a Mike 6, de noche, para que señalaran lo que habían visto. Turner habló de dos cosas: la luz de colores, alta y al nordeste, y otra blanca, pegada al horizonte hacia el este, que le mostró la patrulla. El jefe de la patrulla, el soldado Holiday, vio las dos. Su compañero Aldrich solo vio la blanca. Mientras miraban esa segunda luz, Turner y Holiday perdieron de vista la primera.",
+  "whatHappened_en": "In 1966, the fields northwest of Minot, North Dakota, hid dozens of Minuteman nuclear missiles in underground silos several miles apart. Each group of ten answered to a command capsule 60 feet below ground. On the surface, when needed, guards from Minot Air Force Base watched over them.\n\nAt about 10 p.m. Central Standard Time on August 24, Airman John M. Turner was on guard at the Mike 6 silo when he radioed in a bright object, very high, toward the northeast. It changed from red to white to green. It moved from side to side but stayed in the same direction most of the time. According to the University of Colorado study, the guard was frightened and woke his partner.\n\nCapt. Smith, in charge of the Mike group's capsule, reported that static cut off the radio when the object came close and stopped when it climbed. At 11:12 p.m., according to the base report, the object rose after a quarter of an hour of hovering; then it swooped and dived and seemed to land 10 to 15 miles to the south. An armed patrol went out, and it too lost its radio to static. Five to eight minutes later, the report says, the glow diminished and the object took off. The report adds a second object, which passed above the first.\n\nAt 11:20, Staff Sgt. Angel Camacho, operator of the military radar south of Minot, got the inquiry. He was told the object was about 30 miles high, and he answered that his equipment could not measure that far up. He searched with the other radar and found something 95 miles away, almost due north. Its distance never changed; only its height varied, between 2,400 and 8,200 feet.\n\nAn F-106 fighter was sent up at 12:19 a.m. Guided from the ground, Capt. Burg passed through the spot at five different heights, from 1,000 to 5,000 feet. On the radar screen he was directly over the object, but he saw nothing, and his own radar and infrared detector picked up nothing. By then no silo could see any objects. A KC-135 tanker flying in the area found nothing either. The search ended at 12:45.\n\nMonths later, Lt. Roger D. Meyer took the witnesses back to Mike 6, at night, to point out what they had seen. Turner spoke of two things: the colored light, high in the northeast, and a white one close to the eastern horizon, which the patrol pointed out to him. The patrol leader, Airman Holiday, saw both. His partner, Aldrich, saw only the white one. While they were watching that second light, Turner and Holiday lost sight of the first.",
+  "whyMatters": "El caso se hizo famoso por quien lo contó. J. Allen Hynek, el astrónomo que asesoraba a la Fuerza Aérea sobre ovnis, abrió con él un artículo del Saturday Evening Post en diciembre de 1966 y escribió que, tal como estaba, no se explicaba como globo, avión, satélite ni meteoro. Citaba el informe de la base, según el cual el radar había confirmado el objeto a 100.000 pies, unos 30 km. La base confirmó al diario local que ese informe existía.\n\nEl registro del radar no dice eso. Esa altura era lo que otros le contaron al operador, que contestó que no podía medirla. Lo que vio en la pantalla estaba inmóvil, a baja altura y muy lejos. Según un cálculo con la posición de la estación y la distancia anotada, caía al otro lado de la frontera con Canadá; desde los silos habría quedado casi sobre el horizonte, no en lo alto del cielo.\n\nBlue Book cerró el caso como posible avión. El teniente Meyer había averiguado que tres aviones grandes aterrizaron en Minot entre las 00:00 y las 00:29, y consideró muy probable que la luz blanca fuera uno de ellos, aunque avisó de que no había forma de probarlo. Alguien anotó además a mano, al pie del informe de la base, dónde estaban esa noche el planeta Saturno y la estrella Capella.\n\nEl estudio que la Universidad de Colorado hizo para la Fuerza Aérea, conocido como informe Condon, lo incluyó como caso 9, con Hynek y Robert Low de investigadores. Su conclusión fue que un solo avistamiento reunía probablemente tres: Capella, que centellea en colores cerca del horizonte; las luces de aviones, y un eco de radar de algún objeto fijo, desviado por la atmósfera. El propio texto advierte que las pruebas no bastan para una conclusión definitiva.\n\nSegún las efemérides, Capella estaba al nordeste, a unos 35 grados del norte y 15 de altura cuando llegó la patrulla, en la zona del cielo que señaló Turner. No encajan la altura, porque los guardias la situaban mucho más arriba, ni la silueta que dibujó Turner. Tampoco el primer informe de la base, que ponía el objeto al sudeste. La estática quedó sin aclarar: los técnicos de la Fuerza Aérea escribieron que no tenían explicación, y que un rayo en bola podría causarla, pero no durante tres horas y media.\n\nEl dibujo de Turner y las direcciones se recogieron más de tres meses después, así que pesan menos que el registro del radar de esa noche. Dos años más tarde, en los mismos campos de misiles, otra luz y otro radar dieron lugar a un expediente mucho mayor: [[minot-afb-1968]].",
+  "whyMatters_en": "The case became famous because of who told it. J. Allen Hynek, the astronomer who advised the Air Force on UFOs, opened an article in the Saturday Evening Post with it in December 1966 and wrote that, as it stood, it could not be explained as a balloon, aircraft, satellite or meteor. He quoted the base report, according to which radar had confirmed the object at 100,000 feet. The base confirmed to the local paper that such a report existed.\n\nThe radar log does not say that. That height was what others told the operator, who replied that he could not measure it. What he saw on the screen was motionless, low and very far away. According to a calculation from the station's position and the logged distance, it lay across the Canadian border; from the silos it would have been almost on the horizon, not high in the sky.\n\nBlue Book closed the case as a possible aircraft. Lt. Meyer had found that three large planes landed at Minot between midnight and 12:29 a.m., and he considered it very likely that the white light was one of them, though he warned there was no way to prove it. Someone had also written by hand, at the foot of the base report, where the planet Saturn and the star Capella stood that night.\n\nThe study the University of Colorado carried out for the Air Force, known as the Condon Report, included it as Case 9, with Hynek and Robert Low as investigators. It concluded that a single sighting was probably three: the star Capella, twinkling in colors near the horizon, some aircraft lights, and a radar echo from a fixed object, displaced by the atmosphere. The text itself warns that the evidence is not sufficient for any definite conclusion.\n\nAccording to the ephemerides, Capella was in the northeast, about 35 degrees from north and 15 degrees up when the patrol arrived, in the part of the sky Turner pointed to. The height does not fit, because the guards put it much farther up, and neither does the outline Turner drew. Nor does the base's first report, which put the object to the southeast. Nor was the static ever cleared up: the Air Force's specialists wrote that they had no explanation, and that ball lightning might cause it, but not for three and a half hours.\n\nTurner's drawing and the directions were collected more than three months later, so they carry less weight than the radar log of that night. Two years on, over the same missile fields, another light and another radar produced a far larger file: [[minot-afb-1968]].",
+  "evidence": [
+    "Informe del mayor Chester A. Shaw, director de operaciones de la base de Minot, 30 de agosto de 1966 (expediente, pp. 7-9): inicio a las 04:00 GMT del 25 de agosto, con «2200 CST» añadido a mano; dos objetos, redondos, del tamaño de un B-52 en su punto máximo; tres horas y media; cielo despejado; observadores Michael D. Mueller y John M. Turner; estática en la cápsula del capitán Smith; F-106 a las 06:19 GMT, sin contacto; un eco posterior resultó ser el KC-135. Sitúa el objeto al sudeste de Mike 6 y dice que el radar confirmó el descenso y el segundo objeto, cosa que el registro no recoge.",
+    "Registro del radar Z-28, transcrito como anexo 2 (pp. 3-4): llamada a las 05:20 GMT; objeto a 357 grados y 95 millas; el medidor de altura lo da a 360 grados, primero a 2.400 pies y después a 4.400 y hasta 8.200, sin cambio de distancia; nueve hombres de Mike 6 figuran como testigos; el caza, «directly over object», justo encima, no vio nada; interferencias de radio en Mike 6. La llamada ya situaba el objeto a unas 75 millas al norte de la base, la zona donde el radar encontró el eco. El silo Mike 4 vio un objeto blanco pasar por debajo del primero, al revés que en el informe de la base.",
+    "Carta del teniente Roger D. Meyer a J. Allen Hynek, 4 de enero de 1967 (pp. 12-13 y 2): Turner sitúa el primer objeto hacia los 40 grados, con idas y venidas entre 0 y 55; Holiday, hacia los 20 grados y muy alto; la luz blanca, hacia los 100 grados y pegada al horizonte; Aldrich no vio el primer objeto; Mueller estaba de permiso.",
+    "La misma carta: Camacho afirmó que el objeto siguió en su pantalla, aislado, hasta las 3 de la madrugada, y que no desapareció con el paso del caza. Meyer escribió que había «beyond any reasonable doubt», fuera de toda duda razonable, un objeto a unos 8.200 pies, opinión que el informe Condon no comparte.",
+    "Respuesta de la Dirección de Electrónica de la División de Tecnología Extranjera, 12 de octubre de 1966 (p. 11): «This office has no explanation for this incident», esta oficina no tiene explicación; sugiere estrenar con este caso el contrato de 300.000 dólares con la Universidad de Colorado.",
+    "Informe Condon, caso 9 (Hynek y Low): el blanco del radar, casi fijo y cerca del horizonte, «suggest strongly» propagación anómala; el objeto visible, probablemente Capella; las luces bajas, aviones; un oficial comentó que el guardia era nuevo. Sitúa la desaparición del objeto antes de que llegara la patrulla, aunque la carta de Meyer dice que su jefe llegó a verlo. Recoge también que, de cerca, parecía un plato invertido y luminoso, y admite que a 45 grados de altura, como estimaron los guardias, no podía ser Capella.",
+    "Cálculo hecho para este caso con las efemérides para el lugar: Capella, a acimut 22 y 9 grados de altura a las 04:00 GMT, 35 y 15 a las 05:20, y 45 y 23 a las 06:29; Saturno, al sudeste, a 126 y 24 a las 05:20. La anotación a mano del expediente da para las 22:00 Capella a 30 y 13, y Saturno a 115 y 21."
+  ],
+  "evidence_en": [
+    "Report by Maj. Chester A. Shaw, director of operations at Minot Air Force Base, August 30, 1966 (file, pp. 7–9): start at 4:00 a.m. GMT on August 25, with \"2200 CST\" added by hand; two round objects, the size of a B-52 at the largest; three and a half hours; clear sky; observers Michael D. Mueller and John M. Turner; static in Capt. Smith's capsule; F-106 at 6:19 a.m. GMT, no contact; a later echo turned out to be the KC-135. It places the object southeast of Mike 6 and says radar confirmed the descent and the second object, which the log does not show.",
+    "Log of radar site Z-28, transcribed as Attachment 2 (pp. 3–4): call at 5:20 a.m. GMT; object at 357 degrees and 95 miles; the height finder has it at 360 degrees, first at 2,400 ft and then at 4,400 and up to 8,200, with no change in range; nine men at Mike 6 are listed as witnesses; the fighter, \"directly over object,\" saw nothing; radio interference at Mike 6. The call already placed the object about 75 miles north of the base, the area where the radar found the echo. The Mike 4 silo saw a white object pass under the first one, the reverse of the base report.",
+    "Letter from Lt. Roger D. Meyer to J. Allen Hynek, January 4, 1967 (pp. 12–13 and 2): Turner puts the first object at about 40 degrees, moving back and forth between 0 and 55; Holiday, at about 20 degrees and very high; the white light at about 100 degrees and close to the horizon; Aldrich did not see the first object; Mueller was on leave.",
+    "The same letter: Camacho stated that the object stayed on his screen, isolated, until 3 a.m., and did not vanish when the fighter flew through. Meyer wrote that there was, \"beyond any reasonable doubt,\" an object at about 8,200 ft, a view the Condon Report does not share.",
+    "Reply from the Electronics Directorate of the Foreign Technology Division, October 12, 1966 (p. 11): \"This office has no explanation for this incident\"; it suggests using this case to inaugurate the $300,000 contract with the University of Colorado.",
+    "Condon Report, Case 9 (Hynek and Low): the nearly fixed radar target, close to the horizon, \"suggest strongly\" anomalous propagation; the visible object, probably Capella; the low lights, aircraft; one officer remarked that the guard was new. It has the object gone before the patrol arrived, although Meyer's letter says the patrol leader did see it. It also records that at its nearest it looked like a luminous inverted dinner plate, and admits that at 45 degrees up, as the guards estimated, it could not have been Capella.",
+    "Calculation made for this case from the ephemerides for the site: Capella at azimuth 22 and 9 degrees up at 4:00 a.m. GMT, 35 and 15 at 5:20, and 45 and 23 at 6:29; Saturn in the southeast, at 126 and 24 at 5:20. The handwritten note in the file gives, for 10 p.m., Capella at 30 and 13 and Saturn at 115 and 21."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1966-08-8286729, «Carpio, Grano, North Dakota» (archive.org)",
+      "name_en": "Project Blue Book — file 1966-08-8286729, \"Carpio, Grano, North Dakota\" (archive.org)",
+      "url": "https://archive.org/details/1966-08-8286729-CarpioGrano-NorthDakota",
+      "note": "14 páginas: tarjeta, p. 1; carta de Meyer, pp. 12, 13 y 2; registro del radar, pp. 3-4; dibujo del radar, p. 5; informe de Shaw, pp. 7-9; análisis pedido y respuesta, pp. 10-11; dibujo de Turner, p. 14. Los nombres no están tachados.",
+      "note_en": "14 pages: card, p. 1; Meyer's letter, pp. 12, 13 and 2; radar log, pp. 3–4; radar drawing, p. 5; Shaw's report, pp. 7–9; analysis request and reply, pp. 10–11; Turner's drawing, p. 14. The names are not blacked out."
+    },
+    {
+      "name": "Informe Condon (Universidad de Colorado, 1968), caso 9, «Sighting by USAF Base Guards»",
+      "name_en": "Condon Report (University of Colorado, 1968), Case 9, \"Sighting by USAF Base Guards\"",
+      "url": "https://files.ncas.org/condon/text/case09.htm",
+      "note": "No nombra la base, pero coinciden la época, el silo Mike 6, las cifras del radar y los testimonios. Investigadores: Hynek y Low.",
+      "note_en": "It does not name the base, but the season, the Mike 6 silo, the radar figures and the testimony all match. Investigators: Hynek and Low."
+    },
+    {
+      "name": "J. Allen Hynek, «Are Flying Saucers Real?», The Saturday Evening Post, 17 de diciembre de 1966 (transcripción)",
+      "name_en": "J. Allen Hynek, \"Are Flying Saucers Real?\", The Saturday Evening Post, December 17, 1966 (transcript)",
+      "url": "https://ufologie.patrickgross.org/htm/hynekeveningpost.htm",
+      "note": "Abre con este caso y cita el informe de la base.",
+      "note_en": "Opens with this case and quotes the base report."
+    },
+    {
+      "name": "The Minot Daily News, «Minot Launch Control Center ‘Saucer’ Cited As One Indication Of Outer Space Visitors», 6 de diciembre de 1966, p. 1",
+      "name_en": "The Minot Daily News, \"Minot Launch Control Center 'Saucer' Cited As One Indication Of Outer Space Visitors,\" December 6, 1966, p. 1",
+      "url": "https://uapdiscovery.discourse.group/t/august-24-1966-se-of-norma-nd-the-mike-6-incident-minuteman-site-jammed-by-ufo/303",
+      "note": "Reproducción de la página: los oficiales de prensa de la base confirmaron que se hizo el informe y no dieron nombres.",
+      "note_en": "Reproduction of the page: base information officers confirmed that the report was made and gave no names."
+    }
+  ],
+  "classBasis": {
+    "es": "El informe Condon (caso 9, de Hynek y Low) dice que «The weight of evidence suggests that the original object was Capella», el peso de la evidencia apunta a la estrella Capella; el expediente ya llevaba anotada su posición. La clase cubre la luz de colores que vieron los guardias. En contra: la situaban muy alta, el informe de la base la pone al sudeste, Turner dibujó una silueta ante unas nubes y el propio informe dice que las pruebas no bastan para concluir. Para la luz blanca, Blue Book y el teniente Meyer proponen un avión que aterrizaba; para el radar, el informe Condon propone un eco desviado por la atmósfera, y Meyer sostenía que había un objeto. Nadie explicó la estática.",
+    "en": "The Condon Report (Case 9, by Hynek and Low) says that \"The weight of evidence suggests that the original object was Capella\"; the star's position had already been noted in the file. The class covers the colored light the guards saw. Against it: they put it very high, the base report puts it to the southeast, Turner drew an outline against some clouds, and the report itself says the evidence is not enough for a conclusion. For the white light, Blue Book and Lt. Meyer propose a landing aircraft; for the radar, the Condon Report proposes an echo displaced by the atmosphere, while Meyer held that there was an object. Nobody explained the static.",
+    "source": "Informe Condon, caso 9 · Project Blue Book, expediente 1966-08-8286729 (tarjeta, p. 1; Meyer, pp. 2, 12 y 13; anotación, p. 9; electrónica, p. 11)",
+    "source_en": "Condon Report, Case 9 · Project Blue Book, file 1966-08-8286729 (card, p. 1; Meyer, pp. 2, 12 and 13; note, p. 9; electronics, p. 11)",
+    "url": "https://files.ncas.org/condon/text/case09.htm"
+  },
+  "evidenceReviewed": "2026-12-21"
+}

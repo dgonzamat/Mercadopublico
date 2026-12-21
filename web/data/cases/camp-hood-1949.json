@@ -1,0 +1,212 @@
+{
+  "id": "camp-hood-1949",
+  "num": 725,
+  "name": "Camp Hood · luces en serie junto a un depósito nuclear",
+  "seoTitle": "Ovni de Camp Hood (1949) · luces junto a un depósito nuclear",
+  "name_en": "Camp Hood · a run of lights beside a nuclear weapons depot",
+  "seoTitle_en": "Camp Hood UFOs, 1949 · lights near a Texas nuclear depot",
+  "year_start": 1949,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 31.065,
+    "lng": -97.828,
+    "place": "Alrededores de la base de Killeen, en Camp Hood, Texas, EE. UU.",
+    "place_en": "Around Killeen Base, at Camp Hood, Texas, USA",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "posterior": {
+    "mundano_natural": 0.68,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.22
+  },
+  "probability": 26,
+  "summary": "Entre el 6 de marzo y el 13 de junio de 1949, más de cien militares, según el Cuarto Ejército, vieron luces alrededor de la zona restringida de la base de Killeen, un depósito de armas nucleares dentro de Camp Hood (Texas). En mayo, la artillería montó puestos de observación y midió por triangulación tres luces. El Ejército dijo no conocer ninguna explicación. Project Blue Book dio una causa distinta a casi cada noche, de meteoros y estrellas a bengalas y faros de auto, y dejó sin identificar las del 17 y el 18 de marzo.",
+  "summary_en": "Between March 6 and June 13, 1949, more than a hundred soldiers, according to the Fourth Army, saw lights around the restricted area of Killeen Base, a nuclear weapons depot inside Camp Hood, Texas. In May, the artillery set up observation posts and measured three lights by triangulation. The Army said it knew of no explanation. Project Blue Book gave almost every night a different cause, from meteors and stars to flares and car headlights, and left those of March 17 and 18 unidentified.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/camp-hood-1949-bluebook.pdf",
+      "type": "pdf",
+      "title": "Resumen del Cuarto Ejército del 2 de julio de 1949 y partes de la triangulación del 7 de mayo",
+      "title_en": "Fourth Army summary of July 2, 1949, and reports on the May 7 triangulation",
+      "description": "Seis páginas de las 24 del expediente de Blue Book sobre el 7 de mayo de 1949. Las dos primeras son el resumen de toda la serie que hizo la sección de inteligencia del Cuarto Ejército, con anotaciones a mano al margen («A/C», avión; «S/P», estrella o planeta). La tercera es la tarjeta, en un formulario de septiembre de 1963, con las conclusiones «AIRCRAFT» y «Probably Betelgeuse». La cuarta es la ficha de las dos luces de esa noche, y las dos últimas, el parte de la segunda luz: anota que cuatro estaciones dieron lectura, un error de unas 200 yardas en la triangulación y un brillo comparado con el de una estrella brillante. El nombre del observador está tachado.",
+      "description_en": "Six of the 24 pages of the Blue Book file on May 7, 1949. The first two are the summary of the whole series by the Fourth Army intelligence section, with handwritten notes in the margin (\"A/C,\" aircraft; \"S/P,\" star or planet). The third is the record card, on a September 1963 form, with the conclusions \"AIRCRAFT\" and \"Probably Betelgeuse.\" The fourth is the sheet on that night's two lights, and the last two are the report on the second light: it notes that four stations gave readings, an error of about 200 yards in the triangulation, and a brilliance compared to a bright star. The observer's name is blacked out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1949-05-6311104-CampHood-Texas-329-",
+      "page": 1
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/camp-hood-1949-marzo.pdf",
+      "type": "pdf",
+      "title": "Las primeras luces: resúmenes de inteligencia del Cuarto Ejército del 16 y el 18 de marzo de 1949",
+      "title_en": "The first lights: Fourth Army intelligence summaries of March 16 and 18, 1949",
+      "description": "Tres páginas de un expediente de Blue Book que archive.org tiene con el título «Illegible». La primera abre el resumen del 16 de marzo, sobre las luces del 6 al 8: cuenta cómo se interrogó a los soldados y que se les hizo apuntar un instrumento topográfico hacia donde las habían visto. Las otras dos son el resumen del 18 de marzo, con las coordenadas y horas de las ocho luces de la noche del 17. Los nombres de los testigos están tachados.",
+      "description_en": "Three pages from a Blue Book file that archive.org holds under the title \"Illegible.\" The first opens the March 16 summary, on the lights of March 6 to 8: it tells how the soldiers were questioned and that they were made to aim a surveying instrument at where they had seen them. The other two are the March 18 summary, with the coordinates and times of the eight lights on the night of the 17th. The witnesses' names are blacked out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1949-03-6792711-Illegible",
+      "page": 1
+    }
+  ],
+  "whatHappened": "En 1949, Camp Hood, en el centro de Texas, era la sede de la 2.ª División Blindada del Ejército de EE. UU. Dentro de sus terrenos estaba la base de Killeen, una zona cerrada del organismo militar a cargo de las armas nucleares, que los partes llaman «Q area» o «Site Baker». El historiador Loren Gross la describe como un depósito de bombas. Aquí se trata como un solo suceso la serie que el Cuarto Ejército, el mando del que dependía Camp Hood, fechó desde el 6 de marzo de 1949, hasta las últimas luces de junio.\n\nEntre el 6 y el 8 de marzo, soldados de guardia comunicaron destellos blanco azulados y luces con estela. La inteligencia del Cuarto Ejército los interrogó por separado y sin aviso, y les hizo apuntar un instrumento topográfico hacia donde habían visto cada luz. Todos dijeron que veían estrellas fugaces casi todas las noches y que aquello era distinto. El resumen, del 16 de marzo, no sacó conclusiones, pero anotó que las luces formaban un círculo aproximado alrededor de la zona cerrada.\n\nLa noche del 17 de marzo, un capitán de la división volvió al lugar con los doce soldados para lanzar bengalas y comprobar qué tan bien observaban. Antes de empezar aparecieron otras luces, ocho entre las 19:52 y las 21:52, situadas en el mapa con las miras de los tanques. Una estalló en un racimo verde, y un observador comparó algunas con bengalas de pistola. Los doce soldados dijeron que no eran como las que habían visto antes.\n\nSobre esa noche, los papeles se contradicen. El Cuarto Ejército escribió que no se habían entregado ni usado bengalas en meses. La división averiguó que su 82.º Batallón de Reconocimiento sí había lanzado seis, de estrella y de racimo, desde las 20:15, aunque no creía que se hubieran visto desde los puestos. Más tarde, el Cuarto Ejército dijo a la oficina de investigaciones de la Fuerza Aérea (OSI) que ese batallón no había lanzado ninguna.\n\nLa noche siguiente, dos patrullas vieron luces, y la búsqueda inmediata no encontró nada. El 31 de marzo, un teniente vio pasar sobre su jeep una bola blanca con una larga estela. El 27 de abril, dos soldados contaron que una luz violeta del tamaño de una moneda parpadeó a unos tres metros de ellos y pasó entre las ramas de un árbol; minutos después, un teniente y tres soldados vieron otra blanca, como una pelota de béisbol, acercarse hasta unos 45 m. El 28 de abril hubo una docena de avisos de luces blancas, rojas y verdes, lentas y casi a ras de los árboles.\n\nEl 4 de mayo, la artillería de la división organizó una red de puestos con prismáticos, un anteojo de artillería, mesas de medición y teléfonos, para averiguar si el fenómeno existía y dónde estaba. El 6 de mayo, cuatro puestos siguieron durante 50 minutos una luz que cambiaba del rojo al verde y al blanco. El 7, a las 19:40, dos estaciones midieron durante 57 segundos una luz en forma de rombo. Entre las 20:25 y las 21:05, cuatro estaciones siguieron otra parecida al oeste: la situaron a 8.000 yardas (7,3 km) y a 1.300 pies (400 m) de altura, casi inmóvil. El 8 de mayo, la red midió una tercera, también al oeste, durante nueve minutos.\n\nEl 23 de mayo, un puesto vio luces que subían y bajaban en el horizonte. El 6 de junio, dos parejas de oficiales, en puestos distintos, vieron una bola anaranjada inmóvil que echó a volar y estalló en pedazos a los dos minutos y 40 segundos. El 13 de junio se vieron dos luces con estela, una blanca y otra verde.\n\nEl 2 de julio, el Cuarto Ejército resumió la serie: más de cien hombres habían informado de las luces, que volvían cada nueve días de media, sin sonido ni olor, y ningún vuelo ni ejercicio de tiro coincidía con ellas. «No explanation of this phenomena is known», no se conoce explicación, decía el texto, y sin equipo científico no se veía posible hallarla. La división ya había pedido técnicos con aparatos. El cuartel general de la Fuerza Aérea había contestado el 23 de junio que las medidas solo se justificaban como ejercicio de campo para la artillería.",
+  "whatHappened_en": "In 1949, Camp Hood, in central Texas, was home to the U.S. Army's 2nd Armored Division. Inside its grounds was Killeen Base, a closed area belonging to the military agency in charge of nuclear weapons, which the reports call the \"Q area\" or \"Site Baker.\" The historian Loren Gross describes it as a bomb stockpile site. Treated here as a single event is the series that the Fourth Army, the command Camp Hood came under, dated from March 6, 1949, up to the last lights of June.\n\nBetween March 6 and 8, soldiers on guard reported blue-white flashes and lights with trails. Fourth Army intelligence questioned them separately and without notice, and had them aim a surveying instrument at where they had seen each light. All said they saw shooting stars almost every night and that this was different. The summary, dated March 16, drew no conclusion but noted that the lights formed a rough circle around the closed area.\n\nOn the night of March 17, a captain from the division went back to the spot with the twelve soldiers to fire flares and check how well they observed. Before he began, other lights appeared, eight between 7:52 and 9:52 p.m., placed on the map with the sights of the tanks. One burst into a green cluster, and one observer compared some of them to flares from a Very pistol. The twelve soldiers said they were not like the ones they had seen before.\n\nAbout that night, the papers contradict each other. The Fourth Army wrote that no flares had been issued or used in months. The division found that its 82nd Reconnaissance Battalion had in fact fired six, star and cluster types, starting at 8:15 p.m., though it did not believe they could have been seen from the posts. Later, the Fourth Army told the Air Force's investigations office (OSI) that the battalion had fired none.\n\nThe next night, two patrols saw lights, and an immediate search found nothing. On March 31, a lieutenant saw a white ball with a long trail pass over his jeep. On April 27, two soldiers said that a violet light the size of a coin blinked about ten feet from them and passed through the forks of a tree; minutes later, a lieutenant and three soldiers saw another, white and like a baseball, come within about 50 yards. On April 28 there were a dozen reports of white, red and green lights, slow and just above the treetops.\n\nOn May 4, the division's artillery organized a network of posts with field glasses, an artillery scope, plane tables and telephones, to find out whether the phenomenon existed and where it was. On May 6, four posts followed for 50 minutes a light that changed from red to green to white. On May 7, at 7:40 p.m., two stations measured a diamond-shaped light for 57 seconds. Between 8:25 and 9:05 p.m., four stations followed a similar one to the west: they placed it 8,000 yards away and 1,300 ft up, almost motionless. On May 8, the network measured a third, also to the west, for nine minutes.\n\nOn May 23, one post saw lights rising and falling on the horizon. On June 6, two pairs of officers, at different posts, saw a motionless orange ball that set off in flight and burst into pieces after two minutes and 40 seconds. On June 13, two lights with trails were seen, one white and one green.\n\nOn July 2, the Fourth Army summed up the series: more than a hundred men had reported the lights, which came back every nine days on average, without sound or odor, and no flight or firing exercise coincided with them. \"No explanation of this phenomena is known,\" the text said, and without scientific equipment none was in sight. The division had already asked for technicians with instruments. Air Force headquarters had answered on June 23 that the measures were justified only as a field exercise for the artillery.",
+  "whyMatters": "Pocas series de esa época reúnen tantos testigos militares y tantos partes escritos en días. La red de mayo es lo más valioso, porque varios puestos apuntaron a la misma luz y calcularon dónde estaba. Pero los expedientes recogen resultados, no las lecturas originales de cada puesto, y no incluyen fotos ni datos de radar. Bajo un mismo nombre se juntaron cosas muy distintas, desde un destello de un segundo hasta una luz fija durante 50 minutos.\n\nLas explicaciones de Blue Book fallan en puntos comprobables. Para el 6 de mayo propuso Venus, que ese día se puso hacia las 19:37, una hora antes de que empezara la observación, según un cálculo hecho para este caso con efemérides. Para el 8 de mayo propuso un globo de gran altura que se apagó al entrar en la sombra de la Tierra, pero hacía casi una hora que se había puesto el sol, y la red había situado la luz a solo 1.600 pies (490 m). Las tarjetas de avión y de pájaros tampoco señalan un vuelo ni un ave concretos.\n\nOtras propuestas tienen mejor respaldo. La de los faros, para el 23 de mayo, describe autos que suben y bajan cuestas con bruma baja, y encaja con luces que subían y bajaban en el horizonte. La segunda luz del 7 de mayo estaba a 271 grados, y el mismo cálculo sitúa allí la estrella Betelgeuse, que caía despacio hacia el horizonte; el propio parte comparó su brillo con el de una estrella. La del 8 de mayo estaba a pocos grados de ese punto. En contra pesa la medida: una estrella está tan lejos que cuatro puestos no pueden cruzar sus líneas sobre ella a 7,3 km, y la luz se movió mucho menos de lo que bajó Betelgeuse. La posición de lanzamiento de las bengalas del 17 de marzo, según las coordenadas de los dos resúmenes, quedaba a unos 300 m de tres de las luces, aunque esas tres aparecieron unos 15 minutos antes de la primera bengala anotada.\n\nEl relato más leído de estos sucesos es el de Edward Ruppelt, que dirigió Blue Book. En su libro de 1956 habla de una zona secreta que no nombra y de formaciones de luces en V, y dice que el plan de observación del Ejército murió porque la Fuerza Aérea no lo aprobó. Los partes de mayo muestran que la red sí funcionó. El Cuarto Ejército emparentó estas luces con las bolas de fuego de Nuevo México, que tienen su propio caso, [[sandia-1948]], y su resumen las tenía por similares.",
+  "whyMatters_en": "Few series from that time bring together so many military witnesses and so many reports written within days. The May network is the most valuable part, because several posts aimed at the same light and worked out where it was. But the files hold results, not each post's original readings, and include no photographs or radar data. Very different things were gathered under one name, from a one-second flash to a light that stayed put for 50 minutes.\n\nBlue Book's explanations fail on points that can be checked. For May 6 it proposed Venus, which set that day at about 7:37 p.m., an hour before the sighting began, by a calculation made for this case with an ephemeris. For May 8 it proposed a high-altitude balloon that went dark as it entered the Earth's shadow, but the sun had been down for almost an hour, and the network had placed the light at only 1,600 ft. Nor do the cards that say aircraft and birds point to a specific flight or bird.\n\nOther proposals have better support. The one of headlights, for May 23, describes cars going up and down hills under low haze, and fits lights rising and falling on the horizon. The second light of May 7 was at 271 degrees, and the same calculation puts the star Betelgeuse there, sinking slowly toward the horizon; the report itself compared its brilliance to a bright star. The May 8 light was a few degrees from that point. Against this stands the measurement: a star is so far away that four posts cannot cross their lines on it at 8,000 yards, and the light moved much less than Betelgeuse sank. The position from which the March 17 flares were fired, going by the coordinates in the two summaries, was about 300 yards from three of the lights, although those three appeared some 15 minutes before the first flare on record.\n\nThe most widely read account of these events is by Edward Ruppelt, who headed Blue Book. His 1956 book speaks of a secret area he does not name and of V formations of lights, and says the Army's plan to observe them died because the Air Force did not approve it. The May reports show that the network did operate. The Fourth Army linked these lights to the New Mexico fireballs, which have their own case, [[sandia-1948]], and its summary called them similar.",
+  "evidence": [
+    "Resumen del Cuarto Ejército, 2 de julio de 1949 (expediente del 7 de mayo, pp. 12 y 18): serie iniciada el 6 de marzo, de 4 a 50 fenómenos por periodo, más de 100 observadores y todos los grupos de luces alrededor de la zona restringida. Atribuye al 7 de mayo las tres luces medidas, aunque el parte de la tercera es del 8.",
+    "Luces del 17 de marzo (expediente «Illegible», pp. 49 y 50): ocho, a las 19:52, 19:58 (dos), 20:00 (dos), 20:10, 20:24 y 21:52, con coordenadas tomadas por doble visual; tres al norte de la zona y cinco al sur. La tarjeta, casi ilegible, dice «Unidentified». La del 6 de marzo, del mismo expediente, dice «Astro (meteor)».",
+    "Bengalas del 82.º Batallón, según la 2.ª División Blindada (18 de marzo): desde la posición 910.20-860.38, a las 20:15, 20:20, 20:21, 20:32, 20:35 (racimo verde) y 22:10. Las tres luces del norte se situaron hacia 910.4-860.1. El capitán de la prueba lanzó cuatro más, dos de tierra y dos con paracaídas, a horas que no coinciden con las de las luces. El resumen del 16 de marzo («Illegible», p. 65) dice que la 2.ª División Blindada tenía en la zona 32 bengalas de trampa que algún animal pudo activar, aunque estallan en el suelo; y que algunos avisos pueden estar repetidos.",
+    "Segunda luz del 7 de mayo (pp. 2, 22 y 24): 20:25-21:05, rumbo 4.800 milésimas de artillería (271° en el formulario, 270° al convertirlas), rombo rojizo, verdoso y blanco, 15 milésimas (menos de un grado) de recorrido en 40 minutos, error de triangulación de unas 200 yardas. En ese rato Betelgeuse pasó de 269° a 274° y bajó de 16° a 7° de altura, según un cálculo hecho para este caso; la luz, a 1.300 pies y 8.000 yardas, estaba a unos 3°. El parte anota un movimiento al sudeste, y la estrella se desplazaba hacia el norte. No aclara si su rumbo es magnético.",
+    "Causas de las tarjetas de Blue Book: 6 y 31 de marzo y 13 de junio, meteoro; 27 de abril, pájaros; 28 de abril, bengalas o fuegos artificiales; 6 de mayo, Venus; 7 de mayo, avión y probablemente Betelgeuse; 8 de mayo y 6 de junio, globo; 23 de mayo, faros de auto. Para el 18 de marzo, «Unidentified». La lista de 23 avistamientos que envió Camp Hood el 7 de junio quedó como «Insufficient data for evaluation».",
+    "Otra luz del 7 de mayo (pp. 14 a 17): un capitán que paseaba hacia las 21:30 vio al noroeste, a 315°, una luz blanca azulada con destellos rojos, casi inmóvil durante unos 35 minutos. La estrella Capella estaba entonces en ese rumbo, a 14° de altura, según un cálculo hecho para este caso; él la estimó a unos 30°.",
+    "6 de junio (expediente 368): dos puestos dieron rumbos de 2.840 y 2.771 milésimas para la misma bola naranja, a 17,5° de altura y a entre una milla y milla y media. El cielo estaba cubierto. La tarjeta dice que pudo ser un globo que reventó.",
+    "Un informe de la OSI del 27 de mayo de 1949, citado por NICAP sin imagen del original, dice que los organismos presentes coincidieron en que la red dio resultados precisos y en que el fenómeno no se debía a causas naturales. Tres semanas antes, el jefe de la oficina de distrito de la OSI admitía por escrito que podía haber un engaño o un fenómeno natural explicable."
+  ],
+  "evidence_en": [
+    "Fourth Army summary, July 2, 1949 (May 7 file, pp. 12 and 18): series beginning March 6, 4 to 50 phenomena per period, more than 100 observers and every group of lights around the restricted area. It assigns all three measured lights to May 7, although the report on the third is dated May 8.",
+    "Lights of March 17 (\"Illegible\" file, pp. 49 and 50): eight, at 7:52, 7:58 (two), 8:00 (two), 8:10, 8:24 and 9:52 p.m., with coordinates taken from dual sightings; three north of the area and five south. The card, almost illegible, reads \"Unidentified.\" The card for March 6, in the same file, reads \"Astro (meteor).\"",
+    "Flares of the 82nd Battalion, according to the 2nd Armored Division (March 18): from position 910.20-860.38, at 8:15, 8:20, 8:21, 8:32, 8:35 (green cluster) and 10:10 p.m. The three northern lights were placed around 910.4-860.1. The captain running the test set off four more, two ground flares and two parachute flares, at times that do not match those of the lights. The March 16 summary (\"Illegible,\" p. 65) says the 2nd Armored Division had 32 trip flares in the area that animals may have set off, although they burst on the ground, and that some reports may be duplicates.",
+    "Second light of May 7 (pp. 2, 22 and 24): 8:25-9:05 p.m., bearing 4,800 artillery mils (271° on the form, 270° when converted), reddish, greenish and white diamond, 15 mils (less than one degree) of travel in 40 minutes, triangulation error of about 200 yards. In that time Betelgeuse went from 269° to 274° and dropped from 16° to 7° of elevation, by a calculation made for this case; the light, at 1,300 ft and 8,000 yards, was about 3° up. The report notes movement to the southeast, while the star was shifting north. It does not say whether its bearing is magnetic.",
+    "Causes on the Blue Book cards: March 6 and 31 and June 13, meteor; April 27, birds; April 28, flares or fireworks; May 6, Venus; May 7, aircraft and probably Betelgeuse; May 8 and June 6, balloon; May 23, automobile headlights. For March 18, \"Unidentified.\" The list of 23 sightings that Camp Hood sent on June 7 was marked \"Insufficient data for evaluation.\"",
+    "Another light on May 7 (pp. 14 to 17): a captain out walking at about 9:30 p.m. saw to the northwest, at 315°, a blue-white light with red flashes, almost motionless for about 35 minutes. The star Capella was then on that bearing, at 14° of elevation, by a calculation made for this case; he put the light at about 30°.",
+    "June 6 (file 368): two posts gave bearings of 2,840 and 2,771 mils for the same orange ball, at 17.5° of elevation and between a mile and a mile and a half away. The sky was overcast. The card says it could have been a balloon bursting.",
+    "An OSI report of May 27, 1949, quoted by NICAP without an image of the original, says that the agencies present agreed that the network gave precise results and that the phenomenon was not due to natural causes. Three weeks earlier, the head of the OSI district office admitted in writing that a hoax or an explainable natural phenomenon could be the basis."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1949-05-6311104-CampHood-Texas-329- · 7 de mayo y resumen del Cuarto Ejército (24 páginas)",
+      "name_en": "Project Blue Book, file 1949-05-6311104-CampHood-Texas-329- · May 7 and Fourth Army summary (24 pages)",
+      "url": "https://archive.org/details/1949-05-6311104-CampHood-Texas-329-",
+      "note": "Incluye el resumen del 2 de julio, los partes de la triangulación, el informe 24-39 de la OSI y la petición de técnicos.",
+      "note_en": "Includes the July 2 summary, the triangulation reports, OSI report 24-39 and the request for technicians."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-03-6792711-Illegible · 6 al 8 y 17 de marzo (72 páginas)",
+      "name_en": "Project Blue Book, file 1949-03-6792711-Illegible · March 6 to 8 and 17 (72 pages)",
+      "url": "https://archive.org/details/1949-03-6792711-Illegible",
+      "note": "Resúmenes del 16 y el 18 de marzo. Mezcla páginas de un caso de Minnesota sin relación.",
+      "note_en": "Summaries of March 16 and 18. Pages from an unrelated Minnesota case are mixed in."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-03-6792887-CampHood-Texas · 18 de marzo (15 páginas)",
+      "name_en": "Project Blue Book, file 1949-03-6792887-CampHood-Texas · March 18 (15 pages)",
+      "url": "https://archive.org/details/1949-03-6792887-CampHood-Texas",
+      "note": "Dos patrullas; tarjeta «Unidentified».",
+      "note_en": "Two patrols; card marked \"Unidentified.\""
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-03-6792671-CampHood-FortWorth-TexasArea · lista del 7 de junio (5 páginas)",
+      "name_en": "Project Blue Book, file 1949-03-6792671-CampHood-FortWorth-TexasArea · list of June 7 (5 pages)",
+      "url": "https://archive.org/details/1949-03-6792671-CampHood-FortWorth-TexasArea",
+      "note": "Lista de 23 avistamientos del 6 de marzo al 24 de mayo.",
+      "note_en": "List of 23 sightings from March 6 to May 24."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-03-6792946-CampHood-Tex--255- · 31 de marzo (9 páginas)",
+      "name_en": "Project Blue Book, file 1949-03-6792946-CampHood-Tex--255- · March 31 (9 pages)",
+      "url": "https://archive.org/details/1949-03-6792946-CampHood-Tex--255-",
+      "note": "El teniente del jeep.",
+      "note_en": "The lieutenant in the jeep."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-04-6309501-CampHood-Texas-314- · 27 de abril (10 páginas)",
+      "name_en": "Project Blue Book, file 1949-04-6309501-CampHood-Texas-314- · April 27 (10 pages)",
+      "url": "https://archive.org/details/1949-04-6309501-CampHood-Texas-314-",
+      "note": "Las dos luces vistas de cerca.",
+      "note_en": "The two lights seen at close range."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-04-6309820-CampHood-Texas-315- · 28 de abril (61 páginas)",
+      "name_en": "Project Blue Book, file 1949-04-6309820-CampHood-Texas-315- · April 28 (61 pages)",
+      "url": "https://archive.org/details/1949-04-6309820-CampHood-Texas-315-",
+      "note": "Declaraciones de los guardias.",
+      "note_en": "Statements by the guards."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-05-6310947-CampHood-Texas-328- · 6 de mayo (7 páginas)",
+      "name_en": "Project Blue Book, file 1949-05-6310947-CampHood-Texas-328- · May 6 (7 pages)",
+      "url": "https://archive.org/details/1949-05-6310947-CampHood-Texas-328-",
+      "note": "Cuatro puestos; tarjeta con Venus.",
+      "note_en": "Four posts; card naming Venus."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-05-6311235-CampHood-Texas-330- · 8 de mayo (3 páginas)",
+      "name_en": "Project Blue Book, file 1949-05-6311235-CampHood-Texas-330- · May 8 (3 pages)",
+      "url": "https://archive.org/details/1949-05-6311235-CampHood-Texas-330-",
+      "note": "Tercera luz medida; tarjeta con globo.",
+      "note_en": "Third measured light; card naming a balloon."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-05-6312613-CampHood-Texas · 23 de mayo (63 páginas)",
+      "name_en": "Project Blue Book, file 1949-05-6312613-CampHood-Texas · May 23 (63 pages)",
+      "url": "https://archive.org/details/1949-05-6312613-CampHood-Texas",
+      "note": "Luces en el horizonte; tarjeta con faros de auto.",
+      "note_en": "Lights on the horizon; card naming headlights."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-06-6314121-CampHood-Texas-368- · 6 de junio (20 páginas)",
+      "name_en": "Project Blue Book, file 1949-06-6314121-CampHood-Texas-368- · June 6 (20 pages)",
+      "url": "https://archive.org/details/1949-06-6314121-CampHood-Texas-368-",
+      "note": "Dos parejas de oficiales.",
+      "note_en": "Two pairs of officers."
+    },
+    {
+      "name": "Project Blue Book, expediente 1949-06-6314452-CampHood-Texas-371- · 13 de junio (26 páginas)",
+      "name_en": "Project Blue Book, file 1949-06-6314452-CampHood-Texas-371- · June 13 (26 pages)",
+      "url": "https://archive.org/details/1949-06-6314452-CampHood-Texas-371-",
+      "note": "Luces con estela; tarjeta con meteoro.",
+      "note_en": "Lights with trails; card naming a meteor."
+    },
+    {
+      "name": "Loren E. Gross, «UFOs: A History. 1949, January-June. Supplemental Notes»",
+      "name_en": "Loren E. Gross, \"UFOs: A History. 1949, January-June. Supplemental Notes\"",
+      "url": "https://mail.sohp.us/collections/ufos-a-history/pdf/GROSS-1949-Jan-Jun-SN.pdf",
+      "note": "Reproduce documentos de los Archivos Nacionales: los dos resúmenes de la 2.ª División Blindada sobre el 17 de marzo, el informe de la OSI, el plan de la artillería del 4 de mayo y la respuesta de la Fuerza Aérea del 23 de junio.",
+      "note_en": "Reproduces National Archives documents: the 2nd Armored Division's two summaries on March 17, the OSI report, the artillery plan of May 4 and the Air Force reply of June 23."
+    },
+    {
+      "name": "Loren E. Gross, «UFOs: A History. 1949, January-June»",
+      "name_en": "Loren E. Gross, \"UFOs: A History. 1949, January-June\"",
+      "url": "https://mail.sohp.us/collections/ufos-a-history/pdf/GROSS-1949-Jan-Jun.pdf",
+      "note": "Describe la base de Killeen como depósito de bombas y discute la versión de Ruppelt.",
+      "note_en": "Describes Killeen Base as a bomb stockpile site and disputes Ruppelt's version."
+    },
+    {
+      "name": "Edward J. Ruppelt, «The Report on Unidentified Flying Objects» (1956)",
+      "name_en": "Edward J. Ruppelt, \"The Report on Unidentified Flying Objects\" (1956)",
+      "url": "https://www.gutenberg.org/ebooks/17346",
+      "note": "Relato sin nombrar el lugar, fechado desde finales de enero de 1949.",
+      "note_en": "Account that does not name the place, dated from late January 1949."
+    },
+    {
+      "name": "NICAP, «Texas Sightings», con extractos del informe de la OSI del 27 de mayo de 1949",
+      "name_en": "NICAP, \"Texas Sightings,\" with excerpts from the OSI report of May 27, 1949",
+      "url": "https://www.nicap.org/texas/texassightings.htm",
+      "note": "Transcripción secundaria; no muestra el original. Describe la base de Killeen como lugar de almacenamiento y montaje de armas nucleares.",
+      "note_en": "Secondary transcription; it does not show the original. Describes Killeen Base as a storage and assembly site for nuclear weapons."
+    }
+  ],
+  "classBasis": {
+    "es": "La causa que más repite Blue Book es astronómica: meteoros el 6 y el 31 de marzo y el 13 de junio, Venus el 6 de mayo y probablemente Betelgeuse el 7. No cubre toda la serie: otras noches las atribuyó a pájaros, bengalas, un avión, globos y faros, y dejó sin identificar el 17 y el 18 de marzo. Se le oponen varios datos: Venus ya se había puesto el 6 de mayo; cuatro puestos cruzaron sus líneas sobre la luz del 7, a unos 3 grados de altura, y Betelgeuse estaba a entre 16 y 7; los soldados distinguían lo visto de las estrellas fugaces, y el Cuarto Ejército dijo no conocer explicación.",
+    "en": "The cause Blue Book repeats most is astronomical: meteors on March 6 and 31 and June 13, Venus on May 6 and probably Betelgeuse on May 7. It does not cover the whole series: it put other nights down to birds, flares, an aircraft, balloons and headlights, and left March 17 and 18 unidentified. Several facts stand against it: Venus had already set on May 6; four posts crossed their lines on the May 7 light, about 3 degrees up, while Betelgeuse was between 16 and 7; the soldiers told what they saw apart from shooting stars, and the Fourth Army said it knew of no explanation.",
+    "source": "Project Blue Book, expediente 1949-05-6311104, p. 1, y tarjetas de los demás expedientes de Camp Hood",
+    "source_en": "Project Blue Book, file 1949-05-6311104, p. 1, and the cards in the other Camp Hood files",
+    "url": "https://archive.org/details/1949-05-6311104-CampHood-Texas-329-"
+  },
+  "evidenceReviewed": "2026-12-21"
+}
