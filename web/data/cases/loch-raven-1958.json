@@ -1,0 +1,149 @@
+{
+  "id": "loch-raven-1958",
+  "num": 710,
+  "name": "Loch Raven · un auto se apaga ante un objeto sobre un puente",
+  "seoTitle": "Ovni de Loch Raven (1958) · un auto se apaga junto al puente",
+  "name_en": "Loch Raven · a car dies near an object over a bridge",
+  "seoTitle_en": "Loch Raven Dam UFO, 1958 · a car goes dead near Baltimore",
+  "year_start": 1958,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 39.45,
+    "lng": -76.55,
+    "place": "Embalse de Loch Raven, al norte de Baltimore (Maryland)",
+    "place_en": "Loch Raven Reservoir, north of Baltimore, Maryland",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.59,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.04,
+    "indet": 0.3
+  },
+  "probability": 36,
+  "summary": "La noche del domingo 26 de octubre de 1958, dos hombres que paseaban en auto junto al embalse de Loch Raven, al norte de Baltimore (Maryland), dijeron ver un objeto blanco con forma de huevo sobre un puente. Contaron que al acercarse se les apagaron el motor y las luces, que hubo un destello, calor en la cara y un estampido, y que el objeto subió en vertical. Un hospital los examinó esa noche sin darles tratamiento, y empleados de un restaurante dijeron haber oído el ruido. La Fuerza Aérea de EE. UU. dejó el caso sin identificar.",
+  "summary_en": "On the night of Sunday, October 26, 1958, two men out for a drive by Loch Raven Reservoir, north of Baltimore, Maryland, said they saw a white, egg-shaped object above a bridge. They said their engine and lights died as they drew near, that there was a flash, heat on their faces and a loud bang, and that the object rose straight up. A hospital examined them that night but gave no treatment, and employees of a restaurant said they had heard the noise. The U.S. Air Force left the case unidentified.",
+  "patterns": [
+    "8a",
+    "8k"
+  ],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "contexto",
+      "src": "/pursue/loch-raven-1958-bridge.jpg",
+      "type": "image",
+      "fallbackUrl": "https://archive.org/details/1958-10-6975164-LockRavenDam-Maryland-6148-",
+      "title": "El puente n.º 1 de Loch Raven, fotografiado por la Fuerza Aérea el 13 de noviembre de 1958",
+      "title_en": "Bridge No. 1 at Loch Raven, photographed by the Air Force on November 13, 1958",
+      "description": "Foto de la investigación, no del suceso: el extremo norte del puente, tomado desde el punto donde los testigos dijeron que se les apagó el auto, a unos 75 u 80 pies (unos 24 m) de la estructura. Es la número 3 de las cinco que hizo un fotógrafo de la base Andrews entre las 12:00 y las 13:00, 18 días después. Está en el expediente de fotos n.º 6148 de Project Blue Book, cuya carátula fecha el caso el 27 de octubre.",
+      "description_en": "A photo from the investigation, not of the incident: the north end of the bridge, taken from the spot where the witnesses said their car went dead, about 75 to 80 ft from the structure. It is number 3 of the five taken by a photographer from Andrews Air Force Base between noon and 1 p.m., 18 days later. It belongs to Project Blue Book photo file No. 6148, whose cover sheet dates the case October 27.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/loch-raven-1958-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1958-10-7201675-NOfBaltimore-Md",
+      "title": "Expediente de Blue Book sobre Loch Raven: tarjeta, aviso de la policía, declaraciones de los dos testigos y conclusiones, 8 págs.",
+      "title_en": "Blue Book file on Loch Raven: record card, police notice, the two witnesses' statements and conclusions, 8 pp.",
+      "description": "Ocho de las 36 páginas del expediente, con las dos declaraciones y la conclusión del investigador: «this UFO remains unidentified», este ovni sigue sin identificar. En orden: la tarjeta del caso (p. 1 del original); la carta de la Oficina de Investigaciones Especiales (OSI), con sello del 31 de octubre, que recoge la llamada de la policía de las 00:50 del 27 (p. 35); la segunda página del mensaje de la base Andrews del 28 de octubre (p. 32), y cinco páginas del informe IR-01-58, del subteniente Bert R. Staples, fechado el 13 de noviembre: las declaraciones grabadas el 4 de noviembre (pp. 4-6) y la parte final, con los empleados del restaurante y el resumen (pp. 15-16). Los nombres de los testigos están tachados.",
+      "description_en": "Eight of the file's 36 pages, with both statements and the investigator's conclusion: \"this UFO remains unidentified.\" In order: the case card (p. 1 of the original); the letter from the Office of Special Investigations (OSI), stamped October 31, which records the police call of 12:50 a.m. on the 27th (p. 35); the second page of the message from Andrews Air Force Base dated October 28 (p. 32); and five pages of report IR-01-58, by Second Lt. Bert R. Staples, dated November 13: the statements taped on November 4 (pp. 4–6) and the closing section, with the restaurant employees and the summary (pp. 15–16). The witnesses' names are blacked out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "La noche del domingo 26 de octubre de 1958, dos hombres de Baltimore salieron a pasear en auto por la carretera que bordea el embalse de Loch Raven, unos 13 km al nornordeste de la ciudad. Sus nombres están tachados en el expediente de la Fuerza Aérea. El boletín de la asociación privada APRO, que estudiaba casos de ovnis, publicó el caso en noviembre.\n\nEl 4 de noviembre, el subteniente Bert R. Staples, de la base Andrews, grabó la declaración de los dos. Según el acompañante, al salir de una curva apareció el puente a 200 o 250 yardas (unos 200 m), y sobre él, a entre 100 y 150 pies (30 a 45 m) de la parte alta de la estructura, un objeto grande y plano, con forma de huevo. El conductor, jefe de cobranzas de una financiera, de 27 años, calculó unos 100 pies (30 m) de largo porque tapaba cerca de un tercio del puente. No le vieron detalles, y el conductor comparó su brillo blanco con el de la Luna.\n\nSe acercaron despacio. A unos 75 u 80 pies (24 m) del puente, dijeron, el auto quedó muerto: se apagaron el motor, los faros y las luces del tablero, y la llave de contacto no hizo girar nada. Bajaron y se pusieron detrás del auto, porque a un lado estaba el agua y al otro una ladera escarpada. A los 30 o 45 segundos hubo un destello blanco y sintieron calor en la cara. Oyeron a la vez un ruido fuerte, una explosión sorda para uno y un trueno para el otro, que lo comparó con un avión al romper la barrera del sonido. El objeto subió en vertical y desapareció en 5 a 10 segundos. Después, según el conductor, el auto arrancó de inmediato.\n\nDesde una cabina llamaron al Cuerpo de Observadores Terrestres, los voluntarios civiles que vigilaban el cielo. El que atendió no les creyó, les habló de dirigibles de la Marina en la zona y colgó. Entonces llamaron a la policía de Towson. Mientras hablaban con los agentes notaron ardor en la cara, pero los policías no los vieron enrojecidos. En el hospital St. Joseph, según el conductor, un médico encontró algo roja la cara de su compañero y no la suya, que se enrojeció un poco al día siguiente. No recibieron tratamiento, y el hospital, que recordaba la visita, no dejó nada por escrito.\n\nLa hora cambia según el documento. La policía avisó a la oficina de investigaciones de la Fuerza Aérea a las 00:50 del día 27 y habló de un suceso «hacia la medianoche». El mensaje de la base Andrews del 28 de octubre pone las 00:30 del 27 y APRO, las 23:30 del 26. El conductor, en la grabación, dijo que fue hacia las 22:30, la hora que adoptó Blue Book. También cambian las posiciones: el aviso de la policía decía que el objeto estaba cerca del suelo y que los hombres caminaron hacia él, mientras que en la grabación se escondieron de él.\n\nStaples buscó a otros testigos. Un estudiante aficionado a la astronomía dijo haber visto a las 22:45, desde un puesto de observación de Baltimore, una luz blanca casi en lo alto del cielo que se fue hacia el nordeste, sin ruido. En un restaurante al otro lado del embalse, el gerente contó que varios empleados oyeron el estruendo del 26, un doble estampido, aunque nadie vio el objeto. Él y un empleado, y por separado una pareja que también trabajaba allí, dijeron haber visto la noche siguiente, entre las 21:05 y las 21:15, una luz brillante suspendida sobre un campo.\n\nEl oficial visitó el lugar y corrigió un dato básico: desde el punto donde los testigos dijeron ver el objeto por primera vez hasta el puente no había 300 yardas (unos 275 m), sino entre tres cuartos de milla y una milla, de 1,2 a 1,6 km. Aun así aceptó el relato, «salvo las distancias», porque otras personas habían oído el ruido, y cerró su informe del 13 de noviembre sin identificar el objeto.",
+  "whatHappened_en": "On the night of Sunday, October 26, 1958, two Baltimore men went for a drive on the road that skirts Loch Raven Reservoir, about 8 miles north-northeast of the city. Their names are blacked out in the Air Force file. The bulletin of APRO, a private group that studied UFO cases, published the story in November.\n\nOn November 4, Second Lt. Bert R. Staples of Andrews Air Force Base taped statements from both men. According to the passenger, they came out of a bend and the bridge loomed up 200 to 250 yards away; above it, 100 to 150 ft off the top of the structure, hung a large, flat, egg-shaped object. The driver, a 27-year-old collection manager for a finance company, put it at about 100 ft long because it covered roughly a third of the bridge. They saw no details on it, and the driver compared its white glow to moonlight.\n\nThey crept closer. About 75 to 80 ft from the bridge, they said, the car went dead: the engine, the headlights and the dash lights all went out, and turning the key did nothing. They got out and put the car between themselves and the object, because the water was on one side and a cliff on the other. After 30 to 45 seconds there was a white flash and they felt heat on their faces. At the same time they heard a loud noise, a dull explosion to one of them and a thunderclap to the other, who likened it to a plane breaking the sound barrier. The object rose straight up and was gone in 5 to 10 seconds. After that, the driver said, the car started at once.\n\nFrom a phone booth they called the Ground Observer Corps, the civilian volunteers who watched the skies. The man who answered did not believe them, said there were Navy blimps in the area and hung up. They then called the Towson police. While they were talking to the officers they noticed a burning feeling on their faces, but the policemen did not see any redness. At St. Joseph's Hospital, according to the driver, a doctor found his companion's face slightly red but not his own, which turned a little redder the next day. They were given no treatment, and the hospital, which remembered the visit, made no written record.\n\nThe time varies from one document to the next. The police notified the Air Force's investigations office at 12:50 a.m. on the 27th and spoke of an event \"around midnight.\" The message from Andrews on October 28 gives 12:30 a.m. on the 27th, and APRO gives 11:30 p.m. on the 26th. The driver, on tape, said about 10:30 p.m., the time Blue Book adopted. The positions change too: the police notice had the object near the ground and the men walking toward it, while on tape they hid from it.\n\nStaples looked for other witnesses. A student and amateur astronomer said that at 10:45 p.m., from an observation post in Baltimore, he had seen a white light almost directly overhead that left toward the northeast without a sound. At a restaurant across the reservoir, the manager said several employees had heard the noise of the 26th, a double boom, though nobody saw the object. He and one employee, and separately a couple who also worked there, said that the following night, between 9:05 and 9:15, they had seen a glowing light hovering over a field.\n\nThe officer visited the site and corrected a basic figure: from the point where the witnesses said they first saw the object, the bridge was not 300 yards away but three quarters of a mile to a mile. He accepted the account all the same, \"except for the distances described,\" because other people had heard the noise, and closed his report of November 13 without identifying the object.",
+  "whyMatters": "Loch Raven es uno de los relatos en que un auto se apaga cerca de un ovni y vuelve a arrancar cuando este se va, un año después de los de Levelland, en Texas [[levelland-1957]]. Aquí la Fuerza Aérea grabó a los testigos y no propuso ninguna causa. El astrónomo J. Allen Hynek, asesor de Blue Book, reprodujo parte de la grabación en su libro de 1972 como ejemplo de encuentro con efectos físicos, y el físico James E. McDonald citó el enrojecimiento de la piel ante el Congreso en 1968.\n\nLas causas que se barajaron no llegaron lejos. La estación naval de Lakehurst, en Nueva Jersey, negó que hubiera dirigibles de la Marina en la zona y mencionó dos grandes globos publicitarios que se habían soltado cerca de Nueva York arrastrando cables, pero no sabía la fecha. Staples descartó un avión por la poca altura del objeto, que solo se conoce por los testigos, y los gases luminosos por el ruido. Al mismo tiempo anotó que el doble estampido se parecía al de un avión que rompe la barrera del sonido. Ese ruido, lo único que oyeron otras personas, pudo tener un origen distinto del de la luz.\n\nEl conductor recordaba una noche muy oscura y sin Luna. Según las efemérides de la NASA para el embalse, la Luna llena estaba entonces a más de 50 grados de altura, y una nota del expediente dice que el cielo se despejó entre las 21:00 y las 22:00. El dato no explica un objeto que tapa un tercio de un puente, pero muestra que los testigos recordaban mal algo tan visible, igual que se equivocaron en la distancia.\n\nEl auto no pasó por ningún peritaje conocido. El comité privado NICAP visitó el lugar con contadores Geiger, tomó muestras de unas manchas blancas de la carrocería y dijo a los testigos que la parte alta del puente mostraba algo de magnetismo; no se conocen resultados publicados. Quedan dos personas que vieron lo mismo desde el mismo auto, un ruido que oyeron otros y una avería que solo ellas contaron.",
+  "whyMatters_en": "Loch Raven is one of the accounts in which a car dies near a UFO and starts again once it leaves, a year after those of Levelland, Texas [[levelland-1957]]. Here the Air Force taped the witnesses and proposed no cause. The astronomer J. Allen Hynek, Blue Book's consultant, printed part of the recording in his 1972 book as an example of an encounter with physical effects, and the physicist James E. McDonald cited the reddened skin before Congress in 1968.\n\nThe causes that were considered did not get far. The naval air station at Lakehurst, New Jersey, said there were no Navy blimps in the area and mentioned two large advertising balloons that had broken loose near New York trailing cables, but did not know the date. Staples ruled out an aircraft because the object was so low, a height known only from the witnesses, and glowing gases because of the noise. He also wrote that the double boom sounded like an aircraft breaking the sound barrier. That noise, the only thing other people heard, may have had a different source from the light.\n\nThe driver remembered a very dark night with no Moon. According to NASA's ephemerides for the reservoir, the full Moon was then more than 50 degrees up, and a note in the file says the sky cleared between 9 and 10 p.m. That does not explain an object covering a third of a bridge, but it shows that the witnesses misremembered something that plain, just as they were wrong about the distance.\n\nThere is no known expert examination of the car. The private committee NICAP visited the site with Geiger counters, took samples of some white spots on the bodywork and told the witnesses that the top of the bridge showed slight magnetism; no published results are known. What remains is two people who saw the same thing from the same car, a noise that others heard, and a breakdown that only the two men described.",
+  "evidence": [
+    "Aviso de la policía (carta de la Oficina de Investigaciones Especiales, con sello del 31 de octubre de 1958; expediente, pp. 35, 36 y 2): el cabo Kenneth Hartmann, de la policía del condado de Baltimore, llamó a las 00:50 del 27 de octubre; dijo que los dos hombres no habían bebido y parecían muy asustados; objeto ovalado de 75 a 100 pies, cerca del suelo; uno de ellos decía tener quemado un lado de la cara.",
+    "Mensaje de la base Andrews del 28 de octubre (pp. 31-33): luz sobre el puente n.º 1, a 50 o 75 pies de altura; motor y luces apagados al acercarse y otra vez en marcha cuando se fue; un minuto a la vista; 00:30 del 27 de octubre; visibilidad de 20 millas, nubes dispersas a 7.000 pies y sin tormentas en el aeropuerto Friendship.",
+    "Informe IR-01-58 del subteniente Bert R. Staples (pp. 3-16): declaraciones de los dos testigos, grabadas el 4 de noviembre; fiabilidad «Excellent»; el primer punto de observación, a entre 3/4 de milla y una milla del puente, «and not 300 yards as reported»; conclusión del 13 de noviembre: «this UFO remains unidentified».",
+    "Hospital St. Joseph (IR-01-58, p. 14): sin informe escrito; el personal recordaba la visita; la enfermera llamó a la policía porque nadie allí tenía experiencia en quemaduras radiológicas; acudieron el teniente Cummer y el sargento Hirsch; no se administró tratamiento. Uno de los testigos situó esa visita en las 12 de la noche. Staples confirmó por teléfono la llamada al Cuerpo de Observadores y el paso por el hospital; el Cuerpo no había anotado ningún aviso.",
+    "Otros testigos (IR-01-58, pp. 13-16): un estudiante vio a las 22:45 una luz blanca a unos 85 grados de altura, rumbo nordeste, durante un minuto; Staples creyó que podía ser el mismo objeto; varios empleados de un restaurante, según el informe a unas 4 o 5 millas del puente al otro lado del embalse, oyeron un doble estampido el 26, pero nadie miraba hacia el puente; cuatro personas del restaurante vieron el 27 una luz sobre un campo, sin ruido.",
+    "Comprobación de dirigibles (nota manuscrita, p. 22): la estación naval de Lakehurst dio resultado negativo; mencionó dos globos publicitarios sueltos desde la zona de Nueva York, con cables, de fecha desconocida. Otra nota (p. 24): cielo cubierto todo el día en Baltimore hasta despejar entre las 21:00 y las 22:00; viento del oestesudoeste a 9 nudos a las 22:00.",
+    "Tarjeta de Blue Book (p. 1): 26 de octubre de 1958, 22:30, hora del Este; un objeto, un minuto, en vertical; marca «Unknown» y anota «Unknown pending further investigation», desconocido a la espera de más investigación. El resumen sin firma (p. 12) dice que se investigó a fondo sin llegar a una conclusión válida.",
+    "Efemérides de JPL Horizons para 39,45° N, 76,54° O: a las 22:30, hora del Este, del 26 de octubre, la Luna estaba a 57 grados de altura, hacia el sudsudeste, iluminada casi al 100 %; a las 00:30 del 27 seguía a 58 grados."
+  ],
+  "evidence_en": [
+    "Police notice (letter from the Office of Special Investigations, stamped October 31, 1958; file, pp. 35, 36 and 2): Cpl. Kenneth Hartmann of the Baltimore County police called at 12:50 a.m. on October 27; he said the two men had not been drinking and seemed very frightened; an egg-shaped object 75 to 100 ft long, near the ground; one of them said a side of his face was burned.",
+    "Message from Andrews Air Force Base, October 28 (pp. 31–33): a light above Bridge No. 1, 50 to 75 ft up; engine and lights off on approach and working again after it left; in sight for one minute; 12:30 a.m. on October 27; visibility 20 miles, scattered clouds at 7,000 ft and no thunderstorms at Friendship Airport.",
+    "Report IR-01-58 by Second Lt. Bert R. Staples (pp. 3–16): statements of the two witnesses, taped on November 4; reliability \"Excellent\"; the first point of observation, 3/4 of a mile to a mile from the bridge \"and not 300 yards as reported\"; conclusion of November 13: \"this UFO remains unidentified.\"",
+    "St. Joseph's Hospital (IR-01-58, p. 14): no written report; the staff remembered the visit; the nurse called the police because no one there had experience with radiological burns; Lt. Cummer and Sgt. Hirsch came; no treatment was given. One of the witnesses put that visit at 12 o'clock at night. Staples confirmed by phone the call to the Ground Observer Corps and the hospital visit; the Corps had logged no report.",
+    "Other witnesses (IR-01-58, pp. 13–16): a student saw a white light at 10:45 p.m., about 85 degrees up, heading northeast, for one minute; Staples thought it could have been the same object; several employees of a restaurant, about 4 to 5 miles from the bridge across the reservoir according to the report, heard a double boom on the 26th, but no one was looking toward the bridge; four people from the restaurant saw a light over a field on the 27th, with no noise.",
+    "Blimp check (handwritten note, p. 22): the naval air station at Lakehurst reported a negative result; it mentioned two advertising balloons loose from the New York area, trailing cables, on an unknown date. Another note (p. 24): Baltimore was overcast all day until it cleared between 9 and 10 p.m.; wind from the west-southwest at 9 knots at 10 p.m.",
+    "Blue Book card (p. 1): October 26, 1958, 10:30 p.m. Eastern time; one object, one minute, straight up; it checks \"Unknown\" and notes \"Unknown pending further investigation.\" The unsigned summary (p. 12) says the case was extensively investigated without reaching a valid conclusion.",
+    "JPL Horizons ephemerides for 39.45° N, 76.54° W: at 10:30 p.m. Eastern time on October 26 the Moon was 57 degrees up, to the south-southeast, almost 100% illuminated; at 12:30 a.m. on the 27th it was still 58 degrees up."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1958-10-7201675, «N of Baltimore, Md» (archive.org)",
+      "name_en": "Project Blue Book — file 1958-10-7201675, \"N of Baltimore, Md\" (archive.org)",
+      "url": "https://archive.org/details/1958-10-7201675-NOfBaltimore-Md",
+      "note": "36 páginas: tarjeta, p. 1; informe IR-01-58 de Staples, pp. 3-11, 13-16 y 19; resumen sin firma, p. 12; extracto casi ilegible rotulado como del libro de Ruppelt, pp. 17-18; notas manuscritas sobre dirigibles, globos y tiempo, pp. 20-22 y 24; fotos del puente, pp. 25-29; mensaje de Andrews, pp. 31-33; petición del centro de inteligencia técnica, p. 34; carta de la OSI, pp. 35, 36 y 2. Los nombres de los testigos están tachados.",
+      "note_en": "36 pages: card, p. 1; Staples's report IR-01-58, pp. 3–11, 13–16 and 19; unsigned summary, p. 12; nearly illegible extract labeled as from Ruppelt's book, pp. 17–18; handwritten notes on blimps, balloons and weather, pp. 20–22 and 24; photos of the bridge, pp. 25–29; Andrews message, pp. 31–33; request from the technical intelligence center, p. 34; OSI letter, pp. 35, 36 and 2. The witnesses' names are blacked out."
+    },
+    {
+      "name": "Project Blue Book — expediente de fotos 6148, «Lock Raven Dam, Maryland» (archive.org)",
+      "name_en": "Project Blue Book — photo file 6148, \"Lock Raven Dam, Maryland\" (archive.org)",
+      "url": "https://archive.org/details/1958-10-6975164-LockRavenDam-Maryland-6148-",
+      "note": "Seis páginas: la carátula, con fecha 27 de octubre, y las cinco fotos del puente del 13 de noviembre de 1958, con las coordenadas 39° 27′ N, 76° 33′ O en el pie.",
+      "note_en": "Six pages: the cover sheet, dated October 27, and the five photos of the bridge from November 13, 1958, with the coordinates 39°27′ N, 76°33′ W in the caption."
+    },
+    {
+      "name": "The A.P.R.O. Bulletin, noviembre de 1958, «Man Claims Face Burns from UAO», p. 1",
+      "name_en": "The A.P.R.O. Bulletin, November 1958, \"Man Claims Face Burns from UAO,\" p. 1",
+      "url": "https://archive.org/details/AFU_19581100_APRO_Bulletin_November",
+      "note": "Da las 23:30; dice que el Baltimore News-Post abrió con el caso sus dos ediciones del lunes, que la policía no halló nada en el lugar y que la esposa de uno de los testigos le vio la cara muy roja y caliente.",
+      "note_en": "Gives the time as 11:30 p.m.; says the Baltimore News-Post ran banner headlines in both Monday editions, that police found nothing at the scene and that one witness's wife found his face bright red and hot to the touch."
+    },
+    {
+      "name": "J. Allen Hynek, The UFO Experience: A Scientific Inquiry (1972), capítulo 9 y apéndice 1, caso CEII-4",
+      "name_en": "J. Allen Hynek, The UFO Experience: A Scientific Inquiry (1972), chapter 9 and Appendix 1, case CEII-4",
+      "url": "https://archive.org/details/the-ufo-experience-j.-allen-hynek",
+      "note": "Reproduce parte de la declaración del acompañante; sitúa el caso, por error, en Delaware.",
+      "note_en": "Prints part of the passenger's statement; mistakenly places the case in Delaware."
+    },
+    {
+      "name": "Cámara de Representantes de EE. UU., Symposium on Unidentified Flying Objects (29 de julio de 1968), declaración escrita de James E. McDonald, p. 78",
+      "name_en": "U.S. House of Representatives, Symposium on Unidentified Flying Objects (July 29, 1968), prepared statement of James E. McDonald, p. 78",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-90hhrg97818/pdf/CHRG-90hhrg97818.pdf",
+      "note": "Cita el enrojecimiento de la piel de los dos testigos entre los casos de exposición leve a la luz.",
+      "note_en": "Cites the two witnesses' reddened skin among cases of mild exposure to light."
+    },
+    {
+      "name": "JPL Horizons (NASA) — efemérides de la Luna, 27 de octubre de 1958, 03:00-05:30 UTC, para 39,45° N, 76,54° O",
+      "name_en": "JPL Horizons (NASA) — Moon ephemeris, October 27, 1958, 03:00–05:30 UTC, for 39.45° N, 76.54° W",
+      "url": "https://ssd.jpl.nasa.gov/horizons/",
+      "note": "Acimut, altura y fracción iluminada. Las 22:30 del 26 en hora del Este equivalen a las 03:30 UTC del 27.",
+      "note_en": "Azimuth, elevation and illuminated fraction. 10:30 p.m. Eastern on the 26th equals 03:30 UTC on the 27th."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente sostiene una causa. El observador voluntario que atendió la llamada habló de dirigibles de la Marina, y la estación naval de Lakehurst lo negó (p. 22); esa estación mencionó dos globos publicitarios sueltos, sin fecha ni relación con el caso. Staples descartó un avión por la altura estimada y los gases luminosos por el ruido (p. 16), aunque anotó que el estampido se parecía al de un avión que rompe la barrera del sonido (p. 15). Que no se hallara una causa no prueba que no fuera ordinaria: en su informe del año fiscal 2024, la AARO del Pentágono dio por resueltos 174 casos, todos como objetos convencionales, aunque «muchos otros casos siguen sin resolver».",
+    "en": "No source sustains a cause. The volunteer observer who took the call spoke of Navy blimps, and the naval air station at Lakehurst denied it (p. 22); that station mentioned two loose advertising balloons, with no date and no link to the case. Staples ruled out an aircraft because of the estimated height and glowing gases because of the noise (p. 16), though he wrote that the bang sounded like an aircraft breaking the sound barrier (p. 15). Failing to find a cause does not prove it was not an ordinary one: in its fiscal year 2024 report, the Pentagon's AARO resolved \"all 174 cases\" to \"prosaic objects,\" though \"many other cases remain unresolved.\"",
+    "source": "Project Blue Book, expediente 1958-10-7201675 (pp. 6, 15, 16 y 22) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Project Blue Book, file 1958-10-7201675 (pp. 6, 15, 16 and 22) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://archive.org/details/1958-10-7201675-NOfBaltimore-Md"
+  },
+  "evidenceReviewed": "2026-12-21"
+}

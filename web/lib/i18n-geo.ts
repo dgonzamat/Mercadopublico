@@ -25,6 +25,7 @@ const COUNTRY_EN: Record<string, string> = {
   Ecuador: "Ecuador",
   "El Salvador": "El Salvador",
   "Espacio · STEREO y SOHO (NASA/ESA)": "Space · STEREO and SOHO (NASA/ESA)",
+  "Espacio · SOHO (ESA/NASA)": "Space · SOHO (ESA/NASA)",
   "Órbita terrestre · misión STS-88 (NASA)": "Earth orbit · STS-88 mission (NASA)",
   "Espacio cercano a la Tierra · Spacewatch (Arizona)":
     "Near-Earth space · Spacewatch (Arizona)",
