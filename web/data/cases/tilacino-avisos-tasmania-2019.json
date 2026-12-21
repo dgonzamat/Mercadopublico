@@ -74,10 +74,23 @@
       "src": "https://nre.tas.gov.au/Documents/RTI%20025%20-%202019-20.pdf",
       "title": "La lista de avisos de tilacino, 2016-2019 (DPIPWE, RTI 025 de 2019-20)",
       "title_en": "The thylacine sighting reports, 2016-2019 (DPIPWE, RTI 025 2019-20)",
-      "description": "El documento completo, de cinco páginas, en el registro público de solicitudes de información del gobierno de Tasmania. Cada fila da la fecha del aviso, el lugar, la hora, la duración y el relato, con los nombres tachados. Se enlaza sin copia en el sitio porque no declara una licencia que permita alojarlo. La Biblioteca Nacional de Australia guarda otra copia.",
-      "description_en": "The complete five-page document, in the Tasmanian government's public disclosure log. Each row gives the date of the report, the place, the time, the duration and the account, with names blacked out. It is linked rather than hosted here because it states no license that would allow it. The National Library of Australia keeps another copy.",
+      "description": "El documento completo, de cinco páginas, en el registro público de solicitudes de información del gobierno de Tasmania. Cada fila da la fecha del aviso, el lugar, la hora, la duración y el relato, con los nombres tachados. La Biblioteca Nacional de Australia guarda otra copia.",
+      "description_en": "The complete five-page document, in the Tasmanian government's public disclosure log. Each row gives the date of the report, the place, the time, the duration and the account, with names blacked out. The National Library of Australia keeps another copy.",
       "source": "Departamento de Industrias Primarias, Parques, Agua y Medio Ambiente de Tasmania",
       "source_en": "Department of Primary Industries, Parks, Water and Environment, Tasmania"
+    },
+    {
+      "role": "documento",
+      "type": "image",
+      "src": "/pursue/tilacino-avisos-tasmania-2019-p1.jpg",
+      "title": "Primera página de la lista, con el relato de Corinna",
+      "title_en": "First page of the list, with the Corinna account",
+      "description": "Los cuatro avisos más recientes, de febrero de 2018 a agosto de 2019; el de Corinna es el más largo. Los nombres están tachados en el original. © Gobierno de Tasmania, que permite reproducir la información de sus sitios sin fines comerciales y citando la fuente. Página 1 de 5, convertida en imagen.",
+      "description_en": "The four most recent reports, from February 2018 to August 2019; the one from Corinna is the longest. The names are blacked out in the original. © Government of Tasmania, which allows information on its websites to be reproduced for non-commercial purposes with the source acknowledged. Page 1 of 5, converted to an image.",
+      "source": "Departamento de Industrias Primarias, Parques, Agua y Medio Ambiente de Tasmania",
+      "source_en": "Department of Primary Industries, Parks, Water and Environment, Tasmania",
+      "license": "© Government of Tasmania, non-commercial use",
+      "fallbackUrl": "https://nre.tas.gov.au/Documents/RTI%20025%20-%202019-20.pdf"
     },
     {
       "role": "contexto",
