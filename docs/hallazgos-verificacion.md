@@ -1663,3 +1663,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | emmett-united-105-1947 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52); se recortó en ES y EN | sí |
 | redlands-1968 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52); se recortó en ES y EN | sí |
 | fort-belvoir-anillo-1957 | longitud | Orquestador: tras los parches, classBasis pasó de 700 (E52); se recortó en ES y EN | sí |
+| norte-chile-cohete-2026 | cifra/hora | ALTA: el paso frente a Iquique se calculaba con una órbita que no era la de los cuatro vuelos anteriores de la misma red; rehecho con GCAT, hacia las 22:35 con unos minutos de margen | no |
+| norte-chile-cohete-2026 | atribución | ALTA/MEDIA: las 22:42 son de La Voz del Norte y los testimonios los recibió el Museo OVNI; la segunda etapa es hipótesis del diario | no |
+| norte-chile-cohete-2026 | omisión | BAJA: Madero dice que falta una verificación independiente de la trayectoria | no |
+| norte-chile-cohete-2026 | lectura | El lector ciego no corrió (sin credencial en la nube, 21 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
