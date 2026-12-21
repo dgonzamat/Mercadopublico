@@ -139,3 +139,16 @@ Comprobación del orquestador (4 dic 2026), sobre una muestra de tres fuentes «
 - GEIPAN: con `curl`, cualquier URL con parámetros da 403 y la exportación CSV devuelve un fichero de prueba; WebFetch sí carga la búsqueda y las fichas.
 - `mod.go.jp`, `mofa.go.jp`, `scmp.com`: 403. China Daily: 404. Shanghai Daily (`archive.shine.cn`): inicio de sesión. `web.archive.org` y `data.gouv.fr`: el túnel del proxy se cerró.
 - NAA (Australia): 403 o sin respuesta. El informe del UK Airprox Board del primer semestre de 2008 (bluebook 20) da 404; el 055/08 se leyó dentro de DEFE 24/2450/1.
+
+## Casos en tendencia (barrido diario, 21 dic 2026)
+
+Salen del barrido de `/proximo-caso` §1c; ninguno estaba en el corpus (705 fichas) al cruzarlos. La noticia es la pista, no la fuente: cada uno se ancla a su fuente primaria antes de redactar. Falta en todos abrir el GCAT.
+
+| # | Suceso y fecha | Fuente primaria u oficial | Tier estimado | Estado |
+|---|---|---|---|---|
+| T1 | Portugal y Galicia, estela de chispas, noche del 10 dic 2026 | Comunicado de la Fuerza Aérea portuguesa: etapa CZ-2F R/B (NORAD 101513), lanzada el 25 nov desde Jiuquan con Shenzhou 24 (`euronews.com/2026/12/11/chinese-cz-2f-rocket-stage-burns-up-over-portugal-air-force-says`); pendiente la fecha y hora de reentrada en el GCAT | A (varios testigos y videos, sin instrumento propio) | **Recomendado**: pasar a `/nuevo-caso` esta semana |
+| T2 | Listowel (Ontario), bólido del 8 dic 2026 | Informe del Western Meteor Physics Group (Universidad de Western Ontario): 20,9 km/s, órbita del cinturón de asteroides, sin meteoritos esperados (`cp24.com/news/canada/2026/12/10/watch-fireball-spotted-in-the-sky-travelling-at-75000-kmh-scientists-say/`) | A, o S si las cámaras tienen operadores identificados | En reserva: poco viral; abrir el informe de la universidad |
+| T3 | Lovaina (Bélgica), traza verde del 30 nov 2026 | Aviso de Belspo de una reentrada el 1 dic a las 07:27; EU SST la seguía; ninguna fuente confirma que la traza fuera esa pieza (`parismatch.be/actualites/sciences-et-espace/2026/12/01/…`) | B | En reserva: retomar si EU SST o el GCAT identifican la pieza |
+| T4 | Bólido del 1 dic 2026 en el este de EE. UU. y Canadá (~300 testigos, Vinton, Ohio) | Sin comprobar: las páginas de NASA que salieron eran de 2025 | — | Descartado hasta verificarlo en `fireballs.ndc.nasa.gov` |
+
+Críptidos del barrido (Bigfoot en Pachaug, Connecticut, y en Iosco, Míchigan, 16–17 dic 2026): descartados, un testimonio sin ejemplar ni documento oficial; no cumplen la regla de entrada de [`inventario-criptidos.md`](inventario-criptidos.md).
