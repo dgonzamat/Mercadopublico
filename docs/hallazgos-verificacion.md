@@ -1720,3 +1720,35 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | delta-dl500-oklahoma-2026 | atribución | BAJA: Paposo/SEFAA concluyó tres Starlink y restos del Fengyun 1C; «otro canal» sin fuente; Flightdrama no atribuye el audio a FlightDeck (lo hace AirLive); «not artificially generated»; Tech Times vs AirLive sobre la identificación | no |
 | delta-dl500-oklahoma-2026 | cifra/hora | BAJA: classBasis sin fecha para «ningún organismo»; el clip empieza con la conversación ya iniciada; transcripciones con tres modelos difieren en muletillas | no |
 | delta-dl500-oklahoma-2026 | longitud | Orquestador: tras los parches un ítem de evidence pasó de 600 (E52); partido en dos | no |
+| durban-1951 | atribución | BAJA: decía que el testigo habló con el diario «esa misma mañana»; el artículo no da la hora (p. 3) | no |
+| durban-1951 | lectura | BAJA: la tarjeta anota «Not given» para el rumbo, que el testigo sí dio | no |
+| saigon-1952 | cifra/hora | MEDIA: el artículo dice «varios segundos» y el informe unos dos minutos; las 90 mph solo valen con la segunda cifra | no |
+| miyako-jima-1961 | omisión | ALTA: atribuía al mensaje la desaparición a 190 grados, que solo da la tarjeta; el mensaje remite al punto del norte | no |
+| miyako-jima-1961 | clasificación | ALTA: la clase se apoyaba solo en el caso gemelo; ahora dice que el segundo mensaje los une y qué no cuadra con el Echo 1 | no |
+| miyako-jima-1961 | cifra/hora | MEDIA: el paso del 6 de junio acaba a 21 grados por el sureste y el mensaje habla de 45 al sur; la ficha no lo decía | no |
+| moses-lake-1953 | atribución | MEDIA: ponía «contra el viento» en boca de los testigos; la comparación es del informe (p. 7) | no |
+| moses-lake-1953 | omisión | MEDIA: el mensaje da nubes dispersas y el informe, cielo cubierto; la ficha solo decía que abundaban | no |
+| moses-lake-1953 | cifra/hora | MEDIA: «cielo ya claro» no está en ningún documento (Sol a -4 grados); el viento por capas es de Geiger, no de Larson | no |
+| jenglot-2009 | omisión | ALTA: faltaba que la autora dio en la prensa de 2006 otro resultado de ADN (dos personas por figura) y que el médico G. Raj veía huesos reales | no |
+| jenglot-2009 | atribución | ALTA: contaba como del artículo la fecha, el museo y el juicio sobre los cuerpos, que son de la prensa de 2006 | no |
+| jenglot-2009 | clasificación | MEDIA: el redactor propuso A y el verificador S; queda en S por la regla del ejemplar físico (análisis publicado del propio ejemplar, firmado por quien cortó las muestras) | no |
+| nahuelito-expedicion-1922 | cifra/hora | MEDIA: Frey salió solo el 16 de marzo; la expedición, el 23 | no |
+| nahuelito-expedicion-1922 | omisión | MEDIA: faltaban la lectura de Onelli sobre el huemul y que la carta solo le «hacía recordar» un plesiosaurio | no |
+| storsjon-proteccion-1986 | atribución | MEDIA: atribuía a Ole Worm la relación entre la serpiente y la piedra rúnica, que no hace, y a la tesis de 2024 una frase de un artículo de 2025 | no |
+| storsjon-proteccion-1986 | omisión | MEDIA: la petición de protección de 1962 y la riña entre colegas que cuenta un antiguo empleado | no |
+| menlung-huellas-shipton-1951 | licencia | ALTA: Commons borró la foto de Shipton el 5 dic 2026 por derechos vigentes en el Reino Unido hasta 2048; pasa a enlace, también en arun-huellas-yeti-1972 | no |
+| menlung-huellas-shipton-1951 | omisión | MEDIA: Swan no veía marcas de uñas y Osman Hill descartaba el oso; el classBasis lo callaba | no |
+| mokele-mbembe-agnagna-1983 | omisión | ALTA: en 1983 Agnagna decía no tener ninguna imagen y en 1984 que había tomado varias fotos | no |
+| mokele-mbembe-agnagna-1983 | atribución | MEDIA: el error de la tapa del objetivo lo asumió la revista, no el autor | no |
+| puma-este-extinto-2011 | omisión | MEDIA: la propia revisión advierte que no es exhaustiva, y Hawley concluye también que un puma salvaje puede llegar por sí solo | no |
+| puma-este-extinto-2011 | cifra/hora | MEDIA: los 60 registros «tienen alguna posibilidad» de ser válidos, no son válidos | no |
+| durban-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| saigon-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| miyako-jima-1961 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| moses-lake-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| jenglot-2009 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| nahuelito-expedicion-1922 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| storsjon-proteccion-1986 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| menlung-huellas-shipton-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| mokele-mbembe-agnagna-1983 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| puma-este-extinto-2011 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |

@@ -76,16 +76,27 @@
     },
     {
       "role": "contexto",
-      "src": "/pursue/arun-huellas-yeti-1972-shipton-1951.jpg",
-      "type": "image",
+      "src": "https://www.alpinejournal.org.uk/Contents/Contents_2001_files/AJ%202001%20141-151%20Gillman%20Yeti.pdf#page=13",
+      "type": "link",
       "title": "La huella de Shipton (glaciar Menlung, 1951), con la que Cronin y Taylor comparan las de 1972",
       "title_en": "Shipton's footprint (Menlung Glacier, 1951), the one Cronin and Taylor compare the 1972 prints with",
-      "description": "La foto que Eric Shipton tomó en 1951 en el glaciar Menlung, cerca de la frontera de Nepal con el Tíbet, de una huella hallada por el montañista Michael Ward, con un piolet como escala. Es la imagen de referencia del yeti: Oryx la imprimió en 1973 junto a la huella del Arun, Cronin escribió que el parecido entre las dos era inconfundible y Taylor la usa para su explicación del oso. No es una foto del suceso de 1972. Esta copia es la reproducción de la revista Popular Science de diciembre de 1952, con su pie de foto, según la descripción de Wikimedia Commons.",
-      "description_en": "The photograph Eric Shipton took in 1951 on the Menlung Glacier, near the Nepal–Tibet border, of a footprint found by mountaineer Michael Ward, with an ice ax for scale. It is the yeti's reference image: Oryx printed it in 1973 beside the Arun footprint, Cronin wrote that the resemblance between the two was unmistakable, and Taylor uses it for his bear explanation. It is not a photograph of the 1972 event. This copy is the reproduction from the December 1952 issue of Popular Science, with its caption, according to the Wikimedia Commons description.",
-      "source": "Fuente: Eric Shipton (1951), reproducida en Gardner Soule, «The World's Most Mysterious Footprints», Popular Science (diciembre de 1952); copia de Wikimedia Commons",
-      "source_en": "Source: Eric Shipton (1951), reproduced in Gardner Soule, \"The World's Most Mysterious Footprints,\" Popular Science (December 1952); Wikimedia Commons copy",
-      "license": "Dominio público en EE. UU. (publicada entre 1931 y 1963 sin renovación del copyright)",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Eric_Shipton_yeti_footprint.png"
+      "description": "La foto que Eric Shipton tomó en 1951 en el glaciar Menlung, cerca de la frontera de Nepal con el Tíbet, con un piolet como escala; está en la última página del PDF. Oryx la imprimió en 1973 junto a la huella del Arun, Cronin escribió que el parecido entre las dos era inconfundible y Taylor la usa para su explicación del oso. No es una foto del suceso de 1972. No se aloja aquí porque los derechos de Shipton, que murió en 1977, siguen vigentes en el Reino Unido.",
+      "description_en": "The photograph Eric Shipton took in 1951 on the Menlung Glacier, near the Nepal–Tibet border, with an ice ax for scale; it is on the last page of the PDF. Oryx printed it in 1973 beside the Arun footprint, Cronin wrote that the resemblance between the two was unmistakable, and Taylor uses it for his bear explanation. It is not a photograph of the 1972 event. It is not hosted here because Shipton, who died in 1977, is still in copyright in the United Kingdom.",
+      "source": "Fuente: Eric Shipton (1951), en The Alpine Journal 2001, lámina 52",
+      "source_en": "Source: Eric Shipton (1951), in The Alpine Journal 2001, plate 52"
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/arun-landsat-2000.jpg",
+      "type": "image",
+      "title": "El valle del Arun y las montañas del Barun vistos por satélite",
+      "title_en": "The Arun Valley and the Barun mountains from space",
+      "description": "El río Arun baja por la derecha. Arriba, a la izquierda del centro, se ve el cauce gris del Barun, entre montañas con nieve; la cresta de las huellas queda cerca del centro de la imagen. Es un compuesto de imágenes Landsat con fecha de 2000: sirve para situar el lugar y no muestra las huellas ni la nieve de 1972.",
+      "description_en": "The Arun River runs down the right side. At the top, left of center, is the gray bed of the Barun, between snowy mountains; the ridge where the tracks were found lies near the middle of the image. This is a composite of Landsat images dated 2000: it shows where the place is, not the footprints or the snow of 1972.",
+      "source": "Fuente: NASA GIBS, compuesto anual Landsat WELD (NASA/USGS)",
+      "source_en": "Source: NASA GIBS, Landsat WELD annual composite (NASA/USGS)",
+      "license": "Dominio público (gobierno de EE. UU.)",
+      "fallbackUrl": "https://nasa-gibs.github.io/gibs-api-docs/"
     }
   ],
   "sources": [
