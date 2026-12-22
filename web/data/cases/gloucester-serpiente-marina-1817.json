@@ -78,6 +78,19 @@
       "source_en": "Source: Report of a committee of the Linnaean Society of New England, relative to a large marine animal, supposed to be a serpent, seen near Cape Ann, Massachusetts, in August 1817 (Boston, Cummings and Hilliard, 1817); copy in the Ernst Mayr Library of Harvard's Museum of Comparative Zoology, digitized for the Biodiversity Heritage Library",
       "license": "Dominio público (obra de 1817; la Biodiversity Heritage Library la considera libre de derechos)",
       "fallbackUrl": "https://archive.org/details/reportcommittee00linn"
+    },
+    {
+      "role": "documento",
+      "type": "image",
+      "src": "/pursue/gloucester-serpiente-marina-1817-lamina-scoliophis.jpg",
+      "title": "Lámina de la culebra que la comisión creyó cría de la gran serpiente (1817)",
+      "title_en": "Plate of the snake the committee took for the great serpent's young (1817)",
+      "description": "La culebra de unos 90 centímetros que mató Gorham Norwood en septiembre de 1817, dibujada a partir del ejemplar; no es el animal visto en el puerto. La comisión la llamó Scoliophis atlanticus, y en 1818 Lesueur la dio por una culebra enferma. Es la lámina I del informe, girada, recortada y reducida a 1.800 píxeles de ancho.",
+      "description_en": "The snake about three feet long that Gorham Norwood killed in September 1817, drawn from the specimen; it is not the animal seen in the harbor. The committee named it Scoliophis atlanticus, and in 1818 Lesueur judged it a diseased snake. This is plate I of the report, rotated, cropped and reduced to 1,800 pixels wide.",
+      "source": "Report of a committee of the Linnaean Society of New England (Boston, 1817), lámina I; ejemplar de Harvard digitalizado para la Biodiversity Heritage Library",
+      "source_en": "Report of a committee of the Linnaean Society of New England (Boston, 1817), plate I; Harvard copy digitized for the Biodiversity Heritage Library",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/reportcommittee00linn"
     }
   ],
   "sources": [
