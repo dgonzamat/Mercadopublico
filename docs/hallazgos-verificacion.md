@@ -1752,3 +1752,39 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | menlung-huellas-shipton-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | mokele-mbembe-agnagna-1983 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | puma-este-extinto-2011 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| presque-isle-1966 | omisión | ALTA: faltaba que Meier veía «muy posible» que el susto lo diera el amigo ausente (p. 101) | no |
+| presque-isle-1966 | omisión | ALTA: faltaba lo que favorece a los testigos: Hall los vio sensatos y asustados, y otro grupo avisó de luces (p. 77; APRO, p. 3) | no |
+| presque-isle-1966 | atribución | MEDIA: la coincidencia de las marcas con el lugar del descenso la dijeron los agentes, no Hall | no |
+| temple-oklahoma-1966 | omisión | ALTA: faltaba que el camionero decía haber visto objetos parecidos varias veces, y otro testigo camionero | no |
+| temple-oklahoma-1966 | atribución | ALTA: atribuía a Anderson un dibujo de otro avistamiento, seis días posterior | no |
+| temple-oklahoma-1966 | atribución | MEDIA: decía que la mayoría de los casos de la AARO sigue sin resolver por falta de datos; la fuente dice otra cosa (p. 3) | no |
+| south-hill-1967 | clasificación | ALTA: el reparto daba demasiado peso al fraude; Powers escribe que las pruebas «no son claras». Pasa de 0,76 a 0,70 | no |
+| south-hill-1967 | omisión | ALTA: a Powers los agujeros hallados al día siguiente le sugerían «con fuerza» que se hicieron después (p. 33) | no |
+| south-hill-1967 | privacidad | ALTA: se taparon datos personales en el extracto | no |
+| george-afb-1952 | clasificación | MEDIA: el classBasis no decía de entrada que no cubre los cinco discos del 1 de mayo | no |
+| george-afb-1952 | omisión | MEDIA: un piloto vio el objeto del día 9 desde tierra, a más de 50 km, y no notó maniobras (p. 64) | no |
+| george-afb-1952 | privacidad | ALTA: se taparon datos personales en el extracto | no |
+| donnybrook-1966 | privacidad | ALTA: se quitó una fuente por proteger la identidad del testigo, y lo que salía de ella | no |
+| donnybrook-1966 | ausencia | MEDIA: «nadie más lo vio» pasa a «no se conoce otro testigo» | no |
+| nouasseur-1954 | atribución | ALTA: decía de las tripulaciones lo que el informe dice de los aviones, que no eran de los habituales de la base | no |
+| nouasseur-1954 | privacidad | ALTA: se taparon datos personales en el extracto | no |
+| stronsay-bestia-1808 | cifra/hora | ALTA: el título decía que los dos dibujos de Home están a la misma escala, y no lo están | no |
+| stronsay-bestia-1808 | atribución | MEDIA: el hallazgo de otras piezas lo dijo el director del festival, no la genetista | no |
+| stronsay-bestia-1808 | atribución | MEDIA: Home da por «muy probable» el tiburón peregrino, no por seguro | no |
+| ri-nueva-irlanda-1985 | atribución | ALTA: llamaba jefe de la expedición a Williams, que solo firma el informe | no |
+| ri-nueva-irlanda-1985 | omisión | ALTA: el informe no dice que la hembra muerta fuera el animal fotografiado | no |
+| pangboche-dedo-yeti-2011 | omisión | ALTA: faltaba el artículo soviético de 1961 que atribuye la mano a un primate desconocido (Genus 18, pp. 75-79) | no |
+| pangboche-dedo-yeti-2011 | atribución | MEDIA: el viaje con los Stewart y el cambio del dedo constan solo por Byrne | no |
+| dinagat-globster-2017 | cifra/hora | MEDIA: los 90.000 compartidos se alcanzaron en un día, no en varios | no |
+| dinagat-globster-2017 | omisión | MEDIA: el dugongo se atribuyó también a la propia oficina de pesca | no |
+| khumjung-cuero-yeti-1960 | ausencia | ALTA: decía que no se conocía el informe de Burns; está publicado en Genus 18 (1962), pp. 80-88 | no |
+| presque-isle-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| temple-oklahoma-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| south-hill-1967 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| george-afb-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| donnybrook-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| nouasseur-1954 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| stronsay-bestia-1808 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| ri-nueva-irlanda-1985 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| pangboche-dedo-yeti-2011 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| dinagat-globster-2017 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |

@@ -150,6 +150,10 @@ Segunda tanda del mismo día, con ficha (716-725): Bellefontaine 1952, silos de 
 
 Tanda del 22 dic 2026, con ficha: Durban 1951 (732), Saigón 1952 (733), Miyako Jima 1961 (734) y Moses Lake 1953 (735, `1953-01-9543745`). Los críptidos 736-741 están en `inventario-criptidos.md`.
 
+Segunda tanda del 22 dic 2026, con ficha: Presque Isle 1966 (742, `1966-07-8725147`), Temple 1966 (743, `1966-03-8674474`), South Hill 1967 (744, `1967-04-7455516`), base George 1952 (745, `1952-05-6314164`), Donnybrook 1966 (746, `1966-08-8280503`) y Nouasseur 1954 (747, `1954-03-6780601`). Los críptidos 748-751 están en `inventario-criptidos.md`.
+
+El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 350 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer: Rapid City (jul 1952), Port Austin (feb 1953), Iwo Jima (jun 1953), Tyndall (may 1961), Matador (ago 1951), Hickam (ene 1949), Holloman (abr 1948) y Nouasseur (mar 1953).
+
 ## Barrido diario del 22 dic 2026
 
 Candidatos sin ficha que el dueño pidió anotar. Los tiers son estimaciones sin verificar.

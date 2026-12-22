@@ -15,7 +15,8 @@
     { "id": "humanoides_alados", "es": "Humanoides alados", "en": "Winged humanoids", "origin": "winged humanoids (Fortean Times 156, 2002; Coleman, Mothman and Other Curious Encounters, 2002; Strickler, Mothman Dynasty: Chicago's Winged Humanoids, 2017)" },
     { "id": "pterosaurios_vivos", "es": "Pterosaurios vivos", "en": "Living pterosaurs", "origin": "living pterosaurs (Wikipedia: Ropen; Kongamato)" },
     { "id": "gigantes", "es": "Gigantes", "en": "Giants", "origin": "giants and giant hoaxes (Wikipedia: Cardiff Giant; Solid Muldoon; Lovelock Cave)" },
-    { "id": "gente_pequena", "es": "Gente pequeña", "en": "Little people", "origin": "little people (Wikipedia: Little people (mythology), que incluye el jenglot en su lista)" }
+    { "id": "gente_pequena", "es": "Gente pequeña", "en": "Little people", "origin": "little people (Wikipedia: Little people (mythology), que incluye el jenglot en su lista)" },
+    { "id": "sirenas", "es": "Sirenas y tritones", "en": "Merbeings", "origin": "merbeings (Hall, Coleman y Goudsward, Merbeings, 2023)" }
   ],
   "creatures": [
     { "id": "bigfoot", "group": "hominidos", "es": "Bigfoot", "en": "Bigfoot" },
@@ -56,6 +57,9 @@
     { "id": "nahuelito", "group": "lacustres", "es": "Nahuelito (plesiosaurio patagónico)", "en": "Nahuelito (Patagonian plesiosaur)" },
     { "id": "storsjoodjuret", "group": "lacustres", "es": "Storsjöodjuret (monstruo del Storsjön)", "en": "Storsjöodjuret (Lake Storsjön monster)" },
     { "id": "mokele-mbembe", "group": "lacustres", "es": "Mokele-mbembe", "en": "Mokele-mbembe" },
-    { "id": "jenglot", "group": "gente_pequena", "es": "Jenglot", "en": "Jenglot" }
+    { "id": "jenglot", "group": "gente_pequena", "es": "Jenglot", "en": "Jenglot" },
+    { "id": "bestia-stronsay", "group": "globsters", "es": "Bestia de Stronsay", "en": "Stronsay Beast" },
+    { "id": "globster-dinagat", "group": "globsters", "es": "Masa peluda de Dinagat", "en": "Dinagat hairy blob" },
+    { "id": "ri", "group": "sirenas", "es": "Ri o ilkai (sirena de Nueva Irlanda)", "en": "Ri or ilkai (New Ireland mermaid)" }
   ]
 }
