@@ -78,6 +78,19 @@
       "source_en": "Source: Journal of the Bombay Natural History Society 58 (1): 261-263 (1961), BioStor copy on archive.org, under a CC BY-NC 3.0 license (non-commercial reproduction with attribution)",
       "license": "CC BY-NC 3.0",
       "fallbackUrl": "https://archive.org/details/biostor-149460"
+    },
+    {
+      "role": "documento",
+      "type": "image",
+      "src": "/pursue/khumjung-cuero-yeti-1960-gorro-2005.jpg",
+      "title": "El gorro de Khumjung en su vitrina, hacia 2005",
+      "title_en": "The Khumjung cap in its case, around 2005",
+      "description": "El gorro que Hillary llevó a examinar en 1960, guardado bajo candado en el monasterio de Khumjung. Es una foto muy posterior a aquellos exámenes, que Nuno Nogueira publicó en Wikipedia; su página da la fecha del 28 de noviembre de 2005. Licencia CC BY-SA 2.5; se aloja reducida a 960 píxeles de ancho, sin otros cambios.",
+      "description_en": "The cap Hillary took to be examined in 1960, kept under lock at Khumjung monastery. The photograph is much later than those examinations; Nuno Nogueira published it on Wikipedia, and its page gives the date November 28, 2005. CC BY-SA 2.5 license; hosted reduced to 960 pixels wide, with no other changes.",
+      "source": "Nuno Nogueira (Nmnogueira), vía Wikimedia Commons",
+      "source_en": "Nuno Nogueira (Nmnogueira), via Wikimedia Commons",
+      "license": "CC BY-SA 2.5",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Yetiscalp.JPG"
     }
   ],
   "sources": [

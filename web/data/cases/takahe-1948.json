@@ -59,6 +59,32 @@
   "documents": [
     {
       "role": "contexto",
+      "type": "image",
+      "src": "/pursue/takahe-1948-hembra-1949.jpg",
+      "title": "Contexto · una hembra de takahē en el valle del Takahē, diciembre de 1949",
+      "title_en": "Context · a female takahē in Takahē Valley, December 1949",
+      "description": "Una hembra en el valle donde Orbell halló la especie, trece meses después. La foto es de la expedición oficial que dirigía Robert Falla; no es ninguna de las fotos de 1948. Licencia CC BY 2.0; se aloja reducida a 1.100 píxeles de ancho, sin otros cambios.",
+      "description_en": "A female in the valley where Orbell found the species, thirteen months later. The photograph comes from the official expedition led by Robert Falla and is not one of the 1948 pictures. CC BY 2.0 license; hosted reduced to 1,100 pixels wide, with no other changes.",
+      "source": "Archives New Zealand - Communicate New Zealand Collection, R24457497",
+      "source_en": "Archives New Zealand - Communicate New Zealand Collection, R24457497",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://collections.archives.govt.nz/web/arena/search#/item/aims-archive/R24457497"
+    },
+    {
+      "role": "contexto",
+      "type": "image",
+      "src": "/pursue/takahe-1948-expedicion-1949.jpg",
+      "title": "Contexto · el cuarto grupo de investigación en su campamento, diciembre de 1949",
+      "title_en": "Context · the fourth investigating party at its camp, December 1949",
+      "description": "Robert Falla, director del Dominion Museum, es el primero de los que están de pie, de izquierda a derecha; a su lado están K. Miers y los fotógrafos D. Oakley y E. P. Christensen. La expedición es posterior al hallazgo de 1948. Licencia CC BY 2.0; se aloja reducida a 1.100 píxeles de ancho, sin otros cambios.",
+      "description_en": "Robert Falla, director of the Dominion Museum, is the first of those standing, from left to right; next to him are K. Miers and the photographers D. Oakley and E. P. Christensen. The expedition came after the 1948 find. CC BY 2.0 license; hosted reduced to 1,100 pixels wide, with no other changes.",
+      "source": "Archives New Zealand - Communicate New Zealand Collection, R24457491",
+      "source_en": "Archives New Zealand - Communicate New Zealand Collection, R24457491",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://collections.archives.govt.nz/web/arena/search#/item/aims-archive/R24457491"
+    },
+    {
+      "role": "contexto",
       "src": "/pursue/takahe-1948-ave.jpg",
       "type": "image",
       "title": "Contexto · un takahē adulto (Porphyrio hochstetteri), fotografiado en 2011",
