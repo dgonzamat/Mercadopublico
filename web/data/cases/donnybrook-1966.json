@@ -1,0 +1,130 @@
+{
+  "id": "donnybrook-1966",
+  "num": 746,
+  "name": "Donnybrook · un agente de fronteras ve bajar un disco por la loma",
+  "seoTitle": "Ovni de Donnybrook, 1966: el disco que vio la patrulla",
+  "name_en": "Donnybrook · a border agent sees a disc drift down a hillside",
+  "seoTitle_en": "Donnybrook UFO, 1966: a Border Patrol agent and a disc",
+  "year_start": 1966,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 48.52,
+    "lng": -101.9,
+    "place": "Carretera 52, al norte de Donnybrook, Dakota del Norte",
+    "place_en": "U.S. Highway 52, north of Donnybrook, North Dakota",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.54,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.05,
+    "indet": 0.34
+  },
+  "probability": 41,
+  "summary": "La tarde del 19 de agosto de 1966, un agente de la Patrulla Fronteriza de EE. UU. conducía cerca de Donnybrook, en Dakota del Norte, cuando vio, según declaró, un disco plateado con cúpula que bajaba tambaleándose por una ladera. Dijo que cruzó el valle, flotó un minuto sobre un embalse, se detuvo a unos 75 m de él y se perdió entre las nubes. No se conoce otro testigo y el radar no lo registró. Un oficial de la base de Minot halló marcas en el terreno que atribuyó a animales, y la Fuerza Aérea dejó el caso como no identificado.",
+  "summary_en": "On the afternoon of August 19, 1966, a U.S. Border Patrol agent was driving near Donnybrook, North Dakota, when, by his account, he saw a silvery domed disc wobble down a hillside. He said it crossed the valley, hovered for a minute over a reservoir, stopped about 250 feet from him and vanished into the clouds. There is no known second witness, and radar did not record it. An officer from Minot Air Force Base found marks on the ground that he put down to animals, and the Air Force left the case unidentified.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/donnybrook-1966-dibujo.jpg",
+      "type": "image",
+      "fallbackUrl": "https://archive.org/details/1966-08-8280503-Donnybrook-NorthDakota",
+      "title": "El dibujo del agente: el disco visto de canto y de frente, con sus medidas",
+      "title_en": "The agent's drawing: the disc face-on and from the side, with its dimensions",
+      "description": "Dibujo que hizo el propio testigo para el informe de la base de Minot. Arriba, la cara del disco, «brillante, con el aspecto de la luz del Sol reflejada en aluminio», con una mancha central de unos 5 pies que parecía cristal ahumado y tres menores, de 1 a 1,5 pies, en triángulo y a distancias desiguales. Abajo, el perfil con la cúpula: 30 pies de ancho y 15 de alto, unos 9 m por 4,5 m. Expediente 1966-08-8280503, p. 3.",
+      "description_en": "Drawing made by the witness himself for the Minot base report. At the top, the face of the disc, \"bright shiny appearance of sunlight reflecting from aluminum,\" with a central spot about 5 feet across that looked like smoked glass and three smaller ones, 1 to 1.5 feet, set unevenly in a triangle. Below, the profile with its dome: 30 feet wide and 15 high. File 1966-08-8280503, p. 3.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/donnybrook-1966-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1966-08-8280503-Donnybrook-NorthDakota",
+      "title": "Expediente de Blue Book de Donnybrook: la declaración, el informe de la base de Minot y las fotos del lugar",
+      "title_en": "Blue Book file on Donnybrook: the statement, the Minot base report and photos of the site",
+      "description": "Diez páginas de los dos expedientes de Blue Book sobre el caso. En orden: la tarjeta, que lo deja como no identificado; la declaración del agente, con notas a mano de una conversación posterior; dos páginas del informe del mayor Chester A. Shaw, director de operaciones de la base de Minot, con el tiempo y sus comentarios; la lista de las 23 fotos; la nota del 31 de agosto sobre el radar y las notas a mano que la siguen, y tres páginas de fotos: la carretera con la trayectoria del objeto trazada a mano, dos hombres que miden la distancia entre dos marcas y las piedras. El nombre del testigo está tachado.",
+      "description_en": "Ten pages from the two Blue Book files on the case. In order: the card, which leaves it unidentified; the agent's statement, with handwritten notes from a later conversation; two pages of the report by Maj. Chester A. Shaw, director of operations at Minot Air Force Base, with the weather and his comments; the list of the 23 photos; the August 31 note about radar and the handwritten notes that follow it; and three pages of photos: the highway with the object's path drawn by hand, two men measuring the distance between two marks, and the rocks. The witness's name is blacked out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El 19 de agosto de 1966 un agente de la Patrulla Fronteriza con base en Minot, en Dakota del Norte, iba en auto por la carretera 52, a una milla al norte del pueblo de Donnybrook. El informe de la Fuerza Aérea fija la hora en las 16:50; alguien anotó a mano «5 p. m.» en la misma página. El cielo estaba cubierto, con algunos claros azules, y soplaba viento.\n\nPrimero, según el informe, notó unos destellos brillantes en las nubes y miró hacia allí. Entonces vio el objeto. «Estaba de canto, bajando como si flotara por la ladera, tambaleándose de un lado a otro, a unos 10 pies del suelo», unos 3 m, dice su declaración. Al llegar al fondo del valle subió a unos 100 pies (30 m), siempre inclinado, y cruzó hasta un pequeño embalse.\n\nSobre el agua se puso horizontal, y el agente distinguió una cúpula en la parte de arriba. Flotó allí cerca de un minuto, pasó a un campo pequeño y pareció que iba a posarse. No tocó el suelo, declaró: se quedó a unos 10 pies de altura y a unos 250 (75 m) de donde él estaba, de pie junto a su auto. Luego se inclinó otra vez de canto y desapareció deprisa entre las nubes. Todo duró unos cinco minutos.\n\nLo describió como un disco plateado, del color del aluminio, de unos 9 m de ancho y 4,5 m de alto, con una mancha oscura en el centro y tres menores alrededor. Al irse sonó como aire en movimiento. El agente hablaba por radio con su oficina y, según el informe, la estática tapó la señal cuando el objeto se acercó y cesó cuando se fue.\n\nUnas notas a mano, sin firma, recogen más detalles de una conversación sobre el caso. El agente detuvo el auto y buscó testigos, pero no pasaba nadie. Su primer instinto fue vaciar el revólver contra el objeto, y lo frenó el miedo a lo desconocido. Después se quedó cinco minutos sentado, ordenando las ideas. Habría dado cualquier cosa por tener una cámara.\n\nEl 23 de agosto lo entrevistó el mayor Chester A. Shaw, director de operaciones de la base aérea de Minot, que fue también al lugar. En lo alto de una loma halló dos grupos de tres hundimientos en triángulo, separados entre 2,9 y 3,8 m, y ladera abajo unas diez piedras movidas de su sitio, de hasta unos 30 cm. Personas que conocían la fauna de la zona y vieron las fotos le dijeron que los urogallos dejan huecos parecidos al anidar, y él añadió que coyotes y tejones voltean así las piedras.\n\nShaw escribió que las marcas se debían «probablemente» a animales, pero que las observaciones del agente no podían descartarse. Le pareció un hombre práctico, poco dado a exaltarse, que no buscaba publicidad: si el caso se difundía, dijo, negaría saber nada. El 31 de agosto, el mayor confirmó que el radar no había registrado nada y opinó que el testigo «definitivamente vio algo muy inusual».",
+  "whatHappened_en": "On August 19, 1966, a Border Patrol agent based in Minot, North Dakota, was driving on U.S. Highway 52, a mile north of the town of Donnybrook. The Air Force report puts the time at 4:50 p.m.; someone wrote \"5 pm local\" by hand on the same page. The sky was overcast, with a few patches of blue, and it was windy.\n\nFirst, according to the report, he noticed bright flashes in the clouds and looked that way. Then he saw the object. It \"was on its edge floating down side of hill wobbling from side to side about 10 feet from the ground,\" his statement says. When it reached the valley floor it climbed to about 100 feet, still tilted, and moved across to a small reservoir.\n\nOver the water it leveled off, and the agent made out a dome on top. It hovered there for about a minute, moved to a small field and seemed about to land. It did not touch the ground, he stated: it stayed about 10 feet up and about 250 feet from where he stood beside his car. Then it slowly tilted back on edge and vanished rapidly into the clouds. The whole thing lasted about five minutes.\n\nHe described a silvery, aluminum-colored disc about 30 feet across and 15 feet high, with a dark spot in the center and three smaller ones around it. As it left there was a sound of rushing air. The agent was on the radio with his office and, according to the report, static blotted out the signal when the object came close and stopped when it left.\n\nUnsigned handwritten notes record more details from a conversation about the case. The agent stopped the car and looked for witnesses, but there were no other cars. His first instinct was to empty his revolver into the object; fear of the unknown held him back. Afterward he sat there for five minutes collecting his thoughts. He would have given anything to have had a camera.\n\nOn August 23 he was interviewed by Maj. Chester A. Shaw, director of operations at Minot Air Force Base, who also went to the site. On a hilltop he found two sets of three depressions in a triangle, 9½ to 12½ feet apart, and down the slope about ten rocks out of place, up to about a foot across. People who knew the local wildlife and saw the photos told him that grouse make similar hollows when nesting, and he added that coyotes and badgers were thought to turn over rocks that way.\n\nShaw wrote that the marks were \"probably due to animal wild life,\" but that the agent's observations could not be discounted. He found him down to earth, not excitable and not seeking publicity: if the sighting got out, the man said, he would deny knowing anything. On August 31 the major confirmed that radar had picked up nothing and said he felt the witness \"definitely saw something most unusual.\"",
+  "whyMatters": "El caso cuenta con un informe hecho en la primera semana, un dibujo del testigo, fotos del lugar y una investigación científica posterior, y todo ello depende de una sola persona. Blue Book, el proyecto de la Fuerza Aérea que estudiaba los ovnis, lo cerró como no identificado: anotó que no había datos para situar en la zona un objeto conocido. En la casilla de pruebas físicas marcó «No».\n\nEse otoño fueron a Donnybrook el astrónomo J. Allen Hynek, asesor de la Fuerza Aérea, y Robert Low, del estudio que la Universidad de Colorado hacía por encargo de esta. Su informe, publicado en 1969 y conocido como Informe Condon, lo recoge como caso 8 sin nombrar el pueblo. Vieron los hundimientos y las piedras y no pudieron añadir nada de peso. La conclusión: como otros relatos llamativos de un solo testigo, «no puede verificarse ni refutarse».\n\nEl relato no es igual en todas las fuentes. La distancia mínima es de 250 pies en la declaración, de unos 200 en las notas a mano y de 100 en la entrevista de Hynek y Low, a quienes el testigo dijo que el objeto se perdió de vista en unos tres segundos.\n\nTampoco coinciden en el viaje. Según las notas a mano, el agente había llevado a dos presos a Canadá. Según un libro de Hynek de 1977, estaba llevando a uno.\n\nCinco días después del suceso, unos guardias de los silos de misiles cercanos informaron de una luz de colores y de estática en la radio ([[carpio-minot-radar-1966]]). Hynek y Low estudiaron los dos casos, y su informe no los relaciona. Para aquella luz propusieron una estrella. Para el disco de Donnybrook no propusieron nada.",
+  "whyMatters_en": "The case has a report made within the first week, a drawing by the witness, photos of the site and a later scientific inquiry, and all of it rests on one person. Blue Book, the Air Force project that studied UFOs, closed it as unidentified: it noted that no information was available to place a known object in the area. In the box for physical evidence it marked \"No.\"\n\nThat fall, astronomer J. Allen Hynek, the Air Force's adviser, and Robert Low, of the study the University of Colorado was carrying out for the Air Force, went to Donnybrook. Their report, published in 1969 and known as the Condon Report, includes it as Case 8 without naming the town. They saw the depressions and the rocks and could add nothing significant. The conclusion: like other spectacular one-witness reports, \"it cannot be verified or refuted.\"\n\nThe account is not the same in every source. The closest distance is 250 feet in the statement, about 200 in the handwritten notes and 100 in the interview with Hynek and Low, whom the witness told that the object was out of sight in about three seconds.\n\nNor do they agree about the trip. According to the handwritten notes, the agent had taken two prisoners to Canada. According to a 1977 book by Hynek, he was in the process of taking one.\n\nFive days after the sighting, guards at nearby missile silos reported a color-changing light and static on the radio ([[carpio-minot-radar-1966]]). Hynek and Low looked into both cases, and their report does not link them. For that light they proposed a star. For the Donnybrook disc they proposed nothing.",
+  "evidence": [
+    "Tarjeta de Blue Book (expediente 1966-08-8280503, p. 1): 19 de agosto de 1966, 22:50 GMT, un testigo, cinco minutos, conclusión «UNIDENTIFIED». Resume que el objeto llegó desde el sureste, que no hubo registro de radar y que faltaba información para situar un objeto conocido en la zona. Pruebas físicas: «No».",
+    "Declaración del testigo, con el nombre tachado (p. 35): el recorrido desde la ladera hasta el embalse y el campo, a unos 10 pies del suelo y a unos 250 de su auto, sin llegar a tocar tierra.",
+    "Informe de la base de Minot del 26 de agosto de 1966, firmado por el mayor Chester A. Shaw (pp. 32-34): disco de 30 por 15 pies; sonido de aire al irse; estática en la radio mientras estuvo cerca. Tiempo: cielo cubierto en diez décimas, con el techo de nubes anotado como «50», sin unidad, más de 15 millas de visibilidad, sin tormentas, viento en superficie de 100 grados a 10-13 nudos. A la pregunta por vuelos o globos en la zona, el informe responde «None», ninguno.",
+    "Marcas en el terreno (pp. 34 y 36): dos grupos de tres hundimientos en triángulo; en las fotos, las distancias medidas son 9 pies 5 pulgadas, 12 pies 5 pulgadas y 10 pies 10 pulgadas. Unas diez piedras desplazadas ladera abajo. La lista de fotos llama a la loma el lugar donde «se alega» que el objeto aterrizó («alleged to have landed»), aunque el testigo declaró que no tocó el suelo. Shaw las atribuye «probablemente» a la fauna: urogallos, coyotes y tejones.",
+    "Notas a mano sin firma (pp. 2, 4, 5 y 35): movimiento de «hoja que cae», techo de nubes de 1.000 a 1.500 pies, hierba de un pie de alto aplastada en las marcas, de unas 14 pulgadas; el objeto tenía aspecto sólido y parecía la tapa de un azucarero lanzada al aire.",
+    "Nota del 31 de agosto de 1966 (p. 4): conversación con el mayor Shaw; no hubo ecos de radar del supuesto objeto; el testigo «parece muy estable».",
+    "Informe Condon, caso 8 (investigadores: Hynek y Low): visita en el otoño de 1966; el objeto se vio primero a unos 1.200 m y se acercó hasta 100 pies; las marcas «pueden haber sido causadas por animales»; en Minot les confirmaron que el radar no mostró nada. El resumen dice que el caso queda sin explicar."
+  ],
+  "evidence_en": [
+    "Blue Book card (file 1966-08-8280503, p. 1): August 19, 1966, 22:50 GMT, one witness, five minutes, conclusion \"UNIDENTIFIED.\" It sums up that the object came from the southeast, that there were no radar returns and that no information was available to place a known object in the area. Physical evidence: \"No.\"",
+    "The witness's statement, with the name blacked out (p. 35): the path from the hillside to the reservoir and the field, about 10 feet off the ground and about 250 from his car, without touching down.",
+    "Minot base report of August 26, 1966, signed by Maj. Chester A. Shaw (pp. 32–34): a disc 30 by 15 feet; a rushing air sound as it left; static on the radio while it was close. Weather: ten-tenths cloud cover, with the ceiling entered as \"50,\" no unit given, more than 15 miles of visibility, no thunderstorms, surface wind from 100 degrees at 10 to 13 knots. To the question about air traffic or balloon releases in the area, the report answers \"None.\"",
+    "Marks on the ground (pp. 34 and 36): two sets of three depressions in a triangle; in the photos, the measured distances are 9 feet 5 inches, 12 feet 5 inches and 10 feet 10 inches. About ten rocks displaced down the slope. The photo list calls the hilltop the place where the object was \"alleged to have landed,\" although the witness stated that it did not touch the ground. Shaw puts them \"probably\" down to wildlife: grouse, coyotes and badgers.",
+    "Unsigned handwritten notes (pp. 2, 4, 5 and 35): \"falling leaf motion,\" a cloud ceiling of 1,000 to 1,500 feet, foot-high grass worn flat in the marks, which were about 14 inches; the object had a solid appearance and looked like a sugar bowl cover thrown in the air.",
+    "Note of August 31, 1966 (p. 4): conversation with Maj. Shaw; there were no radar returns from the alleged object; the witness \"seems very stable.\"",
+    "Condon Report, Case 8 (investigators: Hynek and Low): visit in the fall of 1966; the object was first seen about 0.75 mile away and came as close as 100 feet; the marks \"may have been caused by animals\"; at Minot they were told radar had shown nothing. The abstract says the report is unexplained."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1966-08-8280503, «Donnybrook, North Dakota» (archive.org)",
+      "name_en": "Project Blue Book — file 1966-08-8280503, \"Donnybrook, North Dakota\" (archive.org)",
+      "url": "https://archive.org/details/1966-08-8280503-Donnybrook-NorthDakota",
+      "note": "36 páginas: tarjeta, p. 1; foto con la trayectoria trazada, p. 2; dibujo, p. 3; nota del 31 de agosto y notas a mano, pp. 4-5; sondeo atmosférico, p. 23; datos de superficie, p. 31; informe de Minot, pp. 32-34; declaración, p. 35; lista de fotos, p. 36; el resto son las fotos.",
+      "note_en": "36 pages: card, p. 1; photo with the path drawn on it, p. 2; drawing, p. 3; August 31 note and handwritten notes, pp. 4–5; upper-air sounding, p. 23; surface data, p. 31; Minot report, pp. 32–34; statement, p. 35; photo list, p. 36; the rest are the photos."
+    },
+    {
+      "name": "Project Blue Book — expediente de fotos 10872, 1966-08-6978724 (archive.org)",
+      "name_en": "Project Blue Book — photo file 10872, 1966-08-6978724 (archive.org)",
+      "url": "https://archive.org/details/1966-08-6978724-Donnybrook-NorthDakota-10872-",
+      "note": "14 páginas: la carátula, que anuncia 24 fotos, y las copias, más nítidas que las del otro expediente.",
+      "note_en": "14 pages: the cover sheet, which announces 24 photos, and the prints, sharper than those in the other file."
+    },
+    {
+      "name": "Universidad de Colorado, Scientific Study of Unidentified Flying Objects (Informe Condon, 1969), caso 8",
+      "name_en": "University of Colorado, Scientific Study of Unidentified Flying Objects (Condon Report, 1969), Case 8",
+      "url": "https://files.ncas.org/condon/text/case08.htm",
+      "note": "No nombra el pueblo («North Central, Summer 1966»); coincide con el expediente en el informe de la base de Minot, el lugar a una milla al norte de un pueblo y las medidas.",
+      "note_en": "Does not name the town (\"North Central, Summer 1966\"); it matches the file in the Minot base report, the site one mile north of a town and the measurements."
+    },
+    {
+      "name": "J. Allen Hynek, The Hynek UFO Report (1977), pies de foto del cuadernillo de ilustraciones",
+      "name_en": "J. Allen Hynek, The Hynek UFO Report (1977), captions in the photo insert",
+      "url": "https://archive.org/details/TheHynekUFOReport",
+      "note": "Reproduce el dibujo y una de las marcas; dice que el agente llevaba a un preso a Canadá y que Hynek lo conocía en persona.",
+      "note_en": "Prints the drawing and one of the marks; says the agent was taking a prisoner to Canada and that Hynek knew him personally."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente propone una causa para el objeto. El mayor Shaw atribuyó «probablemente» a animales las marcas y las piedras, no lo que vio el agente, y respondió «None», ninguno, a la casilla de vuelos y globos en la zona (p. 34). El Informe Condon, caso 8, tampoco da causa y dice que el relato «no puede verificarse ni refutarse». Que nadie la hallara no prueba que no fuera ordinaria, y el caso depende de un solo testigo: en su informe del año fiscal 2024, la AARO del Pentágono dio por resueltos 174 casos, todos como objetos convencionales, aunque «muchos otros casos siguen sin resolver».",
+    "en": "No source proposes a cause for the object. Maj. Shaw put the marks and the rocks, not what the agent saw, \"probably\" down to animals, and answered \"None\" to air traffic or balloon releases in the area (p. 34). The Condon Report, Case 8, offers no cause either and says the report \"cannot be verified or refuted.\" That nobody found one does not prove it was not ordinary, and the case rests on a single witness: in its fiscal year 2024 report, the Pentagon's AARO resolved \"all 174 cases\" to \"prosaic objects,\" though \"many other cases remain unresolved.\"",
+    "source": "Project Blue Book, expediente 1966-08-8280503 (pp. 1 y 34) · Informe Condon, caso 8 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Project Blue Book, file 1966-08-8280503 (pp. 1 and 34) · Condon Report, Case 8 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://archive.org/details/1966-08-8280503-Donnybrook-NorthDakota"
+  },
+  "evidenceReviewed": "2026-12-22"
+}

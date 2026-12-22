@@ -208,6 +208,11 @@ Las seis fotos solo circulan en las láminas del Informe Condon, cuyo derecho de
 - **Jenglot**: figuras del artículo de 2009 con copyright de Penerbit USM; Commons y Openverse sin resultados; las fotos de prensa y blogs no tienen licencia. Exento en `VISUAL_CERRADO_POR_LICENCIA`.
 - **Caras y Caretas (1922)**: los números están abiertos en archive.org, colección `revista-caras-y-caretas-argentina`.
 
+### Registro · nombres tachados en expedientes de Blue Book (22 dic 2026)
+
+- Antes de alojar un extracto se revisa página a página y se tapa todo dato personal que el propio expediente trate como reservado; la descripción del documento lo dice.
+- No se enlaza ninguna fuente que identifique a una persona cuyo nombre tacha el expediente.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
