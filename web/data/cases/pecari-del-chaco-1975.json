@@ -67,13 +67,39 @@
   ],
   "documents": [
     {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/pecari-del-chaco-1975-craneo-1974.jpg",
+      "title": "El cráneo recogido cerca del fortín Teniente Montania el 21 de julio de 1974",
+      "title_en": "The skull collected near Fortín Teniente Montania on July 21, 1974",
+      "description": "Uno de los ejemplares con los que Wetzel estudió el pecarí vivo del Chaco: el cráneo conn 16886, de la Universidad de Connecticut, recogido a 10 km al oeste del fortín, en Boquerón. Es la figura 1 de la monografía de 1977, recortada con su pie y pasada a gris. El volumen se digitalizó con permiso del titular de los derechos y licencia CC BY-NC-SA 4.0.",
+      "description_en": "One of the specimens Wetzel used to study the living Chaco peccary: skull conn 16886, from the University of Connecticut, collected 10 km west of the fort, in Boquerón. This is figure 1 of the 1977 monograph, cropped with its caption and converted to grayscale. The volume was digitized with the permission of the rights holder under a CC BY-NC-SA 4.0 license.",
+      "source": "R. M. Wetzel, «The Chacoan Peccary Catagonus wagneri (Rusconi)», Bulletin of Carnegie Museum of Natural History 3 (1977), fig. 1",
+      "source_en": "R. M. Wetzel, \"The Chacoan Peccary Catagonus wagneri (Rusconi),\" Bulletin of Carnegie Museum of Natural History 3 (1977), fig. 1",
+      "license": "CC BY-NC-SA 4.0",
+      "fallbackUrl": "https://archive.org/details/biostor-216725"
+    },
+    {
+      "role": "documento",
+      "type": "image",
+      "src": "/pursue/pecari-del-chaco-1975-mapa-ejemplares.jpg",
+      "title": "Mapa de procedencia de los pecaríes actuales que examinó Wetzel (1977)",
+      "title_en": "Map of where the recent peccaries examined by Wetzel came from (1977)",
+      "description": "Los puntos negros marcan los taguás, la mayoría en el Chaco paraguayo y uno en la provincia argentina de Salta. Los círculos con cruz son pecaríes labiados y los vacíos, pecaríes de collar; el número 1 señala Llajta Mauca, la localidad de los restos que describió Rusconi. Es la figura 2 de la monografía, recortada con su pie y pasada a gris, con la misma licencia que la figura 1.",
+      "description_en": "The black dots mark the taguás, most of them in the Paraguayan Chaco and one in the Argentine province of Salta. Circles with a cross are white-lipped peccaries and open circles are collared peccaries; the number 1 marks Llajta Mauca, the locality of the remains Rusconi described. This is figure 2 of the monograph, cropped with its caption and converted to grayscale, under the same license as figure 1.",
+      "source": "R. M. Wetzel, «The Chacoan Peccary Catagonus wagneri (Rusconi)», Bulletin of Carnegie Museum of Natural History 3 (1977), fig. 2",
+      "source_en": "R. M. Wetzel, \"The Chacoan Peccary Catagonus wagneri (Rusconi),\" Bulletin of Carnegie Museum of Natural History 3 (1977), fig. 2",
+      "license": "CC BY-NC-SA 4.0",
+      "fallbackUrl": "https://archive.org/details/biostor-216725"
+    },
+    {
       "role": "contexto",
       "src": "/pursue/pecari-del-chaco-1975-tagua.jpg",
       "type": "image",
       "title": "Contexto · un taguá (Catagonus wagneri) en el Parque Nacional Teniente Enciso, en 2019",
       "title_en": "Context · a taguá (Catagonus wagneri) in Teniente Enciso National Park, in 2019",
-      "description": "Un taguá en el Parque Nacional Teniente Enciso, en el departamento de Boquerón, cerca de donde salieron muchos de los ejemplares de 1972-1975. La foto es de 2019, no del hallazgo: las figuras de la monografía de 1977 tienen todos los derechos reservados. Foto de Gmmv1980 en Wikimedia Commons, con licencia CC BY-SA 4.0.",
-      "description_en": "A taguá in Teniente Enciso National Park, in the department of Boquerón, near where many of the 1972-1975 specimens came from. The photo dates from 2019, not from the discovery: the figures in the 1977 monograph are all rights reserved. Photo by Gmmv1980 on Wikimedia Commons, licensed CC BY-SA 4.0.",
+      "description": "Un taguá en el Parque Nacional Teniente Enciso, en el departamento de Boquerón, cerca de donde salieron muchos de los ejemplares de 1972-1975. La foto es de 2019, no del hallazgo. Foto de Gmmv1980 en Wikimedia Commons, con licencia CC BY-SA 4.0.",
+      "description_en": "A taguá in Teniente Enciso National Park, in the department of Boquerón, near where many of the 1972-1975 specimens came from. The photo dates from 2019, not from the discovery. Photo by Gmmv1980 on Wikimedia Commons, licensed CC BY-SA 4.0.",
       "source": "Catagonus wagneri en el Parque Nacional Teniente Enciso, Boquerón, Paraguay.jpg · Gmmv1980 · Wikimedia Commons",
       "license": "CC BY-SA 4.0",
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Catagonus_wagneri_en_el_Parque_Nacional_Teniente_Enciso,_Boquer%C3%B3n,_Paraguay.jpg"

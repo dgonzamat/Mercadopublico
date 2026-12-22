@@ -72,11 +72,24 @@
       "type": "pdf",
       "title": "Pierce y otros (2004): el análisis de microscopio, química y ADN de la masa de Pinuno, extracto de 3 páginas",
       "title_en": "Pierce et al. (2004): the microscope, chemistry and DNA analysis of the Pinuno mass, 3-page extract",
-      "source": "Fuente: The Biological Bulletin 206: 125-133 (Laboratorio de Biología Marina, Woods Hole), copia de BioStor en archive.org, con licencia CC BY-NC 3.0 (reproducción sin fines comerciales, con atribución). Se omite la foto de la figura 1, de Elsa Cabrera",
-      "source_en": "Source: The Biological Bulletin 206: 125-133 (Marine Biological Laboratory, Woods Hole), BioStor copy on archive.org, under a CC BY-NC 3.0 license (non-commercial reproduction with attribution). The figure 1 photo, by Elsa Cabrera, is left out",
+      "source": "Fuente: The Biological Bulletin 206: 125-133 (Laboratorio de Biología Marina, Woods Hole), copia de BioStor en archive.org; el volumen se digitalizó con licencia CC BY-NC-SA 3.0 (sin fines comerciales, con atribución y con la misma licencia). Se omite la foto de la figura 1, de Elsa Cabrera",
+      "source_en": "Source: The Biological Bulletin 206: 125-133 (Marine Biological Laboratory, Woods Hole), BioStor copy on archive.org; the volume was digitized under a CC BY-NC-SA 3.0 license (non-commercial, with attribution, under the same license). The figure 1 photo, by Elsa Cabrera, is left out",
       "fallbackUrl": "https://archive.org/details/biostor-232842",
       "description": "Extracto de tres de las nueve páginas del artículo que identificó la masa de Pinuno como la grasa descompuesta de un cachalote: el resumen (página 125), las micrografías electrónicas del tejido chileno, con fibras de colágeno y bacterias y sin células, junto con la tabla de aminoácidos de las seis masas comparadas (página 129), y el alineamiento de la secuencia de ADN de Tampa con la del cachalote (página 130). El artículo completo está en archive.org.",
       "description_en": "Extract of three of the nine pages of the article that identified the Pinuno mass as the decayed blubber of a sperm whale: the abstract (page 125), the electron micrographs of the Chilean tissue, showing collagen fibers and bacteria but no cells, with the amino acid table for the six masses compared (page 129), and the alignment of the Tampa DNA sequence with the sperm whale's (page 130). The full article is on archive.org."
+    },
+    {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/mancha-chile-2003-micrografias.jpg",
+      "title": "El tejido de la masa de Pinuno al microscopio electrónico (2004)",
+      "title_en": "Tissue from the Pinuno mass under the electron microscope (2004)",
+      "description": "Dos cortes del tejido chileno, con la trama de fibras de colágeno y sin rastro de células. En la imagen A, de menor aumento, la barra mide 2 micrómetros y abajo, en el centro, hay una bacteria; en la B, donde se ven las bandas de las fibras, mide 1 micrómetro. Es la figura 3 del artículo, recortada con su pie. El volumen se digitalizó con permiso del titular de los derechos y licencia CC BY-NC-SA 3.0.",
+      "description_en": "Two sections of the Chilean tissue, showing a mesh of collagen fibers and no trace of cells. In image A, at lower magnification, the bar measures 2 micrometers and there is a bacterium at the bottom center; in B, where the banding of the fibers is visible, it measures 1 micrometer. This is figure 3 of the article, cropped with its caption. The volume was digitized with the permission of the rights holder under a CC BY-NC-SA 3.0 license.",
+      "source": "Pierce y otros, The Biological Bulletin 206 (2004), pág. 129, fig. 3",
+      "source_en": "Pierce et al., The Biological Bulletin 206 (2004), p. 129, fig. 3",
+      "license": "CC BY-NC-SA 3.0",
+      "fallbackUrl": "https://archive.org/details/biostor-232842"
     }
   ],
   "sources": [
