@@ -147,3 +147,13 @@ Clásicos con expediente abierto en `collection:project-blue-book` que faltaban 
 Localizados y sin leer enteros, para la próxima tanda (id de archive.org): Durban 1951 (`1951-02-7006842`), Saigón 1952 (`1952-05-9614241`) y Miyako Jima 1961 (`1961-06-8689151`) (los tres expedientes tienen 5 páginas o menos). La playa de Praia da Vitória (Terceira, 29 oct 1954) figura como contexto en `santa-maria-azores-1954`.
 
 Segunda tanda del mismo día, con ficha (716-725): Bellefontaine 1952, silos de Minot 1966, Oak Ridge 1950, West Palm Beach (DesVergers) 1952, Tulsa 1965, Port Moresby 1953, Salt Lake City 1961, Longview 1949, Manila 1954 y Camp Hood 1949. Los críptidos 726-730 están en `inventario-criptidos.md`.
+
+## Barrido diario del 22 dic 2026
+
+Candidatos sin ficha que el dueño pidió anotar. Los tiers son estimaciones sin verificar.
+
+| Candidato | País | Fuente y estado | Tier estimado | Situación |
+|---|---|---|---|---|
+| Volumen como de humo blanco que dos trabajadores ven pasar desde su camioneta en una instalación de EE. UU. (el memorando lo sitúa en 2026; el listado oficial lo fecha el 18 jul 2005) | US | Memorando de la AARO `DOW-UAP-D276`, entrega 09 de PURSUE (11 dic 2026), https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D276-MFR_Reviewed_UAP_Smoke.pdf · **no** (war.gov da 403 desde el contenedor y no se halló en el espejo de archive.org); listado en `/releases/09` | B (provisional) | **Recomendado**: redactar cuando se pueda leer el PDF |
+| Estela de luces sobre Portugal y Galicia, 10 dic 2026, hacia las 22:00 | PT | La Fuerza Aérea la atribuye con alta probabilidad a una etapa de un cohete chino CZ-2F (NORAD 101513), según https://pplware.sapo.pt/informacao/forca-aerea-confirma-luzes-avistadas-nos-ceus-de-portugal-eram-restos-de-um-foguetao/ · **no** se leyó el comunicado original. Se trató como objeto no identificado en https://www.noticiasaominuto.com/tech/3097700/objeto-nao-identificado-avistado-no-ceu-em-portugal-viu-eis-as-imagens | A | En reserva |
+| Objeto brillante visto en varios condados de Kenia, 18 dic 2026, hacia las 20:44 (17:44 UTC) | KE | Sin explicación oficial. La prensa lo atribuye a Starlink 5823, pero el GCAT (`satcat.tsv`, actualizado el 22 dic) lo da por reentrado a las 16:29 UTC en 1° S 153° O, sobre el Pacífico · **sí** para el GCAT. Se habló de ovni: https://k24.digital/lifestyle/technology/aliens-in-kenya-mysterious-bright-object-spotted-moving-across-night-sky-sparks-online-frenzy | B | En reserva hasta saber qué fue |
