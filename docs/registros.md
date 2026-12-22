@@ -201,6 +201,13 @@ El protocolo de captura sigue en `CLAUDE.md` → *Protocolo de aprendizaje*. Al 
 
 Las seis fotos solo circulan en las láminas del Informe Condon, cuyo derecho de autor es de los regentes de la Universidad de Colorado; no se alojan. La ficha `fort-belvoir-anillo-1957` lleva como documento la carta del Ejército de 1968.
 
+### Registro (NO re-buscar) · visuales de la tanda del 22 dic 2026
+
+- **Huella de Shipton (Menlung, 1951)**: Commons borró `Eric_Shipton_yeti_footprint.png` el 5 dic 2026 (en el Reino Unido no pasa al dominio público hasta 2048). No alojarla; se enlaza la lámina 52 del Alpine Journal 2001. Se quitó también de `arun-huellas-yeti-1972`, que lleva ahora una imagen de satélite del lugar.
+- **Lugares remotos sin foto libre**: NASA GIBS sirve por WMS el compuesto Landsat de 2000 (`Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual`, `TIME=2000-12-01`), dominio público. Siempre como `contexto`.
+- **Jenglot**: figuras del artículo de 2009 con copyright de Penerbit USM; Commons y Openverse sin resultados; las fotos de prensa y blogs no tienen licencia. Exento en `VISUAL_CERRADO_POR_LICENCIA`.
+- **Caras y Caretas (1922)**: los números están abiertos en archive.org, colección `revista-caras-y-caretas-argentina`.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
