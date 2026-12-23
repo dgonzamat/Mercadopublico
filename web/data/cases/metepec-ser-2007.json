@@ -87,6 +87,17 @@
       "source_en": "Gaia (subscription video platform)",
       "description": "El video del caso que difunde el propio Maussan: un episodio de su serie en Gaia en el que, según la plataforma, «expone los desconcertantes análisis forenses del hallazgo». Es su versión, no la del documental de Channel 4. Gaia es de pago; se enlaza el original, sin copia en el sitio.",
       "description_en": "The video of the case that Maussan himself distributes: an episode of his series on Gaia in which, according to the platform, he \"lays out the baffling forensic analyses of the find\" («expone los desconcertantes análisis forenses del hallazgo»). It is his version, not that of the Channel 4 documentary. Gaia requires a subscription; the original is linked, with no copy on this site."
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/metepec-ser-2007-esquema.png",
+      "type": "image",
+      "title": "Ilustración · un tití, el animal que resultó ser",
+      "title_en": "Illustration · a marmoset, the animal it turned out to be",
+      "description": "Un tití, el animal al que se atribuyó el cuerpo tras el documental de Channel 4 de 2012. Es un dibujo general de este tipo de mono, sin escala, y no reproduce el cuerpo de Metepec, cuyas imágenes tienen derechos reservados. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "A marmoset, the animal the body was attributed to after the 2012 Channel 4 documentary. It is a general drawing of this kind of monkey, not to scale, and does not reproduce the Metepec body, whose images are under copyright. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Tom Sutcliffe, The Independent (2 de diciembre de 2012)",
+      "source_en": "UAP Codex drawing, based on: Tom Sutcliffe, The Independent (December 2, 2012)"
     }
   ],
   "sources": [

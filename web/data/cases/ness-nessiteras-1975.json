@@ -83,6 +83,17 @@
       "title_en": "Razdan and Kielar, \"Sonar and Photographic Searches for the Loch Ness Monster: A Reassessment,\" Skeptical Inquirer, Winter 1984-85",
       "description": "La revisión que publicó el retoque de las fotos de la aleta. En la pág. 152 pone lado a lado la foto de la aleta tal como se publicó y la versión procesada en el JPL; las págs. 153-155 cuentan cómo se colocaron el sonar y la cámara en 1972 y en 1975 según testigos entrevistados en 1983 y relatos publicados de miembros de la expedición.",
       "description_en": "The review that reported the retouching of the flipper photos. Page 152 sets the flipper photo as published beside the version processed at JPL; pages 153-155 describe how the sonar and camera were placed in 1972 and 1975 according to witnesses interviewed in 1983 and published accounts by expedition members."
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/ness-nessiteras-1975-esquema.png",
+      "type": "image",
+      "title": "Ilustración · los tamaños que el equipo de Rines dedujo de las fotos",
+      "title_en": "Illustration · the sizes Rines' team inferred from the photos",
+      "description": "Las barras comparan con una persona el largo que se propuso para el animal, el torso y cuello de la foto de 1975 y la aleta de 1972; la parte gris es el margen entre la cifra menor y la mayor. Son estimaciones del equipo, que científicos del Museo de Historia Natural discutieron. El rombo es solo la forma que inspiró el nombre. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "The bars compare a person with the length proposed for the animal, the torso and neck in the 1975 photo and the 1972 flipper; the gray part is the range between the lower and higher figures. These are the team's estimates, which Natural History Museum scientists disputed. The rhombus is only the shape that inspired the name. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Technology Review (marzo-abril de 1976) y Science News (diciembre de 1975)",
+      "source_en": "UAP Codex drawing, based on: Technology Review (March-April 1976) and Science News (December 1975)"
     }
   ],
   "sources": [

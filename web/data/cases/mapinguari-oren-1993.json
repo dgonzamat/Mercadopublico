@@ -77,6 +77,17 @@
       "source_en": "David C. Oren, Goeldiana Zoologia 19, Museu Paraense Emílio Goeldi, 1993; six-page extract from the SciELO and BHL scan at archive.org",
       "license": "CC BY-NC-SA 4.0",
       "fallbackUrl": "https://archive.org/details/Goeldianazoolog19"
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/mapinguari-oren-1993-esquema.png",
+      "type": "image",
+      "title": "Ilustración · el perezoso terrestre que proponía Oren, junto a una persona",
+      "title_en": "Illustration · the ground sloth Oren proposed, next to a person",
+      "description": "El animal se dibuja con los 1,8 metros que da el artículo de 1993, junto a una persona de 1,70 metros. La huella, ampliada, lleva las medidas de las que halló su equipo, unos 28 por 13 cm; la forma del cuerpo y la de la huella son esquemáticas. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "The animal is drawn at the 1.8 meters (5 ft 11 in) given in the 1993 article, next to a person 1.70 meters (5 ft 7 in) tall. The track, enlarged, has the measurements of those his team found, about 28 by 13 cm (11 by 5 inches); the shapes of the body and of the track are schematic. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Oren, Goeldiana Zoologia 19 (1993), y Discover (septiembre de 1999)",
+      "source_en": "UAP Codex drawing, based on: Oren, Goeldiana Zoologia 19 (1993), and Discover (September 1999)"
     }
   ],
   "sources": [

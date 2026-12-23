@@ -78,6 +78,17 @@
       "source_en": "Source: The Biological Bulletin 202: 1-5 (Marine Biological Laboratory, Woods Hole), BioStor copy on archive.org of the Biodiversity Heritage Library scan, licensed by the rights holder under CC BY-NC-SA 3.0 (non-commercial reproduction with attribution, under the same license)",
       "license": "CC BY-NC-SA 3.0",
       "fallbackUrl": "https://archive.org/details/biostor-11092"
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/terranova-globster-2001-esquema.png",
+      "type": "image",
+      "title": "Ilustración · la masa de St. Bernard's junto a una persona",
+      "title_en": "Illustration · the St. Bernard's mass next to a person",
+      "description": "La masa medía unos 5,6 por 5,0 metros, sin cabeza ni cola, con siete u ocho lóbulos en un lado y un fleco de tejido desgastado. El contorno es esquemático y no copia las fotos, que tienen derechos reservados. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "The mass measured about 5.6 by 5.0 meters (18 by 16 feet), with no head or tail, seven or eight lobes on one side and a fringe of frayed tissue. The outline is schematic and does not copy the photos, which are under copyright. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Carr y otros, The Biological Bulletin 202 (2002)",
+      "source_en": "UAP Codex drawing, based on: Carr et al., The Biological Bulletin 202 (2002)"
     }
   ],
   "sources": [

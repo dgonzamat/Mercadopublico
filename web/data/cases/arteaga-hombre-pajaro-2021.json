@@ -75,6 +75,17 @@
       "source_en": "Vanguardia (Saltillo, Coahuila)",
       "description": "La nota del diario de Saltillo sobre la llamada al 911 de un vecino de Bella Unión que dijo haber visto un «hombre pájaro», con las declaraciones del director de Protección Civil de Arteaga, Leonel Martínez Mata, y la respuesta de la Fiscalía General del Estado, que dijo no tener registro de la visita. Se publicó sin firma el 22 de julio de 2021 y enlaza un audio de las declaraciones del director. El texto es del periódico; se enlaza el original, sin copia en el sitio.",
       "description_en": "The Saltillo newspaper's report on the 911 call by a Bella Unión resident who said he had seen a \"bird man,\" with statements by Arteaga's Civil Protection director, Leonel Martínez Mata, and the reply of the state prosecutor's office, which said it had no record of the visit. It was published unsigned on July 22, 2021, and links to an audio clip of the director's statements. The text belongs to the newspaper; the original is linked, with no copy on this site."
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/arteaga-hombre-pajaro-2021-esquema.png",
+      "type": "image",
+      "title": "Ilustración · qué vio el vecino, según él, y qué halló Protección Civil",
+      "title_en": "Illustration · what the caller said he saw, and what Civil Protection found",
+      "description": "La mitad humana y la mitad ave del dibujo siguen la descripción del vecino, que habló de una criatura mitad ave y mitad humana; no dio medidas. Debajo, los tres pasos del aviso, según La Prensa de Coahuila y Vanguardia. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "The human half and the bird half of the drawing follow the caller's account of a creature that was half bird and half human; he gave no measurements. Below are the three steps of the call, according to La Prensa de Coahuila and Vanguardia. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: La Prensa de Coahuila y Vanguardia (julio de 2021)",
+      "source_en": "UAP Codex drawing, based on: La Prensa de Coahuila and Vanguardia (July 2021)"
     }
   ],
   "sources": [

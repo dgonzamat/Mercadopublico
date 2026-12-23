@@ -499,8 +499,11 @@ if (shortBodies.length > 0) {
 // sección del visor en CLAUDE.md); el conteo deja el progreso medible y
 // prioriza Tier S→A→B, mismo patrón que E13.
 
+// Una ilustración hecha con código (`<id>-esquema.*`, solo críptidos, 23 dic
+// 2026) no cuenta: no es material del caso y no debe esconder el hueco.
+const esIlustracion = (d) => /-esquema\.(png|jpe?g)$/i.test(d.src || "");
 const hasVisualAsset = (c) =>
-  (Array.isArray(c.documents) && c.documents.some((d) => d.type !== "link")) ||
+  (Array.isArray(c.documents) && c.documents.some((d) => d.type !== "link" && !esIlustracion(d))) ||
   (c.primaryDocument && (c.primaryDocument.url || c.primaryDocument.href)) ||
   (c.featuredDoc && c.featuredDoc.url);
 
