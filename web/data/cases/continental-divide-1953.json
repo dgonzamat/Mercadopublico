@@ -1,0 +1,133 @@
+{
+  "id": "continental-divide-1953",
+  "num": 782,
+  "name": "Continental Divide · luz rojiza y señal lenta en un radar militar",
+  "seoTitle": "Ovni de Continental Divide, Nuevo México, 1953: radar y luz",
+  "name_en": "Continental Divide · a reddish light and a slow radar contact",
+  "seoTitle_en": "Continental Divide UFO, New Mexico, 1953: light and radar",
+  "year_start": 1953,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 35.39,
+    "lng": -108.35,
+    "place": "Estación de radar de Continental Divide, Nuevo México, EE. UU.",
+    "place_en": "Continental Divide radar station, New Mexico, U.S.",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "planeta_estrella",
+  "posterior": {
+    "mundano_natural": 0.75,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.18
+  },
+  "probability": 21,
+  "summary": "La noche del 26 de enero de 1953, un soldado de una estación de radar de Nuevo México vio al oeste una luz muy brillante, blanca y rojiza, que pasó detrás de un cerro y volvió a verse. Cuando entró a contarlo, los operadores ya tenían en la pantalla una señal sin identificar en la misma dirección, a unas 9 millas (14 km). Las dos observaciones duraron, con interrupciones, 45 minutos. La Fuerza Aérea archivó el caso como desconocido y, más de diez años después, lo atribuyó a Venus y a un efecto del tiempo en el radar. Venus se ponía justo allí y a esa hora, pero no pudo verse durante los 45 minutos.",
+  "summary_en": "On the night of January 26, 1953, an airman at a radar station in New Mexico saw a very bright, reddish-white light to the west that passed behind a hill and came back into view. When he went in to report it, the operators already had an unidentified contact on the scope in the same direction, about 9 miles away. Both observations lasted 45 minutes, with interruptions. The Air Force filed the case as unknown and, more than ten years later, put it down to Venus and a weather effect on the radar. Venus was setting right there at that hour, but it could not have been in view for all 45 minutes.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/continental-divide-1953-radar.jpg",
+      "type": "image",
+      "title": "Recorrido de la señal del radar, 26 de enero de 1953",
+      "title_en": "Track of the radar contact, January 26, 1953",
+      "description": "Trazado que acompaña al formulario del radar. La señal empieza a 9 millas al oeste (04:15 GMT, las 21:15 locales), se aleja hasta unas 18, gira al norte y vuelve hacia la estación, donde se pierde a las 05:00 GMT (22:00). Es un dibujo hecho después: el formulario dice que no se guardó un registro permanente del recorrido.",
+      "description_en": "Plot attached to the radar form. The contact starts 9 miles to the west (0415 GMT, 9:15 p.m. local time), moves out to about 18, turns north and comes back toward the station, where it is lost at 0500 GMT (10 p.m.). It was drawn afterward: the form says no permanent record of the track was made.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 26)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 26)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-01-9545247-ContinentalDivide-NewMexico"
+    },
+    {
+      "role": "prueba",
+      "src": "/pursue/continental-divide-1953-dibujos.jpg",
+      "type": "image",
+      "title": "Los dibujos de los dos soldados que vieron la luz",
+      "title_en": "The drawings by the two airmen who saw the light",
+      "description": "Respuestas a la pregunta 20 de los cuestionarios del 5 de febrero de 1953, juntas en una sola imagen. En los dos dibujos la luz baja hacia un cerro desde A, pasa por detrás y reaparece más arriba, hacia B. En el segundo se lee «Dropped behind hill», «cayó detrás del cerro».",
+      "description_en": "Answers to question 20 of the questionnaires of February 5, 1953, joined in a single image. In both drawings the light drops toward a hill from A, passes behind it and reappears higher up, toward B. The second one is labeled \"Dropped behind hill.\"",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (pp. 9 y 18)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (pp. 9 and 18)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-01-9545247-ContinentalDivide-NewMexico"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/continental-divide-1953-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente de Blue Book de Continental Divide: tarjetas, informe, radar, cuestionarios y análisis",
+      "title_en": "Blue Book file on Continental Divide: cards, report, radar, questionnaires and analysis",
+      "description": "Extracto de 21 de las 35 páginas, puestas en orden de lectura: las dos tarjetas con conclusiones distintas, el mensaje del 28 de enero, el informe del teniente Glen D. Parrish, el formulario del radar, parte de los dos cuestionarios y los análisis de Blue Book. El archivo original tacha los nombres de los soldados en los cuestionarios; donde quedaron a la vista se taparon aquí.",
+      "description_en": "An extract of 21 of the 35 pages, in reading order: the two cards with different conclusions, the message of January 28, the report by Lt. Glen D. Parrish, the radar form, part of the two questionnaires and Blue Book's analyses. The original file blacks out the airmen's names on the questionnaires; where they were left showing, they have been covered here.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-01-9545247-ContinentalDivide-NewMexico"
+    }
+  ],
+  "whatHappened": "A comienzos de 1953, la Fuerza Aérea tenía una estación de radar cerca de Continental Divide, un pueblo del noroeste de Nuevo México, a unos 7.500 pies (2.300 m) de altitud. La operaba el escuadrón 769, que vigilaba el tráfico aéreo de la región.\n\nEl 26 de enero, a las 21:15, un soldado que estaba en la puerta trasera del edificio de operaciones vio al oeste una luz muy brillante, de un blanco rojizo. Le calculó unas diez millas (16 km). «Al principio pensé que era una estrella», escribió después. La luz bajó hasta quedar detrás de un cerro, volvió a aparecer y le pareció que iba muy despacio hacia el norte.\n\nEntró a contárselo a su jefe de turno. Este y otro soldado le dijeron que ya tenían en el radar una señal sin identificar, unas 9 millas (14 km) al oeste. Aparecía a ratos y era más grande y brillante que la de un avión corriente, aunque de contorno borroso. Se alejaba despacio hacia el oeste.\n\nEl jefe de turno salió a mirar y vio la luz al oeste-noroeste. Le pareció ovalada; pasó del blanco intenso a un rojo apagado, casi de sangre, y se fue haciendo más débil hasta desaparecer. Volvió a la pantalla y salió varias veces más. Según el informe, la luz y la señal se vieron, con interrupciones, hasta las 22:00. Ningún otro radar las detectó y nadie envió un avión a investigar.\n\nDos días más tarde, la 34.ª División Aérea, de la que dependía la estación, avisó por mensaje a Washington y al centro de inteligencia técnica de la Fuerza Aérea, en Ohio. Allí trabajaba el Proyecto Blue Book, encargado de estudiar estos avisos, que pidió más datos. El 5 de febrero, los dos soldados que habían visto la luz rellenaron un cuestionario, y el 10 el teniente Glen D. Parrish, director de inteligencia de la división, firmó el informe completo.\n\nParrish buscó un globo meteorológico. El único que podía haberse acercado salió de Winslow, en Arizona, a las 20:00. Lo descartó porque el viento venía del oeste y el objeto se había movido contra él, porque un globo así no solía salir en ese radar y porque su linterna no se vería como una luz grande a nueve millas. «No hay explicación conocida para esta observación», concluyó.",
+  "whatHappened_en": "In early 1953 the Air Force had a radar station near Continental Divide, a small community in northwestern New Mexico, at an elevation of about 7,500 feet. It was run by the 769th squadron, which kept watch on air traffic in the region.\n\nAt 9:15 p.m. on January 26, an airman standing at the back door of the operations building saw a very bright, reddish-white light to the west. He put it about ten miles away. \"At first I thought it was a star,\" he later wrote. The light sank until it was behind a hill, came back into view and seemed to him to be moving very slowly north.\n\nHe went in to tell his crew chief. The chief and another airman told him they already had an unidentified contact on the radar, about 9 miles to the west. It came and went, and it was larger and brighter than that of an ordinary aircraft, though fuzzy at the edges. It was moving slowly away to the west.\n\nThe crew chief went out to look and saw the light to the west-northwest. It looked oval to him; it went from bright white to a dull, almost blood-like red and grew fainter until it was gone. He returned to the scope and went out several more times. According to the report, the light and the contact were seen on and off until 10 p.m. No other radar picked them up, and no aircraft was sent to investigate.\n\nTwo days later the 34th Air Division, which was in charge of the station, sent a message to Washington and to the Air Force's technical intelligence center in Ohio. That was the home of Project Blue Book, which studied these reports, and it asked for more information. On February 5 the two airmen who had seen the light filled out questionnaires, and on February 10 Lt. Glen D. Parrish, the division's director of intelligence, signed the full report.\n\nParrish looked for a weather balloon. The only one that could have come near had been released at Winslow, Arizona, at 8 p.m. He ruled it out because the wind was from the west and the object had moved against it, because that radar did not normally detect such balloons, and because the balloon's flashlight would not look like a large light nine miles away. \"There is no known explaination for this observation,\" he concluded (his spelling).",
+  "whyMatters": "Blue Book elogió el informe como el más completo que había recibido. Aun así, dio al caso dos respuestas opuestas. En julio de 1953 lo dejó como «desconocido», a la espera de unos datos del tiempo. La segunda tarjeta, en un impreso editado en septiembre de 1963, dice «Venus» para la luz y tiempo atmosférico para el radar. El expediente no muestra ningún análisis nuevo que explique el cambio.\n\nVenus explica bien el comienzo. Según un cálculo con las coordenadas de la estación y la hora del informe, a las 21:15 el planeta estaba a un grado sobre el horizonte, casi exactamente al oeste. Era el astro más brillante del cielo, aparte de la Luna. Los testigos señalaron el oeste, y la altura que dieron, 2.000 pies a unas diez millas, equivale a solo dos grados sobre el horizonte. Un astro tan bajo se ve enrojecido, parpadea y acaba detrás de los cerros.\n\nLo que Venus no explica es el resto. Se puso hacia las 21:21, y a las 22:00 llevaba más de media hora oculto. Tampoco pudo reaparecer más arriba, como lo dibujaron los dos soldados. Los propios analistas de Blue Book consideraron la idea en 1953, y les pareció demasiada coincidencia que el radar fallara a la vez y en la misma dirección. Alguien anotó además a mano que las nubes habrían hecho difícil ver una estrella.\n\nEl radar tampoco cierra el caso. Un especialista del centro técnico sospechó de las condiciones del tiempo, quizá de nubes cargadas de hielo, porque la señal era grande y lenta. No llegó a una opinión firme, y Blue Book objetó que la capa de aire caliente que podía engañar al radar estaba demasiado alta. La señal, además, se movía contra un viento de unas 35 millas por hora, algo extraño en una nube.\n\nLas cifras del propio informe no encajan entre sí. Atribuye a la señal entre 12 y 15 millas por hora, pero el recorrido dibujado suma unas 30 millas en 45 minutos, el equivalente a 40 por hora. Tampoco está claro que la luz y la señal fueran lo mismo. Coinciden en la hora y en la dirección inicial. La señal llegó a estar casi 30 grados al norte del oeste, y los testigos dieron 9 grados al final. Las 9 millas que anotaron en los cuestionarios coinciden con la distancia del radar, que ya conocían.\n\nEl caso muestra cómo una luz y un radar pueden parecer una sola prueba cuando los observadores se avisan entre ellos. Tres semanas después, en Míchigan, Venus volvió a ponerse mientras otra estación seguía una señal en su radar: [[port-austin-1953]].",
+  "whyMatters_en": "Blue Book praised the report as the most complete it had ever received. Even so, it gave the case two opposite answers. In July 1953 it left it as \"unknown,\" pending some weather data. The second card, on a form printed in September 1963, says \"Venus\" for the light and weather for the radar. The file shows no new analysis to explain the change.\n\nVenus explains the beginning well. By a calculation from the station's coordinates and the time in the report, at 9:15 p.m. the planet was one degree above the horizon, almost exactly due west. It was the brightest thing in the sky apart from the Moon. The witnesses pointed west, and the height they gave, 2,000 feet at about ten miles, works out to only two degrees above the horizon. A planet that low looks reddened, flickers and ends up behind the hills.\n\nWhat Venus does not explain is the rest. It set at about 9:21, and by 10 p.m. it had been down for more than half an hour. Nor could it have reappeared higher up, as both airmen drew it. Blue Book's own analysts considered the idea in 1953 and thought it too much of a coincidence for the radar to go wrong at the same time and in the same direction. Someone also noted by hand that the clouds would have made it difficult to see a star.\n\nThe radar does not settle the case either. A specialist at the technical center suspected weather conditions, perhaps ice-laden clouds, because the contact was large and slow. He gave no firm opinion, and Blue Book objected that the layer of warm air that could have fooled the radar was too high. The contact was also moving against a wind of about 35 miles per hour, which would be odd for a cloud.\n\nThe report's own figures do not fit together. It gives the contact a speed of 12 to 15 miles per hour, but the track as drawn adds up to about 30 miles in 45 minutes, or 40 miles per hour. Nor is it clear that the light and the contact were the same thing. They match in time and in initial direction. The contact ended up as much as 30 degrees north of west, while the witnesses gave 9 degrees at the end. The 9 miles they entered on the questionnaires matches the radar's distance, which they already knew.\n\nThe case shows how a light and a radar can look like a single piece of evidence when the observers are alerting one another. Three weeks later, in Michigan, Venus was setting again while another station followed a contact on its radar: [[port-austin-1953]].",
+  "evidence": [
+    "Mensaje de la 34.ª División Aérea, 28 de enero de 1953 (p. 32 del archivo original, cuyos números se citan aquí): objeto en forma de bola, con blanco, rojo sangre y verde mezclados; movimientos «espasmódicos» y desaparición «como una luz que se apaga». Da el tiempo por despejado; el informe del 10 de febrero habla de nubes altas y finas y otras bajas y dispersas, y el formulario del radar, de una capa baja con claros (p. 24).",
+    "Informe del teniente Parrish, 10 de febrero de 1953 (pp. 2 a 5): nombra como fuentes a los tres soldados. La luz la vieron dos, y la señal, el jefe de turno y otro soldado. Altitud estimada de la señal, de 10.000 a 15.000 pies sobre el nivel del mar.",
+    "Cuestionarios de los dos testigos, 5 de febrero (pp. 6 a 11 y 13 a 22): dirección de 270 grados al aparecer y 279 al desaparecer, aunque los dos marcaron también «suroeste» al principio, y uno de ellos también al final; 45 minutos; ninguna estrella a la vista y luz de Luna tenue. Uno dijo haber visto antes algo parecido «casi en las mismas condiciones».",
+    "Los papeles no coinciden sobre los puestos: el informe llama jefe de turno al soldado que miraba el radar, pero en los cuestionarios se da ese cargo el que vigilaba la puerta trasera (pp. 2, 14, 19 y 22).",
+    "Formulario del radar (pp. 24 y 25), sin firma: modelo AN/FPS-3, señal borrosa, de tamaño constante y mayor que la de un avión; sin averías, interferencias ni signos de propagación anómala, y ningún otro avión en la zona. No se guardó registro permanente del recorrido.",
+    "Recorrido de la señal (pp. 3 y 26): de 9 a 18 millas al oeste, unas 10 al norte y regreso con rumbo 128 grados hasta cerca del punto inicial. Los análisis de Blue Book (pp. 23 y 28) dicen, en cambio, que se perdió a 18 millas.",
+    "Globo de Winslow: según un cálculo con la distancia (unas 130 millas) y el viento del informe (30 nudos del oeste), en una hora y cuarto habría recorrido unas 43 millas, un tercio del camino.",
+    "Venus, según efemérides calculadas con PyEphem para 35,39° N, 108,35° O y 7.500 pies: a las 21:15, dirección 267 grados, altura 1,1 grados con refracción, magnitud −4,2; puesta a las 21:21 en un horizonte llano. La Luna, casi llena, estaba a 74 grados de altura."
+  ],
+  "evidence_en": [
+    "Message from the 34th Air Division, January 28, 1953 (p. 32 of the original file, whose numbers are cited here): ball-shaped object, with white, blood red and green intermingling; it \"moved spasmodically\" and disappeared like a light being turned off. It gives the weather as clear; the February 10 report speaks of high thin overcast and lower scattered clouds, and the radar form of \"low broken overcast\" (p. 24).",
+    "Report by Lt. Parrish, February 10, 1953 (pp. 2–5): it names the three airmen as its sources. Two saw the light; the crew chief and another airman saw the contact. Estimated altitude of the contact, 10,000 to 15,000 feet above sea level.",
+    "Questionnaires from the two witnesses, February 5 (pp. 6–11 and 13–22): direction 270 degrees on appearing and 279 on disappearing, although both also circled \"southwest\" for the start, and one of them for the end as well; 45 minutes; no stars visible and dull moonlight. One said he had seen something similar before, \"under almost the same conditions.\"",
+    "The papers disagree about the jobs: the report calls the airman watching the radar the crew chief, but on the questionnaires it is the one guarding the back door who gives himself that title (pp. 2, 14, 19 and 22).",
+    "Radar form (pp. 24 and 25), unsigned: model AN/FPS-3; fuzzy contact of constant size, larger than an aircraft's; no faults, interference or signs of anomalous propagation, and no other aircraft in the area. No permanent record of the track was made.",
+    "Track of the contact (pp. 3 and 26): from 9 to 18 miles west, about 10 north, then back on a heading of 128 degrees to near the starting point. Blue Book's analyses (pp. 23 and 28) say instead that it was lost at 18 miles.",
+    "Winslow balloon: by a calculation from the distance (about 130 miles) and the wind in the report (30 knots from the west), in an hour and a quarter it would have covered some 43 miles, a third of the way.",
+    "Venus, from ephemerides computed with PyEphem for 35.39° N, 108.35° W and 7,500 feet: at 9:15 p.m., direction 267 degrees, altitude 1.1 degrees with refraction, magnitude −4.2; setting at 9:21 p.m. on a flat horizon. The Moon, nearly full, was 74 degrees up."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1953-01-9545247, «Continental Divide, New Mexico» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-01-9545247, \"Continental Divide, New Mexico\" (archive.org)",
+      "url": "https://archive.org/details/1953-01-9545247-ContinentalDivide-NewMexico",
+      "note": "35 páginas. Tarjetas, pp. 1 y 27; informe, pp. 2 a 5; cuestionarios, pp. 6 a 11 y 13 a 22; nota de los especialistas, pp. 12 y 31; análisis, pp. 23 y 28 a 30; radar, pp. 24 a 26; mensajes, pp. 32 a 35.",
+      "note_en": "35 pages. Cards, pp. 1 and 27; report, pp. 2–5; questionnaires, pp. 6–11 and 13–22; specialists' memo, pp. 12 and 31; analyses, pp. 23 and 28–30; radar, pp. 24–26; messages, pp. 32–35."
+    },
+    {
+      "name": "NICAP, cronología de 1953",
+      "name_en": "NICAP, 1953 chronology",
+      "url": "https://www.nicap.org/chronos/1953fullrep.htm",
+      "note": "Reproduce la descripción del suceso que escribió Blue Book en 1953, sin su conclusión.",
+      "note_en": "Reproduces the description of the event that Blue Book wrote in 1953, without its conclusion."
+    },
+    {
+      "name": "Wikipedia, «Continental Divide Air Force Station»",
+      "name_en": "Wikipedia, \"Continental Divide Air Force Station\"",
+      "url": "https://en.wikipedia.org/wiki/Continental_Divide_Air_Force_Station",
+      "note": "Solo para la situación de la estación: 35°23′ N, 108°21′ O, al oeste de Thoreau.",
+      "note_en": "Used only for the station's position: 35°23′ N, 108°21′ W, west of Thoreau."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book en el impreso de 1963 concluye «Astro (VENUS) (RADAR/WX)» (p. 1), y una copia del análisis lleva a mano «Venus» y «Anomalous propagation» (p. 30). La clase cubre solo la luz. A favor: a las 21:15 Venus estaba a un grado sobre el horizonte, casi al oeste, y un testigo creyó ver una estrella. En contra: se puso hacia las 21:21, los testigos dicen que reapareció más arriba y que duró 45 minutos, y en 1953 Blue Book escribió que una duración así eliminaba una solución astronómica, «como una estrella» (p. 28), y dio poco peso a la idea de Venus (p. 29). La señal del radar queda sin causa probada.",
+    "en": "The Blue Book card on the 1963 form concludes \"Astro (VENUS) (RADAR/WX)\" (p. 1), and one copy of the analysis has \"Venus\" and \"Anomalous propagation\" written in by hand (p. 30). The class covers only the light. In favor: at 9:15 p.m. Venus was one degree above the horizon, almost due west, and one witness first took it for a star. Against: it set at about 9:21, the witnesses say it reappeared higher up and lasted 45 minutes, and in 1953 Blue Book wrote that such a long sighting eliminated an astronomical solution, \"such as a star\" (p. 28), and gave the Venus idea little weight (p. 29). The radar contact has no proven cause.",
+    "source": "Project Blue Book, expediente 1953-01-9545247 (tarjeta, p. 1; análisis, pp. 28 a 30)",
+    "source_en": "Project Blue Book, file 1953-01-9545247 (card, p. 1; analyses, pp. 28–30)",
+    "url": "https://archive.org/details/1953-01-9545247-ContinentalDivide-NewMexico"
+  },
+  "evidenceReviewed": "2026-12-23"
+}
