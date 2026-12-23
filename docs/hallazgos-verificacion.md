@@ -1945,3 +1945,42 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | hodag-1893 | atribución | MEDIA: el cobertizo de la casa confundido con la carpa de la feria | no |
 | hodag-1893 | omisión | MEDIA: dos notas de 1894 sin Shepard | no |
 | hodag-1893 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| hickam-1949 | omisión | MEDIA: los aeródromos militares consultados no tenían aviones en ese punto; suelta de aparatos de prueba «Unknown» | no |
+| hickam-1949 | cifra/hora | BAJA: 15 minutos a la vista frente a los 28 que suman las horas | no |
+| hickam-1949 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| monte-hood-1949 | atribución | MEDIA: el giro lo cuenta el capitán y no «los testigos» | no |
+| monte-hood-1949 | omisión | MEDIA: la policía informó de bengalas en una zona amplia al este y al norte de Portland | no |
+| monte-hood-1949 | cifra/hora | BAJA: el mismo escrito da rumbo 50 y «hacia el sudeste» | no |
+| monte-hood-1949 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| hermanas-1952 | omisión | MEDIA: Menzel propone globos, pero admite que la explicación «remains unknown»; reparto bajado | no |
+| hermanas-1952 | cifra/hora | MEDIA: el mapa marca los objetos a unas 25 y 30 millas, no a las dos del texto | no |
+| hermanas-1952 | omisión | MEDIA: el orden del segundo episodio cambia entre las dos hojas del piloto | no |
+| hermanas-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| ladd-f94-1952 | omisión | ALTA: los croquis sitúan A y B en extremos opuestos de las pistas y el del globo parece decir «Descent» | no |
+| ladd-f94-1952 | cifra/hora | MEDIA: rumbo 060 magnético es casi este verdadero, no nordeste | no |
+| ladd-f94-1952 | clasificación | MEDIA: el informe dice que no se conocía actividad que lo explicara; mundano de .88 a .80 | no |
+| ladd-f94-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| honshu-f84-1953 | cifra/hora | MEDIA: el rumbo 330 se anotó dos veces, a 20 minutos una de otra; mundano de .80 a .74 | no |
+| honshu-f84-1953 | atribución | MEDIA: la regla de Hynek sobre un solo observador es de la carta entera, no la razón de este caso | no |
+| honshu-f84-1953 | omisión | MEDIA: el piloto dio la vuelta con la luz casi fuera de la vista; no desapareció sin más | no |
+| honshu-f84-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| miho-1954 | atribución | ALTA: el catálogo de NICAP es de Brad Sparks, no de Don Berliner | no |
+| miho-1954 | omisión | ALTA: el telegrama da dos descripciones del cielo que no coinciden | no |
+| miho-1954 | omisión | ALTA: la nube «moved from a southerly heading», dudoso frente al viento del oeste | no |
+| miho-1954 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| bunyip-craneo-1846 | omisión | ALTA: la Biblioteca Nacional de Australia da el cráneo por desaparecido | no |
+| bunyip-craneo-1846 | atribución | ALTA: la carta del Herald no es de un viajero anónimo; la firma W. H. Hovell | no |
+| bunyip-craneo-1846 | omisión | MEDIA: Macleay admitió diferencias con el caballo y daños de dientes en el cráneo | no |
+| bunyip-craneo-1846 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| ornitorrinco-1799 | atribución | ALTA: el argumento de Home sobre el pico y las aves estaba mal leído | no |
+| ornitorrinco-1799 | cifra/hora | MEDIA: 1797 es la fecha de la crónica de Collins, no la del dibujo de Hunter | no |
+| ornitorrinco-1799 | omisión | MEDIA: Banks mandó una de las dos pieles a Blumenbach | no |
+| ornitorrinco-1799 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| osborne-serpiente-marina-1877 | atribución | ALTA: Bartlett y Lee concluyeron que era un animal desconocido; ordinaria de .68 a .60 | no |
+| osborne-serpiente-marina-1877 | cifra/hora | ALTA: la altura de las aletas encaja con Haynes y no con Moore (7 a 8 pies) | no |
+| osborne-serpiente-marina-1877 | omisión | MEDIA: Buckland anotó que el tiburón peregrino es frecuente en el Mediterráneo | no |
+| osborne-serpiente-marina-1877 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| jacko-yale-1884 | atribución | MEDIA: el Guardian dice que engañaron al Colonist; Nickell, que lo inventó su reportero; fraude de .90 a .82 | no |
+| jacko-yale-1884 | ausencia | MEDIA: la falta de declaraciones se apoyaba en unos pocos números del diario | no |
+| jacko-yale-1884 | omisión | MEDIA: el cuidador George Tilbury existió | no |
+| jacko-yale-1884 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |

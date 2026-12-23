@@ -160,7 +160,9 @@ Tercera tanda del 23 dic 2026, con ficha: Goose Bay 1948 (772, `1948-10-6387484`
 
 Cuarta tanda del 23 dic 2026, con ficha: Continental Divide 1953 (782, `1953-01-9545247`), Artesia 1951 (783, `1952-01-6309903`), Holloman 1948 (784, `1948-04-9670311` y `9670313`), Tyndall 1961 (785, `1961-05-8684555`), Naha 1953 (786, `1953-02-9551193`) y Erding 1952 (787, `1952-10-9169463`). Los críptidos 788-791 están en `inventario-criptidos.md`.
 
-El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 340 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Rapid City (jul 1952, `8580672`), Hickam (ene 1949, `6792163`), Suwon (ene 1953, `9544858`), Misawa (ene 1953, `9543791`, F-94 con radar) y Clark (nov 1948, `6387673`).
+Quinta tanda del 23 dic 2026, con ficha: Hickam 1949 (792, `1949-01-6792163`), Monte Hood 1949 (793, `1949-07-6311112`), Hermanas 1952 (794, `1952-08-8769346`), base Ladd 1952 (795, `1952-12-9170248`), Honshu 1953 (796, `1953-03-6384493`) y Miho 1954 (797, `1954-10-8727973`). Leídos y dejados fuera: Suwon (la Fuerza Aérea lo da por avión probable), Clark (estallido de artillería antiaérea) y Rapid City (bombas de destello). Los críptidos 798-801 están en `inventario-criptidos.md`.
+
+El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 340 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Misawa (ene 1953, `9543791`, F-94 con radar), Misawa y noroeste de Hokkaido (mar 1953, `9556159`), Mankato (nov 1951, `6308664`) y Fukuoka (abr 1953, `6384545`).
 
 ## Barrido diario del 22 dic 2026
 

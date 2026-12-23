@@ -1,0 +1,126 @@
+{
+  "id": "monte-hood-1949",
+  "num": 793,
+  "name": "Monte Hood · luces rojas que un avión de línea intentó alcanzar",
+  "seoTitle": "Ovni del monte Hood, Oregón, 1949: luces y bengalas",
+  "name_en": "Mount Hood · red lights that an airliner tried to chase",
+  "seoTitle_en": "Mount Hood UFO, Oregon, 1949: the lights and the flares",
+  "year_start": 1949,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 45.5,
+    "lng": -122.2,
+    "place": "Entre Portland y el monte Hood, Oregón, EE. UU.",
+    "place_en": "Between Portland and Mount Hood, Oregon, U.S.",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "luces_tierra",
+  "objectDetail": "bengala",
+  "classBasis": {
+    "es": "La causa la nombró la prensa dos días después. Myron Weygandt, presidente de la escalada que la Legión Americana hizo esa noche al monte Hood, contó a Associated Press que los escaladores lanzaron 15 bengalas rojas, blancas y verdes, un cohete y varias bombas de luz hacia la hora del aviso. Él y la policía de Hood River insistieron en que eso vieron los pilotos y la torre. Se le opone que el capitán describió un objeto con dos luces rojas que siguió a su avión, giró y se alejó. La torre lo situó junto al río Columbia, y la policía habló de bengalas en una zona amplia al este y al norte de Portland. Blue Book lo dejó como «Unidentified» en un expediente que no menciona la escalada.",
+    "en": "The press named the cause two days later. Myron Weygandt, chairman of the American Legion's climb of Mount Hood that night, told the Associated Press that the climbers set off 15 red, white and green flares, a rocket and a few light bombs at about the time of the report. He and the Hood River police insisted that this was what the pilots and the tower saw. Against it, the captain described an object with two red lights that followed his plane, turned and pulled away. The tower placed it beside the Columbia River, and police spoke of flares over a wide area east and north of Portland. Blue Book left it \"Unidentified\" in a file that does not mention the climb.",
+    "source": "The Oregon Statesman, 2 de agosto de 1949, p. 1 (AP), y Capital Journal, 1 de agosto de 1949, p. 2 (AP)",
+    "source_en": "The Oregon Statesman, August 2, 1949, p. 1 (AP), and Capital Journal, August 1, 1949, p. 2 (AP)",
+    "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1949-08-02/ed-1/seq-1/"
+  },
+  "posterior": {
+    "mundano_natural": 0.82,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.11
+  },
+  "probability": 14,
+  "summary": "La noche del 30 de julio de 1949, la torre del aeropuerto de Portland, en Oregón, vio al este dos luces rojas y una blanca que parecían flotar y soltar bengalas. Pensó en un avión en apuros y puso a esperar a cuatro vuelos. El capitán de uno de Northwest Airlines quiso alcanzarlas, y le pareció que se alejaban con facilidad hacia el sudeste. La Fuerza Aérea dejó el caso sin identificar. Dos días después, el jefe de una escalada al monte Hood contó a la prensa que su grupo había lanzado esa noche 15 bengalas rojas, blancas y verdes. El expediente oficial no lo menciona.",
+  "summary_en": "On the night of July 30, 1949, the control tower at Portland airport, Oregon, saw two red lights and a white one to the east that seemed to hover and drop flares. It thought of a plane in trouble and put four flights on hold. The captain of a Northwest Airlines flight tried to catch them, and they seemed to pull away easily to the southeast. The Air Force left the case unidentified. Two days later, the head of a Mount Hood climb told the press that his group had set off 15 red, white and green flares that night. The official file does not mention it.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/monte-hood-1949-informe.jpg",
+      "type": "image",
+      "title": "El relato del capitán en el informe de la Fuerza Aérea, 1 de agosto de 1949",
+      "title_en": "The captain's account in the Air Force report, August 1, 1949",
+      "description": "Tercera página del informe del centro de servicio de vuelo de la base McChord, firmado dos días después del suceso. Recoge lo que contaron el capitán de Northwest y un instructor de vuelo de Troutdale, y lo que respondió el piloto de un bombardero B-29 que pasó por la zona. Los nombres están tachados en el original.",
+      "description_en": "Third page of the report by the flight service center at McChord Air Force Base, signed two days after the event. It records what the Northwest captain and a flight instructor at Troutdale said, and what the pilot of a B-29 bomber passing through the area answered. The names are blacked out in the original.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 11)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 11)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1949-07-6311112-Mt-Hood-Oregon-416-"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/monte-hood-1949-bluebook.pdf",
+      "type": "pdf",
+      "title": "Tarjeta, informe de McChord y versión recogida por la Marina, agosto de 1949",
+      "title_en": "Card, McChord report and the Navy's version, August 1949",
+      "description": "Once de las 12 páginas del expediente: la tarjeta con «Unidentified», el informe del 1 de agosto, el escrito de la Marina del 4 de agosto y su reenvío del día 9, el resumen del caso y las dos hojas del primer mensaje, muy borrosas. Falta la primera página del formulario. Se taparon los nombres que el original tacha en unas páginas y deja a la vista en otras.",
+      "description_en": "Eleven of the file's 12 pages: the card reading \"Unidentified,\" the August 1 report, the Navy's paper of August 4 and its forwarding on August 9, the case summary and the two sheets of the first message, very faint. The first page of the form is left out. Names that the original blacks out on some pages and leaves visible on others have been covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1949-07-6311112-Mt-Hood-Oregon-416-"
+    }
+  ],
+  "whatHappened": "La noche del sábado 30 de julio de 1949 estaba despejada en el norte de Oregón. Hacia las 21:00, la torre del aeropuerto de Portland avisó de un objeto con dos luces rojas y una blanca. Parecía flotar justo al sur del río Columbia, en el punto donde lo cruzaban unas líneas eléctricas. Soltó lo que parecían dos bengalas blancas y dio la impresión de acercarse a la ciudad.\n\nLos operadores creyeron que podía ser un avión en emergencia y dejaron en espera, sobre el aeropuerto, a cuatro vuelos comerciales. Según el informe de la Fuerza Aérea, los pilotos de los cuatro vieron el objeto.\n\nUno de los aviones que llegaban era un Martin 202 de Northwest Airlines que venía de Yakima, en el estado de Washington. El expediente tacha el nombre de su capitán. A las 21:10, poco después de pasar Stevenson, a orillas del Columbia, notó algo que parecía un avión con dos luces rojas y una blanca. No era la iluminación normal de una aeronave, así que lo observó con atención. Estaba detrás de él, un poco a la izquierda, y mantuvo esa posición hasta Troutdale, al este de Portland.\n\nAllí oyó por radio que la torre hacía esperar a otros aviones por un objeto que soltaba bengalas. Dio media vuelta e intentó alcanzarlo a 210 millas por hora (340 km/h). El objeto giró hacia el sudeste y pareció alejarse de él con bastante facilidad.\n\nUn instructor de vuelo que volaba en Troutdale lo vio a unas 20 millas (32 km) al este, algo más alto que él. A las 21:30 pasó sobre Portland un bombardero B-29, el único avión de la Fuerza Aérea en la zona. Su piloto declaró que no había soltado bengalas ni había visto nada raro. Para entonces, tras una media hora, el objeto había desaparecido hacia el este.\n\nLa Marina recogió otra versión. En ella, el capitán dice que las luces podían ser dos o tres aviones muy juntos, aunque las rojas estaban en el lado equivocado. Cuenta también que un controlador creyó que era un helicóptero y lo iluminó con el reflector del aeropuerto para guiarlo. El objeto se marchó entonces a gran velocidad.\n\nLa historia salió enseguida en los diarios. Associated Press contó que el capitán y su copiloto habían visto caer bengalas blancas y rojas. Un piloto de United Airlines vio señales parecidas cuando volaba cerca de Salem, al sur de Portland. Según el Oregonian, el diario de la ciudad, la Fuerza Aérea pidió a los tres que no hablaran más del asunto.\n\nEl 1 de agosto apareció una explicación. Myron Weygandt presidía una escalada al monte Hood organizada por la Legión Americana, una asociación de veteranos. Dijo que los escaladores habían lanzado 15 bengalas rojas, blancas y verdes, un cohete y varias bombas de luz hacia la misma hora, y que otros años también se habían visto desde Portland.",
+  "whatHappened_en": "The night of Saturday, July 30, 1949, was clear in northern Oregon. At about 9:00 p.m., the control tower at Portland airport reported an object with two red lights and one white one. It seemed to hover just south of the Columbia River, at the point where some power lines crossed it. It dropped what looked like two white flares and gave the impression of moving closer to the city.\n\nThe operators thought it might be a plane in an emergency and held four airliners over the airport. According to the Air Force report, the pilots of all four saw the object.\n\nOne of the planes coming in was a Northwest Airlines Martin 202 from Yakima, Washington. The file blacks out its captain's name. At 9:10, shortly after passing Stevenson, on the Columbia, he noticed what looked like a plane with two red lights and one white one. That was not normal aircraft lighting, so he watched it closely. It was behind him, slightly to the left, and it held that position as far as Troutdale, east of Portland.\n\nThere he heard on the radio that the tower was holding other planes because of an object dropping flares. He turned around and tried to reach it at 210 miles per hour. The object turned southeast and seemed to pull away from him quite easily.\n\nA flight instructor who was flying at Troutdale saw it about 20 miles to the east, a little higher than he was. At 9:30 a B-29 bomber, the only Air Force plane in the area, passed over Portland. Its pilot stated that he had not dropped flares or seen anything unusual. By then, after about half an hour, the object had disappeared to the east.\n\nThe Navy recorded another version. In it, the captain says the lights could have been two or three planes flying very close together, although the red ones were on the wrong side. He also said that a controller took the object for a helicopter and turned the airport spotlight on it to guide it in. The object then left at high speed.\n\nThe story quickly reached the newspapers. The Associated Press said that the captain and his co-pilot had seen white and red flares fall. A United Airlines pilot saw similar signals while flying near Salem, south of Portland. According to the Oregonian, the city's newspaper, the Air Force asked all three to say no more about it.\n\nOn August 1 an explanation appeared. Myron Weygandt was chairman of a Mount Hood climb organized by the American Legion, a veterans' association. He said the climbers had set off 15 red, white and green flares, a rocket and a few light bombs at about the same time, and that in past years they had also been visible from Portland.",
+  "whyMatters": "La Fuerza Aérea nunca resolvió el caso: la tarjeta que lo resume dice, a mano, «Unidentified» (no identificado). Leído solo, el expediente impresiona, porque pilotos de línea, controladores y un instructor describieron unas luces parecidas. Lo que falta en sus 12 páginas es la escalada al monte Hood, que los diarios de Oregón publicaron el 1 y el 2 de agosto.\n\nWeygandt y la policía de Hood River, el pueblo al norte de la montaña, insistieron en que los pilotos y la torre habían visto los fuegos de los escaladores. Otro dato apunta al mismo sitio. Desde las colinas de Salem, unos vecinos vieron una luz roja intensa, a ratos blanca, que parecía estar justo al sur del monte Hood y no se movió en 20 minutos. El propio capitán contó a la prensa que las primeras bengalas estaban en la zona de la montaña.\n\nLa posición encaja en parte. Desde Portland y Troutdale, el monte Hood queda al este-sudeste, el lado donde se vieron las luces, según un cálculo con las coordenadas. Para un avión que ya está sobre Troutdale, la montaña queda atrás y a la izquierda. Una luz lejana parece además acompañar a quien se mueve, y no se acerca aunque se vuele hacia ella durante unos minutos.\n\nQuedan puntos sin explicar. Cerca de Stevenson, la montaña estaba a la izquierda del avión, no detrás. La torre situó el objeto junto al río. El capitán habló de luces que se acercaban y luego pasaban a su avión a gran velocidad, y una bengala dura poco. Tampoco consta a qué hora exacta se lanzó cada una; Weygandt dijo solo que fue hacia el momento del aviso.\n\nLos propios documentos se contradicen. El informe de McChord habla de una persecución, y el de la Marina, de un avión que daba vueltas a la espera de aterrizar. El primer mensaje sitúa al capitán cerca del monte Hood, a 7.000 pies y poco después de las 21:30; el informe firmado ese mismo día lo pone junto a Stevenson, a 6.000 pies y a las 21:10. El formulario describe un objeto capaz de quedarse quieto, y la Marina anota que no cambiaba de rumbo ni de altura con rapidez.\n\nLa conclusión oficial, por tanto, no discute la explicación que ya estaba en los diarios. El expediente registra lo que contaron los testigos; lo que había esa noche en la montaña solo aparece en la prensa.",
+  "whyMatters_en": "The Air Force never solved the case: the card that sums it up reads, by hand, \"Unidentified.\" Taken alone, the file is impressive, because airline pilots, controllers and an instructor described similar lights. What its 12 pages lack is the Mount Hood climb, which Oregon newspapers reported on August 1 and 2.\n\nWeygandt and the police in Hood River, the town north of the mountain, insisted that the pilots and the tower had seen the climbers' fireworks. Another detail points to the same place. From the hills of Salem, some residents saw a vivid red light, at times white, that seemed to be just south of Mount Hood and did not move for 20 minutes. The captain himself told the press that the first flares were in the area of the mountain.\n\nThe position fits in part. From Portland and Troutdale, Mount Hood lies to the east-southeast, the side where the lights were seen, by a calculation from the coordinates. For a plane already over Troutdale, the mountain is behind and to the left. A distant light also seems to keep pace with a moving observer, and it gets no closer after a few minutes of flying toward it.\n\nSome points remain unexplained. Near Stevenson, the mountain was to the left of the plane, not behind it. The tower placed the object beside the river. The captain spoke of lights that came closer and then passed his plane at high speed, and a flare burns only briefly. Nor is there a record of exactly when each one was set off; Weygandt said only that it was about the time of the report.\n\nThe documents themselves disagree. The McChord report describes a chase, and the Navy's, a plane circling as it waited to land. The first message puts the captain near Mount Hood, at 7,000 feet and shortly after 9:30; the report signed that same day puts him near Stevenson, at 6,000 feet and at 9:10. The form describes an object able to hover, while the Navy notes that it did not change course or height quickly.\n\nThe official conclusion, then, does not discuss the explanation that was already in the newspapers. The file records what the witnesses said; what was on the mountain that night appears only in the press.",
+  "evidence": [
+    "Informe de la base McChord, 1 de agosto de 1949, firmado por el teniente coronel Earl J. Livesay (pp. 9 a 11): cuatro testigos identificados en el original y hoy tachados (el capitán, dos operadores de la torre y el instructor), más los cuatro pilotos en espera. Velocidad de cero a más de 210 millas por hora; altura entre 2.000 y 6.000 pies; ni fotos ni dibujos.",
+    "Escrito de la Marina, 4 de agosto (pp. 12 y 2), reenviado el 9 por la 25.ª División Aérea (pp. 3 y 4): luces rojas fijas y blanca ocasional; rumbo 240 grados al principio y 50 (nordeste) al final, aunque el mismo escrito dice que se fue hacia el sudeste; altura entre 6.000 y 8.000 pies. La forma no se distinguió por la oscuridad. El copiloto vio las luces, pero no se le pudo entrevistar.",
+    "Primer mensaje de McChord, 1 de agosto (pp. 7 y 8), muy borroso: altura entre 2.000 y 7.000 pies; el capitán volaba cerca del monte Hood a 7.000 pies y la persecución ocurrió poco después de las 21:30.",
+    "The Oregon Statesman, 31 de julio, p. 2 (AP): el capitán fue el primero en avisar, hacia las 21:00, de bengalas rojas y blancas, y el aeropuerto encendió sus focos de emergencia. La policía informó de bengalas en una zona amplia al este y al norte de Portland; el monte Hood queda al este-sudeste. El 1 de agosto, p. 2: la base McChord confirmó al Oregonian que el asunto era «security matter» (materia de seguridad).",
+    "Capital Journal, 1 de agosto, p. 2 (AP): el aeropuerto estuvo cerrado 15 minutos; Weygandt atribuye las luces a las bengalas de la escalada del sábado por la noche.",
+    "The Oregon Statesman, 2 de agosto, p. 1 (AP y nota local): Weygandt y la policía de Hood River sostienen que eran los fuegos de los escaladores; vecinos de Salem vieron 20 minutos una luz roja inmóvil junto al monte Hood. El operador nocturno de la torre de Salem no notó nada raro.",
+    "Cálculo con las coordenadas: el monte Hood está a 74 km de Portland y a 58 de Troutdale, con rumbo 108 a 109 grados; desde el punto a cinco millas al oeste de Stevenson, a 42 km y rumbo 147. El avión volaba hacia los 244 grados."
+  ],
+  "evidence_en": [
+    "Report by McChord Air Force Base, August 1, 1949, signed by Lieutenant Colonel Earl J. Livesay (pp. 9 to 11): four witnesses named in the original and now blacked out (the captain, two tower operators and the instructor), plus the four pilots on hold. Speed from zero to more than 210 miles per hour; altitude between 2,000 and 6,000 feet; no photos or sketches.",
+    "Navy paper, August 4 (pp. 12 and 2), forwarded on August 9 by the 25th Air Division (pp. 3 and 4): steady red lights and an occasional white one; heading 240 degrees at first and 50 (northeast) at the end, although the same paper says it left to the southeast; altitude between 6,000 and 8,000 feet. Darkness hid the shape. The co-pilot saw the lights but was not available for an interview.",
+    "First message from McChord, August 1 (pp. 7 and 8), very faint: altitude between 2,000 and 7,000 feet; the captain was flying near Mount Hood at 7,000 feet, and the chase took place shortly after 9:30 p.m.",
+    "The Oregon Statesman, July 31, p. 2 (AP): the captain was the first to report, at about 9:00 p.m., red and white flares, and the airport turned on its emergency floodlights. Police reported flares over a wide area east and north of Portland; Mount Hood lies to the east-southeast. August 1, p. 2: McChord confirmed to the Oregonian that the subject was a \"security matter.\"",
+    "Capital Journal, August 1, p. 2 (AP): the airport was closed for 15 minutes; Weygandt puts the lights down to the flares of the Saturday night climb.",
+    "The Oregon Statesman, August 2, p. 1 (AP and a local item): Weygandt and the Hood River police maintain that it was the climbers' fireworks; Salem residents saw a motionless red light by Mount Hood for 20 minutes. The night operator at the Salem tower noticed nothing unusual.",
+    "Calculation from the coordinates: Mount Hood is 46 miles from Portland and 36 from Troutdale, on a bearing of 108 to 109 degrees; from the point five miles west of Stevenson, it is 26 miles away on a bearing of 147. The plane was heading toward 244 degrees."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1949-07-6311112, monte Hood, Oregón, incidente 416 (12 páginas), archive.org",
+      "name_en": "Project Blue Book — file 1949-07-6311112, Mount Hood, Oregon, incident 416 (12 pages), archive.org",
+      "url": "https://archive.org/details/1949-07-6311112-Mt-Hood-Oregon-416-",
+      "note": "Tarjeta, p. 1; escrito de la Marina, pp. 12 y 2; reenvío del 9 de agosto, pp. 3 y 4; formulario, pp. 5 y 6; primer mensaje, pp. 7 y 8; informe de McChord, pp. 9 a 11.",
+      "note_en": "Card, p. 1; Navy paper, pp. 12 and 2; August 9 forwarding, pp. 3 and 4; form, pp. 5 and 6; first message, pp. 7 and 8; McChord report, pp. 9 to 11."
+    },
+    {
+      "name": "The Oregon Statesman (Salem), 2 de agosto de 1949, p. 1: «Many Theories as to Cause of Mystery Flares Near Mt. Hood» (AP)",
+      "name_en": "The Oregon Statesman (Salem), August 2, 1949, p. 1: \"Many Theories as to Cause of Mystery Flares Near Mt. Hood\" (AP)",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1949-08-02/ed-1/seq-1/",
+      "note": "Es la fuente de la explicación de las bengalas y de la luz roja vista desde Salem.",
+      "note_en": "The source for the flare explanation and for the red light seen from Salem."
+    },
+    {
+      "name": "Capital Journal (Salem), 1 de agosto de 1949, p. 2: «Mystery Flares Only Fireworks» (AP)",
+      "name_en": "Capital Journal (Salem), August 1, 1949, p. 2: \"Mystery Flares Only Fireworks\" (AP)",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1949-08-01/ed-1/seq-2/"
+    },
+    {
+      "name": "The Oregon Statesman (Salem), 1 de agosto de 1949, p. 2: «Secrecy Veils Report of Plane Firing Flares» (AP)",
+      "name_en": "The Oregon Statesman (Salem), August 1, 1949, p. 2: \"Secrecy Veils Report of Plane Firing Flares\" (AP)",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1949-08-01/ed-1/seq-2/"
+    },
+    {
+      "name": "The Oregon Statesman (Salem), 31 de julio de 1949, p. 2: «Plane Drops Flares East Of Portland» (AP)",
+      "name_en": "The Oregon Statesman (Salem), July 31, 1949, p. 2: \"Plane Drops Flares East Of Portland\" (AP)",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1949-07-31/ed-1/seq-2/"
+    }
+  ],
+  "evidenceReviewed": "2026-12-23"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "ladd-f94-1952",
+  "num": 795,
+  "name": "Ladd · una luz oval junto a un caza que aterrizaba en Alaska",
+  "seoTitle": "Ovni de Ladd, Alaska, 1952: la luz junto al F-94",
+  "name_en": "Ladd · an oval light beside a fighter landing in Alaska",
+  "seoTitle_en": "Ladd AFB UFO, Alaska, 1952: the light beside the F-94",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 64.84,
+    "lng": -147.61,
+    "place": "Base aérea Ladd, junto a Fairbanks, Alaska",
+    "place_en": "Ladd Air Force Base, next to Fairbanks, Alaska",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "globo",
+  "posterior": {
+    "mundano_natural": 0.8,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.15
+  },
+  "probability": 17,
+  "summary": "La noche del 8 de diciembre de 1952, los dos tripulantes de un caza F-94 que iba a aterrizar en la base Ladd, en Alaska, vieron una luz blanca y oval a su misma altura. Contaron que aceleró, subió, se puso roja y al final cayó hacia el suelo. Duró unos diez minutos y ningún radar la registró. Blue Book cerró el caso como desconocido. Pero su legajo guarda un mensaje de febrero de 1953 en el que el mando aéreo de Alaska concluye que era un globo meteorológico iluminado, y dibujos que reconstruyen cómo pudo ocurrir.",
+  "summary_en": "On the night of December 8, 1952, the two crewmen of an F-94 fighter about to land at Ladd Air Force Base, Alaska, saw a white, oval light at their own altitude. They said it sped up, climbed, turned red and finally dropped toward the ground. It lasted about ten minutes, and no radar recorded it. Blue Book closed the case as unknown. But its file holds a February 1953 message in which the Alaskan Air Command concludes that it was a lighted weather balloon, and drawings that reconstruct how it could have happened.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/ladd-f94-1952-croquis.jpg",
+      "type": "image",
+      "title": "Recorridos del caza y de la luz según los testigos",
+      "title_en": "The paths of the fighter and the light, according to the witnesses",
+      "description": "Dibujo en limpio, sin firma ni fecha, basado en el mapa que la base envió con el informe. Los rectángulos son las pistas de Ladd. La línea gruesa es el F-94: pasa junto a las pistas, gira, aterriza y acaba en el punto D. La fina es la luz: va hacia la izquierda, más allá de las pistas (C'), vuelve hacia D' y cae al sur.",
+      "description_en": "Clean drawing, unsigned and undated, based on the map the base sent with its report. The rectangles are Ladd's runways. The thick line is the F-94: it passes beside the runways, turns, lands and ends at point D. The thin one is the light: it goes left, past the runways (C'), comes back toward D' and drops to the south.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 23)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 23)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-12-9170248-LADDAFB-ALASKA"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/ladd-f94-1952-globo.jpg",
+      "type": "image",
+      "title": "La misma escena con un globo iluminado",
+      "title_en": "The same scene with a lighted balloon",
+      "description": "Segunda versión del dibujo, también sin firma ni fecha. El caza hace el mismo recorrido, pero la línea discontinua es ahora la de un globo que cruza las pistas en línea recta. El primer contacto (A y B) también cambia: pasa del extremo este de las pistas, donde lo situaron los testigos, al oeste. Lo aclara la leyenda a mano del borrador (p. 12), que habla de un «lighted balloon», un globo iluminado, en los puntos A y C. Junto a la flecha final hay una palabra que parece «Descent», descenso.",
+      "description_en": "Second version of the drawing, also unsigned and undated. The fighter takes the same path, but the broken line is now that of a balloon crossing the runways in a straight line. The first contact (A and B) also changes: it moves from the east end of the runways, where the witnesses put it, to the west end. The handwritten key on the draft (p. 12) makes this clear: it speaks of a \"lighted balloon\" at points A and C. Next to the final arrow is a word that looks like \"Descent.\"",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 34)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 34)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-12-9170248-LADDAFB-ALASKA"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/ladd-f94-1952-bluebook.pdf",
+      "type": "pdf",
+      "title": "Declaración de los testigos, informe de la base Ladd y mensaje que atribuye los avisos a globos",
+      "title_en": "The witnesses' statement, Ladd's report and the message attributing the reports to balloons",
+      "description": "Selección de 14 de las 56 páginas del legajo, en orden de lectura: la tarjeta con la conclusión, el primer mensaje, el informe del 12 de diciembre con la declaración firmada y la clave del mapa, la petición de datos del capitán Ruppelt, el mensaje del 26 de febrero de 1953, el borrador del dibujo del globo y dos hojas del caso del 16 de diciembre. Se tapó un teléfono de oficina. Quedan fuera los mapas y unas estelas vistas en Groenlandia.",
+      "description_en": "A selection of 14 of the file's 56 pages, in reading order: the card with the conclusion, the first message, the December 12 report with the signed statement and the key to the map, Captain Ruppelt's request for data, the message of February 26, 1953, the draft of the balloon drawing and two sheets on the December 16 case. An office telephone number has been covered. The maps and some vapor trails seen over Greenland are left out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-12-9170248-LADDAFB-ALASKA"
+    }
+  ],
+  "whatHappened": "La base aérea Ladd estaba junto a Fairbanks, en el interior de Alaska. La noche del lunes 8 de diciembre de 1952, un caza F-94 volvía a ella, llamado a tierra durante una alerta. Lo pilotaba el teniente Donald A. Dickman. Detrás iba el teniente Thomas W. Davies, encargado del radar de a bordo. El cielo estaba despejado, casi no había viento y el termómetro marcaba unos 30 grados bajo cero (−22 °F).\n\nHacia las 20:16, el avión volaba junto a las pistas a 2.000 pies (600 metros), preparándose para aterrizar. Davies vio una luz casi enfrente, un poco a la izquierda y a la misma altura, y avisó al piloto. Era blanca y oval, del tamaño que tendría «la luz de cabina de un transporte de dos motores», sin haz ni filamento visibles. Calcularon que estaba a entre 200 y 1.000 yardas.\n\nEl caza iba hacia el este y la luz, según ellos, en sentido contrario. En el punto más próximo la situaron a unas 200 yardas (180 metros). Entonces les pareció que ganaba velocidad, hasta la de un avión a reacción rápido. El F-94 dio la vuelta para aterrizar y Davies la siguió mirando, salvo durante la aproximación final y la toma de tierra.\n\nAl buscarla de nuevo desde la pista, la luz se movía de forma errática y pasaba del blanco al rojo. Parecía subir a un ritmo «fenomenal». Ya con el avión estacionado, Davies se la volvió a señalar al piloto y a dos hombres del personal de tierra. No oían ningún motor, y anotaron que con aquel frío y sin viento cualquier ruido habría llegado desde muy lejos.\n\nAl final la luz tomó rumbo al sur y aceleró hasta parecer una estrella fugaz. Contaron que bajó cada vez más roja, frenó y descendió «como lo haría un helicóptero». Desapareció detrás de unos edificios hacia las 20:26. Davies llamó a la torre y al control aéreo, y en los dos sitios le dijeron que no había aviones en la zona.\n\nLa base envió un primer mensaje la tarde siguiente y un informe completo el 12 de diciembre, con la declaración firmada de los dos. Precisa que nadie detectó la luz más que a simple vista. El capitán Edward Ruppelt, jefe del proyecto Blue Book de la Fuerza Aérea, pidió más datos: escribió que «al parecer no era un globo», pero que se comprobaran todas las estaciones que los lanzaban a menos de 40 millas.\n\nEse mes hubo otros dos avisos en la zona. El día 10, los pilotos de un avión comercial vieron cruzar una luz azulada durante unos segundos. El 16, tres militares de Ladd siguieron otra, parecida a una estrella brillante, durante unos 20 minutos.",
+  "whatHappened_en": "Ladd Air Force Base stood next to Fairbanks, in the interior of Alaska. On the night of Monday, December 8, 1952, an F-94 fighter was on its way back, recalled during an alert. The pilot was Lieutenant Donald A. Dickman. Behind him sat Lieutenant Thomas W. Davies, who ran the plane's radar. The sky was clear, there was almost no wind and the temperature was −22°F.\n\nAt about 8:16 p.m., the plane was flying alongside the runways at 2,000 feet, getting ready to land. Davies saw a light almost straight ahead, slightly to the left and at the same altitude, and alerted the pilot. It was white and oval, about the size of a \"large cabin light of two (2) engine transport,\" with no visible beam or filament. They judged it to be between 200 and 1,000 yards away.\n\nThe fighter was heading east and the light, as they saw it, the opposite way. At its closest they put it at about 200 yards. Then it seemed to them to gain speed, up to that of a fast jet. The F-94 turned back to land and Davies kept watching it, except during the final approach and touchdown.\n\nWhen he looked for it again from the runway, the light was moving erratically and changing from white to red. It seemed to climb at a \"phenomenal\" rate. With the plane parked, Davies pointed it out again to the pilot and to two ground crewmen. They heard no engine, and noted that in that cold, with no wind, any noise would have carried a very long way.\n\nAt the end the light headed south and sped up until it looked like a falling star. They said it came down redder and redder, slowed and descended \"as a helicopter would.\" It disappeared behind some buildings at about 8:26. Davies called the tower and air control, and both told him that there were no aircraft in the area.\n\nThe base sent a first message the next afternoon and a full report on December 12, with a statement signed by both men. It specifies that the light was not detected by anything but the naked eye. Captain Edward Ruppelt, head of the Air Force's Project Blue Book, asked for more data: he wrote that the object \"apparently was not a balloon,\" but that every station launching them within 40 miles should be checked.\n\nThere were two more reports in the area that month. On December 10, the pilots of an airliner saw a bluish light cross the sky for a few seconds. On December 16, three servicemen at Ladd followed another, like a bright star, for about 20 minutes.",
+  "whyMatters": "Este caso figura desde hace décadas en las listas de avistamientos que la Fuerza Aérea no supo explicar. La tarjeta de Blue Book marca «Unknown», desconocido, con dos razones: duró demasiado para ser un meteoro y no había aviones en la zona. De globos no dice nada, aunque el legajo guarda un mensaje que los señala como causa.\n\nEl 26 de febrero de 1953, el mando aéreo de Alaska envió un mensaje a Washington y a Blue Book. Se refería a sus dos informes de diciembre, los que reunían los tres avisos: la investigación «prueba» que fueron globos meteorológicos con luz, soltados por personal de meteorología de la artillería antiaérea. El mensaje añade que quienes presenciaron unas sueltas de demostración, con un tiempo parecido, dijeron que los avistamientos eran «sin duda» esos globos. De noche se les colgaba una luz para seguirlos desde el suelo.\n\nEl legajo guarda además dos dibujos de la escena, sin firma ni fecha. En el primero, la luz corre de un extremo a otro de la base, como la describieron los testigos. En el segundo hay un globo que apenas se desplaza y es el caza el que pasa a su lado, gira y aterriza. En ese dibujo, desde el punto de la toma de tierra, el globo queda más o menos en la dirección donde Davies creyó ver la luz, solo que mucho más cerca. Así, buena parte del movimiento sería el del propio avión.\n\nEl viento encaja a medias. El sondeo de Fairbanks de esa tarde midió calma casi total en el suelo y unas 18 millas por hora a 4.000 pies, del estesudeste; por la mañana había bajado a cuatro. Un globo pudo quedarse mucho rato cerca de la base, pero la dirección del dibujo, hacia el sudeste, solo coincide con el viento de superficie.\n\nTampoco queda explicado el final. Un globo meteorológico sube hasta reventar, y los dos oficiales contaron que la luz cayó, cada vez más roja y más brillante. El mensaje no da la hora de ninguna suelta el 8 de diciembre ni detalla las pruebas. Y es muy general: mete en el mismo saco la luz del día 10, que cruzó el cielo en segundos y que una nota a mano en la tarjeta de ese caso atribuye a un meteoro.\n\nLo llamativo es que Blue Book aplicó la respuesta a medias. La tarjeta del día 16 tiene tachado su razonamiento inicial y lleva escrito a mano «Balloons», con la casilla de globo probable marcada. La del día 8 quedó como estaba, y así pasó a las recopilaciones de casos sin resolver.",
+  "whyMatters_en": "For decades this case has appeared on lists of sightings the Air Force could not explain. The Blue Book card checks \"Unknown\" and gives two reasons: it lasted too long for a meteor, and no aircraft were in the area. It says nothing about balloons, though the file holds a message naming them as the cause.\n\nOn February 26, 1953, the Alaskan Air Command sent a message to Washington and to Blue Book. It referred to its two December reports, the ones covering all three sightings: the investigation \"proves\" that they were lighted weather balloons, released by antiaircraft artillery weather personnel. The message adds that people who watched demonstration releases, in similar weather, said the sightings were \"undoubtedly\" those balloons. At night a light was hung from them so they could be followed from the ground.\n\nThe file also holds two drawings of the scene, unsigned and undated. In the first, the light races from one end of the base to the other, as the witnesses described it. In the second there is a balloon that barely moves, and it is the fighter that passes it, turns and lands. In that drawing, from the point of touchdown, the balloon lies in roughly the direction where Davies thought he saw the light, only much closer. Much of the motion would then be the plane's own.\n\nThe wind fits only in part. That afternoon's sounding at Fairbanks measured near calm on the ground and about 18 miles per hour at 4,000 feet, from the east-southeast; by morning it had dropped to four. A balloon could have stayed near the base for a long time, but the direction in the drawing, toward the southeast, matches only the surface wind.\n\nThe ending is not explained either. A weather balloon climbs until it bursts, and the two officers said the light came down, redder and brighter all the way. The message gives no release time for December 8 and does not detail its evidence. It is also very broad: it sweeps in the light of December 10, which crossed the sky in seconds and which a handwritten note on that case's own card puts down to a meteor.\n\nThe striking thing is that Blue Book applied the answer only halfway. On the December 16 card the original reasoning is crossed out, \"Balloons\" is written in by hand and the box for a probable balloon is checked. The December 8 card stayed as it was, and that is how it passed into the collections of unsolved cases.",
+  "evidence": [
+    "Declaración firmada de Davies y Dickman (p. 8 del legajo): luz oval blanca, rumbo aproximado de 240 grados a 2.000 pies, y al final, de 160. Da el horario de 06:06 a 06:26 GMT. El primer mensaje (p. 54) y el informe de la base (p. 6) empiezan a las 06:16, las 20:16 en Alaska, y con esa hora salen los diez minutos de la tarjeta.",
+    "Informe de la 5001.ª Ala Mixta, 12 de diciembre de 1952 (pp. 6 y 7): observación solo visual; los dos oficiales se consideran testigos fiables. Dice que no se conocía ninguna actividad, meteorológica o de otro tipo, que explicara la luz, y que la investigación seguía. No menciona a los dos hombres de tierra que cita la declaración, y no se conoce un testimonio suyo.",
+    "Clave del mapa (p. 11): velocidad inicial de la luz, 100 nudos; después, la de un avión a reacción rápido, y más tarde, superior. El avión iba a 250 nudos según la clave, 250 millas por hora según el informe y 200 nudos según la declaración. El tamaño también varía: el informe lo compara con una luz de aterrizaje vista a entre media milla y una milla.",
+    "Transcripción comentada de Blue Book (pp. 56 y 2): avisa de «afirmaciones contradictorias» en el primer mensaje y de que, al trazar los datos, algunas partes resultaron inexactas.",
+    "Petición del capitán Ruppelt, 11 de diciembre (pp. 3 y 4): croquis de los recorridos, trazas de radar, globos perdidos y vientos.",
+    "Mensaje del mando aéreo de Alaska, 26 de febrero de 1953 (p. 37): cita los informes IR-11-52 e IR-12-52. El primero reúne los avisos de los días 8 y 10, y el segundo, el del 16 (pp. 5 y 38). La nota a mano en la tarjeta del día 16 parece decir «Balloons, per TWX», globos según el teletipo (p. 36). El texto, muy abreviado, no aclara si quienes presenciaron las sueltas de demostración eran los mismos testigos.",
+    "Informe IR-12-52, 31 de diciembre de 1952 (p. 38): personal de meteorología de la Universidad de Alaska había apuntado a lluvias de meteoros como posible causa de los avisos.",
+    "Cálculo astronómico (biblioteca PyEphem, posición de la base, 06:16 GMT): Venus y Marte ya estaban bajo el horizonte, y la Luna también. Júpiter, el astro más brillante, estaba al sursudeste, a 38 grados de altura, demasiado alto para confundirse con una luz a la altura del avión."
+  ],
+  "evidence_en": [
+    "Statement signed by Davies and Dickman (p. 8 of the file): white oval light, heading about 240 degrees at 2,000 feet, and 160 at the end. It gives the time as 0606 to 0626 GMT. The first message (p. 54) and the base's report (p. 6) start at 0616, 8:16 p.m. in Alaska, and that hour yields the card's ten minutes.",
+    "Report by the 5001st Composite Wing, December 12, 1952 (pp. 6 and 7): visual observation only; both officers are regarded as reliable witnesses. It says that no activity, meteorological or otherwise, was known that might account for the light, and that the investigation was continuing. It does not mention the two ground crewmen cited in the statement, and there is no known account from them.",
+    "Key to the map (p. 11): initial speed of the light, 100 knots; then that of a fast jet, and later faster. The plane was doing 250 knots according to the key, 250 miles per hour according to the report and 200 knots according to the statement. The size varies too: the report compares it to a landing light seen from half a mile to a mile away.",
+    "Blue Book's annotated transcript (pp. 56 and 2): it warns of \"conflicting statements\" in the first message and says that plotting the data showed some parts to be inaccurate.",
+    "Request by Captain Ruppelt, December 11 (pp. 3 and 4): sketches of the paths, radar tracks, lost balloons and winds.",
+    "Message from the Alaskan Air Command, February 26, 1953 (p. 37): it cites reports IR-11-52 and IR-12-52. The first covers the sightings of December 8 and 10, the second that of December 16 (pp. 5 and 38). The handwritten note on the December 16 card seems to read \"Balloons, per TWX,\" that is, according to the teletype message (p. 36). The heavily abbreviated text does not make clear whether those who watched the demonstration releases were the original witnesses.",
+    "Report IR-12-52, December 31, 1952 (p. 38): meteorology staff at the University of Alaska had pointed to meteor showers as a possible cause of the reports.",
+    "Astronomical calculation (PyEphem library, base position, 0616 GMT): Venus and Mars were already below the horizon, and so was the Moon. Jupiter, the brightest object in the sky, was in the south-southeast, 38 degrees up, too high to be taken for a light level with the plane."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — legajo 1952-12-9170248, «Ladd AFB, Alaska» (archive.org)",
+      "name_en": "Project Blue Book — file 1952-12-9170248, \"Ladd AFB, Alaska\" (archive.org)",
+      "url": "https://archive.org/details/1952-12-9170248-LADDAFB-ALASKA",
+      "note": "56 páginas. Caso del 8 de diciembre: pp. 1 a 17, 23, 34, 45 y 53 a 56; mensaje sobre los globos, p. 37. Caso del día 10, pp. 18 a 22 y 24 a 27; caso del 16, pp. 36 y 38 a 52, salvo la 45. Las pp. 28 a 33 y la 35 tratan de estelas en Groenlandia.",
+      "note_en": "56 pages. December 8 case: pp. 1–17, 23, 34, 45 and 53–56; message about the balloons, p. 37. December 10 case, pp. 18–22 and 24–27; December 16 case, pp. 36 and 38–52, except 45. Pages 28–33 and 35 concern vapor trails over Greenland."
+    },
+    {
+      "name": "NOAA, archivo mundial de radiosondeos IGRA, estación de Fairbanks (USM00070261)",
+      "name_en": "NOAA, Integrated Global Radiosonde Archive (IGRA), Fairbanks station (USM00070261)",
+      "url": "https://www.ncei.noaa.gov/pub/data/igra/data/data-por/USM00070261-data.txt.zip",
+      "note": "9 de diciembre de 1952, 03:00 GMT (17:00 del día 8 en Fairbanks): en superficie, 1 m/s del nornoroeste; a 1.231 m, 8 m/s del estesudeste. A las 16:00 GMT, a 1.269 m, 2 m/s del estenordeste.",
+      "note_en": "December 9, 1952, 0300 GMT (5:00 p.m. on December 8 in Fairbanks): at the surface, 1 m/s from the north-northwest; at 1,231 m, 8 m/s from the east-southeast. At 1600 GMT, at 1,269 m, 2 m/s from the east-northeast."
+    },
+    {
+      "name": "Donald H. Menzel y Lyle G. Boyd, «The World of Flying Saucers» (1963), p. 46",
+      "name_en": "Donald H. Menzel and Lyle G. Boyd, \"The World of Flying Saucers\" (1963), p. 46",
+      "url": "https://www.gutenberg.org/ebooks/66639",
+      "note": "No trata este caso. Describe otro de febrero de 1953, en el estado de Washington, en el que un globo meteorológico con luces blancas pasó por un objeto desconocido ante el piloto de un B-36.",
+      "note_en": "It does not discuss this case. It describes another, from February 1953 in Washington State, in which a weather balloon with white lights was taken for an unknown object by the pilot of a B-36."
+    },
+    {
+      "name": "Brad Sparks, catálogo de casos sin resolver de Blue Book (caso 886), que cita a Don Berliner",
+      "name_en": "Brad Sparks, catalog of Blue Book unknowns (case 886), citing Don Berliner",
+      "url": "https://www.nicap.org/bb/BB_Unknowns.pdf",
+      "note": "Incluye el caso entre los no resueltos, sin mencionar el mensaje de febrero de 1953.",
+      "note_en": "It lists the case among the unsolved ones, without mentioning the February 1953 message."
+    }
+  ],
+  "classBasis": {
+    "es": "Mensaje del mando aéreo de Alaska, 26 de febrero de 1953 (p. 37): la investigación «prueba» que los avistamientos de los informes IR-11-52 e IR-12-52 fueron globos meteorológicos iluminados. A favor, el dibujo que reconstruye el caso con un globo casi quieto (pp. 12 y 34), aunque para ello traslada el primer contacto de un extremo a otro de las pistas. En contra: la tarjeta de Blue Book quedó en «Unknown», el mensaje no da la hora de ninguna suelta del día 8 y un globo no explica el descenso final.",
+    "en": "Alaskan Air Command message, February 26, 1953 (p. 37): the investigation \"proves\" that the sightings in reports IR-11-52 and IR-12-52 were lighted weather balloons. In favor, the drawing that reconstructs the case with an almost motionless balloon (pp. 12 and 34), although to do so it moves the first contact from one end of the runways to the other. Against: the Blue Book card stayed at \"Unknown,\" the message gives no release time for December 8, and a balloon does not explain the final descent.",
+    "source": "Project Blue Book, legajo 1952-12-9170248 (mensaje del 26 de febrero de 1953, p. 37)",
+    "source_en": "Project Blue Book, file 1952-12-9170248 (message of February 26, 1953, p. 37)",
+    "url": "https://archive.org/details/1952-12-9170248-LADDAFB-ALASKA"
+  },
+  "evidenceReviewed": "2026-12-23"
+}

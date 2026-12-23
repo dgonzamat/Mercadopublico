@@ -164,7 +164,7 @@ Siguiendo la regla de que ningún documento tiene ficha propia, estos documentos
 | Chupacabras de Elmendorf (Texas, 2004, UC Davis) | No se halló el análisis ni su comunicado. |
 | Orang pendek (Kerinci, Sumatra) | Solo blogs; las pruebas de pelo (Copenhague, NYU) no se publicaron. |
 | Bestia de Exmoor (1983, Royal Marines) | No hay pregunta en Hansard ni documento del MAFF hallado; solo prensa. |
-| Bunyip de Balranald (1846–47) | Solo prensa de la época; el museo no confirma tener el cráneo. |
+| Bunyip de Balranald (1846–47) | **Ya no es descarte (23 dic 2026):** *The Tasmanian Journal of Natural Science* (vol. 3) trae el informe de Grant y el dictamen de Macleay. Ficha `bunyip-craneo-1846` (num 798, S). En la misma tanda, sin fila propia: `ornitorrinco-1799` (799, S), `osborne-serpiente-marina-1877` (800, A) y `jacko-yale-1884` (801, B). |
 | Monstruo de Montauk (2008) | Solo prensa; el cadáver no se analizó. |
 | Demonio de Dover (1977), Ningen, Altamaha-ha, Batsquatch, monstruo de Fouke (1971) | Solo prensa, libros o internet; sin documento oficial ni análisis. |
 | Ogopogo (lago Okanagan) | Sin fuente institucional hallada. |

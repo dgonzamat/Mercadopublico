@@ -1,0 +1,126 @@
+{
+  "id": "honshu-f84-1953",
+  "num": 796,
+  "name": "Honshu · un caza persigue una luz con dos haces de color",
+  "seoTitle": "Ovni de Honshu, Japón, 1953: un F-84 persigue una luz",
+  "name_en": "Honshu · a fighter pilot chases a light with two colored beams",
+  "seoTitle_en": "Honshu UFO, Japan, 1953: an F-84 chases a light",
+  "year_start": 1953,
+  "country": "JP",
+  "country_name": "Japón",
+  "flag": "🇯🇵",
+  "location": {
+    "lat": 38.0,
+    "lng": 139.1,
+    "place": "Cerca de Niigata, costa noroeste de Honshu, Japón",
+    "place_en": "Near Niigata, northwest coast of Honshu, Japan",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "planeta_estrella",
+  "posterior": {
+    "mundano_natural": 0.74,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.2
+  },
+  "probability": 23,
+  "summary": "La noche del 31 de marzo de 1953, el mayor Eugene S. Williams, piloto de la Fuerza Aérea de EE. UU., persiguió durante diez minutos una luz blanca sobre el norte de Honshu, la isla principal de Japón. De su parte baja salían un haz rojo y otro azul que giraban. No logró acercarse, y otros dos cazas que volaban por delante no la vieron. Blue Book concluyó que era Venus y que los haces fueron una ilusión. Un cálculo muestra que el planeta estaba a punto de ponerse por el oeste-noroeste, aunque el rumbo que anotó el piloto al principio se aparta unos 30 grados.",
+  "summary_en": "On the night of March 31, 1953, U.S. Air Force pilot Maj. Eugene S. Williams spent ten minutes chasing a white light over northern Honshu, Japan's main island. A red beam and a blue beam came out of its lower part and swiveled around. He could not close in, and two other fighters flying ahead of him did not see it. Blue Book concluded that it was Venus and that the beams were an illusion. A calculation shows the planet was about to set in the west-northwest, although the bearing the pilot first noted is some 30 degrees off.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/honshu-f84-1953-dibujo.jpg",
+      "type": "image",
+      "title": "Dibujo de la luz blanca con un haz azul y otro rojo",
+      "title_en": "Drawing of the white light with one blue beam and one red beam",
+      "description": "Anexo 3 del informe del 2 de abril de 1953: un círculo rotulado «WHITE» del que salen hacia abajo dos haces, «BLUE» a la izquierda y «RED» a la derecha. El texto del mismo informe los describe al revés, con el rojo abajo a la izquierda. La hoja no dice quién hizo el dibujo.",
+      "description_en": "Inclosure 3 to the report of April 2, 1953: a circle labeled \"WHITE\" with two beams pointing down, \"BLUE\" on the left and \"RED\" on the right. The text of the same report has them the other way around, with red at the lower left. The sheet does not say who made the drawing.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 13)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 13)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-6384493-Honshu-Japan"
+    },
+    {
+      "role": "prueba",
+      "src": "/pursue/honshu-f84-1953-mapa.jpg",
+      "type": "image",
+      "title": "Mapa del vuelo con los rumbos en que se vio la luz",
+      "title_en": "Map of the flight with the bearings at which the light was seen",
+      "description": "Anexo 2 del informe. Tres flechas marcan hacia dónde se veía la luz: a las 19:35 desde Matsushima, a las 19:55 desde Niigata y a las 20:05, cuando se perdió en rumbo 290. El óvalo señala la zona donde osciló la radiobrújula. El rumbo inicial está corregido a mano: 330 grados.",
+      "description_en": "Inclosure 2 to the report. Three arrows show the direction of the light: at 7:35 p.m. from Matsushima, at 7:55 from Niigata and at 8:05, when it was lost at a bearing of 290. The oval marks the area where the radio compass oscillated. The initial bearing is corrected by hand: 330 degrees.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 12)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 12)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-6384493-Honshu-Japan"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/honshu-f84-1953-bluebook.pdf",
+      "type": "pdf",
+      "title": "Tarjeta de Blue Book, informe de la Fuerza de Defensa Aérea de Japón, declaración del piloto y carta de Hynek",
+      "title_en": "Blue Book card, Japan Air Defense Force report, the pilot's statement and Hynek's letter",
+      "description": "Siete de las 15 páginas del legajo: la tarjeta con la conclusión (p. 1), el informe IR-13-53 (pp. 8 a 10), la declaración del mayor Williams (p. 11), el mapa (p. 12) y la carta del astrónomo J. Allen Hynek (p. 7). Las demás son el dibujo y la copia del informe de otro caso, del 29 de diciembre de 1952. Se taparon el número de servicio del piloto y el nombre del testigo de ese otro caso.",
+      "description_en": "Seven of the file's 15 pages: the card with the conclusion (p. 1), report IR-13-53 (pp. 8–10), Maj. Williams's statement (p. 11), the map (p. 12) and the letter from astronomer J. Allen Hynek (p. 7). The rest are the drawing and a copy of the report on another case, of December 29, 1952. The pilot's service number and the name of the witness in that other case have been covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-6384493-Honshu-Japan"
+    }
+  ],
+  "whatHappened": "El 31 de marzo de 1953, el mayor Eugene S. Williams despegó de noche en un caza F-84 de la base aérea de Komaki, en el centro de Honshu. Era un vuelo de entrenamiento en circuito: Komaki, Tokio, Matsushima, Niigata y regreso. Volaba con frecuencia de noche, 87 horas en los últimos seis meses. El cielo estaba muy claro por encima de las nubes, que llegaban a unos 2.400 metros, y a las 18:57 había salido la Luna llena.\n\nA las 19:35, ya sobre Matsushima, en la costa este, viró hacia Niigata, en la costa opuesta. Iba a unos 9.100 metros de altitud y miraba las estrellas. Le llamó la atención una luz muy brillante que tomó por una de ellas, a unos 20 grados sobre el horizonte y en rumbo magnético 330, hacia el noroeste. Parecía cambiar de blanco a rojo y a azul.\n\nLa miró a ratos durante 15 minutos y notó que había bajado hasta quedar a su nivel y que era «mucho más grande y brillante». El horizonte estaba tan claro que no se distinguían estrellas por debajo de unos 20 grados. Al mismo tiempo, su radiobrújula, el instrumento que apunta hacia una emisora de radio, no dejaba de oscilar.\n\nWilliams llamó por radio a otros dos F-84 que iban cinco minutos por delante y les preguntó si llevaban encendida alguna luz muy brillante. «Era una pregunta tonta», escribió después, porque esos aviones no tienen luces así, pero pensó que quizá los estaba viendo a ellos. Respondieron que no. Cerca de Niigata volvió a llamarlos para saber si veían la luz. También dijeron que no.\n\nA las 19:55, al pasar sobre Niigata, decidió acercarse. Apagó sus luces de navegación, viró hacia ella y aceleró. La describió como una luz blanca con un haz rojo y otro azul que nacían cerca de su parte baja. Los haces brillaban hacia abajo y hacia los lados a través de una bruma ligera, giraban y de vez en cuando le daban directamente en los ojos. No vio ninguna estela.\n\nLa luz pasó poco a poco del rumbo 330 al 290, es decir, hacia el oeste, y «se apartó y me dejó». Tras diez minutos de persecución, a las 20:05, estaba «casi fuera de la vista». El piloto dio la vuelta, regresó a Niigata y siguió su ruta. Desde entonces la radiobrújula funcionó bien y no vio nada más. Su sistema de oxígeno, anotó, estaba en orden.\n\nWilliams firmó su declaración al día siguiente. El 2 de abril, la Fuerza de Defensa Aérea de Japón, el mando estadounidense encargado de proteger el país, preparó un informe que lo calificaba de oficial muy fiable.",
+  "whatHappened_en": "On March 31, 1953, Maj. Eugene S. Williams took off after dark in an F-84 fighter from Komaki Air Base, in central Honshu. It was a round-robin training flight: Komaki, Tokyo, Matsushima, Niigata and back. He flew often at night, 87 hours in the previous six months. The sky was very clear above the clouds, which topped out at 8,000 feet, and the full Moon had come up at 6:57 p.m.\n\nAt 7:35 p.m., over Matsushima on the east coast, he turned toward Niigata, on the opposite coast. He was at 30,000 feet and was watching the stars. A very bright light caught his eye, and he took it for one of them, about 20 degrees above the horizon at a magnetic bearing of 330, to the northwest. It seemed to change from white to red to blue.\n\nHe watched it on and off for 15 minutes and noticed that it had come down to his own level and was \"much bigger and brighter.\" The horizon was so bright that no stars could be made out below about 20 degrees. Meanwhile his radio compass, the instrument that points toward a radio station, kept oscillating.\n\nWilliams radioed two other F-84s that were five minutes ahead of him and asked whether they had any very bright lights on. \"It was a foolish question,\" he wrote later, because those planes have no lights like that, but he thought he might be looking at them. They said no. Near Niigata he called again to ask whether they could see the light. Again the answer was no.\n\nAt 7:55, as he passed over Niigata, he decided to get closer. He switched off his running lights, turned toward the light and sped up. He described it as a white light with a red beam and a blue beam starting near its lower part. The beams shone downward and sideways through a light haze, swiveled around and every so often pointed straight into his eyes. He saw no exhaust trail.\n\nThe light gradually shifted from a bearing of 330 to 290, that is, toward the west, and \"pulled off and left me.\" After a ten-minute chase, at 8:05, it was \"almost out of sight.\" The pilot turned around, flew back to Niigata and went on with his route. From then on the radio compass worked properly and he saw nothing else. His oxygen system, he noted, was working.\n\nWilliams signed his statement the next day. On April 2, the Japan Air Defense Force, the U.S. command in charge of protecting the country, prepared a report that called him a thoroughly reliable officer.",
+  "whyMatters": "La luz tenía un candidato en el cielo. Blue Book, el proyecto de la Fuerza Aérea que estudiaba estos avisos, concluyó que era Venus. Según su tarjeta, la descripción se parece mucho a la del planeta salvo por las dos «patas», que explica como una ilusión, y la desaparición coincide con su puesta.\n\nUn cálculo hecho para este caso, con las horas y lugares del informe, apoya buena parte de esa idea. Venus estaba cerca de su brillo máximo y lucía mucho más que cualquier estrella. A las 19:35 estaba al oeste-noroeste, a solo unos cinco grados sobre el horizonte que se ve desde 9.100 metros, y siguió bajando, como la luz. A las 20:05 le faltaban unos diez minutos para ponerse. Un astro tan bajo tiembla y cambia de color, y nadie puede alcanzarlo: se aleja lo mismo que uno avanza.\n\nOtros datos encajan peor. En la brújula del avión, Venus habría estado todo el tiempo entre los rumbos 300 y 303. Williams anotó 330 al principio y otra vez 20 minutos después, cuando puso el avión en ese rumbo para seguir la luz: unos 30 grados más al norte. Al final anotó 290, unos 12 al otro lado. Un planeta no se desplaza así en media hora. Los 20 grados de altura del principio tampoco son los de Venus. Y si era un astro tan brillante, sorprende que los otros dos pilotos dijeran que no lo veían.\n\nLa explicación no fue inmediata. El 19 de mayo, el astrónomo J. Allen Hynek, asesor del proyecto, repasó una tanda de avisos en una carta. A dos de ellos les atribuyó Venus, a uno como probable y al otro solo si la hora estaba mal anotada. Del de Honshu escribió que era desconcertante, pero que «posiblemente» fuera un globo. No dio más razones. En la misma carta decía que seis casos de la tanda tenían un único observador y que, como de costumbre, los descartaba, pero no precisó cuáles. La conclusión de Venus aparece en una tarjeta cuyo formulario es de 1963.\n\nEl mando de Japón había visto otro parecido. Adjuntó a su informe el de un coronel que tres meses antes, más al norte de la isla y también en un F-84, persiguió una luz con tres haces blancos que se fue hacia el oeste ([[hokkaido-f84-1952]]). Según el mando, la hora, la altitud, el tiempo y la descripción del objeto eran muy similares. También aquella noche Venus estaba a punto de ponerse. El mando estudió además la oscilación de la radiobrújula y no pudo precisar su causa.",
+  "whyMatters_en": "There was a candidate for the light in the sky. Blue Book, the Air Force project that studied these reports, concluded that it was Venus. According to its card, the description is very similar to the planet's except for the two \"legs,\" which it explains as an illusion, and the disappearance coincided with its setting.\n\nA calculation made for this case, using the times and places in the report, supports much of that idea. Venus was near its greatest brilliance, far brighter than any star. At 7:35 it was in the west-northwest, only about five degrees above the horizon as seen from 30,000 feet, and it kept sinking, as the light did. At 8:05 it had some ten minutes left before setting. A planet that low shimmers and changes color, and no one can catch it: it recedes as fast as you advance.\n\nOther details fit less well. On the plane's compass, Venus would have stayed between bearings 300 and 303 the whole time. Williams noted 330 at the start and again 20 minutes later, when he put the plane on that heading to follow the light: some 30 degrees farther north. At the end he noted 290, some 12 degrees to the other side. A planet does not move like that in half an hour. Nor does the initial height of 20 degrees match Venus. And if it was something that bright in the sky, it is surprising that the other two pilots said they could not see it.\n\nThe explanation did not come right away. On May 19, the astronomer J. Allen Hynek, a consultant to the project, went through a batch of reports in a letter. He put two of them down to Venus, one as probable and the other only if the reported time was wrong. The Honshu case, he wrote, was puzzling but \"could possibly\" have been a balloon. He gave no further reasons. The same letter said that six cases in the batch had a single observer and that he was discounting them, as he usually did, but it did not say which ones. The Venus conclusion appears on a card whose form dates from 1963.\n\nThe command in Japan had seen something similar before. It attached to its report that of a colonel who, three months earlier, farther north on the island and also in an F-84, had chased a light with three white beams that went off to the west ([[hokkaido-f84-1952]]). According to the command, the time, altitude, weather and description of the object were very similar. That night, too, Venus was about to set. The command also studied the oscillation of the radio compass and could not pin down its cause.",
+  "evidence": [
+    "Declaración firmada del mayor Williams, 1 de abril de 1953 (p. 11): horas, rumbos, llamadas a los otros dos F-84, haces, persecución y fallo de la radiobrújula. Velocidad indicada de 300 millas por hora, unas 540 respecto al suelo, y 350 indicadas durante la persecución. Oxígeno en orden y presión de cabina equivalente a 18.000 pies (unos 5.500 metros).",
+    "Informe IR-13-53 de la Fuerza de Defensa Aérea de Japón, 2 de abril (pp. 8 a 10), preparado por el mayor Charles S. Dickinson. Observación de 19:35 a 20:05, a simple vista, sin instrumentos ópticos ni electrónicos. Los aviones con los que habló el piloto «probablemente» no tuvieron que ver, y se desconocía si había más tráfico en la zona.",
+    "Los colores no coinciden: el informe pone el haz rojo abajo a la izquierda y el azul a la derecha (p. 9); el dibujo adjunto, al revés (p. 13).",
+    "Tiempo (p. 9): nubes hasta 8.000 pies y despejado por encima, visibilidad sin límite, viento de 300 grados y 60 nudos a 30.000 pies, Luna llena desde las 18:57. No había capas de inversión inusuales.",
+    "Comentario del mando (p. 10): remite a cuatro informes del 30 y el 31 de diciembre de 1952 por sus condiciones paralelas y dice que no pudo determinar qué causó la oscilación de la radiobrújula.",
+    "Carta de Hynek al teniente Robert Olsson, 19 de mayo de 1953 (p. 7): el caso de Honshu y el de Lyle, en el estado de Washington, «are puzzling but could possibly have been balloons».",
+    "Tarjeta de Blue Book (p. 1): «ASTRONOMICAL: Venus». Dice que el objeto parecía inmóvil, aunque su propio resumen lo lleva de 330 a 290 grados. Su casilla de rumbo pone «NNE», dato que no figura en el informe. Da la luz por desaparecida, igual que el mapa (p. 12), pero el piloto escribió que estaba «casi fuera de la vista» cuando dio la vuelta (p. 11).",
+    "Cálculo astronómico (biblioteca PyEphem; declinación magnética de 7 grados oeste, según el modelo IGRF): Venus, magnitud −4,2, en acimut 293 a las 19:35 y 295 a las 20:05. Visto desde el nivel del mar en Niigata, se puso a las 19:54; desde 9.100 metros, y ya unos 150 km al noroeste, hacia las 20:16. Júpiter estaba a 19 grados de altura a las 19:35, cerca de los 20 que dio el piloto, pero en rumbo magnético 285, y a las 20:05 seguía a unos 16."
+  ],
+  "evidence_en": [
+    "Signed statement by Maj. Williams, April 1, 1953 (p. 11): times, bearings, calls to the other two F-84s, beams, chase and radio compass trouble. Indicated speed 300 mph, about 540 over the ground, and 350 indicated during the chase. Oxygen system working and cabin pressure equivalent to 18,000 feet.",
+    "Report IR-13-53 of the Japan Air Defense Force, April 2 (pp. 8–10), prepared by Maj. Charles S. Dickinson. Observed from 7:35 to 8:05 p.m. with the naked eye, no optical or electronic equipment. The aircraft the pilot contacted were \"probably\" not involved, and any further traffic in the area was unknown.",
+    "The colors do not agree: the report puts the red beam at the lower left and the blue one at the right (p. 9); the attached drawing has them the other way around (p. 13).",
+    "Weather (p. 9): clouds up to 8,000 feet and clear above, unrestricted visibility, wind from 300 degrees at 60 knots at 30,000 feet, full Moon up since 6:57 p.m. There were no unusual inversion layers.",
+    "The command's comment (p. 10): it refers to four reports of December 30 and 31, 1952, because of their parallel conditions, and says it could not determine what caused the radio compass to oscillate.",
+    "Hynek's letter to Lt. Robert Olsson, May 19, 1953 (p. 7): the Honshu case and one from Lyle, Washington, \"are puzzling but could possibly have been balloons.\"",
+    "Blue Book card (p. 1): \"ASTRONOMICAL: Venus.\" It says the object was apparently stationary, although its own summary takes it from 330 to 290 degrees. Its course box reads \"NNE,\" which is not in the report. It says the light disappeared, as does the map (p. 12), but the pilot wrote that it was \"almost out of sight\" when he turned back (p. 11).",
+    "Astronomical calculation (PyEphem library; magnetic declination of 7 degrees west, from the IGRF model): Venus, magnitude −4.2, at azimuth 293 at 7:35 p.m. and 295 at 8:05. Seen from sea level at Niigata, it set at 7:54; from 30,000 feet, and by then some 90 miles to the northwest, at about 8:16. Jupiter was 19 degrees up at 7:35, close to the 20 the pilot gave, but at a magnetic bearing of 285, and at 8:05 it was still about 16 up."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — legajo 1953-03-6384493, «Honshu, Japan» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-03-6384493, \"Honshu, Japan\" (archive.org)",
+      "url": "https://archive.org/details/1953-03-6384493-Honshu-Japan",
+      "note": "15 páginas desordenadas. Tarjeta, p. 1; carta de Hynek, p. 7; informe IR-13-53, pp. 8 a 10; declaración, p. 11; mapa, p. 12; dibujo, p. 13. Las pp. 14, 15 y 2 a 6 son la copia del informe del 29 de diciembre de 1952.",
+      "note_en": "15 pages, out of order. Card, p. 1; Hynek's letter, p. 7; report IR-13-53, pp. 8–10; statement, p. 11; map, p. 12; drawing, p. 13. Pages 14, 15 and 2–6 are the copy of the report of December 29, 1952."
+    },
+    {
+      "name": "PyEphem — biblioteca de efemérides astronómicas para Python",
+      "name_en": "PyEphem — astronomical ephemeris library for Python",
+      "url": "https://rhodesmill.org/pyephem/",
+      "note": "Usada para situar a Venus y Júpiter a las horas y lugares del informe.",
+      "note_en": "Used to place Venus and Jupiter at the times and places in the report."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book concluye «ASTRONOMICAL: Venus» y explica los haces como ilusión (p. 1). A favor: Venus, muy brillante, bajaba por el oeste-noroeste y estaba a unos diez minutos de ponerse cuando el piloto dejó de seguir la luz. En contra: el rumbo que anotó a las 19:35 y siguió a las 19:55 se aparta unos 30 grados del planeta, la altura inicial es mucho mayor, el rumbo cambió 40 grados y otros dos pilotos dijeron no ver la luz. Hynek había sugerido antes un posible globo, sin argumentarlo (p. 7).",
+    "en": "The Blue Book card concludes \"ASTRONOMICAL: Venus\" and explains the beams as an illusion (p. 1). In favor: Venus, very bright, was sinking in the west-northwest and was about ten minutes from setting when the pilot stopped following the light. Against: the bearing he noted at 7:35 p.m. and followed at 7:55 is some 30 degrees off the planet, the initial height is much greater, the bearing shifted by 40 degrees and two other pilots said they could not see the light. Hynek had earlier suggested a possible balloon, without giving reasons (p. 7).",
+    "source": "Project Blue Book, legajo 1953-03-6384493 (tarjeta, p. 1; carta de Hynek, p. 7)",
+    "source_en": "Project Blue Book, file 1953-03-6384493 (card, p. 1; Hynek's letter, p. 7)",
+    "url": "https://archive.org/details/1953-03-6384493-Honshu-Japan"
+  },
+  "evidenceReviewed": "2026-12-23"
+}
