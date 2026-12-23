@@ -1,0 +1,170 @@
+{
+  "id": "ornitorrinco-1799",
+  "num": 799,
+  "name": "Ornitorrinco · la piel con pico de pato que parecía un engaño",
+  "name_en": "Platypus · the duck-billed skin that looked like a hoax",
+  "seoTitle": "Ornitorrinco (1799): el animal que parecía falso",
+  "seoTitle_en": "Platypus (1799): the animal that looked like a fake",
+  "seoDescription": "En 1799 el naturalista inglés George Shaw describió una piel llegada de Australia con pico de pato. Sospechó un montaje, la remojó en agua y no halló rastro de engaño: era el ornitorrinco.",
+  "seoDescription_en": "In 1799 the English naturalist George Shaw described a skin from Australia with a duck's bill. He suspected a fake, soaked it in water and found no sign of deception: it was the platypus.",
+  "year_start": 1799,
+  "country": "AU",
+  "country_name": "Australia",
+  "flag": "🇦🇺",
+  "location": {
+    "lat": -33.6,
+    "lng": 150.75,
+    "place": "Lagunas del río Hawkesbury, Nueva Gales del Sur",
+    "place_en": "Lagoons of the Hawkesbury River, New South Wales",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "probability": 1,
+  "posteriorCripto": {
+    "ordinaria": 0,
+    "fraude": 0,
+    "no_catalogada": 0.99,
+    "extraterrestre": 0,
+    "interdimensional": 0,
+    "indet": 0.01
+  },
+  "cryptidClass": "no_catalogada",
+  "cryptid": "ornitorrinco",
+  "speciesDescribed": true,
+  "summary": "En 1799, el naturalista inglés George Shaw publicó la descripción de una piel llegada de Australia: cuerpo peludo como el de una nutria pequeña y pico de pato. Le pareció tan rara que pensó en un montaje. La ablandó en agua y no halló rastro de engaño, pero confesó que casi dudaba de sus propios ojos. Para 1800 habían llegado dos ejemplares más y dio por disipadas las sospechas. Al año siguiente, el anatomista Everard Home presentó la disección de otros dos conservados en alcohol. Era el ornitorrinco, que los colonos habían descrito ya en 1797.",
+  "summary_en": "In 1799 the English naturalist George Shaw published the description of a skin from Australia: a furry body like a small otter's, and a duck's bill. It struck him as so odd that he thought of a fake. He softened it in water and found no trace of deception, yet confessed that he almost doubted his own eyes. By 1800 two more specimens had arrived and he considered his suspicions dispelled. The following year the anatomist Everard Home presented his dissection of two others preserved in alcohol. It was the platypus, which the colonists had already described in 1797.",
+  "patterns": [],
+  "category": "cryptid",
+  "epistemicStatus": "documented",
+  "whatHappened": "En noviembre de 1797, la colonia británica de Nueva Gales del Sur anotó un animal nuevo. David Collins, que escribió la crónica de aquellos años, cuenta que se había hallado uno a la orilla de un lago cerca del río Hawkesbury. Era mayor que un topo, tenía los pies palmeados y, en lugar de boca, las dos mitades del pico de un pato. No era una rareza para quien vivía allí: esos animales se veían a menudo salir a respirar como las tortugas. El gobernador, John Hunter, dibujó uno en el lugar.\n\nLos aborígenes lo conocían bien y lo cazaban. Hunter contó a su regreso a Inglaterra que había visto a un hombre esperar más de una hora en la orilla, con una lanza corta de madera, hasta que el animal subió a la superficie. La lanza le atravesó el cuello y una pata delantera, pero salió vivo. Hubo que sujetarlo entre dos tablas para quitarle la lanza, y al soltarlo corrió por el suelo.\n\nA Inglaterra llegaban pieles secas. Una fue a parar a un tal Dobson, conocido por su habilidad para preparar muestras de plantas, y de ella salió la primera descripción científica. La firmó George Shaw, naturalista del Museo Británico, en el tomo décimo de su revista ilustrada The Naturalist's Miscellany. Las dos láminas llevan la fecha de junio de 1799. El animal medía 13 pulgadas (33 centímetros) del pico a la cola. Lo llamó Platypus anatinus, algo así como «pie plano parecido a un pato».\n\nShaw no ocultó su desconfianza. A primera vista, escribió, el animal despertaba la idea de «some deceptive preparation by artificial means», una preparación engañosa hecha con artificio: parecía el pico de un pato injertado en la cabeza de un cuadrúpedo. Entonces hizo una prueba. Remojó la piel hasta que cada parte del pico se pudo mover y revisó los bordes y la unión con la cabeza. Todo parecía natural. Añadió que ni los anatomistas más expertos encontrarían allí un engaño, aunque dudar le parecía, en un caso así, no solo perdonable sino digno de elogio.\n\nEn una nota posterior del mismo tomo volvió sobre el asunto con más cautela. Recomendó comparar el animal con el desmán, un mamífero acuático europeo de hocico largo, y observó que ninguno serviría mejor para fabricar un engaño ingenioso. De momento, concluyó, había que conformarse con ignorar la verdadera naturaleza de aquel cuadrúpedo.\n\nLa duda duró poco. En 1800, en otra obra, Shaw explicó que había vacilado en incluirlo porque solo se conocía un ejemplar. Hunter acababa de enviar otros dos a Joseph Banks, el gran impulsor de las colecciones de historia natural en Londres, y con ellos las sospechas quedaban «now completely dissipated». Aquel julio, el cirujano Everard Home leyó ante la Royal Society un estudio de la cabeza. El pico tenía huesos que prolongaban los de la cara, y detrás estaba la boca, situada como la de otros cuadrúpedos y con muelas.\n\nEn diciembre de 1801 Home presentó la disección de un macho y una hembra enteros, conservados en alcohol. No encontró pezones ni un útero como el de los demás mamíferos. Supuso que los huevos se formaban y se abrían dentro del cuerpo de la madre. Se equivocaba en esto último, pero ya nadie podía hablar de un montaje.",
+  "whatHappened_en": "In November 1797 the British colony of New South Wales recorded a new animal. David Collins, who wrote the chronicle of those years, says that one had been found on the shore of a lake near the Hawkesbury River. It was bigger than a mole, had webbed feet and, in place of a mouth, the upper and lower halves of a duck's bill. It was no rarity on the spot: the animals had often been seen coming up to breathe like turtles. The governor, John Hunter, drew one there.\n\nAboriginal people knew it well and hunted it. Hunter said on his return to England that he had watched a man wait on the bank for more than an hour, with a short wooden spear, until the animal rose to the surface. The spear went through its neck and foreleg, but it came out alive. It had to be held between two boards while the spear was removed, and when released it ran along the ground.\n\nWhat reached England was dried skins. One came into the hands of a Mr. Dobson, known for his skill in preparing plant specimens, and it was the basis of the first scientific description. The author was George Shaw, a naturalist at the British Museum, in the tenth volume of his illustrated periodical The Naturalist's Miscellany. Its two plates are dated June 1799. The animal measured 13 inches (33 centimeters) from bill to tail. He named it Platypus anatinus, roughly \"flat-footed and duck-like.\"\n\nShaw did not hide his distrust. At first sight, he wrote, the animal suggested \"some deceptive preparation by artificial means\": it looked like the beak of a duck grafted onto the head of a quadruped. So he ran a test. He soaked the skin until every part of the bill could be moved, and checked the edges and the place where it joined the head. Everything seemed natural. He added that not even the most expert anatomists would find a deception there, although in such a case doubt struck him as not only pardonable but laudable.\n\nIn a later note in the same volume he returned to the subject more warily. He recommended comparing the animal with the desman, a long-snouted European water mammal, and remarked that none would serve better for an ingenious deception. For now, he concluded, people had to be content to remain ignorant of the quadruped's real nature.\n\nThe doubt did not last. In 1800, in another work, Shaw explained that he had hesitated to include it because only one specimen was known. Hunter had just sent two more to Joseph Banks, the great promoter of natural history collections in London, and with them the suspicions were \"now completely dissipated.\" That July the surgeon Everard Home read a study of the head to the Royal Society. The bill contained bones that extended those of the face, and behind it was the mouth, placed as in other quadrupeds and with grinding teeth.\n\nIn December 1801 Home presented the dissection of an entire male and female preserved in alcohol. He found no nipples and no uterus like that of other mammals. He supposed that the eggs formed and hatched inside the mother's body. He was wrong about that, but no one could speak of a fake any longer.",
+  "whyMatters": "El ornitorrinco es el ejemplo clásico de un animal que parecía inventado y existía. Los motivos para sospechar eran serios. El anatomista Robert Knox recordó en 1823 que los primeros ejemplares llegaron en barcos que habían cruzado los mares de la India, de donde también venían falsas sirenas. Un naturalista prudente tenía razones para temer una costura. Medio siglo después, el [[hydrarchos-1845]] demostraría que esos montajes todavía llenaban salas.\n\nLo que resolvió la cuestión no fue la autoridad de nadie, sino una prueba que podía salir mal. Shaw examinó el objeto, dijo por qué no veía engaño y dejó escrito cuánto dudaba. Después llegaron más ejemplares y, al final, cuerpos enteros que se podían abrir. También se completó lo que faltaba: Shaw no vio dientes en su piel, a la que le habían quitado el paladar, y Home encontró en la cabeza que estudió dos piezas para moler a cada lado de cada mandíbula.\n\nHoy se cuenta a menudo que Shaw buscó las puntadas con unas tijeras y que el ejemplar aún conserva las marcas. La revista BBC Wildlife lo presenta como leyenda, y el texto de Shaw no menciona tijeras: solo el remojo en agua. Su piel sí se conserva. En 1927, el naturalista australiano Harry Burrell publicó una carta de Oldfield Thomas, que la tenía delante en el Museo Británico y la describió como un macho joven con los espolones cortados.\n\nLa pregunta más difícil tardó ochenta y cinco años en resolverse. En 1884, el zoólogo William Caldwell halló huevos de ornitorrinco en Queensland y mandó la noticia por telegrama: aquellos mamíferos ponían huevos.",
+  "whyMatters_en": "The platypus is the classic example of an animal that looked invented and was real. There were serious grounds for suspicion. The anatomist Robert Knox recalled in 1823 that the first specimens came on ships that had crossed the Indian seas, the source of fake mermaids as well. A careful naturalist had reason to fear a seam. Half a century later, the [[hydrarchos-1845]] would show that such assemblies could still fill halls.\n\nWhat settled the matter was not anyone's authority but a test that could have failed. Shaw examined the object, said why he saw no deception and put on record how much he doubted. More specimens followed and, in the end, whole bodies that could be opened. Gaps were filled too: Shaw saw no teeth in his skin, from which the palate had been removed, while Home found, in the head he studied, two grinding teeth on each side of each jaw.\n\nIt is often said today that Shaw looked for stitches with a pair of scissors and that the specimen still bears the marks. BBC Wildlife magazine presents this as legend, and Shaw's text mentions no scissors, only the soaking in water. His skin does survive. In 1927 the Australian naturalist Harry Burrell published a letter from Oldfield Thomas, who had it in front of him at the British Museum and described it as a young male with its spurs cut off.\n\nThe hardest question took eighty-five years to answer. In 1884 the zoologist William Caldwell found platypus eggs in Queensland and sent the news by telegram: these mammals laid eggs.",
+  "evidence": [
+    "Collins, edición de 1804, págs. 425-426, en noviembre de 1797: «an amphibious animal, of the mole species, one of which had lately been found on the banks of a lake near the Hawkesbury». El grabado procede de un dibujo «made on the spot by Governor Hunter».",
+    "Shaw, 1799: el parecido con el pico de un pato «naturally excites the idea of some deceptive preparation by artificial means». Láminas 385 y 386, con el pie «June 1799».",
+    "Shaw, 1799, sobre la prueba: los bordes de la boca y la inserción del pico, «when tried by the test of maceration in water», parecían «perfectly natural». Clasificó el animal junto a los osos hormigueros.",
+    "Shaw, General Zoology, 1800, pág. 228: «Two more specimens, however, having been very lately sent over from New Holland, by Governor Hunter, to Sir Joseph Banks, the suspicions before mentioned are now completely dissipated». Banks mandó una de las dos pieles al alemán J. F. Blumenbach, que llamó al animal Ornithorhynchus paradoxus; hoy es Ornithorhynchus anatinus, porque Platypus ya nombraba a un escarabajo.",
+    "Home, 3 de julio de 1800: el pico no es la boca del animal, «but a part added to the mouth, and projecting beyond it», formado por la prolongación de los huesos de la nariz, el paladar y la mandíbula.",
+    "Home, 17 de diciembre de 1801: macho de 17,5 pulgadas (44 cm) y hembra algo menor, enteros y en alcohol. Llama a las piezas de moler «teeth, if they can be so called»: eran córneas, sin esmalte ni hueso.",
+    "El grabador Thomas Bewick publicó en 1800 otro ornitorrinco enviado por Hunter a la sociedad literaria y filosófica de Newcastle. Burrell sitúa su llegada en 1798; la carta impresa junto al uómbat del mismo envío está fechada en Sídney el 5 de agosto de ese año, lo que hace dudosa la fecha.",
+    "Oldfield Thomas, citado por Burrell en 1927: la piel de Shaw mide 343 milímetros, 13 más de los que dan sus 13 pulgadas, y no se conservan casi datos de su historia. Según Burrell, la donó al museo un tal Latham. Burrell dice que se recibió en 1798 y cree probable, sin poder probarlo, que fuera la misma que menciona Collins."
+  ],
+  "evidence_en": [
+    "Collins, 1804 edition, pp. 425-426, under November 1797: \"an amphibious animal, of the mole species, one of which had lately been found on the banks of a lake near the Hawkesbury.\" The engraving is from a drawing \"made on the spot by Governor Hunter.\"",
+    "Shaw, 1799: the likeness to a duck's bill \"naturally excites the idea of some deceptive preparation by artificial means.\" Plates 385 and 386, both imprinted \"June 1799.\"",
+    "Shaw, 1799, on the test: the edges of the mouth and the insertion of the bill, \"when tried by the test of maceration in water,\" seemed \"perfectly natural.\" He classified the animal next to the anteaters.",
+    "Shaw, General Zoology, 1800, p. 228: \"Two more specimens, however, having been very lately sent over from New Holland, by Governor Hunter, to Sir Joseph Banks, the suspicions before mentioned are now completely dissipated.\" Banks sent one of the two skins to the German anatomist J. F. Blumenbach, who named the animal Ornithorhynchus paradoxus; it is now Ornithorhynchus anatinus, because Platypus was already the name of a beetle.",
+    "Home, July 3, 1800: the bill is not the animal's mouth, \"but a part added to the mouth, and projecting beyond it,\" formed by extensions of the bones of the nose, palate and lower jaw.",
+    "Home, December 17, 1801: a male of 17.5 inches (44 cm) and a slightly smaller female, whole and in alcohol. He calls the grinding plates \"teeth, if they can be so called\": they were horny, with neither enamel nor bone.",
+    "The engraver Thomas Bewick published in 1800 another platypus sent by Hunter to the Literary and Philosophical Society of Newcastle. Burrell dates its arrival to 1798; the letter printed with the wombat from the same shipment is dated Sydney, August 5 of that year, which makes the date doubtful.",
+    "Oldfield Thomas, quoted by Burrell in 1927: Shaw's skin is 343 millimeters long, 13 more than his 13 inches would give, and almost nothing is recorded of its history. According to Burrell, a Mr. Latham gave it to the museum. Burrell says it was received in 1798 and thinks it probable, without being able to prove it, that it was the one Collins mentions."
+  ],
+  "documents": [
+    {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/ornitorrinco-1799-shaw-lamina-385.jpg",
+      "title": "El ornitorrinco de Shaw, lámina 385, junio de 1799",
+      "title_en": "Shaw's platypus, plate 385, June 1799",
+      "description": "Primera imagen científica publicada del animal, hecha a partir de la piel seca que tenía Dobson. El pico aparece abierto y ladeado, y las patas extendidas, como en una piel aplanada. La publicó F. P. Nodder, el ilustrador y editor de la revista. En el tomo va en vertical; aquí está girada.",
+      "description_en": "The first scientific image of the animal to be published, made from the dried skin that Dobson owned. The bill is shown open and to one side and the legs spread, as in a flattened skin. It was published by F. P. Nodder, the periodical's illustrator and publisher. It is upright in the volume and has been rotated here.",
+      "source": "The Naturalist's Miscellany, vol. 10, lámina 385; copia de archive.org",
+      "source_en": "The Naturalist's Miscellany, vol. 10, plate 385; archive.org copy",
+      "license": "Dominio público (publicado en 1799)",
+      "fallbackUrl": "https://archive.org/details/naturalistsmisc00shaw"
+    },
+    {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/ornitorrinco-1799-shaw-lamina-386.jpg",
+      "title": "El pico y las patas en detalle, lámina 386",
+      "title_en": "The bill and feet in detail, plate 386",
+      "description": "Muestra las partes que hicieron sospechar a Shaw: el pico por arriba, por debajo y abierto, con las estrías del borde inferior como las de un pato. A la derecha, una pata trasera con el espolón, que él contó como sexta uña, y una delantera con la membrana que sobrepasa las garras.",
+      "description_en": "It shows the parts that made Shaw suspicious: the bill from above, from below and open, with ridges along the lower edge like a duck's. On the right are a hind foot with its spur, which he counted as a sixth claw, and a forefoot whose web extends beyond the claws.",
+      "source": "The Naturalist's Miscellany, vol. 10, lámina 386; copia de archive.org",
+      "source_en": "The Naturalist's Miscellany, vol. 10, plate 386; archive.org copy",
+      "license": "Dominio público (publicado en 1799)",
+      "fallbackUrl": "https://archive.org/details/naturalistsmisc00shaw"
+    },
+    {
+      "role": "documento",
+      "type": "image",
+      "src": "/pursue/ornitorrinco-1799-hunter-grabado.jpg",
+      "title": "El dibujo del gobernador Hunter, grabado para la crónica de Collins",
+      "title_en": "Governor Hunter's drawing, engraved for Collins's chronicle",
+      "description": "Grabado de un dibujo que Hunter hizo en Nueva Gales del Sur. El pie lo llama «animal anfibio de la especie del topo» y dice que habita las orillas de las lagunas de agua dulce. Collins lo publicó al hablar de noviembre de 1797. El título con el nombre científico es posterior al dibujo, porque ese nombre es de 1800.",
+      "description_en": "Engraving from a drawing Hunter made in New South Wales. The caption calls it \"an amphibious animal of the mole kind\" and says it lives on the banks of freshwater lagoons. Collins published it under November 1797. The heading with the scientific name is later than the drawing, because that name dates from 1800.",
+      "source": "David Collins, An Account of the English Colony in New South Wales, edición de 1804, pág. 426; copia de archive.org",
+      "source_en": "David Collins, An Account of the English Colony in New South Wales, 1804 edition, p. 426; archive.org copy",
+      "license": "Dominio público (publicado en 1804)",
+      "fallbackUrl": "https://archive.org/details/AccountEnglishC00Coll"
+    },
+    {
+      "role": "documento",
+      "type": "pdf",
+      "src": "/pursue/ornitorrinco-1799-shaw-home.pdf",
+      "title": "Los textos de Shaw y Home, extracto de 11 páginas",
+      "title_en": "The texts of Shaw and Home, 11-page extract",
+      "description": "Sigue el paso de la sospecha a la anatomía. Las páginas 1 a 4 son la descripción de Shaw de 1799; la 5, su nota posterior sobre el desmán; la 6, el comienzo del capítulo de 1800 en que da por resuelta la duda. De la 7 a la 9, el estudio de Home sobre la cabeza, con una lámina; la 10 y la 11 son la primera página y la conclusión de su disección, leída en diciembre de 1801.",
+      "description_en": "It follows the path from suspicion to anatomy. Pages 1 to 4 are Shaw's description of 1799; page 5, his later note on the desman; page 6, the opening of the 1800 chapter in which he considers the doubt settled. Pages 7 to 9 are from Home's study of the head, with one plate; pages 10 and 11 are the first page and the conclusion of his dissection, read in December 1801.",
+      "source": "The Naturalist's Miscellany (vol. 10), General Zoology (vol. 1) y Philosophical Transactions (1800 y 1802); copias de archive.org",
+      "source_en": "The Naturalist's Miscellany (vol. 10), General Zoology (vol. 1) and Philosophical Transactions (1800 and 1802); archive.org copies",
+      "license": "Dominio público (publicado entre 1799 y 1802)",
+      "fallbackUrl": "https://archive.org/details/naturalistsmisc00shaw"
+    }
+  ],
+  "sources": [
+    {
+      "name": "George Shaw, «The Duck-billed Platypus», The Naturalist's Miscellany, vol. 10, Londres, 1799, láminas 385 y 386",
+      "name_en": "George Shaw, \"The Duck-billed Platypus,\" The Naturalist's Miscellany, vol. 10, London, 1799, plates 385 and 386",
+      "url": "https://archive.org/details/naturalistsmisc00shaw",
+      "note": "Descripción original, en latín y en inglés, con la prueba del remojo y la nota posterior sobre el desmán.",
+      "note_en": "Original description, in Latin and English, with the soaking test and the later note on the desman."
+    },
+    {
+      "name": "George Shaw, «General Zoology», vol. 1, Londres, 1800, págs. 228-232",
+      "name_en": "George Shaw, \"General Zoology,\" vol. 1, London, 1800, pp. 228-232",
+      "url": "https://archive.org/details/generalzoolog1121800shaw",
+      "note": "Shaw explica por qué dudó y por qué dejó de dudar.",
+      "note_en": "Shaw explains why he doubted and why he stopped."
+    },
+    {
+      "name": "Everard Home, «Some Observations on the Head of the Ornithorhynchus paradoxus», Philosophical Transactions, 1800, págs. 432-436",
+      "name_en": "Everard Home, \"Some Observations on the Head of the Ornithorhynchus paradoxus,\" Philosophical Transactions, 1800, pp. 432-436",
+      "url": "https://archive.org/details/philtrans01405168"
+    },
+    {
+      "name": "Everard Home, «A Description of the Anatomy of the Ornithorhynchus paradoxus», Philosophical Transactions, 1802, págs. 67-84",
+      "name_en": "Everard Home, \"A Description of the Anatomy of the Ornithorhynchus paradoxus,\" Philosophical Transactions, 1802, pp. 67-84",
+      "url": "https://archive.org/details/philtrans02819194",
+      "note": "Incluye lo que Hunter contó a Home sobre la caza y las costumbres del animal.",
+      "note_en": "Includes what Hunter told Home about how the animal was hunted and how it lived."
+    },
+    {
+      "name": "David Collins, «An Account of the English Colony in New South Wales», 2.ª edición, Londres, 1804, págs. 425-426",
+      "name_en": "David Collins, \"An Account of the English Colony in New South Wales,\" 2nd edition, London, 1804, pp. 425-426",
+      "url": "https://archive.org/details/AccountEnglishC00Coll"
+    },
+    {
+      "name": "Thomas Bewick, «A General History of Quadrupeds», 4.ª edición, Newcastle, 1800, págs. 522-525",
+      "name_en": "Thomas Bewick, \"A General History of Quadrupeds,\" 4th edition, Newcastle, 1800, pp. 522-525",
+      "url": "https://archive.org/details/bim_eighteenth-century_a-general-history-of-qua_beilby-ralph_1800"
+    },
+    {
+      "name": "Harry Burrell, «The Platypus», Sídney, 1927, capítulos 1 a 4",
+      "name_en": "Harry Burrell, \"The Platypus,\" Sydney, 1927, chapters 1 to 4",
+      "url": "https://www.gutenberg.org/ebooks/78386",
+      "note": "Reproduce la cita de Knox de 1823, la carta de Oldfield Thomas sobre la piel de Shaw y el relato de Caldwell.",
+      "note_en": "Reprints Knox's 1823 passage, Oldfield Thomas's letter on Shaw's skin and Caldwell's account."
+    },
+    {
+      "name": "BBC Wildlife, «Platypus», discoverwildlife.com",
+      "name_en": "BBC Wildlife, \"Platypus,\" discoverwildlife.com",
+      "url": "https://www.discoverwildlife.com/mammals/platypus",
+      "note": "Recoge como leyenda las marcas de tijera en el ejemplar.",
+      "note_en": "Reports the scissor marks on the specimen as a legend."
+    }
+  ],
+  "evidenceReviewed": "2026-12-23"
+}

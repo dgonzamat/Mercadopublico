@@ -1,0 +1,127 @@
+{
+  "id": "hickam-1949",
+  "num": 792,
+  "name": "Hickam · un disco blanco que giró y subió sobre Hawái",
+  "seoTitle": "Ovni de Hickam, Hawái, 1949: el disco que oscilaba",
+  "name_en": "Hickam · a white disk that circled and climbed over Hawaii",
+  "seoTitle_en": "Hickam Field UFO, Hawaii, 1949: the wobbling disk",
+  "year_start": 1949,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 21.3394,
+    "lng": -157.9579,
+    "place": "Base aérea Hickam, junto a Honolulu, Hawái, EE. UU.",
+    "place_en": "Hickam Air Force Base, near Honolulu, Hawaii, U.S.",
+    "precision": "exact"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "classBasis": {
+    "es": "La única causa que nombra un documento no superó su comprobación. El capitán Charles C. Robinson vio «a strong possibility» (una fuerte posibilidad) de que fuera un cartón o una pieza ligera de metal que subía con el viento. Una nota manuscrita al pie responde que en la zona hay corrientes ascendentes, pero sin intensidad suficiente para el movimiento descrito. La nota no da cifras, y ese movimiento se estimó a ojo. El Mando de Material Aéreo no halló explicación, y la tarjeta dice «Unidentified». Eso no es prueba contra una causa ordinaria: los 174 casos que AARO resolvió en su informe de 2024 fueron todos objetos convencionales, aunque muchos otros siguen abiertos.",
+    "en": "The only cause any document names did not pass its check. Captain Charles C. Robinson saw \"a strong possibility\" that it was a piece of cardboard or light metal carried up by the wind. A handwritten note below answers that updrafts occur in the area, but not strong enough for the movement described. The note gives no figures, and that movement was judged by eye. Air Materiel Command found no explanation, and the card reads \"Unidentified.\" That is not evidence against an ordinary cause: the 174 cases AARO resolved in its 2024 report were all prosaic objects, although many others remain open.",
+    "source": "Archivo 319.1 «Flying Discs 1949» (342_HS1-416511228), p. 91 · Project Blue Book, expediente 1949-01-6792163, pp. 1 y 15 · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), tasa base",
+    "source_en": "File 319.1 \"Flying Discs 1949\" (342_HS1-416511228), p. 91 · Project Blue Book, file 1949-01-6792163, pp. 1 and 15 · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024), base rate",
+    "url": "https://archive.org/download/pursue-uap-documents-2026/Release_01/342_HS1-416511228_box186_319.1-Flying-Discs-1949.pdf"
+  },
+  "posterior": {
+    "mundano_natural": 0.62,
+    "humana_clasificada": 0.06,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.03,
+    "indet": 0.26
+  },
+  "probability": 31,
+  "summary": "A las 14:07 del 4 de enero de 1949, un capitán y piloto de la Fuerza Aérea vio desde la base Hickam, en Hawái, un objeto blanco que comparó con un gran cartón redondo y plano. Oscilaba una vez por segundo, daba vueltas amplias y ganaba altura, hasta que se alejó hacia el nordeste y se perdió de vista a las 14:35. Un oficial propuso que fuera un cartón levantado por el viento, y una comprobación meteorológica respondió que las corrientes de la zona no bastaban. La Fuerza Aérea lo dejó sin identificar y advirtió que, a la altura y con el tamaño que dio el testigo, debió distinguir más detalles.",
+  "summary_en": "At 2:07 p.m. on January 4, 1949, an Air Force captain and pilot at Hickam Air Force Base, Hawaii, saw a white object that he compared to a large, round, flat piece of cardboard. It rocked once a second, flew wide circles and gained height, then headed northeast and was lost from view at 2:35. One officer suggested a piece of cardboard lifted by the wind, and a weather check answered that updrafts in the area were not strong enough. The Air Force left it unidentified and noted that, at the height and size the witness gave, he should have made out more detail.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/hickam-1949-mensaje.jpg",
+      "type": "image",
+      "title": "Mensaje enviado desde Hickam esa misma tarde, 4 de enero de 1949",
+      "title_en": "Message sent from Hickam that same afternoon, January 4, 1949",
+      "description": "Copia del mensaje urgente que la unidad del testigo mandó unas tres horas después del suceso. Lleva la hora 03:30 GMT del 5 de enero, las 17:30 del día 4 en Hawái. Describe el objeto, da las horas de inicio y fin, y sitúa la primera observación a seis millas al este de la base. Se tapó el nombre del testigo, que el expediente de Blue Book tacha.",
+      "description_en": "Copy of the priority message the witness's unit sent about three hours after the event. It is timed 0330 GMT on January 5, which was 5:30 p.m. on January 4 in Hawaii. It describes the object, gives the start and end times, and puts the first sighting six miles east of the base. The witness's name, which the Blue Book file blacks out, has been covered.",
+      "source": "Archivo 319.1 «Flying Discs 1949» (342_HS1-416511228), Archivos Nacionales de EE. UU., vía archive.org (p. 97)",
+      "source_en": "File 319.1 \"Flying Discs 1949\" (342_HS1-416511228), U.S. National Archives, via archive.org (p. 97)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/pursue-uap-documents-2026/Release_01/342_HS1-416511228_box186_319.1-Flying-Discs-1949.pdf"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/hickam-1949-memorando.jpg",
+      "type": "image",
+      "title": "La hipótesis del cartón y su respuesta manuscrita, 8 de febrero de 1949",
+      "title_en": "The cardboard idea and its handwritten reply, February 8, 1949",
+      "description": "Memorando del capitán Charles C. Robinson, de la inteligencia del servicio de comunicaciones aéreas. Propone que el disco fuera un cartón o una pieza ligera de metal que subía con el viento, y pide que se consulte al servicio meteorológico. Debajo, una nota a mano con iniciales dice que en la zona hay corrientes ascendentes, pero sin intensidad suficiente para producir el movimiento descrito.",
+      "description_en": "Memo by Captain Charles C. Robinson, of the airways communications service's intelligence office. He suggests that the disk was a piece of cardboard or light metal rising on the wind, and asks for a check with the weather service. Below, an initialed handwritten note says that updrafts occur in the area, but not strong enough to produce the movement described.",
+      "source": "Archivo 319.1 «Flying Discs 1949» (342_HS1-416511228), Archivos Nacionales de EE. UU., vía archive.org (p. 91)",
+      "source_en": "File 319.1 \"Flying Discs 1949\" (342_HS1-416511228), U.S. National Archives, via archive.org (p. 91)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/pursue-uap-documents-2026/Release_01/342_HS1-416511228_box186_319.1-Flying-Discs-1949.pdf"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/hickam-1949-expediente.pdf",
+      "type": "pdf",
+      "title": "Informe del 8 de enero, cuestionario de marzo y valoraciones de la Fuerza Aérea",
+      "title_en": "The January 8 report, the March questionnaire and the Air Force's assessments",
+      "description": "Once páginas. Diez son del expediente de Blue Book, de 26: la tarjeta, el informe del capitán Murray, su carta del 15 de marzo, tres hojas del cuestionario y las valoraciones posteriores. La cuarta página viene de otro archivo de la Fuerza Aérea: la comprobación de los aviones que estaban en la zona. El nombre del testigo aparece tachado en el original.",
+      "description_en": "Eleven pages. Ten come from the 26-page Blue Book file: the card, Captain Murray's report, his letter of March 15, three sheets of the questionnaire and the later assessments. The fourth page comes from another Air Force file: the check on aircraft in the area. The witness's name is blacked out in the original.",
+      "source": "Project Blue Book (USAF) y archivo 319.1 «Flying Discs 1949», Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF) and file 319.1 \"Flying Discs 1949,\" U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1949-01-6792163-HickamFld-Hawaii-236-"
+    }
+  ],
+  "whatHappened": "A primera hora de la tarde del 4 de enero de 1949, un capitán de la Fuerza Aérea estaba de pie en un espacio abierto, frente al cuartel general del Mando Aéreo del Pacífico, en la base Hickam, junto a Honolulu. Hawái era entonces un territorio de Estados Unidos. El oficial trabajaba en una unidad de comunicaciones aéreas, pilotaba bimotores y tenía 3.500 horas de vuelo. El expediente tacha su nombre.\n\nA las 14:07 miraba un avión cuando algo más le llamó la atención, casi justo al este. Según sus palabras, parecía un gran pedazo redondo de cartón blanco y plano que oscilaba sin parar. Por debajo era de un blanco muy brillante; por arriba, oscuro y sin reflejos. No vio alas, aletas ni estela, y tampoco oyó nada.\n\nEl objeto dio vueltas amplias, unas hacia la derecha y otras hacia la izquierda. Mientras tanto se balanceaba con un ritmo regular, de un ciclo por segundo, y ganaba altura. El capitán le calculó unas 85 millas por hora (137 km/h), unos 3.000 pies de altura (900 m) y el tamaño de un AT-6, un avión de entrenamiento de unos 13 metros de envergadura.\n\nDespués de unos 15 minutos de vueltas, el objeto se alejó en línea recta hacia el nordeste. Subía cada vez con más pendiente y parecía acelerar. El capitán siguió viendo un parpadeo blanquecino y regular hasta que lo perdió de vista, a las 14:35. No tenía cámara, y creyó que no le daría tiempo de ir a buscar una.\n\nPensaba que el objeto no maniobraba con soltura, pero que alguien lo controlaba en todo momento. También estaba casi convencido de que lo había soltado un avión de transporte del tipo C-54 que volaba cerca cuando lo vio por primera vez.\n\nSu unidad envió un mensaje urgente esa misma tarde. El 8 de enero, el oficial de seguridad e inteligencia del grupo, el capitán George E. Murray, firmó un informe de dos páginas. Murray conocía al testigo desde hacía dos años y lo describió como una persona serena y sensata.\n\nLa pista del C-54 se investigó y no llevó a nada firme. Hubo en la zona dos aviones de la Marina de ese modelo, pero aterrizaron a las 15:06 y a las 15:48, y la unidad consideró poco probable que estuvieran allí a las 14:07. Tres aeródromos quedaron sin consultar, entre ellos el aeropuerto comercial.\n\nEn marzo, a petición del Mando de Material Aéreo, que reunía estos avisos en Ohio, Murray rellenó un cuestionario con el testigo. Escribió que nadie más le había informado del suceso a él. Añadió que otros observadores, destinados en mandos distintos, lo habían comunicado a sus propias oficinas de inteligencia. Esos avisos no están en el expediente.",
+  "whatHappened_en": "In the early afternoon of January 4, 1949, an Air Force captain was standing in an open area outside the headquarters of Pacific Air Command, at Hickam Air Force Base, near Honolulu. Hawaii was then a U.S. territory. The officer worked in an airways communications unit, flew twin-engine aircraft and had 3,500 flying hours. The file blacks out his name.\n\nAt 2:07 p.m. he was watching an airplane when something else caught his eye, almost due east. In his words, it looked like a large round piece of flat white cardboard that rocked constantly. Underneath, it was a very bright white; on top, dark and dull. He saw no wings, fins or trail, and he heard nothing.\n\nThe object flew wide circles, some to the right and some to the left. All the while it rocked with a steady rhythm, one cycle per second, and gained height. The captain estimated its speed at about 85 miles per hour, its altitude at about 3,000 feet, and its size as that of an AT-6, a training plane with a wingspan of about 42 feet.\n\nAfter about 15 minutes of circling, the object left in a straight line to the northeast. It climbed more and more steeply and seemed to speed up. The captain kept seeing a regular whitish blink until he lost it, at 2:35. He had no camera, and thought there would be no time to go and get one.\n\nHe believed that the object was not very maneuverable, but that it was under control at all times. He was also almost convinced that it had been released by a C-54-type transport plane that was flying nearby when he first saw it.\n\nHis unit sent a priority message that same afternoon. On January 8, the group's security and intelligence officer, Captain George E. Murray, signed a two-page report. Murray had known the witness for two years and described him as cool and level-headed.\n\nThe C-54 lead was checked and led to nothing firm. Two Navy planes of that model had been in the area, but they landed at 3:06 and 3:48 p.m., and the unit thought it unlikely that they were there at 2:07. Three airfields were not checked, including the commercial airport.\n\nIn March, at the request of Air Materiel Command, which collected these reports in Ohio, Murray filled out a questionnaire with the witness. He wrote that no one else had reported the event to him. He added that other observers, assigned to different commands, had reported it to their own intelligence offices. Those reports are not in the file.",
+  "whyMatters": "El caso se apoya en un solo testigo identificado, pero su relato quedó por escrito unas tres horas después del suceso. Un sensor, una foto o una segunda declaración permitirían comprobarlo. El expediente no contiene nada de eso.\n\nLa explicación más concreta llegó un mes más tarde. El capitán Charles C. Robinson, de la oficina de inteligencia del servicio de comunicaciones aéreas, vio una fuerte posibilidad de que el disco fuera justo lo que parecía: un cartón, o una pieza ligera de metal, que el viento levantó sobre Hickam. Explicó que los campos de caña cercanos desviaban el aire hacia arriba. Advirtió además que la altura de un objeto tan delgado es difícil de juzgar.\n\nAlguien consultó al servicio meteorológico y anotó la respuesta a mano en el mismo papel: hay corrientes ascendentes en la zona, pero no con fuerza suficiente para producir el movimiento descrito. La idea quedó sin respaldo. Aun así, el movimiento descrito depende de distancias y velocidades estimadas a ojo.\n\nEsas estimaciones no encajan entre sí. El mensaje del primer día sitúa el objeto a seis millas al este cuando apareció. El informe del 8 de enero dice 25 millas, y el cuestionario usa las seis millas para el punto más cercano. El cuestionario añade que siempre se vio alto en el cielo. Un objeto a la altura y la distancia declaradas se vería muy bajo, cerca del horizonte. Para verse tan arriba tenía que estar a poco más de un kilómetro, según un cálculo con esas mismas cifras. Y si estaba tan cerca, también era mucho menor que un avión.\n\nEl Mando de Material Aéreo señaló un problema parecido. Escribió que la evidencia no lleva a una explicación, pero que un objeto del tamaño de un avión de entrenamiento a 3.000 pies habría dejado ver más detalles. Una hoja sin firma del expediente descarta una causa astronómica y considera fiable el relato, aunque lo contara una sola persona.\n\nEl suceso figura entre los 34 que el Proyecto Grudge, la oficina de la Fuerza Aérea que estudiaba estos casos en 1949, dejó sin explicación inmediata. El mismo informe sostiene que todos podían explicarse por errores al calcular velocidad, distancia o tamaño. La tarjeta que resume el caso lleva una palabra escrita a mano: «Unidentified» (no identificado).",
+  "whyMatters_en": "The case rests on a single identified witness, but his account was put in writing about three hours after the event. A sensor, a photo or a second statement would make it possible to check it. The file contains none of these.\n\nThe most specific explanation came a month later. Captain Charles C. Robinson, of the airways communications service's intelligence office, saw a strong possibility that the disk was just what it looked like: a piece of cardboard, or of light metal, that the wind had lifted over Hickam. He explained that the nearby cane fields pushed the air upward. He also warned that the height of such a thin object is hard to judge.\n\nSomeone checked with the weather service and wrote the answer by hand on the same sheet: updrafts occur in the area, but not strong enough to produce the movement described. The idea was left without support. Even so, the movement described depends on distances and speeds judged by eye.\n\nThose estimates do not fit together. The first day's message puts the object six miles to the east when it appeared. The January 8 report says 25 miles, and the questionnaire uses six miles for its closest point. The questionnaire adds that it always appeared high in the sky. An object at the stated altitude and distance would look very low, close to the horizon. To appear so high, it had to be less than a mile away, by a calculation from those same figures. And if it was that close, it was also much smaller than an airplane.\n\nAir Materiel Command pointed to a similar problem. It wrote that the evidence does not lead to an explanation, but that an object the size of a training plane at 3,000 feet should have shown more detail. An unsigned sheet in the file rules out an astronomical cause and finds the account trustworthy, even though only one person gave it.\n\nThe event is among the 34 that Project Grudge, the Air Force office that studied these cases in 1949, left without a ready explanation. The same report argues that all of them could be explained by errors in judging speed, distance or size. The card that sums up the case bears one handwritten word: \"Unidentified.\"",
+  "evidence": [
+    "Mensaje de la unidad del testigo, 4 de enero de 1949 a las 17:30 en Hawái (archivo 319.1, pp. 97 y 98): objeto visto a las 14:07 a seis millas al este, perdido a las 14:35; unos 15 minutos de vueltas, siempre subiendo; salida con rumbo magnético de 25 grados.",
+    "Informe del capitán Murray, 8 de enero (Blue Book, pp. 12 y 20): primera observación a 25 millas al este; nubes dispersas con base a 3.500 pies y más de 20 millas de visibilidad; desaparición a entre 40 y 50 millas, con un ángulo de subida de unos 25 grados.",
+    "Cuestionario del 14 de marzo, certificado por el testigo (pp. 10, 11, 13 y 14): tiempo a la vista, unos 15 minutos, frente a los 28 que suman las horas del informe y anota la tarjeta; forma plana y elíptica; giros de 90 y 360 grados; nunca por debajo de 40 grados sobre el horizonte. Pide los partes de tiempo y de vientos en altura y anota que no estaban disponibles.",
+    "Aviones en la zona (archivo 319.1, p. 90; mensaje citado el 7 de febrero): ningún C-54 estaba en contacto con Hickam ni en la zona a las 14:07. Los dos de la Marina habían despegado de la base Ewa. El cuestionario de marzo dice, sin horas, que había dos en la zona, pero que los aeródromos militares consultados no tenían ningún avión en ese punto a esa hora. Da por desconocido si alguien soltó aparatos de prueba. No se consultó al aeropuerto John Rogers, a Kaneohe ni a Barbers Point.",
+    "Carta de Murray, 15 de marzo (p. 22): ningún otro testigo le informó a él, pero otros observadores, de otros mandos, avisaron a sus oficinas de inteligencia.",
+    "Cálculo con las cifras del cuestionario: a 3.000 pies de altura y seis millas de distancia, el ángulo sobre el horizonte es de 5,4 grados; con los 40 del cuestionario, la distancia horizontal es de 0,7 millas (1,1 km). A 25 millas, un avión de 42 pies se ve bajo un ángulo de un minuto de arco, cerca del límite de la vista."
+  ],
+  "evidence_en": [
+    "Message from the witness's unit, January 4, 1949, 5:30 p.m. in Hawaii (file 319.1, pp. 97 and 98): object seen at 2:07 p.m. six miles to the east, lost at 2:35; about 15 minutes of circling, always climbing; departure on a magnetic course of 25 degrees.",
+    "Captain Murray's report, January 8 (Blue Book, pp. 12 and 20): first seen 25 miles to the east; scattered clouds with a base at 3,500 feet and more than 20 miles of visibility; lost at between 40 and 50 miles, climbing at an angle of about 25 degrees.",
+    "Questionnaire of March 14, certified by the witness (pp. 10, 11, 13 and 14): time in sight, about 15 minutes, against the 28 given by the report's times and noted on the card; flat, elliptical shape; 90- and 360-degree turns; never lower than 40 degrees above the horizon. It asks for the weather and winds-aloft reports and notes that they were not available.",
+    "Aircraft in the area (file 319.1, p. 90; message quoted on February 7): no C-54 was in contact with Hickam or in the area at 2:07 p.m. The two Navy planes had taken off from the Ewa base. The March questionnaire says, without times, that two were in the area, but that the military airfields checked had no aircraft in that spot at the time. It lists any release of test devices as unknown. John Rogers airport, Kaneohe and Barbers Point were not checked.",
+    "Murray's letter, March 15 (p. 22): no other witness reported to him, but other observers, from other commands, notified their intelligence offices.",
+    "Calculation from the questionnaire's figures: at 3,000 feet up and six miles away, the angle above the horizon is 5.4 degrees; at the questionnaire's 40, the horizontal distance is 0.7 miles. At 25 miles, a 42-foot airplane spans one arcminute, near the limit of eyesight."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1949-01-6792163, Hickam Field, Hawái, incidente 236 (26 páginas), archive.org",
+      "name_en": "Project Blue Book — file 1949-01-6792163, Hickam Field, Hawaii, incident 236 (26 pages), archive.org",
+      "url": "https://archive.org/details/1949-01-6792163-HickamFld-Hawaii-236-",
+      "note": "Tarjeta, p. 1; cuestionario, pp. 10, 11, 13 y 14; informe del 8 de enero, pp. 12 y 20; valoración del Mando de Material Aéreo, pp. 15 y 16; página de Grudge, p. 17; valoración astronómica, p. 18; carta del 15 de marzo, p. 22. El mensaje del primer día (pp. 8 y 9) es casi ilegible en esta copia.",
+      "note_en": "Card, p. 1; questionnaire, pp. 10, 11, 13 and 14; January 8 report, pp. 12 and 20; Air Materiel Command assessment, pp. 15 and 16; Grudge page, p. 17; astronomical assessment, p. 18; March 15 letter, p. 22. The first day's message (pp. 8 and 9) is almost illegible in this copy."
+    },
+    {
+      "name": "Fuerza Aérea de EE. UU. — archivo 319.1 «Flying Discs 1949» (342_HS1-416511228), Archivos Nacionales, publicado en mayo de 2026, archive.org",
+      "name_en": "U.S. Air Force — file 319.1 \"Flying Discs 1949\" (342_HS1-416511228), National Archives, released in May 2026, archive.org",
+      "url": "https://archive.org/download/pursue-uap-documents-2026/Release_01/342_HS1-416511228_box186_319.1-Flying-Discs-1949.pdf",
+      "note": "Comprobación de los aviones, p. 90; memorando de Robinson con la nota manuscrita, p. 91; copia del informe, pp. 92 a 95; mensaje del primer día, pp. 97 y 98.",
+      "note_en": "Aircraft check, p. 90; Robinson's memo with the handwritten note, p. 91; copy of the report, pp. 92 to 95; first day's message, pp. 97 and 98."
+    },
+    {
+      "name": "AARO — «Fiscal Year 2024 Consolidated Annual Report on UAP» (14 nov 2024), tasa base",
+      "name_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024), base rate",
+      "url": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF",
+      "note": "Tasa base: los 174 casos que AARO dio por resueltos lo fueron todos como objetos convencionales, aunque muchos otros siguen sin resolver.",
+      "note_en": "Base rate: the 174 cases AARO resolved were all resolved as prosaic objects, although many others remain unresolved."
+    }
+  ],
+  "evidenceReviewed": "2026-12-23"
+}

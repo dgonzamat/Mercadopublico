@@ -77,6 +77,9 @@
     { "id": "hydrarchos", "group": "serpientes_marinas", "es": "Hydrarchos", "en": "Hydrarchos" },
     { "id": "gorila-montana", "group": "descubiertos", "es": "Gorila de montaña", "en": "Mountain gorilla" },
     { "id": "monstruo-tagua-tagua", "group": "lacustres", "es": "Monstruo de Tagua Tagua", "en": "Tagua Tagua monster" },
-    { "id": "hodag", "group": "criaturas_lenadores", "es": "Hodag", "en": "Hodag" }
+    { "id": "hodag", "group": "criaturas_lenadores", "es": "Hodag", "en": "Hodag" },
+    { "id": "bunyip", "group": "lacustres", "es": "Bunyip", "en": "Bunyip" },
+    { "id": "serpiente-osborne", "group": "serpientes_marinas", "es": "Serpiente marina del Osborne", "en": "Osborne sea serpent" },
+    { "id": "ornitorrinco", "group": "descubiertos", "es": "Ornitorrinco", "en": "Platypus" }
   ]
 }
