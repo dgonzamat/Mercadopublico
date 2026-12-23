@@ -96,6 +96,17 @@
       "title_en": "Snopes: one \"pterodactyl\" clip was made with artificial intelligence (November 17, 2026)",
       "description": "Verificación de Laerke Christensen sobre el clip que circuló en Instagram, Facebook y Threads en versiones que decían haberlo grabado el 14 o el 15 de noviembre: las letras de un edificio que forman «Jalpan de» cambian de forma en menos de un segundo, señal de un video generado o editado con IA. Snopes limita su conclusión a ese clip y fecha los videos de Maussan en YouTube.",
       "description_en": "Laerke Christensen's fact-check of the clip that circulated on Instagram, Facebook and Threads in versions that claimed it was filmed on November 14 or 15: letters on a building spelling \"Jalpan de\" change shape within a second, a sign of video generated or edited with AI. Snopes limits its conclusion to that clip and dates Maussan's YouTube videos."
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/ciudad-juarez-pterodactilo-2026-esquema.png",
+      "type": "image",
+      "title": "Ilustración · el pteranodonte de Maussan y la garza que propusieron otros",
+      "title_en": "Illustration · Maussan's Pteranodon and the heron others proposed",
+      "description": "Las dos siluetas representan lo que se dijo de los videos: un pteranodonte, según Jaime Maussan, y una garza, según especialistas sin nombre que cita SDPNoticias. No están calcadas de los videos ni comparten escala. EFE Verifica no pudo confirmar qué era la silueta. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "The two silhouettes show what was said about the videos: a Pteranodon, according to Jaime Maussan, and a heron, according to unnamed specialists cited by SDPNoticias. They are not traced from the videos and do not share a scale. EFE Verifica could not confirm what the silhouette was. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Norte Digital, SDPNoticias y EFE Verifica (noviembre de 2026)",
+      "source_en": "UAP Codex drawing, based on: Norte Digital, SDPNoticias and EFE Verifica (November 2026)"
     }
   ],
   "sources": [

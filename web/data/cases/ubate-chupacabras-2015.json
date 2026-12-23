@@ -65,6 +65,19 @@
     "CONtexto Ganadero, September 8, 2016: a working group's night-vision cameras captured no conclusive image; unnamed sources say CAR biologists admitted on September 6 that the dog hypothesis had to be dropped.",
     "CONtexto Ganadero, November 21, 2016, and January 6, 2017: two sheep killed in Chocontá on November 17, after two months without reports; more than 200 dead animals in all; according to an unnamed rancher, hairs handed to the CAR were never analyzed and were lost."
   ],
+  "documents": [
+    {
+      "role": "contexto",
+      "src": "/pursue/ubate-chupacabras-2015-esquema.png",
+      "type": "image",
+      "title": "Ilustración · cronología de las muertes de animales",
+      "title_en": "Illustration · timeline of the animal deaths",
+      "description": "Seis fechas entre el primer ataque, en Fúquene, y las dos ovejas muertas en Chocontá el 17 de noviembre de 2016. Las muertes siguieron sin una necropsia publicada que se conozca, y la CAR y un veterinario del Fondo Nacional del Ganado no coincidieron en la causa. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "Six dates between the first attack, in Fúquene, and the two sheep found dead in Chocontá on November 17, 2016. No published necropsy is known, and the CAR, the regional environmental agency, and a veterinarian from the National Livestock Fund disagreed on the cause. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: CONtexto Ganadero (junio de 2016 a enero de 2017)",
+      "source_en": "UAP Codex drawing, based on: CONtexto Ganadero (June 2016 to January 2017)"
+    }
+  ],
   "sources": [
     {
       "name": "Redacción Blu Radio, «¿El Chupacabras? Misterio por brutales ataques al ganado en Cundinamarca», Blu Radio, 10 de mayo de 2016",

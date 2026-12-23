@@ -79,6 +79,17 @@
       "source_en": "U.S. Forest Service, FOIA reading room, \"Bigfoot/Sasquatch Records\"",
       "license": "Dominio público (Gobierno federal de EE. UU.)",
       "fallbackUrl": "https://www.fs.usda.gov/sites/default/files/2026-10/June%2018%201982%20Bigfoot%20Tracks%20Investigation%20Umatilla%20NF.pdf"
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/umatilla-huellas-1982-esquema.png",
+      "type": "image",
+      "title": "Ilustración · las dos huellas del sitio A y el paso entre ellas",
+      "title_en": "Illustration · the two tracks from site A and the step between them",
+      "description": "Las huellas medían unos 38 cm de largo por 16,5 y 18 de ancho, y el paso era de 1,2 metros en todas, según el memorando de Johnson. La forma del pie es esquemática; las fotos del memorando apenas se distinguen en el escaneo. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "The tracks were about 15 inches long (38 cm) by 6.5 and 7 inches wide (16.5 and 18 cm), and the step was 4 feet (1.2 m) throughout, according to Johnson's memorandum. The shape of the foot is schematic; the memorandum's photos are barely legible in the scan. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: memorandos del Servicio Forestal y de la Patrulla Fronteriza (junio y julio de 1982)",
+      "source_en": "UAP Codex drawing, based on: Forest Service and Border Patrol memorandums (June and July 1982)"
     }
   ],
   "sources": [
