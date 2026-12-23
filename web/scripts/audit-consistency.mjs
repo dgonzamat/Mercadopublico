@@ -2366,6 +2366,10 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // demás que registra el suceso va como `documento`.
   const demasiadas = cases.filter((c) => [...(c.documents || []), c.primaryDocument, c.featuredDoc].filter((d) => d && d.role === "prueba").length > 2).map((c) => c.id);
   if (demasiadas.length) record("ERROR", "data/cases", 0, `E53 más de dos \`prueba\`: ${demasiadas.length} ficha(s) — ${demasiadas.slice(0, 5).join(", ")}${demasiadas.length > 5 ? "…" : ""}. Deja las dos que mejor registran el suceso y pasa el resto a \`documento\`.`);
+  // Un críptido abre con su imagen aunque sea de contexto (23 dic 2026, decisión
+  // del dueño): el papel ya no la manda al final. La posición real la mide qa-relato.
+  const detalle = fs.readFileSync(path.join(root, "app", "cases", "[slug]", "page.tsx"), "utf8");
+  if (!/isCryptidPage \? withLeadImage\(/.test(detalle) || !/<LeadImage /.test(detalle)) record("ERROR", "app/cases/[slug]/page.tsx", 0, "E53 imagen inicial: la ficha de críptido ya no abre con su imagen bajo el título (withLeadImage + LeadImage).");
   if (sinPapel.length) record("ERROR", "data/cases", 0, `E53 elemento visual sin papel: ${sinPapel.length} sin \`role\` válido (prueba | documento | contexto): ${sinPapel.slice(0, 5).join(", ")}${sinPapel.length > 5 ? "…" : ""}.`);
 }
 

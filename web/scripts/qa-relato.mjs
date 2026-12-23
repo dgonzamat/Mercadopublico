@@ -72,9 +72,10 @@ const server = http.createServer((q, r) => {
 const port = server.address().port;
 
 // Los críptidos viven en /es/cryptids/<id>/ (colección aparte, 25 nov 2026).
-const ids = fs.readdirSync(path.join(root, "data", "cases")).filter((f) => f.endsWith(".json"))
-  .filter((f) => JSON.parse(fs.readFileSync(path.join(root, "data", "cases", f), "utf8")).category !== "cryptid")
-  .map((f) => f.slice(0, -5));
+const all = fs.readdirSync(path.join(root, "data", "cases")).filter((f) => f.endsWith(".json"))
+  .map((f) => JSON.parse(fs.readFileSync(path.join(root, "data", "cases", f), "utf8")));
+const ids = all.filter((c) => c.category !== "cryptid").map((c) => c.id);
+const cryptidIds = all.filter((c) => c.category === "cryptid").map((c) => c.id);
 const browser = await chromium.launch();
 const page = await (await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: H }, isMobile: true })).newPage();
 const rows = [];
@@ -95,6 +96,17 @@ for (const id of ids) {
   });
   rows.push({ id, screens: m.y == null ? null : +(m.y / H).toFixed(2), gap: m.gap });
 }
+// En un críptido, la primera imagen empieza dentro de la primera pantalla
+// (23 dic 2026, decisión del dueño): en 45 de 69 quedaba a más de tres.
+const sinImagenArriba = [];
+for (const id of cryptidIds) {
+  await page.goto(`http://127.0.0.1:${port}/es/cryptids/${id}/`, { waitUntil: "load" });
+  const y = await page.evaluate(() => {
+    const img = document.querySelector("article header img");
+    return img ? img.getBoundingClientRect().top + window.scrollY : null;
+  });
+  if (y == null || y > H) sinImagenArriba.push(`${id}  ${y == null ? "sin imagen en la cabecera" : (y / H).toFixed(2)}`);
+}
 await browser.close();
 server.close();
 
@@ -102,6 +114,11 @@ const ok = rows.filter((r) => r.screens != null).map((r) => r.screens).sort((a, 
 const over = rows.filter((r) => r.screens == null || r.screens > MAX || r.gap > 0).sort((a, b) => (b.screens ?? 99) - (a.screens ?? 99));
 console.log(`qa-relato: ${rows.length} fichas · pantallas hasta el caso: mediana ${ok[ok.length >> 1]}, p90 ${ok[Math.floor(ok.length * 0.9)]}, máx ${ok.at(-1)}`);
 if (arg("--json")) fs.writeFileSync(arg("--json"), JSON.stringify(rows, null, 1));
+console.log(`  críptidos: ${cryptidIds.length - sinImagenArriba.length} de ${cryptidIds.length} con la imagen en la primera pantalla.`);
+if (sinImagenArriba.length) {
+  sinImagenArriba.forEach((r) => console.log(`    ${r}`));
+  process.exitCode = 1;
+}
 if (over.length) {
   console.log(`  ${over.length} pasan de ${MAX} pantallas, no tienen relato o tienen algo entre la cabecera y el caso:`);
   over.slice(0, 20).forEach((r) => console.log(`    ${r.id}  ${r.screens ?? "sin relato"}${r.gap ? `  (${r.gap} bloque(s) entre la cabecera y el caso)` : ""}`));
