@@ -64,6 +64,9 @@
     { "id": "momia-sirena-japon", "group": "sirenas", "es": "Sirena momificada de Japón (ningyo)", "en": "Japanese mermaid mummy (ningyo)" },
     { "id": "mono-de-loys", "group": "hominidos", "es": "Mono de Loys", "en": "De Loys' ape" },
     { "id": "globster-tasmania", "group": "globsters", "es": "Globster de Tasmania", "en": "Tasmanian globster" },
-    { "id": "hombre-hielo-minnesota", "group": "hominidos", "es": "Hombre de hielo de Minnesota", "en": "Minnesota Iceman" }
+    { "id": "hombre-hielo-minnesota", "group": "hominidos", "es": "Hombre de hielo de Minnesota", "en": "Minnesota Iceman" },
+    { "id": "cadborosaurus", "group": "serpientes_marinas", "es": "Cadborosaurus (Caddy)", "en": "Cadborosaurus (Caddy)" },
+    { "id": "diablo-de-jersey", "group": "humanoides_alados", "es": "Diablo de Jersey", "en": "Jersey Devil" },
+    { "id": "monstruo-moores-beach", "group": "globsters", "es": "Monstruo de Moore's Beach", "en": "Moore's Beach monster" }
   ]
 }

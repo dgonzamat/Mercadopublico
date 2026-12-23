@@ -154,7 +154,9 @@ Segunda tanda del 22 dic 2026, con ficha: Presque Isle 1966 (742, `1966-07-87251
 
 Tanda del 23 dic 2026, con ficha: Minneapolis 1951 (752, `1951-10-7011244`), Cabo Ann 1950 (753, `1950-09-9616795`), Matador 1951 (754, `1951-08-7008697`), Port Austin 1953 (755, `1953-02-9553693`), Iwo Jima 1953 (756, `1953-06-6385428`) y Groenlandia 1952 (757, `1952-08-6382782`). Los críptidos 758-761 están en `inventario-criptidos.md`.
 
-El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 350 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer: Rapid City (jul 1952), Tyndall (may 1961), Yaak, Montana (sep 1952, `6383963`), Portland, Maine (sep 1952, `6383395`), base de Nouasseur (jul 1952, `7482181`), Osceola (jul 1952), Terre Haute (oct 1951, `7011055`), Hickam (ene 1949), Holloman (abr 1948) y Nouasseur (mar 1953).
+Segunda tanda del 23 dic 2026, con ficha: Terre Haute 1951 (762, `1951-10-7011055`), Yaak 1952 (763, `6383963`), Portland 1952 (764, `1952-09-6383395`), Lagarfljót 1954 (765, `1954-08-8726293`), Indian Lake 1954 (766, `1954-06-8714244`) y Teherán 1953 (767, `1953-05-6384827`). Los críptidos 768-771 están en `inventario-criptidos.md`.
+
+El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 340 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Goose Bay (oct 1948, `1948-10-6387484`, radar), Keflavik (mar 1952, `1952-03-6310730`, radar), Osceola (jul 1952, `7274638` y `7274783`, con fotos de radar), Los Alamos (jul 1952, `8580642`), base de Nouasseur (jul 1952, `7482181`), Columbus (23 jun 1954, `1954-06-8714073`), Rapid City (jul 1952), Tyndall (may 1961, `8684555`, probable Venus), Hickam (ene 1949), Holloman (abr 1948) y Nouasseur (mar 1953).
 
 ## Barrido diario del 22 dic 2026
 
