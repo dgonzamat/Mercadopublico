@@ -67,6 +67,19 @@
     "January 1979: Shinpachiro Tamura calculates a similarity index of 0.99974 between the amino acids of the fibers and those of basking shark fins, and plots both compositions in a chart (Kagaku to Seibutsu 17(1), pp. 34-39, figure 2).",
     "In the same volume, Obata and Tomoda, Hasegawa and Uyeno, and Yasuda and Taki note features that do not look like a shark to them (red muscle, long ribs, no ammonia smell, white fat, a small head), although Obata and Tomoda and Hasegawa and Uyeno rule out a plesiosaur, and the latter conclude it was \"more than likely\" a large shark (Kuban)."
   ],
+  "documents": [
+    {
+      "role": "contexto",
+      "src": "/pursue/zuiyo-maru-1977-esquema.png",
+      "type": "image",
+      "title": "Ilustración · el cadáver según las medidas de Yano y un tiburón peregrino",
+      "title_en": "Illustration · the carcass from Yano's measurements and a basking shark",
+      "description": "Arriba, el cadáver con los 10 metros de largo, el cuello de 1,5 y la cola de 2 que anotó Michihiko Yano. Abajo, un tiburón peregrino del mismo largo, la identificación más probable según el volumen de 1978. Los contornos son esquemáticos y no copian sus fotos ni su dibujo. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "Above, the carcass with the 10-meter length (33 feet), 1.5-meter neck (5 feet) and 2-meter tail (6.5 feet) noted by Michihiko Yano. Below, a basking shark of the same length, the most likely identification according to the 1978 volume. The outlines are schematic and do not copy his photos or his drawing. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Kuban (1997), a partir del dibujo de Yano y del volumen de 1978",
+      "source_en": "UAP Codex drawing, based on: Kuban (1997), from Yano's drawing and the 1978 volume"
+    }
+  ],
   "sources": [
     {
       "name": "Glen J. Kuban, «Sea-Monster or Shark? An Analysis of a Supposed Plesiosaur Carcass Netted in 1977», TalkOrigins Archive (1997-1998)",

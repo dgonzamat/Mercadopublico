@@ -342,6 +342,8 @@ Las líneas que terminan en ↪ tienen su relato completo (casos, cifras, diagn�
 
 - **No** poner imágenes generadas con IA en una ficha, ni como contexto (decisión del dueño, 13 nov 2026): en un sitio de evidencia se leerían como registro del suceso. Solo imágenes oficiales o institucionales con licencia que permita alojarlas; si no hay, el caso queda sin visual del suceso (la foto de contexto no cuenta). Lo ya agotado está en [`docs/registros.md`](docs/registros.md). ↪
 
+- **No** dejar un críptido sin imagen (decisión del dueño, 23 dic 2026): primero una real libre, del caso o de contexto; si no hay, una hecha con código en `tools/ilustraciones/esquemas.py`, solo con medidas y datos de la ficha y nunca una escena recreada, porque parecería un registro. Va como `<id>-esquema.png`, `role: "contexto"` y título «Ilustración · …»; no cuenta como visual del caso en E21 ni E63, así que el barrido se anota igual. Solo críptidos.
+
 ### Proceso y agentes
 
 - **No** dar por cerrada una corrección de prosa (parche, deuda de lectura) sin releer el párrafo entero, ni dejar en la prosa una frase que remite a un dato que se movió a `evidence`: el lector solo ve la prosa. En la ficha de Belo Horizonte 1985 (18 nov 2026), dos de los defectos que quedaron tras tres lecturas los escribió el orquestador al corregir, y «encaja con el final de la grabación» remitía a un dato que solo estaba en `evidence`.

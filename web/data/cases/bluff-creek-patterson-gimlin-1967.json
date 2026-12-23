@@ -97,6 +97,17 @@
       "source_en": "Arizona State Museum, University of Arizona",
       "description": "Página del museo con la foto del molde de yeso de catálogo 2011-470-1a, copia de 1979 hecha a partir de un molde de Grover Krantz, y el texto de John A. McClelland de octubre de 2011 sobre la leyenda de Bigfoot y la película. La foto es del museo; se enlaza, sin copia en el sitio.",
       "description_en": "Museum page with the photo of plaster cast no. 2011-470-1a, a 1979 copy made from a cast by Grover Krantz, and John A. McClelland's October 2011 text on the Bigfoot legend and the film. The photo belongs to the museum; it is linked, with no copy on this site."
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/bluff-creek-patterson-gimlin-1967-esquema.png",
+      "type": "image",
+      "title": "Ilustración · las huellas atribuidas a la figura, junto a un pie humano",
+      "title_en": "Illustration · the tracks attributed to the figure, next to a human foot",
+      "description": "El molde del Museo Estatal de Arizona mide 45,7 por 23,3 cm, y las huellas de la película corta, 14 pulgadas (35,6 cm) de largo, según la AP. De las segundas solo se conoce el largo; su ancho, la forma de los pies y el pie humano de 26 cm son de referencia. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "The Arizona State Museum cast measures 45.7 by 23.3 cm (18 by 9.2 inches), and the tracks in the short film were 14 inches long (35.6 cm), according to the AP. Only the length of the latter is known; their width, the shape of the feet and the 26 cm human foot are for reference. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Museo Estatal de Arizona, catálogo 2011-470-1a, y nota de la AP de octubre de 1967",
+      "source_en": "UAP Codex drawing, based on: Arizona State Museum, catalog 2011-470-1a, and AP report of October 1967"
     }
   ],
   "sources": [

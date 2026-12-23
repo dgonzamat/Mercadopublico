@@ -67,6 +67,19 @@
     "Global News, with reporting from AP and Reuters, January 15, 2024: the prosecutor's office said the objects (two dolls and a three-fingered hand) were made of paper, glue, metal and human and animal bones; the dolls were about two feet (some 60 cm) long; their owner had not been determined; the experts did not link them to the bodies in Mexico. AP's original story of January 12 mentions the bones of birds, dogs and other animals and does not include that last point, which Voice of America does report.",
     "The three-fingered hand was handed to the Ministry of Culture by Germán Ronceros in April 2019; according to the January 12, 2024, statement, it is made of human bones, cotton and glue."
   ],
+  "documents": [
+    {
+      "role": "contexto",
+      "src": "/pursue/momias-lima-peritaje-2024-esquema.png",
+      "type": "image",
+      "title": "Ilustración · los materiales de los muñecos, según el peritaje",
+      "title_en": "Illustration · what the dolls were made of, according to the forensic report",
+      "description": "Un cráneo de mamífero, huesos de ave, pegamento y placas de metal en el pecho y el abdomen, según los peritos. Los muñecos medían unos 60 cm; la posición de cada pieza es aproximada, y el dibujo no copia las radiografías. Dibujo hecho con código para este sitio; no es un registro del suceso.",
+      "description_en": "A mammal skull, bird bones, glue and metal plates in the chest and abdomen, according to the forensic experts. The dolls were about 60 cm (two feet) tall; the position of each part is approximate, and the drawing does not copy the X-rays. Drawn with code for this site; it is not a record of the event.",
+      "source": "Dibujo de UAP Codex con datos de: Andina (12 de enero de 2024) y Global News (15 de enero de 2024)",
+      "source_en": "UAP Codex drawing, based on: Andina (January 12, 2024) and Global News (January 15, 2024)"
+    }
+  ],
   "sources": [
     {
       "name": "Ministerio de Cultura del Perú, «Especialistas del Ministerio Público confirmaron que momias incautadas en el aeropuerto Jorge Chávez no son reales» (12 de enero de 2024)",

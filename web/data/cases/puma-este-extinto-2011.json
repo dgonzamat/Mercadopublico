@@ -102,6 +102,19 @@
       "description_en": "Full text in the Federal Register, with the objections received and the Service's reply to each.",
       "source": "Fuente: Federal Register, 83 FR 3086",
       "source_en": "Source: Federal Register, 83 FR 3086"
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/puma-este-extinto-2011-puma-usfws.jpg",
+      "type": "image",
+      "title": "Contexto · un puma fotografiado para el Servicio de Pesca y Vida Silvestre",
+      "title_en": "Context · a cougar photographed for the Fish and Wildlife Service",
+      "description": "Un puma tumbado en la hierba. El Servicio usó la foto en su página sobre el puma del este, sin fecha ni lugar conocidos; no prueba que el animal fuera de esa subespecie, y no es el puma de Milford. Se aloja sin cambios.",
+      "description_en": "A cougar lying in the grass. The Service used the photo on its page about the eastern cougar, with no known date or place; it does not prove that the animal belonged to that subspecies, and it is not the Milford cougar. Hosted unchanged.",
+      "source": "Lavonda Walton, U.S. Fish and Wildlife Service, vía Wikimedia Commons",
+      "source_en": "Lavonda Walton, U.S. Fish and Wildlife Service, via Wikimedia Commons",
+      "license": "Dominio público (gobierno de EE. UU.)",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:EasternCougar.jpg"
     }
   ],
   "sources": [
