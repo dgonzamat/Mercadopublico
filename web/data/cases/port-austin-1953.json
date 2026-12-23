@@ -1,0 +1,120 @@
+{
+  "id": "port-austin-1953",
+  "num": 755,
+  "name": "Port Austin · una luz que cambia de color y un eco de radar",
+  "seoTitle": "Ovni de Port Austin, Michigan, 1953: Venus y un eco de radar",
+  "name_en": "Port Austin · a color-changing light and a radar contact",
+  "seoTitle_en": "Port Austin UFO, Michigan, 1953: Venus and a radar contact",
+  "year_start": 1953,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 44.0395,
+    "lng": -83.0,
+    "place": "Estación de radar de Port Austin, Michigan, EE. UU.",
+    "place_en": "Port Austin radar station, Michigan, U.S.",
+    "precision": "exact"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "planeta_estrella",
+  "posterior": {
+    "mundano_natural": 0.78,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.15
+  },
+  "probability": 18,
+  "summary": "La noche del 17 de febrero de 1953, un guardia de la estación de radar de Port Austin, en Michigan, vio al oeste una luz que pasaba del rojo al blanco. Avisó a un oficial, que la miró un minuto y entró a buscarla en el radar. Este mostró algo a unas nueve millas (15 km) que avanzó despacio hacia el sur durante 17 minutos. Blue Book atribuyó la luz a Venus, que se ponía por ese mismo lado del cielo a esa misma hora, y dejó sin identificar lo que mostró el radar, comparable a una avioneta por tamaño y lento para un avión.",
+  "summary_en": "On the night of February 17, 1953, a guard at the Port Austin radar station in Michigan saw a light to the west that kept changing from red to white. He alerted an officer, who watched it for a minute and went inside to look for it on radar. The set showed something about nine miles away that moved slowly south for 17 minutes. Blue Book put the light down to Venus, which was setting in that same part of the sky at that very time, and left the radar contact unidentified. It was comparable in size to a light plane, and slow for an aircraft.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/port-austin-1953-trazado.jpg",
+      "type": "image",
+      "title": "Trazado del radar de Port Austin, 17 de febrero de 1953",
+      "title_en": "Radar track plotted at Port Austin, February 17, 1953",
+      "description": "Trazado que la estación adjuntó a su informe. La estación es el punto marcado P-61; las líneas curvas son la costa de Michigan. El eco aparece a las 22:08 al oeste-noroeste y baja hacia el sur hasta las 22:25. Es un dibujo hecho con las posiciones anotadas, porque la cámara de la pantalla no funcionaba.",
+      "description_en": "Plot the station attached to its report. The station is the dot marked P-61; the curved lines are the Michigan shoreline. The contact appears at 10:08 p.m. to the west-northwest and moves south until 10:25. It is a drawing made from the recorded positions, because the scope camera was not working.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 4)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 4)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-02-9553693-PortAustin-Mich"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/port-austin-1953-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1953-02-9553693-PortAustin-Mich",
+      "title": "Expediente de Blue Book de Port Austin: declaraciones, diario del radar, cuestionario técnico y tarjeta",
+      "title_en": "Blue Book file on Port Austin: statements, radar log, technical questionnaire and card",
+      "description": "Diecinueve de las 38 páginas del expediente. Incluyen la tarjeta con la conclusión, el informe del 27 de febrero con las declaraciones firmadas del guardia y del oficial, el extracto del diario del radar y el trazado; el cuestionario del 16 de marzo; el análisis de Blue Book, que propone a Venus; las cartas a otras dos bases, y la respuesta del 27 de junio sobre helicópteros. Las páginas omitidas son mapas aeronáuticos, duplicados y trámites. Se tapó aquí un número de servicio.",
+      "description_en": "Nineteen of the file's 38 pages. They include the card with the conclusion; the February 27 report with the signed statements of the guard and the officer, the extract from the radar log and the plot; the March 16 questionnaire; the Blue Book analysis, which proposes Venus; the letters to two other bases; and the June 27 reply about helicopters. The omitted pages are aeronautical charts, duplicates and paperwork. One service number is covered here.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "Port Austin está en el extremo norte del «pulgar» de Michigan, a orillas del lago Hurón. En 1953 la Fuerza Aérea de EE. UU. tenía allí una estación que vigilaba el cielo con un radar de búsqueda, a cargo del 754.º escuadrón de control y alerta.\n\nA las 22:04 del 17 de febrero, hora del este, el aviador John T. Mandinec, operador de radar que esa noche hacía guardia, notó una luz poco común «casi al oeste» de la estación. Brillaba de un rojo vivo, pasaba a un blanco pálido y volvía al rojo, una y otra vez. Según su declaración firmada, estaba en una parte del cielo donde no se veían estrellas y parecía moverse de norte a sur. Al cabo de un rato se hizo más pequeña, hasta que dejó de verla. El informe de la estación fija ese momento en las 22:09.\n\nMandinec avisó al teniente Harold S. Eagle, controlador de turno. Eagle la observó alrededor de un minuto. Le pareció suspendida muy cerca del horizonte, a unos 100 pies (30 m) por encima, y la vio pasar del rojo al rosa y al blanco. Según el informe de la estación, parecía más grande y brillante que una estrella y, aparte de los colores, no tenía nada extraño.\n\nEagle volvió a la sala de operaciones para buscar la luz con el radar. A las 22:08 encontró algo a unas nueve millas (15 km), hacia el oeste-noroeste. Avanzaba al sur a unos 55 nudos (100 km/h). Lo siguió durante 17 minutos, hasta que a las 22:25 se confundió con los ecos del terreno. No había un radar que midiera la altura; por el haz que lo captaba, la estimaron en unos 1.000 pies (300 m).\n\nEn el cuestionario que rellenó la estación un mes después, la señal era clara y constante, igual a la de un avión y del tamaño de la de una avioneta. Según el informe que lo acompañaba, lo único raro era la velocidad, baja para un avión. La noche era despejada, con una temperatura de unos 28 grados Fahrenheit (−2 °C) y viento moderado del oeste.\n\nLa estación preguntó a las bases vecinas y revisó los planes de vuelo, sin hallar ningún avión en la zona. Nadie salió a interceptarlo y no hay fotos de la pantalla, porque la cámara no funcionaba. El informe, del 27 de febrero, pasó por la 30.ª División Aérea, cuyo subdirector de inteligencia lo reenvió con una frase seca: «Valor del informe cuestionado».",
+  "whatHappened_en": "Port Austin lies at the northern tip of Michigan's Thumb, on the shore of Lake Huron. In 1953 the U.S. Air Force had a station there that watched the sky with a search radar, run by the 754th Aircraft Control and Warning Squadron.\n\nAt 10:04 p.m. Eastern time on February 17, Airman First Class John T. Mandinec, a radar operator who was standing guard that night, noticed an unusual light \"almost due west\" of the station. It glowed bright red, turned pale white and went back to red, over and over. According to his signed statement, it was in a part of the sky where no stars were visible, and it seemed to move from north to south. After a while it got smaller, until he could no longer see it. The station's report puts that moment at 10:09.\n\nMandinec alerted 2nd Lt. Harold S. Eagle, the controller on duty, who watched it for about a minute. To him it seemed to hover very close to the horizon, about 100 feet above it, and it changed from red to pink to white. According to the station's report, it looked larger and brighter than a star and, apart from the colors, showed nothing strange.\n\nEagle went back to the operations room to look for the light on radar. At 10:08 he found something about nine miles away, to the west-northwest. It was moving south at about 55 knots (63 mph). He tracked it for 17 minutes, until at 10:25 it was lost among the ground returns. The station had no height-finding radar; from the beam that picked it up, the crew put its altitude at about 1,000 feet.\n\nIn the questionnaire the station filled out a month later, the signal was clear and steady, the same as an aircraft's and about the size of a light plane's. According to the report sent with it, the only odd thing was the speed, which was slow for an aircraft. The night was clear, with a temperature of about 28 degrees Fahrenheit and moderate winds from the west.\n\nThe station queried neighboring bases and checked flight plans, and found no aircraft in the area. No one was sent up to intercept it, and there are no photos of the scope, because the camera was not working. The report, dated February 27, went through the 30th Air Division, whose assistant director of intelligence forwarded it with a dry remark: \"Value of report questioned.\"",
+  "whyMatters": "La luz y el eco parecían la misma cosa vista de dos maneras, y así lo contó la estación. Al revisar las posiciones, se separan.\n\nEl análisis de Blue Book, el proyecto de la Fuerza Aérea que estudiaba estos avisos, ya apuntaba que Venus estaba muy bajo al noroeste y se veía con facilidad: «Esto podría explicar la observación visual, pero Venus no aparece en una pantalla de radar». Un cálculo con la hora y las coordenadas del informe lo refuerza. Venus, con un brillo cercano a su máximo, estaba a las 22:04 a menos de medio grado sobre el horizonte, casi al oeste. Se puso hacia las 22:07, un par de minutos antes de que el guardia dejara de ver la luz. Un astro tan bajo se ve a través de mucho aire, que lo enrojece y lo hace cambiar de color.\n\nQuedan dos detalles en contra. El guardia creyó que la luz iba hacia el sur, y Venus, al ponerse, se desplaza un poco hacia el norte. Además, sobre ella, a unos diez grados, debía verse la Luna creciente, todavía delgada, y ninguno de los dos hombres la mencionó.\n\nEl eco es otro asunto. Cuando apareció, su rumbo era parecido al de Venus, pero al final estaba al suroeste, y siguió en la pantalla 16 minutos después de que la luz se apagara. El centro de inteligencia técnica de la Fuerza Aérea, en Ohio, sospechó primero del tráfico local y luego de un helicóptero. La estación respondió en junio que creía que no había helicópteros en la zona ni tráfico alguno a esa hora. Alguien escribió debajo: «Esto probablemente elimina la respuesta de los helicópteros». No se llegó a otra explicación.\n\nHubo dos posibles confirmaciones que no llegaron a nada. Se dijo que un aviador de la base de Oscoda, al otro lado de la bahía de Saginaw, había visto lo mismo, pero su unidad lo buscó y no dio con él. También se preguntó al radar de la base de Selfridge; en el expediente no hay respuesta.\n\nLa tarjeta final separa las dos partes: Venus para la luz y «no identificado» para el radar. Ese mismo año, en Dakota del Sur, un caza persiguió una luz guiado por un radar, y también allí se acabó atribuyendo la luz a una estrella y el eco a otra causa: [[ellsworth-afb-1953]].",
+  "whyMatters_en": "The light and the radar contact looked like the same thing seen in two ways, and that is how the station told it. Once the positions are checked, they come apart.\n\nThe analysis by Blue Book, the Air Force project that studied these reports, already noted that Venus was very low in the northwest and easily seen: \"This fact might explain the visual sighting, but Venus will not show on a radar scope.\" A calculation from the report's time and coordinates supports it. At 10:04 p.m. Venus, close to its greatest brilliance, was less than half a degree above the horizon, almost due west. It set at about 10:07, a couple of minutes before the guard lost sight of the light. Anything that low in the sky is seen through a great deal of air, which reddens it and makes it change color.\n\nTwo details do not fit. The guard thought the light was moving south, while Venus drifts slightly north as it sets. And about ten degrees above it a thin crescent Moon should have been visible, yet neither man mentioned it.\n\nThe radar contact is another matter. When it appeared, its bearing was similar to that of Venus, but by the end it was to the southwest, and it stayed on the scope for 16 minutes after the light went out. The Air Force's technical intelligence center in Ohio first suspected local air traffic and then a helicopter. The station answered in June that it believed there had been no helicopters in the area and no traffic at all at that hour. Someone wrote underneath: \"This probably eliminates the answer of helicopters.\" No other explanation was reached.\n\nTwo possible confirmations came to nothing. An airman at Oscoda Air Force Base, across Saginaw Bay, was said to have seen the same thing, but his unit searched for him and could not find him. The radar at Selfridge Air Force Base was also queried; the file holds no reply.\n\nThe final card splits the two parts: Venus for the light and \"unidentified\" for the radar. That same year in South Dakota, a fighter guided by radar chased a light, and there too the light was finally put down to a star and the radar contact to a different cause: [[ellsworth-afb-1953]].",
+  "evidence": [
+    "Declaración firmada del aviador John T. Mandinec (p. 5): a las 22:04 vio una luz «almost due west», roja y blanca de forma alterna, que parecía ir de norte a sur y se fue haciendo más pequeña. El informe la sitúa al oeste-noroeste (p. 38). La declaración no lleva fecha; es el anexo 4 del informe del 27 de febrero.",
+    "Declaración firmada del teniente Harold S. Eagle (p. 6): vio la luz cerca de un minuto, a unos 100 pies sobre el horizonte, y siguió el eco 17 minutos con el radar AN/FPS-3, solo con el haz superior. La estima en 55 a 60 nudos.",
+    "Extracto del diario del radar, traza W-10 (p. 3): posiciones a las 22:08, 22:16, 22:20 y 22:25, rumbo 180 grados, 55 nudos. El diagrama del cuestionario de marzo (p. 13) añade un quinto punto, a las 22:30. Medida entre posiciones, la velocidad sale de unos 38 nudos en los primeros 12 minutos y de unos 95 en los cinco últimos, aunque el cuestionario la marca como constante (p. 11).",
+    "Rumbo del eco al aparecer: el informe dice 300 grados y 9 millas (p. 38); las coordenadas del diario y de la estación dan unos 282 grados. A las 22:25, unos 209 grados. Venus estaba a 282-283 grados entre las 22:04 y las 22:09, según las efemérides.",
+    "Cuestionario técnico del capitán Roy W. Anderson, 16 de marzo de 1953 (pp. 9-13): señal clara y constante, del tamaño de una avioneta «Cub, Cessna»; sin propagación anómala, con cámara instalada pero sin funcionar. Lista como observadores a dos oficiales y tres aviadores.",
+    "Análisis de Blue Book (p. 12): descarta como poco probable un globo soltado a las 22:00 a 140 millas; propone a Venus para la luz y deja el conjunto como desconocido a la espera de datos del tiempo, que una nota a mano dice haber pedido.",
+    "Comprobaciones: tráfico sin trazas ni planes de vuelo, 9 de marzo (p. 37); sin helicópteros, según la estación, 27 de junio (p. 23); respuesta de Oscoda del 3 de abril, sin hallar al aviador (p. 14); consulta a Selfridge del 27 de marzo (p. 15). Esta carta da por hecho que su radar siguió lo mismo 17 minutos; el cuestionario de Port Austin solo dice que se le preguntó (p. 10).",
+    "Tarjeta final (p. 1), en un formulario de septiembre de 1963: «Astro (VENUS) Visual. Unidentified-Radar», con la nota de que la traza del radar iba a 180 grados y la observación visual estaba a 270."
+  ],
+  "evidence_en": [
+    "Signed statement by Airman John T. Mandinec (p. 5): at 10:04 p.m. he saw a light \"almost due west,\" alternately red and white, that seemed to move from north to south and gradually got smaller. The report places it to the west-northwest (p. 38). The statement is undated; it is enclosure 4 of the February 27 report.",
+    "Signed statement by 2nd Lt. Harold S. Eagle (p. 6): he saw the light for about a minute, some 100 feet above the horizon, and tracked the contact for 17 minutes with the AN/FPS-3 radar, on the upper beam only. He estimates 55 to 60 knots.",
+    "Extract from the radar log, track W-10 (p. 3): positions at 10:08, 10:16, 10:20 and 10:25 p.m., heading 180 degrees, 55 knots. The diagram in the March questionnaire (p. 13) adds a fifth point, at 10:30. Measured between positions, the speed comes out at about 38 knots for the first 12 minutes and about 95 for the last five, although the questionnaire marks it as constant (p. 11).",
+    "Bearing of the contact when it appeared: the report says 300 degrees and 9 miles (p. 38); the coordinates in the log and those of the station give about 282 degrees. At 10:25, about 209 degrees. Venus was at 282–283 degrees between 10:04 and 10:09, according to the ephemerides.",
+    "Technical questionnaire by Capt. Roy W. Anderson, March 16, 1953 (pp. 9–13): clear, steady signal, the size of a light aircraft, \"i.e. Cub, Cessna\"; no anomalous propagation; camera installed but not working. It lists two officers and three airmen as observers.",
+    "Blue Book analysis (p. 12): it calls unlikely a balloon released at 10 p.m. from 140 miles away; proposes Venus for the light; and carries the whole as unknown pending weather data, which a handwritten note says had been requested.",
+    "Checks made: no radar tracks or flight plans for other aircraft, March 9 (p. 37); no helicopters, according to the station, June 27 (p. 23); reply from Oscoda, April 3, unable to find the airman (p. 14); query to Selfridge, March 27 (p. 15). That letter assumes the Selfridge radar tracked the same thing for 17 minutes; the Port Austin questionnaire says only that it was asked (p. 10).",
+    "Final card (p. 1), on a September 1963 form: \"Astro (VENUS) Visual. Unidentified-Radar,\" with the note that the radar track ran at 180 degrees and the visual observation was at 270."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1953-02-9553693, «Port Austin, Mich» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-02-9553693, \"Port Austin, Mich\" (archive.org)",
+      "url": "https://archive.org/details/1953-02-9553693-PortAustin-Mich",
+      "note": "38 páginas. Tarjeta, p. 1; informe IR-12-53 del 27 de febrero, pp. 2-6 y 38; cuestionario, pp. 9-13 (la p. 12 es el análisis de Blue Book); cartas, pp. 7, 8, 14 y 15; mensajes, pp. 16, 17, 23 y 33-37; segundo informe, del 17 de marzo, pp. 31 y 32; mapas aeronáuticos, pp. 18-22 y 24-30.",
+      "note_en": "38 pages. Card, p. 1; report IR-12-53 of February 27, pp. 2–6 and 38; questionnaire, pp. 9–13 (p. 12 is the Blue Book analysis); letters, pp. 7, 8, 14 and 15; messages, pp. 16, 17, 23 and 33–37; second report, of March 17, pp. 31 and 32; aeronautical charts, pp. 18–22 and 24–30."
+    },
+    {
+      "name": "Brad Sparks, catálogo de no identificados de Project Blue Book, publicado por NICAP (versión 1.35, 2026)",
+      "name_en": "Brad Sparks, catalog of Project Blue Book unknowns, published by NICAP (version 1.35, 2026)",
+      "url": "https://www.nicap.org/bb/BB_Unknowns.pdf",
+      "note": "Entrada 938. Calcula que Venus se ponía hacia las 22:10 por los 280 grados, y da el eco por visto hasta las 22:30.",
+      "note_en": "Entry 938. It calculates that Venus was setting at about 10:10 p.m. at 280 degrees, and has the contact lasting until 10:30."
+    },
+    {
+      "name": "Don Berliner, «The Bluebook Unknowns» (copia en textfiles.com)",
+      "name_en": "Don Berliner, \"The Bluebook Unknowns\" (copy at textfiles.com)",
+      "url": "https://mirror.cyberbits.eu/textfiles.com/ufo/SIGHTINGS/bbun5.txt",
+      "note": "Resume el caso como no identificado, sin mencionar la propuesta de Venus.",
+      "note_en": "Summarizes the case as an unknown, without mentioning the Venus proposal."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book concluye «Astro (VENUS) Visual. Unidentified-Radar» (p. 1), y su análisis dice que Venus, muy baja al noroeste, «might explain the visual sighting» (p. 12). La clase cubre solo la luz. Las efemérides sitúan a Venus poniéndose hacia las 22:07 a unos 282 grados, el rumbo y la hora en que la luz se apagó. En contra: el guardia creyó que iba hacia el sur, y nadie mencionó la Luna, que estaba encima. El eco del radar, que siguió 16 minutos más y fue hacia el suroeste, queda sin explicar: la estación creía que no había helicópteros ni tráfico (p. 23).",
+    "en": "The Blue Book card concludes \"Astro (VENUS) Visual. Unidentified-Radar\" (p. 1), and its analysis says that Venus, very low in the northwest, \"might explain the visual sighting\" (p. 12). The class covers only the light. The ephemerides have Venus setting at about 10:07 p.m. at some 282 degrees, the bearing and time at which the light went out. Against it: the guard thought it was moving south, and no one mentioned the Moon, which was right above. The radar contact, which lasted 16 minutes longer and moved to the southwest, remains unexplained: the station believed there were no helicopters or traffic (p. 23).",
+    "source": "Project Blue Book, expediente 1953-02-9553693 (tarjeta, p. 1; análisis, p. 12; mensaje del 27 de junio, p. 23)",
+    "source_en": "Project Blue Book, file 1953-02-9553693 (card, p. 1; analysis, p. 12; message of June 27, p. 23)",
+    "url": "https://archive.org/details/1953-02-9553693-PortAustin-Mich"
+  },
+  "evidenceReviewed": "2026-12-23"
+}

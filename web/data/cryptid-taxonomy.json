@@ -60,6 +60,10 @@
     { "id": "jenglot", "group": "gente_pequena", "es": "Jenglot", "en": "Jenglot" },
     { "id": "bestia-stronsay", "group": "globsters", "es": "Bestia de Stronsay", "en": "Stronsay Beast" },
     { "id": "globster-dinagat", "group": "globsters", "es": "Masa peluda de Dinagat", "en": "Dinagat hairy blob" },
-    { "id": "ri", "group": "sirenas", "es": "Ri o ilkai (sirena de Nueva Irlanda)", "en": "Ri or ilkai (New Ireland mermaid)" }
+    { "id": "ri", "group": "sirenas", "es": "Ri o ilkai (sirena de Nueva Irlanda)", "en": "Ri or ilkai (New Ireland mermaid)" },
+    { "id": "momia-sirena-japon", "group": "sirenas", "es": "Sirena momificada de Japón (ningyo)", "en": "Japanese mermaid mummy (ningyo)" },
+    { "id": "mono-de-loys", "group": "hominidos", "es": "Mono de Loys", "en": "De Loys' ape" },
+    { "id": "globster-tasmania", "group": "globsters", "es": "Globster de Tasmania", "en": "Tasmanian globster" },
+    { "id": "hombre-hielo-minnesota", "group": "hominidos", "es": "Hombre de hielo de Minnesota", "en": "Minnesota Iceman" }
   ]
 }

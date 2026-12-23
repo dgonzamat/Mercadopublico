@@ -1,0 +1,130 @@
+{
+  "id": "groenlandia-p4y-1952",
+  "num": 757,
+  "name": "Groenlandia · dos aviadores ven tres objetos junto a un globo",
+  "seoTitle": "Ovnis de Groenlandia, 1952: tres objetos junto a un globo",
+  "name_en": "Greenland · two Navy fliers see three objects near a balloon",
+  "seoTitle_en": "Greenland UFOs, 1952: three objects beside a balloon",
+  "year_start": 1952,
+  "country": "GL",
+  "country_name": "Groenlandia",
+  "flag": "🇬🇱",
+  "location": {
+    "lat": 77.0,
+    "lng": -75.25,
+    "place": "Norte de la bahía de Baffin, entre Groenlandia y Canadá",
+    "place_en": "Northern Baffin Bay, between Greenland and Canada",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.57,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.05,
+    "indet": 0.3
+  },
+  "probability": 37,
+  "summary": "El 29 de agosto de 1952, un avión P4Y-2 de la Marina de EE. UU. seguía un gran globo científico frente al noroeste de Groenlandia. En el momento en que el globo soltó sus instrumentos en paracaídas, el piloto y el navegante vieron a su lado tres objetos blancos en triángulo. Estuvieron quietos unos dos minutos y, según el navegante, se alejaron en cinco segundos. Blue Book pensó en un reflejo del globo, creyó que las dos posiciones de los testigos lo descartaban y lo dejó sin identificar. Las declaraciones se enviaron dos meses después.",
+  "summary_en": "On August 29, 1952, a U.S. Navy P4Y-2 was tracking a large scientific balloon off northwest Greenland. At the moment the balloon released its instruments by parachute, the pilot and the navigator saw three white objects in a triangle beside it. They stayed still for about two minutes and then, according to the navigator, were gone in five seconds. Blue Book considered a reflection from the balloon, judged that the two witnesses' separate positions ruled it out, and left the case unidentified. The statements were sent in two months later.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/groenlandia-p4y-1952-dibujo.jpg",
+      "type": "image",
+      "title": "Dibujo del avistamiento: el globo, los tres objetos y el paracaídas",
+      "title_en": "Sketch of the sighting: the balloon, the three objects and the parachute",
+      "description": "Dibujo que el escuadrón adjuntó a su informe del 31 de octubre de 1952. Muestra el globo a 74.000 pies (22.500 m), los tres objetos a su derecha y el paracaídas con los instrumentos. No está a escala ni lleva firma, y se hizo de memoria: nadie tomó fotos.",
+      "description_en": "Sketch the squadron attached to its report of October 31, 1952. It shows the balloon at 74,000 feet, the three objects to its right and the parachute with the instruments. It is unsigned and not to scale, and was drawn from memory: no one took photos.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 14)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 14)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-08-6382782-CoastofGreenland77N-75degrees15-W"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/groenlandia-p4y-1952-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1952-08-6382782-CoastofGreenland77N-75degrees15-W",
+      "title": "Expediente de Blue Book de Groenlandia: informe del escuadrón, declaraciones firmadas, mapa y tarjeta",
+      "title_en": "Blue Book file on Greenland: squadron report, signed statements, chart and card",
+      "description": "Once de las quince páginas del expediente. Son la tarjeta con la conclusión, las hojas de trabajo de Blue Book, el mapa con la ruta y la posición marcadas a mano, el envío de la inteligencia naval, el informe del comandante del escuadrón VP-23, las declaraciones firmadas de O'Flaherty y Moore y el dibujo. Quedan fuera dos mapas sin anotaciones claras, una lista de otros casos y una hoja de trámite.",
+      "description_en": "Eleven of the file's fifteen pages. They are the card with the conclusion, Blue Book's worksheets, the chart with the route and position marked by hand, the naval intelligence cover letter, the report by the commander of squadron VP-23, the signed statements by O'Flaherty and Moore, and the sketch. Two charts with no clear markings, a list of other cases and a routing sheet are left out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "En el verano de 1952, el rompehielos Eastwind, de la Guardia Costera de EE. UU., soltaba globos de gran altura en aguas del noroeste de Groenlandia para estudiar los rayos cósmicos. Unos llevaban cohetes pequeños y otros, instrumentos que al final del vuelo bajaban en paracaídas. El escuadrón de patrulla VP-23 de la Marina tenía aviones en la base cercana de Thule, y parte de su trabajo era seguir esos globos.\n\nEl 29 de agosto, hacia las 15:50 GMT, un P4Y-2, un cuatrimotor de patrulla, volaba a 10.000 pies (3.000 m) sobre un manto de nubes. Por encima el cielo estaba despejado. A los mandos iba el teniente de grado subalterno W. A. O'Flaherty, que viraba despacio a la izquierda. El globo estaba al norte y algo al oeste, a unos 74.000 pies (22.500 m).\n\nO'Flaherty vio cómo el globo soltaba el paracaídas con los instrumentos. Enseguida distinguió a su lado tres objetos blancos, como discos redondos, algo más pequeños que el globo. Lo primero que pensó fue que eran otros globos soltados por el grande. Cambió de idea al verlos en triángulo, a distancias iguales, formando un rombo con el globo principal.\n\nEl navegante, R. S. Moore, también teniente de grado subalterno, miraba desde la cúpula de cristal del techo. Vio lo mismo en el mismo instante, aunque los describió como esferas de la mitad del tamaño del globo. Los dos hablaron de ello por el intercomunicador mientras lo veían.\n\nLlamaron por radio al rompehielos para preguntar cuántos objetos debía soltar el globo. Les respondieron que solo uno.\n\nEl final cambia según el testigo. O'Flaherty los tuvo a la vista dos o tres minutos y los perdió cuando, al virar el avión, quedaron entre él y el Sol; al volver a ver el globo ya no estaban. Moore dice que siguieron quietos junto al globo unos dos minutos, que luego se alejaron deprisa y que en unos cinco segundos desaparecieron. Por eso calculó una velocidad muy superior a la del sonido. Ninguno vio estela ni medio de propulsión.\n\nEn el asiento del copiloto iba el teniente Callahan. Según O'Flaherty, no vio los objetos, por la posición del globo y el viraje.",
+  "whatHappened_en": "In the summer of 1952, the U.S. Coast Guard icebreaker Eastwind was launching high-altitude balloons in the waters off northwest Greenland to study cosmic rays. Some carried small rockets and others carried instruments that came down by parachute at the end of the flight. The Navy's Patrol Squadron VP-23 had planes at nearby Thule Air Base, and part of its job was to track those balloons.\n\nOn August 29, at about 1550 GMT, a P4Y-2, a four-engine patrol plane, was flying at 10,000 feet over a deck of cloud. Above it the sky was clear. At the controls was Lt. (jg) W. A. O'Flaherty, who was circling slowly to the left. The balloon was to the north and slightly west, at about 74,000 feet.\n\nO'Flaherty saw the balloon release the parachute with the instruments. Immediately he noticed three white objects beside it, like round disks, slightly smaller than the balloon. His first thought was that they were other balloons released by the big one. He changed his mind when he saw that they were in a triangle, equally spaced, forming a diamond pattern with the main balloon.\n\nThe navigator, Lt. (jg) R. S. Moore, was looking out through the astrodome, a clear dome in the roof. He saw the same thing at the same moment, although he described them as spheres half the size of the balloon. The two men talked about it over the intercom as they watched.\n\nThey radioed the icebreaker to ask how many objects the balloon was supposed to release. The answer was only one.\n\nThe ending depends on the witness. O'Flaherty had them in view for two or three minutes and lost them when, as the plane turned, they came between him and the Sun; when he found the balloon again, they were gone. Moore says they stayed still beside the balloon for about two minutes, then moved off rapidly and disappeared in about five seconds. For that reason he put their speed well above that of sound. Neither saw a trail or any means of propulsion.\n\nIn the copilot's seat was a Lt. Callahan. According to O'Flaherty, he did not see the objects, because of the balloon's position and the turn.",
+  "whyMatters": "Los testigos eran dos oficiales entrenados que seguían un globo por encargo, y cada uno firmó su propia declaración. Pero iban en el mismo avión y hablaron entre sí mientras miraban. El informe del escuadrón lleva fecha del 31 de octubre, dos meses después, y responde a una petición de la Oficina de Investigación Naval de septiembre. No hay fotos ni radar.\n\nBlue Book, el proyecto de la Fuerza Aérea que estudiaba estos avisos, planteó una causa: una ilusión óptica por el reflejo del Sol en el globo, ya que los objetos estaban junto a él y tenían casi la misma forma. La dejó de lado porque los dos hombres miraban desde puntos distintos del avión, lo que «aparentemente» la eliminaba. El argumento es débil, porque los separaban unos metros y el globo estaba a unos veinte kilómetros, pero nadie propuso otra cosa.\n\nTambién hay datos que invitan a la prudencia. Los objetos aparecieron justo cuando el globo soltó su carga, y a su lado. Un registro de vuelos científicos describe un globo lanzado ese día desde el Eastwind, de 85 pies (26 m) de diámetro, que soltó un detector de neutrones a unos 70.000 pies. Si era ese, visto desde el avión su ancho era, como mucho, la séptima parte del de la Luna, y los objetos eran más pequeños. A ese tamaño es difícil distinguir un disco de una esfera, y las declaraciones no dicen que usaran prismáticos.\n\nLa posición del Sol tampoco encaja. Según un cálculo con la hora y las coordenadas del informe, estaba al sur-sureste y bajo, a unos 22 grados de altura, mientras que el globo estaba al norte. No está claro cómo pudieron quedar los objetos delante de él. La velocidad que calculó Moore depende de una distancia que nadie midió.\n\nEl relato creció con el tiempo. En 2004, el comandante retirado Edward P. Stafford, que había dirigido el destacamento de Thule, lo contó en la revista Naval History. En su versión el testigo principal es Callahan, que ve con prismáticos tres discos plateados enganchados al globo, a 90.000 pies, que salen disparados en tres segundos. La declaración que O'Flaherty firmó en 1952 dice que Callahan no vio los objetos.\n\nLa Fuerza Aérea archivó el caso como desconocido. Menos de un año después, en el sur de Groenlandia, un observador vio un objeto rojo en el lugar donde acababa de reventar otro globo: [[simiutak-groenlandia-1953]].",
+  "whyMatters_en": "The witnesses were two trained officers assigned to follow a balloon, and each signed his own statement. But they were in the same plane and talked to each other as they watched. The squadron's report is dated October 31, two months later, and answers a request made by the Office of Naval Research in September. There are no photos and no radar.\n\nBlue Book, the Air Force project that studied these reports, raised one possible cause: an optical illusion from sunlight reflecting off the balloon, since the objects were close to it and had nearly the same shape. It set the idea aside because the two men were looking from different points in the plane, which \"seemingly\" eliminated it. The argument is weak, since they were only yards apart and the balloon was some 12 miles away, but no one proposed anything else.\n\nOther details also call for caution. The objects appeared just as the balloon dropped its load, and right beside it. A record of scientific flights describes a balloon launched that day from the Eastwind, 85 feet across, that released a neutron detector at about 70,000 feet. If it was that one, from the plane it looked at most one-seventh as wide as the Moon, and the objects were smaller still. At that size it is hard to tell a disk from a sphere, and the statements do not say the men used binoculars.\n\nNor does the position of the Sun fit. According to a calculation from the report's time and coordinates, it was low in the south-southeast, about 22 degrees up, while the balloon was to the north. It is not clear how the objects could have ended up in front of it. The speed Moore worked out depends on a distance no one measured.\n\nThe story grew over time. In 2004, retired Cmdr. Edward P. Stafford, who had led the detachment at Thule, told it in the magazine Naval History. In his version the main witness is Callahan, who sees through binoculars three silver discs attached to the balloon, at 90,000 feet, that shoot away in three seconds. The statement O'Flaherty signed in 1952 says Callahan did not see the objects.\n\nThe Air Force filed the case as unknown. Less than a year later, in southern Greenland, an observer saw a red object at the spot where another balloon had just burst: [[simiutak-groenlandia-1953]].",
+  "evidence": [
+    "Declaración firmada de W. A. O'Flaherty (p. 12): tres objetos «shaped like round disks and white in color», algo menores que el globo, a su derecha; dos o tres minutos. Lleva al margen un croquis a mano.",
+    "Declaración firmada de R. S. Moore (p. 13): tres objetos blancos «shaped like spheres», de la mitad del tamaño del globo; unos dos minutos inmóviles respecto a él y desaparecidos en unos cinco segundos.",
+    "Informe del comandante del VP-23, V. A. Blandin, 31 de octubre de 1952 (pp. 10 y 11): 15:50 GMT, 77° 00′ N, 75° 15′ O, 150 nudos, viento del sureste de 25 nudos y nubes hasta 8.500 pies. O'Flaherty tenía 506 horas de vuelo y Moore 731. Sin tráfico aéreo conocido ni pruebas físicas.",
+    "Llamada al rompehielos (pp. 11 y 12): respondió que del globo solo se soltó un objeto a propósito. O'Flaherty la sitúa mientras los objetos seguían a la vista; el informe, «durante la observación o poco después».",
+    "Hojas de trabajo de Blue Book (pp. 2, 3 y 15): fuente «excelente», detalles «buenos», objeto visto a más de 45 grados de altura; evaluación final, «Unknown». El comentario a mano plantea el reflejo en el globo y lo da por aparentemente eliminado.",
+    "Tarjeta (p. 1): repite la idea del reflejo y marca «Unknown». Llama a los testigos «2 AF pilots», pilotos de la Fuerza Aérea, aunque eran de la Marina.",
+    "Vuelo GMI 958, según StratoCat: globo de 85 pies soltado del Eastwind el 29 de agosto a las 11:42, «EST»; subió a 88.000 pies, y a unos 70.000 un reloj soltó el detector en paracaídas, algo más de cuatro horas después. Si esa hora fuera GMT, la suelta coincidiría casi con las 15:50 del informe.",
+    "Posición, medida con las coordenadas del informe: a unos 58 km de las islas Carey, la tierra más occidental de Groenlandia, a unos 65 km de la isla canadiense de Ellesmere y a unos 80 km de las demás costas groenlandesas. El mapa del escuadrón la marca al oeste de Thule (p. 4)."
+  ],
+  "evidence_en": [
+    "Signed statement by W. A. O'Flaherty (p. 12): three objects \"shaped like round disks and white in color,\" slightly smaller than the balloon and to its right; two to three minutes. It has a hand-drawn sketch at the side.",
+    "Signed statement by R. S. Moore (p. 13): three white objects \"shaped like spheres,\" half the size of the balloon; stationary relative to it for about two minutes and gone in about five seconds.",
+    "Report by the commander of VP-23, V. A. Blandin, October 31, 1952 (pp. 10 and 11): 1550 GMT, 77°00′ N, 75°15′ W, 150 knots, southeast wind of 25 knots and cloud up to 8,500 feet. O'Flaherty had 506 flight hours and Moore 731. No known air traffic and no physical evidence.",
+    "Call to the icebreaker (pp. 11 and 12): it answered that only one object had been intentionally released from the balloon. O'Flaherty places the call while the objects were still in view; the report, \"either during observation or shortly thereafter.\"",
+    "Blue Book worksheets (pp. 2, 3 and 15): source \"excellent,\" details \"good,\" object seen more than 45 degrees above the horizon; final evaluation, \"Unknown.\" The handwritten comment raises a reflection from the balloon and calls it seemingly eliminated.",
+    "Card (p. 1): it repeats the reflection idea and marks \"Unknown.\" It calls the witnesses \"2 AF pilots,\" although they were Navy.",
+    "Flight GMI 958, according to StratoCat: an 85-foot balloon released from the Eastwind on August 29 at 11:42, \"EST\"; it rose to 88,000 feet, and at about 70,000 a clock released the detector by parachute, a little over four hours later. If that time were GMT, the release would nearly match the 1550 in the report.",
+    "Position, measured from the report's coordinates: about 58 km (36 miles) from the Carey Islands, the westernmost land in Greenland; about 65 km (40 miles) from Canada's Ellesmere Island; and about 80 km (50 miles) from the rest of the Greenland coast. The squadron's chart marks it west of Thule (p. 4)."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1952-08-6382782, «Coast of Greenland» (archive.org)",
+      "name_en": "Project Blue Book — file 1952-08-6382782, \"Coast of Greenland\" (archive.org)",
+      "url": "https://archive.org/details/1952-08-6382782-CoastofGreenland77N-75degrees15-W",
+      "note": "15 páginas. Tarjeta, p. 1; hojas de trabajo, pp. 2, 3 y 15; mapas, pp. 4-6; envíos, pp. 8 y 9; informe del escuadrón, pp. 10 y 11; declaraciones, pp. 12 y 13; dibujo, p. 14. La p. 7 es una lista de otros casos.",
+      "note_en": "15 pages. Card, p. 1; worksheets, pp. 2, 3 and 15; charts, pp. 4–6; cover letters, pp. 8 and 9; squadron report, pp. 10 and 11; statements, pp. 12 and 13; sketch, p. 14. Page 7 is a list of other cases."
+    },
+    {
+      "name": "StratoCat — vuelo del 29 de agosto de 1952 desde el USCGC Eastwind (contador de neutrones de la Universidad de Nueva York)",
+      "name_en": "StratoCat — flight of August 29, 1952, from USCGC Eastwind (New York University neutron counter)",
+      "url": "https://stratocat.com.ar/fichas-e/1952/ESW-19520829.htm",
+      "note": "Cita el informe final de General Mills de 1953. Ese mismo día salieron del barco otros dos globos con cohetes.",
+      "note_en": "It cites the 1953 General Mills final report. Two other balloons, carrying rockets, left the ship the same day."
+    },
+    {
+      "name": "Edward P. Stafford, «Cosmic Curiosity», Naval History, octubre de 2004 (copia en Project 1947)",
+      "name_en": "Edward P. Stafford, \"Cosmic Curiosity,\" Naval History, October 2004 (copy at Project 1947)",
+      "url": "https://mail.project1947.com/fig/1952b.htm",
+      "note": "Relato de segunda mano, publicado 52 años después por el jefe del destacamento. Según él, también vieron los discos O'Flaherty y un tripulante llamado Merchant, y Callahan escribió ese mismo día un informe, que no está en el expediente.",
+      "note_en": "A secondhand account, published 52 years later by the detachment's officer in charge. In it, O'Flaherty and a crewman named Merchant also see the discs, and Callahan writes a report that same day; the file does not contain it."
+    },
+    {
+      "name": "Brad Sparks, catálogo de no identificados de Project Blue Book, publicado por NICAP (versión 1.35, 2026)",
+      "name_en": "Brad Sparks, catalog of Project Blue Book unknowns, published by NICAP (version 1.35, 2026)",
+      "url": "https://www.nicap.org/bb/BB_Unknowns.pdf",
+      "note": "Entrada 805. Señala que la versión de 2004 contradice la declaración de O'Flaherty sobre Callahan.",
+      "note_en": "Entry 805. It points out that the 2004 version contradicts O'Flaherty's statement about Callahan."
+    },
+    {
+      "name": "AARO — «Fiscal Year 2024 Consolidated Annual Report on UAP» (14 nov 2024)",
+      "name_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024)",
+      "url": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF"
+    }
+  ],
+  "classBasis": {
+    "es": "La única causa que propone una fuente es la de Blue Book, un reflejo del Sol en el globo, y la misma hoja la da por «seemingly» eliminada, porque dos hombres vieron lo mismo desde puntos distintos del avión; su evaluación final es «Unknown» (pp. 1 y 2). O'Flaherty pensó primero en otros globos, pero el rompehielos dijo que solo se había soltado un objeto (p. 12). Sin otra propuesta, cuenta la tasa de casos parecidos: en su informe de 2024, la AARO dio por resueltos 174 casos, todos como objetos convencionales, entre ellos globos, aunque muchos otros siguen sin resolver. A favor de una causa ligada al globo: los objetos aparecieron a su lado cuando soltó la carga.",
+    "en": "The only cause a source proposes is Blue Book's, sunlight reflecting off the balloon, and the same worksheet calls it \"seemingly\" eliminated, because two men saw the same thing from different points in the plane; its final evaluation is \"Unknown\" (pp. 1 and 2). O'Flaherty first thought of other balloons, but the icebreaker said only one object had been released (p. 12). With no other proposal, the rate for similar cases applies: in its 2024 report AARO closed 174 cases, all as ordinary objects, balloons among them, although many others remain unresolved. In favor of a cause linked to the balloon: the objects appeared beside it as it dropped its load.",
+    "source": "Project Blue Book, expediente 1952-08-6382782 (tarjeta, p. 1; hoja de trabajo, p. 2; declaración de O'Flaherty, p. 12) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), tasa base",
+    "source_en": "Project Blue Book, file 1952-08-6382782 (card, p. 1; worksheet, p. 2; O'Flaherty's statement, p. 12) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024), base rate",
+    "url": "https://archive.org/details/1952-08-6382782-CoastofGreenland77N-75degrees15-W"
+  },
+  "evidenceReviewed": "2026-12-23"
+}
