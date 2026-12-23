@@ -6,6 +6,7 @@ import { licenseLabel } from "@/lib/license";
 import { imageDims } from "@/lib/seoData";
 import type { DocEmbed } from "@/lib/types";
 import { splitLead } from "@/lib/splitLead";
+import { visualRole } from "@/lib/caseVisuals";
 
 /**
  * Visor de documentos primarios, compartido por la ficha de caso y el perfil de
@@ -106,22 +107,7 @@ export function DocumentsViewer({ docs, locale, heading, priority }: {
                 <T locale={locale} es={doc.title} en={doc.title_en ?? doc.title} />
               </p>
               <DocDescription doc={doc} locale={locale} />
-              <p className="font-mono text-xs text-muted">
-                {[sourceLabel(doc, locale), licenseLabel(doc.license, locale)].filter(Boolean).join(" · ")}
-                {doc.fallbackUrl && (
-                  <>
-                    {doc.source || doc.license ? " · " : ""}
-                    <a
-                      href={doc.fallbackUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline decoration-accent/40 underline-offset-2 hover:decoration-accent"
-                    >
-                      <T locale={locale} es="abrir original" en="open original" />
-                    </a>
-                  </>
-                )}
-              </p>
+              <DocCredit doc={doc} locale={locale} />
             </figcaption>
           </figure>
         ))}
@@ -185,6 +171,60 @@ export function DocumentsViewer({ docs, locale, heading, priority }: {
         </div>
       ))}
     </section>
+  );
+}
+
+/** Atribución, licencia y enlace al original. */
+function DocCredit({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
+  return (
+    <p className="font-mono text-xs text-muted">
+      {[sourceLabel(doc, locale), licenseLabel(doc.license, locale)].filter(Boolean).join(" · ")}
+      {doc.fallbackUrl && (
+        <>
+          {doc.source || doc.license ? " · " : ""}
+          <a
+            href={doc.fallbackUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline decoration-accent/40 underline-offset-2 hover:decoration-accent"
+          >
+            <T locale={locale} es="abrir original" en="open original" />
+          </a>
+        </>
+      )}
+    </p>
+  );
+}
+
+/** Imagen que abre la ficha de un críptido, bajo el título. Con la altura
+ *  acotada, para que un escaneo vertical no empuje el resumen; el enlace abre el
+ *  archivo entero. Una de contexto conserva su aviso: no registra el suceso. */
+export function LeadImage({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
+  const title = locale === "es" ? doc.title : doc.title_en ?? doc.title;
+  return (
+    <figure className="space-y-2">
+      <a href={doc.src} target="_blank" rel="noopener noreferrer" className="block">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={doc.src} alt={title} {...imageDims(doc.src)} fetchPriority="high" className="mx-auto h-auto max-h-96 w-auto max-w-full border border-text/15 bg-surface-2 md:max-h-[30rem]" />
+      </a>
+      <figcaption className="space-y-1">
+        {visualRole(doc) === "contexto" && (
+          <p className="text-sm font-semibold text-accent">
+            <T locale={locale} es="Contexto (no son imágenes del suceso)" en="Context (not images of the event)" />
+          </p>
+        )}
+        <p className="text-sm leading-snug text-text">{title}</p>
+        {doc.description && (
+          <details className="text-sm leading-relaxed text-muted">
+            <summary className="cursor-pointer text-accent">
+              <T locale={locale} es="Ver más" en="Read more" />
+            </summary>
+            <p className="mt-1">{locale === "es" ? doc.description : doc.description_en ?? doc.description}</p>
+          </details>
+        )}
+        <DocCredit doc={doc} locale={locale} />
+      </figcaption>
+    </figure>
   );
 }
 

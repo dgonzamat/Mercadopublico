@@ -36,6 +36,14 @@ export function caseVisuals(c: UAPCase): { top: DocEmbed[]; paper: DocEmbed[]; c
   };
 }
 
+/** Saca de las listas la imagen que abre la ficha de un críptido: la primera que
+ *  registra el suceso; si no hay, la de un documento del caso; si no, la de contexto. */
+export function withLeadImage(v: ReturnType<typeof caseVisuals>) {
+  const lead = [...v.top, ...v.paper, ...v.context].find((d) => d.type === "image");
+  const rest = (list: DocEmbed[]) => list.filter((d) => d !== lead);
+  return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };
+}
+
 /** Imagen que identifica la ficha fuera del sitio: la tarjeta al compartirla
  *  (og:image) y la `image` del JSON-LD. Es la primera imagen de mapa de bits
  *  que registra el suceso o es un documento del caso; nunca una de contexto
