@@ -14,9 +14,9 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { ShareButton } from "@/components/ShareButton";
 import { ResearcherAvatar } from "@/components/ResearcherAvatar";
 import { researchersForCase } from "@/lib/researcherCases";
-import { DocumentsViewer } from "@/components/DocumentsViewer";
+import { DocumentsViewer, LeadImage } from "@/components/DocumentsViewer";
 import { RegionMap } from "@/components/RegionMap";
-import { caseShareImage, caseVisuals } from "@/lib/caseVisuals";
+import { caseShareImage, caseVisuals, withLeadImage } from "@/lib/caseVisuals";
 import { caseDates } from "@/lib/seoData";
 import { splitLead } from "@/lib/splitLead";
 import { Eyebrow, H1, Caption } from "@/lib/typography";
@@ -276,7 +276,9 @@ export async function CaseDetailPage(
   );
 
   const hasNarrative = Boolean(c.whatHappened || c.whyMatters);
-  const visuals = caseVisuals(c);
+  // En un críptido la primera imagen abre la ficha, bajo el título: en 45 de 69
+  // quedaba a más de tres pantallas, después de las fuentes (dic 2026).
+  const { lead, ...visuals } = isCryptidPage ? withLeadImage(caseVisuals(c)) : { lead: undefined, ...caseVisuals(c) };
   const hasEvidence = Boolean(c.evidence && c.evidence.length > 0);
   const hasSources = Boolean(c.sources && c.sources.length > 0);
   const hasRichContent = hasNarrative || hasEvidence || hasSources;
@@ -396,6 +398,8 @@ export async function CaseDetailPage(
           </div>
         </div>
 
+        {lead && <LeadImage doc={lead} locale={locale} />}
+
         {/* Resúmenes de hasta 1.500 caracteres en letra grande empujaban todo
             fuera de la pantalla: se muestra la entrada y el resto se pliega. */}
         {(() => {
@@ -479,7 +483,7 @@ export async function CaseDetailPage(
         docs={visuals.top}
         locale={locale}
         heading={{ es: "Registro del suceso", en: "Record of the event" }}
-        priority
+        priority={!lead}
       />
 
       {/* EN-only disclaimer when no EN narrative available */}
