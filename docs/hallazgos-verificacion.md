@@ -1830,3 +1830,41 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mono-de-loys-1920 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | tasmania-globster-1960 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | hombre-hielo-minnesota-1968 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| terre-haute-1951 | clasificación | MEDIA: la clase «avión» descansaba en una causa que la propia tarjeta descarta; pasa a `sin_propuesta` | no |
+| terre-haute-1951 | cifra/hora | MEDIA: aplicaba a baja altura el viento medio de 300 a 3.000 m; junto al suelo soplaba a 3 nudos y hacia el este | no |
+| yaak-montana-1952 | omisión | ALTA: callaba que la tarjeta pone entre comillas una forma, casi borrada, que podría decir «cigar» | no |
+| yaak-montana-1952 | omisión | ALTA: el informe dice que luces y señales se movían de forma parecida y que ninguna condición del tiempo lo explicaba | no |
+| yaak-montana-1952 | ausencia | MEDIA: decía que nadie comprobó las estrellas; la hoja de trabajo anota «None» en astronomía | no |
+| yaak-montana-1952 | cifra/hora | MEDIA: Orión coincide con las luces solo al principio de la hora, no al final | no |
+| yaak-montana-1952 | atribución | MEDIA: la falta de ruido está en un mensaje de la división, no en el informe del escuadrón | no |
+| portland-maine-p2v-1952 | atribución | MEDIA: repartía entre tripulantes horas que se contradicen dentro del testimonio de cada uno | no |
+| portland-maine-p2v-1952 | omisión | MEDIA: el copiloto escribió «before dark», y el mensaje da también «over 70 nautical miles» | no |
+| portland-maine-p2v-1952 | clasificación | MEDIA: daba por refutada la pareja de KC-97; la descartan sus bitácoras, no la distancia | no |
+| lagarfljot-islandia-1954 | cifra/hora | MEDIA: «dos días después» se leía desde la búsqueda y no desde la fecha del informe | no |
+| lagarfljot-islandia-1954 | omisión | MEDIA: el relato no menciona alas ni aleteo, y una foto se tomó desde la casa sobre la que pasó el objeto | no |
+| indian-lake-1954 | omisión | MEDIA: el objeto de la mañana siguiente iba contra el viento, así que el viento no descarta un globo | no |
+| indian-lake-1954 | omisión | MEDIA: el mayor ya conocía la velocidad del radar cuando anotó la del piloto | no |
+| teheran-1953 | atribución | MEDIA: Blue Book lo evaluó «tentatively»; la ficha decía que lo aceptó | no |
+| teheran-1953 | atribución | MEDIA: la forma redonda es solo de la esposa; el informe dice forma no discernible | no |
+| teheran-1953 | cifra/hora | MEDIA: la velocidad no «sube»: el cable, anterior, ya daba de 500 a 600 millas por hora | no |
+| naden-harbour-cadborosaurus-1937 | omisión | ALTA: el estudio de 1937 también dice que no era raro hallar peces en buen estado en la primera cámara del estómago | no |
+| naden-harbour-cadborosaurus-1937 | atribución | MEDIA: «la prensa» era solo el pie de foto del Daily Colonist | no |
+| naden-harbour-cadborosaurus-1937 | ausencia | MEDIA: «casi nadie citó» el dato de la digestión no se puede comprobar | no |
+| diablo-de-jersey-1909 | atribución | ALTA: el bromista y las aves eran sospechas de los diarios, no causas que dieran por ciertas | no |
+| diablo-de-jersey-1909 | omisión | ALTA: decía que la leyenda actual exagera la prensa; el Sun del 22 de enero ya hablaba de la escuela y de infantes de marina que le dispararon | no |
+| diablo-de-jersey-1909 | ausencia | MEDIA: afirmaba que no hubo un examen de las huellas sin una búsqueda que lo respaldara | no |
+| moores-beach-monstruo-1925 | cifra/hora | ALTA: el 1 de junio es relleno de GBIF; el catálogo dice «Jun 1925» | no |
+| moores-beach-monstruo-1925 | omisión | MEDIA: Jordan supuso una marsopa, y el cráneo llegó al museo sin dientes | no |
+| bodmin-bestia-1995 | atribución | MEDIA: el boletín del museo se conoce por el resumen de una página satírica | no |
+| bodmin-bestia-1995 | omisión | MEDIA: Richardson no había descartado un engaño, y Baker atribuyó las muertes a perros o zorros | no |
+| bodmin-bestia-1995 | cifra/hora | MEDIA: «casi todas» las fugas de un día eran todas menos dos | no |
+| terre-haute-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| yaak-montana-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| portland-maine-p2v-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| lagarfljot-islandia-1954 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| indian-lake-1954 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| teheran-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| naden-harbour-cadborosaurus-1937 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| diablo-de-jersey-1909 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| moores-beach-monstruo-1925 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| bodmin-bestia-1995 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |

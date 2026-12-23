@@ -83,7 +83,8 @@ def regray(src, dst, flip):
             pix = pymupdf.Pixmap(doc, xref)
             if pix.alpha:
                 pix = pymupdf.Pixmap(pix, 0)
-            if pix.n > 3:
+            # Una imagen Separation o Indexed tiene 1 canal y no es gris: el PNG falla.
+            if pix.n > 3 or pix.colorspace not in (pymupdf.csGRAY, pymupdf.csRGB):
                 pix = pymupdf.Pixmap(pymupdf.csRGB, pix)
             im = Image.open(io.BytesIO(pix.tobytes("png"))).convert("L")
             if cur > ppi:
