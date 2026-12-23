@@ -1,0 +1,122 @@
+{
+  "id": "erding-1952",
+  "num": 787,
+  "name": "Erding · dos militares ven un objeto redondo y silencioso",
+  "seoTitle": "Ovni de Erding, Alemania, 1952: el objeto redondo de la base",
+  "name_en": "Erding · two servicemen see a round, silent object",
+  "seoTitle_en": "Erding UFO, Germany, 1952: the round object over the base",
+  "year_start": 1952,
+  "country": "DE",
+  "country_name": "Alemania",
+  "flag": "🇩🇪",
+  "location": {
+    "lat": 48.322,
+    "lng": 11.949,
+    "place": "Base aérea de Erding, al nordeste de Múnich, Alemania",
+    "place_en": "Erding air base, northeast of Munich, Germany",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.6,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.29
+  },
+  "probability": 33,
+  "summary": "Hacia las 7:50 de la mañana del 29 de octubre de 1952, un sargento y un aviador de la Fuerza Aérea de EE. UU. caminaban al trabajo en su base de Erding, en Baviera. Vieron al oeste un objeto redondo, sin alas, que se alejaba en silencio y en línea recta. Lo tuvieron a la vista entre 20 y 30 segundos, hasta que lo tapó un edificio. Cada uno escribió su declaración ese mismo día, y el informe de la base incluye un dibujo de cada uno. El radar consultado no había detectado nada y no constaban vuelos en la zona. Blue Book lo cerró como desconocido, sin comentarios.",
+  "summary_en": "At about 7:50 a.m. on October 29, 1952, a sergeant and an airman of the U.S. Air Force were walking to work at their base in Erding, Bavaria. To the west they saw a round object with no wings, moving away silently in a straight line. They had it in view for 20 to 30 seconds, until a building hid it. Each wrote a statement that same day, and the base report includes a sketch by each man. The radar site that was consulted had detected nothing, and no flights were on record in the area. Blue Book closed it as unknown, without comment.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/erding-1952-dibujo-sargento.jpg",
+      "type": "image",
+      "title": "Dibujo del sargento, octubre de 1952",
+      "title_en": "The staff sergeant's sketch, October 1952",
+      "description": "El objeto es el óvalo pequeño con una flecha, bajo la línea de nubes y sobre el edificio 1. Delante está la bolera de la base («EAD Bowling Alley»); la equis de la izquierda marca a los testigos. Es el anexo 1 del informe. El nombre del autor, tachado en el original, va cubierto aquí con una banda negra.",
+      "description_en": "The object is the small oval with an arrow, below the line of clouds and above Building 1. In front is the base bowling alley (\"EAD Bowling Alley\"); the X on the left marks the witnesses. It is Inclosure 1 of the report. The author's name, blacked out in the original, is covered here with a black bar.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 6)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 6)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-10-9169463-ERDINGAIRDEPOTGERMANY"
+    },
+    {
+      "role": "prueba",
+      "src": "/pursue/erding-1952-dibujo-aviador.jpg",
+      "type": "image",
+      "title": "Dibujo del aviador, octubre de 1952",
+      "title_en": "The airman's sketch, October 1952",
+      "description": "La línea de puntos une a los testigos, en la equis, con el objeto, un anillo por encima del edificio del cuartel general («Hq Bldg #1»). La línea pasa sobre la bolera. Es el anexo 2 del informe. El nombre del autor, tachado en el original, va cubierto aquí con una banda negra.",
+      "description_en": "The dashed line runs from the witnesses, at the X, to the object, a ring above the headquarters building (\"Hq Bldg #1\"). The line passes over the bowling alley. It is Inclosure 2 of the report. The author's name, blacked out in the original, is covered here with a black bar.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 8)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 8)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-10-9169463-ERDINGAIRDEPOTGERMANY"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/erding-1952-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente de Blue Book de Erding: tarjeta, mensaje, informe, declaraciones y dibujos",
+      "title_en": "Blue Book file on Erding: card, message, report, statements and sketches",
+      "description": "Las nueve páginas del expediente: la tarjeta con la conclusión, el mensaje del 30 de octubre, el informe de inteligencia del 31, las dos declaraciones con sus dibujos y un plano del lugar. El archivo original tacha los nombres de los testigos, pero quedaron a la vista en algún punto; aquí se han cubierto.",
+      "description_en": "The file's nine pages: the card with the conclusion, the message of October 30, the intelligence report of October 31, the two statements with their sketches and a plan of the site. The original file blacks out the witnesses' names but left them showing in places; here they have been covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-10-9169463-ERDINGAIRDEPOTGERMANY"
+    }
+  ],
+  "whatHappened": "En octubre de 1952, la Fuerza Aérea de EE. UU. tenía en Erding, una localidad bávara cercana a Múnich, un depósito de material aéreo. La mañana del miércoles 29, dos de sus militares salieron del edificio 121 para ir a pie hacia el cuartel general, donde trabajaban. Uno era sargento, de la sección de contabilidad. El otro, aviador de segunda clase, trabajaba en la oficina de inteligencia. El archivo público tacha sus nombres.\n\nHacia las 7:50, mientras caminaban hacia el oeste, en dirección a la bolera de la base, el sargento vio algo en el cielo. Lo señaló y preguntó: «¿Qué es eso que hay en el cielo?». El aviador contestó que parecía un avión. Luego miró con más atención y cambió de idea: no era, dijo, un avión de tipo convencional.\n\nLos dos lo describieron como redondo y sin alas. El sargento buscó además una cola y el aviador, hélices; ninguno las distinguió. Avanzaba hacia el oeste-noroeste, a unos 25 grados sobre el horizonte, sin subir ni bajar. A los dos les pareció que se deslizaba por el aire a velocidad constante. No oyeron ningún ruido ni vieron estela.\n\nEn el color no coincidieron. Para el aviador era plateado. El sargento escribió que no pudo distinguir ninguno, porque el objeto se recortaba en silueta contra las nubes. Fue él quien calculó la velocidad, unas 400 millas por hora (640 km/h). El aviador solo dijo que iba más rápido que un avión convencional.\n\nEl sargento lo tuvo a la vista unos 20 segundos; el aviador calculó entre 20 y 30. Según ambos, se perdió detrás de la bolera.\n\nAquel mismo día cada uno redactó y firmó su declaración. Al día siguiente la base envió un mensaje a Washington y al centro de inteligencia técnica de la Fuerza Aérea en Ohio. El 31, el capitán Charles S. Pellinger, oficial de inteligencia de la unidad, firmó el informe completo. Consultó al oficial de servicio en la estación de radar, con resultado negativo, y los registros de vuelo, que no mostraban tráfico en la zona. No le había llegado ningún otro aviso parecido.\n\nPellinger añadió que las declaraciones y los dibujos se hicieron por separado y que los dos hombres eran personas de fiar.",
+  "whatHappened_en": "In October 1952, the U.S. Air Force ran an air depot at Erding, a Bavarian town near Munich. On the morning of Wednesday, October 29, two of its servicemen left Building 121 to walk to the headquarters building, where they worked. One was a staff sergeant in the comptroller section. The other, an airman second class, worked in the intelligence office. The public file blacks out their names.\n\nAt about 7:50, as they walked west toward the base bowling alley, the sergeant saw something in the sky. He pointed at it and asked, \"What is that in the sky?\" The airman answered that it looked like a plane. Then he looked more closely and changed his mind: it was not, he said, any conventional type of aircraft.\n\nBoth described it as round and without wings. The sergeant also looked for a tail and the airman for propellers; neither could make them out. It was heading west-northwest, about 25 degrees above the horizon, neither climbing nor descending. To both it seemed to glide through the air at a constant speed. They heard no sound and saw no trail.\n\nThey did not agree on the color. To the airman it was silvery. The sergeant wrote that he could not make out any color, because the object was silhouetted against the clouds. He was the one who estimated the speed, about 400 miles per hour. The airman said only that it was faster than a conventional aircraft.\n\nThe sergeant had it in view for about 20 seconds; the airman put it at 20 to 30. According to both, it was lost behind the bowling alley.\n\nThat same day each man wrote and signed his statement. The next day the base sent a message to Washington and to the Air Force's technical intelligence center in Ohio. On October 31, Captain Charles S. Pellinger, the wing's intelligence officer, signed the full report. He had checked with the officer on duty at the radar site, with a negative result, and with flight records, which showed no traffic in the area. He had received no other reports like it.\n\nPellinger added that the statements and sketches were made separately and that both men could be relied on.",
+  "whyMatters": "Dos militares escribieron lo que habían visto el mismo día, y sus relatos coinciden en la forma, el rumbo, la altura en el cielo y la ausencia de ruido. Son, con todo, un solo punto de observación: iban juntos y hablaron del objeto mientras lo miraban. Varias expresiones se repiten casi iguales en los dos textos. Además, el aviador trabajaba en la misma oficina que redactó el informe.\n\nEl propio papeleo mezcla lo que dijo cada uno. El informe, el mensaje y la tarjeta final hablan de un objeto plateado, sin aclarar que el sargento no le vio color. También dan una altura de 7.000 pies (2.100 m). El informe la atribuye a los testigos, pero no figura en ninguna de las dos declaraciones firmadas. Con las nubes ocurre algo parecido. El mensaje las pone a 1.000 pies y el informe a 10.000. Si la primera cifra fuera la buena, un objeto a 7.000 pies habría quedado tapado. El sargento habló de una mañana parcialmente nublada, con buena visibilidad por debajo de las nubes.\n\nUn globo encaja mal. A las alturas en que se movía el objeto, el viento soplaba del oeste, y un globo habría derivado hacia el este. Este iba en sentido casi contrario.\n\nUn avión visto por detrás es la comparación que hizo el propio aviador antes de cambiar de idea. Un cálculo con la altura y el ángulo del informe pone el objeto a unos 5 km. A esa distancia, un caza de 11 metros de envergadura ocuparía cerca de una cuarta parte del ancho de la Luna, y no sería fácil distinguirle las alas. El mismo cálculo hace que, a 400 millas por hora, bajara en 20 segundos de 25 a 15 grados sobre el horizonte. Eso cuadra con que un edificio cercano lo tapara. En contra están el silencio, el radar y los registros de vuelo, aunque el informe no dice qué estación de radar era ni qué vuelos cubrían esos registros.\n\nLos dibujos dejan otra duda. Ambos sitúan el objeto sobre el edificio del cuartel general, a la derecha de la bolera. El del sargento le pone una flecha que apunta hacia las nubes, y no hacia la bolera tras la que, según los textos, desapareció.\n\nEl informe se evaluó con la nota B-6, que en el código militar de la época señalaba una fuente fiable y un contenido imposible de juzgar. Blue Book, el proyecto de la Fuerza Aérea que estudiaba estos avisos, marcó «desconocido» y dejó en blanco la casilla de comentarios. En el expediente no hay ningún análisis que explique esa decisión.\n\nCuatro años antes, dos pilotos estadounidenses habían avisado de una luz rojiza desde otra base cercana a Múnich: [[furstenfeldbruck-1948]].",
+  "whyMatters_en": "Two servicemen wrote down what they had seen on the same day, and their accounts agree on the shape, the course, the height in the sky and the lack of sound. Even so, they amount to a single vantage point: they were together and talked about the object as they watched it. Several phrases appear almost word for word in both texts. The airman also worked in the same office that wrote the report.\n\nThe paperwork itself blurs who said what. The report, the message and the final card speak of a silver object, without saying that the sergeant saw no color. They also give an altitude of 7,000 feet. The report attributes it to the witnesses, but it appears in neither of the signed statements. Something similar happens with the clouds. The message puts them at 1,000 feet and the report at 10,000. If the first figure were right, an object at 7,000 feet would have been hidden. The sergeant spoke of a partially cloudy morning, with good visibility below the clouds.\n\nA balloon is a poor match. At the altitudes given for the object, the wind was blowing from the west, and a balloon would have drifted east. This was going almost the opposite way.\n\nA plane seen from behind is the comparison the airman himself made before he changed his mind. A calculation from the altitude and angle in the report puts the object about 3 miles away. At that distance, a fighter with a 36-foot wingspan would look about a quarter as wide as the Moon, and its wings would not be easy to make out. The same calculation has it dropping, at 400 miles per hour, from 25 to 15 degrees above the horizon in 20 seconds. That fits with a nearby building hiding it. Against it stand the silence, the radar and the flight records, although the report does not say which radar site it was or which flights those records covered.\n\nThe sketches leave another doubt. Both place the object above the headquarters building, to the right of the bowling alley. The sergeant's has an arrow pointing up toward the clouds, not toward the bowling alley that, according to the texts, it disappeared behind.\n\nThe report was graded B-6, which in the military code of the time meant a reliable source and content that could not be judged. Blue Book, the Air Force project that studied these reports, checked \"unknown\" and left the comments box blank. The file contains no analysis explaining that decision.\n\nFour years earlier, two American pilots had reported a reddish light from another base near Munich: [[furstenfeldbruck-1948]].",
+  "evidence": [
+    "Declaración del sargento, fechada en Erding el 29 de octubre de 1952 (p. 5 del archivo original, cuyos números se citan aquí): hacia las 7:50, unos 20 segundos, 400 millas por hora, unos 25 grados sobre el horizonte, forma redonda, ningún color definido por ir en silueta contra las nubes.",
+    "Declaración del aviador, de la misma fecha (p. 7): entre 20 y 30 segundos, más rápido que un avión convencional, unos 25 grados sobre el horizonte, redondo, de color plateado, sin alas ni hélices visibles ni sonido.",
+    "Hora: el informe da las 7:50 en hora de Europa Central (p. 3) y el mensaje y la tarjeta, las 6:50 GMT (pp. 1 y 2). Las dos coinciden. El Sol había salido unos 55 minutos antes y estaba a unos 8 grados de altura, a la espalda de los testigos, según un cálculo con el programa PyEphem.",
+    "Informe 38-52, del 31 de octubre (pp. 3 y 4), firmado por el capitán Charles S. Pellinger: consulta negativa al radar, ningún tráfico según los registros del servicio de vuelo, ningún otro aviso; evaluación B-6. Dice que ningún edificio estorbaba la vista, aunque los testigos cuentan que lo tapó la bolera.",
+    "Viento según el informe (p. 3): 260 grados y 20 nudos a 5.000 pies; 250 grados y 44 nudos a 10.000. Visibilidad de siete millas; según la oficina meteorológica, las condiciones de observación eran buenas.",
+    "Nubes: cielo cubierto «AT 1000 FT» en el mensaje del 30 de octubre (p. 2) y «at 10,000 feet» en el informe del 31 (p. 3).",
+    "Tarjeta de Blue Book (p. 1): casilla «Unknown» marcada y comentarios en blanco. Resume que el objeto, plateado, se alejaba a unos 7.000 pies."
+  ],
+  "evidence_en": [
+    "The sergeant's statement, dated Erding, October 29, 1952 (p. 5 of the original file, whose numbers are cited here): about 7:50 a.m., some 20 seconds, 400 miles per hour, about 25 degrees above the horizon, round in shape, no definite color because it was silhouetted against the clouds.",
+    "The airman's statement, same date (p. 7): 20 to 30 seconds, faster than a conventional aircraft, about 25 degrees above the horizon, round, silvery, with no visible wings or propellers and no sound.",
+    "Time: the report gives 7:50 a.m. Central European Time (p. 3), and the message and card give 0650 GMT (pp. 1 and 2). The two agree. The Sun had risen about 55 minutes earlier and was some 8 degrees up, behind the witnesses, by a calculation with the PyEphem program.",
+    "Report 38-52 of October 31 (pp. 3 and 4), signed by Captain Charles S. Pellinger: negative check with the radar site, no traffic according to Flight Service records, no other reports; graded B-6. It says no buildings obstructed the view, although the witnesses say the bowling alley hid the object.",
+    "Wind according to the report (p. 3): 260 degrees at 20 knots at 5,000 feet; 250 degrees at 44 knots at 10,000. Visibility seven miles; according to the weather office, observing conditions were good.",
+    "Clouds: overcast \"AT 1000 FT\" in the message of October 30 (p. 2) and \"at 10,000 feet\" in the report of October 31 (p. 3).",
+    "Blue Book card (p. 1): \"Unknown\" box checked and comments left blank. It sums up a silver object moving away at about 7,000 feet."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1952-10-9169463, «Erding Air Depot, Germany» (archive.org)",
+      "name_en": "Project Blue Book — file 1952-10-9169463, \"Erding Air Depot, Germany\" (archive.org)",
+      "url": "https://archive.org/details/1952-10-9169463-ERDINGAIRDEPOTGERMANY",
+      "note": "9 páginas. Tarjeta, p. 1; mensaje del 30 de octubre, p. 2; informe 38-52, pp. 3 y 4; declaración y dibujo del sargento, pp. 5 y 6; del aviador, pp. 7 y 8; plano del lugar, p. 9.",
+      "note_en": "9 pages. Card, p. 1; message of October 30, p. 2; report 38-52, pp. 3–4; the sergeant's statement and sketch, pp. 5–6; the airman's, pp. 7–8; plan of the site, p. 9."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente propone una causa: la tarjeta de Blue Book marca «Unknown» y deja los comentarios en blanco, y el informe de la base no aventura ninguna. El registro tampoco descarta una causa ordinaria. Es una observación de 20 a 30 segundos, a simple vista, y el aviador lo tomó primero por un avión. En contra de esa idea están el silencio, la falta de alas visibles, la consulta negativa al radar y los registros sin tráfico. La tasa base apunta a lo corriente: la AARO resolvió como objetos convencionales los 174 casos que cerró antes de su informe de 2024, aunque «muchos otros casos siguen sin resolver».",
+    "en": "No source proposes a cause: the Blue Book card is marked \"Unknown\" with the comments left blank, and the base report ventures none. Nor does the record rule out an ordinary cause. It is a 20- to 30-second naked-eye sighting, and the airman first took it for a plane. Against that idea stand the silence, the lack of visible wings, the negative radar check and the records showing no traffic. The base rate points to the ordinary: AARO resolved as \"prosaic objects\" the 174 cases it closed before its 2024 report, though \"many other cases remain unresolved.\"",
+    "source": "Project Blue Book, expediente 1952-10-9169463 (tarjeta, p. 1; informe 38-52, pp. 3 y 4) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Project Blue Book, file 1952-10-9169463 (card, p. 1; report 38-52, pp. 3–4) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://archive.org/details/1952-10-9169463-ERDINGAIRDEPOTGERMANY"
+  },
+  "evidenceReviewed": "2026-12-23"
+}
