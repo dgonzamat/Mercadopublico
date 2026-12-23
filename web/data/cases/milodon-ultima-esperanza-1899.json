@@ -1,0 +1,170 @@
+{
+  "id": "milodon-ultima-esperanza-1899",
+  "num": 780,
+  "name": "Cueva del Milodón · un cuero fresco de perezoso gigante",
+  "name_en": "Cueva del Milodón · a fresh-looking hide from a giant sloth",
+  "seoTitle": "Milodón: el perezoso gigante que creyeron vivo (1899)",
+  "seoTitle_en": "Mylodon: the giant sloth they thought was alive (1899)",
+  "seoDescription": "Un cuero hallado en 1895 en una cueva de la Patagonia chilena parecía tan fresco que un paleontólogo anunció un perezoso gigante vivo. Las excavaciones y el radiocarbono dieron unos diez mil años o más.",
+  "seoDescription_en": "A hide found in 1895 in a cave in Chilean Patagonia looked so fresh that a paleontologist announced a living giant sloth. Excavation and radiocarbon dating put the remains at some ten thousand years or more.",
+  "year_start": 1899,
+  "country": "CL",
+  "country_name": "Chile",
+  "flag": "🇨🇱",
+  "location": {
+    "lat": -51.5656,
+    "lng": -72.6197,
+    "place": "Cueva del Milodón, Última Esperanza, Magallanes, Chile",
+    "place_en": "Cueva del Milodón, Última Esperanza, Magallanes, Chile",
+    "precision": "exact"
+  },
+  "tier": "S",
+  "probability": 4,
+  "posteriorCripto": {
+    "ordinaria": 0.95,
+    "fraude": 0.01,
+    "no_catalogada": 0.01,
+    "extraterrestre": 0,
+    "interdimensional": 0,
+    "indet": 0.03
+  },
+  "cryptidClass": "ordinaria",
+  "cryptid": "milodon",
+  "classBasis": {
+    "es": "El paleontólogo Arthur Smith Woodward examinó el cuero de Moreno y los restos excavados por Hauthal, y en 1900 concluyó que eran de un perezoso terrestre de la fauna extinguida de América del Sur, que «no hace falta buscar» vivo. El radiocarbono lo confirma: un hueso de la cueva dio 12.880 años de radiocarbono. En contra pesaba el aspecto fresco del cuero, que hizo dudar al propio Woodward en 1899; se explica por la cueva fría y seca. El animal que Lista decía haber visto queda sin identificar, pero su tamaño, el de un pangolín, no corresponde a este perezoso.",
+    "en": "The paleontologist Arthur Smith Woodward examined Moreno's hide and the remains Hauthal dug up, and in 1900 concluded that they came from a ground sloth of South America's extinct fauna that \"need not be searched for\" alive. Radiocarbon confirms it: a bone from the cave gave 12,880 radiocarbon years. Against this stood the hide's fresh look, which made Woodward himself hesitate in 1899; the cold, dry cave explains it. The animal Lista said he saw remains unidentified, but its size, that of a pangolin, does not fit this sloth.",
+    "source": "A. Smith Woodward, «On some Remains of Grypotherium (Neomylodon) listai and associated Mammals from a Cavern near Consuelo Cove», Proceedings of the Zoological Society of London, 23 de enero de 1900, págs. 64-79",
+    "source_en": "A. Smith Woodward, \"On some Remains of Grypotherium (Neomylodon) listai and associated Mammals from a Cavern near Consuelo Cove,\" Proceedings of the Zoological Society of London, January 23, 1900, pp. 64-79",
+    "url": "https://archive.org/details/biostor-107765"
+  },
+  "summary": "En 1895 apareció en una cueva de Última Esperanza, en el sur de Chile, un cuero grueso y peludo, con huesecillos incrustados y aspecto de recién arrancado. En 1898, el paleontólogo Florentino Ameghino anunció que era de un perezoso gigante que seguía vivo en la Patagonia. El Museo de La Plata excavó la cueva en 1899 y halló más restos, mezclados con los de caballos extinguidos. Una expedición pagada por el Daily Express buscó al animal hasta 1901 sin hallar rastro. El radiocarbono da a los restos entre unos 14.000 y 9.800 años.",
+  "summary_en": "In 1895 a thick, hairy hide studded with small bones and looking freshly stripped turned up in a cave at Última Esperanza, in southern Chile. In 1898 the paleontologist Florentino Ameghino announced that it came from a giant sloth still living in Patagonia. The La Plata Museum dug the cave in 1899 and found more remains, mixed with those of extinct horses. An expedition paid for by the Daily Express looked for the animal until 1901 and found no trace. Radiocarbon puts the remains at between about 14,000 and 9,800 years old.",
+  "patterns": [],
+  "category": "cryptid",
+  "epistemicStatus": "documented",
+  "whatHappened": "En enero de 1895, el capitán Hermann Eberhard, dueño de una estancia, y varios acompañantes recorrían los alrededores de Puerto Consuelo, en el sur de la Patagonia chilena. A unos seis kilómetros entraron en una caverna enorme. Sobre una loma cercana a la entrada hallaron un cuero sin cabeza ni patas, de un metro y medio de largo. Tenía pelo grueso y rubio por fuera y, por dentro, muchos huesecillos del tamaño de un poroto. Los vecinos no se ponían de acuerdo: unos veían una vaca con piedras incrustadas y otros, una foca desconocida.\n\nEl cuero quedó en la estancia y los visitantes se fueron llevando pedazos. En noviembre de 1897 lo vio colgado de un árbol Francisco P. Moreno, director del Museo de La Plata, que estudiaba la frontera entre Chile y Argentina. Los huesecillos le recordaron a los del milodón, un perezoso terrestre gigante que solo se conocía por fósiles. Se llevó un trozo, que llegó a La Plata a fines de julio de 1898.\n\nEl 2 de agosto, el paleontólogo argentino Florentino Ameghino, enemistado con Moreno, publicó un folleto con una noticia extraordinaria: el animal vivía. Decía que le habían traído de la Patagonia unos huesecillos frescos, sacados de un cuero que describía con detalle. Los unió a un relato del explorador Ramón Lista, ya muerto, que años atrás le había contado un encuentro en Santa Cruz. Lista habló de un animal parecido a un pangolín, de tamaño similar y con pelo gris rojizo, al que disparó varias veces sin detenerlo. Ameghino había pensado siempre que fue una ilusión. Ahora lo dio por cierto y llamó al animal Neomylodon listai, en honor de Lista.\n\nEn febrero de 1899, Moreno presentó su trozo en la Sociedad Zoológica de Londres. Sostuvo que era de un animal extinguido y que la sequedad de la cueva lo había conservado. También sospechaba que Ameghino nunca había visto el cuero, solo algunos huesecillos. El paleontólogo británico Arthur Smith Woodward, que hizo el estudio anatómico, dudó. El aspecto era «notablemente fresco y moderno» y un borde tenía suero seco. Sin el relato de Moreno, escribió, habría dicho que el animal había muerto hacía poco. Pero el doctor Vaughan Harley, que analizó la mancha, le dijo que también se había hallado suero en momias egipcias, y no logró decidirse entre las dos ideas.\n\nLa respuesta salió del suelo de la cueva. Entre el 24 y el 29 de abril de 1899, el geólogo Rodolfo Hauthal, del Museo de La Plata, excavó con cuatro peones. Bajo una capa de tierra y piedras había otra de estiércol de 1,20 metros de espesor. A un metro de profundidad apareció otro gran pedazo de cuero, doblado y con cortes. En la misma capa había cráneos rotos, uñas y dientes de caballos extinguidos, además de dos punzones hechos por personas. Algunos huesos conservaban restos de carne y tendones.\n\nEn agosto, el museo publicó el informe. El paleontólogo Santiago Roth reconoció un género de perezoso terrestre ya conocido por fósiles y le calculó la altura de un rinoceronte. Hauthal llamó «completamente ilusorias» a las noticias de ejemplares vivos: las numerosas comisiones que habían cruzado la región en cinco años no habían visto ni una huella. Roth añadió que Lista no podía haber confundido a semejante animal con un pangolín, que «apenas tiene la talla de un zorro». Los dos creían, eso sí, que los antiguos habitantes habían encerrado allí a los perezosos como ganado. Woodward examinó las piezas y en enero de 1900 les dio la razón: el animal pertenecía a una fauna extinguida y no hacía falta buscarlo.\n\nLa búsqueda se hizo igual. El 21 de junio de 1900, E. Ray Lankester, director del Museo Británico de Historia Natural, dijo en una conferencia que era «muy posible» que el milodón siguiera vivo en las montañas, aunque no quería afirmar más. C. Arthur Pearson, dueño del diario londinense Daily Express, pagó una expedición. La dirigió Hesketh Prichard, que recorrió la Patagonia argentina desde septiembre de 1900 hasta mediados de 1901, unas 2.000 millas según su cálculo. No halló «ni una sola prueba» a favor, y quedó convencido de que el animal no sobrevivía en los bosques andinos, aunque se negó a declararlo imposible en algún valle sin explorar. Ameghino sostuvo en una carta de julio de 1901 que la expedición había encontrado huellas y excrementos; el libro de Prichard dice lo contrario.",
+  "whatHappened_en": "In January 1895 Captain Hermann Eberhard, a ranch owner, and several companions were exploring the country around Puerto Consuelo, in the far south of Chilean Patagonia. About six kilometers away they entered a huge cavern. On a mound near the entrance they found a hide without head or legs, a meter and a half long. It had coarse blond hair on the outside and, inside, many small bones the size of a bean. Local people could not agree on it: some saw a cow with pebbles stuck in it and others an unknown seal.\n\nThe hide stayed at the ranch, and visitors carried off pieces. In November 1897 it was seen hanging from a tree by Francisco P. Moreno, director of the La Plata Museum, who was studying the border between Chile and Argentina. The small bones reminded him of those of Mylodon, a giant ground sloth known only from fossils. He took a piece, which reached La Plata in late July 1898.\n\nOn August 2 the Argentine paleontologist Florentino Ameghino, who was on bad terms with Moreno, published a pamphlet with extraordinary news: the animal was alive. He said he had been brought some fresh little bones from Patagonia, taken from a hide that he described in detail. He tied them to a story told by the explorer Ramón Lista, by then dead, who years earlier had described to him an encounter in Santa Cruz. Lista spoke of an animal like a pangolin, similar in size and with reddish gray hair, which he shot at several times without stopping it. Ameghino had always thought it an illusion. Now he accepted it and named the animal Neomylodon listai, after Lista.\n\nIn February 1899 Moreno presented his piece at the Zoological Society of London. He argued that it came from an extinct animal and that the dry cave had preserved it. He also suspected that Ameghino had never seen the hide, only some of the small bones. The British paleontologist Arthur Smith Woodward, who did the anatomical study, had doubts. It had \"a remarkably fresh and modern aspect,\" and one edge carried dried serum. Without Moreno's account, he wrote, he would have said the animal had been killed recently. But Dr. Vaughan Harley, who tested the stain, told him that serum had also been found in Egyptian mummies, and he could not decide between the two ideas.\n\nThe answer came out of the cave floor. From April 24 to 29, 1899, the geologist Rodolfo Hauthal of the La Plata Museum dug there with four laborers. Under a layer of earth and stones was another of dung, 1.2 meters thick. One meter down lay another large piece of hide, folded and cut. The same layer held broken skulls, claws and teeth of extinct horses, along with two awls made by people. Some bones still carried bits of flesh and tendon.\n\nIn August the museum published its report. The paleontologist Santiago Roth recognized a kind of ground sloth already known from fossils and judged that it had stood as tall as a rhinoceros. Hauthal called the reports of living specimens \"completely illusory\": the many survey parties that had crossed the region in five years had not seen a single track. Roth added that Lista could not have confused such an animal with a pangolin, which is \"barely the size of a fox.\" Both did believe that the ancient inhabitants had penned the sloths there like livestock. Woodward examined the pieces and in January 1900 agreed with them: the animal belonged to an extinct fauna, and there was no need to look for it.\n\nThe search went ahead anyway. On June 21, 1900, E. Ray Lankester, director of the British Museum of Natural History, said in a lecture that it was \"quite possible\" the Mylodon was still alive in the mountains, though he would say no more than that. C. Arthur Pearson, owner of London's Daily Express, paid for an expedition. It was led by Hesketh Prichard, who traveled through Argentine Patagonia from September 1900 to mid-1901, some 2,000 miles by his own estimate. He found \"no single scrap of evidence\" in favor and became convinced that the animal did not survive in the Andean forests, but refused to rule it out in some unexplored valley. In a letter of July 1901 Ameghino maintained that the expedition had found tracks and droppings; Prichard's book says the opposite.",
+  "whyMatters": "Unos restos que parecían recientes tenían unos diez mil años o más. En 2018, un equipo dirigido por Frédéric Delsuc y Hendrik Poinar fechó por radiocarbono un hueso de la cueva guardado en Londres: 12.880 años, con un margen de 35. Son años de radiocarbono; en años de calendario equivalen a unos 15.300, según la curva de calibración del hemisferio sur (SHCal20). Su ADN estaba tan bien conservado que permitió reconstruir entero el genoma mitocondrial, la parte que se hereda de la madre. Los autores lo atribuyen al frío y la sequedad de la cueva; la sequedad ya la había invocado Moreno en 1899.\n\nNo es una fecha suelta. Una revisión de 2021 aceptó 33 mediciones de la cueva: 18 de excrementos de estos perezosos y 15 de hueso, piel o pelo, entre ellas la de un cuero del Museo de La Plata. Van de unos 14.000 a unos 9.800 años de radiocarbono. Las más fiables de hueso, piel y pelo se concentran a fines del Pleistoceno, la época de las glaciaciones. Otro estudio, de 2016, sostiene que en la zona convivieron con seres humanos durante varios miles de años. De la idea del corral dudó ya en 1900 el naturalista Rudolph Philippi, director del museo de Santiago.\n\nEl eslabón débil siempre fue la prueba de Ameghino. Primero escribió que alguien le había traído los huesecillos y le preguntó de qué animal eran. Después dijo que los envió su hermano Carlos, que los obtuvo de un tehuelche, y dio varias versiones del lugar. Roth sospechó en 1899 que procedían del mismo cuero de Moreno. Una investigación publicada en 2018 revisó cartas y prensa y no pudo aclararlo, pero concluyó que las contradicciones refuerzan esa sospecha. Woodward buscó el encuentro de Lista en sus libros y no lo encontró. Qué vio Lista, si vio algo, no se sabe.\n\nTampoco las leyendas tehuelches describían un perezoso. Hablaban del iemisch, un animal de grandes colmillos que nadaba y arrastraba caballos al agua. Prichard pensó en una nutria grande y Roth, en una mezcla de varios animales. Aun así, la idea del perezoso superviviente siguió viva. En 1922, el director del zoológico de Buenos Aires esperaba encontrar uno al enviar gente tras el supuesto plesiosaurio de Chubut ([[nahuelito-expedicion-1922]]). En 1993, un zoólogo propuso lo mismo para la Amazonia ([[mapinguari-oren-1993]]).",
+  "whyMatters_en": "Remains that looked recent were some ten thousand years old or more. In 2018 a team led by Frédéric Delsuc and Hendrik Poinar radiocarbon-dated a bone from the cave kept in London: 12,880 years, give or take 35. Those are radiocarbon years; in calendar years they come to about 15,300 on the Southern Hemisphere calibration curve (SHCal20). Its DNA was so well preserved that the whole mitochondrial genome, the part inherited from the mother, could be rebuilt. The authors credit the cold, dry cave; Moreno had already pointed to the dryness in 1899.\n\nIt is not an isolated date. A 2021 review accepted 33 measurements from the cave: 18 on the dung of these sloths and 15 on bone, skin or hair, including one on a hide in the La Plata Museum. They run from about 14,000 to about 9,800 radiocarbon years. The most reliable ones on bone, skin and hair cluster late in the Pleistocene, the epoch of the ice ages. Another study, from 2016, holds that they shared the area with humans for several thousand years. The idea of a pen was questioned as early as 1900 by the naturalist Rudolph Philippi, director of the museum in Santiago.\n\nThe weak link was always Ameghino's evidence. First he wrote that someone had brought him the small bones and asked what animal they came from. Later he said his brother Carlos had sent them after getting them from a Tehuelche man, and he gave several versions of the place. Roth suspected in 1899 that they came from Moreno's own hide. A study published in 2018 went through letters and newspapers and could not settle it, but concluded that the contradictions strengthen that suspicion. Woodward looked for Lista's encounter in his books and did not find it. What Lista saw, if he saw anything, is unknown.\n\nNor did the Tehuelche legends describe a sloth. They told of the iemisch, an animal with great fangs that swam and dragged horses into the water. Prichard thought of a large otter, and Roth of a blend of several animals. Even so, the idea of a surviving sloth lived on. In 1922 the director of the Buenos Aires zoo hoped to find one when he sent men after the supposed plesiosaur of Chubut ([[nahuelito-expedicion-1922]]). In 1993 a zoologist proposed the same for the Amazon ([[mapinguari-oren-1993]]).",
+  "evidence": [
+    "Ameghino, Natural Science, noviembre de 1898, págs. 324-326 (traducción de su folleto de agosto): huesecillos «en estado fresco» de 9 a 14 milímetros, de un cuero hallado en la superficie, de unos 2 centímetros de grueso y pelo de 4 a 5 centímetros. «El animal misterioso existe». En junio de 1899 publicó una carta de su hermano Carlos que atribuía el cuero de los huesecillos al iemisch de los tehuelches.",
+    "Moreno y Smith Woodward, sesión del 21 de febrero de 1899: el trozo llevado a Londres mide unos 48 por 55 centímetros; pelo sin médula, de hasta 6,5 centímetros, y huesecillos solo en la mitad interior de la piel. Tiene un agujero de 2 centímetros que pudo hacer una bala o una daga cuando la piel estaba fresca. Woodward deja abierta la especie y la edad.",
+    "Hauthal, Revista del Museo de La Plata 9, 1899, págs. 411-420: cuero original de 1,50 metros por 70 a 80 centímetros; segundo cuero de 1 metro por 93 centímetros, bajo un bloque caído del techo y dentro del estiércol; pasto seco amontonado y dos punzones. Hauthal decidió excavar al ver las mandíbulas, dientes, uñas y huesos que el sueco Erland Nordenskjöld acababa de sacar de la misma capa de estiércol.",
+    "Roth, mismo informe, págs. 421-453: huesos de varios perezosos, un gran felino, un gran roedor y un caballo extinguido, mezclados y en el mismo estado. «La conservación fresca de restos de animales no prueba la existencia actual de éstos».",
+    "Smith Woodward, 23 de enero de 1900, págs. 64-78: al menos tres perezosos; un cráneo con golpes y un corte limpio, hechos por personas cuando el animal acababa de morir. Los restos están en la capa profunda, separados de los de guanacos y ciervos actuales. Aceptó también la idea de que los antiguos habitantes los cuidaban y alimentaban.",
+    "Prichard, 1902, págs. xiii-xiv y 330-333: ningún indicio de supervivencia «ni de oídas» ni por experiencia propia en los lugares visitados; bosques casi sin vida animal. Se declara convencido de que el animal no sobrevive allí, pero advierte de que es una prueba por presunción y de que quedan cientos de millas cuadradas sin explorar.",
+    "Delsuc y otros, Proceedings of the Royal Society B, 2018: hueso NHMUK PV M8758 de la cueva, 12.880 ± 35 años de radiocarbono; genoma mitocondrial completo de Mylodon darwinii, con cada posición leída 99 veces de media.",
+    "Pérez y otros, 2018: el cuero de Moreno se conserva en el Museo de Historia Natural de Londres (NHMUK PV M 44754) y el de Hauthal en La Plata (MLP 94-VIII-10-28). Quedan al menos 40 piezas de cuero de la cueva en once instituciones. De la colección de Ameghino solo se conserva un huesecillo (MACN-A-10261), que los autores creen de la misma cueva."
+  ],
+  "evidence_en": [
+    "Ameghino, Natural Science, November 1898, pp. 324-326 (translation of his August pamphlet): small bones \"in a fresh state,\" 9 to 14 millimeters across, from a hide found on the surface, about 2 centimeters thick, with hair 4 to 5 centimeters long. In June 1899 he published a letter from his brother Carlos that ascribed the hide with the small bones to the iemisch of the Tehuelche. In the 1898 text: \"The mysterious animal exists.\"",
+    "Moreno and Smith Woodward, meeting of February 21, 1899: the piece taken to London measures about 48 by 55 centimeters; hair without a medulla, up to 6.5 centimeters long, and small bones only in the inner half of the skin. It has a 2-centimeter hole that a bullet or a dagger might have made while the skin was fresh. Woodward leaves species and age open.",
+    "Hauthal, Revista del Museo de La Plata 9, 1899, pp. 411-420: original hide 1.5 meters by 70 to 80 centimeters; second hide 1 meter by 93 centimeters, under a block fallen from the roof and within the dung; a pile of dry grass and two awls. Hauthal decided to dig after seeing the jaws, teeth, claws and bones that the Swede Erland Nordenskjöld had just taken from the same layer of dung.",
+    "Roth, same report, pp. 421-453: bones of several sloths, a large cat, a large rodent and an extinct horse, mixed together and in the same condition. In translation: \"The fresh preservation of animal remains does not prove that they exist today.\"",
+    "Smith Woodward, January 23, 1900, pp. 64-78: at least three sloths; one skull with blows and a clean cut, made by people when the animal had just been killed. The remains lie in the deep layer, apart from those of modern guanacos and deer. He also accepted the idea that early people had kept and fed them.",
+    "Prichard, 1902, pp. xiii-xiv and 330-333: no sign of survival \"either by hearsay\" or from his own experience in the places visited; forests almost empty of animal life. He says he is convinced the animal does not survive there, but warns that this is presumptive evidence and that hundreds of square miles remain unexplored.",
+    "Delsuc and others, Proceedings of the Royal Society B, 2018: bone NHMUK PV M8758 from the cave, 12,880 ± 35 radiocarbon years; complete mitochondrial genome of Mylodon darwinii, with each position read 99 times on average.",
+    "Pérez and others, 2018: Moreno's hide is kept at the Natural History Museum in London (NHMUK PV M 44754) and Hauthal's in La Plata (MLP 94-VIII-10-28). At least 40 pieces of hide from the cave survive in eleven institutions. Only one small bone remains in Ameghino's collection (MACN-A-10261), and the authors believe it came from the same cave."
+  ],
+  "documents": [
+    {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/milodon-ultima-esperanza-1899-cuero.jpg",
+      "title": "El cuero de Moreno, lámina de 1899",
+      "title_en": "Moreno's hide, plate from 1899",
+      "description": "La cara exterior del trozo de cuero que Moreno llevó de Puerto Consuelo a La Plata y a Londres, reducida a la mitad en el original. Las letras son de Smith Woodward: B señala un agujero redondo, con el posible arranque de la oreja encima; C la piel arrugada que tomó por la mejilla, D una pequeña zona sin pelo y E el borde cortado donde la piel es más gruesa. La dibujó y grabó J. Green para la revista de la Sociedad Zoológica de Londres.",
+      "description_en": "The outer face of the piece of hide that Moreno took from Puerto Consuelo to La Plata and London, at half size in the original. The letters are Smith Woodward's: B marks a round hole, with what may be the base of the ear above it; C the wrinkled skin he took for the cheek, D a small hairless patch and E the cut edge where the skin is thicker. J. Green drew and lithographed it for the journal of the Zoological Society of London.",
+      "source": "Proceedings of the Zoological Society of London, 1899, lámina XIII",
+      "source_en": "Proceedings of the Zoological Society of London, 1899, plate XIII",
+      "license": "Dominio público (publicada en 1899)",
+      "fallbackUrl": "https://archive.org/details/proceedingsofzoo1899zool"
+    },
+    {
+      "role": "documento",
+      "type": "pdf",
+      "src": "/pursue/milodon-ultima-esperanza-1899-extracto.pdf",
+      "title": "Del anuncio de Ameghino a la búsqueda de Prichard, extracto de 20 páginas",
+      "title_en": "From Ameghino's announcement to Prichard's search, 20-page extract",
+      "description": "Las páginas decisivas de cinco publicaciones, en orden de fecha. Contiene el anuncio de Ameghino, completo, en Natural Science de noviembre de 1898 (páginas 1 a 3); el relato de Moreno, la cara interior del cuero con sus huesecillos y la conclusión de Smith Woodward de 1899 (4 a 7); el informe del Museo de La Plata, con el hallazgo, el estiércol, los argumentos contra un animal vivo, dos fotos de la cueva y la lámina del segundo cuero con los excrementos (8 a 14); la conclusión de Smith Woodward en 1900 (15 y 16), y la introducción y el balance de Prichard (17 a 20).",
+      "description_en": "The decisive pages of five publications, in date order. It contains Ameghino's complete announcement in Natural Science, November 1898 (pages 1 to 3); Moreno's account, the inner face of the hide with its small bones, and Smith Woodward's 1899 conclusion (4 to 7); the La Plata Museum report, with the discovery, the dung, the arguments against a living animal, two photographs of the cave and the plate of the second hide with the droppings (8 to 14); Smith Woodward's 1900 conclusion (15 and 16); and Prichard's introduction and summing-up (17 to 20).",
+      "source": "Natural Science 13 (1898); Proceedings of the Zoological Society of London (1899 y 1900); Revista del Museo de La Plata 9 (1899); H. Hesketh Prichard, Through the Heart of Patagonia (1902)",
+      "source_en": "Natural Science 13 (1898); Proceedings of the Zoological Society of London (1899 and 1900); Revista del Museo de La Plata 9 (1899); H. Hesketh Prichard, Through the Heart of Patagonia (1902)",
+      "license": "Dominio público (publicado entre 1898 y 1902)",
+      "fallbackUrl": "https://publicaciones.fcnym.unlp.edu.ar/rmlp/article/view/1188/1278"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Florentino Ameghino, «An Existing Ground-Sloth in Patagonia», Natural Science 13 (81), noviembre de 1898, págs. 324-326",
+      "name_en": "Florentino Ameghino, \"An Existing Ground-Sloth in Patagonia,\" Natural Science 13 (81), November 1898, pp. 324-326",
+      "url": "https://archive.org/details/sim_natural-science-a-monthly-review-of-scientific-progress_1898-11_13_81",
+      "note": "Traducción inglesa completa del folleto francés publicado en La Plata en agosto de 1898.",
+      "note_en": "Complete English translation of the French pamphlet published in La Plata in August 1898."
+    },
+    {
+      "name": "F. P. Moreno y A. Smith Woodward, «On a Portion of Mammalian Skin, named Neomylodon listai», Proceedings of the Zoological Society of London, 1899, págs. 144-156, láminas XIII-XV",
+      "name_en": "F. P. Moreno and A. Smith Woodward, \"On a Portion of Mammalian Skin, named Neomylodon listai,\" Proceedings of the Zoological Society of London, 1899, pp. 144-156, plates XIII-XV",
+      "url": "https://archive.org/details/proceedingsofzoo1899zool",
+      "note": "El relato del hallazgo según Moreno y el primer estudio anatómico del cuero.",
+      "note_en": "Moreno's account of the discovery and the first anatomical study of the hide."
+    },
+    {
+      "name": "R. Hauthal, S. Roth y R. Lehmann-Nitsche, «El mamífero misterioso de la Patagonia, Grypotherium domesticum», Revista del Museo de La Plata 9, 1899, págs. 409-474",
+      "name_en": "R. Hauthal, S. Roth and R. Lehmann-Nitsche, \"El mamífero misterioso de la Patagonia, Grypotherium domesticum,\" Revista del Museo de La Plata 9, 1899, pp. 409-474",
+      "url": "https://publicaciones.fcnym.unlp.edu.ar/rmlp/article/view/1188/1278",
+      "note": "La excavación de abril de 1899, el estudio de los huesos y la crítica a Ameghino.",
+      "note_en": "The April 1899 excavation, the study of the bones and the criticism of Ameghino."
+    },
+    {
+      "name": "A. Smith Woodward, «On some Remains of Grypotherium (Neomylodon) listai», Proceedings of the Zoological Society of London, 1900, págs. 64-79",
+      "name_en": "A. Smith Woodward, \"On some Remains of Grypotherium (Neomylodon) listai,\" Proceedings of the Zoological Society of London, 1900, pp. 64-79",
+      "url": "https://archive.org/details/biostor-107765",
+      "note": "Examen independiente de los restos de Hauthal; incluye las capas que distinguió Erland Nordenskjöld en la cueva.",
+      "note_en": "Independent examination of Hauthal's finds; it includes the layers Erland Nordenskjöld distinguished in the cave."
+    },
+    {
+      "name": "H. Hesketh Prichard, Through the Heart of Patagonia, Londres, 1902",
+      "name_en": "H. Hesketh Prichard, Through the Heart of Patagonia, London, 1902",
+      "url": "https://archive.org/details/cu31924100750458",
+      "note": "El libro de la expedición del Daily Express, con la frase de Lankester y la nota sobre las leyendas tehuelches.",
+      "note_en": "The book of the Daily Express expedition, with Lankester's statement and the note on Tehuelche legends."
+    },
+    {
+      "name": "A. Tournouër, «Sur le Neomylodon et l'Hyimché des Indiens Tehuelches», Bulletin du Muséum d'Histoire naturelle 6, 1900, págs. 343-344",
+      "name_en": "A. Tournouër, \"Sur le Neomylodon et l'Hyimché des Indiens Tehuelches,\" Bulletin du Muséum d'Histoire naturelle 6, 1900, pp. 343-344",
+      "url": "https://archive.org/details/biostor-268197",
+      "note": "El viajero francés cuenta que disparó a una cabeza que asomó en un río y sostiene que el animal de los tehuelches no era el de la cueva.",
+      "note_en": "The French traveler tells of shooting at a head that rose from a river and argues that the animal of the Tehuelche was not the one from the cave."
+    },
+    {
+      "name": "L. M. Pérez, N. Toledo, S. F. Vizcaíno y M. S. Bargo, «Los restos tegumentarios de perezosos terrestres de Última Esperanza (Chile)», Publicación Electrónica de la Asociación Paleontológica Argentina 18 (1), 2018, págs. 1-21",
+      "name_en": "L. M. Pérez, N. Toledo, S. F. Vizcaíno and M. S. Bargo, \"Los restos tegumentarios de perezosos terrestres de Última Esperanza (Chile),\" Publicación Electrónica de la Asociación Paleontológica Argentina 18 (1), 2018, pp. 1-21",
+      "url": "https://archive.org/details/246-texto-del-articulo-1479-1-10-20171228",
+      "note": "Cronología de los hallazgos a partir de cartas y prensa, disputa entre Ameghino y Moreno, dudas de Philippi y paradero actual de los cueros.",
+      "note_en": "Chronology of the finds from letters and newspapers, the Ameghino-Moreno dispute, Philippi's doubts and the present whereabouts of the hides."
+    },
+    {
+      "name": "F. Delsuc y otros, «Resolving the phylogenetic position of Darwin's extinct ground sloth (Mylodon darwinii)», Proceedings of the Royal Society B 285, 2018",
+      "name_en": "F. Delsuc and others, \"Resolving the phylogenetic position of Darwin's extinct ground sloth (Mylodon darwinii),\" Proceedings of the Royal Society B 285, 2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5966596/",
+      "note": "Datación por radiocarbono y genoma mitocondrial de un hueso de la cueva.",
+      "note_en": "Radiocarbon date and mitochondrial genome of a bone from the cave."
+    },
+    {
+      "name": "L. M. Pérez y otros, «Radiocarbon dates of fossil record assigned to mylodontids found in Cueva del Milodón, Chile», Quaternary Science Reviews 251, 2021, 106695",
+      "name_en": "L. M. Pérez and others, \"Radiocarbon dates of fossil record assigned to mylodontids found in Cueva del Milodón, Chile,\" Quaternary Science Reviews 251, 2021, 106695",
+      "url": "https://doi.org/10.1016/j.quascirev.2020.106695",
+      "note": "Revisión de las dataciones; las cifras citadas son las de su resumen.",
+      "note_en": "Review of the dates; the figures cited are those in its abstract."
+    },
+    {
+      "name": "N. A. Villavicencio y otros, «Combination of humans, climate, and vegetation change triggered Late Quaternary megafauna extinction in the Última Esperanza region», Ecography 39, 2016",
+      "name_en": "N. A. Villavicencio and others, \"Combination of humans, climate, and vegetation change triggered Late Quaternary megafauna extinction in the Última Esperanza region,\" Ecography 39, 2016",
+      "url": "https://doi.org/10.1111/ecog.01606",
+      "note": "Convivencia de humanos y milodones y causas de la extinción; lo citado procede de su resumen.",
+      "note_en": "Coexistence of humans and mylodonts and causes of the extinction; what is cited comes from its abstract."
+    }
+  ],
+  "evidenceReviewed": "2026-12-23"
+}

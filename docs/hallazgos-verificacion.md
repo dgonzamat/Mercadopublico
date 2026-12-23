@@ -1868,3 +1868,45 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | diablo-de-jersey-1909 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | moores-beach-monstruo-1925 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | bodmin-bestia-1995 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| goose-bay-radar-1948 | atribución | ALTA: el mapa de Jirles no muestra el norte magnético; lo hace posible | no |
+| goose-bay-radar-1948 | atribución | MEDIA: «muy fuerte» no describía las señales del día 29 | no |
+| goose-bay-radar-1948 | omisión | MEDIA: el arco amplio de una señal del 29, contrario al globo | no |
+| goose-bay-radar-1948 | cifra/hora | MEDIA: altura que habría alcanzado el globo de la base y viento a 25.000 pies | no |
+| goose-bay-radar-1948 | clasificación | Tier A confirmado en el segundo paso: los mensajes del día siguiente hablan en tercera persona y las declaraciones llegan diez semanas después | no |
+| goose-bay-radar-1948 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| keflavik-radar-1952 | omisión | MEDIA: el radar guiaba al C-47 cuando salieron las primeras señales | no |
+| keflavik-radar-1952 | cifra/hora | MEDIA: cálculo de velocidad sin base y rumbos del aviso | no |
+| keflavik-radar-1952 | clasificación | Tier A→S en el segundo paso (reglas 7 y 11): declaración certificada del operador del radar y aviso del mismo día | no |
+| keflavik-radar-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| los-alamos-1952 | cifra/hora | MEDIA: hora del mensaje (fechado a las 13:40) y viento a 21 km | no |
+| los-alamos-1952 | atribución | MEDIA: el informe no dice de quién es la duda sobre los globos | no |
+| los-alamos-1952 | omisión | MEDIA: tamaño que dio el testigo | no |
+| los-alamos-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| casablanca-1952 | atribución | MEDIA: «periodista» para Dimancesco, sin respaldo | no |
+| casablanca-1952 | omisión | MEDIA: Klien descartó el meteoro | no |
+| casablanca-1952 | cifra/hora | MEDIA: una hora mal leída | no |
+| casablanca-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| osceola-radar-1952 | cifra/hora | ALTA: el «avance desigual» del punto grande es falso, y las posiciones de la antena (5 y 9 grados) | no |
+| osceola-radar-1952 | atribución | ALTA: la nota de 1954 trata del 25 de julio, no del 29 | no |
+| osceola-radar-1952 | atribución | MEDIA: lo del piloto lo cuentan los operadores; los meteoros los propuso un civil | no |
+| osceola-radar-1952 | clasificación | Tier A→S en el segundo paso (reglas 3, 7 y 11) e indet de 0,17 a 0,25: la propagación anómala explica mal el punto grande | no |
+| osceola-radar-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| columbus-f51-1954 | omisión | ALTA: la casilla «Reflections» tachada a mano y la nota a lápiz de la tarjeta | no |
+| columbus-f51-1954 | omisión | MEDIA: el piloto marcó «East» en el cuestionario | no |
+| columbus-f51-1954 | cifra/hora | MEDIA: horas discordantes entre testigos | no |
+| columbus-f51-1954 | atribución | MEDIA: lo del controlador de Dayton y lo del radar | no |
+| columbus-f51-1954 | visual | BAJA: faltaba una página del cuestionario en el extracto | no |
+| columbus-f51-1954 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| zana-genoma-2021 | atribución | MEDIA: la trata de esclavos es hipótesis de los autores, no hecho | no |
+| zana-genoma-2021 | omisión | MEDIA: conclusión posterior de Sykes y ADN mitocondrial de 2012 | no |
+| zana-genoma-2021 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| komodo-dragon-1912 | cifra/hora | MEDIA: los 54 ejemplares no eran vivos | no |
+| komodo-dragon-1912 | omisión | MEDIA: el mayor animal, que escapó | no |
+| komodo-dragon-1912 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| milodon-ultima-esperanza-1899 | cifra/hora | MEDIA: años de radiocarbono dados como de calendario, y número de mediciones | no |
+| milodon-ultima-esperanza-1899 | omisión | MEDIA: conclusión de Prichard y carta de Ameghino de 1901 | no |
+| milodon-ultima-esperanza-1899 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| egede-serpiente-marina-1734 | atribución | MEDIA: Pontoppidan era danés, obispo de Bergen (mismo error en stronsay-bestia-1808, corregido) | no |
+| egede-serpiente-marina-1734 | atribución | MEDIA: el estudio de 2005 atribuye el dibujo a Hans Egede | no |
+| egede-serpiente-marina-1734 | ausencia | MEDIA: lugar y ausencia afirmados con más firmeza que la fuente | no |
+| egede-serpiente-marina-1734 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |

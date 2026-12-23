@@ -41,6 +41,7 @@ const COUNTRY_EN: Record<string, string> = {
   "Estados Unidos / órbita terrestre baja": "United States / low Earth orbit",
   Finlandia: "Finland",
   Francia: "France",
+  Georgia: "Georgia",
   Grecia: "Greece",
   Guatemala: "Guatemala",
   Haití: "Haiti",

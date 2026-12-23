@@ -1,0 +1,148 @@
+{
+  "id": "goose-bay-radar-1948",
+  "num": 772,
+  "name": "Goose Bay · señales lentas en el radar ante los jefes de la base",
+  "seoTitle": "Ovni en el radar de Goose Bay, Labrador, 1948",
+  "name_en": "Goose Bay · slow radar contacts watched by the base commanders",
+  "seoTitle_en": "Goose Bay radar UFO, Labrador, 1948",
+  "year_start": 1948,
+  "country": "CA",
+  "country_name": "Canadá",
+  "flag": "🇨🇦",
+  "location": {
+    "lat": 53.32,
+    "lng": -60.42,
+    "place": "Base aérea de Goose Bay, Labrador",
+    "place_en": "Goose Bay air base, Labrador",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "globo",
+  "posterior": {
+    "mundano_natural": 0.76,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.03,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.15
+  },
+  "probability": 18,
+  "summary": "Entre el 29 de octubre y el 1 de noviembre de 1948, los operadores del radar de aterrizaje de Goose Bay, en el Labrador, siguieron varias señales que no correspondían a ningún avión conocido. Eran lentas, de 25 a 60 millas por hora. La del 31 de octubre apareció durante una visita oficial y la vieron en la pantalla los comandantes estadounidense y canadiense de la base. Afuera nadie vio nada. El astrónomo J. Allen Hynek pensó en globos, el servicio meteorológico lo puso en duda y la Fuerza Aérea acabó atribuyendo los tres episodios a una propagación anómala de las ondas del radar.",
+  "summary_en": "Between October 29 and November 1, 1948, operators of the landing radar at Goose Bay, Labrador, followed several contacts that matched no known aircraft. They were slow, 25 to 60 miles per hour. The one on October 31 appeared during an official visit, and the American and Canadian commanders of the base saw it on the scope. Outside, no one saw anything. The astronomer J. Allen Hynek thought of balloons, the weather service doubted it, and the Air Force ended up putting all three episodes down to anomalous propagation of the radar waves.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/goose-bay-radar-1948-pantalla.jpg",
+      "type": "image",
+      "title": "Croquis de la pantalla del radar con la señal del 31 de octubre de 1948",
+      "title_en": "Sketch of the radar scope with the contact of October 31, 1948",
+      "description": "La flecha es el recorrido de la señal que vieron los comandantes de la base: aparece en el círculo pequeño y avanza hacia el sudoeste. El sur (180) está arriba y el oeste (270), a la derecha. Las manchas oscuras son los ecos habituales del terreno. Lo dibujó el oficial de inteligencia, el capitán E. R. Jirles, el 10 de enero de 1949, diez semanas después; no es una foto de la pantalla.",
+      "description_en": "The arrow is the path of the contact the base commanders saw: it appears at the small circle and moves southwest. South (180) is at the top and west (270) is on the right. The dark patches are the usual echoes from the terrain. The intelligence officer, Capt. E. R. Jirles, drew it on January 10, 1949, ten weeks later; it is not a photo of the scope.",
+      "source": "Proyecto Sign / Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía NICAP (p. 9)",
+      "source_en": "Project Sign / Project Blue Book (USAF), U.S. National Archives, via NICAP (p. 9)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://www.nicap.org/docs/481031goosebay_docs.pdf"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/goose-bay-radar-1948-bluebook.pdf",
+      "type": "pdf",
+      "title": "Informes de Goose Bay sobre las señales del 31 de octubre y el 1 de noviembre",
+      "title_en": "Goose Bay reports on the contacts of October 31 and November 1",
+      "description": "Selección de 22 páginas en orden de lectura: la carta que pidió investigar, el mensaje, el informe, el croquis, el mapa y la declaración firmada del 31 de octubre, el informe del 1 de noviembre, la respuesta del oficial de inteligencia y las opiniones de Hynek y del servicio meteorológico. Procede de dos copias del archivo, la de archive.org (incidente 196) y la del NICAP (incidente 195). Se taparon el domicilio de un sargento y los números de servicio.",
+      "description_en": "A selection of 22 pages in reading order: the letter asking for an investigation; the message, report, sketch, map and signed statement for October 31; the report for November 1; the intelligence officer's reply; and the opinions of Hynek and the weather service. It comes from two copies of the file, the one on archive.org (incident 196) and NICAP's (incident 195). A sergeant's home address and the service numbers have been covered.",
+      "source": "Proyecto Sign / Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org y NICAP",
+      "source_en": "Project Sign / Project Blue Book (USAF), U.S. National Archives, via archive.org and NICAP",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1948-10-6387484-GooseBay-Labrador"
+    }
+  ],
+  "whatHappened": "En 1948 la base de Goose Bay, en el Labrador, era una escala de los vuelos militares sobre el Atlántico norte. La compartían fuerzas de Estados Unidos y de Canadá, aunque el territorio no pasó a ser canadiense hasta el año siguiente. Junto a la pista funcionaba un radar de aproximación, conocido como GCA, con el que los operadores guiaban a los aviones que aterrizaban. En su pantalla, cada avión cercano era un punto de luz.\n\nEl primer episodio empezó la madrugada del 29 de octubre, a las 4:12, hora local. El sargento maestro Frank D. Boerngen vio una señal a unas dos millas (3 km) del campo que se movía a 25 o 30 millas por hora (40 a 48 km/h) y desapareció. Llamó a otro operador, el sargento Messina, y los dos siguieron una segunda señal de las 4:19 a las 4:25, y otra más a las 5:16. No había aviones en el aire ni barcos en la bahía.\n\nEn el turno siguiente, el sargento Leon Chelette contó otras seis señales, hasta tres a la vez, a unas 30 millas por hora. Según él, avanzaban contra el viento o de través. Intentó captarlas con la pantalla que mide la altura y no lo consiguió. Los detalles del día 29 se conocen por una transcripción de los informes que publicó el NICAP, una asociación civil que investigaba ovnis.\n\nEl 31 de octubre visitaron el radar el vicemariscal del aire Plant, de la aviación canadiense, y los comandantes de las dos fuerzas en la base, el coronel John N. Jones y el capitán de grupo Verner. Boerngen les explicaba cómo funcionaba cuando, a las 11:45, apareció una señal del tamaño de un avión a unas tres millas (5 km) al sur. Preguntó a la torre cuántos aviones había en vuelo. Ninguno, le contestaron.\n\nBoerngen avisó a los comandantes y todos la miraron avanzar hacia el sudoeste a unas 25 millas por hora, hasta que se perdió entre los ecos del terreno a unas seis millas (10 km). Él habló de seis minutos; el informe oficial, de algo más de ocho. También miraron el cielo y no vieron nada. En su declaración firmada, del 11 de enero de 1949, Boerngen aseguró que no había nubes. El parte meteorológico de la base dice lo contrario: cielo cubierto a unos 3.000 pies (900 m) antes y después de esa hora.\n\nLa última señal llegó el 1 de noviembre a las 17:45. El sargento maestro Francis H. Mills la encontró a 3,75 millas (6 km), al sudeste, y la cronometró: cuatro millas en cuatro minutos y siete segundos, cerca de 60 millas por hora (97 km/h). Al principio parecía un avión. Al final le pareció demasiado pequeña para un avión y demasiado grande para un pájaro. El mensaje enviado al día siguiente dice que la vieron dos operadores, pero no nombra al segundo. Las oficinas de vuelo de los dos países confirmaron que no había aviones en la zona.\n\nEl 9 de noviembre, el mando técnico de la Fuerza Aérea en Ohio pidió una investigación. Quería saber si los objetos esquivaban el radar a propósito o si pasaban por zonas donde cualquier avión se pierde. La orden tardó en llegar. El capitán Edward R. Jirles, oficial de inteligencia de la base, respondió el 24 de enero de 1949 que no había maniobras de evasión: las señales se debilitaban o se perdían entre los ecos del terreno.\n\nJirles encontró además un fallo en los datos de Mills, que ya se había marchado y no pudo aclararlo. Con el punto de partida, el rumbo y la distancia del mensaje, la señal no podía haber desaparecido donde se decía, a 7,5 millas (12 km) y casi al sur. Por eso no hizo el croquis de ese día.",
+  "whatHappened_en": "In 1948 the Goose Bay base in Labrador was a stopover for military flights across the North Atlantic. American and Canadian forces shared it, although the territory did not become part of Canada until the following year. Beside the runway stood a ground-controlled approach radar, or GCA, which operators used to guide aircraft in to land. On its scope, each nearby aircraft was a point of light.\n\nThe first episode began in the early hours of October 29, at 4:12 a.m. local time. Master Sgt. Frank D. Boerngen saw a contact about two miles from the field that moved at 25 to 30 miles per hour and disappeared. He called in another operator, a Sgt. Messina, and the two followed a second contact from 4:19 to 4:25 and one more at 5:16. There were no aircraft in the air and no ships in the bay.\n\nOn the next watch, Staff Sgt. Leon Chelette counted six more contacts, up to three at a time, at about 30 miles per hour. By his account they moved into the wind or across it. He tried to pick them up on the scope that measures height, without success. The details of the 29th come from a transcript of the reports published by NICAP, a civilian group that investigated UFOs.\n\nOn October 31 the radar had visitors: Air Vice Marshal Plant of the Canadian air force and the commanders of the two forces at the base, Col. John N. Jones and Group Capt. Verner. Boerngen was explaining how it worked when, at 11:45 a.m., a contact the size of an aircraft appeared about three miles to the south. He asked the tower how many aircraft were flying. None, they told him.\n\nBoerngen alerted the commanders, and they all watched it move southwest at about 25 miles per hour until it was lost among the ground echoes about six miles out. He spoke of six minutes; the official report, of a little over eight. They also checked the sky and saw nothing. In his signed statement of January 11, 1949, Boerngen said there were no clouds. The base weather report says the opposite: overcast at about 3,000 feet both before and after that time.\n\nThe last contact came on November 1 at 5:45 p.m. Master Sgt. Francis H. Mills found it 3.75 miles out, to the southeast, and timed it: four miles in four minutes and seven seconds, close to 60 miles per hour. At first it looked like an aircraft. By the end it seemed too small for an aircraft and too large for a bird. The message sent the next day says two operators saw it but does not name the second. Both countries' flight operations offices confirmed that there were no aircraft in the area.\n\nOn November 9, the Air Force's technical command in Ohio asked for an investigation. It wanted to know whether the objects were deliberately evading the radar or passing through zones where any aircraft drops out. The order was slow to arrive. Capt. Edward R. Jirles, the base intelligence officer, replied on January 24, 1949, that there had been no evasive maneuvers: the contacts faded or were lost among the ground echoes.\n\nJirles also found a flaw in the data from Mills, who had already left and could not clear it up. With the starting point, heading and distance given in the message, the contact could not have disappeared where it was said to, 7.5 miles away and almost due south. That is why he drew no sketch for that day.",
+  "whyMatters": "No es frecuente que dos comandantes de base estén delante de la pantalla cuando surge una señal inexplicada. Su presencia hace difícil dudar de que la señal existió. No dice qué era. El radar no dio la altura, no quedó ninguna foto de la pantalla y el croquis se dibujó diez semanas después. La búsqueda a simple vista tampoco descarta mucho: si el objeto iba por encima de los 3.000 pies, las nubes lo tapaban.\n\nLas evaluaciones oficiales no coinciden. J. Allen Hynek, el astrónomo que asesoraba a la Fuerza Aérea, escribió en 1949 que las señales del 29 y del 1 podían ser globos y que la del 31 era «probablemente un globo o un avión no identificado». Pidió que las revisaran expertos en radar. El servicio meteorológico militar respondió que la del 29, si el informe era exacto, no era un globo. Sobre la del 31 no podía decidir, y que la del 1 fuera un globo le parecía improbable, porque iba «directamente contra el viento». Un índice posterior de Blue Book, el proyecto que heredó estos casos, anotó para los tres «propagación anómala»: ondas de radar que el aire desvía y que crean ecos falsos. No explica por qué.\n\nLos propios datos de la base matizan la objeción del viento. El 1 de noviembre el viento soplaba del oeste solo cerca del suelo; más arriba venía del nordeste y ganaba fuerza. Además, es posible que los rumbos del radar se midieran desde el norte magnético, que allí se aparta unos 35 grados del verdadero. El mapa de Jirles lo sugiere sin probarlo. Con esa corrección, según un cálculo hecho para este caso, la señal de Mills iba hacia el sudoeste, como empujaba el viento entre 12.000 y 20.000 pies (3.700 a 6.100 m), que alcanzaba 52 millas por hora.\n\nEl 31 de octubre la coincidencia es más clara. Corregido, el rumbo queda casi al sur, y a esa hora el viento entre 5.000 y 10.000 pies (1.500 a 3.000 m) soplaba del norte y del nornordeste a entre 20 y 28 millas por hora. La señal iba a 25. Encaja con algo que flotaba, como un globo, aunque sin la altura no se puede comprobar.\n\nLos globos de la propia base no encajan bien. Se lanzaban a las 11:00 y a las 17:00, 45 minutos antes de cada señal. A la velocidad de ascenso que cita otro informe militar de 1949, para entonces ya habrían pasado de los 8 km de altura, lejos del punto donde apareció cada señal. Haría falta un lanzamiento tardío, una fuga o un globo de otro sitio. Tampoco se conocen los vientos en altura del día 29, cuando Chelette dijo que las señales iban contra el viento.\n\nEl caso se deformó al publicarse. En 1953, el escritor Donald Keyhoe contó que el 1 de noviembre el radar de Goose Bay había captado un objeto a 600 millas por hora. El mensaje original dice 60. Tres años después de aquellas señales, el radar de aterrizaje de la base dio otro caso: [[goose-gca-1951]].",
+  "whyMatters_en": "Two base commanders are seldom standing at the scope when an unexplained contact turns up. Their presence makes it hard to doubt that the contact was there. It does not say what it was. The radar gave no height, no photo of the scope was kept, and the sketch was drawn ten weeks later. The visual check does not rule out much either: if the object was above 3,000 feet, the clouds hid it.\n\nThe official evaluations do not agree. J. Allen Hynek, the astronomer who advised the Air Force, wrote in 1949 that the contacts of the 29th and the 1st could have been balloons and that the one on the 31st was \"probably a balloon or unidentified aircraft.\" He asked for radar experts to review them. The military weather service answered that the one on the 29th, if the report was accurate, was no balloon. It could not decide about the 31st, and it thought a balloon unlikely on the 1st, because the object was \"travelling directly into wind.\" A later index from Blue Book, the project that inherited these cases, put all three down to \"anomalous propagation\": radar waves bent by the air that create false echoes. It does not explain why.\n\nThe base's own data weaken the wind objection. On November 1 the wind was from the west only near the ground; higher up it came from the northeast and grew stronger. The radar's bearings may also have been measured from magnetic north, which there lies about 35 degrees off true north. Jirles's map suggests it but does not prove it. With that correction, by a calculation made for this case, Mills's contact was heading southwest, the way the wind was pushing between 12,000 and 20,000 feet, where it reached 52 miles per hour.\n\nOn October 31 the match is clearer. Once corrected, the heading is almost due south, and at that hour the wind between 5,000 and 10,000 feet was from the north and north-northeast at 20 to 28 miles per hour. The contact was doing 25. That fits something adrift, such as a balloon, although without the height it cannot be checked.\n\nThe base's own balloons are not a good fit. They went up at 11 a.m. and 5 p.m., 45 minutes before each contact. At the rate of climb quoted in another military report of 1949, by then they would have climbed past five miles, far from the point where each contact appeared. It would take a late launch, a leak or a balloon from somewhere else. Nor are the winds aloft known for the 29th, when Chelette said the contacts were moving into the wind.\n\nThe case was distorted in print. In 1953 the writer Donald Keyhoe reported that on November 1 the Goose Bay radar had picked up an object doing 600 miles per hour. The original message says 60. Three years after those contacts, the base's landing radar produced another case: [[goose-gca-1951]].",
+  "evidence": [
+    "29 de octubre, incidente 188, según la transcripción del NICAP: señales a las 08:12, 08:19 y 09:16 GMT; operadores Boerngen, Messina y Chelette. La segunda describió un arco amplio, de la marcación 90 a la 270, en unos seis minutos. La transcripción avisa de que el croquis no coincide con la declaración sobre el rumbo de la segunda señal.",
+    "31 de octubre, incidente 195 (informe de seis páginas): 15:45 GMT, tres millas al sur, rumbo sudoeste, 25 millas por hora, unos 8 minutos y 20 segundos, del tamaño de un avión. Nombra a nueve personas ante la pantalla, entre ellas Mills y Chelette. Los mensajes a Ohio salieron al día siguiente.",
+    "Declaración firmada de Boerngen, 11 de enero de 1949: «There were no clouds in the sky, yet after making a visual check we could see nothing». Los partes de las 13:20 y las 16:20 GMT dan cielo cubierto con techo estimado de 3.000 pies y 30 millas de visibilidad.",
+    "1 de noviembre, incidente 196: 21:45 GMT, a 3,75 millas en marcación 123 grados; rumbo 249; desaparece en marcación 182. El operador no estaba ya en la base cuando se investigó y no hay declaración suya.",
+    "El fallo hallado por Jirles puede estar en una sola cifra. Según un cálculo hecho para este caso, una señal que recorre 3,5 millas con ese rumbo llega justo a la marcación 182, pero a 3,3 millas del radar y no a 7,5. Los informes llaman «7½ mile scope» a la pantalla, así que el mensaje pudo confundir su alcance con la distancia.",
+    "Norte magnético: en el mapa de Jirles del 31 de octubre los dos nortes forman unos 35 grados. La flecha trazada apunta a unos 224 grados desde el norte magnético, el sudoeste del informe, y a unos 190 desde el verdadero. El punto inicial no encaja: el informe lo sitúa al sur, y en el mapa queda a unos 191 grados del norte verdadero y 224 del magnético. Aplicada al rumbo 249 del día 1, la corrección da unos 214. El cálculo supone que los vientos se dieron desde el norte verdadero, como es habitual.",
+    "Vientos en altura de la base: 31 de octubre, 15:00 GMT, norte a 25 millas por hora a 5.000 pies y nornordeste de 20 a 28 entre 6.000 y 10.000; 1 de noviembre, 21:00 GMT, de 30 a 50 grados y de 39 a 52 millas por hora entre 12.000 y 20.000, y de 50 grados a 55 millas por hora a 25.000. La señal de Mills iba a 58, algo más rápido que todos ellos.",
+    "Informe Grudge, agosto de 1949: Hynek puso los tres casos bajo «Balloons or ordinary aircraft» y advirtió que esa lista eran sugerencias, no conclusiones. Otro apéndice da a los globos meteorológicos un ascenso de 600 a 1.100 pies por minuto: de 27.000 a 49.500 pies en 45 minutos. El sondeo de las 11:00 del 31 de octubre solo llegó a 10.020 m, unos 32.900 pies, así que pudo haber terminado antes de la señal."
+  ],
+  "evidence_en": [
+    "October 29, incident 188, from the NICAP transcript: contacts at 0812, 0819 and 0916 GMT; operators Boerngen, Messina and Chelette. The second moved in a wide arc, from a bearing of 90 degrees to 270, in about six minutes. The transcript warns that the sketch does not match the statement on the direction of the second contact.",
+    "October 31, incident 195 (six-page report): 1545 GMT, three miles south, heading southwest, 25 miles per hour, about 8 minutes 20 seconds, the size of an aircraft. It names nine people at the scope, Mills and Chelette among them. The messages to Ohio went out the next day.",
+    "Boerngen's signed statement, January 11, 1949: \"There were no clouds in the sky, yet after making a visual check we could see nothing.\" The 1320 and 1620 GMT weather reports give an overcast with an estimated ceiling of 3,000 feet and 30 miles' visibility.",
+    "November 1, incident 196: 2145 GMT, 3.75 miles out on a bearing of 123 degrees; heading 249; lost on a bearing of 182. The operator had left the base by the time of the investigation, and there is no statement from him.",
+    "The flaw Jirles found may lie in a single figure. By a calculation made for this case, a contact covering 3.5 miles on that heading arrives exactly on the 182 bearing, but 3.3 miles from the radar, not 7.5. The reports call the display the \"7½ mile scope,\" so the message may have confused its range with the distance.",
+    "Magnetic north: on Jirles's map for October 31 the two norths are about 35 degrees apart. The arrow he drew points to about 224 degrees from magnetic north, the report's southwest, and about 190 from true north. The starting point does not fit: the report puts it to the south, and on the map it lies about 191 degrees from true north and 224 from magnetic. Applied to the heading of 249 on the 1st, the correction gives about 214. The calculation assumes the winds were given from true north, as is customary.",
+    "Winds aloft at the base: October 31, 1500 GMT, north at 25 miles per hour at 5,000 feet and north-northeast at 20 to 28 between 6,000 and 10,000; November 1, 2100 GMT, from 30 to 50 degrees at 39 to 52 miles per hour between 12,000 and 20,000, and from 50 degrees at 55 at 25,000. Mills's contact was doing 58, slightly faster than any of them.",
+    "Grudge report, August 1949: Hynek placed all three cases under \"Balloons or ordinary aircraft\" and warned that the list was of suggestions, not conclusions. Another appendix gives weather balloons a climb of 600 to 1,100 feet per minute, or 27,000 to 49,500 feet in 45 minutes. The 11 a.m. sounding on October 31 reached only 10,020 meters, about 32,900 feet, so it may have ended before the contact appeared."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1948-10-6387484, «Goose Bay, Labrador» (archive.org)",
+      "name_en": "Project Blue Book — file 1948-10-6387484, \"Goose Bay, Labrador\" (archive.org)",
+      "url": "https://archive.org/details/1948-10-6387484-GooseBay-Labrador",
+      "note": "17 páginas. La tarjeta (p. 1) es del 31 de octubre; lo demás trata del 1 de noviembre. Carta del 9 de noviembre, pp. 2 y 3; respuesta de Jirles, pp. 4 y 5; informe, pp. 6 a 9; opiniones de Hynek y del servicio meteorológico, pp. 10 a 12; resumen, pp. 13 y 14; mensajes, pp. 15 a 17.",
+      "note_en": "17 pages. The card (p. 1) is for October 31; the rest concerns November 1. Letter of November 9, pp. 2–3; Jirles's reply, pp. 4–5; report, pp. 6–9; opinions of Hynek and the weather service, pp. 10–12; summary, pp. 13–14; messages, pp. 15–17."
+    },
+    {
+      "name": "Proyecto Sign — incidente 195, Goose Bay, 31 de octubre de 1948 (copia del NICAP)",
+      "name_en": "Project Sign — incident 195, Goose Bay, October 31, 1948 (NICAP copy)",
+      "url": "https://www.nicap.org/docs/481031goosebay_docs.pdf",
+      "note": "17 páginas. Informe, pp. 3 a 8; croquis, p. 9; mapa, pp. 10 a 12; declaración de Boerngen, p. 13; carta fechada, p. 15; mensajes, pp. 16 y 17.",
+      "note_en": "17 pages. Report, pp. 3–8; sketch, p. 9; map, pp. 10–12; Boerngen's statement, p. 13; dated letter, p. 15; messages, pp. 16–17."
+    },
+    {
+      "name": "NICAP, «October 29, October 30, and November 1, 1948» (Francis Ridge, 2009)",
+      "name_en": "NICAP, \"October 29, October 30, and November 1, 1948\" (Francis Ridge, 2009)",
+      "url": "https://www.nicap.org/reports/4810-11gooserep.htm",
+      "note": "Transcripción de los informes, tomada del sitio Daily Kos, incluido el del 29 de octubre (incidente 188). Sostiene que la propagación anómala no resiste el examen, porque las señales se movían de forma continua.",
+      "note_en": "Transcript of the reports, taken from the Daily Kos site, including the one for October 29 (incident 188). It argues that anomalous propagation does not hold up, because the contacts moved continuously."
+    },
+    {
+      "name": "Project Grudge, informe de agosto de 1949, parte 5 (archive.org)",
+      "name_en": "Project Grudge, report of August 1949, part 5 (archive.org)",
+      "url": "https://archive.org/details/project-grudge-august-1949-part-5",
+      "note": "Evaluaciones de Hynek: incidente 188, p. 41; 195, p. 48; 196, p. 49. El índice por categorías está en la parte 1, p. 38, y la advertencia sobre su alcance, en la p. 33.",
+      "note_en": "Hynek's evaluations: incident 188, p. 41; 195, p. 48; 196, p. 49. The index by category is in part 1, p. 38, and the caveat on its scope is on p. 33."
+    },
+    {
+      "name": "Project Grudge, informe de agosto de 1949, parte 7 (archive.org)",
+      "name_en": "Project Grudge, report of August 1949, part 7 (archive.org)",
+      "url": "https://archive.org/details/project-grudge-august-1949-part-7",
+      "note": "Comentarios del servicio meteorológico sobre los incidentes 188, 195 y 196, pp. 49 y 50; velocidad de ascenso de los globos, p. 44.",
+      "note_en": "Weather service comments on incidents 188, 195 and 196, pp. 49–50; rate of climb of balloons, p. 44."
+    },
+    {
+      "name": "Project Blue Book, índice de septiembre y octubre de 1948 (copia del NICAP)",
+      "name_en": "Project Blue Book, index for September and October 1948 (NICAP copy)",
+      "url": "https://www.nicap.org/bb/NARA-PBB1-18.jpg",
+      "note": "Agrupa el 29 y el 31 de octubre y el 1 de noviembre: «Other (Anomalous Propagation)».",
+      "note_en": "Groups October 29, October 31 and November 1: \"Other (Anomalous Propagation).\""
+    },
+    {
+      "name": "Donald E. Keyhoe, «Flying Saucers from Outer Space» (1953), p. 33",
+      "name_en": "Donald E. Keyhoe, \"Flying Saucers from Outer Space\" (1953), p. 33",
+      "url": "https://archive.org/details/226892310-major-donald-keyhoe-flying-saucers-from-outer-space-nicap",
+      "note": "Da 600 millas por hora para la señal del 1 de noviembre.",
+      "note_en": "Gives 600 miles per hour for the November 1 contact."
+    }
+  ],
+  "classBasis": {
+    "es": "Hynek propuso un globo para los tres casos: «parece» uno el 29, «probablemente un globo o un avión no identificado» el 31 y quizá una radiosonda el 1. A favor, la lentitud y, según un cálculo con los datos de la base, un movimiento parecido al del viento en altura los días 31 y 1. En contra, el servicio meteorológico descartó el globo para el 29, si el informe era exacto, y lo vio improbable el 1. Además, el 29 una señal describió un arco amplio y otras iban contra el viento, según los operadores. El índice de Blue Book prefirió otra causa corriente, la propagación anómala, sin explicarla.",
+    "en": "Hynek proposed a balloon for all three cases: it \"seems\" one was picked up on the 29th, \"probably a balloon or unidentified aircraft\" on the 31st, and possibly a radiosonde on the 1st. In favor: the low speed and, by a calculation from the base's data, movement close to that of the wind aloft on the 31st and the 1st. Against: the weather service ruled out a balloon for the 29th, if the report was accurate, and thought it unlikely on the 1st. Also, on the 29th one contact moved in a wide arc and others went into the wind, according to the operators. The Blue Book index chose another ordinary cause, anomalous propagation, without explaining it.",
+    "source": "Project Grudge, agosto de 1949, evaluaciones de Hynek (parte 5, pp. 41, 48 y 49)",
+    "source_en": "Project Grudge, August 1949, Hynek's evaluations (part 5, pp. 41, 48 and 49)",
+    "url": "https://archive.org/details/project-grudge-august-1949-part-5"
+  },
+  "evidenceReviewed": "2026-12-23"
+}
