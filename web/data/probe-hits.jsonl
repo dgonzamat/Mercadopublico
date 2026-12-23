@@ -108,3 +108,6 @@
 {"date":"2026-12-22","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/ri-nueva-irlanda-1985.json"}
 {"date":"2026-12-22","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/dinagat-globster-2017.json"}
 {"date":"2026-12-22","probe":"audit-consistency","rule":"E56","where":"data/cases"}
+{"date":"2026-12-23","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}
+{"date":"2026-12-23","probe":"audit-consistency","rule":"E57","where":"data/cases"}
+{"date":"2026-12-23","probe":"audit-consistency","rule":"E52","where":"data/cases"}

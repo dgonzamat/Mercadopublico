@@ -1788,3 +1788,45 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | ri-nueva-irlanda-1985 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | pangboche-dedo-yeti-2011 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
 | dinagat-globster-2017 | lectura | El lector ciego no corrió (sin credencial en la nube, 22 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| minneapolis-globos-1951 | atribución | MEDIA: daba como conclusión del autor el «vuelo bajo control», que el informe pone en boca de los testigos (p. 2) | no |
+| minneapolis-globos-1951 | cifra/hora | MEDIA: el sureste es respecto del aeropuerto de la universidad, no del avión (p. 14) | no |
+| minneapolis-globos-1951 | atribución | MEDIA: oponía las dos versiones del segundo objeto; las dos dicen «shortly after» y solo una precisa dos horas | no |
+| minneapolis-globos-1951 | omisión | MEDIA: el testigo dice que los dos hombres de tierra miraron por el teodolito; Kaske, solo uno | no |
+| minneapolis-globos-1951 | omisión | MEDIA: el caso de 1953 citado de Hynek tenía rasgos inusuales que la ficha callaba | no |
+| provincetown-radar-mit-1950 | atribución | MEDIA: presentaba a los testigos como operadores diarios de radar; eran de un proyecto de investigación | no |
+| provincetown-radar-mit-1950 | omisión | MEDIA: la carta de 1950 llama «excellent» al eco; la ficha solo daba «moderate» | no |
+| provincetown-radar-mit-1950 | cifra/hora | MEDIA: la duración de dos minutos sale de las marcas del croquis, no de un dato declarado | no |
+| provincetown-radar-mit-1950 | omisión | MEDIA: faltaba el asunto del informe del 5 de octubre, «Unconventional Aircraft» (p. 9) | no |
+| matador-texas-1951 | formato | ALTA: barras invertidas literales en whatHappened_en | no |
+| matador-texas-1951 | atribución | MEDIA: atribuía a la testigo la hipótesis del avión fumigador, que planteó la Fuerza Aérea (p. 14) | no |
+| matador-texas-1951 | clasificación | MEDIA: el reparto daba demasiado peso a una causa débil y sin comprobar; de 29 a 35 | no |
+| port-austin-1953 | omisión | MEDIA: faltaba que la carta del 27 de marzo da por hecho que Selfridge siguió el eco (p. 15), y que la velocidad medida entre posiciones no fue constante (p. 3) | no |
+| port-austin-1953 | atribución | MEDIA: «lo único raro era la velocidad» es del informe adjunto, no del cuestionario (p. 31) | no |
+| iwo-jima-kb29-1953 | atribución | MEDIA: la comparación con un caza es de Peters y también de Mays (p. 7) | no |
+| iwo-jima-kb29-1953 | omisión | MEDIA: el número de registro T53-7292 une los dos avisos y apoya la fecha del 17 de junio (pp. 49, 50 y 67) | no |
+| iwo-jima-kb29-1953 | omisión | MEDIA: la nota de septiembre dice que no había datos del tiempo y la línea a mano se contradice con ella (p. 48) | no |
+| groenlandia-p4y-1952 | cifra/hora | ALTA: la distancia a Groenlandia no contaba las islas Carey, a 58 km y más cercanas que Ellesmere | no |
+| groenlandia-p4y-1952 | atribución | MEDIA: solo O'Flaherty dice que Callahan no vio los objetos; Moore no lo menciona | no |
+| sirena-enjuin-2023 | cifra/hora | MEDIA: el informe fecha la escama en la segunda mitad del siglo XIX, no a finales | no |
+| sirena-enjuin-2023 | ausencia | MEDIA: decía que no había mono; el informe no identifica el animal del pelo, solo descarta el esqueleto | no |
+| sirena-enjuin-2023 | atribución | MEDIA: el engaño a compradores ricos es de la prensa, no del informe | no |
+| mono-de-loys-1920 | atribución | MEDIA: Shuker identifica un solo tallo como plátano, no todos | no |
+| mono-de-loys-1920 | traducción | MEDIA: «fantasme raciste» es fantasía, no fantasma | no |
+| mono-de-loys-1920 | omisión | MEDIA: Tejera dice que presentaron un macho; los artículos hablan de una hembra | no |
+| tasmania-globster-1960 | atribución | MEDIA: el estudio de Terranova no afirma que «globster» saliera en la prensa de 1962 | no |
+| tasmania-globster-1960 | léxico/voz | MEDIA: traducía «blubber» como grasa de ballena; el informe de 1962 no nombra a la ballena | no |
+| tasmania-globster-1960 | omisión | MEDIA: faltaban las opiniones en contra de A. M. Clark y Mollison | no |
+| tasmania-globster-1960 | cifra/hora | MEDIA: la licencia CC es del volumen digitalizado, no de la copia de BioStor | no |
+| hombre-hielo-minnesota-1968 | ausencia | MEDIA: decía que nadie tomó muestras; Hansen habló de análisis de pelo y sangre que no mostró | no |
+| hombre-hielo-minnesota-1968 | omisión | MEDIA: Coon y Agogino se inclinaron por un cuerpo real en Argosy | no |
+| hombre-hielo-minnesota-1968 | atribución | BAJA: Heuvelmans lo publicó como «sp. seu subsp. nov.», no como especie | no |
+| minneapolis-globos-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| provincetown-radar-mit-1950 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| matador-texas-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| port-austin-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| iwo-jima-kb29-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| groenlandia-p4y-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| sirena-enjuin-2023 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| mono-de-loys-1920 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| tasmania-globster-1960 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| hombre-hielo-minnesota-1968 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |

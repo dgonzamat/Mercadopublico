@@ -152,7 +152,9 @@ Tanda del 22 dic 2026, con ficha: Durban 1951 (732), Saigón 1952 (733), Miyako 
 
 Segunda tanda del 22 dic 2026, con ficha: Presque Isle 1966 (742, `1966-07-8725147`), Temple 1966 (743, `1966-03-8674474`), South Hill 1967 (744, `1967-04-7455516`), base George 1952 (745, `1952-05-6314164`), Donnybrook 1966 (746, `1966-08-8280503`) y Nouasseur 1954 (747, `1954-03-6780601`). Los críptidos 748-751 están en `inventario-criptidos.md`.
 
-El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 350 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer: Rapid City (jul 1952), Port Austin (feb 1953), Iwo Jima (jun 1953), Tyndall (may 1961), Matador (ago 1951), Hickam (ene 1949), Holloman (abr 1948) y Nouasseur (mar 1953).
+Tanda del 23 dic 2026, con ficha: Minneapolis 1951 (752, `1951-10-7011244`), Cabo Ann 1950 (753, `1950-09-9616795`), Matador 1951 (754, `1951-08-7008697`), Port Austin 1953 (755, `1953-02-9553693`), Iwo Jima 1953 (756, `1953-06-6385428`) y Groenlandia 1952 (757, `1952-08-6382782`). Los críptidos 758-761 están en `inventario-criptidos.md`.
+
+El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 350 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer: Rapid City (jul 1952), Tyndall (may 1961), Yaak, Montana (sep 1952, `6383963`), Portland, Maine (sep 1952, `6383395`), base de Nouasseur (jul 1952, `7482181`), Osceola (jul 1952), Terre Haute (oct 1951, `7011055`), Hickam (ene 1949), Holloman (abr 1948) y Nouasseur (mar 1953).
 
 ## Barrido diario del 22 dic 2026
 

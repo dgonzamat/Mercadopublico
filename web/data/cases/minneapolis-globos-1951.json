@@ -1,0 +1,120 @@
+{
+  "id": "minneapolis-globos-1951",
+  "num": 752,
+  "name": "Minneapolis · ingenieros de globos ven objetos veloces al alba",
+  "seoTitle": "Ovni de Minneapolis, 1951: lo ven ingenieros de globos",
+  "name_en": "Minneapolis · balloon engineers see fast objects at dawn",
+  "seoTitle_en": "Minneapolis UFO, 1951: balloon engineers report objects",
+  "year_start": 1951,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 45.1,
+    "lng": -93.2,
+    "place": "Al norte de Minneapolis (Minnesota)",
+    "place_en": "North of Minneapolis, Minnesota",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.58,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.04,
+    "indet": 0.29
+  },
+  "probability": 35,
+  "summary": "Al amanecer del 11 de octubre de 1951, dos ingenieros de la empresa General Mills que seguían en avión un globo científico al norte de Minneapolis vieron un objeto brillante que cruzó el cielo, dio vueltas lentas y se alejó. Avisaron por radio a sus compañeros en tierra, y uno alcanzó a verlo menos de dos segundos en un teodolito, borroso y con forma de cigarro. No hay fotos ni mediciones. La Fuerza Aérea no llegó a ninguna conclusión y Blue Book lo dejó como no identificado; al objeto que uno de ellos había visto la víspera lo dio por un avión.",
+  "summary_en": "At dawn on October 11, 1951, two engineers from the General Mills company who were following a research balloon by plane north of Minneapolis saw a bright object cross the sky, circle slowly and speed away. They radioed their colleagues on the ground, one of whom glimpsed it for under two seconds through a theodolite, blurred and cigar-shaped. There are no photos or measurements. The Air Force reached no conclusion and Blue Book left the case unidentified; it put down the object one of them had seen the day before as an aircraft.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/minneapolis-globos-1951-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1951-10-7011244-Minneapolis-Minnesota",
+      "title": "Expediente de Blue Book de Minneapolis: la tarjeta, los informes de situación y las declaraciones de los ingenieros",
+      "title_en": "Blue Book file on Minneapolis: the card, the status reports and the engineers' statements",
+      "description": "Nueve de las quince páginas del expediente. En orden: la tarjeta que deja el caso sin identificar; dos páginas del segundo informe de situación del proyecto Grudge y dos fichas del tercero, una por cada día; y las cuatro del informe del mayor Gerhard P. Kaske, oficial de inteligencia en St. Paul, que copia enteros los dos escritos del ingeniero fechados el 12 de octubre de 1951. Los nombres de los testigos, tachados solo a medias en el original, se taparon aquí por completo.",
+      "description_en": "Nine of the file's fifteen pages. In order: the card that leaves the case unidentified; two pages from Project Grudge's second status report and two entries from the third, one for each day; and the four pages of the report by Maj. Gerhard P. Kaske, an intelligence officer in St. Paul, which copies in full the engineer's two statements dated October 12, 1951. The witnesses' names, only partly blacked out in the original, are fully covered here.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "General Mills, la empresa de los cereales, tenía en Minneapolis una división que fabricaba grandes globos de plástico para volar muy alto y los seguía con aviones y con teodolitos, unos telescopios que miden ángulos. En octubre de 1951 trabajaba en un proyecto secreto de la Fuerza Aérea y la Marina. Los testigos de este caso eran ingenieros de ese proyecto, y tres de ellos también pilotos.\n\nEl 10 de octubre, a las 10:10, uno de ellos volaba con un compañero hacia un globo, a unos 16 km al este de St. Croix Falls (Wisconsin). Vio un objeto con un brillo peculiar que cruzaba de este a oeste, mucho más alto que el globo y de un cuarto de su tamaño aparente. Bajó un poco, se niveló, frenó, giró a la izquierda y subió hacia el sureste con gran aceleración. Lo vieron unos dos minutos. En su informe escribió que no era un globo, un reactor, un avión corriente ni un astro.\n\nA la mañana siguiente, el 11 de octubre, el mismo ingeniero volaba con otro compañero a 10.000 pies (3.000 m), unos kilómetros al norte de Minneapolis. A las 06:30, poco después de salir el Sol, vio un objeto muy brillante al sureste del aeropuerto de la Universidad de Minnesota. Cruzó de este a oeste, muy alto. Para medir su movimiento, mantuvieron el avión recto y usaron como referencia una varilla del parabrisas: pasaba a unos 5 grados por segundo.\n\nEl objeto tenía una especie de halo y la parte de abajo oscura. Frenó y empezó a subir en círculos lentos, con un vaivén que el ingeniero comparó con el de una hoja que cae, pero al revés. Siguió así un par de minutos. Otra versión del relato, enviada a la Fuerza Aérea, añade que luego aceleró y desapareció por el este. En total lo vieron unos cinco minutos.\n\nEl ingeniero avisó por radio al aeropuerto de la Universidad de Minnesota, donde dos compañeros seguían la subida del globo. Uno de ellos lo vio cruzar el cielo e intentó seguirlo con el teodolito. Solo captó un borrón de menos de dos segundos y creyó que el aparato estaba desenfocado. Le pareció gris humo y con forma de cigarro, sin halo, brillo ni reflejos. Los dos dijeron haber visto otros dos objetos parecidos, que se alinearon tras el primero y se fueron con él.\n\nDesde el avión, en cambio, solo vieron uno. Unas dos horas después apareció otro, que llegó del oeste y se perdió por el este sin detenerse. Ninguno dejó estela.",
+  "whatHappened_en": "General Mills, the cereal company, had a division in Minneapolis that made large plastic balloons for very high flights and followed them with planes and with theodolites, telescopes that measure angles. In October 1951 it was working on a classified Air Force and Navy project. The witnesses in this case were engineers on that project, and three of them were also pilots.\n\nOn October 10, at 10:10 a.m., one of them was flying toward a balloon with a colleague, about 10 miles east of St. Croix Falls, Wisconsin. He saw an object with a peculiar glow crossing from east to west, much higher than the balloon and a quarter of its apparent size. It dipped slightly, leveled off, slowed down, turned left and climbed to the southeast with great acceleration. They watched it for about two minutes. He wrote in his report that it was not a balloon, a jet, a conventional aircraft or a star.\n\nThe next morning, October 11, the same engineer was flying with another colleague at 10,000 feet, a few miles north of Minneapolis. At 6:30 a.m., shortly after sunrise, he saw a very bright object southeast of the University of Minnesota airport. It crossed from east to west, very high. To gauge its motion, they held the plane steady and used a strut of the windshield as a reference point: it went past at about 5 degrees per second.\n\nThe object had a kind of halo and a dark underside. It slowed down and began to climb in slow circles, with a swaying motion the engineer compared to a falling leaf in reverse. It kept this up for a couple of minutes. Another version of the account, sent to the Air Force, adds that it then sped up and disappeared to the east. They watched it for about five minutes in all.\n\nThe engineer radioed the University of Minnesota airport, where two colleagues were tracking the balloon's ascent. One of them saw it cross the sky and tried to follow it with the theodolite. All he got was a blur lasting under two seconds, and he believed the instrument was out of focus. It looked smoky gray and cigar-shaped to him, with no halo, glow or reflection. Both men said they had seen two more objects like it, which lined up behind the first and left with it.\n\nFrom the plane, however, they saw only one. About two hours later another appeared, coming from the west and vanishing to the east without stopping. None of them left a trail.",
+  "whyMatters": "Estos testigos se ganaban la vida mirando objetos lejanos en el cielo, y los de tierra y los del aire estaban en sitios distintos. El mayor Gerhard P. Kaske, oficial de inteligencia en St. Paul, consideró el informe muy fiable para este tipo de observación. La evaluación de la Fuerza Aérea fue que habían visto algo que no conocían en absoluto, y que no se podía sacar ninguna conclusión.\n\nEl registro, sin embargo, es más débil de lo que sugiere la palabra «teodolito». El aparato no midió nada, y quien lo manejaba vio un borrón gris donde el del avión había visto un brillo con halo. El segundo hombre de tierra no estuvo en el interrogatorio: lo que dijo se sabe por su compañero. Tampoco se pudo hablar entonces con quien acompañaba al ingeniero el día 10.\n\nLas copias también cambiaron un dato clave. El escrito del ingeniero dice 5 grados por segundo; el teletipo que llegó a la Fuerza Aérea en noviembre, y los informes que lo citaron, dicen 50. La cifra buena no obliga a pensar en nada extraordinario, porque sin distancia no hay velocidad: a 2 km, 5 grados por segundo son unos 630 km/h, según un cálculo con esa sola cifra; a 10 km, más de 3.000.\n\nNadie propuso una causa concreta para lo del día 11. A esa hora Venus brillaba casi al máximo hacia el sureste, según las efemérides, pero un planeta no cruza el cielo ni se va por el este. El objeto del día anterior, en cambio, tiene una tarjeta propia de Blue Book: lo da por un avión.\n\nEl capitán Edward J. Ruppelt, que dirigía la investigación, viajó en enero de 1952 a Minneapolis para hablar con la gente de General Mills. Cuenta en su libro de 1956 que habían callado sus avistamientos por disgusto con la actitud anterior de la Fuerza Aérea, y que rechazaron cada explicación natural que les insinuó. En octubre de 1953, otros tres ingenieros de la empresa siguieron un objeto con teodolito. Creyeron que lo más probable era un avión a reacción, aunque con rasgos inusuales. También ese caso quedó como no identificado.",
+  "whyMatters_en": "These witnesses watched distant objects in the sky for a living, and those on the ground and in the air were in different places. Maj. Gerhard P. Kaske, an intelligence officer in St. Paul, considered it a very reliable report for this type of observation. The Air Force's assessment was that they had seen something entirely unfamiliar to them, and that no conclusions could be drawn.\n\nThe record is weaker than the word \"theodolite\" suggests, however. The instrument measured nothing, and the man using it saw a gray blur where the man in the plane had seen a glow with a halo. The second man on the ground was not at the interview: what he said is known only through his colleague. Nor could investigators speak at the time with the man who was with the engineer on October 10.\n\nThe copies also changed a key figure. The engineer's own statement says 5 degrees per second; the teletype that reached the Air Force in November, and the reports that quoted it, say 50. The right figure does not call for anything extraordinary, because without a distance there is no speed: at 2 km, 5 degrees per second is about 390 mph, by a calculation from that figure alone; at 10 km, it is more than 1,900.\n\nNo one proposed a specific cause for the October 11 sighting. At that hour Venus was near its brightest in the southeast, according to the ephemerides, but a planet does not cross the sky or speed off to the east. The previous day's object, by contrast, has its own Blue Book card, which calls it an aircraft.\n\nCapt. Edward J. Ruppelt, who headed the investigation, traveled to Minneapolis in January 1952 to talk to the General Mills people. In his 1956 book he says they had kept quiet about their sightings out of disgust with the Air Force's earlier attitude, and that they rejected every natural explanation he hinted at. In October 1953, three other engineers from the company followed an object with a theodolite. They believed it was most likely a jet aircraft, though with unusual features. That case, too, was left unidentified.",
+  "evidence": [
+    "Dos escritos del ingeniero a su superior, fechados el 12 de octubre de 1951, uno por cada día (expediente 1951-10-7011244, pp. 14 y 15). Son el único relato de primera mano de lo visto desde el avión. Describe el cielo del día 11 como despejado y con visibilidad ilimitada; no pudo estimar el tamaño del objeto porque no tenía el globo a la vista. Dice que los dos hombres de tierra vieron objetos por el teodolito; el informe de Kaske solo lo cuenta de uno.",
+    "Informe del mayor Kaske, del 133.º Ala de Cazas Interceptores, de noviembre de 1951 (pp. 13-15 y 2): interrogó al hombre del teodolito y dice que cuatro personas podían confirmar lo visto el día 11. Según el informe, todos aseguraban tres cosas: que el objeto tenía una forma definida, aunque borrosa por la distancia; que no se veían estelas ni llamas, y que se comportó como si volara bajo control.",
+    "Teletipo del 9 de noviembre de 1951 (pp. 9 y 10): reproduce una versión algo distinta, llegada por carta personal. Dice 50 grados por segundo y sitúa la llamada por radio al ver el segundo objeto; el escrito del 12 de octubre la cuenta con el primero. Los dos textos dicen que el segundo llegó «shortly after», poco después, pero solo el escrito precisa que fueron unas dos horas. Solo el teletipo dice que el primero se fue acelerando hacia el este.",
+    "Segundo informe de situación del proyecto Grudge (pp. 4 y 5): «No conclusions can be made», no se puede sacar ninguna conclusión; destaca que las fuentes son «very reliable», muy fiables. El tercero (pp. 6 y 7) da la investigación por cerrada y habla de un objeto «redondo y plateado», que no coincide con lo que cuentan los testigos del día 11.",
+    "Tarjeta de Blue Book del 11 de octubre (p. 1): 06:30, hora local, tres objetos, cinco minutos, «UNIDENTIFIED». Tarjeta del 10 de octubre (expediente 1951-10-7011175, p. 1): marca «Was Aircraft» y comenta «Object characteristic of a/c», propio de un avión, sin más razones.",
+    "Según un cálculo con las efemérides para el norte de Minneapolis, el 11 de octubre el Sol salió hacia las 06:22 y a las 06:30 Venus estaba a unos 35 grados de altura, en rumbo 122 grados, con magnitud −4,5."
+  ],
+  "evidence_en": [
+    "Two statements by the engineer to his superior, dated October 12, 1951, one for each day (file 1951-10-7011244, pp. 14 and 15). They are the only firsthand account of what was seen from the plane. He describes the sky on October 11 as clear with unlimited visibility; he could not estimate the object's size because he did not have the balloon in sight. He says both men on the ground caught glimpses through the theodolite; Kaske's report describes only one doing so.",
+    "Report by Maj. Kaske, of the 133rd Fighter Interceptor Wing, November 1951 (pp. 13–15 and 2): he interviewed the man at the theodolite and says four men could confirm the October 11 sighting. According to the report, all of them were positive on three points: the object had a definite shape, though blurred by distance; no trails or flames were seen; and it behaved as if under controlled flight.",
+    "Teletype of November 9, 1951 (pp. 9 and 10): it gives a slightly different version, received in a personal letter. It says 50 degrees per second and places the radio call at the second object; the October 12 statement tells of it with the first. Both texts say the second came \"shortly after,\" but only the statement specifies about two hours. Only the teletype says the first one sped off to the east.",
+    "Project Grudge's second status report (pp. 4 and 5): \"No conclusions can be made\"; it stresses that the sources are \"very reliable.\" The third (pp. 6 and 7) closes the investigation and speaks of a \"round, silver object,\" which does not match what the October 11 witnesses describe.",
+    "Blue Book card for October 11 (p. 1): 6:30 a.m. local time, three objects, five minutes, \"UNIDENTIFIED.\" Card for October 10 (file 1951-10-7011175, p. 1): it checks \"Was Aircraft\" and comments \"Object characteristic of a/c,\" with no further reasons.",
+    "According to a calculation from the ephemerides for the area north of Minneapolis, on October 11 the Sun rose at about 6:22 a.m., and at 6:30 Venus stood about 35 degrees high, bearing 122 degrees, at magnitude −4.5."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1951-10-7011244, «Minneapolis, Minnesota» (archive.org)",
+      "name_en": "Project Blue Book — file 1951-10-7011244, \"Minneapolis, Minnesota\" (archive.org)",
+      "url": "https://archive.org/details/1951-10-7011244-Minneapolis-Minnesota",
+      "note": "15 páginas: tarjeta, p. 1; informe de Kaske, pp. 13, 14, 15 y 2, en ese orden; informes de situación de Grudge, pp. 3-7; mensajes de noviembre de 1951, pp. 8-12.",
+      "note_en": "15 pages: card, p. 1; Kaske's report, pp. 13, 14, 15 and 2, in that order; Grudge status reports, pp. 3–7; messages of November 1951, pp. 8–12."
+    },
+    {
+      "name": "Project Blue Book — expediente 1951-10-7011175, «St. Croix Falls, Wisconsin»",
+      "name_en": "Project Blue Book — file 1951-10-7011175, \"St. Croix Falls, Wisconsin\"",
+      "note": "Once páginas sobre el 10 de octubre: la tarjeta que lo da por un avión (p. 1) copias de los mismos mensajes e informes y páginas de una historieta sobre avistamientos. No se enlaza porque muestra sin tachar más datos personales que el otro expediente.",
+      "note_en": "Eleven pages on October 10: the card that calls it an aircraft (p. 1) copies of the same messages and reports, and pages from a comic about sightings. Not linked because it leaves more personal details uncovered than the other file."
+    },
+    {
+      "name": "Edward J. Ruppelt, The Report on Unidentified Flying Objects (1956), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/17346",
+      "note": "Cuenta su visita a General Mills del 14 de enero de 1952. No describe el suceso de octubre de 1951.",
+      "note_en": "Tells of his visit to General Mills on January 14, 1952. It does not describe the October 1951 incident."
+    },
+    {
+      "name": "J. Allen Hynek, The Hynek UFO Report (1977), «The Case of the Three Baffled Engineers»",
+      "name_en": "J. Allen Hynek, The Hynek UFO Report (1977), \"The Case of the Three Baffled Engineers\"",
+      "url": "https://archive.org/details/TheHynekUFOReport",
+      "note": "Reproduce el informe del 15 de octubre de 1953 en Minneapolis (pp. 113-114).",
+      "note_en": "Reproduces the report of October 15, 1953, in Minneapolis (pp. 113–114)."
+    },
+    {
+      "name": "PyEphem — biblioteca de efemérides astronómicas para Python",
+      "name_en": "PyEphem — astronomical ephemeris library for Python",
+      "url": "https://rhodesmill.org/pyephem/",
+      "note": "Posición del Sol y de Venus para 45,1° N, 93,25° O el 11 de octubre de 1951 a las 12:30 UTC.",
+      "note_en": "Position of the Sun and Venus for 45.1° N, 93.25° W on October 11, 1951, at 12:30 UTC."
+    },
+    {
+      "name": "AARO — «Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena» (noviembre de 2024), copia de la ODNI",
+      "name_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (November 2024), ODNI copy",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base que usa el porqué de la clase: la AARO cerró 174 casos antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver (p. 3).",
+      "note_en": "Base rate used by the class basis: AARO closed 174 cases before the report came out, all as ordinary objects; many others remain unresolved (p. 3)."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente dice qué era el objeto del 11 de octubre. El informe de Grudge escribe «No conclusions can be made» (p. 5) y la tarjeta, «UNIDENTIFIED» (p. 1). Solo el objeto del día anterior tiene causa oficial, un avión, aunque el testigo lo negó y la tarjeta no da razones. La falta de propuesta no es prueba contra una causa ordinaria: no hubo fotos, mediciones ni distancia, y los testigos de tierra y de aire describieron aspectos distintos. Como tasa base, la AARO cerró 174 casos en 2024, todos como objetos convencionales, aunque muchos otros siguen sin resolver.",
+    "en": "No source says what the October 11 object was. The Grudge report writes \"No conclusions can be made\" (p. 5) and the card, \"UNIDENTIFIED\" (p. 1). Only the previous day's object has an official cause, an aircraft, although the witness denied it and the card gives no reasons. The lack of a proposal is not evidence against an ordinary cause: there were no photos, measurements or distance, and the witnesses on the ground and in the air described different appearances. As a base rate, AARO closed 174 cases in 2024, all as ordinary objects, though many others remain unresolved.",
+    "source": "Project Blue Book, expediente 1951-10-7011244 (tarjeta, p. 1; informe de Grudge, pp. 4 y 5) y expediente 1951-10-7011175 (tarjeta, p. 1) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (noviembre de 2024), tasa base",
+    "source_en": "Project Blue Book, file 1951-10-7011244 (card, p. 1; Grudge report, pp. 4 and 5) and file 1951-10-7011175 (card, p. 1) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (November 2024), base rate",
+    "url": "https://archive.org/details/1951-10-7011244-Minneapolis-Minnesota"
+  },
+  "evidenceReviewed": "2026-12-23"
+}

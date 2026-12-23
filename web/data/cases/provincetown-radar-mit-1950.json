@@ -1,0 +1,129 @@
+{
+  "id": "provincetown-radar-mit-1950",
+  "num": 753,
+  "name": "Cabo Ann · un radar del MIT sigue algo veloz junto a dos cazas",
+  "seoTitle": "Ovni del radar del MIT, 1950: algo veloz junto a dos cazas",
+  "name_en": "Cape Ann · an MIT radar tracks a fast object near two fighters",
+  "seoTitle_en": "MIT radar UFO, 1950: a fast object near two fighter jets",
+  "year_start": 1950,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 42.53,
+    "lng": -70.5,
+    "place": "Mar frente al cabo Ann, al norte de Provincetown (Massachusetts)",
+    "place_en": "Off Cape Ann, north of Provincetown, Massachusetts",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.52,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.03,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.04,
+    "indet": 0.34
+  },
+  "probability": 40,
+  "summary": "El 21 de septiembre de 1950, tres técnicos del MIT que seguían con un radar meteorológico a dos cazas frente a la costa de Massachusetts vieron en la pantalla otra señal, mucho más rápida. Cruzó por delante de los aviones, giró en redondo y volvió a coincidir con ellos. Los pilotos, avisados por radio, no vieron nada. No se filmó la pantalla: la velocidad, de unos 1.900 a 2.100 km/h, salió de posiciones dibujadas de memoria. Nadie propuso una causa, y Blue Book lo dejó como no identificado.",
+  "summary_en": "On September 21, 1950, three MIT staff members using a weather radar to track two fighter jets off the Massachusetts coast saw another, much faster signal on the screen. It crossed ahead of the planes, turned sharply around and met them again. The pilots, warned by radio, saw nothing. The screen was not filmed: the speed, about 1,200 to 1,320 mph, came from positions drawn from memory. No one proposed a cause, and Blue Book left the case unidentified.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/provincetown-radar-mit-1950-croquis-1950.jpg",
+      "fallbackUrl": "https://archive.org/details/1950-09-9616795-Provincetown-Mass",
+      "title": "El croquis de 1950: la trayectoria dibujada por el equipo del radar",
+      "title_en": "The 1950 sketch: the path drawn by the radar team",
+      "description": "Hoja para calcular vientos con el radar del MIT en el centro. La línea gruesa es el recorrido de la señal desconocida; los números, la posición de los cazas minuto a minuto, y el círculo tachado, el cabo Ann. La nota a mano dice que la señal se detectó otra vez más cerca de la costa, entre 30 y 45 segundos después. Se entregó a los investigadores en octubre de 1950 y, según el responsable del equipo, muestra las posiciones «as closely as we can remember», tal como las recordaban.",
+      "description_en": "A winds-aloft worksheet with the MIT radar at the center. The thick line is the path of the unknown signal; the numbers are the fighters' position minute by minute, and the crossed circle is Cape Ann. The handwritten note says the signal was detected again closer to the coast, 30 to 45 seconds later. It was given to investigators in October 1950 and, according to the team leader, shows the positions \"as closely as we can remember.\"",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/provincetown-radar-mit-1950-trayectoria-1952.jpg",
+      "fallbackUrl": "https://archive.org/details/1950-09-9616795-Provincetown-Mass",
+      "title": "El mapa que el MIT envió en 1952, con el tiempo en minutos",
+      "title_en": "The map MIT sent in 1952, with times in minutes",
+      "description": "Mapa adjunto a la carta del MIT del 6 de octubre de 1952. La línea discontinua es la ruta de los dos cazas y la continua, la de la señal: cruza por delante de ellos en el minuto 4, gira y los encuentra de nuevo en el minuto 5. Los círculos marcan distancias de 10 millas (16 km) desde Cambridge. Lleva la fecha del 21 de septiembre de 1950 y la hora 09:50.",
+      "description_en": "Map enclosed with the MIT letter of October 6, 1952. The dashed line is the path of the two fighters and the solid line that of the signal: it crosses ahead of them at minute 4, turns and meets them again at minute 5. The circles mark 10-mile steps from Cambridge. It is dated September 21, 1950, 9:50 a.m.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "type": "pdf",
+      "src": "/pursue/provincetown-radar-mit-1950-bluebook.pdf",
+      "fallbackUrl": "https://archive.org/details/1950-09-9616795-Provincetown-Mass",
+      "title": "Expediente de Blue Book: el informe de 1950, con la carta del técnico, y la carta del MIT de 1952",
+      "title_en": "Blue Book file: the 1950 report, with the radar man's letter, and the 1952 MIT letter",
+      "description": "Once de las quince páginas del expediente. En orden: la tarjeta que deja el caso sin identificar; la carta del MIT de octubre de 1952 y su mapa; el informe de la Oficina de Investigaciones Especiales de la Fuerza Aérea, del 5 de octubre de 1950; la entrevista al responsable del equipo, en cinco páginas, que copia parte de su carta del 27 de septiembre; y el croquis. Los nombres de los tres técnicos, sus domicilios (salvo la ciudad) y un número de servicio, tachados solo en parte en el original, se taparon aquí.",
+      "description_en": "Eleven of the file's fifteen pages. In order: the card that leaves the case unidentified; the MIT letter of October 1952 and its map; the report by the Air Force's Office of Special Investigations, dated October 5, 1950; the five-page interview with the team leader, which copies part of his letter of September 27; and the sketch. The names of the three staff members, their home addresses (except the town) and a service number, only partly blacked out in the original, are covered here.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "En 1950 el Instituto Tecnológico de Massachusetts (MIT) investigaba el tiempo con radar, por contrato con el Ejército. La mañana del 21 de septiembre, tres miembros de ese equipo usaron el aparato para otra cosa: un favor al mayor Tuttle, meteorólogo de la base aérea de Otis, que quería conocer el viento a gran altura. Seguirían en la pantalla a dos cazas y calcularían cuánto los desviaba.\n\nLos dos aviones, F-86 según los documentos de 1950, volaban a 30.000 pies (9.100 m) desde Provincetown, en la punta del cabo Cod, hacia las islas de Shoals. Iban a unos 670 km/h. El equipo del MIT hablaba con los pilotos por radio.\n\nEn la tercera pasada, poco antes de las diez, apareció otra señal que iba hacia el norte y se acercaba deprisa a los cazas. El responsable del equipo avisó a los pilotos de la distancia y la dirección. La señal los alcanzó y cruzó su ruta unos 4 km por delante, a la altura del cabo Ann. Después giró en redondo hacia la derecha y volvió hacia Boston.\n\nEn ese regreso, las dos señales se juntaron en la pantalla: aquello había pasado justo por encima o por debajo de los aviones. El radar no permitía saber a qué altura iba. Los pilotos no vieron nada. Según el MIT, dijeron que había bruma, así que la visibilidad pudo ser mala.\n\nEl equipo dejó de seguir a la desconocida para no perder a los cazas. La detectó de nuevo unos segundos, ya cerca de la costa, y volvió a los aviones. Según las marcas del croquis, todo duró unos dos minutos.\n\nSeis días después, el responsable escribió a Tuttle. Con un cálculo prudente, la señal iba a unos 1.900 km/h. Aquello los tenía locos, decía, y no sabían si contarlo o callar. Le parecía que algo había salido a interceptar a los cazas, y proponía repetir el vuelo para atraerlo otra vez. Tuttle le pidió que lo tratara como confidencial. El 2 de octubre lo entrevistó un agente de la Oficina de Investigaciones Especiales de la Fuerza Aérea. Los otros dos técnicos confirmaron que habían visto la señal.",
+  "whatHappened_en": "In 1950 the Massachusetts Institute of Technology (MIT) was using radar to study the weather under an Army contract. On the morning of September 21, three members of that team used the set for something else: a favor to Maj. Tuttle, the weather officer at Otis Air Force Base, who wanted to know the wind at high altitude. They would follow two fighters on the screen and work out how far the wind pushed them.\n\nThe two planes, F-86s according to the 1950 documents, were flying at 30,000 feet from Provincetown, at the tip of Cape Cod, toward the Isles of Shoals. They were doing about 420 mph. The MIT team talked to the pilots by radio.\n\nOn the third run, shortly before 10 a.m., another signal appeared, heading north and closing fast on the fighters. The team leader gave the pilots its distance and direction. The signal caught up with them and crossed their path about 2.5 miles ahead, off Cape Ann. Then it turned sharply around to the right and headed back toward Boston.\n\nOn the way back, the two signals merged on the screen: whatever it was had passed directly above or below the planes. The radar could not tell how high it was. The pilots saw nothing. According to MIT, they said there was haze, so visibility may have been poor.\n\nThe team stopped following the unknown signal so as not to lose the fighters. They picked it up again for a few seconds, now near the coast, and went back to the planes. By the marks on the sketch, it all lasted about two minutes.\n\nSix days later, the team leader wrote to Tuttle. By a conservative estimate, the signal was doing about 1,200 mph. It was driving them nuts, he said, and they did not know whether to talk about it or keep quiet. It looked to him as if something had come out to intercept the fighters, and he suggested repeating the flight to lure it out again. Tuttle asked him to treat it as confidential. On October 2 an agent from the Air Force's Office of Special Investigations interviewed him. The other two staff members confirmed that they had seen the signal.",
+  "whyMatters": "Quienes vieron la señal trabajaban en un proyecto de investigación con radar. El responsable aseguró que no era lluvia ni nada parecido: daba un eco firme y, salvo por la velocidad, parecía el de cualquier avión. Iba unas tres veces más rápido que los cazas, y él dudaba de que una persona aguantara aquel giro.\n\nLo que se conserva es menos firme que esa descripción. El equipo podía haber filmado la pantalla y no lo hizo; su responsable lo lamentó ante el agente. La posición de los cazas se anotó minuto a minuto, pero la ruta de la señal se dibujó después, tal como la recordaban. Él mismo escribió que ojalá hubieran medido bien la velocidad.\n\nEsa velocidad depende de un tiempo dudoso. El responsable creía que entre los dos cruces pasó un minuto y cuarto, pero hizo la cuenta con un minuto. Con su propia estimación, los 2.100 km/h del informe bajan a unos 1.700, según un cálculo con esos datos: menos llamativo, pero todavía muy rápido.\n\nEl relato también cambió con los años. En octubre de 1952 el MIT mandó una carta a un laboratorio del Ejército. Los aviones pasaron a ser F-84 («creo», dice el autor) y volaban a 35.000 pies. El giro pasó de algo más de 5 veces la gravedad a 11 o 12. Y el eco, «excelente» en la carta de 1950 y de fuerza «moderada» en la entrevista, aparece como más intenso que el de los dos cazas juntos.\n\nFue un solo radar, y no se conoce ningún otro instrumento ni testigo que respalde lo que mostraba. Tampoco consta que nadie comprobara qué otros vuelos había esa mañana. La oficina que recogió los testimonios en 1950 anotó que no investigaría más, y los documentos no proponen ninguna causa. Un año después, en Kadena, Okinawa [[kadena-okinawa-1951]], otro radar dio también una velocidad enorme que salía de marcas hechas a mano.",
+  "whyMatters_en": "The people who saw the signal worked on a radar research project. The team leader insisted it was not rain or anything of the kind: it gave a steady echo and, except for its speed, looked like that of any aircraft. It was going about three times as fast as the fighters, and he doubted that a person could withstand that turn.\n\nWhat survives is less solid than that description. The team could have filmed the screen and did not; its leader told the agent he regretted it. The fighters' position was noted minute by minute, but the signal's path was drawn afterward, as they remembered it. He himself wrote that he wished they had measured the speed accurately.\n\nThat speed rests on a doubtful time. The team leader believed that a minute and a quarter had passed between the two crossings, but he did the sum with one minute. With his own estimate, the report's 1,320 mph drops to about 1,060, by a calculation from those figures: less striking, but still very fast.\n\nThe account also changed over the years. In October 1952 MIT sent a letter to an Army laboratory. The planes had become F-84s (\"I believe,\" the author says) flying at 35,000 feet. The turn went from something over 5 times the force of gravity to 11 or 12. And the echo, \"excellent\" in the 1950 letter and of \"moderate\" strength in the interview, now appears as stronger than that of the two fighters together.\n\nIt was a single radar, and there is no known instrument or witness to back up what it showed. Nor do the documents show that anyone checked what other flights were in the air that morning. The office that took the statements in 1950 noted that it would not investigate further, and no cause is proposed. A year later, at Kadena, Okinawa [[kadena-okinawa-1951]], another radar also gave an enormous speed that came from marks made by hand.",
+  "evidence": [
+    "Carta del responsable del equipo al mayor Tuttle, 27 de septiembre de 1950, copiada en el informe (expediente 1950-09-9616795, pp. 10 y 11): 1.200 millas por hora calculadas «conservatively» y un giro de algo más de 5 g. «It gave an excellent radar echo which could not be mistaken for anything else». Añade que el eco indica un objeto bastante grande, tanto que los pilotos deberían haber tenido ocasión de verlo.",
+    "Entrevista del 2 de octubre de 1950 (pp. 10-14): radar SCR-615-B del Ejército, en el edificio 24 del MIT; suceso a las 09:52, 1.320 millas por hora (unos 2.100 km/h), entre 25.000 y 35.000 pies. La señal no se alejó más de 39 millas del radar y se fundió con la de los cazas en las dos pantallas. La hora varía según el papel: 09:45, 09:50 y 09:52.",
+    "Lista de datos dudosos del propio responsable (p. 13): el tiempo entre los cruces, «about one minute and fifteen seconds (assumed 1 minute)»; el radio del giro, y la dirección exacta de los dos puntos, con un margen de 10 grados.",
+    "Los otros dos miembros del equipo, un analista y un técnico electrónico, no añadieron datos, pero dijeron haber visto la señal en las pantallas (p. 14). El agente anotó que no se conocían los nombres de los pilotos; lo que dijeron consta solo por el MIT.",
+    "Informe del 5 de octubre de 1950 (p. 9): lleva por asunto «Unconventional Aircraft», avión no convencional, y dice «no further investigation is being conducted», no se investiga más. En noviembre de 1952, al reenviar la carta del MIT, un general del Ejército la llamó el primer informe formal del suceso (p. 2), pese al de 1950.",
+    "Carta del MIT del 6 de octubre de 1952 (pp. 3 y 4): la señal se siguió durante un minuto, la mitad en pleno giro, a 22 millas por minuto, y cruzó tres millas por delante de los cazas, no dos y media. Sitúa el primer contacto con los aviones en el rumbo 285 grados, al oeste; el mapa adjunto lo muestra al este, hacia los 105.",
+    "Tarjeta de Blue Book (p. 1), en un formulario de septiembre de 1963: un objeto, observación de radar en tierra, sin fotos, «Case is carried as Unidentified». Pone nueve minutos de duración, que es lo que el equipo siguió a los cazas, no a la señal."
+  ],
+  "evidence_en": [
+    "Letter from the team leader to Maj. Tuttle, September 27, 1950, copied in the report (file 1950-09-9616795, pp. 10 and 11): 1,200 mph figured \"conservatively\" and a turn of something more than 5 g. \"It gave an excellent radar echo which could not be mistaken for anything else.\" He adds that the echo implies a fairly large object, large enough that the pilots should have had a good chance to see it.",
+    "Interview of October 2, 1950 (pp. 10–14): an Army SCR-615-B radar in Building 24 at MIT; incident at 9:52 a.m., 1,320 mph, between 25,000 and 35,000 feet. The signal went no farther than 39 miles from the radar and merged with that of the fighters on both screens. The time varies by document: 9:45, 9:50 and 9:52.",
+    "The team leader's own list of uncertain points (p. 13): the time between the crossings, \"about one minute and fifteen seconds (assumed 1 minute)\"; the radius of the turn; and the exact direction of the two points, within 10 degrees.",
+    "The other two team members, an analyst and an electronics technician, added no data but said they had seen the signal on the screens (p. 14). The agent noted that the pilots' names were not known; what they said is recorded only through MIT.",
+    "Report of October 5, 1950 (p. 9): its subject line is \"Unconventional Aircraft,\" and it says \"no further investigation is being conducted.\" In November 1952, when forwarding the MIT letter, an Army general called it the first formal report on the incident (p. 2), despite the one from 1950.",
+    "MIT letter of October 6, 1952 (pp. 3 and 4): the signal was tracked for one minute, half of it in the turn, at 22 miles per minute, and crossed three miles ahead of the fighters, not two and a half. It places the first contact with the planes at a bearing of 285 degrees, to the west; the enclosed map shows it to the east, at about 105.",
+    "Blue Book card (p. 1), on a September 1963 form: one object, ground-radar observation, no photos, \"Case is carried as Unidentified.\" It gives a length of nine minutes, which is how long the team tracked the fighters, not the signal."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1950-09-9616795, «Provincetown, Mass.» (archive.org)",
+      "name_en": "Project Blue Book — file 1950-09-9616795, \"Provincetown, Mass.\" (archive.org)",
+      "url": "https://archive.org/details/1950-09-9616795-Provincetown-Mass",
+      "note": "15 páginas: tarjeta, p. 1; carta del MIT de 1952 y su mapa, pp. 3-5; reenvíos de 1952, pp. 2, 6 y 7; informe de la Oficina de Investigaciones Especiales de 1950, pp. 8-14; croquis, p. 15.",
+      "note_en": "15 pages: card, p. 1; 1952 MIT letter and its map, pp. 3–5; 1952 forwarding notes, pp. 2, 6 and 7; 1950 Office of Special Investigations report, pp. 8–14; sketch, p. 15."
+    },
+    {
+      "name": "J. Allen Hynek, The Hynek UFO Report (1977), «The Provincetown Baffler»",
+      "name_en": "J. Allen Hynek, The Hynek UFO Report (1977), \"The Provincetown Baffler\"",
+      "url": "https://archive.org/details/TheHynekUFOReport",
+      "note": "El astrónomo que asesoró a Blue Book reproduce la carta de 1950 (pp. 139-141). Escribe que los cazas iban al noreste y que nadie contactó al autor; el expediente dice noroeste y recoge su entrevista del 2 de octubre.",
+      "note_en": "The astronomer who advised Blue Book reproduces the 1950 letter (pp. 139–141). He has the fighters heading northeast and says no one contacted the author; the file says northwest and holds his interview of October 2."
+    },
+    {
+      "name": "AARO — «Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena» (noviembre de 2024), copia de la ODNI",
+      "name_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (November 2024), ODNI copy",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base que usa el porqué de la clase: la AARO cerró 174 casos antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver (p. 3).",
+      "note_en": "Base rate used by the class basis: AARO closed 174 cases before the report came out, all as ordinary objects; many others remain unresolved (p. 3)."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente propone qué produjo la señal. El informe de 1950 la llama «unidentified object» y no investiga más (p. 9); la carta del MIT de 1952 habla de «another aircraft signal» sin decir de cuál (p. 3), y la tarjeta la deja como «Unidentified» (p. 1). El equipo solo descartó la lluvia (p. 13). Eso no prueba nada contra una causa ordinaria: la vio un solo radar, no se filmó, su recorrido se dibujó de memoria y los pilotos avisados no vieron nada. Como tasa base, la AARO cerró 174 casos en 2024, todos como objetos convencionales, aunque muchos otros siguen sin resolver.",
+    "en": "No source proposes what produced the signal. The 1950 report calls it an \"unidentified object\" and investigates no further (p. 9); the 1952 MIT letter speaks of \"another aircraft signal\" without saying whose (p. 3), and the card leaves it \"Unidentified\" (p. 1). The team only ruled out rain (p. 13). None of that is evidence against an ordinary cause: a single radar saw it, it was not filmed, its path was drawn from memory and the pilots, though warned, saw nothing. As a base rate, AARO closed 174 cases in 2024, all as ordinary objects, though many others remain unresolved.",
+    "source": "Project Blue Book, expediente 1950-09-9616795 (pp. 1, 3, 9 y 13) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (noviembre de 2024), tasa base",
+    "source_en": "Project Blue Book, file 1950-09-9616795 (pp. 1, 3, 9 and 13) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (November 2024), base rate",
+    "url": "https://archive.org/details/1950-09-9616795-Provincetown-Mass"
+  },
+  "evidenceReviewed": "2026-12-23"
+}

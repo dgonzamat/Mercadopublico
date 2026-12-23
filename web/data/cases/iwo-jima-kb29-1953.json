@@ -1,0 +1,126 @@
+{
+  "id": "iwo-jima-kb29-1953",
+  "num": 756,
+  "name": "Iwo Jima · el radar de un avión cisterna capta algo que se acerca",
+  "seoTitle": "Iwo Jima 1953: el eco de radar que siguió a un KB-29",
+  "name_en": "Iwo Jima · a tanker plane's radar shows something closing in",
+  "seoTitle_en": "Iwo Jima 1953: the radar contact that trailed a KB-29",
+  "year_start": 1953,
+  "country": "JP",
+  "country_name": "Japón",
+  "flag": "🇯🇵",
+  "location": {
+    "lat": 25.15,
+    "lng": 141.2,
+    "place": "Al norte de Iwo Jima (hoy Iwo To), Japón",
+    "place_en": "North of Iwo Jima (today Iwo To), Japan",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "objectDetail": "optico",
+  "posterior": {
+    "mundano_natural": 0.6,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.04,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.27
+  },
+  "probability": 31,
+  "summary": "Una noche de junio de 1953, el radar de un KB-29, un avión cisterna de EE. UU., mostró tres veces en veinte minutos, cerca de la isla de Iwo Jima, algo que nadie llegó a ver con certeza en el cielo. En dos ocasiones pareció acercarse por detrás hasta media milla y desapareció. Un analista de la Fuerza Aérea sospechó de un eco del tiempo atmosférico, sin datos para comprobarlo, y Blue Book dejó el radar como no identificado. La fecha oficial es el 24 de junio, pero los propios documentos apuntan a que fue el 17 y a que el caso se archivó dos veces.",
+  "summary_en": "One night in June 1953, the radar of a KB-29, a U.S. tanker plane, showed something three times in twenty minutes, near the island of Iwo Jima, that no one could be sure of seeing in the sky. Twice it seemed to close in from behind to within half a mile, and then vanished. An Air Force analyst suspected a weather echo, with no data to check it, and Blue Book left the radar contact unidentified. The official date is June 24, but the documents themselves suggest that it happened on June 17 and that the case was filed twice.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/iwo-jima-kb29-1953-trazado.jpg",
+      "type": "image",
+      "title": "Croquis de la ruta del KB-29 y de los tres ecos de radar",
+      "title_en": "Sketch of the KB-29's route and the three radar contacts",
+      "description": "Croquis anexo al informe de inteligencia del 29 de junio de 1953. Las líneas continuas son la ruta del avión, que bajó hacia Iwo Jima y volvió al norte; las discontinuas, numeradas del 1 al 3, son los ecos que mostró su radar. Se dibujó después del vuelo: ese radar no tenía cámara.",
+      "description_en": "Sketch attached to the intelligence report of June 29, 1953. The solid lines are the plane's route, south to Iwo Jima and back north; the dashed lines, numbered 1 to 3, are the contacts its radar showed. It was drawn after the flight: that radar had no camera.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 45)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 45)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-06-6385428-IwoJima"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/iwo-jima-kb29-1953-bluebook.pdf",
+      "type": "pdf",
+      "fallbackUrl": "https://archive.org/details/1953-06-6385428-IwoJima",
+      "title": "Expediente de Blue Book de Iwo Jima: informe, croquis, cuestionario, mensajes y las dos tarjetas",
+      "title_en": "Blue Book file on Iwo Jima: report, sketches, questionnaire, messages and the two cards",
+      "description": "Dieciséis de las 70 páginas del expediente, en el orden del original. Son la tarjeta del 24 de junio y la del 17-18 de junio; el informe IR-1-53 con sus dos croquis y el comentario del mando; el cuestionario que rellenó el observador de radar; los mensajes de Tokio y de la base de Iwo Jima; las cartas que los enlazan, y la nota del analista. El resto son fotos de la pantalla de otro radar, repeticiones, un mensaje sobre un combate aéreo del 27 de junio y recortes sobre una bengala para fotografía nocturna.",
+      "description_en": "Sixteen of the file's 70 pages, in their original order. They are the card for June 24 and the one for June 17–18; report IR-1-53 with its two sketches and the command's comment; the questionnaire filled out by the radar observer; the messages from Tokyo and from the base on Iwo Jima; the letters that tie them together; and the analyst's note. The rest are photos of another radar's scope, duplicates, a message about an air combat on June 27 and clippings about a flare for night photography.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "En 1953 Iwo Jima era territorio japonés bajo administración de Estados Unidos, que la devolvió en 1968. Un KB-29, un bombardero B-29 convertido en avión cisterna, volaba de noche hacia la isla a unos 10.000 pies (3.000 m). El capitán George A. Peters iba a cargo del radar. El informe del destacamento, del 29 de junio, cuenta tres episodios entre las 22:30 y las 22:50, hora de Japón, con el cielo despejado.\n\nEn el primero, el avión estaba a unas 21 millas náuticas (40 km) al norte de la isla e iba hacia el sur. La pantalla mostró algo a unas 20 millas (32 km) por detrás, algo a la izquierda, que se acercó hasta media milla (800 m). El informe le calcula entre 600 y 800 millas por hora (970 a 1.290 km/h).\n\nDiez minutos después, el KB-29 había dado la vuelta sobre Iwo Jima y volaba de regreso hacia el norte. El radar detectó algo a unas 6 millas (10 km) por delante. Lo tuvo en pantalla minuto y medio, mientras se alejaba.\n\nA las 22:50 volvió a aparecer por detrás, a unas 15 millas (24 km). Se acercó en línea recta hasta media milla y desapareció. En ningún caso se le vio marcharse: dejaba de estar en la pantalla.\n\nSegún un mensaje enviado desde Tokio tras interrogar a Peters, otros cinco tripulantes confirmaron el eco en la pantalla del radar. Todos buscaron el objeto por las ventanillas. Solo un vigía dijo que quizá había visto, por muy poco tiempo, dos luces rojas y una blanca, durante el segundo episodio. El oficial que redactó el informe creyó que eran luces de Iwo Jima, que estaba muy cerca.\n\nPeters comprobó el equipo y descartó una interferencia. Al avión le dijeron que no se esperaba a ningún otro en la zona en unas dos horas, y la Marina respondió que tampoco tenía aviones allí. En el cuestionario del radar, Peters comparó la señal con la de los cazas a reacción que había visto otras veces, y anotó que también al mayor Edward Mays le pareció la de un caza.",
+  "whatHappened_en": "In 1953 Iwo Jima was Japanese territory under the administration of the United States, which returned it in 1968. A KB-29, a B-29 bomber converted into a tanker, was flying toward the island at night at about 10,000 feet. Capt. George A. Peters was operating the radar. The detachment's report, dated June 29, describes three episodes between 10:30 and 10:50 p.m. Japan time, in clear weather.\n\nIn the first, the plane was about 21 nautical miles north of the island and heading south. The scope showed something about 20 miles behind, slightly to the left, that closed to within half a mile. The report puts its speed at 600 to 800 miles per hour.\n\nTen minutes later, the KB-29 had turned over Iwo Jima and was flying back north. The radar picked up something about 6 miles ahead. It stayed on the scope for a minute and a half, moving away.\n\nAt 10:50 it appeared behind the plane again, about 15 miles away. It came straight in to half a mile and disappeared. It was never tracked leaving: each time it was simply gone from the scope.\n\nAccording to a message sent from Tokyo after Peters was questioned, five other crew members confirmed the contact on the radar scope. Everyone looked out for the object. Only one scanner said he might have seen, very briefly, two red lights and one white one, during the second episode. The officer who wrote the report believed they were lights on Iwo Jima, which was very close.\n\nPeters checked the set and ruled out interference. The plane was told that no other aircraft was due in the area for about two hours, and the Navy replied that it had none there either. In the radar questionnaire, Peters compared the signal to those of jet fighters he had seen on other occasions, and noted that Maj. Edward Mays also thought it looked like a fighter.",
+  "whyMatters": "El caso figura en las listas de «no identificados» con fecha del 24 de junio. Los papeles cuentan una historia distinta.\n\nEl mismo expediente guarda otro aviso con su propia tarjeta. A las 22:45 del 17 de junio, hora de Japón, un avión que hacía un vuelo de ida y vuelta desde la base de Yokota avisó a Iwo Jima por radio: tenía en el radar algo a 15 millas al norte de la isla. Más tarde, ya a 100 millas al norte, dijo que aquello parecía seguirlo, que se acercó a una milla y que se borró de la pantalla. Coinciden la hora, la ruta y la maniobra. Por la velocidad del KB-29, un cálculo lo sitúa a unas 107 millas náuticas al norte a la hora de ese último aviso.\n\nHay un indicio más. Cuando el centro de inteligencia técnica de la Fuerza Aérea, en Ohio, pidió los datos del suceso del 17 de junio, el mando de Tokio pasó la petición al capitán Peters, el del KB-29. El 24 de junio aparece solo como «fecha de la información» del informe, y de ahí pudo pasar a la tarjeta. El investigador Brad Sparks, autor de un catálogo de estos casos, llegó a lo mismo: Blue Book confundió las fechas y archivó dos veces el mismo vuelo.\n\nLa duplicación tuvo consecuencias. La única explicación técnica es una nota del 11 de septiembre: como el mensaje de Tokio describía el primer eco como «grande y borroso», el analista R. L. James pensó en un eco del tiempo atmosférico. Alguien añadió a mano que los datos del tiempo indicaban una posible inversión térmica, una capa de aire que desvía las ondas del radar. La nota habla de Peters y de su mensaje, pero la conclusión acabó en la otra tarjeta, que dice «propagación anómala». La del 24 de junio dice «no identificado».\n\nEsa explicación tampoco cierra el caso. James advirtió que no tenía datos suficientes. El cuestionario dice que la señal era igual a la de un avión, y niega que esa noche hubiera propagación anómala. En cambio, los propios datos se contradicen: recorrer casi 20 millas en los 15 segundos que da el informe exigiría más de 4.000 millas por hora, mientras que los tres minutos y medio que el mensaje da como máximo sí encajan con unas 600. Además, el radar no mostraba Iwo Jima ni la isla vecina de Kita Iwo, algo que los documentos anotan sin explicarlo.\n\nQueda un eco sin objeto a la vista ni otro radar que lo confirmara: el de aterrizaje de Iwo Jima no servía para eso. Ocurrió algo parecido en Okinawa dos años antes: [[kadena-okinawa-1951]].",
+  "whyMatters_en": "The case appears on lists of \"unknowns\" under the date of June 24. The papers tell a different story.\n\nThe same file holds another report with its own card. At 10:45 p.m. on June 17, Japan time, a plane on a round trip from Yokota Air Base radioed Iwo Jima: its radar was showing something 15 miles north of the island. Later, when it was 100 miles to the north, it said the thing seemed to be following it, closed to within a mile and vanished from the scope. The time, the route and the maneuver all match. A calculation from the KB-29's speed puts it about 107 nautical miles north at the time of that last message.\n\nThere is one more clue. When the Air Force's technical intelligence center in Ohio asked for details of the June 17 incident, the command in Tokyo passed the request to Capt. Peters, the man on the KB-29. June 24 appears only as the report's \"date of information,\" and may have been carried from there to the card. Researcher Brad Sparks, author of a catalog of these cases, reached the same view: Blue Book confused the dates and filed the same flight twice.\n\nThe duplication had consequences. The only technical explanation is a note dated September 11: because the message from Tokyo described the first contact as a \"large fuzzy blip,\" analyst R. L. James thought of a weather echo. Someone added by hand that weather data pointed to a possible inversion, a layer of air that bends radar waves. The note refers to Peters and his message, but its conclusion ended up on the other card, which says \"anomalous propagation.\" The June 24 card says \"unidentified.\"\n\nNor does that explanation settle the case. James warned that he did not have enough data. The questionnaire says the signal was the same as an aircraft's and that there was no anomalous propagation that night. On the other hand, the data contradict one another: covering nearly 20 miles in the 15 seconds the report gives would take more than 4,000 miles per hour, while the three and a half minutes the message gives as a maximum do fit a speed of about 600. The radar was also not showing Iwo Jima or the neighboring island of Kita Iwo, which the documents note without explaining.\n\nWhat remains is a radar contact with no object in sight and no other radar to confirm it: the landing radar on Iwo Jima was not capable of that. Something similar had happened on Okinawa two years earlier: [[kadena-okinawa-1951]].",
+  "evidence": [
+    "Informe IR-1-53 del teniente Stephen R. Foskin, 29 de junio de 1953 (p. 12): episodios a las 13:30, 13:40 y 13:50 GMT, con sus coordenadas, a 10.100 pies y 228 nudos; duraciones de 15 segundos, minuto y medio y 15 segundos. Velocidades de 600-800, 500 y 600 millas por hora.",
+    "Mensaje del mando de Tokio, de finales de junio o comienzos de julio (p. 67): eco «large fuzzy» que luego «appeared normal», medido a 480 nudos; se frenó al llegar a media milla. El segundo eco pasó de 3 a 15 millas por delante. Cada episodio duró tres minutos y medio como máximo. Cinco tripulantes más lo vieron en la pantalla, y en ella no aparecían Iwo Jima ni Kita Iwo Shima. Un vigía creyó ver dos luces rojas y una blanca; el comentario del mando al informe habla de una roja y una blanca (p. 23).",
+    "Cuestionario del capitán George A. Peters, 28 de agosto (pp. 6, 7 y 10): igual que un caza a reacción visto en otras ocasiones, señal rectangular que se hacía redonda al frenar, tamaño y velocidad variables, sin cámara. La fecha y la hora del suceso están en blanco.",
+    "Mensaje de la base de Iwo Jima sobre el 17 de junio (p. 49): aviso del avión a las 23:45, hora local K (13:45 GMT); a las 00:06, a 100 millas al norte; el radar de aterrizaje de la isla no captó nada. La tarjeta de ese aviso escribe 23:45 como hora GMT (p. 56).",
+    "Cadena de cartas (pp. 2-5 y 70): la petición del 25 de junio trata del suceso del 17; el mando de Tokio la remite el 14 de julio al «sighting officer, Captain Peters», que responde el 2 de septiembre. El mensaje con el interrogatorio de Peters (p. 67) lleva el mismo número de registro que el aviso del 17 de junio, T53-7292 (pp. 49 y 50), y una fecha a mano que parece «18 Jun 53».",
+    "Nota de R. L. James, 11 de septiembre de 1953 (p. 48): «Not enough data for analysis purposes»; el eco grande y borroso «tends to indicate a weather-type target». Al pie, a máquina: «No weather information available to ATIC». Debajo, a mano y con iniciales, se lee «Wx info. indicates inversion possibility due to weather», sin decir de dónde salieron esos datos.",
+    "Tarjeta del 24 de junio (p. 1): observación visual, luces de tierra; radar, «unidentified», corregido a mano. Tarjeta del 18 de junio (p. 56): propagación anómala, por la frase del eco «large fuzzy» y por cinco fotos de pantalla que no son del radar del KB-29.",
+    "Fotos de una pantalla de radar (entre las pp. 16 y 47, y expediente 1953-06-7275610), con fecha del 9 y del 18 de junio. El radar del KB-29 no tenía cámara (p. 10), así que son de otro equipo. Un analista vio en ellas efectos de propagación anómala (p. 51)."
+  ],
+  "evidence_en": [
+    "Report IR-1-53 by 1st Lt. Stephen R. Foskin, June 29, 1953 (p. 12): episodes at 1330, 1340 and 1350 GMT, with coordinates, at 10,100 feet and 228 knots; durations of 15 seconds, a minute and a half, and 15 seconds. Speeds of 600–800, 500 and 600 miles per hour.",
+    "Message from the command in Tokyo, late June or early July (p. 67): a \"large fuzzy blip\" that then \"appeared normal,\" timed at 480 knots; it slowed on reaching half a mile. The second contact went from 3 to 15 miles ahead. Each episode lasted three and a half minutes at most. Five other crew members saw it on the scope, which was not showing Iwo Jima or Kita Iwo Shima. One scanner thought he saw two red lights and one white; the command's comment on the report says one red and one white (p. 23).",
+    "Questionnaire by Capt. George A. Peters, August 28 (pp. 6, 7 and 10): same as jet fighters seen on other occasions, a rectangular signal that turned round as it slowed, variable size and speed, no camera. The date and time of the incident are left blank.",
+    "Message from the base on Iwo Jima about June 17 (p. 49): the plane reported at 11:45 p.m., local time K (1345 GMT); at 12:06 a.m. it was 100 miles north; the landing radar on the island picked up nothing. The card for that report gives 2345 as GMT (p. 56).",
+    "Chain of letters (pp. 2–5 and 70): the request of June 25 concerns the June 17 incident; the command in Tokyo forwards it on July 14 to the \"sighting officer, Captain Peters,\" who replies on September 2. The message reporting Peters's questioning (p. 67) carries the same registry number as the June 17 report, T53-7292 (pp. 49 and 50), and a handwritten date that looks like \"18 Jun 53.\"",
+    "Note by R. L. James, September 11, 1953 (p. 48): \"Not enough data for analysis purposes\"; the large, fuzzy target \"tends to indicate a weather-type target.\" A typed note at the foot says \"No weather information available to ATIC.\" Below it, a handwritten, initialed line reads \"Wx info. indicates inversion possibility due to weather,\" without saying where that information came from.",
+    "Card for June 24 (p. 1): visual observation, ground lights; radar, \"unidentified,\" corrected by hand. Card for June 18 (p. 56): anomalous propagation, based on the \"large fuzzy\" remark and on five scope photos that did not come from the KB-29's radar.",
+    "Photos of a radar scope (between pp. 16 and 47, and file 1953-06-7275610), dated June 9 and 18. The KB-29's radar had no camera (p. 10), so they come from another set. An analyst saw effects of anomalous propagation in them (p. 51)."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1953-06-6385428, «Iwo Jima» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-06-6385428, \"Iwo Jima\" (archive.org)",
+      "url": "https://archive.org/details/1953-06-6385428-IwoJima",
+      "note": "70 páginas. Tarjetas, pp. 1 y 56; cartas, pp. 2-5 y 70; cuestionario, pp. 6-11 y 13; informe IR-1-53, pp. 12, 23, 34 y 45; nota del analista, p. 48; mensajes, pp. 49, 50 y 67.",
+      "note_en": "70 pages. Cards, pp. 1 and 56; letters, pp. 2–5 and 70; questionnaire, pp. 6–11 and 13; report IR-1-53, pp. 12, 23, 34 and 45; analyst's note, p. 48; messages, pp. 49, 50 and 67."
+    },
+    {
+      "name": "Project Blue Book — expediente 1953-06-7275610, «Iwo Jima Island» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-06-7275610, \"Iwo Jima Island\" (archive.org)",
+      "url": "https://archive.org/details/1953-06-7275610-IwoJimaIsland-2605-",
+      "note": "29 páginas: portada con el número 2605 y la fecha del 18 de junio, y 28 fotos de la pantalla de un radar.",
+      "note_en": "29 pages: a cover sheet with the number 2605 and the date June 18, and 28 photos of a radar scope."
+    },
+    {
+      "name": "Brad Sparks, catálogo de no identificados de Project Blue Book, publicado por NICAP (versión 1.35, 2026)",
+      "name_en": "Brad Sparks, catalog of Project Blue Book unknowns, published by NICAP (version 1.35, 2026)",
+      "url": "https://www.nicap.org/bb/BB_Unknowns.pdf",
+      "note": "Entrada 975: fecha el caso en la noche del 17 al 18 de junio y dice que Blue Book confundió las fechas y duplicó el archivo.",
+      "note_en": "Entry 975: it dates the case to the night of June 17–18 and says Blue Book confused the dates and doubled the files."
+    },
+    {
+      "name": "Don Berliner, «The Bluebook Unknowns» (copia en textfiles.com)",
+      "name_en": "Don Berliner, \"The Bluebook Unknowns\" (copy at textfiles.com)",
+      "url": "https://mirror.cyberbits.eu/textfiles.com/ufo/SIGHTINGS/bbun5.txt",
+      "note": "Lo da por no identificado con fecha del 24 de junio.",
+      "note_en": "Lists it as an unknown, dated June 24."
+    }
+  ],
+  "classBasis": {
+    "es": "La única causa propuesta está en la nota de R. L. James (11 de septiembre de 1953, p. 48): el eco grande y borroso «tends to indicate a weather-type target»; una línea a mano habla de una posible inversión, aunque la nota dice que no había datos del tiempo, y la tarjeta gemela del 18 de junio concluye propagación anómala (p. 56). Es débil y discutida, no refutada: James dice que faltan datos; el cuestionario describe una señal igual a la de un avión y sin propagación anómala (p. 7), y la tarjeta del 24 de junio deja el radar como no identificado (p. 1). Las luces que quizá vio un vigía se atribuyeron a la isla (p. 12).",
+    "en": "The only proposed cause is in the note by R. L. James (September 11, 1953, p. 48): the large, fuzzy target \"tends to indicate a weather-type target\"; a handwritten line mentions a possible inversion, although the note says no weather data were available, and the twin card for June 18 concludes anomalous propagation (p. 56). It is weak and disputed, not refuted: James says data are lacking; the questionnaire describes a signal the same as an aircraft's, with no anomalous propagation (p. 7); and the June 24 card leaves the radar contact unidentified (p. 1). The lights one scanner may have seen were put down to the island (p. 12).",
+    "source": "Project Blue Book, expediente 1953-06-6385428 (nota de James, p. 48; tarjetas, pp. 1 y 56; cuestionario, p. 7; informe, p. 12)",
+    "source_en": "Project Blue Book, file 1953-06-6385428 (James's note, p. 48; cards, pp. 1 and 56; questionnaire, p. 7; report, p. 12)",
+    "url": "https://archive.org/details/1953-06-6385428-IwoJima"
+  },
+  "evidenceReviewed": "2026-12-23"
+}
