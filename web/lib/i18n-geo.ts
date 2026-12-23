@@ -42,6 +42,7 @@ const COUNTRY_EN: Record<string, string> = {
   Finlandia: "Finland",
   Francia: "France",
   Georgia: "Georgia",
+  Ruanda: "Rwanda",
   Grecia: "Greece",
   Guatemala: "Guatemala",
   Haití: "Haiti",

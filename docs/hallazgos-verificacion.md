@@ -1910,3 +1910,38 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | egede-serpiente-marina-1734 | atribución | MEDIA: el estudio de 2005 atribuye el dibujo a Hans Egede | no |
 | egede-serpiente-marina-1734 | ausencia | MEDIA: lugar y ausencia afirmados con más firmeza que la fuente | no |
 | egede-serpiente-marina-1734 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| continental-divide-1953 | omisión | MEDIA: en 1953 Blue Book escribió que la duración eliminaba una causa astronómica | no |
+| continental-divide-1953 | atribución | MEDIA: las 9 millas de los cuestionarios se daban como tomadas del radar | no |
+| continental-divide-1953 | cifra/hora | BAJA: puntos cardinales y nubosidad de los formularios | no |
+| continental-divide-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| artesia-globo-1951 | ausencia | MEDIA: «nadie informó» en más de un año; Ruppelt sugiere avisos anteriores | no |
+| artesia-globo-1951 | omisión | MEDIA: el administrador dijo que los objetos nunca pasaron entre ellos y el globo | no |
+| artesia-globo-1951 | cifra/hora | MEDIA: tamaño aparente del globo frente al límite del ojo | no |
+| artesia-globo-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| holloman-1948 | atribución | MEDIA: la respuesta del laboratorio se daba a la lista equivocada | no |
+| holloman-1948 | omisión | MEDIA: la opinión de que era de los más probables globos, la frase final del informe Grudge y la declaración de mayo | no |
+| holloman-1948 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| tyndall-1961 | atribución | MEDIA: lo que dijo Henson sobre los árboles, y un relato sin nombre atribuido a Elmore por deducción (ahora se dice) | no |
+| tyndall-1961 | omisión | MEDIA: el ángulo de Mallett, las respuestas de agosto y la cautela del piloto del F-102 | no |
+| tyndall-1961 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| naha-f94-1953 | omisión | ALTA: la persecución a 290 grados, 15 a la derecha de Venus | no |
+| naha-f94-1953 | cifra/hora | MEDIA: altitud del caza a las 21:45 | no |
+| naha-f94-1953 | atribución | MEDIA: el autor de la comparación con el La-11 | no |
+| naha-f94-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| erding-1952 | atribución | MEDIA: los 7.000 pies los atribuye el informe a los testigos y no están en sus declaraciones | no |
+| erding-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| hydrarchos-1845 | atribución | MEDIA: quién desarmó el montaje, y una «buena fe» que Lyell no escribe | no |
+| hydrarchos-1845 | omisión | MEDIA: la réplica de Koch a Lister, el desorden de Dresde y el juicio de Kellogg | no |
+| hydrarchos-1845 | ausencia | MEDIA: «siguió en los carteles» sin fuente | no |
+| hydrarchos-1845 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| gorila-montana-1902 | cifra/hora | MEDIA: las huellas eran del Mgahinga y no del Sabinyo | no |
+| gorila-montana-1902 | omisión | MEDIA: la reserva de Matschie sobre el pelo | no |
+| gorila-montana-1902 | visual | BAJA: Elliot 1913 citado sin figurar en las fuentes | no |
+| gorila-montana-1902 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| tagua-tagua-monstruo-1784 | atribución | MEDIA: Darwin solo vio la laguna de paso y remite a Gay | no |
+| tagua-tagua-monstruo-1784 | atribución | MEDIA: el dueño de la estancia salía solo de Wikipedia; pasa a encomendero, con documento | no |
+| tagua-tagua-monstruo-1784 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |
+| hodag-1893 | atribución | ALTA: la confesión de Shepard no está en la fuente citada | no |
+| hodag-1893 | atribución | MEDIA: el cobertizo de la casa confundido con la carpa de la feria | no |
+| hodag-1893 | omisión | MEDIA: dos notas de 1894 sin Shepard | no |
+| hodag-1893 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó entera la prosa en español, sin hallazgos de comprensión | no |

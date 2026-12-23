@@ -158,7 +158,9 @@ Segunda tanda del 23 dic 2026, con ficha: Terre Haute 1951 (762, `1951-10-701105
 
 Tercera tanda del 23 dic 2026, con ficha: Goose Bay 1948 (772, `1948-10-6387484`), Keflavik 1952 (773, `1952-03-6310730`), Los Álamos 1952 (774, `1952-07-8580642`), Casablanca 1952 (775, `1952-07-7482181`), Osceola 1952 (776, `1952-07-6989160`, `7274638` y `7274783`) y Columbus 1954 (777, `1954-06-8714073`). Los críptidos 778-781 están en `inventario-criptidos.md`.
 
-El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 340 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Goose Bay (oct 1948, `1948-10-6387484`, radar), Keflavik (mar 1952, `1952-03-6310730`, radar), Osceola (jul 1952, `7274638` y `7274783`, con fotos de radar), Los Alamos (jul 1952, `8580642`), base de Nouasseur (jul 1952, `7482181`), Columbus (23 jun 1954, `1954-06-8714073`), Rapid City (jul 1952), Tyndall (may 1961, `8684555`, probable Venus), Hickam (ene 1949), Holloman (abr 1948) y Nouasseur (mar 1953).
+Cuarta tanda del 23 dic 2026, con ficha: Continental Divide 1953 (782, `1953-01-9545247`), Artesia 1951 (783, `1952-01-6309903`), Holloman 1948 (784, `1948-04-9670311` y `9670313`), Tyndall 1961 (785, `1961-05-8684555`), Naha 1953 (786, `1953-02-9551193`) y Erding 1952 (787, `1952-10-9169463`). Los críptidos 788-791 están en `inventario-criptidos.md`.
+
+El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 340 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Rapid City (jul 1952, `8580672`), Hickam (ene 1949, `6792163`), Suwon (ene 1953, `9544858`), Misawa (ene 1953, `9543791`, F-94 con radar) y Clark (nov 1948, `6387673`).
 
 ## Barrido diario del 22 dic 2026
 

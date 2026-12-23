@@ -17,7 +17,8 @@
     { "id": "pterosaurios_vivos", "es": "Pterosaurios vivos", "en": "Living pterosaurs", "origin": "living pterosaurs (Wikipedia: Ropen; Kongamato)" },
     { "id": "gigantes", "es": "Gigantes", "en": "Giants", "origin": "giants and giant hoaxes (Wikipedia: Cardiff Giant; Solid Muldoon; Lovelock Cave)" },
     { "id": "gente_pequena", "es": "Gente pequeña", "en": "Little people", "origin": "little people (Wikipedia: Little people (mythology), que incluye el jenglot en su lista)" },
-    { "id": "sirenas", "es": "Sirenas y tritones", "en": "Merbeings", "origin": "merbeings (Hall, Coleman y Goudsward, Merbeings, 2023)" }
+    { "id": "sirenas", "es": "Sirenas y tritones", "en": "Merbeings", "origin": "merbeings (Hall, Coleman y Goudsward, Merbeings, 2023)" },
+    { "id": "criaturas_lenadores", "es": "Criaturas del folclore leñador", "en": "Fearsome critters", "origin": "fearsome critters (Tryon, Fearsome Critters, 1939; Cox, Fearsome Creatures of the Lumberwoods, 1910)" }
   ],
   "creatures": [
     { "id": "bigfoot", "group": "hominidos", "es": "Bigfoot", "en": "Bigfoot" },
@@ -72,6 +73,10 @@
     { "id": "almasty", "group": "hominidos", "es": "Almasty (abnauayu)", "en": "Almasty (abnauayu)" },
     { "id": "dragon-de-komodo", "group": "descubiertos", "es": "Dragón de Komodo", "en": "Komodo dragon" },
     { "id": "milodon", "group": "supervivientes_fosiles", "es": "Milodón de Última Esperanza", "en": "Última Esperanza ground sloth" },
-    { "id": "serpiente-egede", "group": "serpientes_marinas", "es": "Serpiente marina de Egede", "en": "Egede's sea serpent" }
+    { "id": "serpiente-egede", "group": "serpientes_marinas", "es": "Serpiente marina de Egede", "en": "Egede's sea serpent" },
+    { "id": "hydrarchos", "group": "serpientes_marinas", "es": "Hydrarchos", "en": "Hydrarchos" },
+    { "id": "gorila-montana", "group": "descubiertos", "es": "Gorila de montaña", "en": "Mountain gorilla" },
+    { "id": "monstruo-tagua-tagua", "group": "lacustres", "es": "Monstruo de Tagua Tagua", "en": "Tagua Tagua monster" },
+    { "id": "hodag", "group": "criaturas_lenadores", "es": "Hodag", "en": "Hodag" }
   ]
 }
