@@ -8,6 +8,7 @@
     { "id": "felinos", "es": "Grandes felinos fuera de su zona", "en": "Alien big cats", "origin": "alien big cats" },
     { "id": "lazaro", "es": "Taxones Lázaro", "en": "Lazarus taxa", "origin": "Lazarus taxa" },
     { "id": "extintos_recientes", "es": "Supervivencias de especies extintas", "en": "Survivals of recently extinct species", "origin": "survivals of recently extinct species (Eberhart, Journal of Scientific Exploration 19(1), 2005, p. 106): especies extintas en tiempos históricos que se siguen avistando sin que reaparezcan" },
+    { "id": "supervivientes_fosiles", "es": "Supervivientes de la prehistoria", "en": "Prehistoric survivors", "origin": "prehistoric survivors (Houran y Champagne, Journal of Scientific Exploration 40(1), 2026, p. 1; Naish, Tetrapod Zoology, abril de 2019, «prehistoric survivor paradigm»)" },
     { "id": "descubiertos", "es": "Especies descubiertas", "en": "Discovered species", "origin": "former cryptids confirmed as species, or known to science only from remains until seen alive (okapi, giant squid, mountain gorilla)" },
     { "id": "chupacabras", "es": "Chupacabras", "en": "Chupacabras", "origin": "chupacabra" },
     { "id": "bestias_devoradoras", "es": "Bestias devoradoras", "en": "Man-eating beasts", "origin": "bêtes féroces ou dévorantes, término de la historiografía de los ataques a personas en Francia (siglos XVII-XVIII), citado por Pelissier 2024 (4 dic 2026, decisión del dueño)" },
@@ -67,6 +68,10 @@
     { "id": "hombre-hielo-minnesota", "group": "hominidos", "es": "Hombre de hielo de Minnesota", "en": "Minnesota Iceman" },
     { "id": "cadborosaurus", "group": "serpientes_marinas", "es": "Cadborosaurus (Caddy)", "en": "Cadborosaurus (Caddy)" },
     { "id": "diablo-de-jersey", "group": "humanoides_alados", "es": "Diablo de Jersey", "en": "Jersey Devil" },
-    { "id": "monstruo-moores-beach", "group": "globsters", "es": "Monstruo de Moore's Beach", "en": "Moore's Beach monster" }
+    { "id": "monstruo-moores-beach", "group": "globsters", "es": "Monstruo de Moore's Beach", "en": "Moore's Beach monster" },
+    { "id": "almasty", "group": "hominidos", "es": "Almasty (abnauayu)", "en": "Almasty (abnauayu)" },
+    { "id": "dragon-de-komodo", "group": "descubiertos", "es": "Dragón de Komodo", "en": "Komodo dragon" },
+    { "id": "milodon", "group": "supervivientes_fosiles", "es": "Milodón de Última Esperanza", "en": "Última Esperanza ground sloth" },
+    { "id": "serpiente-egede", "group": "serpientes_marinas", "es": "Serpiente marina de Egede", "en": "Egede's sea serpent" }
   ]
 }

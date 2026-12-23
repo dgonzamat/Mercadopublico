@@ -1,0 +1,140 @@
+{
+  "id": "osceola-radar-1952",
+  "num": 776,
+  "name": "Osceola · objetos en el radar que un caza no pudo interceptar",
+  "seoTitle": "Ovnis en el radar de Osceola, Wisconsin, 1952",
+  "name_en": "Osceola · radar objects a fighter could not intercept",
+  "seoTitle_en": "UFOs on the Osceola radar, Wisconsin, 1952",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 45.25,
+    "lng": -92.63,
+    "place": "Estación de radar de Osceola, Wisconsin, EE. UU.",
+    "place_en": "Osceola radar station, Wisconsin, U.S.",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "objectDetail": "optico",
+  "posterior": {
+    "mundano_natural": 0.66,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.25
+  },
+  "probability": 28,
+  "summary": "La madrugada del 29 de julio de 1952, el radar militar de Osceola, en Wisconsin, mostró durante una hora grupos de hasta diez objetos lentos al este de Mineápolis y Saint Paul, y uno grande que los operadores calcularon a 600 nudos. El piloto de un caza F-51 enviado a buscarlos vio algo parecido a estrellas fugaces y no pudo interceptar nada. Se conservan once fotos de la pantalla. La Fuerza Aérea pensó en reflejos del terreno causados por el estado del aire, admitió que no podía asegurarlo y dejó el caso como desconocido.",
+  "summary_en": "In the early hours of July 29, 1952, the military radar at Osceola, Wisconsin, spent an hour showing groups of up to ten slow objects east of Minneapolis and St. Paul, plus a large one that the operators clocked at 600 knots. The pilot of an F-51 fighter sent to look for them saw what resembled shooting stars and could not intercept anything. Eleven photos of the scope survive. The Air Force suspected echoes from the ground caused by the state of the air, conceded that it could not be sure and left the case as unknown.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/osceola-radar-1952-pantalla.jpg",
+      "type": "image",
+      "title": "El objeto grande en la pantalla del radar, 29 de julio de 1952",
+      "title_en": "The large object on the radar scope, July 29, 1952",
+      "description": "Primera y última de las ocho fotos del objeto grande, puestas aquí una al lado de la otra. El centro es la estación, el norte queda arriba y el borde está a 50 millas náuticas. El círculo dibujado a mano marca el objeto: primero al sur, después al sudeste. El reloj, en hora de Greenwich, señala entre las 8:20 y las 8:30, o sea, entre las 2:20 y las 2:30 en Wisconsin. Las tachaduras negras son del original.",
+      "description_en": "First and last of the eight photos of the large object, placed side by side here. The center is the station, north is up and the edge is 50 nautical miles away. The hand-drawn circle marks the object: first to the south, then to the southeast. The clock, on Greenwich time, reads between 8:20 and 8:30, which is 2:20 to 2:30 a.m. in Wisconsin. The black redactions are in the original.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (legajo 1731, pp. 8 y 11)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (file 1731, pp. 8 and 11)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-07-7274783-Osceola-Wisconsin-1731-"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/osceola-radar-1952-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente de Osceola: informe, declaración de los operadores, análisis y fotos",
+      "title_en": "Osceola file: report, operators' statement, analysis and photos",
+      "description": "Diez de las 39 páginas del expediente, en orden de lectura, y dos láminas con las once fotos de la pantalla. Incluye la tarjeta de Blue Book, el informe del comandante, la declaración de los dos operadores, el mensaje del 30 de julio, el análisis del radar, el resumen con la conclusión y una nota de 1954 que trata del suceso del 25 de julio. El resto son copias y los demás papeles de ese otro suceso. Los nombres están tachados en el original.",
+      "description_en": "Ten of the file's 39 pages, in reading order, plus two sheets with the eleven photos of the scope. It includes the Blue Book card, the commander's report, the statement by the two operators, the July 30 message, the radar analysis, the summary with the conclusion and a 1954 note about the event of July 25. The rest are duplicates and the other papers of that separate event. The names are blacked out in the original.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-07-6989160-OSCEALA-WISCONSIN"
+    }
+  ],
+  "whatHappened": "La estación de radar de Osceola, en el oeste de Wisconsin, vigilaba el cielo de Mineápolis y Saint Paul, las llamadas Ciudades Gemelas. La atendía un escuadrón de la Fuerza Aérea. La madrugada del martes 29 de julio de 1952 recibió un aviso del Cuerpo de Observadores Terrestres, una red de vigías voluntarios, que hablaba de un objeto inusual. Los operadores inclinaron la antena y se pusieron a buscarlo.\n\nA la 1:30 empezaron a aparecer puntos en la pantalla, un poco al este de las Ciudades Gemelas. Avanzaban hacia el sudeste a 50 o 60 nudos, unos 100 km/h. Llegó a haber diez a la vez, en un grupo suelto. Recorrían unas 30 millas y se apagaban, y antes de que desapareciera un grupo ya había salido otro. Cada punto llevaba su propio rumbo y algunos giraban, aunque a veces dos o tres parecían volar juntos. Así siguieron durante una hora.\n\nEn ese tiempo surgió también un punto más grande y bien definido. Apareció al sur de la estación, a 19 millas; en menos de un minuto se había desplazado hacia el este, según los dos operadores, y siguió unas 70 millas más hasta desvanecerse. Las velocidades que constan no son iguales. El informe del escuadrón pone 600 nudos (1.110 km/h) y el mensaje enviado al día siguiente, 600 millas por hora (965 km/h). Los operadores escribieron «más de 600» millas por hora. Una cámara fotografió la pantalla: ocho tomas del punto grande y tres de los grupos.\n\nPara averiguar qué era aquello despegó un caza F-51 del escuadrón 109, con base en el aeropuerto de Mineápolis. Los controladores lo guiaron hacia los puntos. Según la declaración de los operadores, el piloto vio en varias ocasiones «lo que parecían estrellas fugaces o cometas con cola». Había tantos puntos que le pidieron patrullar la zona, y allí vio uno o dos más. Calculó que estaban a unos 125.000 pies (38 km), muy por encima de cualquier avión. No logró interceptar ni identificar nada.\n\nEl 7 de agosto, los dos operadores, tenientes primeros con seis años de experiencia uno y tres meses el otro, firmaron una declaración conjunta. Decían que no había mal tiempo en la zona ni interferencias electrónicas. Su comandante, el teniente coronel Willard L. Worden, envió el informe con esa misma fecha. Escribió que había «cierta correlación» entre el radar y lo visto por el piloto: la misma zona y la misma hora.\n\nEl Centro de Inteligencia Técnica Aérea, del que dependía el Proyecto Blue Book, recibió las fotos. El 18 de septiembre, el capitán R. L. James respondió que el propio informe apuntaba a una propagación anómala. Se llama así a lo que ocurre cuando capas de aire de distinta temperatura y humedad doblan las ondas del radar y le hacen ver cosas del suelo que normalmente no ve. Eso no explicaría el movimiento, añadió, a menos que cada objeto del suelo se viera solo en algunas vueltas de la antena y el punto pareciera saltar de uno a otro. «No se puede hacer un análisis firme», concluyó, y anotó que ayudaría tener datos del tiempo. El resumen de Blue Book copió ese juicio y terminó con una palabra: «Desconocido».",
+  "whatHappened_en": "The radar station at Osceola, in western Wisconsin, watched the skies over Minneapolis and St. Paul, the Twin Cities. An Air Force squadron ran it. In the early hours of Tuesday, July 29, 1952, it received word of an unusual object from the Ground Observer Corps, a network of volunteer spotters. The operators tilted the antenna and began to look for it.\n\nAt 1:30 a.m., spots began to show up on the scope a little east of the Twin Cities. They were moving southeast at 50 to 60 knots, around 60 to 70 miles per hour. There were as many as ten at once, in a loose cluster. They would travel about 30 miles and fade, and before one group had disappeared another had come up. Each spot kept its own heading and some turned, although at times two or three seemed to be flying together. This went on for an hour.\n\nDuring that time a larger, sharply defined spot also came up. It appeared south of the station, 19 miles out; in less than a minute it had shifted east, according to the two operators, and it went on for about 70 miles before fading. The recorded speeds differ. The squadron's report gives 600 knots (690 miles per hour) and the message sent the next day, 600 miles per hour. The operators wrote \"over 600\" miles per hour. A camera photographed the scope: eight shots of the large spot and three of the groups.\n\nTo find out what it was, an F-51 fighter took off from the 109th squadron, based at the Minneapolis airport. The controllers guided it toward the spots. According to the operators' statement, the pilot on several occasions observed \"what appeared to be shooting stars or comets with tails.\" There were so many spots that he was asked to patrol the area, and there he saw one or two more. He judged them to be at about 125,000 feet, far above any airplane. He was unable to intercept or identify anything.\n\nOn August 7, the two operators, first lieutenants, one with six years of experience and the other with three months, signed a joint statement. They said there was no weather in the area and no electronic interference. Their commander, Lt. Col. Willard L. Worden, sent in his report with the same date. He wrote that there was \"some correlation\" between the radar and what the pilot saw: the same area at the same time.\n\nThe Air Technical Intelligence Center, the parent body of Project Blue Book, received the photos. On September 18, Capt. R. L. James replied that the report itself pointed to anomalous propagation. That is what happens when layers of air with different temperature and humidity bend radar waves and make the set pick up things on the ground that it does not normally see. This would not explain the movement, he added, unless each ground object showed up only on some turns of the antenna, so that the spot seemed to jump from one to another. \"A firm analysis cannot be made,\" he concluded, noting that weather data would help. The Blue Book summary copied that judgment and ended with one word: \"Unknown.\"",
+  "whyMatters": "El caso conserva algo poco común: la pantalla fotografiada, con un reloj y la fecha al lado. Las fotos demuestran que los puntos existieron y cuándo. Los grupos aparecen hacia la 1:43 y el punto grande, entre las 2:20 y las 2:30, dentro de la hora que dio el informe.\n\nTambién permiten revisar la velocidad. Según una medición hecha para este caso sobre las ocho tomas del punto grande, avanzó unas 24 millas náuticas en algo más de tres minutos. Eso da una media de unos 440 nudos (810 km/h), por debajo de los 600 anotados y al alcance de un reactor de entonces. Las posiciones avanzan siempre en el mismo sentido, y los operadores hablaron de un trazo continuo, algo difícil de lograr con ecos del suelo que se encienden por turnos, como los que proponía James. El reloj se lee con cierto margen, de modo que la medida orienta y no prueba.\n\nContra la explicación de James pesa un dato de la declaración. Los operadores habían levantado la antena cinco grados precisamente para quitar de la pantalla la propagación anómala, y aun así los puntos seguían ahí. Al aparecer el objeto grande la tenían a nueve. El mismo escuadrón, sin embargo, escribió en su informe que esa propagación impedía medir la altura de los objetos. Los datos meteorológicos que el capitán echaba en falta no figuran entre los papeles, y los vientos en altura se anotaron como desconocidos.\n\nLo que vio el piloto encaja mal con el radar. Unas estrellas fugaces a gran altura no son puntos que avanzan a 50 nudos durante media hora. La explicación más sencilla estaba ya en los archivos de Blue Book: un civil de Saint Paul, que había visto dos luces horas antes esa noche, sugirió que parte de lo captado podían ser meteoros de las Delta Acuáridas y las Perseidas, dos lluvias activas a finales de julio. Los papeles tampoco se ponen de acuerdo sobre el vuelo. Los operadores lo sitúan a 25.000 pies y el informe, entre 6.000 y 10.000.\n\nEntre los papeles hay otro suceso que se confunde con este. El 25 de julio, el mismo radar había mostrado objetos a más de 14.000 nudos, y James los atribuyó sobre todo a la interferencia de otro radar, quizá el de Elkhorn, también en Wisconsin. A esa noche se refiere una nota de 1954 archivada con el caso, porque cita el informe del 1 de agosto, que es el del día 25. En ella el centro técnico niega la relación entre lo visto y lo captado por el radar, y atribuye parte de los puntos a objetos fijos del suelo. No es un dictamen sobre la noche del 29.\n\nTodo ocurrió pocos días después de que los radares de la capital mostraran sus propios intrusos, [[washington-dc-1952]]. El mismo 29 de julio, la Fuerza Aérea habló en público de las inversiones de temperatura, un fenómeno de la misma familia que el que James señaló en Osceola.",
+  "whyMatters_en": "The case preserves something uncommon: the scope itself, photographed with a clock and the date beside it. The photos show that the spots were there, and when. The groups appear at around 1:43 a.m. and the large spot between 2:20 and 2:30, within the hour given in the report.\n\nThey also allow the speed to be checked. By a measurement made for this case on the eight shots of the large spot, it covered some 24 nautical miles in a little over three minutes. That averages about 440 knots (505 miles per hour), below the 600 on record and within reach of a jet of the day. The positions always advance in the same direction, and the operators spoke of a continuous track, which is hard to get from ground echoes lighting up by turns, as James proposed. The clock can be read only to within a fraction of a minute, so the measurement is a guide and not proof.\n\nOne detail in the statement weighs against James's explanation. The operators had raised the antenna to five degrees precisely to clear anomalous propagation from the scope, and the spots were still there. When the large object appeared, it was at nine. Yet the same squadron wrote in its report that this propagation kept it from measuring the height of the objects. The weather data the captain said would help is not among the papers, and the winds aloft were entered as unknown.\n\nWhat the pilot saw is a poor match for the radar. Shooting stars at great height are not spots moving at 50 knots for half an hour. The simplest explanation was already in Blue Book's own files: a civilian in St. Paul, who had seen two lights earlier that night, suggested that some of what was picked up could be meteors from the Delta Aquariids and the Perseids, two showers active in late July. The papers do not agree on the flight either. The operators put it at 25,000 feet and the report between 6,000 and 10,000.\n\nThe papers include another event that is easily confused with this one. On July 25 the same radar had shown objects at more than 14,000 knots, and James put them down mainly to interference from another radar, possibly the one at Elkhorn, also in Wisconsin. A 1954 note filed with the case refers to that night, because it cites the August 1 report, which is the one on July 25. In it the technical center denies any connection between the sighting and the radar, and puts some of the spots down to fixed objects on the ground. It is not a ruling on the night of July 29.\n\nIt all happened a few days after radars in the nation's capital had shown intruders of their own, [[washington-dc-1952]]. On that same July 29, the Air Force spoke publicly about temperature inversions, a phenomenon of the same family as the one James pointed to at Osceola.",
+  "evidence": [
+    "Mensaje del escuadrón de radar 674, 30 de julio de 1952 (p. 2 del expediente, cuyos números se citan aquí): objetos captados por medios electrónicos el 29 a la 1:30, tamaño variable, velocidad máxima de 600 millas por hora, cielo despejado, un avión del escuadrón 109 en el aire.",
+    "Informe 3-52 del teniente coronel Worden, 7 de agosto (pp. 39, 4 y 3): de 1:30 a 2:30; radar AN/CPS-6B con lecturas normales; los puntos salían de 20 a 30 millas náuticas al sudoeste y sur de la estación y se apagaban a 30 al sudeste. No aparecían en el indicador de altura «due to anonymous propagation» (así en el original).",
+    "Declaración conjunta de los dos operadores, 7 de agosto (p. 37): grupos a 50 o 60 nudos; objeto grande a 185 grados y 19 millas, y en menos de un minuto a 165 grados y 21 millas. Antena a 5 grados para los grupos y a 9 para el grande.",
+    "El caza: los operadores sitúan al piloto a 25.000 pies (p. 37); el informe, entre 6.000 y 10.000, de 50 a 70 millas náuticas al sur y sudsudeste (p. 3). Esa segunda frase es casi igual a la del informe sobre el 25 de julio (p. 13). No hay declaración del piloto entre los papeles.",
+    "Once fotos de la pantalla con el rótulo «29 JULY» (legajo 1731): tres de los grupos (pp. 5 a 7) y ocho del objeto grande (pp. 2 a 4 y 8 a 12). El reloj está en hora de Greenwich, seis horas por delante de la local. Una hoja del expediente (p. 24) remite además a una película de 16 mm del caso, guardada en el archivo audiovisual.",
+    "Medición hecha para este caso: posición del punto respecto de los anillos de distancia (cada 10 millas náuticas) y de los radios (cada 10 grados), y giro del minutero entre la primera y la última foto (unos 3,3 minutos). Del rumbo 183 a 18 o 19 millas al rumbo 129 a unas 30. Margen aproximado: 390 a 500 nudos.",
+    "Análisis del capitán James, 18 de septiembre de 1952 (p. 35): propagación anómala posible, «A firm analysis cannot be made». Resumen de Blue Book (pp. 12 y 23) y tarjeta (p. 1): «Unknown».",
+    "Aviso de Saint Paul, 28 de julio, hacia las 21:30 y las 23:00: dos luces que Blue Book consideró meteoros probables. Su informe, del 9 de agosto, dice que el escuadrón 109 envió esa noche un T-33; el de Osceola dice un F-51."
+  ],
+  "evidence_en": [
+    "Message from the 674th radar squadron, July 30, 1952 (p. 2 of the file, whose numbers are cited here): objects picked up by electronic means on the 29th at 1:30 a.m., varying size, top speed 600 miles per hour, clear sky, one aircraft from the 109th squadron in the air.",
+    "Report 3-52 by Lt. Col. Worden, August 7 (pp. 39, 4 and 3): from 1:30 to 2:30; AN/CPS-6B radar with normal readings; the spots came up 20 to 30 nautical miles southwest to south of the station and faded 30 miles to the southeast. They did not show on the height indicator \"due to anonymous propagation\" (as in the original).",
+    "Joint statement by the two operators, August 7 (p. 37): groups at 50 to 60 knots; large object at 185 degrees and 19 miles, and in less than a minute at 165 degrees and 21 miles. Antenna at 5 degrees for the groups and 9 for the large one.",
+    "The fighter: the operators put the pilot at 25,000 feet (p. 37); the report, between 6,000 and 10,000, 50 to 70 nautical miles south and south-southeast (p. 3). That second sentence is almost identical to one in the report on July 25 (p. 13). There is no statement by the pilot among the papers.",
+    "Eleven photos of the scope labeled \"29 JULY\" (file 1731): three of the groups (pp. 5–7) and eight of the large object (pp. 2–4 and 8–12). The clock is on Greenwich time, six hours ahead of local time. A sheet in the file (p. 24) also points to a 16 mm film of the case, held by the audiovisual archives.",
+    "Measurement made for this case: position of the spot against the range rings (every 10 nautical miles) and the radial lines (every 10 degrees), and the turn of the minute hand between the first and last photo (about 3.3 minutes). From bearing 183 at 18 or 19 miles to bearing 129 at about 30. Approximate margin: 390 to 500 knots.",
+    "Analysis by Capt. James, September 18, 1952 (p. 35): anomalous propagation possible, \"A firm analysis cannot be made.\" Blue Book summary (pp. 12 and 23) and card (p. 1): \"Unknown.\"",
+    "Report from St. Paul, July 28, at about 9:30 and 11:00 p.m.: two lights that Blue Book considered probable meteors. The report on it, dated August 9, says the 109th squadron sent up a T-33 that night; the Osceola report says an F-51."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1952-07-6989160, «Osceala, Wisconsin» (archive.org)",
+      "name_en": "Project Blue Book — file 1952-07-6989160, \"Osceala, Wisconsin\" (archive.org)",
+      "url": "https://archive.org/details/1952-07-6989160-OSCEALA-WISCONSIN",
+      "note": "39 páginas, desordenadas. El suceso del 29 de julio: pp. 1 a 4, 12, 17, 23 a 29, 31 a 33, 35 y 37 a 39. El del 25 de julio: pp. 5 a 11, 13 a 16, 18 a 21, 30, 34 y 36.",
+      "note_en": "39 pages, out of order. The July 29 event: pp. 1–4, 12, 17, 23–29, 31–33, 35 and 37–39. The July 25 event: pp. 5–11, 13–16, 18–21, 30, 34 and 36."
+    },
+    {
+      "name": "Project Blue Book — legajo 1731, fotos de la pantalla, 29 de julio de 1952 (archive.org)",
+      "name_en": "Project Blue Book — file 1731, scope photos, July 29, 1952 (archive.org)",
+      "url": "https://archive.org/details/1952-07-7274783-Osceola-Wisconsin-1731-",
+      "note": "Carátula y once fotos. No figuran las anotaciones del reverso que menciona el informe.",
+      "note_en": "Cover sheet and eleven photos. The notes on the back mentioned in the report are not shown."
+    },
+    {
+      "name": "Project Blue Book — legajo 1619, fotos de la pantalla, 25 de julio de 1952 (archive.org)",
+      "name_en": "Project Blue Book — file 1619, scope photos, July 25, 1952 (archive.org)",
+      "url": "https://archive.org/details/1952-07-7274638-Osceola-Wisconsin-1619-",
+      "note": "Trece fotos del otro suceso, cuatro noches antes.",
+      "note_en": "Thirteen photos of the other event, four nights earlier."
+    },
+    {
+      "name": "Project Blue Book — expediente 1952-07-6987638, «St. Paul, Minn.» (archive.org)",
+      "name_en": "Project Blue Book — file 1952-07-6987638, \"St. Paul, Minn.\" (archive.org)",
+      "url": "https://archive.org/details/1952-07-6987638-ST-PAUL-MINN--ILLEGIBLE-",
+      "note": "Informe de la 31.ª División Aérea del 9 de agosto (pp. 8 a 10): el observador propone que lo captado más tarde por el radar podían ser meteoros. Tarjeta, p. 1.",
+      "note_en": "31st Air Division report of August 9 (pp. 8–10): the observer suggests that what the radar picked up later might be meteors. Card, p. 1."
+    },
+    {
+      "name": "Don Berliner, lista de casos no identificados de Blue Book (NICAP)",
+      "name_en": "Don Berliner, list of Blue Book unknowns (NICAP)",
+      "url": "http://www.nicap.org/bluebook/unknowns.htm",
+      "note": "Resume el caso y dice que el piloto confirmó uno de los objetos; según el expediente, vio algo parecido a estrellas fugaces.",
+      "note_en": "Summarizes the case and says the pilot confirmed one target; according to the file, he saw what looked like shooting stars."
+    },
+    {
+      "name": "NASA, «Delta Aquariids»",
+      "name_en": "NASA, \"Delta Aquariids\"",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/delta-aquariids/",
+      "note": "Lluvia activa de mediados de julio a finales de agosto, con el máximo a finales de julio.",
+      "note_en": "Shower active from mid-July to late August, peaking near the end of July."
+    }
+  ],
+  "classBasis": {
+    "es": "El análisis del 18 de septiembre de 1952 (p. 35) dice que la propagación anómala afectaba al radar y permitía captar objetos del suelo. La clase cubre solo el radar. A favor: el informe del escuadrón la reconoce en el indicador de altura. En contra: el propio análisis dice que no explica el movimiento salvo que cada objeto se viera a ratos, que no cabe una conclusión firme, y la tarjeta marca «Unknown»; los operadores habían subido la antena para evitarla, y el punto grande avanza en el mismo sentido en las ocho fotos. Un observador de Saint Paul sugirió que parte de lo captado por el radar eran meteoros; esa causa encaja mejor con lo que vio el piloto.",
+    "en": "The analysis of September 18, 1952 (p. 35) says that anomalous propagation was affecting the radar and allowed ground objects to be picked up. The class covers only the radar. In favor: the squadron's report acknowledges it on the height indicator. Against: the analysis itself says it does not explain the movement unless each object showed up only at times, and that no firm conclusion is possible, and the card is marked \"Unknown\"; the operators had raised the antenna to avoid it, and the large blip moves steadily in the same direction across the eight photos. An observer in St. Paul suggested that some of what the radar picked up was meteors; that cause fits better with what the pilot saw.",
+    "source": "Project Blue Book, expediente 1952-07-6989160 (análisis del capitán James, p. 35; tarjeta, p. 1)",
+    "source_en": "Project Blue Book, file 1952-07-6989160 (analysis by Capt. James, p. 35; card, p. 1)",
+    "url": "https://archive.org/details/1952-07-6989160-OSCEALA-WISCONSIN"
+  },
+  "evidenceReviewed": "2026-12-23"
+}
