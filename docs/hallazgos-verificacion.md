@@ -2035,3 +2035,13 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | trunko-margate-1924 | atribución | MEDIA: Shuker solo atribuye a Venables el tamaño menor | no |
 | trunko-margate-1924 | cifra/hora | MEDIA: Green fecha el avistamiento, no la declaración jurada | no |
 | trunko-margate-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| nenana-1952 | pendiente | verificación en curso | no |
+| guam-andersen-1952 | pendiente | verificación en curso | no |
+| point-conception-1952 | pendiente | verificación en curso | no |
+| fukuoka-f94-1953 | pendiente | verificación en curso | no |
+| mankato-f51-1951 | pendiente | verificación en curso | no |
+| marruecos-bolido-1952 | pendiente | verificación en curso | no |
+| monje-marino-1546 | pendiente | verificación en curso | no |
+| minhocao-1877 | pendiente | verificación en curso | no |
+| nandi-bear-1912 | pendiente | verificación en curso | no |
+| guepardo-rey-1926 | pendiente | verificación en curso | no |

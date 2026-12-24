@@ -82,6 +82,10 @@
     { "id": "serpiente-osborne", "group": "serpientes_marinas", "es": "Serpiente marina del Osborne", "en": "Osborne sea serpent" },
     { "id": "ornitorrinco", "group": "descubiertos", "es": "Ornitorrinco", "en": "Platypus" },
     { "id": "sirena-fiyi", "group": "sirenas", "es": "Sirena de Fiyi", "en": "Feejee Mermaid" },
-    { "id": "trunko", "group": "globsters", "es": "Trunko", "en": "Trunko" }
+    { "id": "trunko", "group": "globsters", "es": "Trunko", "en": "Trunko" },
+    { "id": "monje-marino", "group": "sirenas", "es": "Monje marino", "en": "Sea monk" },
+    { "id": "minhocao", "group": "supervivientes_fosiles", "es": "Minhocão", "en": "Minhocão" },
+    { "id": "oso-nandi", "group": "supervivientes_fosiles", "es": "Oso de Nandi", "en": "Nandi bear" },
+    { "id": "guepardo-rey", "group": "felinos", "es": "Guepardo rey", "en": "King cheetah" }
   ]
 }

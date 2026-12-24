@@ -1,0 +1,142 @@
+{
+  "id": "point-conception-1952",
+  "num": 815,
+  "name": "Point Conception · un B-29 capta en su radar algo muy veloz",
+  "seoTitle": "Ovni de Point Conception, 1952: el eco en el radar de un B-29",
+  "name_en": "Point Conception · a B-29's radar picks up something very fast",
+  "seoTitle_en": "Point Conception UFO, 1952: the blip on a B-29's radar",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 34.5,
+    "lng": -121.5,
+    "place": "Océano Pacífico, unos 100 km al oeste de Point Conception, California",
+    "place_en": "Pacific Ocean, about 60 miles west of Point Conception, California",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "instrumento",
+  "posterior": {
+    "mundano_natural": 0.74,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.19
+  },
+  "probability": 22,
+  "summary": "El 24 de marzo de 1952, dos oficiales de un bombardero B-29 vieron en la pantalla de su radar algo que cruzaba a gran velocidad frente a la costa de California. Duró entre 20 y 30 segundos, y calcularon unas 3.000 millas por hora (4.800 km/h). Nadie dijo haberlo visto por la ventanilla, aunque el cielo estaba despejado. En esos momentos se disparaban ametralladoras en un ejercicio, y su propia unidad admitió que los disparos podían haber marcado la pantalla. La tarjeta final del caso dice «sin identificar».",
+  "summary_en": "On March 24, 1952, two officers aboard a B-29 bomber saw something crossing their radar screen at great speed off the coast of California. It lasted 20 to 30 seconds, and they worked out a speed of about 3,000 mph. Nobody reported seeing it out of the window, although the sky was clear. Machine guns were being fired at the time in a training exercise, and their own unit acknowledged that the firing could have left a trace on the screen. The final card on the case says \"unidentified.\"",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/point-conception-1952-declaracion.jpg",
+      "type": "image",
+      "title": "La declaración del operador de radar",
+      "title_en": "The radar operator's statement",
+      "description": "Es el único relato de primera mano que se conserva: lo presentó el teniente Hancock, que manejaba el radar, un día después del suceso. El oficial de inteligencia de la unidad lo copió en un informe del 19 de abril. Los dos últimos párrafos son de ese oficial, y el último plantea que los disparos pudieron causar la señal. Los subrayados ya estaban en el original; se ha aumentado el contraste.",
+      "description_en": "This is the only first-hand account that survives: Lieutenant Hancock, who was operating the radar, submitted it the day after the event. The unit's intelligence officer copied it into a report dated April 19. The last two paragraphs are that officer's own, and the final one raises the possibility that the gun firing caused the signal. The underlining was already on the original; the contrast has been raised.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 4)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 4)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-03-6311121-60mileswestPointConception-California"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/point-conception-1952-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente completo de Blue Book: tarjeta, mensaje, informe y resumen",
+      "title_en": "Complete Blue Book file: card, message, report and summary",
+      "description": "Las cinco páginas del expediente. La tarjeta (p. 1) concluye «sin identificar». El mensaje de la base de March (pp. 2 y 3) menciona los disparos. El informe de la unidad (p. 4) contiene la declaración. El extracto del sexto informe de situación del proyecto (p. 5) atribuye fenómenos parecidos a interferencias del propio avión.",
+      "description_en": "The file's five pages. The card (p. 1) concludes \"unidentified.\" The message from March Air Force Base (pp. 2 and 3) mentions the gun firing. The unit's report (p. 4) contains the statement. The extract from the project's sixth status report (p. 5) puts similar phenomena down to interference from the aircraft itself.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-03-6311121-60mileswestPointConception-California"
+    }
+  ],
+  "whatHappened": "A las 08:45 de la mañana, hora del Pacífico, un bombardero B-29 de la Fuerza Aérea de EE. UU. volaba hacia el oeste sobre el océano, a unos 100 kilómetros de Point Conception, el cabo donde la costa de California gira hacia el norte. Iba a 25.000 pies (7.600 metros) y a 200 millas por hora (320 km/h), en una misión de rutina. El cielo estaba despejado.\n\nEl avión era del Escuadrón de Bombardeo 102, una unidad de la Guardia Nacional de Nueva York llamada al servicio activo un año antes. Desde la base de March, en California, entrenaba a tripulantes de B-29 para relevar a los que combatían en Corea.\n\nEl teniente Hancock manejaba el radar, un modelo que servía para navegar y apuntar bombas. En la pantalla apareció una señal que no supo identificar. Estaba justo al sur del avión, por debajo de su altura, y se movía hacia el noroeste. Según su declaración, el teniente Cone, el navegante, la comprobó y también la vio clara y nítida.\n\nLa señal duró entre 20 y 30 segundos. Hancock declaró que se había calculado su velocidad en 3.000 millas por hora, unos 4.800 km/h. En ese tiempo habría recorrido entre 27 y 40 kilómetros. Ninguno de los dos pudo atribuirle una forma, y los documentos no dicen que alguien de la tripulación la viera a simple vista.\n\nHabía otro dato, que la declaración de Hancock no recoge. El mensaje que envió la base de March tres semanas después dice que, durante la observación, se disparaban ametralladoras a intervalos como parte de un entrenamiento. No aclara desde qué avión.\n\nLos dos oficiales tenían experiencia de combate. Según ese mensaje, el navegante había volado 19 misiones en la Segunda Guerra Mundial y 54 en Corea, y el operador de radar, 19 en la Segunda Guerra Mundial. Su unidad los consideraba muy fiables.",
+  "whatHappened_en": "At 8:45 a.m. Pacific time, a U.S. Air Force B-29 bomber was flying west over the ocean, about 60 miles from Point Conception, the headland where the California coast turns north. It was at 25,000 feet, doing 200 mph, on a routine mission. The sky was clear.\n\nThe plane belonged to the 102nd Bomb Squadron, a New York National Guard unit called to active duty a year earlier. From March Air Force Base, in California, it was training B-29 crewmen to replace those fighting in Korea.\n\nLieutenant Hancock was operating the radar, a model used for navigation and for aiming bombs. A signal he could not identify appeared on the screen. It was due south of the plane, below its altitude, and moving northwest. According to his statement, the navigator, Lieutenant Cone, verified it and also found it clear and distinct.\n\nThe signal lasted between 20 and 30 seconds. Hancock stated that its speed had been calculated at 3,000 mph. In that time it would have covered 17 to 25 miles. Neither man could give it a shape, and the documents do not say that anyone in the crew saw it with the naked eye.\n\nThere was one more fact, which Hancock's statement leaves out. The message sent by March Air Force Base three weeks later says that machine guns were being fired intermittently during the sighting, as part of training. It does not say from which plane.\n\nBoth officers had combat experience. According to that message, the navigator had flown 19 missions in World War II and 54 in Korea, and the radar operator 19 in World War II. Their unit regarded them as highly reliable.",
+  "whyMatters": "Si la cifra fuera correcta, nada de lo que volaba entonces podía explicarla. El avión experimental Skyrocket, de los más rápidos de la época, había llegado siete meses antes a 1,88 veces la velocidad del sonido. La señal del B-29 habría ido a más del doble. Pero esa cifra depende de que en la pantalla hubiera un objeto, y la propia unidad no estaba segura.\n\nEl teniente John F. McGrew, oficial de inteligencia que redactó el informe del 19 de abril, dejó dos posibilidades abiertas. Una era un objeto que se movía muy rápido. La otra era una perturbación eléctrica causada por los disparos, que según él dejaría un trazo en la pantalla.\n\nEl proyecto Blue Book, la investigación de la Fuerza Aérea sobre los ovnis, apuntó en la misma dirección. Su sexto informe de situación anotó que fenómenos parecidos se debían a interferencias de partes del propio avión. No explica cómo se comprobó en este caso, y la tarjeta final no recoge esa idea: marca «desconocido» y añade a mano «sin identificar».\n\nQue dos hombres vieran la señal pesa menos de lo que parece. Este tipo de radar tenía dos pantallas, una para el operador y otra para el navegante, conectadas a la misma antena. Un fallo o una interferencia habría aparecido igual en ambas. La coincidencia descarta un error de vista, no un error del aparato.\n\nLa velocidad también es frágil. La antena de un modelo casi idéntico daba entre 20 y 27 vueltas por minuto. Según un cálculo con ese dato y la duración, los oficiales vieron como mucho unas trece posiciones sucesivas, separadas por varios kilómetros. Si alguna no correspondía a la misma cosa, el resultado no significaba nada.\n\nLos papeles ni siquiera coinciden en los datos básicos. Hancock declaró el 25 de marzo que todo había ocurrido el 24. El mensaje de la base y el informe de situación ponen el 25 como fecha del suceso y dan 3.000 nudos, un 15 % más que las 3.000 millas por hora del testigo. En la tarjeta alguien corrigió a mano el día, y quedó el 24.\n\nNo se conoce ninguna fotografía de la pantalla ni un registro de las posiciones. Sin ellos no se puede repetir el cálculo ni comprobar si los disparos coincidieron con cada aparición de la señal.",
+  "whyMatters_en": "If the figure was right, nothing flying at the time could account for it. The experimental Skyrocket, among the fastest planes of the day, had reached 1.88 times the speed of sound seven months earlier. The B-29's signal would have been going more than twice as fast. But that figure depends on there being an object on the screen, and the unit itself was not sure.\n\nLieutenant John F. McGrew, the intelligence officer who wrote the April 19 report, left two possibilities open. One was an object moving very fast. The other was an electronic disturbance caused by the gun firing, which he said would leave a trace on the screen.\n\nProject Blue Book, the Air Force's UFO investigation, leaned the same way. Its sixth status report noted that similar phenomena were due to interference from parts of the aircraft itself. It does not explain how this was checked in the present case, and the final card does not repeat the idea: it is marked \"unknown,\" with \"unidentified\" added by hand.\n\nThat two men saw the signal counts for less than it seems. This type of radar had two screens, one for the operator and one for the navigator, fed by the same antenna. A fault or interference would have shown up on both. The agreement rules out a trick of the eye, not a trick of the equipment.\n\nThe speed is shaky too. The antenna of a nearly identical model turned 20 to 27 times a minute. By a calculation from that figure and the duration, the officers saw at most about thirteen successive positions, a few miles apart. If any of them did not belong to the same thing, the result meant nothing.\n\nThe papers do not even agree on the basic facts. Hancock stated on March 25 that it had all happened on the 24th. The base's message and the status report give the 25th as the date of the event and a speed of 3,000 knots, 15% more than the witness's 3,000 mph. On the card someone corrected the day by hand, and it was left as the 24th.\n\nThere is no known photograph of the screen or log of the positions. Without them the calculation cannot be repeated, nor can anyone check whether the firing coincided with each appearance of the signal.",
+  "evidence": [
+    "Declaración de Hancock, presentada el 25 de marzo de 1952 (p. 4): radar APQ-13, señal desde las 16:45 GMT, las 08:45 del Pacífico. Avión a 34° 30′ N, 121° 30′ O, rumbo 270 grados. El objeto apareció «due south of us», justo al sur, a menos de 25.000 pies.",
+    "Informe de McGrew, del Ala de Bombardeo 106, 19 de abril de 1952 (p. 4): lo ocurrido apunta a «either definite sighting of a rapidly moving unidentified object or possible electronic activity brought about by gun firing (which would give trace indication on radar scope)». Lleva la evaluación A-2.",
+    "Mensaje de la división aérea con sede en la base de March, 16 de abril de 1952 (pp. 2 y 3): «MACHINE GUNS FIRED INTERMITTENTLY (TRAINING) DURING THE SIGHTINGS». Añade que las condiciones del radar eran buenas. Da la velocidad en nudos y la llama estimada; la declaración la da en millas por hora y la llama calculada.",
+    "Extracto del sexto informe de situación (p. 5): «Similar phenomena due to interference of parts of a/c», donde «a/c» significa avión. Pone 25 de marzo, rumbo de 315 grados y 25.000 pies de altura; el testigo dijo que estaba por debajo de esa altura.",
+    "Tarjeta de Blue Book (p. 1), en un formulario de septiembre de 1952: 24 de marzo, con el segundo dígito corregido a mano; fuente, «B-29 radar»; casilla «Unknown» marcada y «UNIDENTIFIED» escrito a mano. Las casillas de resumen y comentarios están vacías.",
+    "Manual de equipos de radar del Departamento de Defensa (MIL-HDBK-162A): el APQ-13 tenía dos indicadores y un alcance de hasta 100 millas náuticas. Del APQ-23D, que describe como idéntico salvo por un juego de modificación, dice que su antena giraba de 20 a 27 veces por minuto. Eso da entre 7 y 13 vueltas en 20 a 30 segundos, y a 3.000 millas por hora, de 3 a 4 kilómetros por vuelta."
+  ],
+  "evidence_en": [
+    "Hancock's statement, submitted on March 25, 1952 (p. 4): APQ-13 radar, signal from 1645 GMT, 8:45 a.m. Pacific time. Plane at 34° 30′ N, 121° 30′ W, course 270 degrees. The object first appeared \"due south of us,\" at less than 25,000 feet.",
+    "Report by McGrew, 106th Bomb Wing, April 19, 1952 (p. 4): the event indicates \"either definite sighting of a rapidly moving unidentified object or possible electronic activity brought about by gun firing (which would give trace indication on radar scope).\" It carries an evaluation of A-2.",
+    "Message from the air division based at March Air Force Base, April 16, 1952 (pp. 2 and 3): \"MACHINE GUNS FIRED INTERMITTENTLY (TRAINING) DURING THE SIGHTINGS.\" It adds that radar conditions were good. It gives the speed in knots and calls it estimated; the statement gives it in miles per hour and calls it calculated.",
+    "Extract from the sixth status report (p. 5): \"Similar phenomena due to interference of parts of a/c,\" where \"a/c\" means aircraft. It gives March 25, a heading of 315 degrees and an altitude of 25,000 feet; the witness said it was below that altitude.",
+    "Blue Book card (p. 1), on a form dated September 1952: March 24, with the second digit corrected by hand; source, \"B-29 radar\"; the \"Unknown\" box is checked and \"UNIDENTIFIED\" is written in by hand. The summary and comments boxes are empty.",
+    "Department of Defense radar equipment handbook (MIL-HDBK-162A): the APQ-13 had two indicators and a range of up to 100 nautical miles. Of the APQ-23D, which it describes as identical except for a modification kit, it says the antenna turned 20 to 27 times a minute. That gives 7 to 13 turns in 20 to 30 seconds and, at 3,000 mph, about 2 to 2.5 miles per turn."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1952-03-6311121, «60 miles west Point Conception, California» (archive.org)",
+      "name_en": "Project Blue Book — file 1952-03-6311121, \"60 miles west Point Conception, California\" (archive.org)",
+      "url": "https://archive.org/details/1952-03-6311121-60mileswestPointConception-California",
+      "note": "Cinco páginas: tarjeta (p. 1), mensaje (pp. 2 y 3), informe con la declaración (p. 4) y extracto del informe de situación (p. 5).",
+      "note_en": "Five pages: card (p. 1), message (pp. 2 and 3), report with the statement (p. 4) and extract from the status report (p. 5)."
+    },
+    {
+      "name": "MIL-HDBK-162A, manual de equipos de radar de EE. UU. (1965), ficha del AN/APQ-13",
+      "name_en": "MIL-HDBK-162A, United States Radar Equipment (1965), AN/APQ-13 entry",
+      "url": "https://radar.tpub.com/TM-11-487C-1/TM-11-487C-10807.htm",
+      "note": "Alcances y componentes, con dos indicadores.",
+      "note_en": "Ranges and components, with two indicators."
+    },
+    {
+      "name": "MIL-HDBK-162A, ficha del AN/APQ-23D",
+      "name_en": "MIL-HDBK-162A, AN/APQ-23D entry",
+      "url": "https://radar.tpub.com/TM-11-487C-1/TM-11-487C-10812.htm",
+      "note": "Lo describe como idéntico al APQ-13 salvo por el juego de modificación MX-344; da la velocidad de giro de la antena y precisa que las dos pantallas eran para el operador y el navegante.",
+      "note_en": "Describes it as identical to the APQ-13 except for modification kit MX-344; gives the antenna's scan speed and specifies that the two displays were for the operator and the navigator."
+    },
+    {
+      "name": "6th Bomb Group, «The Crew: Radarman» (radar APQ-13 del B-29)",
+      "name_en": "6th Bomb Group, \"The Crew: Radarman\" (the B-29's APQ-13 radar)",
+      "url": "https://6thbombgroup.com/?p=8901",
+      "note": "Página de la asociación de veteranos: describe la pantalla repetidora en el puesto del navegante y la antena bajo el fuselaje, entre las bodegas de bombas.",
+      "note_en": "Veterans' association page: it describes the repeater scope at the navigator's station and the antenna under the fuselage, between the bomb bays."
+    },
+    {
+      "name": "Wikipedia, «102nd Rescue Squadron» (historia del escuadrón)",
+      "name_en": "Wikipedia, \"102nd Rescue Squadron\" (squadron history)",
+      "url": "https://en.wikipedia.org/wiki/102nd_Rescue_Squadron",
+      "note": "Servicio activo desde marzo de 1951, traslado a la base de March y entrenamiento en B-29.",
+      "note_en": "Active duty from March 1951, move to March Air Force Base and B-29 training."
+    },
+    {
+      "name": "Wikipedia, «Douglas D-558-2 Skyrocket»",
+      "name_en": "Wikipedia, \"Douglas D-558-2 Skyrocket\"",
+      "url": "https://en.wikipedia.org/wiki/Douglas_D-558-2_Skyrocket",
+      "note": "Vuelo a Mach 1,88 del 7 de agosto de 1951.",
+      "note_en": "Mach 1.88 flight of August 7, 1951."
+    },
+    {
+      "name": "The Black Vault, «Project Blue Book Unknown Case Files, Complete List»",
+      "name_en": "The Black Vault, \"Project Blue Book Unknown Case Files, Complete List\"",
+      "url": "https://www.theblackvault.com/casefiles/project-blue-book-unknown-case-files-complete-list/",
+      "note": "Resume el caso en una línea, con 3.000 millas por hora; no menciona los disparos ni la interferencia.",
+      "note_en": "Sums up the case in one line, at 3,000 mph; it does not mention the gun firing or the interference."
+    }
+  ],
+  "classBasis": {
+    "es": "Dos documentos oficiales señalan una falsa señal. El informe de la unidad da como posible causa la actividad eléctrica de los disparos que se hacían en ese momento (p. 4), y el sexto informe de situación de Blue Book anota que fenómenos parecidos se deben a interferencias de partes del avión (p. 5). En contra, los dos oficiales vieron una señal clara, el mensaje dice que las condiciones del radar eran buenas y nadie comprobó la interferencia; la tarjeta final lo deja sin identificar (p. 1).",
+    "en": "Two official documents point to a false signal. The unit's report gives as a possible cause the electronic activity from the guns being fired at the time (p. 4), and Blue Book's sixth status report notes that similar phenomena are due to interference from parts of the aircraft (p. 5). Against this, both officers saw a clear signal, the message says radar conditions were good, and no one tested the interference; the final card leaves it unidentified (p. 1).",
+    "source": "Project Blue Book, expediente 1952-03-6311121 (tarjeta, p. 1; mensaje, p. 3; informe de McGrew, p. 4; sexto informe de situación, p. 5)",
+    "source_en": "Project Blue Book, file 1952-03-6311121 (card, p. 1; message, p. 3; McGrew's report, p. 4; sixth status report, p. 5)",
+    "url": "https://archive.org/details/1952-03-6311121-60mileswestPointConception-California"
+  },
+  "evidenceReviewed": "2026-12-24"
+}

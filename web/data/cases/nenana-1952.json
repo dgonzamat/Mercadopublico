@@ -1,0 +1,139 @@
+{
+  "id": "nenana-1952",
+  "num": 813,
+  "name": "Nenana · un caza persigue dos veces algo que solo ve el radar",
+  "seoTitle": "Ovni de Nenana, Alaska, 1952: el blanco fantasma del F-94",
+  "name_en": "Nenana · a fighter twice chases something only radar can see",
+  "seoTitle_en": "Nenana UFO, Alaska, 1952: the F-94's phantom target",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 64.56,
+    "lng": -149.09,
+    "place": "Zona de Nenana, al suroeste de Fairbanks, Alaska",
+    "place_en": "Nenana area, southwest of Fairbanks, Alaska",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "instrumento",
+  "objectDetail": "sensor_radar",
+  "posterior": {
+    "mundano_natural": 0.8,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.14
+  },
+  "probability": 16,
+  "summary": "La madrugada del 22 de enero de 1952, un radar de tierra de Alaska siguió algo que parecía moverse a unos 2.400 kilómetros por hora. Un caza F-94 salió a buscarlo y su propio radar captó algo dos veces cerca de Nenana, a 180 metros en la última lectura. La noche era despejada y los tripulantes no vieron nada. Tampoco coincidieron los aparatos: cuando el caza tenía su contacto, el radar de tierra solo veía al caza. La Fuerza Aérea lo atribuyó a condiciones atmosféricas anormales. Un técnico propuso otra causa: la señal de un segundo radar, rebotada en una montaña.",
+  "summary_en": "In the early hours of January 22, 1952, a ground radar in Alaska followed something that seemed to move at about 1,500 miles per hour. An F-94 fighter went up to look for it, and its own radar twice picked something up near Nenana, 200 yards away at the last reading. The night was clear and the crew saw nothing. Nor did the two sets agree: when the fighter had its contact, the ground radar could see only the fighter. The Air Force put it down to abnormal atmospheric conditions. A technician suggested another cause: the signal of a second radar, bounced off a mountain.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/nenana-1952-trayectorias.jpg",
+      "type": "image",
+      "title": "Lo que marcó el radar de tierra y el vuelo del caza",
+      "title_en": "What the ground radar plotted, and the fighter's flight",
+      "description": "Calco del mapa con las dos trayectorias, anexo al informe del mando aéreo de Alaska. La línea larga que baja hacia la izquierda es la señal sin identificar, casi recta y alineada con la estación de Murphy Dome, arriba. La maraña de tramos cortos junto a Nenana es el vuelo del F-94. Los números son minutos en hora GMT. El original es un negativo muy oscuro: se ha aumentado el contraste.",
+      "description_en": "Map tracing with both tracks, attached to the Alaskan Air Command's report. The long line running down to the left is the unidentified signal, nearly straight and lined up with the Murphy Dome station at the top. The tangle of short legs near Nenana is the F-94's flight. The numbers are minutes in GMT. The original is a very dark negative; the contrast has been raised.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 25)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 25)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-01-6310218-NENANA-ALASKA"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/nenana-1952-monte-mckinley.jpg",
+      "type": "image",
+      "title": "La hipótesis del rebote en el monte McKinley, dibujada por el técnico",
+      "title_en": "The Mount McKinley bounce theory, sketched by the technician",
+      "description": "Esquema del técnico James S. Bangs, de General Electric. Abajo está su estación, F-1 (Fire Island); arriba, F-2 (Murphy Dome); a la izquierda, el monte McKinley, hoy Denali. La señal de F-1 rebotaría en la montaña y llegaría a F-2 siempre desde la misma dirección. Al lado figuran las frecuencias: los dos radares usaban la misma, 2.972 megaciclos, en uno de sus haces.",
+      "description_en": "Sketch by the technician James S. Bangs, of General Electric. At the bottom is his station, F-1 (Fire Island); at the top, F-2 (Murphy Dome); on the left, Mount McKinley, now Denali. The signal from F-1 would bounce off the mountain and reach F-2 always from the same direction. The frequencies are listed beside it: the two radars shared one, 2,972 megacycles, on one of their beams.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 19)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 19)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-01-6310218-NENANA-ALASKA"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/nenana-1952-bluebook.pdf",
+      "type": "pdf",
+      "title": "Tarjeta, informe del mando aéreo de Alaska y declaraciones de los operadores",
+      "title_en": "Card, Alaskan Air Command report and the operators' statements",
+      "description": "Selección de 14 de las 32 páginas del expediente: la tarjeta con la conclusión, el informe IR-1-52 con sus tres hipótesis, el resumen de Blue Book, el primer mensaje de la base Ladd y las declaraciones del controlador, el piloto y el operador de radar. Siguen el vuelo de la noche siguiente, otros contactos fantasma de 1951, la hipótesis del rebote, la prueba fallida y el dictamen del 4 de febrero. Las hojas en negativo se han invertido y aclarado; se taparon los números de servicio.",
+      "description_en": "A selection of 14 of the file's 32 pages: the card with the conclusion, report IR-1-52 with its three hypotheses, Blue Book's summary, the first message from Ladd and the statements of the controller, the pilot and the radar operator. Then come the next night's flight, other ghost contacts from 1951, the bounce theory, the failed test and the opinion of February 4. The negative sheets have been inverted and lightened; service numbers have been covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1952-01-6310218-NENANA-ALASKA"
+    }
+  ],
+  "whatHappened": "En enero de 1952, la defensa aérea del interior de Alaska dependía de Murphy Dome, una estación de radar recién construida en un cerro a unos 30 kilómetros de Fairbanks. A las 00:20 del día 22, su personal avisó al teniente Arthur L. Boyd, el controlador de turno, de algo raro en la pantalla. Una señal se alejaba hacia el sursuroeste a unos 2.400 kilómetros por hora.\n\nEra tan brillante como la de un avión, pero más larga y más fina. Además salía torcida, entre 15 y 20 grados respecto de la posición normal. Después pareció dar la vuelta y venir hacia la estación, siempre por la misma línea. Los técnicos cambiaron el ajuste del radar para seguirla de cerca y la señal desapareció. Unos siete minutos más tarde estaba otra vez casi en el punto de partida, alejándose.\n\nHacia las 00:30 despegó de la base Ladd un caza F-94. Lo pilotaba el teniente Clifford E. Garrett, con el capitán V. D. Ramey en el radar de a bordo. A las 00:52, la estación recuperó la señal durante un minuto y mandó el avión hacia ella. La señal pareció girar y se borró. El radar de tierra no volvió a verla en toda la noche.\n\nAl volver hacia Nenana, a 30.000 pies (9.100 metros), Ramey vio en su pantalla dos señales, una débil y otra muy brillante, a 24.000 yardas (22 kilómetros). Situó el objeto unos 5.000 pies por debajo. Cruzó de derecha a izquierda tan deprisa que no pudo fijarlo y se perdió a 200 yardas (180 metros). Sobre las dos de la madrugada, en la misma zona, apareció otro contacto. Esta vez el radar quedó fijado y Garrett fue directo hacia él.\n\nEl piloto sacó los frenos aerodinámicos, pero seguía acercándose a más de 100 nudos (185 kilómetros por hora). A 200 yardas tiró de la palanca para no chocar. Dio dos vueltas completas y buscó varios minutos: nada en el radar ni a simple vista. No había nubes y brillaba la aurora boreal. En otro vuelo anterior había reconocido tres aviones a entre 300 y 500 yardas. Murphy Dome siguió al F-94 durante los dos contactos y no vio nada más.\n\nLa noche siguiente se repitió la búsqueda con el mismo avión y otra tripulación. Entre Clear y Nenana su radar captó algo a 20.000 yardas, que desapareció a 2.700. Tampoco se vio nada, y tampoco lo detectó el radar de tierra.",
+  "whatHappened_en": "In January 1952, air defense of the Alaskan interior depended on Murphy Dome, a newly built radar station on a hill about 20 miles from Fairbanks. At 12:20 a.m. on January 22, its staff alerted Lieutenant Arthur L. Boyd, the controller on duty, to something odd on the screen. A signal was moving away to the south-southwest at about 1,500 miles per hour.\n\nIt was as bright as an airplane's, but longer and thinner. It was also slanted, 15 to 20 degrees off the normal position. Then it seemed to turn around and head for the station, always along the same line. The technicians changed the radar's setting to follow it at close range, and the signal vanished. About seven minutes later it was back almost where it had started, moving away.\n\nAround 12:30 an F-94 fighter took off from Ladd Air Force Base. Lieutenant Clifford E. Garrett was the pilot, with Captain V. D. Ramey on the airborne radar. At 12:52 the station recovered the signal for one minute and sent the plane toward it. The signal seemed to turn, then faded. The ground radar did not see it again that night.\n\nHeading back toward Nenana at 30,000 feet, Ramey saw two signals on his screen, one faint and one very bright, 24,000 yards away (14 miles). He placed the object about 5,000 feet below. It crossed from right to left too fast for him to lock on, and was lost at 200 yards. At about two in the morning, in the same area, another contact appeared. This time the radar locked on and Garrett went straight for it.\n\nThe pilot put out his dive brakes, but he was still closing at more than 100 knots (115 miles per hour). At 200 yards he pulled up to avoid a collision. He made two full circles and searched for several minutes: nothing on radar, nothing in sight. There were no clouds, and the northern lights were bright. On an earlier flight he had recognized three aircraft from 300 to 500 yards away. Murphy Dome tracked the F-94 through both contacts and saw nothing else.\n\nThe search was repeated the next night with the same plane and a different crew. Between Clear and Nenana its radar picked up something at 20,000 yards, which vanished at 2,700. Again nothing was seen, and again the ground radar did not detect it.",
+  "whyMatters": "Dos radares militares marcaron algo la misma noche y en la misma región, y sus operadores lo dejaron por escrito. Pero nunca lo marcaron a la vez. Eso apunta a señales falsas más que a un objeto, y abre la posibilidad de que cada aparato tuviera su propio problema.\n\nLa hipótesis más concreta para el radar de tierra es de James S. Bangs, técnico de General Electric en Fire Island, la estación gemela, junto a Anchorage. Esa noche habían parado su antena por mantenimiento apuntando al monte McKinley, hoy Denali. Si los dos radares emitían en la misma frecuencia y casi al mismo ritmo, los pulsos rebotados en la montaña aparecerían en Murphy Dome como un punto que corre por una línea fija. Un ligero cambio de ritmo lo haría avanzar o retroceder.\n\nVarios datos encajan. La antena se detuvo entre las 00:00 y las 00:15, justo antes de la primera señal, y sus frecuencias se cambiaron entre las 00:45 y la 01:00, cuando se perdió la última. Según un cálculo con las coordenadas del primer mensaje, los puntos inicial y final caen a 209 grados de Murphy Dome, y la montaña, a 213. La señal, además, desapareció al cambiar el ritmo del radar.\n\nTambién hay objeciones. El propio Bangs veía improbable que los ritmos coincidieran tanto. La noche siguiente intentó repetir el efecto y Murphy Dome no recibió nada. Y el rebote no explica los contactos del caza, cuyo radar trabajaba en otra banda. Por eso Arvid G. Wedin, analista del mando aéreo de Alaska, descartó la interferencia el 4 de febrero. Propuso una masa de aire, quizá ionizada, que reflejara las ondas y que el avión dispersara al atravesarla.\n\nEl radar del caza tenía antecedentes. Otro piloto del escuadrón, el capitán Richard B. Peterson, declaró que en mayo y junio de 1951 habían fijado varias veces lo que llamaban «ghost targets», blancos fantasma, sin ningún avión en la zona. Ramey contó que durante el vuelo de Nenana aparecía a ratos en su pantalla una línea de interferencia. La achacó a un posible fallo del aparato y no le hizo caso. La revisión no halló averías en ninguno de los dos radares.\n\nEl centro de inteligencia técnica de la Fuerza Aérea cerró el caso como un efecto del tiempo y añadió que no podía explicarlo más. El capitán Edward Ruppelt, jefe del proyecto Blue Book, lo contó en su libro de 1956 con un relato más intenso: tres cazas, varias pasadas y una noche de luna. El expediente registra un solo F-94 y dos contactos, y la Luna estaba bajo el horizonte. Ruppelt recoge también la protesta de un especialista en radares de la defensa aérea, que no creía que el tiempo diera señales tan nítidas. En diciembre, otro caza de la misma base protagonizó un caso distinto, esta vez con una luz a la vista ([[ladd-f94-1952]]).",
+  "whyMatters_en": "Two military radars showed something on the same night and in the same region, and their operators put it in writing. But they never showed it at the same time. That points to false signals rather than an object, and leaves open the possibility that each set had a problem of its own.\n\nThe most specific theory for the ground radar came from James S. Bangs, a General Electric technician at Fire Island, the sister station near Anchorage. That night they had stopped their antenna for maintenance while it pointed at Mount McKinley, now Denali. If both radars were transmitting on the same frequency and at almost the same pulse rate, the pulses bounced off the mountain would show up at Murphy Dome as a dot running along a fixed line. A slight change of rate would make it advance or retreat.\n\nSeveral facts fit. The antenna was stopped between midnight and 12:15, just before the first signal, and its frequencies were changed between 12:45 and 1 a.m., when the last one was lost. By a calculation from the coordinates in the first message, the opening and closing plots lie at 209 degrees from Murphy Dome, and the mountain at 213. The signal also vanished when the radar's pulse rate was changed.\n\nThere are objections too. Bangs himself thought it improbable that the two rates would match so closely. The next night he tried to reproduce the effect, and Murphy Dome received nothing. And the bounce does not explain the fighter's contacts, because its radar worked in a different band. That is why Arvid G. Wedin, an analyst with the Alaskan Air Command, ruled out interference on February 4. He suggested a mass of air, perhaps ionized, that reflected the waves and that the plane scattered as it flew through.\n\nThe fighter's radar had a history. Another pilot in the squadron, Captain Richard B. Peterson, stated that in May and June 1951 they had several times locked on to what they called \"ghost targets,\" with no aircraft in the area. Ramey said that during the Nenana flight a line of interference appeared on his screen now and then. He put it down to a possible fault in the set and ignored it. The checks found nothing wrong with either radar.\n\nThe Air Force's technical intelligence center closed the case as an effect of the weather and added that it could not explain it further. Captain Edward Ruppelt, head of Project Blue Book, told it in his 1956 book as a more intense story: three fighters, several passes and a moonlit night. The file records a single F-94 and two contacts, and the Moon was below the horizon. Ruppelt also reports the protest of an air defense radar specialist, who did not believe weather could give such sharp signals. In December, another fighter from the same base was involved in a separate case, this time with a light in view ([[ladd-f94-1952]]).",
+  "evidence": [
+    "Primer mensaje de la base Ladd, 22 de enero (p. 32): traza 17, seguida a ratos desde los 62° 22′ N, 151° 25′ O a las 10:18 GMT hasta los 63° 25′ N, 150° 13′ O a las 10:49; velocidad de entre 1.500 y 2.400 nudos. Detrás de la señal del caza había «a faint ghost like image», una imagen tenue como un fantasma.",
+    "Declaración del teniente Boyd (pp. 6 y 7): señal de unos 6 milímetros, inclinada de 15 a 20 grados, en acimut 210. A las 10:52-10:53 reapareció durante cinco barridos y pareció girar 180 grados. El mensaje da la pérdida final a las 10:49, tres o cuatro minutos antes.",
+    "Declaraciones de Garrett (p. 9) y Ramey (pp. 11 y 13). Ramey sitúa el primer contacto entre las 10:50 y las 11:00 GMT, a 25.000 pies. El segundo fue hacia las 12:00, a unos 24.000. El caza aterrizó a las 12:25.",
+    "Tarjeta de Blue Book (p. 1): «It is believed that the various pick-ups on the radar screens were due to abnormal atmospheric conditions». Pone la hora local a la 01:20, pero los partes de la noche siguiente equiparan las 10:20 GMT con las 00:20.",
+    "Informe IR-1-52 del mando aéreo de Alaska (p. 31): el capitán Timothy J. Flanagan examina el rebote en el monte McKinley, que ve «highly improbable», los gases de un meteoro visto unas cuatro horas antes y la aurora boreal, cuyo efecto no puede determinar.",
+    "Declaraciones de Bangs, 31 de enero (pp. 18 a 20), y dictamen de Wedin, 4 de febrero (p. 21): «it may be concluded that the cause existed in the atmosphere and not from interference». Wedin añade que es un fenómeno que se observa cada cierto tiempo.",
+    "Sondeos de Fairbanks archivados por la NOAA: unas siete horas antes, a las 03:00 GMT, el aire era 7 °C más cálido por encima del suelo y había otra capa cálida cerca de los 2.000 metros. Las inversiones así desvían las ondas de un radar de tierra, pero quedaban muy por debajo del caza.",
+    "Cálculo astronómico (biblioteca PyEphem, 10:20 GMT, Nenana): la Luna estaba 31 grados bajo el horizonte. El resumen de Blue Book habla de «a dark night», una noche oscura (p. 12)."
+  ],
+  "evidence_en": [
+    "First message from Ladd, January 22 (p. 32): track 17, followed on and off from 62° 22′ N, 151° 25′ W at 1018 GMT to 63° 25′ N, 150° 13′ W at 1049; speed between 1,500 and 2,400 knots. Behind the fighter's signal there was \"a faint ghost like image.\"",
+    "Lieutenant Boyd's statement (pp. 6 and 7): signal about a quarter of an inch long, slanted 15 to 20 degrees, at azimuth 210. At 1052–1053 it reappeared for five sweeps and seemed to turn 180 degrees. The message puts the final loss at 1049, three or four minutes earlier.",
+    "Statements by Garrett (p. 9) and Ramey (pp. 11 and 13). Ramey places the first contact between 1050 and 1100 GMT, at 25,000 feet. The second came at about 1200, at some 24,000. The fighter landed at 1225.",
+    "Blue Book card (p. 1): \"It is believed that the various pick-ups on the radar screens were due to abnormal atmospheric conditions.\" It gives the local time as 1:20 a.m., but the reports from the next night equate 1020 GMT with 12:20 a.m.",
+    "Alaskan Air Command report IR-1-52 (p. 31): Captain Timothy J. Flanagan considers the bounce off Mount McKinley, which he finds \"highly improbable,\" the gases of a meteor seen about four hours earlier, and the northern lights, whose effect he cannot determine.",
+    "Statements by Bangs, January 31 (pp. 18 to 20), and Wedin's opinion, February 4 (p. 21): \"it may be concluded that the cause existed in the atmosphere and not from interference.\" Wedin adds that it is a phenomenon observed periodically.",
+    "Fairbanks soundings archived by NOAA: about seven hours earlier, at 0300 GMT, the air above the ground was 7 °C (13 °F) warmer than at the surface, and there was another warm layer near 6,500 feet. Inversions like these bend the waves of a ground radar, but they lay far below the fighter.",
+    "Astronomical calculation (PyEphem library, 1020 GMT, Nenana): the Moon was 31 degrees below the horizon. Blue Book's summary speaks of \"a dark night\" (p. 12)."
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book concluye «Unusual atmospheric conditions» y cree que las señales de los radares se debieron a «abnormal atmospheric conditions»; el centro de inteligencia técnica escribe «Target caused by weather phenomena». El técnico James S. Bangs propuso, solo para el radar de tierra, la señal de otro radar rebotada en una montaña. Las dos ideas coinciden en que no había un objeto. En contra: la prueba del rebote falló, un especialista de la defensa aérea rechazó la causa del tiempo y la revisión no halló averías.",
+    "en": "The Blue Book card concludes \"Unusual atmospheric conditions\" and believes the radar signals were due to \"abnormal atmospheric conditions\"; the technical intelligence center writes \"Target caused by weather phenomena.\" The technician James S. Bangs proposed, for the ground radar only, the signal of another radar bounced off a mountain. Both ideas agree that there was no object. Against them: the bounce test failed, an air defense specialist rejected the weather explanation, and the checks found no faults.",
+    "source": "Project Blue Book — expediente 1952-01-6310218, «Nenana, Alaska», pp. 1, 18, 21 y 23",
+    "source_en": "Project Blue Book — file 1952-01-6310218, \"Nenana, Alaska,\" pp. 1, 18, 21 and 23",
+    "url": "https://archive.org/details/1952-01-6310218-NENANA-ALASKA"
+  },
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1952-01-6310218, «Nenana, Alaska» (archive.org)",
+      "name_en": "Project Blue Book — file 1952-01-6310218, \"Nenana, Alaska\" (archive.org)",
+      "url": "https://archive.org/details/1952-01-6310218-NENANA-ALASKA",
+      "note": "32 páginas. Tarjeta, p. 1; investigación y declaraciones, pp. 2 a 22 y 32, en negativo; resúmenes de Blue Book, pp. 12, 23, 27 y 28; calco del mapa, pp. 24 a 26; informe IR-1-52, pp. 29 a 31.",
+      "note_en": "32 pages. Card, p. 1; investigation and statements, pp. 2–22 and 32, in negative; Blue Book summaries, pp. 12, 23, 27 and 28; map tracing, pp. 24–26; report IR-1-52, pp. 29–31."
+    },
+    {
+      "name": "Edward J. Ruppelt, «The Report on Unidentified Flying Objects» (1956), capítulo 10 (Project Gutenberg)",
+      "name_en": "Edward J. Ruppelt, The Report on Unidentified Flying Objects (1956), chapter 10 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/17346",
+      "note": "Cuenta el caso sin nombrar el lugar. Difiere del expediente en el número de cazas, el rumbo de la señal y la Luna. Recoge el dictamen del capitán Roy James y la objeción del especialista.",
+      "note_en": "Tells the case without naming the place. It differs from the file on the number of fighters, the direction of the signal and the Moon. It records Captain Roy James's opinion and the specialist's objection."
+    },
+    {
+      "name": "Departamento de Recursos Naturales de Alaska, historia del sistema de radares de control y alerta (PDF)",
+      "name_en": "Alaska Department of Natural Resources, history of the aircraft control and warning radar system (PDF)",
+      "url": "https://dnr.alaska.gov/parks/oha/publications/histaircontrol.pdf",
+      "note": "Murphy Dome y Fire Island eran las dos estaciones maestras, del norte y del sur, con radares AN/CPS-6B.",
+      "note_en": "Murphy Dome and Fire Island were the two master stations, for the north and the south, with AN/CPS-6B radars."
+    },
+    {
+      "name": "NOAA, archivo mundial de radiosondeos IGRA, estación de Fairbanks (USM00070261)",
+      "name_en": "NOAA, Integrated Global Radiosonde Archive (IGRA), Fairbanks station (USM00070261)",
+      "url": "https://www.ncei.noaa.gov/pub/data/igra/data/data-por/USM00070261-data.txt.zip",
+      "note": "Sondeos del 22 de enero de 1952, 03:00 y 15:00 GMT.",
+      "note_en": "Soundings of January 22, 1952, 0300 and 1500 GMT."
+    }
+  ],
+  "evidenceReviewed": "2026-12-24"
+}
