@@ -153,9 +153,9 @@ async function analytics() {
   const b = (await informe(anterior, [], METRICAS))[0]?.valores ?? cero;
   return [
     `## Google Analytics\n\nDel ${actual.startDate} al ${actual.endDate}, frente a los ${DIAS} días anteriores. Quien no acepta las cookies no se cuenta como usuario, así que estas cifras quedan por debajo de las visitas reales.\n`,
-    `### Lectores\n\nUsuarios de ciudades donde el tiempo medio de lectura llega a ${SEGUNDOS_LECTURA} segundos. Es una aproximación: Google no da el tiempo de cada persona.\n`,
+    `### Lectores que aceptaron las cookies\n\nNo es el total de lectores: faltan quienes no aceptaron. Son los usuarios de ciudades donde el tiempo medio de lectura llega a ${SEGUNDOS_LECTURA} segundos. Es una aproximación: Google no da el tiempo de cada persona.\n`,
     tabla(["Usuarios", "Actual", "Anterior", "Cambio"], [
-      fila("Lectores", "lectores"),
+      fila("Lectores que aceptaron las cookies", "lectores"),
       fila("Uso intensivo (más de 10 sesiones por usuario; suele ser el propio equipo)", "intensivo"),
       fila(`Menos de ${SEGUNDOS_LECTURA} segundos`, "sinLectura"),
     ]),
