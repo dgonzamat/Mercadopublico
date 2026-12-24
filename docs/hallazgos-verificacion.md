@@ -2035,13 +2035,48 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | trunko-margate-1924 | atribución | MEDIA: Shuker solo atribuye a Venables el tamaño menor | no |
 | trunko-margate-1924 | cifra/hora | MEDIA: Green fecha el avistamiento, no la declaración jurada | no |
 | trunko-margate-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
-| nenana-1952 | pendiente | verificación en curso | no |
-| guam-andersen-1952 | pendiente | verificación en curso | no |
-| point-conception-1952 | pendiente | verificación en curso | no |
-| fukuoka-f94-1953 | pendiente | verificación en curso | no |
-| mankato-f51-1951 | pendiente | verificación en curso | no |
-| marruecos-bolido-1952 | pendiente | verificación en curso | no |
-| monje-marino-1546 | pendiente | verificación en curso | no |
-| minhocao-1877 | pendiente | verificación en curso | no |
-| nandi-bear-1912 | pendiente | verificación en curso | no |
-| guepardo-rey-1926 | pendiente | verificación en curso | no |
+| nenana-1952 | atribución | MEDIA: lo que iba deprisa era el acercamiento del caza, no el cruce de la señal | no |
+| nenana-1952 | omisión | MEDIA: la señal volvió siete minutos después de cambiar el ritmo del radar | no |
+| nenana-1952 | omisión | MEDIA: un controlador ya había visto rebotes en el monte Rainier, con otro aspecto | no |
+| nenana-1952 | cifra/hora | BAJA: las 20:00 GMT del meteoro no cuadran con «cuatro horas antes» | no |
+| nenana-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| guam-andersen-1952 | omisión | ALTA: el testigo que gritó «estrella fugaz» dejó de creerlo enseguida | no |
+| guam-andersen-1952 | cifra/hora | MEDIA: los dos pilotos dieron alturas distintas | no |
+| guam-andersen-1952 | omisión | MEDIA: el revisor anotó «Not valid» bajo el argumento contra el meteoro | no |
+| guam-andersen-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| point-conception-1952 | lógica | MEDIA: «nada de lo que volaba» excluía más de lo que la cifra permite; ahora, «ningún avión de entonces» | no |
+| point-conception-1952 | cifra/hora | MEDIA: las misiones del operador se leen 10 o 19; se dan las dos lecturas | no |
+| point-conception-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| fukuoka-f94-1953 | cálculo | ALTA: Sirio quedaba cerca del rumbo que dan las coordenadas para el comienzo; se dice y se explica por qué no encaja | no |
+| fukuoka-f94-1953 | cálculo | MEDIA: la velocidad sale de la línea recta y es algo mayor si se cuenta la curva | no |
+| fukuoka-f94-1953 | ausencia | BAJA: «nadie más vio» pasa a «nadie más dijo haber visto» | no |
+| fukuoka-f94-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| mankato-f51-1951 | omisión | MEDIA: el sondeo de la noche, más cercano a la hora, da menos viento que el de la mañana | no |
+| mankato-f51-1951 | omisión | MEDIA: quien califica al observador es uno de los dos pilotos | no |
+| mankato-f51-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| marruecos-bolido-1952 | atribución | MEDIA: el mecánico dijo «entre él y el avión», no «por debajo» | no |
+| marruecos-bolido-1952 | atribución | MEDIA: una de las dos cartas alemanas es de un particular de Constanza, no de un observatorio | no |
+| marruecos-bolido-1952 | cifra/hora | MEDIA: en el Informe Condon son trece de unos treinta informes, y «suele», no «casi siempre» | no |
+| marruecos-bolido-1952 | atribución | MEDIA: las chispas y la duración de la estela iban más allá de lo que dice la American Meteor Society | no |
+| marruecos-bolido-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| monje-marino-1546 | atribución | ALTA: Rondelet suponía la piel sin escamas; no se la contaron | no |
+| monje-marino-1546 | ausencia | ALTA: «nadie conservó el cuerpo» contradecía a Gesner, que dice que lo secaron | no |
+| monje-marino-1546 | atribución | MEDIA: de Paxton y Holland solo se consultó una nota del portal, no el resumen | no |
+| monje-marino-1546 | ausencia | MEDIA: «el primero en buscar un animal real» no tenía fuente | no |
+| monje-marino-1546 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| minhocao-1877 | clasificación | ALTA: ninguna fuente explica las zanjas de Lages; la base de la clase lo dice ahora | no |
+| minhocao-1877 | atribución | MEDIA: Müller escribe «sobre todo» tras lluvias largas y no menciona lluvia en Lages | no |
+| minhocao-1877 | atribución | MEDIA: los Branco son testigos presenciales según Müller, aunque no diga que vieran al animal | no |
+| minhocao-1877 | atribución | MEDIA: Nature propuso el gliptodonte como pregunta | no |
+| minhocao-1877 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| nandi-bear-1912 | omisión | ALTA: Corbett menciona a otro testigo, Kennet | no |
+| nandi-bear-1912 | omisión | ALTA: Heuvelmans propone qué pudo ver Corbett | no |
+| nandi-bear-1912 | omisión | ALTA: Hickes descartó la hiena al acercarse | no |
+| nandi-bear-1912 | atribución | MEDIA: Percival da una opinión y admite estar «a oscuras» | no |
+| nandi-bear-1912 | visual | MEDIA: la huella es de Magadi, no del encuentro; pasa de prueba a documento | no |
+| nandi-bear-1912 | atribución | MEDIA: Buxton habla del «Gadett» y no del oso Nandi | no |
+| nandi-bear-1912 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| guepardo-rey-1926 | atribución | MEDIA: el cruce y el cuerpo robusto son la descripción de Cooper, y Pocock desmintió lo segundo | no |
+| guepardo-rey-1926 | atribución | MEDIA: el nombre de leopardos de Mazoe lo da el funcionario Jackson | no |
+| guepardo-rey-1926 | visual | MEDIA: se retira del PDF la página de 1939, que puede seguir protegida en EE. UU. | no |
+| guepardo-rey-1926 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
