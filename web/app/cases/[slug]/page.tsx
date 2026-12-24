@@ -925,6 +925,12 @@ export async function CaseDetailPage(
         </section>
       )}
 
+      <p className="text-sm text-muted">
+        <LocaleLink href="/about#autoria" className="text-accent underline-offset-4 hover:underline">
+          <T locale={locale} es="Quién hace estas fichas y cómo" en="Who makes these files, and how" />
+        </LocaleLink>
+      </p>
+
       {/* ────────── PREV / NEXT NAVIGATION (solo sucesos) ────────── */}
       {/* Mismo componente que actores, formas, posts y entregas (nov 2026). */}
       {c.category !== "document" && (

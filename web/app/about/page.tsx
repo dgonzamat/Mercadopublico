@@ -511,6 +511,29 @@ export function AboutView({ locale }: { locale: "es" | "en" }) {
           </div>
         </section>
 
+        <section id="autoria" className="scroll-mt-20 space-y-4 border-t border-text/15 pt-8">
+          <Eyebrow><T es="Autoría" en="Authorship" locale={locale} /></Eyebrow>
+          <H2><T es="Quién hace este sitio y cómo" en="Who makes this site, and how" locale={locale} /></H2>
+          <Body className="text-muted">
+            <T
+              locale={locale}
+              es="UAP Codex es un proyecto independiente. Las fichas se redactan con ayuda de inteligencia artificial (Claude, de Anthropic), a partir de las fuentes que cada una cita. En las fichas nuevas, una segunda revisión, también con inteligencia artificial, coteja las afirmaciones con esas fuentes antes de publicar."
+              en="UAP Codex is an independent project. Case files are written with the help of artificial intelligence (Claude, by Anthropic), from the sources each one cites. For new files, a second review, also done with artificial intelligence, checks the claims against those sources before publication."
+            />
+          </Body>
+          <Body className="text-muted">
+            <T
+              locale={locale}
+              es="El reparto de probabilidades es un juicio razonado, no una medición. Puede haber errores: si encuentras uno, "
+              en="The probability split is a reasoned judgment, not a measurement. There may be errors: if you find one, "
+            />
+            <LocaleLink href="/contact" className="text-accent underline-offset-4 hover:underline">
+              <T locale={locale} es="escríbenos" en="write to us" />
+            </LocaleLink>
+            <T locale={locale} es=" y lo revisamos." en=" and we will review it." />
+          </Body>
+        </section>
+
         <section id="financiamiento" className="scroll-mt-20 space-y-4 border-t border-text/15 pt-8">
           <Eyebrow><T es="Financiamiento" en="Funding" locale={locale} /></Eyebrow>
           <H2><T es="Cómo se financia UAP Codex" en="How UAP Codex is funded" locale={locale} /></H2>
