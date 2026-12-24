@@ -2129,3 +2129,48 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | tigre-queensland-1871 | atribución | MEDIA: Krefft se citaba a través de Heuvelmans; ahora por su nota de 1873 | no |
 | tigre-queensland-1871 | omisión | MEDIA: faltaban los argumentos de Burton a favor | no |
 | tigre-queensland-1871 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| golfo-mexico-b29-1952 | omisión | ALTA: el telegrama afirmaba que los destellos coincidían en hora y dirección con el radar | no |
+| golfo-mexico-b29-1952 | omisión | MEDIA: el sondeo de Burwood se tomó a unas 175 millas y Thayer usa la hora de las 05:25 | no |
+| golfo-mexico-b29-1952 | cifra/hora | MEDIA: el telegrama y la declaración dan horas distintas; se escriben las dos | no |
+| golfo-mexico-b29-1952 | clasificación | MEDIA: el parte lo firman seis tripulantes, cinco con radar; el tier sube de A a S (reglas 3, 7 y 11) | no |
+| golfo-mexico-b29-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| ellenton-savannah-river-1952 | omisión | MEDIA: en el caso parecido de los cuatro óvalos, tres de los testigos estaban seguros de que no eran gansos | no |
+| ellenton-savannah-river-1952 | atribución | BAJA: la cita sobre el globo era ambigua | no |
+| ellenton-savannah-river-1952 | atribución | BAJA: la lista de copias de la carta de Hoover está en la p. 149 | no |
+| ellenton-savannah-river-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| walnut-lake-1952 | omisión | ALTA: faltaban el tercer aviso del mismo testigo y el sesgo que señala Printy | no |
+| walnut-lake-1952 | privacidad | MEDIA: los empleos de dos testigos quedaban legibles en el extracto; tapados | no |
+| walnut-lake-1952 | atribución | MEDIA: «los siete» atribuía a todo el grupo lo que dijeron algunos | no |
+| walnut-lake-1952 | cifra/hora | MEDIA: la primera hoja sitúa todo entre las 21:15 y las 21:45; la duración se había sumado aparte | no |
+| walnut-lake-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| cayo-hueso-radar-1950 | omisión | MEDIA: la conclusión se apoya en la opinión del cuartel general y no menciona el reactor que proponía la unidad | no |
+| cayo-hueso-radar-1950 | atribución | MEDIA: el motivo de no guiar un caza no era el que daba la carta | no |
+| cayo-hueso-radar-1950 | atribución | BAJA: la lista de preguntas | no |
+| cayo-hueso-radar-1950 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| shreveport-disco-1947 | atribución | MEDIA: no quedaba claro quién escribió lo de «La.» (Hoover, no Ladd) | no |
+| shreveport-disco-1947 | atribución | MEDIA: Washington también pidió noticias del caso, no solo copias de las fotos | no |
+| shreveport-disco-1947 | atribución | MEDIA: el caso lo cerró el Ejército; el FBI nunca lo asumió | no |
+| shreveport-disco-1947 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| madrid-medicos-1955 | omisión | ALTA: los dos F-86 recién llegados iban al despiece y no podían explicar el caso | no |
+| madrid-medicos-1955 | omisión | MEDIA: faltaban la velocidad que calculó el testigo y que lo describía como una esfera | no |
+| madrid-medicos-1955 | atribución | MEDIA: la corrección del tamaño aparente la propuso el compañero | no |
+| madrid-medicos-1955 | cifra/hora | BAJA: la puesta de sol tras las sierras contradecía el horizonte despejado que describe el testigo | no |
+| madrid-medicos-1955 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| orang-pendek-1924 | omisión | MEDIA: faltaba la conclusión de Dammerman sobre el orangután, quizá desaparecido del sur de Sumatra | no |
+| orang-pendek-1924 | atribución | BAJA: que el animal cruzaba el palmar lo decía el capataz | no |
+| orang-pendek-1924 | clasificación | BAJA: el tier A sale de la regla 4 y no de la 3 | no |
+| orang-pendek-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| steller-mono-marino-1741 | omisión | ALTA: faltaba la respuesta de Littlepage a las objeciones sobre las orejas y la cola | no |
+| steller-mono-marino-1741 | omisión | MEDIA: Stejneger halló en otros grabados de Gesner unas orejas y una cola como las del relato | no |
+| steller-mono-marino-1741 | atribución | MEDIA: los detalles añadidos eran recuerdos de Gesner, no memoria a secas | no |
+| steller-mono-marino-1741 | cifra/hora | BAJA: la aleta de arriba es el doble de larga | no |
+| steller-mono-marino-1741 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| oso-macfarlane-1864 | atribución | MEDIA: que fuera la madre consta solo en una nota añadida al registro | no |
+| oso-macfarlane-1864 | omisión | MEDIA: MacFarlane era el recolector, y el blog sitúa la muerte en otro lugar | no |
+| oso-macfarlane-1864 | ausencia | MEDIA: «nadie vio nada raro» excedía la fuente | no |
+| oso-macfarlane-1864 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| marozi-1931 | clasificación | MEDIA: el resumen del estudio no aclara si la muestra es de la piel o del cráneo | no |
+| marozi-1931 | omisión | MEDIA: faltaban el tamaño y la melena de los leones de Foran, y que «marozi» es una palabra kikuyu para «león» | no |
+| marozi-1931 | atribución | BAJA: el estudio es genético; no consta que sea del genoma entero | no |
+| marozi-1931 | visual | BAJA: la foto del zoológico de Berlín se publicó en 1908 y solo da contexto | no |
+| marozi-1931 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |

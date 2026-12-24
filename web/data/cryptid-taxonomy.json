@@ -88,6 +88,10 @@
     { "id": "oso-nandi", "group": "supervivientes_fosiles", "es": "Oso de Nandi", "en": "Nandi bear" },
     { "id": "guepardo-rey", "group": "felinos", "es": "Guepardo rey", "en": "King cheetah" },
     { "id": "champ", "group": "lacustres", "es": "Champ (lago Champlain)", "en": "Champ (Lake Champlain)" },
-    { "id": "tigre-queensland", "group": "supervivientes_fosiles", "es": "Tigre de Queensland", "en": "Queensland tiger" }
+    { "id": "tigre-queensland", "group": "supervivientes_fosiles", "es": "Tigre de Queensland", "en": "Queensland tiger" },
+    { "id": "orang-pendek", "group": "hominidos", "es": "Orang pendek", "en": "Orang pendek" },
+    { "id": "mono-marino-steller", "group": "sirenas", "es": "Mono marino de Steller", "en": "Steller's sea ape" },
+    { "id": "oso-macfarlane", "group": "supervivientes_fosiles", "es": "Oso de MacFarlane", "en": "MacFarlane's bear" },
+    { "id": "marozi", "group": "felinos", "es": "Marozi (león moteado)", "en": "Marozi (spotted lion)" }
   ]
 }
