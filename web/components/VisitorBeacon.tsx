@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { supabase } from "@/lib/supabase/client";
 import { fireRpc } from "@/lib/supabase/track";
+import { SHARED_ORIGIN, stripShareMark } from "@/lib/shareLink";
 
 /**
  * ¿Es un bot / crawler / cliente automatizado? Googlebot y similares ejecutan
@@ -271,12 +272,18 @@ function visitAlreadyCounted(): boolean {
  * después; para entonces el referrer ya es el propio sitio. Por eso se guarda
  * en sessionStorage al cargar la primera página de la sesión. El servidor lo
  * reduce a dominio (migración 0011); aquí no se filtra nada.
+ *
+ * Si no hay referrer y la URL trae la marca del botón «Compartir», el origen es
+ * `SHARED_ORIGIN` en vez de «directo» (WhatsApp y similares no envían referrer).
+ * La marca se quita de la barra para que no se propague al copiar la dirección.
  */
 const LANDING_REF_KEY = "uap-landing-ref";
 function rememberLandingReferrer(): void {
+  const clean = stripShareMark(window.location.href);
+  if (clean) window.history.replaceState(window.history.state, "", clean);
   try {
     if (sessionStorage.getItem(LANDING_REF_KEY) === null)
-      sessionStorage.setItem(LANDING_REF_KEY, document.referrer || "");
+      sessionStorage.setItem(LANDING_REF_KEY, document.referrer || (clean ? SHARED_ORIGIN : ""));
   } catch {
     // sessionStorage no disponible: se usará el referrer actual.
   }

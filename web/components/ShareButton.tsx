@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { T } from "@/components/T";
+import { sharedUrl } from "@/lib/shareLink";
 
 /**
  * Botón "Compartir". Usa la Web Share API nativa (hoja del SO) donde existe
@@ -44,7 +45,7 @@ export function ShareButton({
   const copiedLabel = locale === "es" ? "Link copiado" : "Link copied";
 
   async function onShare() {
-    const url = window.location.href;
+    const url = sharedUrl(window.location.href);
     const shareTitle = title || document.title;
     if (typeof navigator !== "undefined" && navigator.share) {
       try {
