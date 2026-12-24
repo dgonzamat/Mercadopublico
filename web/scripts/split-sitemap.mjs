@@ -35,7 +35,7 @@ for (const u of urls) {
   const es = loc.startsWith("/es/");
   const [section, id] = (es ? loc.slice(3) : loc).split("/").filter(Boolean);
   let kind = "secciones";
-  if (id && section === "cases") kind = priority.includes(id) ? "prioritarias" : "casos";
+  if (id && id !== "decade" && section === "cases") kind = priority.includes(id) ? "prioritarias" : "casos";
   else if (id && section === "cryptids") kind = "criptidos";
   else if (id && section === "researchers") kind = "perfiles";
   if (kind === "prioritarias" && !es) seen.add(id);

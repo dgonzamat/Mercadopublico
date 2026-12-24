@@ -1,6 +1,7 @@
 import { cases, TOTAL_CASES } from "@/lib/data";
 import { STATS } from "@/lib/siteStats";
 import { CaseRow } from "@/components/CaseRow";
+import { DecadeLinks } from "@/components/DecadeLinks";
 import { CasesFilter, type HypKey } from "@/components/CasesFilter";
 import {
   corpusPosteriors,
@@ -172,6 +173,12 @@ export function CasesView({ locale }: { locale: "es" | "en" }) {
             locale={locale}
           />
         </Lede>
+        <nav aria-label={locale === "es" ? "Casos por década" : "Cases by decade"} className="space-y-3 pt-2">
+          <Eyebrow>
+            <T es="Por década" en="By decade" locale={locale} />
+          </Eyebrow>
+          <DecadeLinks locale={locale} />
+        </nav>
       </header>
 
       <AnalyzerCta locale={locale} />
