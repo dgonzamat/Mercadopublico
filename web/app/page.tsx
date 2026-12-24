@@ -1,4 +1,5 @@
 import { TimelineByYear } from "@/components/TimelineByYear";
+import { CaseRow } from "@/components/CaseRow";
 import { Cta } from "@/components/Cta";
 import { HeroRadar } from "@/components/HeroRadar";
 import { HypothesesSnapshot } from "@/components/HypothesesSnapshot";
@@ -6,6 +7,7 @@ import { InstagramLink } from "@/components/InstagramLink";
 import { PinterestLink } from "@/components/PinterestLink";
 import { T } from "@/components/T";
 import { Lede } from "@/lib/typography";
+import { featuredCases } from "@/lib/featuredCases";
 import { STATS } from "@/lib/siteStats";
 
 export const metadata = {
@@ -118,7 +120,35 @@ export function HomeView({ locale }: { locale: "es" | "en" }) {
         </div>
       </section>
 
-      {/* ────────── 3 · TESIS + TIMELINE (una sola banda oscura · RD-1) ────────── */}
+      {/* ────────── 3 · FICHAS DE PARTIDA (la portada enlaza casos, no solo secciones) ────────── */}
+      <section className="space-y-8">
+        <div className="max-w-3xl space-y-4">
+          <h2 className="font-display text-2xl font-medium leading-snug text-text md:text-3xl">
+            <T
+              locale={locale}
+              es="Casos con registro de radar, cámara u otro instrumento"
+              en="Cases recorded by radar, camera or another instrument"
+            />
+          </h2>
+          <Lede>
+            <T
+              locale={locale}
+              es="Son del nivel de evidencia más alto del archivo. El nivel mide la solidez del registro, no qué era el objeto: varios tienen una explicación probable."
+              en="They hold the archive's highest evidence tier. The tier measures how solid the record is, not what the object was: several have a likely explanation."
+            />
+          </Lede>
+        </div>
+        <div>
+          {featuredCases.map((c) => (
+            <CaseRow key={c.id} caseData={c} locale={locale} />
+          ))}
+        </div>
+        <Cta href="/cases" variant="secondary">
+          <T locale={locale} es="Ver todos los casos" en="See all cases" />
+        </Cta>
+      </section>
+
+      {/* ────────── 4 · TESIS + TIMELINE (una sola banda oscura · RD-1) ────────── */}
       <section className="full-bleed bg-text py-32 text-bg md:py-48">
         <div className="mx-auto max-w-6xl space-y-16 px-4">
           <div className="space-y-6">
