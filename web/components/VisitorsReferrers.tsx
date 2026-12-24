@@ -1,13 +1,16 @@
 import { T } from "@/components/T";
 import { fmtNum } from "@/lib/visitorsFormat";
+import { SHARED_HOST } from "@/lib/shareLink";
 
 export interface ReferrerRow {
   domain: string;
   count: number;
 }
 
-/** Etiquetas de los dos valores que pone el servidor (migración 0011). */
+/** Etiquetas de los dos valores que pone el servidor (migración 0011) y del que
+ *  pone el beacon para los enlaces del botón «Compartir» (`lib/shareLink`). */
 const LABEL: Record<string, { es: string; en: string }> = {
+  [SHARED_HOST]: { es: "Enlace compartido desde el sitio", en: "Link shared from the site" },
   directo: { es: "Directo o desconocido", en: "Direct or unknown" },
   otro: { es: "Otro (no es un sitio web)", en: "Other (not a website)" },
 };
