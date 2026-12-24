@@ -377,11 +377,26 @@ def zuiyo():
     return s + par(x + 705, 625, "Persona de 1.70 m", "Person, 5 ft 7 in", 19, ancla="start")
 
 
+def cirujano():
+    s = par(W / 2, 50, "Cuatro tamaños para el mismo cuello, a escala", "Four sizes for the same neck, to scale", 27)
+    e, y = 172, 575
+    s += suelo(y) + persona(140, 1.7 * e, y, GRIS, False) + par(140, y + 30, "Persona de 1.70 m", "Person, 5 ft 7 in", 18)
+    cuello = "M-11 0 C-9 -30 -12 -62 -6 -82 C-3 -95 6 -101 16 -98 C25 -96 32 -91 33 -87 C27 -83 15 -86 9 -82 C4 -66 9 -30 13 0 Z"
+    for x, m, es, en, tx in ((350, 0.9, "Wilson, 1934", "Wilson, 1934", "0.9 m · 3 ft"), (560, 0.7, "Campbell, 1984", "Campbell, 1984", "0.7 m · 2.3 ft"),
+                             (790, 1.2, "LeBlond y Collins, 1987", "LeBlond and Collins, 1987", "1.2 m · 4 ft"), (1050, 0.3, "Modelo de Spurling", "Spurling's model", "0.3 m · 1 ft")):
+        s += forma(cuello, x, y, m * e / 99, relleno=ROJO if m == 0.3 else TINTA) + par(x, y + 30, es, en, 18)
+        s += t(x + 8, y - m * e - 14, tx, 22, ROJO, "middle", 700)
+    s += cota(895, y - 0.6 * e, 895, y - 2.4 * e, "", 14)
+    s += t(910, y - 2.4 * e + 8, "2.4 m · 8 ft", 18, ROJO, "start", 700) + t(910, y - 0.6 * e + 6, "0.6 m · 2 ft", 18, ROJO, "start", 700)
+    s += par(910, y - 1.75 * e, "Margen del cálculo", "Range of the calculation", 17, ancla="start")
+    return s
+
+
 ESQUEMAS = {
     "arteaga-hombre-pajaro-2021": arteaga, "bluff-creek-patterson-gimlin-1967": bluff, "catalina-pez-remo-2013": catalina,
     "ciudad-juarez-pterodactilo-2026": juarez, "jenglot-2009": jenglot, "leon-nicaragua-chupacabras-2000": leon,
     "mapinguari-oren-1993": mapinguari, "metepec-ser-2007": metepec, "momias-lima-peritaje-2024": momias,
-    "ness-nessiteras-1975": nessiteras, "plains-huellas-2003": plains, "sinaloa-onza-1986": onza,
+    "ness-foto-cirujano-1934": cirujano, "ness-nessiteras-1975": nessiteras, "plains-huellas-2003": plains, "sinaloa-onza-1986": onza,
     "sykes-pelos-anomalos-2014": sykes, "tecolutla-monstruo-casitas-1969": tecolutla, "terranova-globster-2001": terranova,
     "ubate-chupacabras-2015": ubate, "umatilla-huellas-1982": umatilla, "zuiyo-maru-1977": zuiyo,
 }

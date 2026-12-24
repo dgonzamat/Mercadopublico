@@ -1,0 +1,143 @@
+{
+  "id": "misawa-f94-1953",
+  "num": 807,
+  "name": "Misawa · un caza sigue con su radar una luz de colores",
+  "seoTitle": "Ovni de Misawa, Japón, 1953: la luz que siguió un F-94",
+  "name_en": "Misawa · a fighter tracks a color-changing light on radar",
+  "seoTitle_en": "Misawa UFO, Japan, 1953: the light an F-94 tracked",
+  "year_start": 1953,
+  "country": "JP",
+  "country_name": "Japón",
+  "flag": "🇯🇵",
+  "location": {
+    "lat": 40.72,
+    "lng": 141.37,
+    "place": "Cielo de la base aérea de Misawa, norte de Honshu, Japón",
+    "place_en": "Sky over Misawa Air Base, northern Honshu, Japan",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.7,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.22
+  },
+  "probability": 25,
+  "summary": "El 9 de enero de 1953, ya de noche, un caza F-94 de la Fuerza Aérea de EE. UU. captó algo con su radar sobre el norte de Japón. El piloto vio entonces una luz que pasaba del rojo al blanco y al verde, y fue hacia ella. A los dos minutos el avión la rebasó y el contacto se perdió. El radar había tenido interferencias durante todo el vuelo. La Fuerza Aérea lo atribuyó a un posible globo meteorológico lanzado en la base de Misawa. Un cálculo con los vientos de esa noche lo contradice: ese globo ya estaría a unos 100 kilómetros al este.",
+  "summary_en": "After dark on January 9, 1953, a U.S. Air Force F-94 fighter picked something up on its radar over northern Japan. The pilot then saw a light that went from red to white to green, and headed for it. Two minutes later the plane overshot it and the contact was lost. The radar had suffered interference throughout the flight. The Air Force put it down to a possible weather balloon launched at Misawa Air Base. A calculation using that night's winds contradicts this: by then that balloon would have been about 60 miles to the east.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/misawa-f94-1953-mensaje.jpg",
+      "type": "image",
+      "title": "El mensaje de la base de Misawa sobre la luz y el contacto de radar",
+      "title_en": "The Misawa base message on the light and the radar contact",
+      "description": "Es el informe más directo que se conserva: lo envió la propia base, con lo que contaron el piloto y el operador de radar. Los ceros salen impresos con una barra, así que «35000 FT» son 35.000 pies. Se han unido los dos bloques de texto de la hoja y se ha aumentado el contraste. Los subrayados y las correcciones a mano ya estaban en el original.",
+      "description_en": "This is the most direct report that survives: the base itself sent it, with what the pilot and the radar operator said. The zeros print with a slash, so \"35000 FT\" is 35,000 feet. The two blocks of text on the sheet have been joined and the contrast raised. The underlining and handwritten corrections were already on the original.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 3)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 3)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-01-9543791-MisawaAFB-Japan"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/misawa-f94-1953-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente completo de Blue Book: tarjeta, resumen técnico y mensaje de la base",
+      "title_en": "Complete Blue Book file: card, technical summary and message from the base",
+      "description": "Las tres páginas del expediente. La primera es la tarjeta, que concluye «POSSIBLY BALLOON». La segunda es el resumen del centro de inteligencia técnica de la Fuerza Aérea, con su comentario sobre el globo. La tercera es el mensaje de la base. El resumen copia casi todo el mensaje, pero deja fuera sus últimas líneas, sobre otro F-94 y una traza sin identificar.",
+      "description_en": "The file's three pages. The first is the card, which concludes \"POSSIBLY BALLOON.\" The second is the summary by the Air Force's technical intelligence center, with its comment on the balloon. The third is the message from the base. The summary copies nearly all of the message but leaves out its last lines, about another F-94 and an unidentified track.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-01-9543791-MisawaAFB-Japan"
+    }
+  ],
+  "whatHappened": "Misawa es una base aérea del norte de Honshu, la isla principal de Japón, que en 1953 usaba la Fuerza Aérea de EE. UU. El 9 de enero, a las 18:50, más de dos horas después de la puesta del sol, un caza F-94 volaba hacia el norte a 35.000 pies (10.700 metros). Las coordenadas del informe lo sitúan justo encima de la base. A bordo iban un piloto y un operador de radar. El cielo estaba cubierto entre los 6.500 y los 12.000 pies, y por encima la visibilidad era ilimitada.\n\nLo primero fue el radar del avión. Señaló algo a 24.000 yardas (22 kilómetros), a la izquierda y por debajo del caza. Era una señal débil y borrosa. Después el piloto vio a simple vista una luz que cambiaba sin parar del rojo al blanco y al verde. No distinguió forma, tamaño, motor ni estela, y tampoco le pareció que se moviera.\n\nEl piloto giró 25 grados a la izquierda para ir hacia ella, sin cambiar de altura. El radar, sin embargo, seguía marcándola 20 grados a la izquierda del morro, igual que antes del giro. A 5.000 yardas (4,6 kilómetros) el aparato quedó fijado en ella. Al acortarse la distancia, la señal aparecía cada vez más abajo, siempre con el mismo ángulo a la izquierda.\n\nEl contacto se cortó a 200 yardas (180 metros), con el objeto 40 grados por debajo: el caza lo había rebasado. El radar lo había tenido unos dos minutos y el piloto había visto la luz durante uno. El operador contó que el aparato había sufrido interferencias extrañas durante toda la misión, aunque parecía funcionar antes y después del contacto.\n\nLa base envió un mensaje a Washington y al centro de inteligencia técnica de la Fuerza Aérea, en Ohio, donde trabajaba el proyecto Blue Book. No daba los nombres de los tripulantes y advertía que, al ser de una unidad de paso, no podía valorar su fiabilidad. Una historia publicada por la base los identifica como los tenientes Melvin E. Conine y Walter D. Kowley.\n\nEl mensaje terminaba con dos datos del control aéreo. Había otro F-94 en la zona, a baja altura, que descendía guiado por un radar de tierra. Y una traza sin identificar se había perdido de las pantallas al norte de Misawa, a una hora que parece ser las 17:28, más de una hora antes del encuentro.",
+  "whatHappened_en": "Misawa is an air base in northern Honshu, Japan's main island, used in 1953 by the U.S. Air Force. On January 9, at 6:50 p.m., more than two hours after sunset, an F-94 fighter was flying north at 35,000 feet. The coordinates in the report put it right above the base. On board were a pilot and a radar operator. The sky was overcast from 6,500 to 12,000 feet, and above that visibility was unlimited.\n\nThe plane's radar came first. It showed something 24,000 yards away (14 miles), to the left of the fighter and below it. The signal was weak and fuzzy. Then the pilot saw, with the naked eye, a light that kept changing from red to white to green. He could make out no shape, size, engine or trail, and it did not seem to him to be moving.\n\nThe pilot turned 25 degrees to the left to head for it, without changing altitude. Yet the radar still showed it 20 degrees to the left of the nose, just as before the turn. At 5,000 yards (nearly 3 miles) the set locked on to it. As the distance shrank, the signal appeared lower and lower, always at the same angle to the left.\n\nThe contact broke off at 200 yards, with the object 40 degrees below: the fighter had overshot it. The radar had held it for about two minutes, and the pilot had seen the light for one. The operator said the set had suffered unusual interference throughout the mission, although it seemed to be working before and after the contact.\n\nThe base sent a message to Washington and to the Air Force's technical intelligence center in Ohio, home of Project Blue Book. It did not name the crew, and it cautioned that because they belonged to a transient unit it could not judge their reliability. A history published by the base identifies them as Lieutenants Melvin E. Conine and Walter D. Kowley.\n\nThe message ended with two items from air defense control. There was another F-94 in the area, at low altitude, being guided down by a ground radar. And an unidentified track had faded from the screens north of Misawa, at a time that appears to read 5:28 p.m., more than an hour before the encounter.",
+  "whyMatters": "La explicación oficial fue un globo. El centro de inteligencia técnica escribió que, como la luz y la señal de radar parecían coincidir, creía que el objeto era un globo meteorológico soltado en Misawa. La tarjeta final es más prudente, «posiblemente un globo», y añade el dato clave: habían pasado 50 minutos desde el lanzamiento en la base.\n\nLa altura encaja. Según un cálculo con esos 50 minutos, para llegar a la altura del final del contacto bastaba con subir a unos 700 pies por minuto, un ritmo normal en un globo meteorológico. El tiempo también: el caza tardó en llegar más o menos lo que tardaría hasta algo que flotara en el aire.\n\nEl lugar, en cambio, no encaja. El sondeo hecho en Misawa esa misma tarde midió vientos del oeste cada vez más fuertes con la altura, de unos 270 kilómetros por hora a 10.000 metros. Un globo que subiera a ese ritmo habría derivado unos 100 kilómetros hacia el este. El radar señalaba algo a unos 20 kilómetros al nornoroeste, del lado de donde venía el viento. Un globo soltado en otro sitio, más al oeste, no tendría ese problema, pero el expediente no menciona ninguno.\n\nLas medidas del radar plantean otra duda. Si el piloto giró 25 grados hacia un objeto lejano que tenía 20 a la izquierda, este debía quedar unos 5 a la derecha. Que siguiera 20 a la izquierda hace pensar en una señal que giraba con el avión o en ángulos mal anotados. Además, las cifras dan un ascenso de unos 12.000 pies en dos minutos, unas seis veces más rápido que un globo. Con un aparato que daba interferencias, esos números no bastan para afirmar que algo subiera así. Blue Book anotó el fallo, pero no se conoce un análisis suyo de si la señal era falsa.\n\nHubo una segunda explicación. El astrónomo Donald Menzel, escéptico sobre los ovnis, escribió en 1963 que las luces japonesas de ese invierno, incluida la del 9 de enero, fueron espejismos de Venus. El planeta brillaba esa noche, pero al oeste-suroeste y a unos 14 grados sobre el horizonte. La luz del F-94 estaba al noroeste y por debajo del avión.\n\nEl episodio llegó a los periódicos junto con otro del 29 de diciembre, cuando varios aviones vieron en la misma región una luz parecida ([[hokkaido-f84-1952]]). La agencia AP escribió que dos cazas habían seguido por radar, el 9 de enero, un «grupo giratorio» de luces. El mensaje de la base describe un solo caza y una sola luz, y no dice que girara. Tampoco menciona que nadie más la viera.",
+  "whyMatters_en": "The official explanation was a balloon. The technical intelligence center wrote that, since the light and the radar signal seemed to coincide, it believed the object was a weather balloon released at Misawa. The final card is more cautious, \"possibly balloon,\" and adds the key fact: 50 minutes had passed since the launch at the base.\n\nThe altitude fits. By a calculation from those 50 minutes, reaching the altitude at which the contact ended took a climb of only about 700 feet per minute, a normal rate for a weather balloon. The timing fits too: the fighter took about as long to get there as it would to reach something floating in the air.\n\nThe place does not. The sounding made at Misawa that same evening measured winds from the west that strengthened with altitude, to about 170 miles per hour at 33,000 feet. A balloon climbing at that rate would have drifted some 60 miles to the east. The radar showed something about 13 miles to the north-northwest, on the side the wind was coming from. A balloon released somewhere else, farther west, would not have that problem, but the file mentions none.\n\nThe radar readings raise another doubt. If the pilot turned 25 degrees toward a distant object that was 20 degrees to his left, it should have ended up about 5 degrees to his right. That it stayed 20 degrees to the left suggests a signal that turned with the plane, or angles noted down wrong. The figures also imply a climb of about 12,000 feet in two minutes, some six times faster than a balloon. With a set suffering interference, that does not prove anything really climbed so fast. Blue Book noted the malfunction, but there is no known analysis by the project of whether the signal was false.\n\nThere was a second explanation. The astronomer Donald Menzel, a UFO skeptic, wrote in 1963 that the Japanese lights of that winter, including the one on January 9, were mirages of Venus. The planet was shining that night, but in the west-southwest and about 14 degrees above the horizon. The F-94's light was to the northwest and below the plane.\n\nThe episode reached the newspapers together with another from December 29, when several aircraft saw a similar light in the same region ([[hokkaido-f84-1952]]). The AP news agency wrote that on January 9 two fighters had tracked a \"rotating cluster\" of lights on radar. The base's message describes one fighter and one light, and does not say it rotated. Nor does it mention anyone else seeing it.",
+  "evidence": [
+    "Mensaje de la 6016.ª Ala de Base Aérea, Misawa (p. 3): hora 18:50 local, las 09:50 GMT de la tarjeta; avión en la cuadrícula XJGL2243 del sistema GEOREF, que equivale a 40° 43′ N, 141° 22′ E; rumbo magnético 360, velocidad indicada de 220 nudos. Primer contacto: 24.000 yardas, 20 grados a babor y 10 por debajo. Tras girar a 335, sigue 20 a babor. Final: 200 yardas, 20 a babor y 40 por debajo.",
+    "Final del mensaje (p. 3): «ADCC REPORT ANOTHER F94 IN AREA AT LOW ALT», en descenso guiado desde tierra, y una traza sin identificar con rumbo sur perdida en XJGM4533, unos 100 kilómetros al nornordeste de Misawa. Alguien subrayó a mano la hora. El resumen y la tarjeta no recogen ninguno de los dos datos.",
+    "Comentario del centro de inteligencia técnica (p. 2): «it is believed that object was weather balloon launched by the AWS at Misawa»; AWS es el servicio meteorológico de la Fuerza Aérea. La tarjeta (p. 1) dice que el objeto parecía subir 50 minutos después del lanzamiento. El mensaje de la base no habla de ningún globo ni de que la luz subiera.",
+    "Vientos del mensaje (p. 3): 130 nudos de los 280 grados a 30.000 pies y 90 nudos de los 270 a 35.000. El sondeo de Misawa archivado por la NOAA, de las 09:00 GMT, da del oeste 126 nudos a 28.900 pies, 148 a 32.700 y 169 a 37.200. El lanzamiento que implica la tarjeta, a las 18:00, coincide con la hora de ese sondeo.",
+    "Cálculo con los vientos del sondeo: a 3,5 metros por segundo, el globo estaría a los 50 minutos a 34.600 pies y a 100 kilómetros al este. A 3 metros por segundo, a 80 kilómetros; a 5, a 150. En todos los casos, lejos del punto del contacto.",
+    "Cálculo con los ángulos del radar: el objeto estaría a unos 22.500 pies en el primer contacto y a 34.600 en el último. El caza volaba a unos 390 nudos reales, y a esa velocidad se recorren 24.000 yardas en algo menos de dos minutos. El investigador Brad Sparks llegó a las mismas alturas en la ficha de NICAP, la asociación civil que recopiló el caso.",
+    "Cálculo astronómico (biblioteca PyEphem, 09:50 GMT, posición del avión): Venus, de magnitud −4,1, en acimut 242 y a 14 grados de altura. La dirección del primer contacto equivale a unos 332 grados verdaderos y la final, a unos 307, con una declinación magnética de 8 grados oeste. La Luna estaba bajo el horizonte.",
+    "Prensa: un despacho de AP del 28 de enero de 1953 dice que el grupo de luces fue seguido por radar «from two F-94 jet interceptors». La historia de la base de Misawa atribuye a los pilotos de diciembre y enero, sin distinguirlos, la descripción de un objeto redondo «like a ferris wheel», como una rueda de feria. El mensaje dice que no se apreció forma."
+  ],
+  "evidence_en": [
+    "Message from the 6016th Air Base Wing, Misawa (p. 3): time 6:50 p.m. local, the card's 0950 GMT; plane at grid reference XJGL2243 in the GEOREF system, which is 40° 43′ N, 141° 22′ E; magnetic heading 360, indicated airspeed 220 knots. First contact: 24,000 yards, 20 degrees to port and 10 below. After the turn to 335, still 20 to port. End: 200 yards, 20 to port and 40 below.",
+    "End of the message (p. 3): \"ADCC REPORT ANOTHER F94 IN AREA AT LOW ALT,\" in a ground-guided descent, and an unidentified southbound track that faded at XJGM4533, about 60 miles north-northeast of Misawa. Someone underlined the time by hand. The summary and the card include neither item.",
+    "Comment by the technical intelligence center (p. 2): \"it is believed that object was weather balloon launched by the AWS at Misawa\"; AWS is the Air Weather Service. The card (p. 1) says the object seemed to be rising 50 minutes after the launch. The base's message says nothing of a balloon or of the light rising.",
+    "Winds in the message (p. 3): 130 knots from 280 degrees at 30,000 feet and 90 knots from 270 at 35,000. The Misawa sounding archived by NOAA, for 0900 GMT, gives winds from the west of 126 knots at 28,900 feet, 148 at 32,700 and 169 at 37,200. The launch time implied by the card, 6:00 p.m., matches the hour of that sounding.",
+    "Calculation from the sounding's winds: at 3.5 meters per second, after 50 minutes the balloon would be at 34,600 feet and 100 km (62 miles) to the east. At 3 meters per second, 80 km (50 miles); at 5, 150 km (95 miles). In every case, far from the point of contact.",
+    "Calculation from the radar angles: the object would be at about 22,500 feet at first contact and 34,600 at the last. The fighter's true airspeed was about 390 knots, and at that speed 24,000 yards takes a little under two minutes. Researcher Brad Sparks arrived at the same altitudes in the entry by NICAP, the civilian association that compiled the case.",
+    "Astronomical calculation (PyEphem library, 0950 GMT, the plane's position): Venus, at magnitude −4.1, at azimuth 242 and 14 degrees up. The direction of the first contact is about 332 degrees true, and that of the last about 307, with a magnetic declination of 8 degrees west. The Moon was below the horizon.",
+    "Press: an AP dispatch of January 28, 1953, says the cluster of lights was tracked by radar \"from two F-94 jet interceptors.\" The Misawa base history attributes to the December and January pilots, without telling them apart, the description of a round object \"like a ferris wheel.\" The message says no shape could be made out."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1953-01-9543791, «Misawa AFB, Japan» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-01-9543791, \"Misawa AFB, Japan\" (archive.org)",
+      "url": "https://archive.org/details/1953-01-9543791-MisawaAFB-Japan",
+      "note": "Tres páginas: tarjeta (p. 1), en un formulario impreso en 1963; resumen y comentario del centro de inteligencia técnica (p. 2); mensaje de la base (p. 3). En el mensaje hay una nota a lápiz muy tenue junto a los datos del radar que parece decir «Lock on ground», fijado en el suelo; su lectura es dudosa. Desde 35.000 pies el suelo queda a más de 11.600 yardas, y el radar se fijó en algo a 5.000.",
+      "note_en": "Three pages: card (p. 1), on a form printed in 1963; summary and comment by the technical intelligence center (p. 2); message from the base (p. 3). The message carries a very faint pencil note beside the radar data that seems to read \"Lock on ground\"; the reading is doubtful. From 35,000 feet the ground is more than 11,600 yards away, and the radar locked on to something at 5,000."
+    },
+    {
+      "name": "NOAA, archivo mundial de radiosondeos IGRA, estación de Misawa (JAM00047580)",
+      "name_en": "NOAA, Integrated Global Radiosonde Archive (IGRA), Misawa station (JAM00047580)",
+      "url": "https://www.ncei.noaa.gov/pub/data/igra/data/data-por/JAM00047580-data.txt.zip",
+      "note": "Sondeo del 9 de enero de 1953, 09:00 GMT: viento del oeste de 14 m/s a 1.447 m, 25 a 5.391, 39 a 6.933, 65 a 8.814, 76 a 9.962 y 87 a 11.347.",
+      "note_en": "Sounding of January 9, 1953, 0900 GMT: wind from the west at 14 m/s at 1,447 m, 25 at 5,391, 39 at 6,933, 65 at 8,814, 76 at 9,962 and 87 at 11,347."
+    },
+    {
+      "name": "Donald H. Menzel y Lyle G. Boyd, «The World of Flying Saucers» (1963), apartado «The Rotating Lights of Japan»",
+      "name_en": "Donald H. Menzel and Lyle G. Boyd, \"The World of Flying Saucers\" (1963), section \"The Rotating Lights of Japan\"",
+      "url": "https://www.gutenberg.org/ebooks/66639",
+      "note": "Analiza a fondo el caso del 29 de diciembre y extiende la explicación de Venus al 9 de enero en una frase, sin datos de ese día.",
+      "note_en": "It examines the December 29 case in depth and extends the Venus explanation to January 9 in one sentence, with no data for that day."
+    },
+    {
+      "name": "NICAP, ficha del caso con el análisis de Brad Sparks",
+      "name_en": "NICAP, case entry with Brad Sparks's analysis",
+      "url": "https://www.nicap.org/530109misawa_dir.htm",
+      "note": "Rechaza el globo por la velocidad de ascenso, unos 6.000 pies por minuto, y descarta una estrella porque el objeto estaba por debajo del horizonte.",
+      "note_en": "It rejects the balloon because of the climb rate, about 6,000 feet per minute, and rules out a star because the object was below the horizon."
+    },
+    {
+      "name": "Project 1947, recortes de prensa de enero de 1953 (incluye el despacho de AP del día 28)",
+      "name_en": "Project 1947, press clippings from January 1953 (includes the AP dispatch of the 28th)",
+      "url": "https://project1947.com/fig/1953a.htm"
+    },
+    {
+      "name": "Base aérea de Misawa, «This Month in 35th Fighter Wing and Misawa Air Base History: January»",
+      "name_en": "Misawa Air Base, \"This Month in 35th Fighter Wing and Misawa Air Base History: January\"",
+      "note": "Da los nombres de los tripulantes y dice que la oficina de inteligencia de Misawa divulgó los informes el 22 de enero de 1953.",
+      "note_en": "It names the crew and says Misawa's intelligence office released the reports on January 22, 1953."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Fuente de la tasa base citada en la clasificación (pág. 3).",
+      "note_en": "Source of the base rate cited in the classification (p. 3)."
+    }
+  ],
+  "classBasis": {
+    "es": "Las dos causas propuestas chocan con el registro. Blue Book habla de un posible globo soltado en Misawa 50 minutos antes (pp. 1 y 2), pero el viento del oeste que da el propio mensaje (p. 3), y que confirma el sondeo de esa tarde, lo habría llevado unos 100 kilómetros al este, y el contacto estaba al nornoroeste de la base. Venus, la idea de Menzel, estaba sobre el horizonte y al oeste-suroeste, no debajo del avión. Aun así, nada excluye una causa ordinaria: el contacto duró dos minutos y el radar tenía interferencias. En su informe del año fiscal 2024, la AARO del Pentágono dio por resueltos 174 casos, todos como objetos convencionales, aunque «muchos otros casos siguen sin resolver».",
+    "en": "Both proposed causes clash with the record. Blue Book speaks of a possible balloon released at Misawa 50 minutes earlier (pp. 1 and 2), but the westerly wind given in the message itself (p. 3), and confirmed by that evening's sounding, would have carried it some 60 miles to the east, and the contact was north-northwest of the base. Venus, Menzel's idea, was above the horizon in the west-southwest, not below the plane. Even so, nothing excludes an ordinary cause: the contact lasted two minutes and the radar suffered interference. In its fiscal year 2024 report, the Pentagon's AARO resolved \"all 174 cases\" to \"prosaic objects,\" though \"many other cases remain unresolved.\"",
+    "source": "Project Blue Book, expediente 1953-01-9543791 (tarjeta, p. 1; comentario técnico, p. 2; mensaje, p. 3) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Project Blue Book, file 1953-01-9543791 (card, p. 1; technical comment, p. 2; message, p. 3) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://archive.org/details/1953-01-9543791-MisawaAFB-Japan"
+  },
+  "evidenceReviewed": "2026-12-24"
+}
