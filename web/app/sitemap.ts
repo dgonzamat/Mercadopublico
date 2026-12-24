@@ -3,6 +3,7 @@ import fs from "fs";
 import path from "path";
 import type { MetadataRoute } from "next";
 import { cases, cryptids, researchers, entityMorphologies } from "@/lib/data";
+import { decades } from "@/lib/decades";
 import { posts } from "@/lib/posts";
 import { SITE_URL } from "@/lib/site";
 import { groups as sourceGroups } from "@/components/FuentesCategoryView";
@@ -128,6 +129,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
+  // Una década cambia cuando cambia la última de sus fichas.
+  const decadeRoutes = decades.map((d) => ({
+    url: `${SITE_URL}/cases/decade/${d.slug}/`,
+    lastModified: new Date(Math.max(...d.cases.map((c) => dateFor(`data/cases/${c.id}.json`).getTime()))),
+    changeFrequency: "weekly" as const,
+    priority: 0.7,
+  }));
+
   // Críptidos: colección aparte (25 nov 2026), con sus propias URL; no entran
   // en caseRoutes ni en ningún conteo de casos.
   const cryptidRoutes = cryptids.map((c) => ({
@@ -187,6 +196,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return withSpanishMirrors([
     ...sourceRoutes,
     ...staticRoutes,
+    ...decadeRoutes,
     ...caseRoutes,
     ...cryptidRoutes,
     ...entityRoutes,
