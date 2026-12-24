@@ -1,0 +1,67 @@
+name: Visitas según Google
+
+# Resumen de Google Analytics y Search Console. Solo se lanza a mano: no tiene
+# horario hasta que el dueño lo apruebe. No usa claves guardadas; ver
+# tools/google-visitas/README.md.
+#
+# El repositorio es público y cualquiera puede leer el resultado de una
+# ejecución: por eso las búsquedas de los lectores solo salen si se piden.
+
+on:
+  workflow_dispatch:
+    inputs:
+      consultas:
+        description: Incluir las búsquedas con más clics (quedan a la vista de cualquiera)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: google-visitas
+
+env:
+  # Los dos valores que imprime preparar-google.sh. No son secretos.
+  PROVEEDOR: ''
+  CUENTA: ''
+
+jobs:
+  resumen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comprobar la autorización
+        run: |
+          if [ -z "$PROVEEDOR" ] || [ -z "$CUENTA" ]; then
+            echo "::error::Falta la autorización única: ver tools/google-visitas/README.md"
+            exit 1
+          fi
+
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          sparse-checkout: tools/google-visitas
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: '22'
+
+      - name: Entrar en Google sin clave
+        id: google
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: ${{ env.PROVEEDOR }}
+          service_account: ${{ env.CUENTA }}
+          token_format: access_token
+          access_token_lifetime: 600s
+          access_token_scopes: https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/webmasters.readonly
+          create_credentials_file: false
+
+      - name: Leer Analytics y Search Console
+        shell: bash
+        run: node tools/google-visitas/resumen.mjs ${{ inputs.consultas && '--consultas' || '' }} | tee -a "$GITHUB_STEP_SUMMARY"
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
