@@ -592,6 +592,8 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "faridpur-objeto-derribado-2026": "el mensaje de la ISPR es solo texto y las obras del Gobierno de Bangladés tienen derechos; las fotos de los restos y de Charkumari son de Prothom Alo y otros diarios, con copyright; isprbd.mil.bd no responde; Commons y archive.org secos",
   // Ficha nueva del 18 dic 2026 (detalle en docs/registros.md):
   "delta-dl500-oklahoma-2026": "no hay imagen de las luces: el audio del control aéreo es de FlightDeck y Flightdrama, sin licencia, sobre una animación del avión; ni Delta ni la FAA publicaron nada; Commons solo tiene fotos del avión en otros vuelos (contexto) y archive.org está seco",
+  // Ficha nueva del 24 dic 2026 (detalle en docs/registros.md):
+  "port-st-john-esfera-2026": "los dos videos son de particulares sin nombre, difundidos en Reddit y YouTube sin licencia, uno con marca de copyright; el sheriff de Brevard no responde desde el contenedor; Commons y archive.org secos",
 };
 
 // Guard: la exención no puede volverse un desván. Si un caso exento consiguió

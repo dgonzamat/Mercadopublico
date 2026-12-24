@@ -1984,3 +1984,16 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | jacko-yale-1884 | ausencia | MEDIA: la falta de declaraciones se apoyaba en unos pocos números del diario | no |
 | jacko-yale-1884 | omisión | MEDIA: el cuidador George Tilbury existió | no |
 | jacko-yale-1884 | lectura | El lector ciego no corrió (sin credencial en la nube, 23 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| port-st-john-esfera-2026 | atribución | MEDIA: jarlrmai dio coordenadas, no un mapa, y escribió «looks like the RADAR dome» (Metabunk, 22 dic) | no |
+| port-st-john-esfera-2026 | atribución | MEDIA: título y resumen daban como hechos el radar y que la esfera estaba junto a él; ningún video muestra la distancia entre ambos | no |
+| port-st-john-esfera-2026 | cifra/hora | MEDIA: los dos hombres aparecen ya en el segundo 17 y ampliados en el 59; el paso al remolque es un corte, no un movimiento de cámara (video 2) | no |
+| port-st-john-esfera-2026 | atribución | MEDIA: la fecha del 18 dic a las 9:47 es solo de Varbage Voyage; Verdad Oculta dice 18 a 20 | no |
+| port-st-john-esfera-2026 | omisión | MEDIA: el cielo del primer video está casi cubierto y el del segundo despejado: la misma hora para los dos no está comprobada | no |
+| port-st-john-esfera-2026 | omisión | MEDIA: Verdad Oculta atribuye al sheriff, «al parecer», la camioneta del remolque | no |
+| port-st-john-esfera-2026 | omisión | MEDIA: la línea bajo la esfera se ve también en la toma en movimiento (segundo 52) y hay una persona junto al remolque (segundo 73) | no |
+| port-st-john-esfera-2026 | clasificación | MEDIA: classBasis no decía que el video no muestra para qué se usaba el equipo; jarlrmai escribió «possibly solved» | no |
+| port-st-john-esfera-2026 | atribución | MEDIA: la fecha y el lugar del video de Titusville son de una cuenta de X (@maniaUFO, 8 dic) | no |
+| port-st-john-esfera-2026 | cifra/hora | BAJA: thirdphaseofmoon publicó el 22 dic a las 22:00, hora de Florida; KTIX está a unos 7,5 km | no |
+| port-st-john-esfera-2026 | omisión | BAJA: Williams añade que la dificultad del viento se supera con un procedimiento ordenado | no |
+| port-st-john-esfera-2026 | léxico/voz | BAJA, no aplicado: «cordel de volantín» → «de cometa»; el corpus usa «volantín» | no |
+| port-st-john-esfera-2026 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en los dos idiomas | no |
