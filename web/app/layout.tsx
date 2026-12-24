@@ -8,6 +8,7 @@ import { CookieConsent } from "@/components/CookieConsent";
 import { AuthProvider } from "@/components/auth/AuthProvider";
 import { STATS } from "@/lib/siteStats";
 import { SITE_URL } from "@/lib/site";
+import { BUILD_VERSION } from "@/lib/version";
 import { serializeJsonLd, websiteJsonLd } from "@/lib/jsonld";
 import "./globals.css";
 
@@ -115,7 +116,7 @@ gtag('js',new Date());gtag('config','G-MZHZC5ZLY5');`,
 
         <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
 
-        <SiteFooter />
+        <SiteFooter version={BUILD_VERSION} />
         <CookieConsent />
         </AuthProvider>
       </body>
