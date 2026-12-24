@@ -16,6 +16,10 @@ export interface VisitorsStatsData {
   total: number;
   countries: number;
   avgPerDay: number;
+  /** Promedio sin los días marcados; null si el periodo no tiene ninguno. */
+  avgUsualDay: number | null;
+  /** Días con posible tráfico automático (`lib/visitorsAnomaly`). */
+  automatedDays: ReadonlySet<string>;
   peak: DayTotal | null;
   dailyTotals: DayTotal[]; // ascendente por día
   byContinent: RegionTotal[]; // descendente por count
@@ -51,7 +55,8 @@ function Card({
  * en VisitorsPanel, que pasa los agregados ya listos.
  */
 export function VisitorsStats({ data, locale = "en" }: { data: VisitorsStatsData; locale?: "es" | "en" }) {
-  const { total, countries, avgPerDay, peak, dailyTotals, byContinent } = data;
+  const { total, countries, avgPerDay, avgUsualDay, automatedDays, peak, dailyTotals, byContinent } = data;
+  const flaggedCount = dailyTotals.filter((d) => automatedDays.has(d.day)).length;
   const maxDay = dailyTotals.reduce((m, d) => Math.max(m, d.count), 0) || 1;
   const regionMax = byContinent.reduce((m, r) => Math.max(m, r.count), 0) || 1;
   const showDayLabels = dailyTotals.length <= 31;
@@ -75,9 +80,17 @@ export function VisitorsStats({ data, locale = "en" }: { data: VisitorsStatsData
           label={<T es="Promedio/día" en="Avg/day" />}
           value={
             <T
-              es={fmtNum(avgPerDay, "es", { maximumFractionDigits: 1 })}
-              en={fmtNum(avgPerDay, "en", { maximumFractionDigits: 1 })}
+              es={fmtNum(avgUsualDay ?? avgPerDay, "es", { maximumFractionDigits: 1 })}
+              en={fmtNum(avgUsualDay ?? avgPerDay, "en", { maximumFractionDigits: 1 })}
             />
+          }
+          sub={
+            avgUsualDay !== null ? (
+              <T
+                es={`${fmtNum(avgPerDay, "es", { maximumFractionDigits: 1 })} con días grises`}
+                en={`${fmtNum(avgPerDay, "en", { maximumFractionDigits: 1 })} with gray days`}
+              />
+            ) : undefined
           }
         />
         <Card
@@ -128,7 +141,7 @@ export function VisitorsStats({ data, locale = "en" }: { data: VisitorsStatsData
                   </span>
                 )}
                 <div
-                  className="w-full bg-accent/70"
+                  className={`w-full ${automatedDays.has(d.day) ? "bg-muted/60" : "bg-accent/70"}`}
                   style={{
                     height: `${Math.max((d.count / maxDay) * (showDayLabels ? (verticalDayLabels ? 70 : 82) : 100), 3)}%`,
                   }}
@@ -146,6 +159,14 @@ export function VisitorsStats({ data, locale = "en" }: { data: VisitorsStatsData
               en={fmtDay(dailyTotals[dailyTotals.length - 1].day, "en")}
             />
           </div>
+          {flaggedCount > 0 && (
+            <p className="mt-2 text-sm text-muted">
+              <T
+                es={`En gris, ${flaggedCount === 1 ? "un día" : `${flaggedCount} días`} con posible tráfico automático: al menos el doble de visitas de lo habitual, repartidas entre muchas páginas. Es un indicio, no una comprobación.`}
+                en={`In gray, ${flaggedCount === 1 ? "one day" : `${flaggedCount} days`} with possible automated traffic: at least twice the usual visits, spread across many pages. This is a sign, not proof.`}
+              />
+            </p>
+          )}
         </div>
       )}
 

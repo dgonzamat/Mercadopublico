@@ -17,6 +17,7 @@ import {
   type VisitorsSubscribersData,
 } from "@/components/VisitorsSubscribers";
 import { continentOf, type Continent } from "@/lib/continents";
+import { likelyAutomatedDays, spikeDays } from "@/lib/visitorsAnomaly";
 
 interface CountryRow {
   country: string;
@@ -88,6 +89,7 @@ export function VisitorsPanel() {
   // antes de abrir aportes. Pocas filas (día × lugar del botón), así que se
   // leen crudas y se suman aquí.
   const [support, setSupport] = useState<{ footer: number; about: number; header: number } | null>(null);
+  const [automatedDays, setAutomatedDays] = useState<ReadonlySet<string>>(new Set());
   const [updatedAt, setUpdatedAt] = useState<string | null>(null);
   const [period, setPeriod] = useState<Period>("all");
   const [state, setState] = useState<State>(
@@ -103,6 +105,45 @@ export function VisitorsPanel() {
       if (!alive || error) return;
       setSubTotal(Number(data));
     });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  // Días con posible tráfico automático: se comparan con los 28 anteriores, así
+  // que se calculan una vez sobre todo el histórico y no sobre el periodo. Si
+  // algo falla no se marca ningún día.
+  useEffect(() => {
+    const sb = supabase;
+    if (!sb) return;
+    let alive = true;
+    void (async () => {
+      const { data: days } = await sb.rpc("visits_day_agg", { p_since: null });
+      const spikes = spikeDays(
+        ((days ?? []) as Array<{ day: string; count: unknown }>).map((r) => ({
+          day: r.day,
+          count: Number(r.count),
+        })),
+      );
+      if (!alive || spikes.length === 0) return;
+      // Basta la página más vista de cada día: orden descendente y el tope de
+      // 1000 filas de PostgREST sobra.
+      const { data: pages } = await sb
+        .from("visits_pages_daily")
+        .select("day, count")
+        .in("day", spikes.map((s) => s.day))
+        .order("count", { ascending: false });
+      if (!alive || !pages) return;
+      setAutomatedDays(
+        likelyAutomatedDays(
+          spikes,
+          (pages as Array<{ day: string; count: unknown }>).map((r) => ({
+            day: r.day,
+            count: Number(r.count),
+          })),
+        ),
+      );
+    })();
     return () => {
       alive = false;
     };
@@ -237,6 +278,11 @@ export function VisitorsPanel() {
       null,
     );
 
+    const elapsed = daysElapsed(period, dailyTotals);
+    const flagged = dailyTotals.filter((d) => automatedDays.has(d.day));
+    const usualDays = elapsed - flagged.length;
+    const usualVisits = totalVisits - flagged.reduce((s, d) => s + d.count, 0);
+
     const byRegion: Record<string, number> = {};
     for (const r of countryRows) {
       const region: Continent | "XX" = continentOf(r.country) ?? "XX";
@@ -249,10 +295,9 @@ export function VisitorsPanel() {
     const statsData: VisitorsStatsData = {
       total: totalVisits,
       countries: list.length,
-      avgPerDay: (() => {
-        const d = daysElapsed(period, dailyTotals);
-        return d > 0 ? totalVisits / d : 0;
-      })(),
+      avgPerDay: elapsed > 0 ? totalVisits / elapsed : 0,
+      avgUsualDay: flagged.length > 0 && usualDays > 0 ? usualVisits / usualDays : null,
+      automatedDays,
       peak,
       dailyTotals,
       byContinent,
@@ -271,7 +316,7 @@ export function VisitorsPanel() {
       pageRows: pageRowsRaw,
       subscribers: subsData,
     };
-  }, [countryRows, dayRows, pageRowsRaw, subDayRows, subTotal, period]);
+  }, [countryRows, dayRows, pageRowsRaw, subDayRows, subTotal, period, automatedDays]);
 
   if (state === "unconfigured" || state === "error") {
     return (
