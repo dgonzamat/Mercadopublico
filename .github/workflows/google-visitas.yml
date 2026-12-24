@@ -24,8 +24,8 @@ concurrency:
 
 env:
   # Los dos valores que imprime preparar-google.sh. No son secretos.
-  PROVEEDOR: ''
-  CUENTA: ''
+  PROVEEDOR: projects/247640683331/locations/global/workloadIdentityPools/github/providers/uapcodex
+  CUENTA: lector-visitas@uapcodex-visitas-34ebb4.iam.gserviceaccount.com
 
 jobs:
   resumen:
