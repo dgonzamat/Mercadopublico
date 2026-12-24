@@ -178,6 +178,51 @@ function whenEngaged(onEngaged: () => void): () => void {
 }
 
 /**
+ * Llama a `onRead` cuando el visitante lleva READ_MS con la página a la vista
+ * (sumados entre páginas y pausas) y además interactuó al menos una vez. El
+ * tiempo solo no basta: un cliente automático puede dejar la página abierta.
+ */
+const READ_MS = 10_000;
+function whenRead(onRead: () => void): () => void {
+  const EVENTS = ["pointerdown", "pointermove", "keydown", "scroll", "touchstart"];
+  let seenMs = 0;
+  let interacted = false;
+  const interact = () => {
+    interacted = true;
+  };
+  for (const ev of EVENTS) {
+    window.addEventListener(ev, interact, { once: true, passive: true });
+  }
+  const timer = setInterval(() => {
+    if (document.visibilityState !== "visible") return;
+    seenMs += 1000;
+    if (seenMs < READ_MS || !interacted) return;
+    cancel();
+    onRead();
+  }, 1000);
+  function cancel() {
+    clearInterval(timer);
+    for (const ev of EVENTS) window.removeEventListener(ev, interact);
+  }
+  return cancel;
+}
+
+/**
+ * Lectura ya enviada para la visita vigente: se guarda la marca de tiempo de esa
+ * visita, así que una visita nueva vuelve a admitir una lectura. Devuelve null
+ * si no hay visita contada (sin visita no hay lectura) o si ya se envió.
+ */
+const READ_FOR_KEY = "uap-read-for";
+function pendingReadFor(): string | null {
+  try {
+    const visit = localStorage.getItem(VISIT_AT_KEY);
+    return visit && localStorage.getItem(READ_FOR_KEY) !== visit ? visit : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
  * Proveedores de geo-IP gratuitos (sin clave, con CORS). Se prueban en orden:
  * un solo servicio falla a menudo (timeout, rate-limit, bloqueado por adblock)
  * y deja la visita como "XX"; con varios fallbacks muchas menos quedan sin país.
@@ -428,6 +473,23 @@ export function VisitorBeacon() {
       })();
     });
     return cancel;
+  }, []);
+
+  // Lectura de 10 s o más (migración 0013). Es un subconjunto de las visitas: el
+  // servidor solo la suma si esta IP ya tiene hoy una visita contada.
+  useEffect(() => {
+    const sb = supabase;
+    if (!sb || skipTracking()) return;
+    return whenRead(() => {
+      const visit = pendingReadFor();
+      if (!visit || skipTracking()) return;
+      try {
+        localStorage.setItem(READ_FOR_KEY, visit);
+      } catch {
+        // localStorage no disponible: el servidor descarta la repetición.
+      }
+      fireRpc(sb, "increment_read", { ref: landingReferrer() });
+    });
   }, []);
 
   return null;
