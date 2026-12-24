@@ -29,8 +29,13 @@ gcloud iam service-accounts describe "$CUENTA" "${G[@]}" >/dev/null 2>&1 ||
   gcloud iam service-accounts create lector-visitas --display-name="Lector de visitas" "${G[@]}"
 
 POOL=(--workload-identity-pool=github --location=global)
-gcloud iam workload-identity-pools describe github --location=global "${G[@]}" >/dev/null 2>&1 ||
-  gcloud iam workload-identity-pools create github --location=global "${G[@]}"
+# En un proyecto recién creado, el permiso de dueño tarda hasta un minuto en valer aquí.
+for intento in 1 2 3 4 5 6; do
+  gcloud iam workload-identity-pools describe github --location=global "${G[@]}" >/dev/null 2>&1 && break
+  gcloud iam workload-identity-pools create github --location=global "${G[@]}" && break
+  [ "$intento" = 6 ] && { echo "No se pudo crear el enlace. Repite el comando en unos minutos."; exit 1; }
+  sleep 10
+done
 gcloud iam workload-identity-pools providers describe uapcodex "${POOL[@]}" "${G[@]}" >/dev/null 2>&1 ||
   gcloud iam workload-identity-pools providers create-oidc uapcodex "${POOL[@]}" "${G[@]}" \
     --issuer-uri="https://token.actions.githubusercontent.com/" \
