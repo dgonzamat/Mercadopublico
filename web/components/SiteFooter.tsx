@@ -8,7 +8,6 @@ import { PinterestLink } from "@/components/PinterestLink";
 import { SupportButton } from "@/components/SupportButton";
 import { LocaleLink, chromeLocale } from "@/components/LocaleLink";
 import { T } from "@/components/T";
-import { BUILD_VERSION } from "@/lib/version";
 import { Eyebrow } from "@/lib/typography";
 
 /**
@@ -19,7 +18,7 @@ import { Eyebrow } from "@/lib/typography";
  * (server) porque el layout no conoce la ruta hija; usePathname sí, y resuelve en
  * el prerender del static export.
  */
-export function SiteFooter() {
+export function SiteFooter({ version }: { version: string }) {
   const locale = chromeLocale(usePathname());
   return (
     <footer className="mt-16 border-t-2 border-text bg-panel">
@@ -108,7 +107,7 @@ export function SiteFooter() {
 
         <p
           className="border-t border-text/15 pt-6 text-xs text-muted"
-          title={locale === "es" ? `Versión desplegada: ${BUILD_VERSION} (número de PR mergeado)` : `Deployed version: ${BUILD_VERSION} (merged PR number)`}
+          title={locale === "es" ? `Versión desplegada: ${version} (número de PR mergeado)` : `Deployed version: ${version} (merged PR number)`}
         >
           <T
             es="UAP Codex · análisis institucional · 1947–2026"
