@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { cambio, elegirSitio, periodos } from "../../tools/google-visitas/resumen.mjs";
+import { cambio, clasificar, elegirSitio, periodos } from "../../tools/google-visitas/resumen.mjs";
 
 test("los dos periodos son contiguos, de 28 días, y cruzan el cambio de año", () => {
   assert.deepEqual(periodos("2027-01-10"), {
@@ -21,4 +21,13 @@ test("prefiere la propiedad de dominio e ignora la no verificada", () => {
   assert.equal(elegirSitio([url, dominio]), dominio.siteUrl);
   assert.equal(elegirSitio([url, { ...dominio, permissionLevel: "siteUnverifiedUser" }]), url.siteUrl);
   assert.equal(elegirSitio([]), undefined);
+});
+
+test("solo cuentan como lectores los lugares con tiempo de lectura y uso normal", () => {
+  const l = (lugar, usuarios, sesiones, segundos) => ({ lugar, usuarios, sesiones, segundos });
+  const g = clasificar([l("lee", 2, 2, 20), l("rebota", 10, 12, 40), l("equipo", 4, 140, 16_000), l("vacío", 0, 1, 0)]);
+  const nombres = (x) => x.map((f) => f.lugar);
+  assert.deepEqual(nombres(g.lectores), ["lee"]);
+  assert.deepEqual(nombres(g.sinLectura), ["rebota"]);
+  assert.deepEqual(nombres(g.intensivo), ["equipo"]);
 });
