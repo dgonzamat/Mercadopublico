@@ -10,6 +10,7 @@ import { pathToFileURL } from "node:url";
 const MEASUREMENT_ID = "G-MZHZC5ZLY5"; // el de web/app/layout.tsx
 const DOMINIO = "uapcodex.org";
 const DIAS = 28;
+const SEGUNDOS_LECTURA = 10; // el mismo umbral de tiempo de la sesión con interacción de GA4
 
 const ADMIN = "https://analyticsadmin.googleapis.com/v1beta";
 const DATA = "https://analyticsdata.googleapis.com/v1beta";
@@ -63,6 +64,30 @@ export function cambio(actual, anterior) {
   return `${p > 0 ? "+" : ""}${p} %`;
 }
 
+/**
+ * Separa los lugares por cómo se usó el sitio desde ellos. La API no da el
+ * tiempo de cada persona, solo el medio de cada ciudad. No basta con la «sesión
+ * con interacción» de Google: también cuenta la que abre dos páginas en 0 s.
+ */
+export function clasificar(lugares) {
+  const grupos = { lectores: [], intensivo: [], sinLectura: [] };
+  for (const l of lugares) {
+    if (!l.usuarios) continue;
+    if (l.sesiones / l.usuarios > 10) grupos.intensivo.push(l);
+    else if (l.segundos / l.usuarios >= SEGUNDOS_LECTURA) grupos.lectores.push(l);
+    else grupos.sinLectura.push(l);
+  }
+  return grupos;
+}
+
+const suma = (filas, campo) => filas.reduce((t, f) => t + f[campo], 0);
+
+function agrupar(filas, clave, campo) {
+  const m = new Map();
+  for (const f of filas) m.set(f[clave], (m.get(f[clave]) ?? 0) + f[campo]);
+  return [...m].sort((x, y) => y[1] - x[1]).slice(0, 10);
+}
+
 const num = (n) => Math.round(n).toLocaleString("es-CL");
 const pct = (n) => `${(100 * n).toFixed(1).replace(".", ",")} %`;
 const celda = (s) => String(s).replaceAll("|", "\\|").replace(/\s+/g, " ");
@@ -91,28 +116,52 @@ async function analytics() {
   const { actual, anterior } = periodos(sumaDias(hoy, -1));
 
   const METRICAS = ["activeUsers", "sessions", "screenPageViews", "engagementRate"];
-  const informe = async (rango, dimension, metricas, limit) => {
+  const informe = async (rango, dimensiones, metricas, limit) => {
     const r = await api(`${DATA}/${prop}:runReport`, {
       dateRanges: [rango],
-      dimensions: dimension ? [{ name: dimension }] : [],
+      dimensions: dimensiones.map((name) => ({ name })),
       metrics: metricas.map((name) => ({ name })),
       limit,
     });
     return (r.rows ?? []).map((f) => ({
-      clave: f.dimensionValues?.[0]?.value,
+      claves: (f.dimensionValues ?? []).map((d) => d.value),
       valores: f.metricValues.map((v) => Number(v.value)),
     }));
   };
   const top = async (titulo, dimension, metrica, unidad) => {
-    const filas = await informe(actual, dimension, [metrica], 10);
-    return `\n### ${titulo}\n\n${tabla([titulo, unidad], filas.map((f) => [f.clave, num(f.valores[0])]))}`;
+    const filas = await informe(actual, [dimension], [metrica], 10);
+    return `\n### ${titulo}\n\n${tabla([titulo, unidad], filas.map((f) => [f.claves[0], num(f.valores[0])]))}`;
+  };
+
+  const porLugar = async (rango) =>
+    clasificar((await informe(rango, ["city", "region", "country"], ["activeUsers", "sessions", "userEngagementDuration"], 10_000))
+      .map(({ claves, valores: [usuarios, sesiones, segundos] }) => ({ lugar: claves.join("|"), pais: claves[2], usuarios, sesiones, segundos })));
+  const hoyLugar = await porLugar(actual);
+  const antesLugar = await porLugar(anterior);
+  const leen = new Set(hoyLugar.lectores.map((l) => l.lugar));
+  const origenes = (await informe(actual, ["city", "region", "country", "sessionSource"], ["sessions"], 10_000))
+    .map(({ claves, valores }) => ({ lugar: claves.slice(0, 3).join("|"), origen: claves[3], sesiones: valores[0] }))
+    .filter((f) => leen.has(f.lugar));
+  const fila = (nombre, grupo) => {
+    const x = suma(hoyLugar[grupo], "usuarios");
+    const y = suma(antesLugar[grupo], "usuarios");
+    return [nombre, num(x), num(y), cambio(x, y)];
   };
 
   const cero = METRICAS.map(() => 0);
-  const a = (await informe(actual, null, METRICAS))[0]?.valores ?? cero;
-  const b = (await informe(anterior, null, METRICAS))[0]?.valores ?? cero;
+  const a = (await informe(actual, [], METRICAS))[0]?.valores ?? cero;
+  const b = (await informe(anterior, [], METRICAS))[0]?.valores ?? cero;
   return [
     `## Google Analytics\n\nDel ${actual.startDate} al ${actual.endDate}, frente a los ${DIAS} días anteriores. Quien no acepta las cookies no se cuenta como usuario, así que estas cifras quedan por debajo de las visitas reales.\n`,
+    `### Lectores\n\nUsuarios de ciudades donde el tiempo medio de lectura llega a ${SEGUNDOS_LECTURA} segundos. Es una aproximación: Google no da el tiempo de cada persona.\n`,
+    tabla(["Usuarios", "Actual", "Anterior", "Cambio"], [
+      fila("Lectores", "lectores"),
+      fila("Uso intensivo (más de 10 sesiones por usuario; suele ser el propio equipo)", "intensivo"),
+      fila(`Menos de ${SEGUNDOS_LECTURA} segundos`, "sinLectura"),
+    ]),
+    tabla(["País de los lectores", "Usuarios"], agrupar(hoyLugar.lectores, "pais", "usuarios").map(([k, v]) => [k, num(v)])),
+    tabla(["Origen de los lectores", "Sesiones"], agrupar(origenes, "origen", "sesiones").map(([k, v]) => [k, num(v)])),
+    "### Total sin separar\n",
     tabla(["Métrica", "Actual", "Anterior", "Cambio"], [
       ["Usuarios activos", num(a[0]), num(b[0]), cambio(a[0], b[0])],
       ["Sesiones", num(a[1]), num(b[1]), cambio(a[1], b[1])],
