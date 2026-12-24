@@ -1,0 +1,13 @@
+{
+  // Copia de prueba de uapcodex.org en Cloudflare (Workers, solo archivos
+  // estáticos: no hay código de servidor). No toca el dominio ni GitHub Pages.
+  // Ver README.md.
+  "name": "uapcodex",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
