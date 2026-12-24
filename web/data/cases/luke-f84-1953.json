@@ -1,0 +1,140 @@
+{
+  "id": "luke-f84-1953",
+  "num": 825,
+  "name": "Base Luke · un piloto filma una estela sin avión visible",
+  "seoTitle": "Ovni de la base Luke, Arizona, 1953: la estela que filmó un F-84",
+  "name_en": "Luke AFB · a pilot films a trail with no plane in sight",
+  "seoTitle_en": "Luke AFB UFO, Arizona, 1953: the trail an F-84 pilot filmed",
+  "year_start": 1953,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 34.42,
+    "lng": -113.25,
+    "place": "Cielo del oeste de Arizona, camino de la presa Parker",
+    "place_en": "Sky over western Arizona, toward Parker Dam",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "avion",
+  "posterior": {
+    "mundano_natural": 0.72,
+    "humana_clasificada": 0.1,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.14
+  },
+  "probability": 17,
+  "summary": "El 3 de marzo de 1953, el capitán Roderick D. Thompson volaba sobre Arizona al frente de tres cazas F-84 cuando vio una estela blanca con forma de media luna. No se distinguía ningún avión delante de ella. La persiguió entre 80 y 100 kilómetros y la filmó con la cámara de sus ametralladoras. Dos laboratorios de la Fuerza Aérea examinaron la película: uno vio una probable estela de vapor y el otro sugirió que la habían dejado dos aviones lejanos. El caso se cerró así, pero nunca se supo qué aviones eran.",
+  "summary_en": "On March 3, 1953, Captain Roderick D. Thompson was leading three F-84 fighters over Arizona when he saw a white, crescent-shaped trail. No aircraft could be made out ahead of it. He chased it for 50 to 60 miles and filmed it with his gun camera. Two Air Force laboratories examined the film: one saw a probable vapor trail, and the other suggested that two distant aircraft had left it. The case was closed on that basis, but the aircraft were never identified.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/luke-f84-1953-pelicula.jpg",
+      "type": "image",
+      "title": "Dos fotogramas de la película: la estela se divide en dos por la izquierda",
+      "title_en": "Two frames of the film: the trail splits in two at the left",
+      "description": "La raya blanca es la estela que filmó Thompson. Son dos fotogramas seguidos, ampliados por el laboratorio fotográfico, y a la izquierda se ve la bifurcación. En el extremo derecho, donde debería ir el avión, no aparece nada. Las demás manchas y rayas cortas cambian de sitio de un fotograma a otro o son defectos de la copia. Se ha recortado la hoja original, que tiene tres fotogramas.",
+      "description_en": "The white streak is the trail Thompson filmed. These are two consecutive frames, enlarged by the photo laboratory, and the fork shows at the left. At the right-hand end, where the plane should be, there is nothing. The other spots and short lines change position from one frame to the next or are flaws in the copy. The original sheet, which has three frames, has been cropped.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 35)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 35)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-9556340-LUKEAFB-ARIZONA"
+    },
+    {
+      "role": "prueba",
+      "src": "/pursue/luke-f84-1953-dibujos.jpg",
+      "type": "image",
+      "title": "Los dibujos del informe: la media luna y la estela vista de lado",
+      "title_en": "The report's drawings: the crescent and the trail seen from the side",
+      "description": "Son copias de los bocetos originales, anexas al informe de la base. A la izquierda, la forma del primer momento, con una medida de 300 a 500 pies (90 a 150 metros). A la derecha, la misma estela de lado, primero corta y después con la cola partida en dos. Se han unido las dos hojas.",
+      "description_en": "These are copies of the original sketches, attached to the base's report. On the left, the shape as first seen, marked 300 to 500 feet across. On the right, the same trail from the side, short at first and later with its tail split in two. The two sheets have been joined.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (pp. 8 y 9)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (pp. 8 and 9)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-9556340-LUKEAFB-ARIZONA"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/luke-f84-1953-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente de Blue Book: declaración, análisis de la película y conclusión",
+      "title_en": "Blue Book file: statement, film analysis and conclusion",
+      "description": "Catorce de las 42 páginas del expediente. Incluye la tarjeta, el informe de la base, la declaración firmada de Thompson, sus respuestas del 20 de marzo, los dictámenes de los dos laboratorios, la consulta sobre misiles y las respuestas de las bases de Edwards y March. Se han tapado las extensiones telefónicas y se ha aumentado el contraste.",
+      "description_en": "Fourteen of the file's 42 pages. It includes the card, the base's report, Thompson's signed statement, his answers of March 20, the findings of the two laboratories, the inquiry about missiles, and the replies from Edwards and March Air Force Bases. Telephone extensions have been masked and the contrast raised.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-9556340-LUKEAFB-ARIZONA"
+    }
+  ],
+  "whatHappened": "A primera hora de la tarde del 3 de marzo de 1953, tres cazas F-84 volaban de la base Luke, junto a Phoenix, hacia la base Nellis, en Nevada. Era un ejercicio de ataque simulado. Los dirigía el capitán Roderick D. Thompson, instructor, y lo seguían dos alumnos, los tenientes Jack R. Brasher y Thomas W. Hale III. Iban a 25.000 pies (7.600 metros) y el cielo estaba despejado.\n\nHacia las 13:25, Thompson vio a la izquierda, más arriba, una mancha blanca que avanzaba hacia el oeste. Tenía el borde delantero liso, como un cuchillo, y se abría hacia atrás en forma de media luna, muy delgada. Avisó a los otros dos pilotos, que también la vieron. Ninguno distinguió el aparato que la producía.\n\nLe pareció que un ala entera, muy en flecha o circular, dejaba una capa fina de vapor. Calculó unos 300 pies (90 metros) de ancho, pero advirtió que sin una referencia era difícil estimar el tamaño y la distancia.\n\nThompson giró hacia ella y subió a toda potencia; los alumnos no lo siguieron. Según su declaración, el objeto se inclinó hacia el noroeste y empezó a subir. Visto de lado parecía delgado y puntiagudo. Enseguida se formó detrás una estela densa de unos 300 metros, que se partía en dos y seguía otros 300 antes de cortarse en seco. No quedaba tendida en el cielo, como las de los aviones, sino que acompañaba al objeto.\n\nLlegó a 30.000 pies y a unas 560 millas por hora (900 km/h), y creyó que le ganaba terreno. Al norte de la presa Parker, sobre el río Colorado, disparó la cámara de las ametralladoras y gastó unos nueve metros de película. A los siete minutos abandonó. Alcanzarla le llevaría mucho tiempo, y pensó que sería «probably some craft out of Muroc AFB», un avión de la base de pruebas de Edwards, en California.\n\nEl proyecto Blue Book, que investigaba los ovnis para la Fuerza Aérea, sospechó primero de una nube larga y fina. Thompson respondió el 20 de marzo que no había nubes a esa altura y que la estela se iba formando mientras la miraba. También negó que fuera el vapor que deja el motor de un avión corriente: a su juicio, cubría toda la superficie del objeto.",
+  "whatHappened_en": "Early in the afternoon of March 3, 1953, three F-84 fighters were flying from Luke Air Force Base, near Phoenix, to Nellis Air Force Base in Nevada. It was a simulated combat strike. Leading them was Captain Roderick D. Thompson, an instructor, followed by two students, Lieutenants Jack R. Brasher and Thomas W. Hale III. They were at 25,000 feet and the sky was clear.\n\nAt about 1:25 p.m., Thompson saw a white shape to his left and higher up, moving west. It had a smooth, knifelike front edge and spread back into a crescent, very thin. He alerted the other two pilots, who saw it as well. None of them could make out the craft producing it.\n\nIt looked to him as if an entire wing, sharply swept back or circular, was giving off a thin layer of vapor. He put it at about 300 feet across, but cautioned that without a reference it was difficult to judge size and distance.\n\nThompson turned toward it and climbed at full power; the students did not follow. According to his statement, the object dipped toward the northwest and began to climb. From the side it looked thin and sharp-nosed. A heavy trail then formed behind it, about 1,000 feet long, before splitting in two and running for perhaps another 1,000 feet to an abrupt end. It did not stay stretched across the sky, as aircraft trails do, but kept up with the object.\n\nHe reached 30,000 feet and about 560 mph, and believed he was gaining on it. North of Parker Dam, over the Colorado River, he triggered his gun camera and used up about 30 feet of film. After seven minutes he gave up. Catching it would take a long chase, and he figured it was \"probably some craft out of Muroc AFB,\" a plane from the test base at Edwards, in California.\n\nProject Blue Book, which investigated UFOs for the Air Force, first suspected a long, thin cloud. Thompson replied on March 20 that there were no clouds at that height and that the trail was forming as he watched. He also denied that it was the vapor left by an ordinary aircraft engine: in his view, it covered the object's entire surface.",
+  "whyMatters": "La película convirtió un relato en algo que se podía examinar. El laboratorio de reconocimiento fotográfico de la Fuerza Aérea, en Ohio, entregó su informe en mayo. Vio una estela de vapor probable, dejada por algo que se movía rápido y que no aparece en la imagen. Distinguió dos partes: una larga y doble, como de dos motores, y otra corta y ancha, como la que produciría un ala.\n\nEsa segunda parte tiene hoy una explicación conocida. El centro aeroespacial alemán describió en 2009 cómo la caída de presión sobre las alas puede formar hielo a lo ancho del avión, sin relación con el escape. Y una estela corta que avanza con el avión es lo normal en aire seco, donde el hielo desaparece pronto. Nada de eso prueba qué volaba allí, pero la forma y la brevedad no exigen un aparato extraño.\n\nEn junio, el laboratorio de aeronaves no pudo identificar el objeto. Sugirió que eran dos aviones y no uno, quizá demasiado lejos para verse. La distancia lo hace posible. Según un cálculo con las coordenadas del informe, al principio había unos 77 kilómetros entre Thompson y la estela. Él creyó haberse acercado a entre 8 y 16 kilómetros, pero lo llamó un cálculo aproximado, y el laboratorio fotográfico no pudo medirlo.\n\nLo que falta son los aviones. En Edwards solo podía ser un bombardero B-36, y un analista descartó que la estela fuera suya. Los planes de vuelo militares no mostraban nada por encima de 20.000 pies. Un informe del proyecto había dejado el caso como desconocido hasta oír al segundo laboratorio, y el 2 de julio, el teniente R. M. Olsson, de Blue Book, aún lo anotaba como desconocido. La tarjeta concluye «Vapor trail of two unknown type aircraft»: estela de dos aviones de tipo desconocido.\n\nLa versión más leída cuenta otra cosa. Edward Ruppelt, que dirigió Blue Book, escribió en 1956 que el piloto subió hasta quedar bajo la estela, a menos de 5 kilómetros, sin ver ningún avión. También dijo que un astrónomo pensó en el rastro de un meteoro. La declaración firmada dice que Thompson no pasó de 30.000 pies y abandonó antes de alcanzarla.",
+  "whyMatters_en": "The film turned a story into something that could be examined. The Air Force's photo reconnaissance laboratory, in Ohio, delivered its report in May. It saw a probable vapor trail, left by something moving fast that does not appear in the picture. It made out two parts: one long and double, as if from two engines, and one short and broad, like what a wing might produce.\n\nThat second part has a known explanation today. In 2009 the German Aerospace Center described how the drop in pressure over the wings can form ice across the width of an aircraft, with no connection to the exhaust. And a short trail that moves along with the plane is normal in dry air, where the ice soon disappears. None of this proves what was flying there, but the shape and short life of the trail do not call for a strange craft.\n\nIn June, the aircraft laboratory could not identify the object. It suggested two aircraft rather than one, perhaps too far away to be seen. The distance makes that possible. By a calculation from the report's coordinates, Thompson and the trail were about 48 miles apart at first. He thought he had closed to between 5 and 10 miles, but he called it a rough estimate, and the photo laboratory was unable to measure it.\n\nWhat is missing is the aircraft. At Edwards the only candidate was a B-36 bomber, and an analyst ruled out that the trail was its own. Military flight plans showed nothing above 20,000 feet. A project report had left the case as unknown until the second laboratory was heard from, and on July 2 Lieutenant R. M. Olsson of Blue Book was still listing it as unknown. The card concludes: \"Vapor trail of two unknown type aircraft.\"\n\nThe most widely read version tells a different story. Edward Ruppelt, who headed Blue Book, wrote in 1956 that the pilot climbed until he was beneath the trail, less than 3 miles away, and saw no plane. He also said an astronomer had thought of a meteor's smoke trail. The signed statement says Thompson never got above 30,000 feet and gave up before catching it.",
+  "evidence": [
+    "Declaración firmada de Thompson, 5 de marzo de 1953 (p. 6): 25.000 pies, 500 millas por hora, rumbo magnético de 305 grados; el objeto, a unas 400 millas por hora y entre 35.000 y 45.000 pies. «Neither I nor any member of the flight was able to identify or to actually see the object itself»: nadie vio el objeto mismo.",
+    "Informe de la base, 6 de marzo (pp. 5 y 7): posición del piloto, 34° 25′ N, 113° 15′ O; la estela, sobre 34° 20′ N, 114° 5′ O, convertidas de la cuadrícula militar. De ahí salen los 77 km. Añade que no había otro tráfico militar ni comercial en las cercanías.",
+    "Respuestas de Thompson, 20 de marzo (p. 15): no era una nube ni la estela del motor de un avión corriente; el vapor «covered the entire surface of the object». Calculó una distancia de cinco a diez millas y creyó posible un modelo experimental de Edwards.",
+    "Centro de inteligencia técnica de la Fuerza Aérea, 15 de abril (p. 17): tras examinar la película no pudo identificar el objeto. Le extrañaba que la estela no perdiera densidad poco a poco hacia el final y que no se dividiera gradualmente.",
+    "Laboratorio fotográfico, 5 de mayo (pp. 19 a 22): estela «apparently from a twin propulsion unit», al parecer de dos motores. La bifurcación sería un viraje cerrado. La estela se marcaba más al final, «as though the object were accelerating in response to pursuit», como si el objeto acelerara al verse perseguido. El error al medir la distancia pasaba del 100 %. La última secuencia suma 151 fotogramas, unos 9 segundos a 16 por segundo.",
+    "Laboratorio de aeronaves, 11 de junio (p. 26): «two aircraft rather than one may have formed the traces shown», dos aviones y no uno pudieron formar las trazas. La sección de misiles descartó un misil el 24 de junio y también se inclinó por dos aviones a gran altura (p. 27).",
+    "Edwards, 2 de abril (p. 23): el único avión posible era un B-36 que despegó a las 08:00 para un vuelo de ocho horas, sin modo de saber si estaba en la zona. Una nota a mano recoge que Chapman, del laboratorio fotográfico, dijo que la estela no era de un B-36.",
+    "Centro de servicio de vuelo de la base March, 30 de junio (p. 28): los planes de vuelo no mostraban vuelos militares sobre la zona de Luke por encima de 20.000 pies a esa hora."
+  ],
+  "evidence_en": [
+    "Thompson's signed statement, March 5, 1953 (p. 6): 25,000 feet, 500 mph, magnetic heading 305 degrees; the object at about 400 mph and between 35,000 and 45,000 feet. \"Neither I nor any member of the flight was able to identify or to actually see the object itself.\"",
+    "Base report, March 6 (pp. 5 and 7): pilot's position, 34° 25′ N, 113° 15′ W; the trail, over 34° 20′ N, 114° 5′ W, converted from the military grid. That gives the 48 miles. It adds that no other military or commercial traffic was in the vicinity.",
+    "Thompson's answers, March 20 (p. 15): it was not a cloud or the exhaust trail of an ordinary aircraft; the vapor \"covered the entire surface of the object.\" He estimated a distance of five to ten miles and thought it might be an experimental model from Edwards.",
+    "Air Force technical intelligence center, April 15 (p. 17): after examining the film it could not identify the object. It found it odd that the trail did not thin out little by little toward the end or split gradually.",
+    "Photo laboratory, May 5 (pp. 19 to 22): a trail \"apparently from a twin propulsion unit.\" The fork would be a steep banking turn. The trail was more pronounced at the end, \"as though the object were accelerating in response to pursuit.\" The error in measuring distance exceeded 100%. The last sequence totals 151 frames, about 9 seconds at 16 per second.",
+    "Aircraft laboratory, June 11 (p. 26): \"two aircraft rather than one may have formed the traces shown.\" The missiles section ruled out a missile on June 24 and also leaned toward two aircraft at high altitude (p. 27).",
+    "Edwards, April 2 (p. 23): the only possible aircraft was a B-36 that took off at 8:00 a.m. for an eight-hour flight, with no way of telling whether it was in the area. A handwritten note records that Chapman, of the photo laboratory, said the trail was not from a B-36.",
+    "March Air Force Base flight service center, June 30 (p. 28): flight plans showed no military flights in the Luke area above 20,000 feet at that time."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1953-03-9556340, «Luke AFB, Arizona» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-03-9556340, \"Luke AFB, Arizona\" (archive.org)",
+      "url": "https://archive.org/details/1953-03-9556340-LUKEAFB-ARIZONA",
+      "note": "Las 42 páginas completas. La película de 16 mm quedó aparte, en la división audiovisual (p. 42).",
+      "note_en": "All 42 pages. The 16 mm film was kept separately, in the audio-visual division (p. 42)."
+    },
+    {
+      "name": "Edward J. Ruppelt, «The Report on Unidentified Flying Objects» (1956), Project Gutenberg",
+      "name_en": "Edward J. Ruppelt, \"The Report on Unidentified Flying Objects\" (1956), Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/17346/pg17346-images.html",
+      "note": "No nombra al piloto. Da 35.000 pies, 300 millas por hora, cirros altos y última hora de la mañana; el expediente da otros datos en los cuatro puntos. Ruppelt solo aceptaba el meteoro si el piloto había recorrido menos distancia de la que creía; si no, lo tenía por un ovni auténtico. Añade que el radar de defensa aérea no mostró nada.",
+      "note_en": "Does not name the pilot. Gives 35,000 feet, 300 mph, high cirrus clouds and late morning; the file differs on all four points. Ruppelt accepted the meteor only if the pilot had covered less ground than he thought; otherwise he considered it a real UFO. He adds that air defense radar showed nothing."
+    },
+    {
+      "name": "Centro Aeroespacial Alemán (DLR), «Iridescent ice clouds from aircraft wings» (2009)",
+      "name_en": "German Aerospace Center (DLR), \"Iridescent ice clouds from aircraft wings\" (2009)",
+      "url": "https://www.dlr.de/en/pa/latest/news/2009/iridescent-ice-clouds-from-aircraft-wings",
+      "note": "Cómo se forman estelas en las alas, sin el escape de los motores. No trata este caso.",
+      "note_en": "How trails form on the wings, without engine exhaust. Does not discuss this case."
+    },
+    {
+      "name": "Met Office, «Contrails or condensation trails»",
+      "name_en": "Met Office, \"Contrails or condensation trails\"",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations/contrails",
+      "note": "En aire muy seco los cristales de hielo pasan a gas y la estela se vuelve invisible.",
+      "note_en": "In very dry air the ice crystals turn to gas and the trail becomes invisible."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book concluye que era la estela de vapor de dos aviones de tipo desconocido a gran altura (p. 1). El laboratorio de aeronaves lo sugirió (p. 26) y la sección de misiles lo compartía (p. 27). En contra, ninguna consulta encontró esos aviones, los tres pilotos no vieron ninguno y el laboratorio fotográfico había hablado de un solo objeto con dos motores.",
+    "en": "The Blue Book card concludes that it was the vapor trail of two aircraft of unknown type at high altitude (p. 1). The aircraft laboratory suggested it (p. 26) and the missiles section agreed (p. 27). Against this, no inquiry found those aircraft, the three pilots saw none, and the photo laboratory had spoken of a single object with twin engines.",
+    "source": "Project Blue Book, expediente 1953-03-9556340 (tarjeta, p. 1; laboratorio de aeronaves, p. 26; sección de misiles, p. 27)",
+    "source_en": "Project Blue Book, file 1953-03-9556340 (card, p. 1; aircraft laboratory, p. 26; missiles section, p. 27)",
+    "url": "https://archive.org/details/1953-03-9556340-LUKEAFB-ARIZONA"
+  },
+  "evidenceReviewed": "2026-12-24"
+}

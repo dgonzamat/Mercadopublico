@@ -122,6 +122,17 @@ def bluff():
     return s + cota(270 - 23.3 * e / 2, base - 45.7 * e - 14 + 0, 270 + 23.3 * e / 2, base - 45.7 * e - 14, "23.3 cm", -8, tam=22)
 
 
+def bluff58():
+    e = 11.6
+    s = par(W / 2, 62, "La huella de Bluff Creek y un pie humano, a la misma escala", "The Bluff Creek footprint and a human foot, to the same scale", 27)
+    base = 580
+    for x, l, a, c, es, en in ((430, 40.6, 17.8, TINTA, "Molde de Jerry Crew, según AP", "Jerry Crew's cast, per AP"),
+                               (840, 26, 9.6, GRIS, "Pie humano de 26 cm", "Human foot, 26 cm (10 in)")):
+        s += huella(x, base - l * e / 2, l * e, a * e, c)
+        s += cota(x - a * e / 2 - 30, base - l * e, x - a * e / 2 - 30, base, {40.6: "40.6 cm (16 in)", 26: "26 cm"}[l], -12) + par(x, 625, es, en, 21)
+    return s + t(560, 330, "17.8 cm (7 in)", 22, ROJO, "start", 700) + t(560, 356, "de ancho / wide", 18, GRIS, "start")
+
+
 def catalina():
     e, x0, y = 185, 90, 265
     L = 5.27 * e
@@ -392,7 +403,43 @@ def cirujano():
     return s
 
 
+def champ():
+    s = par(W / 2, 48, "Un mismo objeto, seis tamaños: ancho a la altura del agua, a escala", "One object, six sizes: width at the waterline, to scale", 26)
+    e, x0 = 48, 330
+    for i, (a, b, es, en, tx) in enumerate(((None, 17.2, "LeBlond, 1982: máximo", "LeBlond, 1982: maximum", "17.2 m · 56 ft"), (None, 4.8, "LeBlond, 1982: mínimo", "LeBlond, 1982: minimum", "4.8 m · 16 ft"),
+                                            (4.6, 6.1, "Anthony Mansi", "Anthony Mansi", "4.6–6.1 m · 15–20 ft"), (3.7, 4.6, "Los Mansi, según Radford", "The Mansis, per Radford", "3.7–4.6 m · 12–15 ft"),
+                                            (None, 2.1, "Radford, 2003", "Radford, 2003", "2.1 m · 7 ft"),
+                                            (None, 1.3, "Raynor, 2015", "Raynor, 2015", "1.3 m · 4 ft"))):
+        y = 105 + i * 76
+        c = ROJO if i > 3 else TINTA
+        s += par(x0 - 20, y + 16, es, en, 19, ancla="end") + f'<rect x="{x0}" y="{y}" width="{(a or b) * e:.1f}" height="34" fill="{c}"/>'
+        if a:
+            s += f'<rect x="{x0 + a * e:.1f}" y="{y}" width="{(b - a) * e:.1f}" height="34" fill="{GRIS}"/>'
+        s += t(x0 + b * e - 14, y + 25, tx, 21, FONDO, "end", 700) if b > 10 else t(x0 + b * e + 14, y + 25, tx, 21, ROJO, "start", 700)
+    y = 655
+    s += suelo(y, x0, x0 + 17.2 * e) + persona(x0 + 40, 1.7 * e, y, GRIS, False) + par(x0 + 80, y - 40, "Persona de 1.70 m", "Person, 5 ft 7 in", 18, ancla="start")
+    return s
+
+
+def dinsdale():
+    s = par(W / 2, 48, "¿Iba más rápido que un bote? Lo que midió cada análisis", "Was it faster than a boat? What each analysis measured", 27)
+    e, x0 = 58, 500
+    s += f'<rect x="{x0 + 6.5 * e:.1f}" y="112" width="{0.5 * e:.1f}" height="450" fill="{ROJO}" opacity="0.22"/>'
+    for i, (v, es, en, tx, c) in enumerate(((10, "RAF, 1966: al alejarse de la cámara", "RAF, 1966: moving away from the camera", "10 mph · 16 km/h", TINTA),
+                                            (7, "RAF, 1966: de lado, como mínimo", "RAF, 1966: crossing the view, at least", "7 mph · 11 km/h", TINTA),
+                                            (6.6, "Raynor, 2013: de lado", "Raynor, 2013: crossing the view", "6.6 mph · 10.6 km/h", ROJO),
+                                            (6.5, "RAF, 1966: el bote de comparación", "RAF, 1966: the comparison boat", "6.5 mph · 10.5 km/h", GRIS),
+                                            (4.7, "Raynor, 2013: el bote de comparación", "Raynor, 2013: the comparison boat", "4.7 mph · 7.6 km/h", GRIS))):
+        y = 130 + i * 88
+        s += par(x0 - 20, y + 18, es, en, 20, ancla="end") + f'<rect x="{x0}" y="{y}" width="{v * e:.1f}" height="42" fill="{c}"/>'
+        s += t(x0 + v * e - 14, y + 29, tx, 21, FONDO, "end", 700)
+    s += par(x0 + 6.75 * e, 596, "Tope de un bote de 14 pies según la RAF: 6.5–7 mph", "Top speed of a 14-ft boat, per the RAF: 6.5–7 mph", 19, ROJO)
+    return s
+
+
 ESQUEMAS = {
+    "bluff-creek-huellas-1958": bluff58,
+    "champ-mansi-1977": champ, "ness-dinsdale-1960": dinsdale,
     "arteaga-hombre-pajaro-2021": arteaga, "bluff-creek-patterson-gimlin-1967": bluff, "catalina-pez-remo-2013": catalina,
     "ciudad-juarez-pterodactilo-2026": juarez, "jenglot-2009": jenglot, "leon-nicaragua-chupacabras-2000": leon,
     "mapinguari-oren-1993": mapinguari, "metepec-ser-2007": metepec, "momias-lima-peritaje-2024": momias,

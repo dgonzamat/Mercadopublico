@@ -147,7 +147,7 @@ Siguiendo la regla de que ningún documento tiene ficha propia, estos documentos
 | Ordenanza 69-01 del condado de Skamania (1969, «Sasquatch protection») y la ordenanza del refugio de 1984 | https://codepublishing.com/WA/SkamaniaCounty/html/SkamaniaCountyOT.html · **sí** (tabla de ordenanzas; texto no codificado) | ficha de contexto del Sasquatch, o el piloto de Mill Creek |
 | *Washington Environmental Atlas*, Cuerpo de Ingenieros del Ejército (distrito de Seattle), ene 1975 | https://www.theblackvault.com/documentarchive/1975-environmental-atlas-washington-sasquatch-bigfoot-references/ · **sí** (escaneo; catálogos de bibliotecas lo confirman) | piloto del FBI (cita un análisis del FBI) |
 | Cartas de 1980 sobre Bigfoot al superintendente de Yellowstone | https://nps.gov/yell/blogs/Unexplained-and-Unreported-Phenomenon-in-Yellowstone.htm · **sí** | ficha de contexto del Sasquatch |
-| Resolución de Vermont sobre «Champ» (1982) y J.R.H. 23 (2014) | https://legislature.vermont.gov/bill/status/2014/J.R.H.23 (no abierta) · **no** para 1982 | ninguna: Champ no tiene suceso anclado |
+| Resolución de Vermont sobre «Champ» (1982) y J.R.H. 23 (2014) | https://legislature.vermont.gov/bill/status/2014/J.R.H.23 (no abierta) · **no** para 1982 | `champ-mansi-1977` |
 | Brook et al. 2023, base de avistamientos de tilacino | https://doi.org/10.1016/j.scitotenv.2023.162878 · **sí** (Crossref) | 27 y 28 |
 
 ## Cruces con el corpus UAP (no mover)
@@ -168,7 +168,7 @@ Siguiendo la regla de que ningún documento tiene ficha propia, estos documentos
 | Monstruo de Montauk (2008) | Solo prensa; el cadáver no se analizó. |
 | Demonio de Dover (1977), Ningen, Altamaha-ha, Batsquatch, monstruo de Fouke (1971) | Solo prensa, libros o internet; sin documento oficial ni análisis. |
 | Ogopogo (lago Okanagan) | Sin fuente institucional hallada. |
-| Champ: foto de Mansi (1977) | Sin análisis institucional verificado; las resoluciones son documentos, no un suceso. |
+| Champ: foto de Mansi (1977) | **Ya no es descarte (24 dic 2026):** hay dos análisis publicados de la foto (LeBlond, *Cryptozoology* 1, y Radford, *Skeptical Inquirer*, 2003). Ficha `champ-mansi-1977` (num 829, B). En la misma tanda, sin fila propia: `ness-dinsdale-1960` (830, A), `bluff-creek-huellas-1958` (831, B) y `tigre-queensland-1871` (832, B). |
 | «Foto del cirujano» del lago Ness (1934) | **Ya no es descarte (24 dic 2026):** además de libros y prensa hay dos análisis de la foto en *Cryptozoology* (vols. 6 y 7). Ficha `ness-foto-cirujano-1934` (num 809, B). En la misma tanda, sin fila propia: `sirena-fiyi-1842` (810, A), `lhakpa-la-huellas-1921` (811, B) y `trunko-margate-1924` (812, A). |
 | Operación Deepscan (lago Ness, 1987) | Sin informe institucional publicado hallado. |
 | Estudio de ADN de Ketchum (2013) | Publicado en una revista creada para ese artículo; no es revisión por pares. |
