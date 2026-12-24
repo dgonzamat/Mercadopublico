@@ -2080,3 +2080,52 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | guepardo-rey-1926 | atribución | MEDIA: el nombre de leopardos de Mazoe lo da el funcionario Jackson | no |
 | guepardo-rey-1926 | visual | MEDIA: se retira del PDF la página de 1939, que puede seguir protegida en EE. UU. | no |
 | guepardo-rey-1926 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| twin-falls-1947 | atribución | MEDIA: según el padre, los álamos «no solo se doblaron»; la ficha negaba que se doblaran | no |
+| twin-falls-1947 | atribución | MEDIA: el FBI dio por sincero al padre, no a los niños | no |
+| twin-falls-1947 | omisión | MEDIA: la conclusión tachada de la tarjeta parece «Unidentified» | no |
+| twin-falls-1947 | omisión | MEDIA: el informe Grudge contó el caso entre 34 sin explicación inmediata | no |
+| twin-falls-1947 | visual | MEDIA: tres páginas del extracto estaban mal descritas | no |
+| twin-falls-1947 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| andrews-combs-1948 | visual | ALTA: la imagen del relato cortaba el final de cada línea; rehecha | no |
+| andrews-combs-1948 | visual | MEDIA: la nota de los meteorólogos no se leía en el extracto; rehecha | no |
+| andrews-combs-1948 | atribución | MEDIA: el tercer piloto no dejó relato propio | no |
+| andrews-combs-1948 | omisión | MEDIA: el informe Grudge, la suposición de Hynek sobre el avión y las fechas del primer informe | no |
+| andrews-combs-1948 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| luke-f84-1953 | visual | ALTA: faltaba en el extracto el dictamen que sustenta la clase, y dos tapaduras caían en otra página; rehecho | no |
+| luke-f84-1953 | cifra/hora | MEDIA: páginas citadas con una de diferencia | no |
+| luke-f84-1953 | omisión | MEDIA: la estela se marcaba más al final, «as though the object were accelerating» | no |
+| luke-f84-1953 | omisión | MEDIA: Ruppelt ponía reparos a la hipótesis del meteoro | no |
+| luke-f84-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| carswell-b36-1953 | omisión | MEDIA: Blue Book pidió el dictamen diciendo que las señales se movían, contra lo que dijo el operador | no |
+| carswell-b36-1953 | omisión | MEDIA: el formulario marca a la vez «tres veces mayor» e «igual a un avión» | no |
+| carswell-b36-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| baden-pensilvania-1965 | léxico/voz | MEDIA: el título daba por hechos el disco y la quemadura | no |
+| baden-pensilvania-1965 | atribución | MEDIA: el informe no dice que el disco pasara sobre la casa | no |
+| baden-pensilvania-1965 | omisión | MEDIA: las cifras del testigo no cuadran entre sí, y una nota a mano aclara la hora | no |
+| baden-pensilvania-1965 | privacidad | MEDIA: dos páginas del extracto dejaban un perfil reconocible; recortadas | no |
+| baden-pensilvania-1965 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| rumoi-hokkaido-1953 | visual | ALTA: la línea de Venus seguía después de su puesta, y no se decía que la hora también se ajustó; rehecha | no |
+| rumoi-hokkaido-1953 | cifra/hora | MEDIA: eran unas tres horas después de la puesta del sol, no casi tres | no |
+| rumoi-hokkaido-1953 | omisión | MEDIA: en Nemuro la luz pareció subir y volver a bajar | no |
+| rumoi-hokkaido-1953 | omisión | MEDIA: el informe ya separaba el objeto de una «estrella o planeta» situada donde estaba Júpiter | no |
+| rumoi-hokkaido-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| champ-mansi-1977 | omisión | ALTA: las versiones de la pareja sobre el negativo y la copia no coinciden | no |
+| champ-mansi-1977 | ausencia | ALTA: «nunca pudo ubicar el lugar» daba por hecho lo que ella dijo; en 2002 no quería que se supiera | no |
+| champ-mansi-1977 | omisión | MEDIA: Radford añade que la foto por sí sola casi no tiene valor | no |
+| champ-mansi-1977 | cifra/hora | MEDIA: Radford defendía el tronco antes de 2009 | no |
+| champ-mansi-1977 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| ness-dinsdale-1960 | ausencia | ALTA: el informe sí supone un cuerpo de animal; la ficha decía que no hablaba de un monstruo | no |
+| ness-dinsdale-1960 | omisión | ALTA: JARIC tenía un segundo argumento, que el bote se distinguía y el objeto no | no |
+| ness-dinsdale-1960 | omisión | MEDIA: Watson escribió sin la película completa, y Raynor dice que JARIC no notó cortes | no |
+| ness-dinsdale-1960 | omisión | MEDIA: el catálogo registra otro informe de JARIC, el 65/269 | no |
+| ness-dinsdale-1960 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| bluff-creek-huellas-1958 | omisión | MEDIA: Daegling escribe que Wallace admitió huellas falsas desde 1958 | no |
+| bluff-creek-huellas-1958 | omisión | MEDIA: Daegling y Sanderson se contradicen sobre la ausencia de Wallace | no |
+| bluff-creek-huellas-1958 | ausencia | MEDIA: «nadie midió en su momento» excedía la fuente | no |
+| bluff-creek-huellas-1958 | visual | MEDIA: el enlace a Sanderson era una subida sin autorización; pasa a HathiTrust | no |
+| bluff-creek-huellas-1958 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| tigre-queensland-1871 | clasificación | ALTA: ninguna fuente identifica al animal del muchacho; la base lo dice ahora y «ordinaria» baja de 0,73 a 0,60 | no |
+| tigre-queensland-1871 | atribución | MEDIA: Lumholtz buscaba el yarri, no el animal de la carta | no |
+| tigre-queensland-1871 | atribución | MEDIA: Krefft se citaba a través de Heuvelmans; ahora por su nota de 1873 | no |
+| tigre-queensland-1871 | omisión | MEDIA: faltaban los argumentos de Burton a favor | no |
+| tigre-queensland-1871 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |

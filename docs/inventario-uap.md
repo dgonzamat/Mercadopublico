@@ -166,7 +166,9 @@ Sexta tanda (24 dic 2026), con ficha: Sebago 1957 (803, `1957-11-7230993`), Self
 
 Séptima tanda (24 dic 2026), con ficha: Nenana 1952 (813, `1952-01-6310218`), Guam 1952 (814, `1952-12-9170520`), Point Conception 1952 (815, `1952-03-6311121`), Fukuoka 1953 (816, `1953-04-6384545`), Mankato 1951 (817, `1951-11-6308664`) y Marruecos sep 1952 (818, `1952-09-6383498`). Vistos y no usados: Corea dic 1953 (`6779077`, la tarjeta lo da por globo) y Rabat sep 1952 (`6383128`, el escaneo deja leer un nombre tachado). Los críptidos 819-822 están en `inventario-criptidos.md`.
 
-El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 330 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Misawa y noroeste de Hokkaido (mar 1953, `9556159`), mar del Japón (1952, `6310666`), Hungnam (oct 1952, `6383829`), Marrakech (ago 1952, `8771743`), Shemya (1949, `6792974`) y Aguadulce (1953, `9544357`).
+Octava tanda (24 dic 2026), con ficha: Twin Falls 1947 (823, `1947-08-9669453` y `9669482`), Andrews 1948 (824, `1948-11-6387703`), Luke 1953 (825, `1953-03-9556340`), Carswell 1953 (826), Baden 1965 (827) y Rumoi 1953 (828, `1953-03-9556159`). Los identificadores de Carswell y Baden no se anotan por privacidad. Vistos y no usados: Aguadulce 1953 (`9544357`, broma de prensa) y Harmon 1947 (`7272766`, solo fotos). Los críptidos 829-832 están en `inventario-criptidos.md`.
+
+El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 325 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Rapid City (1947), Shreveport (1947), Ellenton (1952, `9613233`), mar del Japón (1952, `6310666`), Hungnam (oct 1952, `6383829`), Marrakech (ago 1952, `8771743`) y Shemya (1949, `6792974`).
 
 ## Barrido diario del 22 dic 2026
 

@@ -1,0 +1,123 @@
+{
+  "id": "carswell-b36-1953",
+  "num": 826,
+  "name": "Fort Worth · tres luces en el cielo y dos ecos en un B-36",
+  "seoTitle": "Ovni de Carswell, Fort Worth, 1953: tres luces y un radar",
+  "name_en": "Fort Worth · three lights in the sky and two blips on a B-36",
+  "seoTitle_en": "Carswell AFB UFO, Fort Worth, 1953: three lights and radar",
+  "year_start": 1953,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 32.77,
+    "lng": -97.45,
+    "place": "Fábrica Convair, junto a la base Carswell, Fort Worth, Texas",
+    "place_en": "Convair aircraft plant, next to Carswell AFB, Fort Worth, Texas",
+    "precision": "exact"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "avion",
+  "posterior": {
+    "mundano_natural": 0.68,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.23
+  },
+  "probability": 27,
+  "summary": "En la madrugada del 13 de febrero de 1953, nueve trabajadores de la fábrica de aviones Convair, en Fort Worth (Texas), vieron tres luces brillantes que avanzaban, se detenían y se balanceaban en el cielo. Uno de ellos, técnico de radar, recurrió al de la cola de un bombardero B-36 que estaba en la fábrica y vio dos señales en la misma dirección. La Fuerza Aérea concluyó meses después que las luces eran aviones y que las señales venían del suelo. Quienes miraron el radar estaban seguros de que luces y señales eran lo mismo.",
+  "summary_en": "In the early hours of February 13, 1953, nine workers at the Convair aircraft plant in Fort Worth, Texas, saw three bright lights that moved, stopped and swung in the sky. One of them, a radar technician, turned to the tail radar of a B-36 bomber at the plant and saw two signals in the same direction. Months later the Air Force concluded that the lights were aircraft and that the signals came from the ground. Those who watched the radar were certain that the lights and the signals were the same thing.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/carswell-b36-1953-radar.jpg",
+      "type": "image",
+      "title": "Dibujo de lo que mostraba la pantalla del radar del B-36",
+      "title_en": "Drawing of what the B-36's radar screen showed",
+      "description": "Los dos bloques blancos, arriba a la derecha, son las señales. El más cercano era unas dos veces más fuerte que el ruido de fondo («noise») y el otro, una vez y media. El círculo de abajo marca hacia dónde apuntaba la antena, casi en el límite de su giro. El rótulo dice que era el avión número 310, en el puesto 47 de la fábrica. Se ha recortado la hoja y se ha suavizado el grano.",
+      "description_en": "The two white blocks, at upper right, are the signals. The nearer one was about twice as strong as the background noise, and the other one and a half times. The circle below marks where the antenna was pointing, almost at the limit of its travel. The caption says it was ship number 310, at station 47 in the plant. The sheet has been cropped and the grain softened.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU. (p. 2)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives (p. 2)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/carswell-b36-1953-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente de Blue Book: mensaje, informe, cuestionario de radar y conclusión",
+      "title_en": "Blue Book file: message, report, radar questionnaire and conclusion",
+      "description": "Doce de las 27 páginas del expediente: la tarjeta, el cuestionario de radar de junio, el mensaje de julio, el dictamen del analista, el resumen del caso, el mensaje del mismo día y el informe de la base. Se han tapado los nombres, direcciones y teléfonos de los testigos civiles, y se ha aumentado el contraste. No se incluyen las gráficas del sondeo meteorológico, que apenas se leen.",
+      "description_en": "Twelve of the file's 27 pages: the card, the June radar questionnaire, the July message, the analyst's opinion, the case summary, the same-day message and the base's report. The names, addresses and telephone numbers of the civilian witnesses have been masked, and the contrast raised. The weather sounding charts, which are barely legible, are not included.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU.",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "La fábrica de Convair en Fort Worth, donde se construían los bombarderos B-36, estaba pegada a la base aérea de Carswell. El 13 de febrero de 1953, a las 02:35, varios trabajadores del turno de noche vieron tres luces muy brillantes en el cielo. La noche era clara y tranquila. El expediente tacha los nombres de los trabajadores.\n\nEl informe de la base recoge lo que contó el testigo principal, técnico electrónico con cuatro años de experiencia en radar. Las luces venían del estesudeste a velocidad moderada, una encima de otra y separadas unos 150 metros. Brillaban como el faro giratorio de Carswell. Las de los extremos eran blancas y la del centro, verde azulada.\n\nDe pronto la luz inferior aceleró, recorrió unos 450 metros y se detuvo. Las otras dos la imitaron, una tras otra. Repitieron la maniobra y quedaron en horizontal. Después volvieron a formar una columna y las de los extremos oscilaron alrededor de la central, como la cola de una cometa. Por último subieron con mucha rapidez. El conjunto duró entre 10 y 15 minutos.\n\nUnos dos minutos después de ver las luces, el técnico recurrió al radar de cola de un B-36 que estaba en la fábrica. Ese aparato servía para apuntar los cañones traseros del avión. Mostró dos señales, no tres. La más cercana se distinguía bien entre el ruido de la pantalla. Buscó ecos del suelo y no recibió ninguno, y tampoco encontró las luces con los radares de otros aviones.\n\nOtros ocho compañeros del mismo departamento habían visto las luces. Esa misma tarde, la división aérea de Carswell envió un mensaje a Washington y al centro de inteligencia técnica de la Fuerza Aérea, en Ohio. Terminaba con una frase que los demás documentos no retoman: poco después de la observación, un B-36 se acercó desde el oeste.",
+  "whatHappened_en": "The Convair plant in Fort Worth, where B-36 bombers were built, stood right beside Carswell Air Force Base. At 2:35 a.m. on February 13, 1953, several night-shift workers saw three very bright lights in the sky. The night was clear and calm. The file blacks out the workers' names.\n\nThe base's report sets down the account of the main witness, an electronics technician with four years' experience in radar. The lights came from the east-southeast at moderate speed, one above another and about 500 feet apart. They were as bright as Carswell's rotating beacon. The outer ones were white and the middle one bluish-green.\n\nSuddenly the lowest light sped up, covered about 1,500 feet and stopped. The other two did the same, one after the other. They repeated the maneuver and ended up in a horizontal line. Then they formed a column again, and the outer lights swung around the middle one like the tail of a kite. Finally they climbed very fast. The whole thing lasted 10 to 15 minutes.\n\nAbout two minutes after seeing the lights, the technician turned to the tail radar of a B-36 at the plant. That set was used to aim the plane's rear guns. It showed two signals, not three. The nearer one stood out clearly from the noise on the screen. He checked for ground echoes and received none, and he could not find the lights on the radars of other aircraft either.\n\nEight coworkers from the same department had also seen the lights. That same afternoon, the air division at Carswell sent a message to Washington and to the Air Force's technical intelligence center in Ohio. It ended with a sentence that the other documents do not take up: shortly after the sighting, a B-36 approached from the west.",
+  "whyMatters": "Un grupo de testigos y un radar que parecen coincidir hacen este caso más sólido que un simple relato. La duda es si coinciden de verdad. En junio, un cuestionario enviado a Carswell recogió la respuesta de tres empleados con experiencia en radar: habían visto las luces mientras miraban la pantalla, en la misma dirección. Las señales, según ellos, parecían unas tres veces mayores que la de un B-36. Estaban seguros de que las luces y las señales eran lo mismo.\n\nLas cifras no encajan tan bien. Los testigos ponían las luces a unos 3 kilómetros y a menos de 1.200 metros de altura antes de que subieran. El radar daba unos 15 kilómetros, con la antena levantada entre 45 y 60 grados. Según un cálculo con esos datos, lo que devolvía la señal habría estado a más de 10.000 metros. Además, las luces se movían y las señales no cambiaron de dirección.\n\nEl 4 de agosto, R. L. James, jefe de la sección de radiación del centro de inteligencia, consideró muy probable que fueran ecos del suelo. El sondeo del tiempo mostraba capas de aire en las que la temperatura subía con la altura. Eso puede doblar el haz del radar hacia abajo y hacer que muestre terreno lejano. Pero la antena apuntaba muy alto, y los tres dijeron que no notaron ese efecto aquella noche.\n\nPara las luces, Blue Book propuso un vuelo de aviones. El expediente no dice cuáles ni recoge una consulta sobre el tráfico de esa noche. El informe comparaba su velocidad con la de crucero de un caza F-86, y la tarjeta final escribió «Possible ground clutter & F-86», como si el F-86 fuera una causa posible. Un avión no se detiene, aunque uno que viene de frente puede parecer inmóvil.\n\nEl relato también cambió con los meses. En febrero, la luz verdosa era la del centro y el grupo venía hacia los testigos. En junio, las verdosas eran las de los extremos y el grupo se alejaba a gran velocidad. Del radar solo quedó un dibujo: no llevaba cámara y nadie trazó el recorrido. Sin ese registro, ni la explicación oficial ni la certeza de los testigos se pueden comprobar. Once meses antes, el radar de otro bombardero había dejado una duda parecida cerca de Point Conception, en California. [[point-conception-1952]]",
+  "whyMatters_en": "A group of witnesses and a radar that seem to agree make this case stronger than a story alone. The question is whether they really agree. In June, a questionnaire sent to Carswell recorded the answer of three employees with radar experience: they had seen the lights while watching the screen, in the same direction. The signals, they said, looked about three times the size of a B-36's. They were certain that the lights and the signals were the same thing.\n\nThe figures do not fit so well. The witnesses put the lights about 2 miles away and below 4,000 feet before they climbed. The radar gave about 9 miles, with the antenna raised between 45 and 60 degrees. By a calculation from those figures, whatever returned the signal would have been above 33,000 feet. Besides, the lights were moving, and the signals did not change direction.\n\nOn August 4, R. L. James, chief of the intelligence center's radiation section, considered it highly probable that they were ground echoes. The weather sounding showed layers of air in which temperature rose with height. That can bend a radar beam downward and make it show distant terrain. But the antenna was pointing very high, and the three said they noticed no such effect that night.\n\nFor the lights, Blue Book proposed a flight of aircraft. The file does not say which ones, nor does it contain any inquiry about that night's traffic. The report compared their speed with the cruising speed of an F-86 fighter, and the final card wrote \"Possible ground clutter & F-86,\" as if the F-86 were a possible cause. An airplane does not stop, although one coming head-on can seem motionless.\n\nThe account also changed over the months. In February, the greenish light was the middle one and the group was coming toward the witnesses. In June, the greenish ones were the outer two and the group sped away. All that remains of the radar is a drawing: it had no camera and nobody plotted the track. Without that record, neither the official explanation nor the witnesses' certainty can be checked. Eleven months earlier, another bomber's radar had left a similar doubt near Point Conception, California. [[point-conception-1952]]",
+  "evidence": [
+    "Mensaje de la división aérea 19, 13 de febrero de 1953, 23:35 GMT, 17:35 en Texas (p. 25): tres posiciones sucesivas de las luces y «A FOURTH SIGHTING WAS MADE BY B-36 GL TAIL RADAR». Observación entre las 02:35 y las 03:00. Fiabilidad F-6: no se podía juzgar.",
+    "Informe de la base, al parecer del 18 de febrero (la fecha está borrosa), firmado por el teniente Charles F. Springer y aprobado por el mayor Edward Ratkovich (pp. 26 y 27): radar APG-41, marcas de 8.000 a 10.000 yardas en la pantalla, unas 16.000 (15 km) con la escala ampliada; acimut máximo de 80 grados hacia el sur. Probó sin resultado los radares de otros tres aviones.",
+    "Junto a los 20.000 pies que alcanzaron las luces, una nota a mano advierte: «merely a visual estimate - not to be taken at face value», una simple estimación visual que no debe tomarse al pie de la letra (p. 27).",
+    "Cuestionario de radar, 29 de junio (pp. 5 a 10): tres observadores civiles, dos técnicos electrónicos y un inspector de armamento. Las señales parecían unas tres veces mayores que la de un B-36, aunque el mismo formulario marca que eran iguales a las de un avión. El radar de aproximación de Carswell no estaba en marcha. «Observers are certain that the visual target and radar target were the same object».",
+    "Mensaje de Carswell, julio (p. 6): «BLIPS WERE AT EXTREME RANGE OF RADAR AND OPR COULD NOT TELL WHETHER THEY MOVED IN RANGE BUT THEY DID NOT MOVE IN AZIMUTH». Desaparecieron en el ruido y no volvieron. Pese a ello, el 27 de julio Blue Book pidió el dictamen diciendo que las señales se movían (p. 21). Habla de otro B-36 probado sin éxito; el informe de febrero decía tres.",
+    "Dictamen de R. L. James, 4 de agosto (p. 12): «it is highly probable that the reported radar targets were ground targets». Cita inversiones de temperatura cerca del suelo y a 890 milibares.",
+    "Resumen del caso (pp. 22 y 23): atribuye el radar a una inversión de temperatura o a efectos del tiempo, y lo visual a un vuelo de aviones, «an a/c flight». Reconoce que la comprobación de ecos del suelo no recibió ninguno.",
+    "Cálculo de la altura, con los ángulos del informe de la base (el resumen del caso pone de 40 a 50 grados): 16.000 yardas son 48.000 pies; con la antena a 45 grados, unos 34.000 pies (10.300 m), y a 60 grados, unos 41.600 (12.700 m)."
+  ],
+  "evidence_en": [
+    "Message from the 19th Air Division, February 13, 1953, 2335 GMT, 5:35 p.m. in Texas (p. 25): three successive positions of the lights, and \"A FOURTH SIGHTING WAS MADE BY B-36 GL TAIL RADAR.\" Sighting between 2:35 and 3:00 a.m. Reliability F-6, meaning it could not be judged.",
+    "Base report, apparently dated February 18 (the date is blurred), signed by Lieutenant Charles F. Springer and approved by Major Edward Ratkovich (pp. 26 and 27): APG-41 radar, marks at 8,000 to 10,000 yards on the screen, about 16,000 (9 miles) on the extended scale; maximum azimuth of 80 degrees to the south. He tried the radars of three other aircraft without result.",
+    "Next to the 20,000 feet reached by the lights, a handwritten note warns: \"merely a visual estimate - not to be taken at face value\" (p. 27).",
+    "Radar questionnaire, June 29 (pp. 5 to 10): three civilian observers, two electronics technicians and an armament inspector. The signals looked about three times the size of a B-36's, although the same form ticks \"same as aircraft target.\" Carswell's approach radar was not operating. \"Observers are certain that the visual target and radar target were the same object.\"",
+    "Message from Carswell, July (p. 6): \"BLIPS WERE AT EXTREME RANGE OF RADAR AND OPR COULD NOT TELL WHETHER THEY MOVED IN RANGE BUT THEY DID NOT MOVE IN AZIMUTH.\" They faded into the noise and did not return. Even so, when Blue Book requested the analyst's opinion on July 27, it said the signals were moving (p. 21). It mentions one other B-36 tried without success; the February report said three.",
+    "Opinion of R. L. James, August 4 (p. 12): \"it is highly probable that the reported radar targets were ground targets.\" It cites temperature inversions near the ground and at 890 millibars.",
+    "Case summary (pp. 22 and 23): puts the radar down to a temperature inversion or weather effects, and the visual part to \"an a/c flight,\" a flight of aircraft. It acknowledges that the check for ground echoes received none.",
+    "Height calculation, using the angles in the base's report (the case summary gives 40 to 50 degrees): 16,000 yards is 48,000 feet; with the antenna at 45 degrees, about 34,000 feet, and at 60 degrees, about 41,600."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente «Carswell AFB, Texas», 13 de febrero de 1953 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book — file \"Carswell AFB, Texas,\" February 13, 1953 (U.S. National Archives)",
+      "note": "Veintisiete páginas. Las citadas se pueden leer arriba, con los datos personales tapados.",
+      "note_en": "Twenty-seven pages. Those cited can be read above, with personal details masked."
+    },
+    {
+      "name": "MIL-HDBK-162A, manual de equipos de radar de EE. UU. (1965), ficha del AN/APG-41B",
+      "name_en": "MIL-HDBK-162A, United States Radar Equipment (1965), AN/APG-41B entry",
+      "url": "https://radar.tpub.com/TM-11-487C-1/TM-11-487C-10727.htm",
+      "note": "Una versión posterior del mismo radar de cola: alcance normal de 10.000 yardas y máximo de 20.000 en la escala larga.",
+      "note_en": "A later version of the same tail radar: normal range of 10,000 yards and a maximum of 20,000 on the long scale."
+    },
+    {
+      "name": "Servicio Meteorológico Nacional de EE. UU., glosario, «Anomalous propagation»",
+      "name_en": "U.S. National Weather Service, glossary, \"Anomalous propagation\"",
+      "url": "https://forecast.weather.gov/glossary.php?word=anomalous%20propagation",
+      "note": "Cómo el aire puede desviar el haz del radar hacia el suelo y mostrar terreno lejano.",
+      "note_en": "How the air can bend a radar beam toward the ground and show distant terrain."
+    },
+    {
+      "name": "Wikipedia, «Air Force Plant 4»",
+      "name_en": "Wikipedia, \"Air Force Plant 4\"",
+      "url": "https://en.wikipedia.org/wiki/Air_Force_Plant_4",
+      "note": "La fábrica de Fort Worth, vecina de Carswell, donde se construyeron los B-36.",
+      "note_en": "The Fort Worth plant, next to Carswell, where the B-36s were built."
+    }
+  ],
+  "classBasis": {
+    "es": "La clase cubre las luces. La tarjeta concluye que «it is believed that lights were from an a/c», que eran de un avión (p. 1), y el resumen del caso habla de un vuelo de aviones (p. 23). Es una propuesta débil: el expediente no identifica ningún avión y los testigos describieron paradas y balanceos. Las señales del radar se atribuyen aparte, a ecos del suelo (p. 12).",
+    "en": "The class covers the lights. The card concludes that \"it is believed that lights were from an a/c,\" that is, an aircraft (p. 1), and the case summary speaks of a flight of aircraft (p. 23). It is a weak proposal: the file identifies no aircraft, and the witnesses described stops and swinging. The radar signals are explained separately, as ground echoes (p. 12).",
+    "source": "Project Blue Book, expediente «Carswell AFB, Texas», 13 de febrero de 1953 (tarjeta, p. 1; dictamen, p. 12; resumen, p. 23)",
+    "source_en": "Project Blue Book, file \"Carswell AFB, Texas,\" February 13, 1953 (card, p. 1; opinion, p. 12; summary, p. 23)"
+  },
+  "evidenceReviewed": "2026-12-24"
+}

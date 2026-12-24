@@ -1,0 +1,164 @@
+{
+  "id": "twin-falls-1947",
+  "num": 823,
+  "name": "Twin Falls · un granjero ve un objeto azul volar por el cañón",
+  "seoTitle": "Ovni de Twin Falls, Idaho, 1947: el platillo del cañón",
+  "name_en": "Twin Falls · a farmer sees a blue object fly down the canyon",
+  "seoTitle_en": "Twin Falls UFO, 1947: the Snake River Canyon saucer",
+  "year_start": 1947,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 42.62,
+    "lng": -114.52,
+    "place": "Cañón del río Snake, cerca de Twin Falls, Idaho",
+    "place_en": "Snake River Canyon, near Twin Falls, Idaho",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.62,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.03,
+    "indet": 0.27
+  },
+  "probability": 32,
+  "summary": "El 13 de agosto de 1947, un granjero y sus dos hijos dijeron haber visto un objeto azul cielo, con forma de sombrero de ala ancha, volar a baja altura por el cañón del río Snake, cerca de Twin Falls, en Idaho. Lo vieron solo unos instantes. Según el padre, las copas de los árboles giraron a su paso. El FBI los entrevistó y el padre le pareció sincero. El astrónomo J. Allen Hynek planteó que pudo ser un remolino de aire, la Fuerza Aérea lo dio por bueno y él mismo renegó de la idea treinta años después.",
+  "summary_en": "On August 13, 1947, a farmer and his two sons said they saw a sky-blue object, shaped like a broad-brimmed hat, fly low down the Snake River Canyon near Twin Falls, Idaho. They saw it for only moments. According to the father, the treetops spun as it went by. The FBI interviewed them and found the father sincere. Astronomer J. Allen Hynek suggested it might have been an eddy of air, the Air Force accepted that, and thirty years later he disowned the idea.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/twin-falls-1947-carta-fbi.jpg",
+      "type": "image",
+      "title": "La carta del FBI con el relato de los testigos",
+      "title_en": "The FBI letter with the witnesses' account",
+      "description": "Es el registro más cercano al suceso que conserva el expediente: la oficina del FBI en Butte (Montana) escribió al director de la agencia el 20 de agosto de 1947, una semana después. Recoge lo que dijeron el padre y los hijos y cómo corrigieron sus bocetos. Los nombres están tapados.",
+      "description_en": "This is the record closest to the event that the file preserves: the FBI's office in Butte, Montana, wrote to the agency's director on August 20, 1947, a week later. It sets down what the father and his sons said and how they corrected their sketches. The names have been covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., incidente 75",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, incident 75",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/twin-falls-1947-boceto.jpg",
+      "type": "image",
+      "title": "El calco del objeto que guarda el expediente",
+      "title_en": "The tracing of the object kept in the file",
+      "description": "Trazo muy tenue al pie de una página del expediente, con una medida de 20 pies y tres vistas pequeñas. Repite el contorno del dibujo que publicó la prensa local, hecho por un ilustrador a partir de los bocetos de los testigos. El expediente no dice quién lo calcó. Se ha aumentado mucho el contraste.",
+      "description_en": "A very faint outline at the foot of a page in the file, with a 20-foot measurement and three small views. It repeats the outline of the drawing published by the local press, made by an illustrator from the witnesses' sketches. The file does not say who traced it. The contrast has been raised considerably.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., incidente 75",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, incident 75",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/twin-falls-1947-bluebook.pdf",
+      "type": "pdf",
+      "title": "Extracto del expediente: tarjeta, entrevistas y evaluaciones",
+      "title_en": "Extract from the file: card, interviews and evaluations",
+      "description": "Ocho páginas. La tarjeta (p. 1) lleva una conclusión tachada, al parecer «Unidentified» (sin identificar), y otra encima, «atmospheric eddy». Siguen la lista de comprobación (p. 2), la segunda hoja de la carta del FBI (p. 3), un resumen de las entrevistas (p. 4), la opinión de la Fuerza Aérea (p. 5), la nota de Hynek (p. 6), la primera hoja de esa carta (p. 7) y el índice de casos (p. 8). Los nombres están tapados y se ha dejado fuera el recorte de prensa, que los publica.",
+      "description_en": "Eight pages. The card (p. 1) carries one conclusion crossed out, apparently \"Unidentified,\" and another above it, \"atmospheric eddy.\" Then come the checklist (p. 2), the second page of the FBI letter (p. 3), an interview summary (p. 4), the Air Force's opinion (p. 5), Hynek's note (p. 6), the first page of that letter (p. 7) and the case index (p. 8). The names have been covered, and the press clipping, which prints them, has been left out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., incidente 75",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, incident 75",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/twin-falls-1947-informe14.jpg",
+      "type": "image",
+      "title": "El caso en el Informe especial n.º 14",
+      "title_en": "The case in Special Report No. 14",
+      "description": "Página 85 del estudio estadístico que la Fuerza Aérea publicó en 1955. El caso figura entre los doce «desconocidos» mejor descritos. Los dibujos son del estudio, no de los testigos.",
+      "description_en": "Page 85 of the statistical study the Air Force released in 1955. The case is listed among the twelve best-described \"unknowns.\" The drawings are the study's, not the witnesses'.",
+      "source": "Project Blue Book Special Report No. 14 (USAF, 1955), p. 85, vía archive.org",
+      "source_en": "Project Blue Book Special Report No. 14 (USAF, 1955), p. 85, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/ProjectBlueBookSpecialReport14"
+    }
+  ],
+  "whatHappened": "El miércoles 13 de agosto de 1947, hacia la una de la tarde, un granjero que vivía en el fondo del cañón del río Snake salió a buscar a sus dos hijos, de ocho y diez años. Los había mandado al río por una cuerda que estaba en el bote y tardaban en volver. El cañón tenía allí unos 120 metros de hondo y 370 de ancho.\n\nSegún contó al FBI, vio a los niños a unos 90 metros, mirando al cielo. Levantó la vista y vio lo que llamó un «disco volador». Pasaba a unos 23 metros del suelo, muy por debajo del borde del cañón, de modo que lo vio contra la pared de enfrente. Era de color azul cielo, y él dudaba que se hubiera distinguido contra el cielo mismo.\n\nLe calculó unos seis metros de largo por tres de alto. Lo comparó con un sombrero ovalado de ala ancha y copa baja, o con un molde de pastel puesto del revés. A un costado llevaba un resplandor rojo en forma de tubo, como la llama de un escape, sin humo ni olor. Solo hizo un silbido. El objeto subía y bajaba con el relieve, de este a oeste, hasta que una colina se lo tapó.\n\nEl padre insistió en un detalle. Los álamos sobre los que pasó casi en vertical no solo se doblaron, como al paso de un avión: «giraron en la copa como si estuvieran en un vacío». El objeto, en cambio, no giraba.\n\nEl hijo menor dijo que lo había visto primero, bajando por el cañón, y el mayor, casi al mismo tiempo. Lo siguieron hasta que se perdió detrás de un árbol. Después corrieron hacia su padre y supieron que él también lo había visto. La esposa y la hija estaban en la casa y no vieron nada. Un hermano del granjero, que vivía en el mismo cañón, estaba comiendo y tampoco.\n\nEl periódico local publicó la historia el día 15, y uno de sus reporteros avisó al FBI. Los agentes describieron al padre como un hombre sobrio, de mediana edad, que parecía «completamente sincero». El reporte de la agencia es del 20 de agosto.",
+  "whatHappened_en": "At about one in the afternoon on Wednesday, August 13, 1947, a farmer who lived at the bottom of the Snake River Canyon went out to look for his two sons, aged eight and ten. He had sent them to the river to fetch a rope from his boat, and they were taking too long. The canyon there was about 400 feet deep and 1,200 feet across.\n\nAs he told the FBI, he spotted the boys about 300 feet away, looking at the sky. He glanced up and saw what he called a \"flying disc.\" It was passing about 75 feet above the ground, far below the canyon rim, so he saw it against the opposite wall. It was sky blue, and he doubted it could have been made out against the sky itself.\n\nHe judged it to be about 20 feet long and 10 feet high. He compared it to an oblong, broad-brimmed hat with a low crown, or to an upside-down pie plate. On its side was a red, tube-shaped glow, like an exhaust flame, with no smoke or smell. The only noise was a swish. The object rose and fell with the terrain, heading from east to west, until a hill hid it.\n\nThe father stressed one detail. The poplars it passed almost directly over did not just bend, as they would for an airplane: they \"spun around on top as if they were in a vacuum.\" The object itself did not spin.\n\nThe younger son said he saw it first, coming down the canyon, and the older one almost at the same time. They followed it until it was lost behind a tree. Then they ran to their father and learned that he had seen it too. The farmer's wife and daughter were in the house and saw nothing. A brother of his, who lived in the same canyon, was eating and saw nothing either.\n\nThe local newspaper ran the story on August 15, and one of its reporters tipped off the FBI. The agents described the father as a sober, middle-aged man who seemed \"completely sincere.\" The agency's report is dated August 20.",
+  "whyMatters": "El caso muestra cómo una pregunta acabó convertida en veredicto. La Fuerza Aérea había contratado a Hynek para separar los avistamientos con causa astronómica. De este escribió que no tenía nada de astronómico y que debía ir con los demás relatos de discos hechos de buena fe. Le llamaron la atención el color y los árboles que giraban, y terminó con una pregunta: ¿pudo ser un remolino de aire que viajaba muy rápido?\n\nEl mando técnico de la Fuerza Aérea quitó los signos de interrogación. Escribió que parecía lógico coincidir con la «deducción» de Hynek de que el objeto era «simplemente» un remolino. En la tarjeta del caso alguien tachó la conclusión anterior y anotó esa a mano.\n\nEn un libro de 1977, Hynek contó que nunca había visto un remolino así, ni lo había encontrado descrito, y que aquella respuesta lo perseguía todavía. Un remolino puede sacudir árboles, pero solo se ve si arrastra polvo u hojas. No explica un cuerpo azul con ala, copa y llamas.\n\nLa propia Fuerza Aérea cambió de opinión. Un estudio estadístico publicado en 1955 revisó 434 avistamientos sin identificar y eligió doce que estaban descritos con suficiente detalle; este es el noveno. El mismo estudio advertía que la mayoría de esos 434 pudieron ser objetos corrientes, y que un observador no puede calcular a simple vista el tamaño, la distancia y la velocidad.\n\nEse es el punto débil del relato. El granjero habló de unas mil millas por hora (1.600 km/h), más que la velocidad del sonido. A ese ritmo un avión produce un estampido, y él oyó un silbido. Vio el objeto un momento, sin nada que indicara su tamaño real. Las tres personas son de una misma familia y no quedó ninguna huella que medir.\n\nEl ambiente también contaba. Un mes antes, cuatro adolescentes de Twin Falls habían dejado en un jardín un disco casero que movilizó a la policía, al FBI y al Ejército. Nada en el expediente vincula aquella broma con el granjero. Seis días después del suceso, varias personas y policías de la ciudad vieron grupos de luces en un cielo nublado, que la Fuerza Aérea atribuyó a reflejos o a aves.",
+  "whyMatters_en": "The case shows how a question turned into a verdict. The Air Force had hired Hynek to pick out the sightings that had an astronomical cause. Of this one he wrote that there was nothing astronomical about it and that it belonged with the other good-faith reports of discs. The color and the spinning trees caught his attention, and he ended with a question: could it have been a fast-moving eddy of air?\n\nThe Air Force's technical command dropped the question mark. It wrote that it seemed logical to concur with Hynek's \"deduction\" that the object was \"simply\" an eddy. On the case card, someone crossed out the earlier conclusion and wrote that one in by hand.\n\nIn a 1977 book, Hynek said that he had never seen such an eddy, or found one described, and that the answer still haunted him. An eddy can shake trees, but it is visible only if it picks up dust or leaves. It does not account for a blue body with a brim, a crown and flames.\n\nThe Air Force itself changed its mind. A statistical study released in 1955 reviewed 434 unidentified sightings and picked out twelve that were described in enough detail; this is the ninth. The same study warned that most of those 434 could have been familiar objects, and that an observer cannot judge size, distance and speed by eye.\n\nThat is the weak point of the account. The farmer spoke of about 1,000 mph, faster than sound. At that speed an airplane produces a boom, and he heard a swish. He saw the object for a moment, with nothing to show its true size. All three witnesses belong to one family, and there was no trace left to measure.\n\nThe mood of the time mattered too. A month earlier, four Twin Falls teenagers had left a homemade disc in a yard, drawing in the police, the FBI and the Army. Nothing in the file links that prank to the farmer. Six days after the sighting, several residents and police officers in the city saw groups of lights in an overcast sky, which the Air Force put down to reflections or birds.",
+  "evidence": [
+    "Carta de la oficina del FBI en Butte, 20 de agosto de 1947 (p. 7 del extracto): el padre vio el objeto solo un momento («could only see it for a moment»), contra la pared del cañón y por casualidad. En sus notas había puesto jueves; en la entrevista corrigió a miércoles 13 de agosto.",
+    "Los tres no dibujaban igual el perfil: los niños lo querían más anguloso y el padre, más curvo. Los niños vieron un bulto en el costado del que salían las llamas, y luz del día entre la llama y el aparato (p. 7).",
+    "Los papeles no coinciden en qué estaba a 300 pies (90 metros). En la carta del FBI son los niños; en la lista de comprobación y el resumen de la Fuerza Aérea es el objeto (pp. 2, 4 y 7), como dijo el padre a la prensa.",
+    "Velocidad: la tarjeta pone 1.000 millas por hora (p. 1); en la lista de comprobación la cifra está tachada (p. 2) y la carta del FBI no da ninguna. Según la NASA, el sonido viaja a unas 768 millas por hora al nivel del mar.",
+    "Nota de Hynek (p. 6): «Could this, then, have been a rapidly travelling atmospheric eddy?». Opinión de la Fuerza Aérea (p. 5): «It seems logical to concur with Dr. Hynek's deduction, that this object was simply a rapidly moving atmospheric eddy». El índice de sus evaluaciones pone el caso entre los que no sugieren explicación (p. 8). El informe del proyecto Grudge lo contó entre 34 sin explicación inmediata, aunque añadió que todos podían explicarse por factores psicológicos y fisiológicos (p. 7 del original).",
+    "Segunda hoja de la carta del FBI (p. 3): dos hombres que pescaban en la presa de Salmon oyeron un rugido y vieron dos objetos a gran altura, quizá entre 4.000 y 6.000 pies. Dudaban mucho de que fueran aviones, pero no sabían su tamaño ni su distancia. Uno de los nombres se ocultó al periódico porque esa persona debía estar trabajando. La prensa local situó esa observación en la mañana del mismo día.",
+    "Informe especial n.º 14 (p. 85): caso IX de los doce «desconocidos» mejor descritos. Dice que el granjero estaba en su campamento de pesca; el expediente dice que vivía en el cañón."
+  ],
+  "evidence_en": [
+    "Letter from the FBI's Butte office, August 20, 1947 (p. 7 of the extract): the father \"could only see it for a moment,\" against the canyon wall and by chance. In his notes he had put Thursday; in the interview he corrected it to Wednesday, August 13.",
+    "The three did not draw the outline alike: the boys wanted it more angular and the father more curved. The boys saw a knot on the side that the flames came from, and daylight between the flame and the craft (p. 7).",
+    "The papers disagree on what was 300 feet away. In the FBI letter it is the boys; in the Air Force's checklist and summary it is the object (pp. 2, 4 and 7), as the father told the press.",
+    "Speed: the card gives 1,000 mph (p. 1); on the checklist the figure is crossed out (p. 2), and the FBI letter gives none. According to NASA, sound travels at about 768 mph at sea level.",
+    "Hynek's note (p. 6): \"Could this, then, have been a rapidly travelling atmospheric eddy?\" The Air Force's opinion (p. 5): \"It seems logical to concur with Dr. Hynek's deduction, that this object was simply a rapidly moving atmospheric eddy.\" The index of his evaluations puts the case among those that suggest no explanation (p. 8). The Project Grudge report counted it among 34 with no ready explanation, though it added that psychological and physiological factors could account for them all (p. 7 of the original).",
+    "Second page of the FBI letter (p. 3): two men fishing at Salmon Dam heard a roar and saw two objects very high up, perhaps between 4,000 and 6,000 feet. They very much doubted they were airplanes but could not tell their size or distance. One name was withheld from the newspaper because that person was supposed to be at work. The local press placed that sighting on the morning of the same day.",
+    "Special Report No. 14 (p. 85): Case IX of the twelve best-described \"unknowns.\" It says the farmer was at his fishing camp; the file says he lived in the canyon."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente del incidente 75, Twin Falls (Idaho), 13 de agosto de 1947",
+      "name_en": "Project Blue Book, file on incident 75, Twin Falls, Idaho, August 13, 1947",
+      "note": "Se cita por el extracto con los nombres tapados que acompaña al caso. El original incluye un recorte de prensa que identifica a los testigos, y por eso no se enlaza.",
+      "note_en": "Cited from the extract with names covered that accompanies this case. The original includes a press clipping that identifies the witnesses, so it is not linked."
+    },
+    {
+      "name": "Project Blue Book Special Report No. 14 (Fuerza Aérea de EE. UU., 1955)",
+      "name_en": "Project Blue Book Special Report No. 14 (U.S. Air Force, 1955)",
+      "url": "https://archive.org/details/ProjectBlueBookSpecialReport14",
+      "note": "Caso IX, p. 85; los doce casos elegidos entre 434 y la advertencia sobre los objetos corrientes, pp. 76 a 78.",
+      "note_en": "Case IX, p. 85; the twelve cases picked from 434 and the caution about familiar objects, pp. 76 to 78."
+    },
+    {
+      "name": "J. Allen Hynek, «The Hynek UFO Report» (Dell, 1977), pp. 34 a 38",
+      "name_en": "J. Allen Hynek, \"The Hynek UFO Report\" (Dell, 1977), pp. 34 to 38",
+      "note": "Hynek se desdice del remolino. El libro reproduce la noticia con los nombres; no se enlaza.",
+      "note_en": "Hynek takes back the eddy. The book reproduces the news story with the names; it is not linked."
+    },
+    {
+      "name": "Project Blue Book, expediente del incidente 64, Twin Falls (Idaho), 19 de agosto de 1947 (archive.org)",
+      "name_en": "Project Blue Book, file on incident 64, Twin Falls, Idaho, August 19, 1947 (archive.org)",
+      "url": "https://archive.org/details/1947-08-9669482-TwinFalls-Idaho-64-",
+      "note": "Las luces vistas seis días después; la tarjeta concluye «Prob Birds», aunque dos testigos descartaron las aves y los reflejos de la ciudad.",
+      "note_en": "The lights seen six days later; the card concludes \"Prob Birds,\" although two witnesses ruled out birds and reflected city lights."
+    },
+    {
+      "name": "Project 1947, Daily Tribune de Lewiston (Idaho), 12 de julio de 1947: la broma del disco",
+      "name_en": "Project 1947, Lewiston (Idaho) Daily Tribune, July 12, 1947: the disc hoax",
+      "url": "https://www.project1947.com/roswell/tfalls.htm",
+      "note": "Los autores tenían entre 15 y 16 años; el disco medía 30,5 pulgadas (77 cm).",
+      "note_en": "The makers were 15 to 16 years old; the disc measured 30½ inches across."
+    },
+    {
+      "name": "NASA, «What Is Supersonic Flight?»",
+      "url": "https://www.nasa.gov/aeronautics/what-is-supersonic-flight/",
+      "note": "Velocidad del sonido al nivel del mar y estampido sónico.",
+      "note_en": "Speed of sound at sea level and sonic booms."
+    },
+    {
+      "name": "Servicio Meteorológico Nacional de EE. UU., «Dust Devils»",
+      "name_en": "U.S. National Weather Service, \"Dust Devils\"",
+      "url": "https://www.weather.gov/fgz/DustDevil",
+      "note": "El polvo que levanta el remolino es lo que lo hace visible.",
+      "note_en": "The dust the whirl picks up is what makes it visible."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente propone una causa que se sostenga. La única que se dio, un remolino de aire, fue una pregunta de Hynek (p. 6 del extracto) que la Fuerza Aérea convirtió en conclusión (p. 5); Hynek se desdijo en 1977 y el Informe especial n.º 14 contó el caso entre los desconocidos (p. 85). Que falte una causa no prueba que fuera extraordinario: ese mismo informe concluye que la mayoría de los 434 casos sin identificar «could easily have been familiar objects»: bien pudieron ser objetos corrientes.",
+    "en": "No source proposes a cause that holds up. The only one offered, an eddy of air, was a question of Hynek's (p. 6 of the extract) that the Air Force turned into a conclusion (p. 5); Hynek took it back in 1977, and Special Report No. 14 counted the case among the unknowns (p. 85). The lack of a cause does not prove it was extraordinary: that same report concludes that the majority of the 434 unidentified cases \"could easily have been familiar objects.\"",
+    "source": "Project Blue Book Special Report No. 14 (pp. 77, 78 y 85); expediente del incidente 75 (pp. 5 y 6)",
+    "source_en": "Project Blue Book Special Report No. 14 (pp. 77, 78 and 85); file on incident 75 (pp. 5 and 6)",
+    "url": "https://archive.org/details/ProjectBlueBookSpecialReport14"
+  },
+  "evidenceReviewed": "2026-12-24"
+}

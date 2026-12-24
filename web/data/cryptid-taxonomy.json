@@ -86,6 +86,8 @@
     { "id": "monje-marino", "group": "sirenas", "es": "Monje marino", "en": "Sea monk" },
     { "id": "minhocao", "group": "supervivientes_fosiles", "es": "Minhocão", "en": "Minhocão" },
     { "id": "oso-nandi", "group": "supervivientes_fosiles", "es": "Oso de Nandi", "en": "Nandi bear" },
-    { "id": "guepardo-rey", "group": "felinos", "es": "Guepardo rey", "en": "King cheetah" }
+    { "id": "guepardo-rey", "group": "felinos", "es": "Guepardo rey", "en": "King cheetah" },
+    { "id": "champ", "group": "lacustres", "es": "Champ (lago Champlain)", "en": "Champ (Lake Champlain)" },
+    { "id": "tigre-queensland", "group": "supervivientes_fosiles", "es": "Tigre de Queensland", "en": "Queensland tiger" }
   ]
 }
