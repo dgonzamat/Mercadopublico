@@ -162,7 +162,9 @@ Cuarta tanda del 23 dic 2026, con ficha: Continental Divide 1953 (782, `1953-01-
 
 Quinta tanda del 23 dic 2026, con ficha: Hickam 1949 (792, `1949-01-6792163`), Monte Hood 1949 (793, `1949-07-6311112`), Hermanas 1952 (794, `1952-08-8769346`), base Ladd 1952 (795, `1952-12-9170248`), Honshu 1953 (796, `1953-03-6384493`) y Miho 1954 (797, `1954-10-8727973`). Leídos y dejados fuera: Suwon (la Fuerza Aérea lo da por avión probable), Clark (estallido de artillería antiaérea) y Rapid City (bombas de destello). Los críptidos 798-801 están en `inventario-criptidos.md`.
 
-El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 340 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Misawa (ene 1953, `9543791`, F-94 con radar), Misawa y noroeste de Hokkaido (mar 1953, `9556159`), Mankato (nov 1951, `6308664`) y Fukuoka (abr 1953, `6384545`).
+Sexta tanda (24 dic 2026), con ficha: Sebago 1957 (803, `1957-11-7230993`), Selfridge 1950 (804, `1950-03-9613938` y `1950-03-9614079`), base Johnson 1951 (805, `1951-02-7006328`), Madison 1952 (806, `1952-12-9170289`), Misawa 1953 (807, `1953-01-9543791`) y Albany 1953 (808, `1953-01-9547171`). Vistos y no usados: Kyushu norte 1952 (`9169370`, la tarjeta lo da por astronómico) y Misawa 1949 (`6312961`). Los críptidos 809-812 están en `inventario-criptidos.md`.
+
+El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 335 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Misawa y noroeste de Hokkaido (mar 1953, `9556159`), Mankato (nov 1951, `6308664`), Fukuoka (abr 1953, `6384545`), Point Conception (1952, `6311121`, B-29 con radar) y mar del Japón (1952, `6310666`).
 
 ## Barrido diario del 22 dic 2026
 

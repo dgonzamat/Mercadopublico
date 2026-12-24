@@ -1997,3 +1997,41 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | port-st-john-esfera-2026 | omisión | BAJA: Williams añade que la dificultad del viento se supera con un procedimiento ordenado | no |
 | port-st-john-esfera-2026 | léxico/voz | BAJA, no aplicado: «cordel de volantín» → «de cometa»; el corpus usa «volantín» | no |
 | port-st-john-esfera-2026 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en los dos idiomas | no |
+| sebago-golfo-mexico-1957 | cifra/hora | MEDIA: la velocidad del segundo contacto (660 mph) suponía tres minutos; con las horas del mensaje da 990 | no |
+| sebago-golfo-mexico-1957 | omisión | ALTA: la primera explicación oficial (Venus, dos aviones y señales falsas) y la crítica de Shough al Informe Condon | no |
+| sebago-golfo-mexico-1957 | omisión | MEDIA: el mismo parte recoge otro aviso de Baton Rouge casi a la misma hora | no |
+| sebago-golfo-mexico-1957 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, una frase sobre Menzel que se leía como réplica a Shough, corregida | no |
+| selfridge-radar-1950 | omisión | ALTA: el objeto parecía seguir a los cazas 20.000 pies por encima, base de la hipótesis del reflejo | no |
+| selfridge-radar-1950 | omisión | MEDIA: las horas de la tabla las reajustó el jefe; faltaban la dirección del viento y la estimación de 2.500 mph | no |
+| selfridge-radar-1950 | atribución | MEDIA (privacidad): el original enlazado dejaba leer apellidos tachados; se quitó el enlace | no |
+| selfridge-radar-1950 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| johnson-f82-1951 | omisión | MEDIA: el globo no cuadra con la primera posición de la luz; reparto de 14 a 22 | no |
+| johnson-f82-1951 | atribución | MEDIA: el informe supone que el globo llevaba luz, no lo afirma | no |
+| johnson-f82-1951 | atribución | MEDIA (privacidad): el original enlazado dejaba leer apellidos tachados; se quitó el enlace | no |
+| johnson-f82-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| madison-t33-1952 | clasificación | ALTA: la única fuente que propone aviones los descarta en el mismo párrafo; clase a sin_propuesta | no |
+| madison-t33-1952 | atribución | MEDIA: «luces de formación» lo escribió un solo piloto | no |
+| madison-t33-1952 | atribución | MEDIA (privacidad): la carta de respuesta dejaba saber quién llenó el cuestionario; tapada y sin enlace al original | no |
+| madison-t33-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| misawa-f94-1953 | cifra/hora | ALTA: el viento a 10.000 metros era de 270 km/h, no de 230 | no |
+| misawa-f94-1953 | clasificación | MEDIA: radar del avión con declaración de su operador y luz vista a la vez; tier de A a S (reglas 1, 3 y 11) | no |
+| misawa-f94-1953 | ausencia | MEDIA: «no estudió si la señal era falsa», con una nota a lápiz dudosa en la misma página | no |
+| misawa-f94-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| albany-georgia-1953 | omisión | ALTA: el mensaje de Turner y la tarjeta ponen la luz en los 250 grados, no al noroeste | no |
+| albany-georgia-1953 | cifra/hora | ALTA: Venus se puso en Turner antes de que la torre empezara a mirar; reparto de 9 a 15 | no |
+| albany-georgia-1953 | atribución | MEDIA: en Ruppelt la aceleración la cuentan desde tierra, no el piloto | no |
+| albany-georgia-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| ness-foto-cirujano-1934 | atribución | MEDIA: el viento y las olas se dedujeron de la foto, no del relato de Wilson ni de los partes del tiempo | no |
+| ness-foto-cirujano-1934 | atribución | MEDIA: Egginton repetía lo que le contó Wilson; no es un testigo directo | no |
+| ness-foto-cirujano-1934 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| sirena-fiyi-1842 | atribución | ALTA: la pieza la examinó William Clift, no Everard Home | no |
+| sirena-fiyi-1842 | omisión | MEDIA: la carta del nieto del capitán Eades que recordaba la sirena en el Museo de Boston | no |
+| sirena-fiyi-1842 | atribución | MEDIA: la «conjetura plausible» de Barnum se refería al relato del libro sobre Japón | no |
+| sirena-fiyi-1842 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| lhakpa-la-huellas-1921 | atribución | MEDIA: parte de lo que se daba por carta de Newman es narración de Tilman; el oso era una broma sobre la fauna | no |
+| lhakpa-la-huellas-1921 | omisión | MEDIA: el telegrama impreso no trae ningún nombre tibetano | no |
+| lhakpa-la-huellas-1921 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| trunko-margate-1924 | clasificación | MEDIA: fotos de autor identificado publicadas en 1925; tier de B a A (regla 6) | no |
+| trunko-margate-1924 | atribución | MEDIA: Shuker solo atribuye a Venables el tamaño menor | no |
+| trunko-margate-1924 | cifra/hora | MEDIA: Green fecha el avistamiento, no la declaración jurada | no |
+| trunko-margate-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |

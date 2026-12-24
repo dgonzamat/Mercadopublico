@@ -169,7 +169,7 @@ Siguiendo la regla de que ningún documento tiene ficha propia, estos documentos
 | Demonio de Dover (1977), Ningen, Altamaha-ha, Batsquatch, monstruo de Fouke (1971) | Solo prensa, libros o internet; sin documento oficial ni análisis. |
 | Ogopogo (lago Okanagan) | Sin fuente institucional hallada. |
 | Champ: foto de Mansi (1977) | Sin análisis institucional verificado; las resoluciones son documentos, no un suceso. |
-| «Foto del cirujano» del lago Ness (1934) | Fraude confesado, documentado solo en libros y prensa. |
+| «Foto del cirujano» del lago Ness (1934) | **Ya no es descarte (24 dic 2026):** además de libros y prensa hay dos análisis de la foto en *Cryptozoology* (vols. 6 y 7). Ficha `ness-foto-cirujano-1934` (num 809, B). En la misma tanda, sin fila propia: `sirena-fiyi-1842` (810, A), `lhakpa-la-huellas-1921` (811, B) y `trunko-margate-1924` (812, A). |
 | Operación Deepscan (lago Ness, 1987) | Sin informe institucional publicado hallado. |
 | Estudio de ADN de Ketchum (2013) | Publicado en una revista creada para ese artículo; no es revisión por pares. |
 | Hombre de hielo de Minnesota (1968–69) | **Ya no es descarte (23 dic 2026):** el boletín *The Smithsonian Torch* de junio de 1969 recoge la postura oficial. Ficha `hombre-hielo-minnesota-1968` (num 761, A). En la misma tanda, sin fila propia: `sirena-enjuin-2023` (num 758, S) y `mono-de-loys-1920` (num 759, B). |

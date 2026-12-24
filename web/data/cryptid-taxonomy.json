@@ -80,6 +80,8 @@
     { "id": "hodag", "group": "criaturas_lenadores", "es": "Hodag", "en": "Hodag" },
     { "id": "bunyip", "group": "lacustres", "es": "Bunyip", "en": "Bunyip" },
     { "id": "serpiente-osborne", "group": "serpientes_marinas", "es": "Serpiente marina del Osborne", "en": "Osborne sea serpent" },
-    { "id": "ornitorrinco", "group": "descubiertos", "es": "Ornitorrinco", "en": "Platypus" }
+    { "id": "ornitorrinco", "group": "descubiertos", "es": "Ornitorrinco", "en": "Platypus" },
+    { "id": "sirena-fiyi", "group": "sirenas", "es": "Sirena de Fiyi", "en": "Feejee Mermaid" },
+    { "id": "trunko", "group": "globsters", "es": "Trunko", "en": "Trunko" }
   ]
 }

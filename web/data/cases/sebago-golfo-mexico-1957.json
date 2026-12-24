@@ -1,0 +1,167 @@
+{
+  "id": "sebago-golfo-mexico-1957",
+  "num": 803,
+  "name": "Sebago · un guardacostas sigue objetos por radar y ve una luz",
+  "seoTitle": "Sebago, 1957: radar y una luz en el golfo de México",
+  "name_en": "Sebago · Coast Guard cutter tracks radar objects, sees a light",
+  "seoTitle_en": "Sebago UFO, 1957: radar and a light in the Gulf of Mexico",
+  "year_start": 1957,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 25.78,
+    "lng": -89.4,
+    "place": "Golfo de México, al sur de la desembocadura del Misisipi",
+    "place_en": "Gulf of Mexico, south of the mouth of the Mississippi River",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "objectDetail": "optico",
+  "posterior": {
+    "mundano_natural": 0.77,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.16
+  },
+  "probability": 18,
+  "summary": "Antes del amanecer del 5 de noviembre de 1957, el guardacostas estadounidense Sebago navegaba por el golfo de México cuando su radar captó, uno tras otro, tres objetos sin identificar en 27 minutos. En medio, a bordo se vio durante unos tres segundos una luz como un planeta brillante. La prensa lo contó como un solo objeto. La Fuerza Aérea concluyó que la luz fue un meteoro y que lo del radar fueron señales falsas creadas por la atmósfera; el Informe Condon coincidió, aunque admitió que la primera pudo ser un avión.",
+  "summary_en": "Before dawn on November 5, 1957, the U.S. Coast Guard cutter Sebago was crossing the Gulf of Mexico when its radar picked up three unidentified objects, one after another, in 27 minutes. In the midst of this, someone on board saw a light like a brilliant planet for about three seconds. The press told it as a single object. The Air Force concluded that the light was a meteor and that the radar had shown false signals created by the atmosphere; the Condon Report agreed, though it allowed that the first could have been an airplane.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/sebago-golfo-mexico-1957-mensaje.jpg",
+      "type": "image",
+      "title": "El mensaje del Sebago, con las anotaciones de la Fuerza Aérea",
+      "title_en": "The Sebago's message, with the Air Force's annotations",
+      "description": "Informe del buque, enviado esa misma mañana, con la hora, el rumbo y la distancia de cada contacto. Debajo, un analista sin identificar calculó a mano las velocidades (unas 250 millas por hora, y 660 o más si el segundo tardó tres minutos en vez de los dos del mensaje) y escribió que «debe subrayarse» que no era un solo objeto, sino al parecer cuatro distintos. Al tercer contacto le anotó un minuto, aunque el mensaje dice que el radar perdió el contacto a las 5:37.",
+      "description_en": "The ship's report, sent that same morning, with the time, bearing and distance of each contact. Below it, an unidentified analyst worked out the speeds by hand (about 250 miles per hour, and 660 or more if the second took three minutes instead of the two in the message) and wrote that \"it should be strongly emphasized\" that this was not one object but apparently four separate ones. He gave the third contact one minute, although the message says radar lost contact at 5:37.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 9)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 9)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1957-11-7230993-Approx200MisouthofNewOrleans-Louisiana"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/sebago-golfo-mexico-1957-bluebook.pdf",
+      "type": "pdf",
+      "title": "Legajo de Blue Book: tarjeta, evaluación de 1963 y mensajes",
+      "title_en": "Blue Book file: record card, 1963 evaluation and messages",
+      "description": "Las nueve páginas del legajo: la tarjeta con la conclusión, un resumen sin firma ni fecha, la evaluación del 5 de junio de 1963, el índice, el parte del centro de Jackson (Misisipi) y el mensaje del buque. El índice anuncia también un trazado del rumbo, un análisis y recortes de prensa que no están en esta copia. Los nombres ya venían tachados; se taparon además dos teléfonos.",
+      "description_en": "The file's nine pages: the card with the conclusion, an unsigned, undated summary, the evaluation of June 5, 1963, the index, the report from the center in Jackson, Mississippi, and the ship's message. The index also lists a plot of the course, an analysis and news clippings that are not in this copy. The names were already blacked out; two telephone numbers have been covered as well.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1957-11-7230993-Approx200MisouthofNewOrleans-Louisiana"
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/sebago-golfo-mexico-1957-buque.jpg",
+      "type": "image",
+      "title": "El guardacostas Sebago en 1947",
+      "title_en": "The cutter Sebago in 1947",
+      "description": "El buque diez años antes del suceso, el 28 de noviembre de 1947. No es una imagen del caso.",
+      "description_en": "The ship ten years before the event, on November 28, 1947. It is not an image of the case.",
+      "source": "Guardia Costera de EE. UU., vía Wikimedia Commons",
+      "source_en": "U.S. Coast Guard, via Wikimedia Commons",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:USCGSebagoWHEC42.jpg"
+    }
+  ],
+  "whatHappened": "La madrugada del martes 5 de noviembre de 1957, el Sebago, un buque de la Guardia Costera de Estados Unidos, navegaba hacia el nornordeste por el centro del golfo de México. Estaba a unas 200 millas al sur de la desembocadura del Misisipi y faltaba una hora para que saliera el sol. A las 5:10, su radar mostró un objeto sin identificar a 14 millas, hacia el oeste.\n\nSe movía de norte a sur. En tres minutos se acercó hasta dos millas del barco y volvió hacia el norte por el costado de babor, el izquierdo. Nadie lo vio ni lo oyó. A las 5:14 desapareció de la pantalla.\n\nA las 5:16 el radar mostró algo casi en la dirección contraria, al sur, a 22 millas. Se alejó deprisa y se perdió dos minutos después, a 55. A las 5:20 hubo un tercer contacto, esta vez al norte y a solo siete millas, que parecía inmóvil.\n\nUn minuto más tarde, a las 5:21, llegó lo único que se vio a simple vista. Fue una luz «como un planeta brillante» que cruzó de sur a norte, a una altura de 31 grados sobre el horizonte, casi un tercio del camino hasta el cenit. Pasó del oeste al noroeste a gran velocidad y duró unos tres segundos. El último contacto de radar fue a las 5:37, a 175 millas al nornordeste.\n\nEl buque transmitió su informe por radio a las 6:55, y la Guardia Costera en Nueva Orleans lo reenvió a la Fuerza Aérea una hora después. No dice quién vio la luz ni cuántas personas eran. Tampoco describe el tiempo que hacía. Ese mismo día, el diario Hattiesburg American, de Misisipi, publicó el horario facilitado por el comandante James Schrader, jefe de búsqueda y rescate en el golfo.\n\nEl diario hablaba de «el objeto», que se salía de la pantalla cada pocos minutos y volvía. El país seguía pendiente del caso de Levelland, en Texas [[levelland-1957]], donde la noche del 2 al 3 de noviembre a varios conductores se les había parado el motor junto a una luz. Por la tarde, un parte de la Fuerza Aérea desde Jackson, Misisipi, describió el objeto del Sebago como «con forma de huevo» y dijo que el segundo contacto volaba en círculos. Ninguna de las dos cosas está en el mensaje del buque, y el parte cita como informante a un periodista de Nueva Orleans.",
+  "whatHappened_en": "In the early hours of Tuesday, November 5, 1957, the Sebago, a U.S. Coast Guard cutter, was sailing north-northeast through the middle of the Gulf of Mexico. It was about 200 miles south of the mouth of the Mississippi, and sunrise was an hour away. At 5:10 a.m., its radar showed an unidentified object 14 miles off, to the west.\n\nIt was moving from north to south. In three minutes it came within two miles of the ship, then went back north along the port side, the left. No one saw or heard it. At 5:14 it vanished from the screen.\n\nAt 5:16 the radar showed something in almost the opposite direction, to the south, at 22 miles. It moved away fast and was lost two minutes later, at 55. At 5:20 there was a third contact, this time to the north and only seven miles away, which seemed to be motionless.\n\nA minute later, at 5:21, came the only thing seen with the naked eye. It was a light that \"resembled brilliant planet\" and crossed from south to north, 31 degrees above the horizon, about a third of the way up the sky. It went from west to northwest at high speed and lasted about three seconds. The last radar contact was at 5:37, 175 miles to the north-northeast.\n\nThe ship radioed its report at 6:55, and the Coast Guard in New Orleans relayed it to the Air Force an hour later. It does not say who saw the light or how many people did. Nor does it describe the weather. That day's Hattiesburg American, a Mississippi newspaper, printed the timetable given out by Commander James Schrader, head of search and rescue in the Gulf.\n\nThe newspaper spoke of \"the object,\" which left the screen every few minutes and came back. The country was still absorbed by the case of Levelland, Texas [[levelland-1957]], where several drivers' engines had died near a light on the night of November 2–3. That afternoon, an Air Force report from Jackson, Mississippi, described the Sebago's object as \"egg shaped\" and said the second contact was flying in circles. Neither detail is in the ship's message, and the report names a New Orleans newspaper reporter as its informant.",
+  "whyMatters": "El caso muestra cómo cuatro observaciones se convirtieron en un solo objeto asombroso. Cuando apareció la luz, el radar seguía un punto quieto al norte, y la luz iba por el oeste y el noroeste. No eran la misma cosa. Cada nuevo contacto surgía, además, lejos de donde se había perdido el anterior.\n\nLa luz tiene una explicación sencilla. Cruzó unos 34 grados de cielo en tres segundos, demasiado deprisa para un avión lejano o un satélite como los Sputnik, recién lanzados. Es lo que hace un meteoro, y así la clasificaron la Fuerza Aérea y el Informe Condon, el estudio sobre ovnis que la Universidad de Colorado terminó en 1968 por encargo de la Fuerza Aérea.\n\nLo del radar es menos seguro. En junio de 1963, un especialista de la Fuerza Aérea dio varias opciones: dos de las velocidades cuadraban con aviones, y el punto quieto podía ser un globo. Le pareció más probable la propagación anómala, que se da cuando capas de aire desvían las ondas y la pantalla muestra ecos de cosas que no están ahí. Su argumento era que los tres contactos ocurrieron en unos seis minutos y desaparecieron. El mensaje del buque no dice eso: el tercero empezó diez minutos después del primero y el radar no perdió el contacto hasta las 5:37.\n\nEl físico Gordon Thayer revisó el caso para el Informe Condon y llegó a una conclusión parecida con otros datos. Los sondeos de Key West, en Florida, mostraban capas de aire muy húmedo y muy seco, propicias para señales falsas. El segundo y el tercer contacto aparecieron de golpe, ya dentro del alcance normal del radar. El primero, en cambio, se portó como un avión. La debilidad es la distancia: Key West está a más de 700 kilómetros, y el sondeo que más le llamó la atención se hizo esa tarde, doce horas después.\n\nNo todos quedaron conformes. En 1969, el físico atmosférico James E. McDonald incluyó este caso entre los que, a su juicio, el Informe Condon había explicado mal, aunque en ese texto no detalló sus razones. El investigador Martin Shough objetó en 2002 que el tercer contacto se siguió demasiado tiempo para una señal falsa típica, aunque concluyó que faltan datos. El astrónomo Donald Menzel, en cambio, había escrito en 1963 que los expertos habían identificado con certeza las señales como falsas, una seguridad que la evaluación de ese año no tiene.",
+  "whyMatters_en": "The case shows how four observations became a single astonishing object. When the light appeared, the radar was following a motionless spot to the north, and the light was moving through the west and northwest. They were not the same thing. Each new contact, besides, turned up far from where the last one had been lost.\n\nThe light has a simple explanation. It crossed about 34 degrees of sky in three seconds, too fast for a distant airplane or a satellite like the newly launched Sputniks. That is what a meteor does, and it is how both the Air Force and the Condon Report, the UFO study the University of Colorado completed in 1968 for the Air Force, classified it.\n\nThe radar is less certain. In June 1963, an Air Force specialist listed several options: two of the speeds were compatible with aircraft, and the motionless spot could be a balloon. He thought anomalous propagation more likely, which happens when layers of air bend the radio waves and the screen shows echoes of things that are not there. His argument was that the three contacts took place within about six minutes and then disappeared. That is not what the ship's message says: the third began ten minutes after the first, and radar did not lose contact until 5:37.\n\nPhysicist Gordon Thayer reviewed the case for the Condon Report and reached a similar conclusion from other data. Soundings at Key West, Florida, showed layers of very wet and very dry air, favorable to false signals. The second and third contacts appeared suddenly, already well inside the radar's normal range. The first, however, behaved like an airplane. The weakness is distance: Key West is more than 480 miles away, and the sounding that struck him most was made that evening, twelve hours later.\n\nNot everyone was satisfied. In 1969, atmospheric physicist James E. McDonald listed this case among those he thought the Condon Report had explained badly, though in that text he did not detail his reasons. In 2002, researcher Martin Shough objected that the third contact was tracked for too long to be a typical false signal, though he concluded that there is too little information. Astronomer Donald Menzel, by contrast, had written in 1963 that experts had \"positively identified\" the signals as false, a certainty that the evaluation of that year does not have.",
+  "evidence": [
+    "Mensaje del Sebago (p. 9 del legajo): posición 25.47N 89.24W, que el Informe Condon lee como 25° 47' N, 89° 24' O; rumbo 023. Primer contacto a 290 grados y 14 millas; segundo, de 188 grados y 22 millas a 190 y 55; tercero, a 350 grados y 7 millas; último, a 15 grados y 175 millas. La luz, de 270 a 310 grados. Con esas horas, el segundo recorrió 33 millas en dos minutos: unas 990 millas por hora, no las 660 del analista, que contó entre dos y tres minutos.",
+    "Hora: el mensaje usa la hora local del centro de EE. UU., y el parte de Jackson da la equivalencia, de 11:10 a 11:37 GMT (p. 6). El resumen mecanografiado (p. 2) escribió por error las mismas cifras como hora GMT. La tarjeta (p. 1) acierta en la casilla de hora local, pero repite el error en su texto.",
+    "Tarjeta de Blue Book (p. 1): cuatro objetos; «Visual sighting: Meteor. Radar: False Targets». La duración figura como unos 11 minutos, hasta la luz de las 5:21, y no recoge el contacto de radar de las 5:37. La primera explicación oficial fue otra: según el investigador Martin Shough, los comunicados del 15 y el 17 de noviembre de 1957 hablaban de Venus, dos aviones y posibles señales falsas.",
+    "Evaluación del 5 de junio de 1963 para el capitán Quintanilla (p. 3), con la firma tachada: menciona aviones a muy baja altura, ecos de pulsos anteriores del radar y un globo o señal falsa. La propagación anómala le parece «most likely», lo más probable.",
+    "Informe Condon, sección III, capítulo 5, caso 156-B: «el peso de la evidencia apunta hacia la propagación anómala», con la primera señal como posible avión. Añade que los investigadores de la Fuerza Aérea la creían un avión, probablemente de la base Eglin, y que la tercera arrancó despacio y luego aceleró; ninguno de los dos datos está en las nueve páginas del legajo.",
+    "Sondeo de Burrwood, Luisiana, 12:00 GMT del 5 de noviembre (archivo IGRA de la NOAA), el más cercano al norte del buque: el aire era unos dos grados más cálido a 160 metros que en superficie, señal de inversión térmica. Los niveles archivados son demasiado pocos para confirmar o descartar señales falsas.",
+    "Cálculo astronómico con la posición y la hora del mensaje (biblioteca PyEphem): Júpiter y Marte estaban al este y Venus bajo el horizonte, de modo que la luz del oeste no fue un planeta. Un satélite en órbita baja, a esa altura del cielo, recorre uno o dos grados por segundo, no once.",
+    "Otros dos avisos del mismo día. El parte de Jackson menciona uno en Baton Rouge, entre las 5:00 y las 5:15, «sin detalles» (p. 7). En el golfo, a las 17:40, el mercante Hampton Roads vio un objeto redondo y luminoso que se apagó al oscurecer. Una nota a mano lo cree un globo probable, pero la tarjeta lo dejó en «datos insuficientes» (legajo 1957-11-7230953, pp. 1 a 3)."
+  ],
+  "evidence_en": [
+    "The Sebago's message (p. 9 of the file): position 25.47N 89.24W, which the Condon Report reads as 25° 47' N, 89° 24' W; course 023. First contact at 290 degrees and 14 miles; second, from 188 degrees and 22 miles to 190 and 55; third, at 350 degrees and 7 miles; last, at 15 degrees and 175 miles. The light, from 270 to 310 degrees. By those times, the second covered 33 miles in two minutes: about 990 miles per hour, not the analyst's 660, which allowed two to three minutes.",
+    "Time: the message uses U.S. Central time, and the Jackson report gives the equivalent, 1110 to 1137 GMT (p. 6). The typed summary (p. 2) mistakenly wrote the same figures as GMT. The card (p. 1) is right in its local-time box but repeats the error in its text.",
+    "Blue Book card (p. 1): four objects; \"Visual sighting: Meteor. Radar: False Targets.\" The duration is given as about 11 minutes, up to the light at 5:21, and leaves out the 5:37 radar contact. The first official explanation was different: according to researcher Martin Shough, press releases of November 15 and 17, 1957, cited Venus, two airplanes and possible false signals.",
+    "Evaluation of June 5, 1963, for Captain Quintanilla (p. 3), signature blacked out: it mentions aircraft at very low altitude, echoes from earlier radar pulses and a balloon or false target. It finds anomalous propagation \"most likely.\"",
+    "Condon Report, Section III, Chapter 5, case 156-B: \"the weight of evidence points toward anomalous propagation,\" with the first signal possibly an aircraft. It adds that Air Force investigators believed that one was an aircraft, probably from Eglin Air Force Base, and that the third moved off slowly and then accelerated; neither detail is in the file's nine pages.",
+    "Sounding at Burrwood, Louisiana, 1200 GMT on November 5 (NOAA's IGRA archive), the nearest one north of the ship: the air was about two degrees Celsius warmer at 160 meters than at the surface, a sign of a temperature inversion. The archived levels are too few to confirm or rule out false signals.",
+    "Astronomical calculation from the position and time in the message (PyEphem library): Jupiter and Mars were in the east and Venus was below the horizon, so the light in the west was not a planet. A satellite in low orbit, at that height in the sky, covers one or two degrees per second, not eleven.",
+    "Two other reports that day. The Jackson report mentions one at Baton Rouge, between 5:00 and 5:15 a.m., with \"no details\" (p. 7). In the Gulf, at 5:40 p.m., the merchant ship Hampton Roads saw a round, glowing object that dimmed as darkness fell. A handwritten note calls it a probable balloon, but the card left it as \"insufficient data\" (file 1957-11-7230953, pp. 1–3)."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — legajo 1957-11-7230993, «Approx 200 Mi south of New Orleans» (archive.org)",
+      "name_en": "Project Blue Book — file 1957-11-7230993, \"Approx 200 Mi south of New Orleans\" (archive.org)",
+      "url": "https://archive.org/details/1957-11-7230993-Approx200MisouthofNewOrleans-Louisiana",
+      "note": "9 páginas: tarjeta (1), resumen (2), evaluación de 1963 (3), índice (4), parte de Jackson (5 a 7) y mensaje de la Guardia Costera (8 y 9).",
+      "note_en": "9 pages: card (1), summary (2), 1963 evaluation (3), index (4), Jackson report (5–7) and Coast Guard message (8 and 9)."
+    },
+    {
+      "name": "Informe Condon (1968), sección III, capítulo 5, «Optical and Radar Analyses of Field Cases», caso 156-B, Gordon D. Thayer",
+      "name_en": "Condon Report (1968), Section III, Chapter 5, \"Optical and Radar Analyses of Field Cases,\" case 156-B, Gordon D. Thayer",
+      "url": "https://files.ncas.org/condon/text/s3chap05.htm",
+      "note": "El encabezado del caso pone 15:37 como hora final, por 5:37.",
+      "note_en": "The case heading gives the end time as 1537, for 0537."
+    },
+    {
+      "name": "Hattiesburg American (Misisipi), 5 de noviembre de 1957, p. 1, «Flying Object Seen Over Gulf» (transcripción)",
+      "name_en": "Hattiesburg American (Mississippi), November 5, 1957, p. 1, \"Flying Object Seen Over Gulf\" (transcription)",
+      "url": "https://realtvufos.blogspot.com/2020/04/ufo-news-article-flying-object-seen.html",
+      "note": "Texto transcrito en un blog a partir de NewspaperArchive; no se cotejó con la página del diario.",
+      "note_en": "Text transcribed on a blog from NewspaperArchive; not checked against the newspaper page."
+    },
+    {
+      "name": "Donald H. Menzel y Lyle G. Boyd, «The World of Flying Saucers» (1963), p. 182",
+      "name_en": "Donald H. Menzel and Lyle G. Boyd, \"The World of Flying Saucers\" (1963), p. 182",
+      "url": "https://www.gutenberg.org/ebooks/66639",
+      "note": "Sitúa la luz «just above the northwest horizon»; el mensaje del buque da 31 grados de altura.",
+      "note_en": "It places the light \"just above the northwest horizon\"; the ship's message gives an elevation of 31 degrees."
+    },
+    {
+      "name": "James E. McDonald, «Science in Default» (1969)",
+      "name_en": "James E. McDonald, \"Science in Default\" (1969)",
+      "url": "https://static1.squarespace.com/static/5cf80ff422b5a90001351e31/t/5d092d4990f93c000119785c/1560882508023/scienceindefault.pdf",
+      "note": "Nombra el caso en dos listas de explicaciones que rechaza, sin analizarlo.",
+      "note_en": "It names the case in two lists of explanations he rejects, without analyzing it."
+    },
+    {
+      "name": "NOAA, archivo mundial de radiosondeos IGRA, estación de Burrwood (USM00072232)",
+      "name_en": "NOAA, Integrated Global Radiosonde Archive (IGRA), Burrwood station (USM00072232)",
+      "url": "https://www.ncei.noaa.gov/pub/data/igra/data/data-por/USM00072232-data.txt.zip",
+      "note": "5 de noviembre de 1957, 12:00 GMT: 16,7 °C en superficie y 18,8 °C a 164 m.",
+      "note_en": "November 5, 1957, 1200 GMT: 16.7 °C at the surface and 18.8 °C at 164 m."
+    },
+    {
+      "name": "Project Blue Book — legajo 1957-11-7230953, «SSW of New Orleans» (archive.org)",
+      "name_en": "Project Blue Book — file 1957-11-7230953, \"SSW of New Orleans\" (archive.org)",
+      "url": "https://archive.org/details/1957-11-7230953-SSWofNewOrleans-Louisiana",
+      "note": "Avistamiento distinto, del mercante Hampton Roads, esa misma tarde.",
+      "note_en": "A separate sighting, by the merchant ship Hampton Roads, that same evening."
+    },
+    {
+      "name": "Martin Shough, catálogo de casos de radar RADCAT, informe técnico 6 de NARCAP (2002), caso 16",
+      "name_en": "Martin Shough, RADCAT catalog of radar cases, NARCAP Technical Report 6 (2002), case 16",
+      "url": "https://www.narcap.org/s/narcap_radcat_textwebsite_MShough_12-8-02.pdf",
+      "note": "Páginas 106-111. Revisa la explicación del Informe Condon, señala que el tercer contacto duró unos 15 minutos y concluye que la información es insuficiente.",
+      "note_en": "Pages 106-111. Reviews the Condon Report's explanation, notes that the third contact lasted about 15 minutes and concludes that the information is insufficient."
+    }
+  ],
+  "classBasis": {
+    "es": "La clase cubre el radar, que es la mayor parte del caso. La evaluación de la Fuerza Aérea de 1963 (p. 3) cree más probable la propagación anómala, y el Informe Condon (caso 156-B) dice que el peso de la evidencia apunta a ella, con la primera señal como posible avión. La luz se atribuye en las dos fuentes a un meteoro. En contra: la evaluación supuso que todo duró unos seis minutos, cuando el mensaje del buque da 27, y los sondeos que usó el Informe Condon son de Key West, a más de 700 kilómetros. El investigador Martin Shough objeta además que el tercer contacto se siguió unos 15 minutos y que se alejó en sentido casi opuesto al segundo; aun así, cree que faltan datos para decidir.",
+    "en": "The class covers the radar, which is most of the case. The Air Force's 1963 evaluation (p. 3) finds anomalous propagation most likely, and the Condon Report (case 156-B) says the weight of evidence points to it, with the first signal possibly an aircraft. Both sources attribute the light to a meteor. Against: the evaluation assumed that everything lasted about six minutes, while the ship's message gives 27, and the soundings the Condon Report used are from Key West, more than 480 miles away. Researcher Martin Shough also objects that the third contact was tracked for about 15 minutes and moved off almost opposite to the second; even so, he finds too little information to decide.",
+    "source": "Informe Condon (1968), sección III, capítulo 5, caso 156-B",
+    "source_en": "Condon Report (1968), Section III, Chapter 5, case 156-B",
+    "url": "https://files.ncas.org/condon/text/s3chap05.htm"
+  },
+  "evidenceReviewed": "2026-12-24"
+}
