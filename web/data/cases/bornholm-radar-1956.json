@@ -1,0 +1,112 @@
+{
+  "id": "bornholm-radar-1956",
+  "num": 847,
+  "name": "Bornholm · un radar danés sigue señales rápidas sobre Polonia",
+  "seoTitle": "Bornholm 1956: señales de radar sin identificar sobre Polonia",
+  "name_en": "Bornholm · a Danish radar tracks fast signals over Poland",
+  "seoTitle_en": "Bornholm 1956: unidentified radar signals over Poland",
+  "seoDescription": "La noche del 22 de agosto de 1956, el radar de la isla danesa de Bornholm siguió varias señales muy rápidas sobre el norte de Polonia. EE. UU. las atribuyó a la atmósfera.",
+  "seoDescription_en": "On the night of August 22, 1956, the radar on the Danish island of Bornholm tracked several very fast signals over northern Poland. The U.S. blamed the atmosphere.",
+  "year_start": 1956,
+  "country": "PL",
+  "country_name": "Polonia",
+  "flag": "🇵🇱",
+  "location": {
+    "lat": 53.5,
+    "lng": 18.0,
+    "place": "Norte de Polonia, cerca de Tuchola (visto desde Bornholm)",
+    "place_en": "Northern Poland, near Tuchola (tracked from Bornholm)",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "objectDetail": "optico",
+  "posterior": {
+    "mundano_natural": 0.78,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.06,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.12
+  },
+  "probability": 14,
+  "summary": "La noche del 22 de agosto de 1956, el radar de la isla danesa de Bornholm mostró entre tres y cinco señales sin identificar sobre el norte de Polonia. Iban a unos 1.850 kilómetros por hora y a 7.600 metros de altura. Casi dos horas después, tres daban vueltas sobre el mismo punto; luego apareció otra y a medianoche, hora de Greenwich, no quedaba ninguna. El cuartel general aliado en Europa pasó el aviso a Washington. La Fuerza Aérea de EE. UU. lo atribuyó a una propagación anómala de las ondas del radar, aunque nunca recibió los datos que había pedido para comprobarlo.",
+  "summary_en": "On the night of August 22, 1956, the radar on the Danish island of Bornholm showed three to five unidentified signals over northern Poland. They were moving at about 1,150 mph at 25,000 feet. Nearly two hours later, three were circling over the same spot; then another appeared, and by midnight Greenwich time none were left. Allied headquarters in Europe passed the alert to Washington. The U.S. Air Force put it down to anomalous propagation of the radar waves, although it never received the data it had requested to check.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/bornholm-radar-1956-mensaje.jpg",
+      "type": "image",
+      "title": "El primer aviso, la misma noche",
+      "title_en": "The first alert, the same night",
+      "description": "Teletipo que llegó a Washington desde una oficina estadounidense en Buckinghamshire (Inglaterra) la noche del 22 al 23 de agosto de 1956. Da el número de señales, la posición, la velocidad, la altura y el rumbo. La hora impresa, 08:50, está tachada y a mano se lee 21:10. El tercer aviso aclara que eran las 20:50 de Greenwich; a las 21:10 cambiaron de rumbo.",
+      "description_en": "Teletype that reached Washington from a U.S. office in Buckinghamshire, England, on the night of August 22–23, 1956. It gives the number of signals, position, speed, altitude and heading. The printed time, 0850, is crossed out and 2110 is written by hand. The third alert makes clear that it was 20:50 Greenwich time; 21:10 was when they changed course.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 5)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 5)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1956-08-7069816-Bornholm-Denmark"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/bornholm-radar-1956-bluebook.pdf",
+      "type": "pdf",
+      "title": "Extracto del expediente: los cuatro avisos y los análisis",
+      "title_en": "Extract from the file: the four alerts and the analyses",
+      "description": "Doce páginas, en orden de fecha tras la tarjeta del caso (p. 1): los cuatro teletipos de la noche (pp. 2 a 5), la nota manuscrita del analista de radar (p. 6), la respuesta a Washington del 4 de septiembre (pp. 7 a 9), la respuesta sobre misiles (p. 10), el memorándum del capitán Gregory (p. 11) y el último mensaje, de enero de 1957 (p. 12). El legajo completo tiene 21 páginas.",
+      "description_en": "Twelve pages, in date order after the case card (p. 1): the night's four teletypes (pp. 2 to 5), the radar analyst's handwritten note (p. 6), the September 4 reply to Washington (pp. 7 to 9), the missile section's reply (p. 10), Captain Gregory's memorandum (p. 11) and the last message, from January 1957 (p. 12). The full file has 21 pages.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1956-08-7069816-Bornholm-Denmark"
+    }
+  ],
+  "whatHappened": "En 1956, la isla danesa de Bornholm era un puesto avanzado de vigilancia de la OTAN. Está en el Báltico, más cerca de Polonia que de Copenhague. La Fuerza Aérea danesa tenía allí, desde mayo de 1955, una estación de radar en lo alto de Rytterknægten, con un aparato que buscaba aviones y otro que medía su altura.\n\nEl 22 de agosto, a las 20:50 de Greenwich (las 21:50 en Dinamarca), la estación captó entre tres y cinco objetos sin identificar. Las coordenadas del aviso caen en tierra polaca, cerca de Tuchola, a unos 270 kilómetros de la isla. Iban de sur a norte a 25.000 pies (7.600 metros) y a 1.000 nudos, unos 1.850 kilómetros por hora. Después bajaron a 800 nudos. El radar los siguió sin interrupción, dice el mensaje. A las 21:10 giraron hacia el oeste, sin violar ninguna frontera.\n\nEl mando aéreo del cuartel general aliado en Europa, conocido por la sigla SHAPE, consideró la información poco corriente. Pidió que se enviara al centro de alerta de la Fuerza Aérea en Washington, y una oficina estadounidense en Buckinghamshire, Inglaterra, hizo de enlace. A las 22:20, el teléfono de la zona de Bornholm dejó de funcionar y los avisos siguieron por teletipo, con diez minutos de retraso.\n\nA las 22:35, las señales del principio estaban otra vez en su posición inicial. Ahora eran tres y daban vueltas sobre el mismo punto a 700 nudos (1.300 kilómetros por hora), a la misma altura. SHAPE preguntó a los estadounidenses si sabían algo. A las 23:10 apareció una cuarta señal en las mismas coordenadas, con rumbo este, también a 700 nudos y sin dato de altura.\n\nA las 23:59 llegó el último aviso: «Last track faded. Nothing on scope». La última señal se había desvanecido y la pantalla estaba vacía. Habían pasado algo más de tres horas. Los cuatro mensajes no hablan de cazas enviados a mirar ni de nadie que viera algo en el cielo.",
+  "whatHappened_en": "In 1956, the Danish island of Bornholm was a forward NATO lookout post. It lies in the Baltic, closer to Poland than to Copenhagen. Since May 1955 the Danish Air Force had run a radar station there, on the summit of Rytterknægten, with one set that searched for aircraft and another that measured their height.\n\nOn August 22, at 20:50 Greenwich time (9:50 p.m. in Denmark), the station picked up three to five unidentified objects. The coordinates in the alert fall on Polish soil, near Tuchola, about 270 km from the island. They were heading from south to north at 25,000 feet and 1,000 knots, about 1,150 mph. Later they slowed to 800 knots. The radar tracked them continually, the message says. At 21:10 they turned west, with no border violation.\n\nThe air command at Allied headquarters in Europe, known as SHAPE, thought the information unusual. It asked for it to be sent to the Air Force's warning center in Washington, and a U.S. office in Buckinghamshire, England, acted as the link. At 22:20 the telephone in the Bornholm area went out, and the alerts continued by teletype, with a ten-minute delay.\n\nAt 22:35 the original signals were back at their starting position. There were now three of them, circling over the same spot at 700 knots (about 800 mph), at the same altitude. SHAPE asked the Americans if they knew anything. At 23:10 a fourth signal appeared at the same coordinates, heading east, also at 700 knots, with no altitude given.\n\nAt 23:59 came the last alert: \"Last track faded. Nothing on scope.\" A little over three hours had passed. The four messages say nothing about fighters sent to look or about anyone seeing something in the sky.",
+  "whyMatters": "El aviso preocupó en Washington. Había llegado nueve días después de que otros radares, en Inglaterra, siguieran objetos veloces cerca de la base de Lakenheath ([[lakenheath-bentwaters-1956]]), y en octubre el cuartel general de la Fuerza Aérea volvió a pedir una evaluación urgente de los dos casos. El centro de inteligencia técnica, en Ohio, los trató como parientes. Al principio hasta escribió «Bornholm, England», como si la isla fuera inglesa.\n\nSu respuesta fue la misma para ambos: propagación anómala. Cuando hay capas de aire a distinta temperatura, el haz del radar puede doblarse hacia el suelo y mostrar como objetos en vuelo cosas que están en tierra. El analista de radar dedujo que las señales aparecían y desaparecían, porque el aviso hablaba de «tres a cinco objetos», y eso es típico de los ecos que crea el tiempo atmosférico. Dar vueltas sobre un punto a 700 nudos también le pareció al autor de la tarjeta propio de señales falsas.\n\nEl razonamiento tiene huecos. El mismo aviso dice que las señales se siguieron de forma continua. El informe trabajó con la hora equivocada, las 08:50, pese a que uno de los teletipos ya la había corregido. Y la tarjeta final mezcla los datos: atribuye a las primeras señales el rumbo este y la falta de altura que eran de la cuarta. El parecido con Lakenheath tampoco ayuda mucho, porque aquel caso sigue en discusión.\n\nLos propios técnicos admitieron que no podían llegar a una conclusión firme. Pidieron fotos de la pantalla, datos de temperatura y humedad y el tipo de radar. El 25 de enero de 1957 no habían recibido nada, y aun así escribieron que todo apuntaba con fuerza a la propagación anómala y que era improbable que cambiaran de opinión.\n\nTambién se preguntó por misiles. La sección correspondiente respondió que varios objetos dando vueltas a la vez no excluían los misiles, pero no encajaban con la manera de probarlos en Estados Unidos, y la tarjeta juzgó muy improbable que fueran misiles soviéticos. En cambio, ningún papel del expediente examina la posibilidad de aviones militares del bloque soviético, aunque las señales estaban en el espacio aéreo polaco. Que no la descarte no la convierte en probable: queda por ver si los archivos daneses o polacos conservan algo de aquella noche.",
+  "whyMatters_en": "The alert caused concern in Washington. It had come nine days after other radars, in England, tracked fast objects near the base at Lakenheath ([[lakenheath-bentwaters-1956]]), and in October Air Force headquarters again asked for a prompt evaluation of both cases. The technical intelligence center in Ohio treated them as relatives. At first it even wrote \"Bornholm, England,\" as if the island were English.\n\nIts answer was the same for both: anomalous propagation. When there are layers of air at different temperatures, the radar beam can bend toward the ground and show things on the surface as objects in flight. The radar analyst inferred that the signals were appearing and disappearing, because the alert spoke of \"3 to 5\" objects, and that is typical of weather on a scope. Circling over one spot at 700 knots also struck the author of the card as typical of false signals.\n\nThe reasoning has gaps. The same alert says the signals were tracked continually. The report worked with the wrong time, 08:50, even though one of the teletypes had already corrected it. And the final card scrambles the data: it gives the first signals the easterly heading and missing altitude that belonged to the fourth. The resemblance to Lakenheath does not help much either, because that case is still disputed.\n\nThe technicians themselves admitted they could not reach a firm conclusion. They asked for photos of the scope, temperature and humidity data, and the type of radar. By January 25, 1957, they had received nothing, yet they wrote that all the data strongly pointed to anomalous propagation and that they were unlikely to change their minds.\n\nMissiles were considered too. The section in charge replied that several objects circling at once did not rule out missiles but did not fit the way they were tested in the United States, and the card judged it highly improbable that they were Soviet missiles. By contrast, no paper in the file examines the possibility of Soviet-bloc military aircraft, although the signals were in Polish airspace. That silence does not make it likely: it remains to be seen whether Danish or Polish archives hold anything from that night.",
+  "evidence": [
+    "Primer aviso (p. 2 del extracto): «Bornholm radar picked 3 to 5 unidentified objects 5330N 1800E speed 1000 kts (later 800 kts)», a 25.000 pies y de sur a norte, «continually tracked».",
+    "Segundo aviso (p. 3): a las 22:35 de Greenwich, «original tracks orbiting over original position», tres trazas a 700 nudos y 25.000 pies.",
+    "Tercer aviso (p. 4): corrige las horas a 20:50 y 21:10 y anuncia una cuarta traza nueva a las 23:10, con rumbo este y altura desconocida. El cuarto (p. 5) da por vacía la pantalla a las 23:59.",
+    "Las cifras dejan una pregunta. A 800 nudos y hacia el norte, los objetos habrían recorrido unos 490 kilómetros en los veinte minutos que van de las 20:50 a las 21:10, bastante para cruzar la costa polaca y llegar a la altura de la isla sueca de Gotland, según un cálculo con la velocidad y las horas del primer aviso. El mensaje no dice dónde estaban al girar.",
+    "Respuesta del 4 de septiembre de 1956 (pp. 7 a 9): información «limited and incomplete». Dice que la desaparición simultánea de todas las señales sería un fuerte indicio del tiempo atmosférico; el último aviso solo cuenta que se desvaneció la última.",
+    "Mensaje del 25 de enero de 1957 (p. 12): los datos pedidos no han llegado, «however all data strongly point to anomalous propagation».",
+    "Tarjeta del caso (p. 1): cuatro objetos, unas tres horas, «Anomalous propagation». Sitúa el punto a unas 50 millas al sur de Gdansk; las coordenadas dan unos 100 kilómetros."
+  ],
+  "evidence_en": [
+    "First alert (p. 2 of the extract): \"Bornholm radar picked 3 to 5 unidentified objects 5330N 1800E speed 1000 kts (later 800 kts),\" at 25,000 feet and from south to north, \"continually tracked.\"",
+    "Second alert (p. 3): at 22:35 Greenwich time, \"original tracks orbiting over original position,\" three tracks at 700 knots and 25,000 feet.",
+    "Third alert (p. 4): it corrects the times to 20:50 and 21:10 and reports a new fourth track at 23:10, heading east at unknown altitude. The fourth (p. 5) reports an empty scope at 23:59.",
+    "The figures leave a question. At 800 knots heading north, the objects would have covered about 490 km in the twenty minutes between 20:50 and 21:10, enough to cross the Polish coast and reach the latitude of the Swedish island of Gotland, by a calculation from the speed and times in the first alert. The message does not say where they were when they turned.",
+    "Reply of September 4, 1956 (pp. 7 to 9): the information is \"limited and incomplete.\" It says the simultaneous disappearance of all targets would be strong evidence of weather; the last alert says only that the last one faded.",
+    "Message of January 25, 1957 (p. 12): the requested data have not arrived, \"however all data strongly point to anomalous propagation.\"",
+    "Case card (p. 1): four objects, about three hours, \"Anomalous propagation.\" It places the spot about 50 miles south of Gdansk; the coordinates give about 100 km (62 miles)."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1956-08-7069816, Bornholm (Dinamarca), 22 de agosto de 1956 (archive.org)",
+      "name_en": "Project Blue Book, file 1956-08-7069816, Bornholm, Denmark, August 22, 1956 (archive.org)",
+      "url": "https://archive.org/details/1956-08-7069816-Bornholm-Denmark",
+      "note": "Veintiuna páginas; una de ellas está repetida.",
+      "note_en": "Twenty-one pages, one of them a duplicate."
+    },
+    {
+      "name": "Finn Westergaard, «Fra ASTA til SKYLIGHT og GOTHAM», Colección Histórica de la Fuerza Aérea danesa",
+      "name_en": "Finn Westergaard, \"Fra ASTA til SKYLIGHT og GOTHAM,\" Danish Air Force Historical Collection",
+      "url": "https://www.flyhis.dk/Fra%20ASTA%20til%20SKYLIGHT%20og%20GOTHAM.pdf",
+      "note": "La estación de Bornholm, operativa desde el 16 de mayo de 1955, usaba un radar de búsqueda AN/FPS-8 y otro de altura AN/TPS-10D.",
+      "note_en": "The Bornholm station, operational since May 16, 1955, used an AN/FPS-8 search radar and an AN/TPS-10D height finder."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book concluye «Anomalous propagation» (p. 1 del extracto), y el centro de inteligencia técnica escribió en enero de 1957 que «all data strongly point to anomalous propagation» (p. 12). Es una causa discutible: el mismo centro admitió que los datos no bastaban y nunca recibió los del tiempo, y el primer aviso dice que las señales se siguieron de forma continua, no que aparecieran y desaparecieran (p. 2). Nadie examinó si eran aviones del bloque soviético.",
+    "en": "The Blue Book card concludes \"Anomalous propagation\" (p. 1 of the extract), and in January 1957 the technical intelligence center wrote that \"all data strongly point to anomalous propagation\" (p. 12). The cause is open to dispute: the same center admitted the data were insufficient and never received the weather data, and the first alert says the signals were continually tracked, not that they came and went (p. 2). No one examined whether they were Soviet-bloc aircraft.",
+    "source": "Project Blue Book, expediente 1956-08-7069816 (pp. 1, 2 y 12 del extracto)",
+    "source_en": "Project Blue Book, file 1956-08-7069816 (pp. 1, 2 and 12 of the extract)",
+    "url": "https://archive.org/details/1956-08-7069816-Bornholm-Denmark"
+  },
+  "evidenceReviewed": "2026-12-25"
+}

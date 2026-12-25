@@ -1,0 +1,107 @@
+{
+  "id": "davis-monthan-b36-1952",
+  "num": 843,
+  "name": "Davis-Monthan · dos objetos redondos alcanzan a un bombardero",
+  "name_en": "Davis-Monthan · two round objects catch up with a bomber",
+  "seoTitle": "Davis-Monthan 1952: dos objetos junto a un B-36",
+  "seoTitle_en": "Davis-Monthan 1952: two objects beside a B-36",
+  "seoDescription": "Un sargento vio dos objetos redondos alcanzar a un bombardero B-36 sobre Tucson en 1952. Catorce años después, un oficial lo recordó de otra manera.",
+  "seoDescription_en": "A sergeant saw two round objects catch up with a B-36 bomber over Tucson in 1952. Fourteen years later, an officer remembered it differently.",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 32.181,
+    "lng": -110.876,
+    "place": "Base aérea Davis-Monthan, Tucson, Arizona",
+    "place_en": "Davis-Monthan Air Force Base, Tucson, Arizona",
+    "precision": "exact"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "avion",
+  "posterior": {
+    "mundano_natural": 0.52,
+    "humana_clasificada": 0.06,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.04,
+    "indet": 0.34
+  },
+  "probability": 40,
+  "summary": "La mañana del 1 de mayo de 1952, un sargento de la base aérea Davis-Monthan, en Tucson (Arizona), vio dos objetos redondos y metálicos alcanzar a un bombardero B-36, volar unos veinte segundos con él y separarse. El informe se hizo al día siguiente, y la Fuerza Aérea lo archivó como posible avión. En 1966, un oficial de inteligencia contó de memoria un suceso parecido, pero con él mismo y la tripulación del bombardero como testigos. Las dos versiones no coinciden en puntos importantes.",
+  "summary_en": "On the morning of May 1, 1952, a sergeant at Davis-Monthan Air Force Base in Tucson, Arizona, saw two round, metallic objects catch up with a B-36 bomber, fly with it for about twenty seconds and break away. The report was written the next day, and the Air Force filed it as a possible aircraft. In 1966, an intelligence officer described a similar event from memory, but with himself and the bomber's crew as witnesses. The two versions disagree on important points.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/davis-monthan-b36-1952-croquis.jpg",
+      "type": "image",
+      "title": "El croquis que acompañó al informe de 1952",
+      "title_en": "The diagram attached to the 1952 report",
+      "description": "Croquis del informe del 2 de mayo de 1952, con el norte arriba. El B-36 vuela hacia el noroeste. Los objetos A y B llegan desde atrás; B se separa hacia el oeste y desaparece a un cuarto de la distancia al horizonte.",
+      "description_en": "Diagram from the report of May 2, 1952, with north at the top. The B-36 is flying northwest. Objects A and B come up from behind; B breaks away to the west and disappears a quarter of the way to the horizon.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1952-05-6314114 (p. 7)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1952-05-6314114 (p. 7)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/davis-monthan-b36-1952-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente: el informe de 1952 y las cartas de 1966",
+      "title_en": "The file: the 1952 report and the 1966 letters",
+      "description": "Diez páginas en orden de fecha. Tarjeta del caso (p. 1), informe del 2 de mayo de 1952 (pp. 2 y 3) y su croquis (p. 4); carta del oficial, del 7 de julio de 1966 (pp. 5 y 6), y su dibujo (p. 7); carta del físico James McDonald, del 14 de julio de 1966 (pp. 8 a 10). El original tacha nombres en unas líneas y los deja leer en otras; en esta copia están cubiertos todos los de testigos.",
+      "description_en": "Ten pages in date order. Case card (p. 1), report of May 2, 1952 (pp. 2 and 3) and its diagram (p. 4); the officer's letter of July 7, 1966 (pp. 5 and 6) and his drawing (p. 7); letter from physicist James McDonald, July 14, 1966 (pp. 8 to 10). The original blacks out names on some lines and leaves them readable on others; in this copy all witness names are covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1952-05-6314114",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1952-05-6314114",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El jueves 1 de mayo de 1952, a las 9:10 de la mañana, un sargento estaba frente al hospital de la base aérea Davis-Monthan, en Tucson. Miraba pasar un B-36, el mayor bombardero de la Fuerza Aérea, que volaba hacia el noroeste. El cielo estaba despejado, el viento en calma y la visibilidad llegaba a 50 millas (80 kilómetros).\n\nSegún contó, dos objetos casi redondos, de color metálico brillante y sin nada que sobresaliera, llegaron en fila desde atrás. Volaban por encima del bombardero, a más de 35.000 pies (10.700 metros) según su cálculo, y lo alcanzaron a tres o cuatro veces su velocidad. Al llegar a su lado frenaron de golpe y siguieron a su paso, que se estimó en unas 300 millas por hora.\n\nUnos veinte segundos después, uno de los dos giró en seco, entre 70 y 80 grados, y se alejó a la velocidad con que había llegado. Tras recorrer un cuarto de la distancia al horizonte se detuvo. Se quedó allí medio minuto, según el sargento, y parecía temblar y bailar. Después empezó a verse más pequeño, como si subiera, hasta desaparecer. Cuando el sargento volvió a mirar al bombardero, el otro objeto ya no estaba.\n\nCalculó que cada uno medía de ancho lo mismo que la cola horizontal del B-36. No oyó más ruido que el de los motores del bombardero, y ni el avión ni los objetos dejaron estela. Un capitán de la división de inteligencia del ala 43 de bombardeo redactó el informe al día siguiente: dos páginas y un croquis, con ese único testigo. No menciona que el capitán viera nada ni que se preguntara a la tripulación del bombardero.\n\nEl caso reapareció a mediados de 1966. James McDonald, físico de la Universidad de Arizona que estudiaba los informes de ovnis, conoció en Tucson a un antiguo oficial de inteligencia de la base. El oficial recordaba haber visto dos objetos junto a un B-36 y haber enviado el informe a la Fuerza Aérea. McDonald lo había buscado dos veces en los archivos, sin éxito, y le pidió que escribiera lo que recordara. El oficial advirtió que tenía «a very mediocre memory», una memoria muy mediocre, y que no podía precisar la fecha: marzo, abril, mayo o junio de 1952.\n\nSu relato es más espectacular. Estaba en los escalones del hospital, en las horas previas al mediodía, junto a un soldado que salía. Los objetos llegaron desde el noreste y uno se colocó pegado al B-36, entre las hélices y la cola. Casi toda la tripulación se asomó a verlo. El avión aterrizó en Davis-Monthan y él interrogó a los aviadores, que le describieron un disco de unos 20 o 25 pies de diámetro (6 a 8 metros). A McDonald le añadió que otras seis o siete personas de la base también lo habían visto.",
+  "whatHappened_en": "At 9:10 on the morning of Thursday, May 1, 1952, a sergeant was standing in front of the hospital at Davis-Monthan Air Force Base in Tucson. He was watching a B-36, the Air Force's largest bomber, fly past toward the northwest. The sky was clear, the wind was calm and visibility was 50 miles.\n\nBy his account, two nearly round objects, the color of shiny metal and with nothing sticking out of them, came up from behind in line. They were flying above the bomber, at something over 35,000 feet by his estimate, and they caught up with it at three or four times its speed. When they reached it they slowed at once and kept pace with it, at a speed put at about 300 mph.\n\nAbout twenty seconds later, one of the two made a sharp turn of 70 to 80 degrees and moved off as fast as it had arrived. After covering a quarter of the distance to the horizon, it stopped. It stayed there for half a minute, the sergeant said, and seemed to shimmer and dance. Then it began to look smaller, as if it were climbing, until it was gone. When the sergeant looked back at the bomber, the other object was no longer there.\n\nHe judged each one to be as wide as the B-36's horizontal tail. He heard nothing but the bomber's engines, and neither the plane nor the objects left a trail. A captain in the intelligence division of the 43rd Bomb Wing wrote the report the next day: two pages and a diagram, with that one witness. It does not say that the captain saw anything or that the bomber's crew was questioned.\n\nThe case came up again in mid-1966. James McDonald, a University of Arizona physicist who was studying UFO reports, had met a former intelligence officer from the base in Tucson. The officer remembered seeing two objects beside a B-36 and sending the report to the Air Force. McDonald had looked for it twice in the files without success, and he asked the officer to write down what he could recall. The officer warned that he had \"a very mediocre memory\" and could not pin down the date: March, April, May or June of 1952.\n\nHis account is more dramatic. He was on the hospital steps, in the hours before noon, next to an airman on his way out. The objects came from the northeast, and one took up a position right against the B-36, between the propellers and the tail. Nearly the whole crew went to look at it. The plane landed at Davis-Monthan, and he questioned the airmen, who described a disc some 20 to 25 feet across. He also told McDonald that six or seven other people on the base had seen it.",
+  "whyMatters": "El expediente permite comparar un informe hecho en un día con un recuerdo de catorce años. Coinciden el hospital, el B-36, los dos objetos redondos y metálicos y la velocidad, tres o cuatro veces mayor que la del avión. Es mucho para una casualidad, y lo más probable es que hablen de lo mismo.\n\nNo coincide casi nada de lo que hizo famoso el caso. En 1952 hay un testigo; en 1966, un oficial, un soldado y una tripulación. El sargento habló de veinte segundos de vuelo en formación; el oficial, de entre tres y cinco minutos. En el informe los objetos vuelan por encima del bombardero y miden tanto como su cola; en el dibujo de 1966 uno va pegado al fuselaje y es bastante más pequeño que ella. El oficial recordaba el informe más grueso de los que había enviado sobre ovnis, y el conservado tiene dos páginas y un croquis. Cabe también que hubiera dos sucesos, o un segundo informe hoy desconocido.\n\nMcDonald fue prudente: escribió que todas las estimaciones de 1966 dependían de recuerdos de un hecho ocurrido catorce años antes, aunque el caso le parecía muy importante. Otros textos juntaron las dos versiones. El astrónomo J. Allen Hynek, asesor de la Fuerza Aérea, contó como un solo relato los veinte segundos del informe y el testimonio de la tripulación, que solo figura en las cartas.\n\nLa conclusión oficial tampoco es firme. La tarjeta marca «Possibly Aircraft», posible avión, y anota que pudieron ser cazas, pero que la descripción lo impide: «Might have been fighters however description precludes this». También lamenta que no se supiera a qué altura iba el B-36. Sin ese dato no se pueden comprobar la distancia, el tamaño ni la velocidad, que salen todos del ojo de una persona que miraba desde el suelo. El expediente no menciona ninguna comprobación de los cazas que volaban esa mañana, y los nombres de los testigos están tachados.",
+  "whyMatters_en": "The file makes it possible to compare a report written within a day with a memory fourteen years old. They agree on the hospital, the B-36, the two round metallic objects and the speed, three or four times that of the plane. That is a lot for a coincidence, and most likely they describe the same event.\n\nAlmost nothing that made the case famous matches. In 1952 there is one witness; in 1966, an officer, an airman and a flight crew. The sergeant spoke of twenty seconds in formation; the officer, of three to five minutes. In the report the objects fly above the bomber and are as wide as its tail; in the 1966 drawing one sits right against the fuselage and is a good deal smaller than the tail. The officer remembered the thickest report he had ever filed on a UFO, and the surviving one is two pages and a diagram. There may also have been two events, or a second report that is not known today.\n\nMcDonald was careful: he wrote that every estimate from 1966 rested on recollections of an event 14 years old, although he thought the case extremely important. Other accounts ran the two versions together. The astronomer J. Allen Hynek, an Air Force consultant, told as a single story the twenty seconds from the report and the crew's testimony, which appears only in the letters.\n\nThe official conclusion is not firm either. The card is marked \"Possibly Aircraft\" and adds: \"Might have been fighters however description precludes this.\" It also regrets that the B-36's altitude was unknown. Without that figure there is no way to check the distance, the size or the speed, all of which come from the eye of one person looking up from the ground. The file mentions no check of which fighters were flying that morning, and the witnesses' names are blacked out.",
+  "evidence": [
+    "Informe de inteligencia aérea del ala 43 de bombardeo, 2 de mayo de 1952 (pp. 2 y 3 del extracto): suceso del 1 de mayo a las 9:10, un sargento ante el hospital de la base. Los objetos alcanzaron al B-36 «at about 3 to 4 times the speed of the B-36 aircraft», a unas tres o cuatro veces su velocidad.",
+    "El mismo informe, sobre la separación: tras unos veinte segundos en formación, un giro «sharp, no radius», en seco y sin radio, de 70 a 80 grados. Luego el objeto se detuvo unos 30 segundos y menguó hasta desaparecer. Ni ruido ni estela.",
+    "Parte del tiempo de la base a las 9:28 (p. 2 del extracto): despejado, visibilidad de 50 millas, 72 grados Fahrenheit (22 °C) y viento en calma.",
+    "Tarjeta de Blue Book (p. 1 del extracto): marca «Possibly Aircraft» y anota a la vez que la descripción excluye a los cazas y que se desconoce la altura del B-36.",
+    "Carta del oficial, 7 de julio de 1966 (pp. 5 y 6 del extracto): B-36 de la base Carswell (Texas) en vuelo a la base March (California), rumbo de este a oeste. Los pilotos negaron que el objeto afectara al vuelo, a la navegación o a la radio. Los dos objetos se fueron juntos hacia el sur, a gran velocidad; en el informe de 1952, uno se alejó solo hacia el oeste y se detuvo. Algunos tripulantes vieron una banda roja pálida; otros no.",
+    "Carta de McDonald, 14 de julio de 1966 (pp. 8 a 10 del extracto): dos búsquedas sin éxito en los archivos de Blue Book, en junio de 1966. El informe del 2 de mayo de 1952 está hoy en el mismo expediente; no se conoce cuándo se incorporó."
+  ],
+  "evidence_en": [
+    "Air intelligence report of the 43rd Bomb Wing, May 2, 1952 (pp. 2 and 3 of the extract): event of May 1 at 9:10 a.m., a sergeant in front of the base hospital. The objects overtook the B-36 \"at about 3 to 4 times the speed of the B-36 aircraft.\"",
+    "The same report, on the separation: after about twenty seconds in formation, a \"sharp, no radius\" turn of 70 to 80 degrees. The object then stopped for about 30 seconds and shrank until it disappeared. No noise and no trail.",
+    "Base weather report for 9:28 a.m. (p. 2 of the extract): clear, visibility 50 miles, 72 degrees Fahrenheit and calm wind.",
+    "Blue Book card (p. 1 of the extract): it is marked \"Possibly Aircraft\" and notes at the same time that the description rules out fighters and that the B-36's altitude is unknown.",
+    "The officer's letter, July 7, 1966 (pp. 5 and 6 of the extract): a B-36 from Carswell, Texas, flying to March, California, on an east-west heading. The pilots denied that the object affected the flight, the navigation or the radio. The two objects left together to the south at high speed; in the 1952 report, one moved off alone to the west and stopped. Some crew members saw a pale red band; others did not.",
+    "McDonald's letter, July 14, 1966 (pp. 8 to 10 of the extract): two unsuccessful searches of the Blue Book files, in June 1966. The report of May 2, 1952, is now in the same file; it is not known when it was added."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1952-05-6314114, base aérea Davis-Monthan (Arizona), 1 de mayo de 1952 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1952-05-6314114, Davis-Monthan AFB, Arizona, May 1, 1952 (U.S. National Archives)",
+      "note": "Once páginas: tarjeta, informe de 1952 con su croquis (repetido) y cartas de 1966. No se enlaza el original porque deja leer nombres que él mismo tacha.",
+      "note_en": "Eleven pages: card, 1952 report with its diagram (duplicated) and 1966 letters. The original is not linked because it leaves readable some names that it also blacks out."
+    },
+    {
+      "name": "J. Allen Hynek, texto sobre el caso reproducido en el blog UFOs Found In TV Broadcasts (3 de noviembre de 2015)",
+      "name_en": "J. Allen Hynek, text on the case reproduced on the blog UFOs Found In TV Broadcasts (November 3, 2015)",
+      "url": "https://realtvufos.blogspot.com/2015/11/ufo-report-case-of-missing-report-blue.html",
+      "note": "Fuente secundaria: une el informe de 1952 y los recuerdos de 1966. Hynek creía que lo conservado era una pequeña parte de un informe mayor; las hojas, sin embargo, están numeradas como dos de dos.",
+      "note_en": "Secondary source: it merges the 1952 report and the 1966 recollections. Hynek believed that what survives is a small part of a larger report; the sheets, however, are numbered as two of two."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book marca «Possibly Aircraft», posible avión, y menciona cazas (p. 1 del extracto). Es una propuesta débil: la misma tarjeta dice que la descripción lo impide, no se identificó ningún avión y el sargento habló de una parada en el aire de unos 30 segundos (p. 2). A su favor, el testigo es uno solo, y la distancia, el tamaño y la velocidad son estimaciones suyas desde el suelo, sin la altura del B-36.",
+    "en": "The Blue Book card is marked \"Possibly Aircraft\" and mentions fighters (p. 1 of the extract). It is a weak proposal: the same card says the description precludes it, no aircraft was identified, and the sergeant spoke of a stop in midair of about 30 seconds (p. 2). In its favor, there is only one witness, and the distance, size and speed are his estimates from the ground, without the B-36's altitude.",
+    "source": "Project Blue Book, expediente 1952-05-6314114 (pp. 1 a 3 del extracto)",
+    "source_en": "Project Blue Book, file 1952-05-6314114 (pp. 1 to 3 of the extract)"
+  },
+  "evidenceReviewed": "2026-12-25"
+}

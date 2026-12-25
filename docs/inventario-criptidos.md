@@ -163,6 +163,7 @@ Siguiendo la regla de que ningún documento tiene ficha propia, estos documentos
 | Chupacabras de Chile (Calama, 2000) | Sin informe del SAG; solo sitios de ufología. |
 | Chupacabras de Elmendorf (Texas, 2004, UC Davis) | No se halló el análisis ni su comunicado. |
 | Orang pendek (Sumatra) | **Ya no es descarte (24 dic 2026):** el Museo Zoológico de Buitenzorg examinó una huella en 1924 (Dammerman, *De Tropische Natuur*). Ficha `orang-pendek-1924` (num 839, A). En la misma tanda, sin fila propia: `steller-mono-marino-1741` (840, B), `oso-macfarlane-1864` (841, S) y `marozi-1931` (842, S). |
+| Tanda 24 (25 dic 2026), sin fila propia hasta ahora | **Con ficha, no son descartes:** `challenger-megalodon-1875` (num 849, S), `picamaderos-arkansas-2004` (850, A), `ape-canyon-1924` (851, B) y `pauline-serpiente-marina-1875` (852, B). |
 | Bestia de Exmoor (1983, Royal Marines) | No hay pregunta en Hansard ni documento del MAFF hallado; solo prensa. |
 | Bunyip de Balranald (1846–47) | **Ya no es descarte (23 dic 2026):** *The Tasmanian Journal of Natural Science* (vol. 3) trae el informe de Grant y el dictamen de Macleay. Ficha `bunyip-craneo-1846` (num 798, S). En la misma tanda, sin fila propia: `ornitorrinco-1799` (799, S), `osborne-serpiente-marina-1877` (800, A) y `jacko-yale-1884` (801, B). |
 | Monstruo de Montauk (2008) | Solo prensa; el cadáver no se analizó. |

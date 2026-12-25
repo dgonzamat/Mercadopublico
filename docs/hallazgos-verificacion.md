@@ -2174,3 +2174,49 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | marozi-1931 | atribución | BAJA: el estudio es genético; no consta que sea del genoma entero | no |
 | marozi-1931 | visual | BAJA: la foto del zoológico de Berlín se publicó en 1908 y solo da contexto | no |
 | marozi-1931 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| davis-monthan-b36-1952 | omisión | MEDIA: la partida de los objetos difiere entre el informe de 1952 (uno gira y se detiene) y el relato de 1966; Hynek creía conservada solo una parte del informe | no |
+| davis-monthan-b36-1952 | cifra/hora | BAJA: el relato de 1966 sitúa el suceso en las horas previas al mediodía, no a una hora fija; fechas de las búsquedas de McDonald | no |
+| davis-monthan-b36-1952 | léxico/voz | BAJA: «a very mediocre memory» es memoria muy mediocre, no «mediocre» | no |
+| davis-monthan-b36-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| lake-city-tennessee-1955 | clasificación | ALTA: la base proponía estelas iluminadas por el Sol, que ninguna fuente sostiene; se retira y queda `sin_propuesta` | no |
+| lake-city-tennessee-1955 | omisión | MEDIA: el informe da alturas de 45° y 60°, juzga improbables estrellas y planetas, y la duración del capitán difiere entre teletipo (5–6 min) e informe (10 min) | no |
+| lake-city-tennessee-1955 | atribución | MEDIA: el civil de Alexandria vio dos objetos parecidos, no consta que fueran los mismos | no |
+| lake-city-tennessee-1955 | cifra/hora | BAJA: Oak Ridge queda a unos 23 km de la estación | no |
+| lake-city-tennessee-1955 | visual | MEDIA: la p. 14 del extracto alojado dejaba leer el empleo del testigo civil; tapado | no |
+| lake-city-tennessee-1955 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| wayne-city-illinois-1963 | atribución | ALTA: el informe dice «corresponding time» y que la Luna y Júpiter estaban donde el joven vio la luz; la ficha decía que el equipo los encontró al repetir la ruta | no |
+| wayne-city-illinois-1963 | omisión | ALTA: la hoja de viaje y la Luna baja de los días 9 y 10 limitan lo que el equipo pudo comprobar | no |
+| wayne-city-illinois-1963 | cifra/hora | MEDIA: el equipo llegó en la madrugada del sábado 10; la primera luz queda a unos 50° de la Luna | no |
+| wayne-city-illinois-1963 | atribución | MEDIA: según el informe, ella nunca vio el objeto como él lo describía | no |
+| wayne-city-illinois-1963 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| vins-sur-caramy-1957 | atribución | MEDIA: solo las dos mujeres se escondieron; la carta a Ohio del 25 de abril la firman Guieu y el director de Ouranos | no |
+| vins-sur-caramy-1957 | omisión | MEDIA: el contraespionaje desmintió a Guieu el 17 de abril que interviniera; no figuran en el legajo los informes de la gendarmería | no |
+| vins-sur-caramy-1957 | cifra/hora | BAJA: páginas del extracto y fecha de la respuesta de 1964 | no |
+| vins-sur-caramy-1957 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| bornholm-radar-1956 | cifra/hora | MEDIA: la nota a mano pone 21:10 donde el tercer aviso aclara que eran las 20:50; a las 21:10 cambiaron de rumbo | no |
+| bornholm-radar-1956 | omisión | MEDIA: la sección de misiles no los excluye, solo dice que no encajan con las pruebas estadounidenses | no |
+| bornholm-radar-1956 | clasificación | MEDIA: `adversaria` alta para una hipótesis que ninguna fuente propone: 0,12→0,06, a `mundano_natural` 0,78; probability sin cambio | no |
+| bornholm-radar-1956 | visual | BAJA: la p. 10 del extracto es la respuesta, no la consulta | no |
+| bornholm-radar-1956 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| marville-radar-1966 | omisión | ALTA: la señal apareció 55° a estribor (p. 23); en línea recta y con el rumbo anotado habría pasado a unos 37 km del caza, no por debajo | no |
+| marville-radar-1966 | omisión | BAJA: hojas de otros casos (globo del CNES, Cascade) dentro del mismo expediente, fuera del extracto | no |
+| marville-radar-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| challenger-megalodon-1875 | atribución | MEDIA: la intención de Tschernezky y la cifra de 24.267 años son de Greenfield; el museo de Londres no da motivos; los dientes recientes son de California y Baja California | no |
+| challenger-megalodon-1875 | cifra/hora | BAJA: la estación 285 es ocho días posterior; hubo dientes también en el Atlántico | no |
+| challenger-megalodon-1875 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| picamaderos-arkansas-2004 | atribución | MEDIA: Collinson llama «best evidence» al blanco del lomo; «lo contó en internet» no tenía fuente: añadida la de Gallagher en Audubon | no |
+| picamaderos-arkansas-2004 | omisión | MEDIA: el plan de 2010 señala la confusión con la especie común como alternativa más probable | no |
+| picamaderos-arkansas-2004 | cifra/hora | BAJA: aleteos por segundo del video y de las filmaciones de Ohio | no |
+| picamaderos-arkansas-2004 | lugar | BAJA: longitud corregida a -91,24 | no |
+| picamaderos-arkansas-2004 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| ape-canyon-1924 | clasificación | ALTA: la clase cubre las piedras y las huellas, no los animales vistos de día; en Kelso se creía sinceros a los mineros | no |
+| ape-canyon-1924 | atribución | MEDIA: qué dijo Welch y qué dijo Huffman | no |
+| ape-canyon-1924 | omisión | MEDIA: el espíritu guía del folleto de 1967, las fotos del 19 de julio y la publicación de Patterson en 1966 | no |
+| ape-canyon-1924 | cifra/hora | BAJA: fecha de la noticia de los chicos del campamento (21 de julio) | no |
+| ape-canyon-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| pauline-serpiente-marina-1875 | cifra/hora | ALTA: la declaración de 1877 dice «several feet» el día 13, no 40 pies | no |
+| pauline-serpiente-marina-1875 | atribución | ALTA: una explicación natural en la Illustrirte Zeitung de 1877 es anterior a la de Lee | no |
+| pauline-serpiente-marina-1875 | clasificación | MEDIA: Paxton no da ninguna causa por probada y dice que la forma encajaría mejor con una serpiente o anguila | no |
+| pauline-serpiente-marina-1875 | omisión | MEDIA: la versión del segundo oficial Landells (cuatro o cinco ballenas) y las dudas de Lee sobre la altura | no |
+| pauline-serpiente-marina-1875 | ausencia | BAJA: «pocos relatos tienen tantos firmantes» sin fuente; se quita | no |
+| pauline-serpiente-marina-1875 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |

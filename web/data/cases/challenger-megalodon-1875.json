@@ -1,0 +1,124 @@
+{
+  "id": "challenger-megalodon-1875",
+  "num": 849,
+  "name": "Challenger · dientes de megalodón sacados del fondo del Pacífico",
+  "name_en": "Challenger · megalodon teeth hauled up from the Pacific floor",
+  "seoTitle": "Los dientes de megalodón del Challenger, 1875",
+  "seoTitle_en": "The Challenger megalodon teeth, 1875",
+  "seoDescription": "En 1875 el buque Challenger sacó dientes de megalodón del Pacífico. En 1959 se les calcularon 11.000 y 24.000 años. Qué falló en ese cálculo.",
+  "seoDescription_en": "In 1875 HMS Challenger brought up megalodon teeth from the Pacific. In 1959 they were put at 11,000 and 24,000 years old. What went wrong with that figure.",
+  "year_start": 1875,
+  "country": "PF",
+  "country_name": "Polinesia Francesa",
+  "flag": "🇵🇫",
+  "location": {
+    "lat": -22.35,
+    "lng": -150.2833,
+    "place": "Océano Pacífico, a unos 540 km al sur de Tahití",
+    "place_en": "Pacific Ocean, about 540 km south of Tahiti",
+    "precision": "exact"
+  },
+  "tier": "S",
+  "probability": 2,
+  "posteriorCripto": {
+    "ordinaria": 0.98,
+    "fraude": 0,
+    "no_catalogada": 0.01,
+    "extraterrestre": 0,
+    "interdimensional": 0,
+    "indet": 0.01
+  },
+  "cryptidClass": "ordinaria",
+  "cryptid": "megalodon",
+  "classBasis": {
+    "es": "Un estudio de 2019 sobre la extinción del megalodón revisó estos dientes. Según sus autores, la capa de manganeso solo puede indicar cuándo estuvieron expuestos al agua de mar, no su edad. Lo más sencillo es que sean fósiles del Plioceno o del Mioceno, de hace millones de años, que quedaron concentrados en un fondo donde casi no se acumula sedimento. En contra: los mismos autores reconocen que no hay datos directos para fechar estos ejemplares y que su edad máxima se desconoce. Wladimir Tschernezky había defendido en 1959 edades de miles de años.",
+    "en": "A 2019 study of the megalodon's extinction reviewed these teeth. According to its authors, the manganese coating can only show when they were exposed to seawater, not how old they are. The simplest explanation is that they are fossils from the Pliocene or Miocene, millions of years old, that became concentrated on a seafloor where almost no sediment builds up. Against it: the same authors acknowledge that there are no direct data for dating these specimens and that their maximum age is unknown. In 1959 Wladimir Tschernezky had argued for ages of thousands of years.",
+    "source": "Robert W. Boessenecker y otros, «The Early Pliocene extinction of the mega-toothed shark Otodus megalodon: a view from the eastern North Pacific», PeerJ 7: e6088 (2019)",
+    "source_en": "Robert W. Boessenecker et al., \"The Early Pliocene extinction of the mega-toothed shark Otodus megalodon: a view from the eastern North Pacific,\" PeerJ 7: e6088 (2019)",
+    "url": "https://doi.org/10.7717/peerj.6088"
+  },
+  "summary": "El 6 de octubre de 1875, el buque científico británico Challenger arrastró una red por el fondo del Pacífico, a unos 4.360 metros de profundidad, al sur de Tahití. Sacó más de cien dientes de tiburón. El mayor, de unos 10 centímetros, era de megalodón, un tiburón gigante extinto. En 1959 el zoólogo Wladimir Tschernezky calculó que dos de aquellos dientes tenían unos 11.000 y 24.000 años, y la cifra alimentó la idea de que el animal sobrevivía. El método no servía para fecharlos. Hoy se consideran fósiles de millones de años.",
+  "summary_en": "On October 6, 1875, the British research ship HMS Challenger dragged a net along the Pacific floor south of Tahiti, about 4,360 meters down. It brought up more than a hundred shark teeth. The largest, about 4 inches long, came from a megalodon, an extinct giant shark. In 1959 the zoologist Wladimir Tschernezky calculated that two of those teeth were about 11,000 and 24,000 years old, and the figure fed the idea that the animal had survived. The method could not date them. Today they are considered fossils millions of years old.",
+  "patterns": [],
+  "category": "cryptid",
+  "epistemicStatus": "documented",
+  "whatHappened": "El Challenger recorrió los océanos entre 1872 y 1876 para estudiar el mar profundo. En octubre de 1875 navegaba de Tahití a Valparaíso, en Chile. El día 6, en el punto que el informe llama estación 281, los científicos bajaron una red de arrastre hasta 2.385 brazas, unos 4.360 metros. El fondo era de arcilla roja.\n\nLa red subió con barro de color chocolate, unos 80 litros de nódulos de manganeso, losas de ceniza volcánica endurecida y huesos del oído de cetáceos. También traía dientes de tiburón. Los naturalistas contaron 116, entre enteros y rotos. Once eran del género Carcharodon, como se clasificaba entonces al gran tiburón blanco y al megalodón.\n\nUno sobresalía. Medía unas 4 pulgadas (10 centímetros) y era el mayor de todo el viaje. El informe de John Murray y Alphonse Renard, publicado en 1891, lo atribuyó a Carcharodon megalodon y lo dibujó a tamaño natural. Los otros diez no pasaban, según el texto, de 2 pulgadas. La mayoría tenía una capa delgada de manganeso, un mineral que se deposita muy despacio en el fondo del mar.\n\nNo fue el único hallazgo. El Challenger sacó dientes de tiburón en otras estaciones del Pacífico, en el sur del Índico y en el Atlántico. En la estación 285, más al sureste, se contaron ocho días después más de 1.500 dientes y fragmentos. Los dos que después se harían famosos salieron de la 281 y están en el Museo de Historia Natural de Londres.\n\nEn octubre de 1959, el zoólogo Wladimir Tschernezky publicó en la revista Nature un artículo de dos páginas con una pregunta por título: «Age of Carcharodon megalodon?» (¿Edad del Carcharodon megalodon?). Había medido la capa de manganeso de los dos dientes. En el más grande llegaba a 1,7 milímetros y en el menor, a 3,64. Usó un ritmo de crecimiento calculado para los nódulos: 0,15 milímetros cada mil años. Una división le dio unos 11.000 años para el grande y 24.000 para el pequeño.\n\nSi eso era cierto, el megalodón había vivido hasta el final de la última glaciación. Tschernezky no escribió de forma explícita que siguiera vivo, aunque probablemente era lo que quería concluir, según el investigador Tyler Greenfield. Otros usaron sus cifras para defenderlo, y los dos dientes pasaron a los libros de criptozoología como la prueba física de un superviviente.\n\nLa respuesta llegó en 1970, en ruso, y pasó inadvertida en los libros de criptozoología. El biólogo marino Georgii Belyaev y el paleontólogo Leonid Glickman señalaron que aquel ritmo de crecimiento era entre 20 y 30 veces demasiado rápido. Observaron además que las raíces y el interior de los dientes ya habían desaparecido cuando el manganeso empezó a cubrirlos. La capa era irregular, señal de que había crecido a intervalos.",
+  "whatHappened_en": "HMS Challenger crossed the world's oceans between 1872 and 1876 to study the deep sea. In October 1875 it was sailing from Tahiti to Valparaíso, Chile. On October 6, at a point the report calls Station 281, the scientists lowered a trawl net to 2,385 fathoms, about 4,360 meters. The bottom was red clay.\n\nThe net came up with chocolate-colored mud, about 80 liters of manganese nodules, slabs of hardened volcanic ash and ear bones of whales and dolphins. It also held shark teeth. The naturalists counted 116, whole and broken. Eleven belonged to the genus Carcharodon, in which both the great white shark and the megalodon were then placed.\n\nOne stood out. It was about 4 inches long and was the largest of the whole voyage. The report by John Murray and Alphonse Renard, published in 1891, assigned it to Carcharodon megalodon and drew it at life size. The other ten, according to the text, were 2 inches or less. Most had a thin coating of manganese, a mineral that settles very slowly on the seafloor.\n\nIt was not the only find. The Challenger brought up shark teeth at other stations in the Pacific, in the southern Indian Ocean and in the Atlantic. Eight days later, at Station 285, farther southeast, more than 1,500 teeth and fragments were counted. The two that would later become famous came from Station 281 and are in the Natural History Museum in London.\n\nIn October 1959 the zoologist Wladimir Tschernezky published a two-page article in the journal Nature with a question for a title: \"Age of Carcharodon megalodon?\" He had measured the manganese coating on the two teeth. On the larger one it reached 1.7 millimeters and on the smaller one, 3.64. He used a growth rate worked out for the nodules: 0.15 millimeters every thousand years. A simple division gave him about 11,000 years for the large tooth and 24,000 for the small one.\n\nIf that was right, the megalodon had lived until the end of the last ice age. Tschernezky did not explicitly write that it was still alive, although that was probably the conclusion he had in mind, according to the researcher Tyler Greenfield. Others used his figures to argue that it was, and the two teeth entered books on cryptozoology as the physical evidence of a survivor.\n\nThe answer came in 1970, in Russian, and went unnoticed in books on cryptozoology. The marine biologist Georgii Belyaev and the paleontologist Leonid Glickman pointed out that the growth rate was 20 to 30 times too fast. They also observed that the roots and the inside of the teeth had already vanished when the manganese began to cover them. The coating was uneven, a sign that it had grown in fits and starts.",
+  "whyMatters": "Los dos dientes son auténticos y se sabe de dónde salieron. Lo que falló fue el reloj. La capa de manganeso no mide la edad del diente, sino parte del tiempo que pasó descubierto en el fondo. Un fósil puede quedar enterrado, volver a asomar y cubrirse de mineral mucho después. En el Pacífico profundo cae tan poco sedimento que restos de épocas muy distintas acaban juntos sobre el mismo suelo.\n\nEl propio Tschernezky dio un argumento a favor de su cálculo: si el animal hubiera desaparecido hace medio millón de años, la capa debería medir unos 75 milímetros. Eso exigía que el mineral creciera sin pausa y siempre al mismo ritmo, y no crece así.\n\nUn equipo dirigido por el paleontólogo Robert Boessenecker revisó en 2019 los fósiles bien fechados de todo el mundo. Concluyó que el megalodón se extinguió hace unos 3,6 millones de años, con un margen de 4,1 a 3,2 millones. Los dientes de California y Baja California que parecían más recientes habían sido arrastrados desde capas más antiguas, tenían un origen dudoso o estaban perdidos. El museo de Londres da la misma fecha.\n\nQueda una duda menor sobre estos dos ejemplares. No se conoce una medición directa de su edad con un método moderno. Tyler Greenfield, que revisó en 2023 las supuestas pruebas de supervivencia, los sitúa en el Mioceno o el Plioceno. Se apoya en que el Challenger sacó dientes de otros tiburones extintos en la misma zona. También cita dos dientes de megalodón hallados en 2007 por un buque alemán y fechados en 18 y 6 millones de años. Boessenecker es más cauto: no ve datos que permitan fijar la edad de los del Challenger, aunque cree que lo más probable es que sean igual de antiguos.\n\nAun con las cifras de 1959, los dientes no probarían que el animal siga vivo, señala Greenfield: muchas especies se extinguieron en los últimos milenios. El museo de Londres recuerda que nadie ha hallado dientes de menos de 3,6 millones de años, ni siquiera recién caídos. La historia recuerda a la del celacanto [[celacanto-1938]], un pez que se creía desaparecido y resultó estar vivo. La diferencia es que del celacanto apareció un ejemplar fresco.",
+  "whyMatters_en": "The two teeth are genuine, and where they came from is known. What failed was the clock. The manganese coating does not measure the age of the tooth, only part of the time it lay uncovered on the seafloor. A fossil can be buried, come to the surface again and pick up its mineral coat much later. So little sediment falls in the deep Pacific that remains from very different ages end up together on the same floor.\n\nTschernezky himself offered an argument for his figure: if the animal had disappeared half a million years ago, the coating should be about 75 millimeters thick. That required the mineral to grow without a break and always at the same rate, and it does not grow that way.\n\nIn 2019 a team led by the paleontologist Robert Boessenecker reviewed the well-dated fossils from around the world. It concluded that the megalodon died out about 3.6 million years ago, within a range of 4.1 to 3.2 million. The teeth from California and Baja California that seemed more recent had been washed out of older layers, had a doubtful origin or were missing. The London museum gives the same date.\n\nA smaller doubt remains about these two specimens. There is no known direct measurement of their age with a modern method. Tyler Greenfield, who reviewed the supposed evidence for survival in 2023, places them in the Miocene or Pliocene. He relies on the teeth of other extinct sharks that the Challenger brought up in the same area. He also cites two megalodon teeth found by a German ship in 2007 and dated to 18 and 6 million years ago. Boessenecker is more cautious: he sees no data that would fix the age of the Challenger teeth, although he thinks they are most likely just as old.\n\nEven with the 1959 figures, the teeth would not prove that the animal is still alive, Greenfield notes: many species have died out in the last few thousand years. The London museum notes that nobody has found teeth younger than 3.6 million years, not even freshly shed ones. The story recalls that of the coelacanth [[celacanto-1938]], a fish thought to be long gone that turned out to be alive. The difference is that a fresh specimen of the coelacanth turned up.",
+  "evidence": [
+    "John Murray y Alphonse Renard, Report on Deep-Sea Deposits (1891), pág. 124: estación 281, 6 de octubre de 1875, 22° 21′ S, 150° 17′ O, 2.385 brazas, arcilla roja.",
+    "El mismo informe, pág. 269: 116 dientes y fragmentos en la estación 281, entre ellos once Carcharodon; el mayor, «fully 4 inches (10 cm.) in length, belonging to Carcharodon megalodon» (de unas 4 pulgadas largas, perteneciente a Carcharodon megalodon).",
+    "Lámina V del informe: la figura 1 es el diente mayor, hoy NHMUK M 481, y la figura 2, el otro que midió Tschernezky, NHMUK M 482. La correspondencia la da Greenfield (2023). En la lámina, a tamaño natural, el segundo se ve mayor que las 2 pulgadas que el texto fija como máximo para los demás.",
+    "W. Tschernezky, Nature 184: 1331-1332 (1959), citado por Greenfield y Boessenecker: 11.333 años para el diente mayor. Para el menor, las fuentes que lo citan no coinciden: 24.206 en el artículo, posible errata según Greenfield; 24.406 en Boessenecker; 24.267 en Greenfield, que es lo que da la división.",
+    "Georgii Belyaev y Leonid Glickman (1970), según el resumen de Greenfield: la datación por radio daba un ritmo de 20 a 30 veces mayor que la de ionio y torio, y el manganeso se depositó cuando solo quedaba la corona de esmalte.",
+    "Registro en línea del Museo de Historia Natural de Londres: 22 dientes de Otodus megalodon con fechas de 1874 y 1875 que coinciden con otras cinco paradas del Challenger, de 13 de marzo de 1874 a 1 de noviembre de 1875."
+  ],
+  "evidence_en": [
+    "John Murray and Alphonse Renard, Report on Deep-Sea Deposits (1891), p. 124: Station 281, October 6, 1875, 22° 21′ S, 150° 17′ W, 2,385 fathoms, red clay.",
+    "The same report, p. 269: 116 teeth and fragments at Station 281, including eleven Carcharodon; the largest, \"fully 4 inches (10 cm.) in length, belonging to Carcharodon megalodon.\"",
+    "Plate V of the report: figure 1 is the largest tooth, now NHMUK M 481, and figure 2 is the other one Tschernezky measured, NHMUK M 482. Greenfield (2023) makes the match. On the plate, drawn at life size, the second looks bigger than the 2 inches the text sets as the maximum for the rest.",
+    "W. Tschernezky, Nature 184: 1331-1332 (1959), as cited by Greenfield and Boessenecker: 11,333 years for the larger tooth. For the smaller one, the sources that cite him disagree: 24,206 in the article, possibly a misprint according to Greenfield; 24,406 in Boessenecker; 24,267 in Greenfield, which is what the division gives.",
+    "Georgii Belyaev and Leonid Glickman (1970), as summarized by Greenfield: radium dating gave a growth rate 20 to 30 times higher than ionium-thorium dating, and the manganese settled when only the enamel crown was left.",
+    "Online record of the Natural History Museum, London: 22 Otodus megalodon teeth with dates in 1874 and 1875 that match five other Challenger stops, from March 13, 1874, to November 1, 1875."
+  ],
+  "documents": [
+    {
+      "role": "prueba",
+      "type": "image",
+      "src": "/pursue/challenger-megalodon-1875-lamina-v.jpg",
+      "title": "Lámina del informe del Challenger con los dientes de tiburón",
+      "title_en": "Plate from the Challenger report showing the shark teeth",
+      "description": "Los dos dientes que Tschernezky midió en 1959 son las figuras 1 (en el centro) y 2 (debajo). Las figuras 1 a 5 y la 13 son de la estación 281; las demás, de otras estaciones del Pacífico sur. El informe los dibujó a tamaño natural. Se ve que falta la raíz: queda la corona hueca. Imagen convertida a gris.",
+      "description_en": "The two teeth Tschernezky measured in 1959 are figures 1 (center) and 2 (below it). Figures 1 to 5 and 13 are from Station 281; the others are from other South Pacific stations. The report drew them at life size. The root is missing: only the hollow crown is left. Image converted to grayscale.",
+      "source": "John Murray y A. F. Renard, Report on Deep-Sea Deposits (1891), lámina V",
+      "source_en": "John Murray and A. F. Renard, Report on Deep-Sea Deposits (1891), Plate V",
+      "license": "Dominio público (publicado en 1891)",
+      "fallbackUrl": "https://archive.org/details/murray-1891-report-on-deep-sea-deposits"
+    }
+  ],
+  "sources": [
+    {
+      "name": "John Murray y A. F. Renard, «Report on Deep-Sea Deposits Based on the Specimens Collected During the Voyage of H.M.S. Challenger» (1891)",
+      "name_en": "John Murray and A. F. Renard, \"Report on Deep-Sea Deposits Based on the Specimens Collected During the Voyage of H.M.S. Challenger\" (1891)",
+      "url": "https://archive.org/details/murray-1891-report-on-deep-sea-deposits",
+      "note": "Fuente principal del hallazgo: págs. 124, 268-270 y 358, y lámina V.",
+      "note_en": "Main source for the find: pp. 124, 268-270 and 358, and Plate V."
+    },
+    {
+      "name": "W. Tschernezky, «Age of Carcharodon megalodon?», Nature 184: 1331-1332 (octubre de 1959)",
+      "name_en": "W. Tschernezky, \"Age of Carcharodon megalodon?,\" Nature 184: 1331-1332 (October 1959)",
+      "url": "https://doi.org/10.1038/1841331a0",
+      "note": "De acceso restringido. Sus medidas y cálculos se citan por Greenfield y por Boessenecker.",
+      "note_en": "Behind a paywall. Its measurements and calculations are cited from Greenfield and Boessenecker."
+    },
+    {
+      "name": "Robert W. Boessenecker y otros, «The Early Pliocene extinction of the mega-toothed shark Otodus megalodon: a view from the eastern North Pacific», PeerJ 7: e6088 (2019)",
+      "name_en": "Robert W. Boessenecker et al., \"The Early Pliocene extinction of the mega-toothed shark Otodus megalodon: a view from the eastern North Pacific,\" PeerJ 7: e6088 (2019)",
+      "url": "https://doi.org/10.7717/peerj.6088",
+      "note": "Fecha la extinción y discute los dientes sacados del fondo del mar.",
+      "note_en": "Dates the extinction and discusses the teeth brought up from the seafloor."
+    },
+    {
+      "name": "Tyler Greenfield, «Of Megalodons and Men: Reassessing the 'Modern Survival' of Otodus megalodon», Journal of Scientific Exploration 37(3): 330-347 (2023)",
+      "url": "https://journalofscientificexploration.org/index.php/jse/article/view/3041",
+      "note": "Identifica los dos ejemplares, resume la refutación soviética de 1970 y revisa los avistamientos modernos.",
+      "note_en": "Identifies the two specimens, summarizes the 1970 Soviet rebuttal and reviews the modern sightings."
+    },
+    {
+      "name": "Museo de Historia Natural de Londres, «Is megalodon still alive?»",
+      "name_en": "Natural History Museum, London, \"Is megalodon still alive?\"",
+      "url": "https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html",
+      "note": "La institución que guarda los dientes afirma que la datación de 1959 y su método quedaron refutados en los años setenta. No detalla los motivos.",
+      "note_en": "The institution that keeps the teeth says the 1959 dating and its method were disproven in the 1970s. It does not give the reasons."
+    },
+    {
+      "name": "Museo de Historia Natural de Londres, registros de Otodus megalodon en GBIF",
+      "name_en": "Natural History Museum, London, Otodus megalodon records on GBIF",
+      "url": "https://www.gbif.org/occurrence/6132198862",
+      "note": "Ejemplo: un diente del 1 de noviembre de 1875. Los dos de la estación 281 no figuran entre los fechados en 1875 con ese nombre.",
+      "note_en": "Example: a tooth dated November 1, 1875. The two from Station 281 are not among those dated 1875 under that name."
+    }
+  ],
+  "evidenceReviewed": "2026-12-25"
+}
