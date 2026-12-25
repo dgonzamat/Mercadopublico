@@ -113,6 +113,7 @@ const COUNTRY_EN: Record<string, string> = {
   "Zambia": "Zambia",
   "Surinam": "Suriname",
   "Fiyi": "Fiji",
+  "Polinesia Francesa": "French Polynesia",
   "Estados Federados de Micronesia": "Federated States of Micronesia",
   "Barbados": "Barbados",
   "Brunéi": "Brunei",
