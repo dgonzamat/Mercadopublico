@@ -114,18 +114,6 @@
       "description": "Expediente oficial francés del caso de Maurice Masse: la cronología de las tres actas de la gendarmería, la constancia de que no hubo otros testigos ni indicios, y la clasificación «D» que el GEIPAN le da por defecto, sin investigación propia. El GEIPAN es un servicio del CNES y sus documentos tienen derechos reservados, por eso va como enlace; el servidor limita las consultas seguidas.",
       "description_en": "Official French file on Maurice Masse's case: the chronology of the three gendarmerie reports, the record that there were no other witnesses or traces, and the \"D\" classification GEIPAN gives it by default, without an investigation of its own. GEIPAN is a CNES service and its documents are copyrighted, so it is given as a link; the server limits repeated requests.",
       "source": "GEIPAN · Centre national d'études spatiales (CNES)"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/valensole-1965-context.jpg",
-      "type": "image",
-      "title": "Contexto · Valensole (Provenza), donde Maurice Masse vio aterrizar el objeto",
-      "title_en": "Context · Valensole (Provence), where Maurice Masse saw the object land",
-      "source": "Coucher-de-soleil-plateau-Valensole-Provence-France.jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACoucher-de-soleil-plateau-Valensole-Provence-France.jpg",
-      "description": "Fotografía actual de un campo de lavanda en la meseta de Valensole (Provenza), al atardecer. Muestra el paisaje de la zona; no es una imagen de 1965.",
-      "description_en": "Present-day photograph of a lavender field on the Valensole plateau (Provence), at sunset. It shows the landscape of the area; it is not an image from 1965."
     }
   ],
   "misidSubtype": "aeronave",

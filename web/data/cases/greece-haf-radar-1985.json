@@ -80,19 +80,5 @@
       "note_en": "Records the December 14, 1985 episode and cites Eleftherotypia of December 15, 1985 as its source."
     }
   ],
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/greece-haf-radar-1990-context.jpg",
-      "type": "image",
-      "title": "Contexto · la Fuerza Aérea Helénica, en cuyo cuartel general quedó documentado el incidente",
-      "title_en": "Context · the Hellenic Air Force, at whose headquarters the incident was documented",
-      "source": "Hellenic Air Force Mirage 2000.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AHellenic%20Air%20Force%20Mirage%202000.jpg",
-      "description": "Un caza biplaza de la Fuerza Aérea Helénica, con la escarapela azul y blanca, estacionado en una pista con nubes al fondo. Imagen de contexto: no muestra el incidente de 1985 ni ningún documento sobre él.",
-      "description_en": "A two-seat Hellenic Air Force fighter, with the blue and white roundel, parked on a ramp with clouds behind. Context image: it shows neither the 1985 incident nor any document about it."
-    }
-  ],
   "evidenceReviewed": "2026-10-04"
 }

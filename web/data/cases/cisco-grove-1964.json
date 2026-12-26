@@ -91,18 +91,6 @@
       "source_en": "Project Blue Book · 1964-09-9421270-SactoArea-California, pp. 1, 10, 13, 12 and 2 (NARA, archive.org mirror)",
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://archive.org/details/1964-09-9421270-SactoArea-California"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/cisco-grove-1964-context.jpg",
-      "type": "image",
-      "title": "Contexto · el Bosque Nacional de Tahoe (California), zona de Cisco Grove",
-      "title_en": "Context · Tahoe National Forest (California), the Cisco Grove area",
-      "source": "Nevada - Tahoe National Forest, California - NARA - 543569.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ANevada%20-%20Tahoe%20National%20Forest%2C%20California%20-%20NARA%20-%20543569.jpg",
-      "description": "Fotografía de contexto: un prado de montaña con un charco y, al fondo, picos con nieve. No muestra el suceso.",
-      "description_en": "Context photograph: a mountain meadow with a pool and, in the background, snow-capped peaks. It does not show the event."
     }
   ],
   "classBasis": {

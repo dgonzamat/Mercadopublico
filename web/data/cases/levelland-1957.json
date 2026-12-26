@@ -118,18 +118,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1957-11-7229541-VicinityLevelland-Texas"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/levelland-1957-context.jpg",
-      "type": "image",
-      "title": "Contexto · Levelland (Texas), donde el objeto detuvo los motores de varios vehículos",
-      "title_en": "Context · Levelland (Texas), where the object stalled several vehicles",
-      "source": "Levelland Texas 2024 streets (28).jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALevelland%20Texas%202024%20streets%20(28).jpg",
-      "description": "Una calle de Levelland (Texas) en 2024. No es una imagen del suceso de 1957: muestra la localidad alrededor de cuyas carreteras se produjeron los avistamientos.",
-      "description_en": "A street in Levelland, Texas, in 2024. It is not an image of the 1957 event: it shows the town around whose roads the sightings took place."
     }
   ],
   "evidenceReviewed": "2026-11-20",

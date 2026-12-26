@@ -72,18 +72,6 @@
     "nohumano_abierto": 0.08,
     "indet": 0.25
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/pori-1969-fouga-magister-fm49.jpg",
-      "type": "image",
-      "title": "Fouga Magister FM-49 de la Fuerza Aérea finlandesa en Tampere-Pirkkala (1982), el modelo de reactor de entrenamiento que persiguió los objetos en Pori. Imagen de contexto, no del suceso.",
-      "title_en": "Finnish Air Force Fouga Magister FM-49 at Tampere-Pirkkala (1982), the jet trainer type that chased the objects at Pori. Context image, not of the event.",
-      "source": "J-P Kärnä, Wikimedia Commons («Fouga Magister Pirkkalassa.jpg»)",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fouga_Magister_Pirkkalassa.jpg"
-    }
-  ],
   "classBasis": {
     "es": "Ninguna fuente propone una causa ordinaria para las siete esferas de Pori: el piloto Jouko Kuronen dijo en Yle que no sabe explicar la observación «y difícilmente nadie podrá hacerlo nunca», y que una veintena de pilotos y controladores constataron que «al menos no eran aviones». El controlador los llamó «esos siete globos», como descripción, no como explicación. No hay expediente público ni análisis. La falta de un análisis publicado no es prueba contra una causa ordinaria: en su informe de 2024, AARO dio por resueltos 174 casos, todos como «objetos convencionales», aunque «muchos otros casos siguen sin resolver».",
     "en": "No source proposes an ordinary cause for the seven spheres over Pori: the pilot Jouko Kuronen told Yle that he cannot explain the sighting \"and hardly anyone ever will,\" and that some twenty pilots and controllers established that \"at least they were not aircraft.\" The controller called them \"those seven balloons,\" as a description, not an explanation. There is no public file and no analysis. The absence of a published analysis is not evidence against an ordinary cause: AARO's FY2024 report says \"all 174 cases have been finalized as resolved to prosaic objects,\" while \"many other cases remain unresolved.\"",

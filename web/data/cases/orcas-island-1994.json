@@ -81,16 +81,6 @@
       "description_en": "National UFO Reporting Center report, submitted on November 20, 2003 and posted on November 26, written by a witness \"from memory.\" It says six to eight women were stargazing on an Orcas Island beach when they saw two or three blue flashes the color of old flash cubes, then a light taken for a satellite that zigzagged down with a small fiery tail until lost at about 60 degrees, and a hum like an outboard motor that lasted an hour. Peter Davenport's note says the date is approximate, that he set it as Saturday, September 24, 1994, that he had five independent reports of the event, and electrical anomalies in a West Sound home.",
       "source": "National UFO Reporting Center (texto leído en la copia de su base de datos en Hugging Face, arieltunontdf/nuforc_reports.CSV)",
       "source_en": "National UFO Reporting Center (text read in the copy of its database on Hugging Face, arieltunontdf/nuforc_reports.CSV)"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/orcas-island-1994-context.jpg",
-      "type": "image",
-      "title": "Contexto · Orcas Island (Washington)",
-      "title_en": "Context · Orcas Island (Washington)",
-      "source": "Orcas Island, San Juan Islands, and Mount Baker, Washington State - panoramio.jpg · Wikimedia Commons",
-      "license": "CC BY 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AOrcas%20Island%2C%20San%20Juan%20Islands%2C%20and%20Mount%20Baker%2C%20Washington%20State%20-%20panoramio.jpg"
     }
   ],
   "classBasis": {

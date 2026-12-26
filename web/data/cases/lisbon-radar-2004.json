@@ -124,18 +124,6 @@
       "description_en": "Dispatch from the AFP agency from two days later; the Portuguese Air Force published no document of its own. It reports that military radar surveillance was stepped up and F-16s stood ready to take off (per Correio da Manhã), that Col. Carlos Barbosa told Lusa that military radars detected for two or three minutes \"a target… that was not identified as a plane,\" and that NAV, the company that manages the airspace, confirmed a sighting in the north and south of the country shortly before midnight on Tuesday. NAV's Paulo Lagarto said the Porto tower detected an object seen 25 minutes earlier at Montijo and Beja. It also cites the explanations ruled out and the Iridium satellite suggestion. Press material still under copyright, so it is linked.",
       "source": "Agence France-Presse, vía News24",
       "source_en": "Agence France-Presse, via News24"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/lisbon-radar-2004-context.jpg",
-      "type": "image",
-      "title": "Contexto · Lisboa (Portugal), una de las zonas donde se vio la luz el 1 de junio de 2004",
-      "title_en": "Context · Lisbon (Portugal), one of the areas where the light was seen on June 1, 2004",
-      "source": "Lisbon Skyline (217154099).jpeg · Wikimedia Commons",
-      "license": "CC BY 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALisbon%20Skyline%20(217154099).jpeg",
-      "description": "Imagen de contexto, no del suceso: el barrio del Parque de las Naciones, en Lisboa, al atardecer, visto desde el agua. El contacto de radar lo captaron los radares de defensa de la Fuerza Aérea Portuguesa, según su portavoz; las fuentes no dicen dónde estaban esos radares.",
-      "description_en": "A context image, not of the incident: Lisbon's Parque das Nações district at sunset, seen from the water. The radar contact was picked up by the Portuguese Air Force's defense radars, according to its spokesperson; the sources do not say where those radars were."
     }
   ],
   "misidSubtype": "espacial",

@@ -114,18 +114,6 @@
       "source_en": "Project Blue Book Indexes, 1947-1969 · 1957 index, p. 16 (NARA, archive.org mirror)",
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://archive.org/details/ProjectBlueBookIndexes"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/kirtland-afb-1957-context.jpg",
-      "type": "image",
-      "title": "Contexto · la Base Aérea de Kirtland (Nuevo México)",
-      "title_en": "Context · Kirtland Air Force Base (New Mexico)",
-      "source": "Deb Haaland visits Kirtland Air Force Base, Albuquerque, New Mexico (2019-02-05) 03.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADeb%20Haaland%20visits%20Kirtland%20Air%20Force%20Base%2C%20Albuquerque%2C%20New%20Mexico%20(2019-02-05)%2003.jpg",
-      "description": "Visita de Deb Haaland a la Base Aérea de Kirtland, en Albuquerque, el 5 de febrero de 2019. No es una imagen del suceso de 1957: muestra la base, que sigue en servicio.",
-      "description_en": "Deb Haaland visiting Kirtland Air Force Base, Albuquerque, on February 5, 2019. It is not an image of the 1957 event: it shows the base, which is still in service."
     }
   ],
   "misidSubtype": "aeronave",

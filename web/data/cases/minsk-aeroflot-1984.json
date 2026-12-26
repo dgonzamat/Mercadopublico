@@ -88,18 +88,6 @@
       "description_en": "English translation by the U.S. Government's JPRS of the article \"At 4:10 Precisely\" by special correspondent V. Vostrukhin (Trud, January 30, 1985, p. 3), with commentary by N. Zheltukhin, deputy chairman of the VSNTO Commission on Aerodynamic Phenomena; released by the CIA in 2010. It recounts flight 8352 Tbilisi–Rostov–Tallinn, a Tu-134 with a crew from the Estonian Administration, 120 km from Minsk at 4:10: the yellow speck, the beam, the cones, the \"cloud\" that escorted the aircraft to Tallinn, the Minsk controller who first saw nothing and later spoke of northern lights, and what the Tallinn controller said about two extra marks on the screen. Zheltukhin concludes that the crew saw a UFO.",
       "source": "CIA Reading Room, documento 0005516658, vía archive.org",
       "source_en": "CIA Reading Room, document 0005516658, via archive.org"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/minsk-aeroflot-1984-context.jpg",
-      "type": "image",
-      "title": "Contexto · un Tupolev Tu-134 de Aeroflot, el tipo de avión del caso Minsk",
-      "title_en": "Context · an Aeroflot Tupolev Tu-134, the aircraft type of the Minsk case",
-      "source": "MercerMJ Aeroflot Tupolev Tu-134 (8664128490).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMercerMJ%20Aeroflot%20Tupolev%20Tu-134%20(8664128490).jpg",
-      "description": "Un Tupolev Tu-134 con los colores y el rótulo de Aeroflot rodando por una pista, en una foto de archivo. Es el mismo tipo de avión que el vuelo 8352, no ese avión.",
-      "description_en": "A Tupolev Tu-134 in Aeroflot colors and lettering rolling along a runway, in an archive photograph. It is the same type of aircraft as flight 8352, not that aircraft."
     }
   ],
   "misidSubtype": "espacial",

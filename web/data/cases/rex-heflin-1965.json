@@ -125,18 +125,6 @@
       "source_en": "Project Blue Book · 1965-08-7461487-SantaAna-California, pp. 1, 3 and 14 (NARA, archive.org mirror)",
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://archive.org/details/1965-08-7461487-SantaAna-California"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/rex-heflin-1965-context.jpg",
-      "type": "image",
-      "title": "Contexto · Santa Ana (condado de Orange, California)",
-      "title_en": "Context · Santa Ana (Orange County, California)",
-      "source": "Downtown Santa Ana, California 4 (6020584618).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADowntown%20Santa%20Ana%2C%20California%204%20(6020584618).jpg",
-      "description": "Fotografía actual del centro de Santa Ana, en el cruce con la calle 4th, en el condado de Orange (California). Sitúa la ciudad del caso; no muestra Myford Road ni el lugar del avistamiento.",
-      "description_en": "Present-day photograph of downtown Santa Ana at its intersection with 4th Street, in Orange County, California. It shows the city where the case took place, not Myford Road or the sighting site."
     }
   ],
   "classBasis": {

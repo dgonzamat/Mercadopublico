@@ -98,18 +98,6 @@
       "fallbackUrl": "https://sefaa.dgac.gob.cl/wp-content/uploads/2026/06/CASO-N%C2%B0-971-09082019.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/iquique-nube-lxp380-2019-a321.jpg",
-      "type": "image",
-      "title": "Contexto · un Airbus A321 de LATAM Chile",
-      "title_en": "Context · a LATAM Chile Airbus A321",
-      "description": "Un Airbus A321 de LATAM Chile, matrícula CC-BEQ, en el aeropuerto de Santiago en noviembre de 2018. No es el avión del suceso ni una imagen del fenómeno: muestra el modelo que volaba como LXP380 cuando su tripulación fotografió lo que creyó una aeronave frente a Iquique.",
-      "description_en": "A LATAM Chile Airbus A321, registration CC-BEQ, at Santiago airport in November 2018. It is not the aircraft involved or an image of the phenomenon: it shows the type flying as LXP380 when its crew photographed what they took for an aircraft off Iquique.",
-      "source": "LATAM Chile Airbus A321-211 CC-BEQ SCL 2018-11-17.jpg (Sky KoreSCL) · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:LATAM_Chile_Airbus_A321-211_CC-BEQ_SCL_2018-11-17.jpg"
-    },
-    {
       "role": "documento",
       "src": "/pursue/sefaa-caso-971-iquique-2019.pdf",
       "type": "pdf",

@@ -75,20 +75,6 @@
       "note_en": "First-person account by the main witness, ten years on: green sphere taken for a meteorite, cigar-shaped «fuselage», blackout, La Sakay 100 km away and Coze's survey; includes the letter of witness Grimout."
     }
   ],
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/tananarive-1954-context.jpg",
-      "type": "image",
-      "title": "Contexto · Antananarivo (Madagascar)",
-      "title_en": "Context · Antananarivo (Madagascar)",
-      "source": "Lake Anosy, Central Antananarivo, Capital of Madagascar, Photo by Sascha Grabow.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALake%20Anosy%2C%20Central%20Antananarivo%2C%20Capital%20of%20Madagascar%2C%20Photo%20by%20Sascha%20Grabow.jpg",
-      "description": "Vista de Antananarivo, la antigua Tananarive, capital de Madagascar.",
-      "description_en": "View of Antananarivo, formerly Tananarive, the capital of Madagascar."
-    }
-  ],
   "misidSubtype": "astronomico",
   "objectDetail": "meteoro",
   "classBasis": {

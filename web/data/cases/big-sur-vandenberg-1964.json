@@ -107,16 +107,6 @@
       "source_en": "30th Space Wing, History Office, via Department of War (PURSUE, Release 01)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/pursue-uap-documents-2026"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/big-sur-vandenberg-1964-context.jpg",
-      "type": "image",
-      "title": "Contexto · la Base Aérea de Vandenberg (California), origen del lanzamiento de la ojiva de prueba",
-      "title_en": "Context · Vandenberg Air Force Base (California), origin of the test warhead launch",
-      "source": "2016 Falcon 9 at Vandenberg Air Force Base.jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3A2016%20Falcon%209%20at%20Vandenberg%20Air%20Force%20Base.jpg"
     }
   ],
   "misidSubtype": "espacial",

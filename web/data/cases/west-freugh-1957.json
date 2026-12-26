@@ -72,19 +72,5 @@
     "nohumano_abierto": 0.08,
     "indet": 0.56
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/west-freugh-1957-context.jpg",
-      "type": "image",
-      "title": "Contexto · RAF West Freugh (Escocia)",
-      "title_en": "Context · RAF West Freugh (Scotland)",
-      "source": "West Freugh Airfield - geograph.org.uk - 434249.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWest%20Freugh%20Airfield%20-%20geograph.org.uk%20-%20434249.jpg",
-      "description": "Las cúpulas blancas que protegen antenas de radar en RAF West Freugh, en el suroeste de Escocia, sede de la unidad de pruebas de bombardeo cuyos radares siguieron el objeto en abril de 1957. Fotografía de contexto del lugar, no del suceso.",
-      "description_en": "The white domes protecting radar antennas at RAF West Freugh, in south-west Scotland, home of the bombing trials unit whose radars tracked the object in April 1957. A context photograph of the place, not of the event."
-    }
-  ],
   "evidenceReviewed": "2026-10-02"
 }

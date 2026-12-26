@@ -76,18 +76,6 @@
       "description_en": "Unclassified telex of April 17, 1991 translating correspondent N. Kireyev's report in the first edition of Pravda of April 15, p. 3; the foreign press monitoring service (FBIS) filed it under the title \"Diverging opinions on cause of Sasovo explosion,\" and it is now in the CIA reading room. At midnight on April 12 a highly powerful explosion near Sasovo ripped off roofs and knocked out windows in a good half of the buildings. A. Rozhkov, chairman of the rayon soviet, lists the rumors (wartime munitions, an air bomb, a meteorite, UFOs, a \"moving fiery sphere\"), says the military blame ammonium nitrate and that no change in background radiation was detected. The crater is 28 m across and about 4 m deep, 1 km from the town, beside 30 tonnes of nitrate brought on April 5. It is a translation of Soviet press, so it is linked rather than hosted.",
       "source": "Pravda (15 abr 1991), traducción del FBIS; sala de lectura de la CIA, espejo en archive.org",
       "source_en": "Pravda (Apr 15, 1991), FBIS translation; CIA reading room, archive.org mirror"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/sasovo-1991-context.jpg",
-      "type": "image",
-      "title": "Contexto · Sasovo (óblast de Riazán, Rusia)",
-      "title_en": "Context · Sasovo (Ryazan Oblast, Russia)",
-      "source": "Welcome sign in Sasovo, Ryazan Oblast, Russia.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWelcome%20sign%20in%20Sasovo%2C%20Ryazan%20Oblast%2C%20Russia.jpg",
-      "description": "Cartel de entrada a Sasovo, con el escudo de la ciudad. Es una foto actual de contexto del lugar, no del suceso.",
-      "description_en": "The entrance sign of Sasovo, with the town's coat of arms. It is a present-day context photo of the place, not of the event."
     }
   ],
   "classBasis": {

@@ -79,18 +79,6 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/fort-monmouth-1951-context.jpg",
-      "type": "image",
-      "title": "Contexto · Fort Monmouth (Nueva Jersey), donde el radar detectó el objeto que refundó Blue Book",
-      "title_en": "Context · Fort Monmouth (New Jersey), where radar tracked the object that relaunched Blue Book",
-      "source": "Fort Monmouth main gate NJ1.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AFort%20Monmouth%20main%20gate%20NJ1.jpg",
-      "description": "La entrada principal de Fort Monmouth (Nueva Jersey), sede de la escuela de radar del Cuerpo de Señales del Ejército donde un alumno detectó el objeto el 10 de septiembre de 1951. Es una imagen del lugar, no del suceso.",
-      "description_en": "The main gate of Fort Monmouth, New Jersey, home of the Army Signal Corps radar school where a student detected the object on September 10, 1951. It is an image of the place, not of the event."
-    },
-    {
       "role": "documento",
       "src": "https://www.dvidshub.net/video/embed/1023407",
       "type": "video",
