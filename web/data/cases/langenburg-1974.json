@@ -77,6 +77,17 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/langenburg-1974-portada.jpg",
+      "type": "image",
+      "title": "Télex de la policía montada, 2 de septiembre de 1974",
+      "title_en": "Mounted police telex, September 2, 1974",
+      "source": "Biblioteca y Archivos de Canadá, RG 77, vol. 307",
+      "source_en": "Library and Archives Canada, RG 77, vol. 307",
+      "license": "uso no comercial",
+      "fallbackUrl": "https://archive.org/details/CanadaUFO"
+    },
+    {
+      "role": "documento",
       "src": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/114.FSR.pdf",
       "type": "link",
       "title": "Despacho de Canadian Press desde Langenburg (Edmonton Journal, 4 sep 1974), reproducido en Flying Saucer Review, vol. 20, n.º 3",
@@ -85,18 +96,6 @@
       "description_en": "Agency dispatch from the week of the event, reprinted in the magazine's news section (published December 1974). It quotes RCMP Constable Ron Morier, who visited the farm on the Monday, saw the rings in the grass, doubts it was a hoax, took photographs and measurements and sent them to the National Research Council in Ottawa. It gives the account of Edwin Fuhr, 36: five \"stainless steel\" objects a foot above a slough for 15 minutes, and depressions about 11 feet across in the grass. It is press material still under copyright, so it is linked rather than hosted.",
       "source": "Canadian Press / Flying Saucer Review, vía archive.org",
       "source_en": "Canadian Press / Flying Saucer Review, via archive.org"
-    },
-    {
-      "src": "/pursue/langenburg-1974-esquema.png",
-      "src_en": "/pursue/langenburg-1974-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · Un agricultor contó que cinco cuencos giraban sobre su campo de colza",
-      "title_en": "Illustration · A farmer said five bowl shapes were spinning over his canola field",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

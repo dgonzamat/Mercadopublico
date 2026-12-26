@@ -229,7 +229,7 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 
 **Seco**: sin expediente en Blue Book, Spitsbergen, Orange, Florencia, Tananarive, Trancas, Bogotá, Haynesville, Ashland, Westall, Congo, Itaipú y West Freugh; en los 384 documentos de la CIA con OVNI en el título, Spitsbergen, Tananarive, Oloron, Florencia, Valentich, Hessdalen, Greifswald y Emilcin (el de Moravia es de 1991, no de Vranov); en los DEFE 24, Livingston, Berwyn (solo peticiones posteriores) y West Freugh (un artículo posterior). Commons y Openverse dieron 429 y quedaron sin barrer.
 
-**Pendiente de una decisión del dueño**: Falcon Lake (`CanadaUFO`, parte 17, pp. 246 y 270–277, dibujo del objeto y fotos oficiales del lugar, lo que corrige el «no hay nada que alojar» del 13 nov), Shag Harbour (parte 17, pp. 35–36), Falconbridge (parte 9, pp. 125–126), Langenburg (parte 7, pp. 271–273) y Clarenville (parte 13, pp. 270–271), porque el 19 nov los extractos canadienses pasaron a enlace.
+**Canadá (26 dic 2026, decisión del dueño)**: vuelve a alojarse material de RG 77, en recorte y con crédito, en Falcon Lake (`CanadaUFO`, parte 17, p. 246, dibujo del objeto), Shag Harbour (parte 17, p. 35), Falconbridge (parte 9, p. 126), Langenburg (parte 7, p. 273) y Clarenville (parte 13, p. 284). Reemplaza para estas cinco la decisión D1 del 19 nov. Los recortes dejan fuera direcciones, teléfonos y fechas de nacimiento. La parte 17, pp. 270–277, tiene además fotos oficiales del lugar de Falcon Lake, lo que corrige el «no hay nada que alojar» del 13 nov.
 
 ## Fuentes rotas — vías de reparación agotadas
 
