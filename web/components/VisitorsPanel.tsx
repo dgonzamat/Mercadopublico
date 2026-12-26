@@ -4,12 +4,18 @@ import { useEffect, useMemo, useState } from "react";
 import { T } from "@/components/T";
 import { useLocale } from "@/components/explorer/useLocale";
 import { supabase } from "@/lib/supabase/client";
-import { fmtDateTime, fmtNum } from "@/lib/visitorsFormat";
+import { dayRange, fmtDateTime, fmtNum } from "@/lib/visitorsFormat";
 import { VisitorsTable, type VisitorRow } from "@/components/VisitorsTable";
 import {
   VisitorsStats,
   type VisitorsStatsData,
 } from "@/components/VisitorsStats";
+import {
+  READS_SINCE,
+  VisitorsReads,
+  type KeyCount,
+  type VisitorsReadsData,
+} from "@/components/VisitorsReads";
 import { VisitorsPages, type PageRow } from "@/components/VisitorsPages";
 import { VisitorsReferrers, type ReferrerRow } from "@/components/VisitorsReferrers";
 import {
@@ -88,6 +94,8 @@ export function VisitorsPanel() {
   // antes de abrir aportes. Pocas filas (día × lugar del botón), así que se
   // leen crudas y se suman aquí.
   const [support, setSupport] = useState<{ footer: number; about: number; header: number } | null>(null);
+  // Lecturas (migración 0013). null = no cargaron: el bloque no se muestra.
+  const [reads, setReads] = useState<VisitorsReadsData | null>(null);
   const [updatedAt, setUpdatedAt] = useState<string | null>(null);
   const [period, setPeriod] = useState<Period>("all");
   const [state, setState] = useState<State>(
@@ -169,6 +177,28 @@ export function VisitorsPanel() {
             count: num(r.count),
           })),
         );
+      });
+
+      // Lecturas y visitas de los mismos días: nunca antes de READS_SINCE, para
+      // que el porcentaje no divida por días en que aún no se medían lecturas.
+      const readsSince = since && since > READS_SINCE ? since : READS_SINCE;
+      void Promise.all([
+        sb.rpc("visits_reads_agg", { p_since: readsSince }),
+        sb.rpc("visits_day_agg", { p_since: readsSince }),
+      ]).then(([r, v]) => {
+        if (!alive || r.error || v.error) return;
+        const all = (r.data as Array<{ kind: string; key: string; count: unknown }>);
+        const of = (kind: string): KeyCount[] =>
+          all.filter((x) => x.kind === kind).map((x) => ({ key: x.key, count: num(x.count) }));
+        setReads({
+          days: of("day"),
+          countries: of("country"),
+          domains: of("domain"),
+          visitDays: (v.data as Array<{ day: string; count: unknown }>).map((x) => ({
+            key: x.day,
+            count: num(x.count),
+          })),
+        });
       });
 
       void sb.rpc("subscriber_day_agg", { p_since: since }).then(({ data }) => {
@@ -273,6 +303,16 @@ export function VisitorsPanel() {
     };
   }, [countryRows, dayRows, pageRowsRaw, subDayRows, subTotal, period]);
 
+  // Las visitas cubren todo el periodo elegido y las lecturas solo desde
+  // READS_SINCE: cada bloque dice su tramo para que no se comparen entre sí.
+  const visitDays = stats.dailyTotals;
+  const visitsRange = visitDays.length
+    ? {
+        es: dayRange(visitDays[0].day, visitDays[visitDays.length - 1].day, "es"),
+        en: dayRange(visitDays[0].day, visitDays[visitDays.length - 1].day, "en"),
+      }
+    : null;
+
   if (state === "unconfigured" || state === "error") {
     return (
       <p className="border-2 border-text bg-panel px-4 py-6 text-sm text-muted">
@@ -352,7 +392,27 @@ export function VisitorsPanel() {
         })}
       </div>
 
-      {/* Estadísticas derivadas */}
+      {/* Cifra principal: quienes leen */}
+      {reads && <VisitorsReads data={reads} locale={locale} />}
+
+      {/* Dato secundario: todas las visitas, sin filtrar */}
+      <div className="pt-3">
+        <h2 className="text-lg font-semibold text-text">
+          <T es="Todas las visitas" en="All visits" />
+        </h2>
+        <p className="mt-1 text-sm text-muted">
+          {visitsRange && (
+            <>
+              <T es={visitsRange.es} en={visitsRange.en} />
+              {". "}
+            </>
+          )}
+          <T
+            es="Incluye a quien se fue enseguida y puede incluir programas automáticos."
+            en="Includes people who left right away and may include automated programs."
+          />
+        </p>
+      </div>
       <VisitorsStats data={stats} locale={locale} />
 
       {/* Suscriptores (usuarios autenticados) */}
