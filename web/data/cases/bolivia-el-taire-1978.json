@@ -81,6 +81,17 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/bolivia-el-taire-1978-portada.jpg",
+      "type": "image",
+      "title": "Resumen de la radio de Sucre, 16 de mayo de 1978",
+      "title_en": "Summary of a Sucre radio report, May 16, 1978",
+      "source": "CIA, documento 0005515665",
+      "source_en": "CIA, document 0005515665",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0005515665"
+    },
+    {
+      "role": "documento",
       "src": "https://wikileaks.org/plusd/cables/1978LAPAZ03804_d.html",
       "type": "link",
       "title": "Cable 1978LAPAZ03804 de la embajada de EE. UU. en La Paz, «Report of fallen space object» (15 de mayo de 1978)",
@@ -89,18 +100,6 @@
       "description_en": "Unclassified telegram with immediate precedence, signed by Ambassador Paul Boeker and copied to the CIA, the NSA and NASA, among others. It says that the Bolivian papers that morning, quoting a story from Salta, reported an unidentified object that had fallen from the sky and was found near Bermejo, \"egg-shaped, metal and about four meters in diameter\"; that the Bolivian Air Force planned to investigate; and it asks the agencies to shed light on what it might be, since the region had had \"more than its share of reports of UFOs\" that week. It is an electronic telegram with no facsimile; the full text is in the PlusD archive.",
       "source": "Departamento de Estado de EE. UU. (NARA, telegramas electrónicos de 1978), vía WikiLeaks PlusD",
       "source_en": "U.S. Department of State (NARA, 1978 electronic telegrams), via WikiLeaks PlusD"
-    },
-    {
-      "src": "/pursue/bolivia-el-taire-1978-esquema.png",
-      "src_en": "/pursue/bolivia-el-taire-1978-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · La prensa habló de un objeto caído en la frontera; nadie lo encontró",
-      "title_en": "Illustration · The press told of an object that fell by the border; no one found it",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

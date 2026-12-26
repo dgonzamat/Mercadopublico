@@ -82,6 +82,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/patagonia-lan081-2019-portada.jpg",
+      "type": "image",
+      "title": "Lo que describió el capitán, en el informe oficial",
+      "title_en": "What the captain described, in the official report",
+      "source": "DGAC de Chile, caso n.º 1014",
+      "source_en": "DGAC (Chile), case no. 1014",
+      "license": "© SEFAA"
+    },
+    {
+      "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2023/09/CASO-N%C2%B01014-17122019.pdf",
       "type": "link",
       "title": "Informe del SEFAA (DGAC de Chile), caso n.º 1014, Punta Arenas, 17 de diciembre de 2019",
@@ -90,18 +100,6 @@
       "description_en": "Three-page report by the official anomalous aerial phenomena section. It summarizes the Punta Arenas control report and audio, places flight LAN 081 near the BODOM waypoint, compares the first report with the captain's form, reviews the orbiting objects with Stellarium and CelesTrak and concludes that the International Space Station was most probable; it classifies the case as \"Resolved.\" A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
-    },
-    {
-      "src": "/pursue/patagonia-lan081-2019-esquema.png",
-      "src_en": "/pursue/patagonia-lan081-2019-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · El capitán vio cruzar un objeto con destellos frente a su avión",
-      "title_en": "Illustration · The captain saw a flashing object cross in front of his plane",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

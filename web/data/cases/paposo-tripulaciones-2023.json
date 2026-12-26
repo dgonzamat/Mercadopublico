@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/paposo-tripulaciones-2023-portada.jpg",
+      "type": "image",
+      "title": "Diálogo de los pilotos con el control de Iquique",
+      "title_en": "Exchange between the pilots and Iquique control",
+      "source": "DGAC de Chile, caso n.º 1931",
+      "source_en": "DGAC (Chile), case no. 1931",
+      "license": "© SEFAA"
+    },
+    {
+      "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/08/CASO-N%C2%B0-1931-06112023.pdf",
       "type": "link",
       "title": "Informe del SEFAA (DGAC de Chile), caso n.º 1931, aerovía UQ803, 6 de noviembre de 2023",
@@ -109,18 +119,6 @@
       "description_en": "Five-page report by the official anomalous aerial phenomena section. It transcribes the audio between Iquique control and flights SKU307, LXP901 and JAT007, places the three aircraft with the synchronized radar video, reconstructs the visible sky with the pass of the Tiangong station and closes the case as \"Report\" (Relato) because the objects could not be identified. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
-    },
-    {
-      "src": "/pursue/paposo-tripulaciones-2023-esquema.png",
-      "src_en": "/pursue/paposo-tripulaciones-2023-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · Tres tripulaciones avisaron de luces altas que aparecían y desaparecían",
-      "title_en": "Illustration · Three crews reported high lights that came and went",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

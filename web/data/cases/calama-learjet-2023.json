@@ -92,6 +92,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/calama-learjet-2023-portada.jpg",
+      "type": "image",
+      "title": "El aviso del piloto, según la controladora de Iquique",
+      "title_en": "The pilot’s report, as told by the Iquique controller",
+      "source": "DGAC de Chile, caso n.º 1937",
+      "source_en": "DGAC (Chile), case no. 1937",
+      "license": "© SEFAA"
+    },
+    {
+      "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/03/CASO-N%C2%B01937-25112023.pdf",
       "type": "link",
       "title": "Informe del SEFAA (DGAC de Chile), caso n.º 1937, Calama, 8 de noviembre de 2023",
@@ -100,18 +110,6 @@
       "description_en": "Four-page report by the official anomalous aerial phenomena section. It quotes the Iquique controller's report with the exchange about the solar plant, searches for the flight in traffic records, rules out that day's Starlink launch, models the sky and space traffic toward 233° and concludes that several orbiting objects could have produced what was reported. It closes it as \"Report\" (Relato), although its header says \"Resolved.\" A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
-    },
-    {
-      "src": "/pursue/calama-learjet-2023-esquema.png",
-      "src_en": "/pursue/calama-learjet-2023-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · Un piloto avisó de una luz que, según dijo, los estaba siguiendo",
-      "title_en": "Illustration · A pilot reported a light, saying it was following them",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

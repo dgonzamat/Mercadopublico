@@ -78,6 +78,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/coyhaique-carabineros-2020-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto, en el informe oficial",
+      "title_en": "The pilot’s account, in the official report",
+      "source": "DGAC de Chile, caso n.º 1101",
+      "source_en": "DGAC (Chile), case no. 1101",
+      "license": "© SEFAA"
+    },
+    {
+      "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2022/06/INFORME-CASO-N%C2%B0-1101.pdf",
       "type": "link",
       "title": "Informe del SEFAA (DGAC de Chile), caso n.º 1101, Coyhaique, 20 de abril de 2020",
@@ -86,18 +96,6 @@
       "description_en": "Two-page report by the official anomalous aerial phenomena section. It quotes the pilot's account, explains how his flight was identified from the flight plans and the passenger manifest of the other aircraft on the route, reproduces his email declining to cooperate further and closes the case as a \"Report\" (Relato) for lack of study material. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
-    },
-    {
-      "src": "/pursue/coyhaique-carabineros-2020-esquema.png",
-      "src_en": "/pursue/coyhaique-carabineros-2020-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · Un piloto de Carabineros vio una luz ovalada de color azul verde",
-      "title_en": "Illustration · A Chilean police pilot saw an oval, blue-green light",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {
