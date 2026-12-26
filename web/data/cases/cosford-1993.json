@@ -79,6 +79,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/cosford-1993-portada.jpg",
+      "type": "image",
+      "title": "Informe de la Policía de la RAF en Cosford, marzo de 1993",
+      "title_en": "RAF Police report from Cosford, March 1993",
+      "source": "The National Archives (Reino Unido), DEFE 24/2086",
+      "source_en": "The National Archives (UK), DEFE 24/2086",
+      "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/cosford-1993-defe24-2086.pdf",
       "type": "pdf",
       "title": "Expediente DEFE 24/2086: informe de la Policía de la RAF en Cosford y minutas de Sec(AS)2a del 16 y el 22 de abril de 1993",
@@ -89,18 +99,6 @@
       "source_en": "The National Archives (UK), DEFE 24/2086, pp. 57-58, 75-76 and 52-53 of the PDF; digital copy on archive.org (BritishUFOFiles)",
       "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)",
       "fallbackUrl": "https://discovery.nationalarchives.gov.uk/details/r/C11511541"
-    },
-    {
-      "src": "/pursue/cosford-1993-esquema.png",
-      "src_en": "/pursue/cosford-1993-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · la patrulla y las dos luces sobre la base",
-      "title_en": "Illustration · the patrol and the two lights over the base",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

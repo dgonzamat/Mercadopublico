@@ -119,6 +119,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/voronezh-1989-portada.jpg",
+      "type": "image",
+      "title": "Nota del servicio de prensa extranjera de EE. UU., 22 de noviembre de 1989",
+      "title_en": "U.S. foreign press note, November 22, 1989",
+      "source": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (copia de archive.org)",
+      "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/voronezh-1989-fbis-nota-prensa.pdf",
       "type": "pdf",
       "title": "FBIS, Foreign Press Note «USSR: Media Report Multitude of UFO Sightings» (22 nov 1989, 5 págs.)",
@@ -129,18 +139,6 @@
       "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0000042346"
-    },
-    {
-      "src": "/pursue/voronezh-1989-esquema.png",
-      "src_en": "/pursue/voronezh-1989-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el parque, los niños y las figuras que describieron",
-      "title_en": "Illustration · the park, the children and the figures they described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-02"

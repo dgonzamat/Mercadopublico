@@ -91,18 +91,6 @@
       "description_en": "Eight-page report by the official anomalous aerial phenomena committee, now SEFAA. It records the Santiago control note on the five crews, a radar screenshot with controller annotations, the accounts of the CC-CDY air ambulance pilot and co-pilot and of the LXP325 pilot, the La Serena weather, a sky chart and the launch data for the Chinese FY-2G satellite, which it proposes as the most probable origin. Its header carries no classification. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/la-serena-tripulaciones-2014-cz3a.jpg",
-      "type": "image",
-      "title": "Contexto · el cohete Larga Marcha 3A, el tipo que lanzó el satélite FY-2G",
-      "title_en": "Context · the Long March 3A rocket, the type that launched the FY-2G satellite",
-      "description": "Representación digital de un cohete chino Larga Marcha 3A (CZ-3A), el modelo que puso en órbita el satélite Fengyun 2G desde Xichang el 31 de diciembre de 2014 y que el comité propuso como origen de lo visto. No es una imagen del fenómeno ni del lanzamiento de ese día.",
-      "description_en": "Digital rendering of a Chinese Long March 3A (CZ-3A) rocket, the model that put the Fengyun 2G satellite into orbit from Xichang on December 31, 2014 and that the committee proposed as the origin of what was seen. It is not an image of the phenomenon or of that day's launch.",
-      "source": "CZ-3A rendering.jpg (Shujianyang) · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:CZ-3A_rendering.jpg"
     }
   ],
   "classBasis": {

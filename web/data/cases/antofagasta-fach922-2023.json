@@ -106,18 +106,6 @@
       "fallbackUrl": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/01/CASO-N%C2%B01936-24112023.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/antofagasta-fach922-2023-ckoirama.jpg",
-      "type": "image",
-      "title": "Contexto · dos objetos en órbita cruzando el cielo de Antofagasta",
-      "title_en": "Context · two orbiting objects crossing the sky over Antofagasta",
-      "description": "Exposición de cinco segundos tomada el 10 de noviembre de 2022 con el telescopio Chakana del Observatorio Ckoirama, de la Universidad de Antofagasta: las dos trazas paralelas son el satélite BlueWalker 3 y, según sus autores, el adaptador del cohete que lo lanzó, iluminados por el Sol sobre un cielo nocturno. No es una imagen de este caso; muestra, desde la misma región, cómo dos objetos en órbita pueden verse juntos.",
-      "description_en": "Five-second exposure taken on November 10, 2022 with the Chakana telescope at the Ckoirama Observatory, run by the University of Antofagasta: the two parallel trails are the BlueWalker 3 satellite and, according to its authors, the adapter of the rocket that launched it, lit by the Sun against a night sky. It is not an image of this case; it shows, from the same region, how two orbiting objects can be seen together.",
-      "source": "Earlier image of a BlueWalker 3 pass over Ckoirama Observatory (ann22033e).jpg (CLEOsat/Ckoirama Observatory/IAU CPS, E. Unda-Sanzana) · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Earlier_image_of_a_BlueWalker_3_pass_over_Ckoirama_Observatory_(ann22033e).jpg"
-    },
-    {
       "role": "documento",
       "src": "/pursue/sefaa-caso-1936-antofagasta-fach922-2023.pdf",
       "type": "pdf",

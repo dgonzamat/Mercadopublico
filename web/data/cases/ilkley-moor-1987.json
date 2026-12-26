@@ -95,6 +95,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ilkley-moor-1987-portada.jpg",
+      "type": "image",
+      "title": "Respuesta del Ministerio de Defensa británico sobre Ilkley, julio de 1988",
+      "title_en": "British Ministry of Defence reply about Ilkley, July 1988",
+      "source": "The National Archives (Reino Unido), DEFE 24/1931",
+      "source_en": "The National Archives (UK), DEFE 24/1931",
+      "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/ilkley-moor-1987-defe24-1931.pdf",
       "type": "pdf",
       "title": "Expediente DEFE 24/1931: respuestas del Ministerio de Defensa a MUFORA sobre el caso de Ilkley (julio, octubre y diciembre de 1988)",
@@ -127,18 +137,6 @@
       "description_en": "Article by Jenny Randles in the British UFO Research Association's magazine. It says the case reached her in a letter of December 3, 1987 from a former police officer who claimed to have photographed a landed UFO and a small entity on Ilkley Moor two days earlier; that the witness gave the negative to the group DIGAP; and that Peter Hough arranged photo analysis by three sources, Kodak among them, studies of the compass and the site by university departments, and a clinical psychologist's evaluation with hypnosis. It concludes that the photo's nature has been neither proved nor disproved and that the witness seems sincere.",
       "source": "UFO Times n.º 4 (BUFORA, noviembre de 1989), págs. 6-9; copia en archive.org",
       "source_en": "UFO Times no. 4 (BUFORA, November 1989), pp. 6-9; copy on archive.org"
-    },
-    {
-      "src": "/pursue/ilkley-moor-1987-esquema.png",
-      "src_en": "/pursue/ilkley-moor-1987-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · la figura que el testigo dijo haber fotografiado",
-      "title_en": "Illustration · the figure the witness said he photographed",
-      "description": "La altura, el color, la cabeza grande y los brazos largos salen del relato del testigo; el resto de la silueta es esquemático.",
-      "description_en": "The height, the color, the large head and the long arms come from the witness's account; the rest of the outline is schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",

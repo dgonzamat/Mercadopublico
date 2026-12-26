@@ -71,20 +71,6 @@
       "url": "https://www.debunker.com/texts/sts48_ufo.html"
     }
   ],
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/sts48-1991-context.jpg",
-      "type": "image",
-      "title": "La misión STS-48 del transbordador Discovery, cuyo video en órbita originó el caso",
-      "title_en": "The STS-48 Space Shuttle Discovery mission, whose in-orbit video sparked the case",
-      "source": "STS-48 crew.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASTS-48%20crew.jpg",
-      "description": "Retrato oficial de la tripulación de la misión STS-48, con trajes naranjas de lanzamiento junto a la bandera de EE. UU. y el emblema de la misión, que lleva los nombres Creighton, Reightler, Buchli, Gemar y Brown. Es una imagen de contexto: no procede del video del caso.",
-      "description_en": "Official portrait of the STS-48 crew in orange launch suits beside the U.S. flag and the mission emblem, which carries the names Creighton, Reightler, Buchli, Gemar and Brown. It is a context image: it does not come from the video in the case."
-    }
-  ],
   "classBasis": {
     "es": "James Oberg (1992): las luces de las cámaras del transbordador son estrellas, ciudades, reflejos y «restos cercanos generados por el propio transbordador»; hay «más de 50 fuentes de hielo en el transbordador, además de una fuente constante de restos», y en la secuencia famosa un destello (el disparo de un propulsor) es seguido de todas las partículas cercanas empujadas lejos del chorro y de un objeto rápido, «evidentemente hielo de combustible del RCS». Pero el análisis de Carlotto (JSE, 1995) concluye que los objetos no son restos del orbitador perturbados por un propulsor.",
     "en": "James Oberg (1992): lights on the shuttle TV cameras are stars, cities, lens spots and \"nearby shuttle-generated debris\"; there are \"more than 50 sources of ice on the shuttle, plus a steady source of debris,\" and in the famous sequence a flash (the jet firing) is followed by all nearby particles being pushed away from the jet and by a fast-moving object, \"evidently RCS fuel ice.\" But Carlotto's analysis (JSE, 1995) concludes that the objects are not orbiter-generated debris disturbed by a thruster firing.",

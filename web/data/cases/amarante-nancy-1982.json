@@ -83,18 +83,6 @@
       "description": "Informe de 73 páginas del GEPAN, el grupo de estudio de fenómenos aeroespaciales de la agencia espacial francesa (CNES), sobre la observación de un biólogo en su jardín de las afueras de Nancy. Recoge el télex de la gendarmería del día siguiente, la investigación de campo del 29 de octubre, la reconstrucción de la escena, el análisis del testimonio, el estudio experimental sobre el levantamiento de la hierba por un campo eléctrico y los análisis de los amarantos en la Universidad Paul Sabatier de Toulouse, que no fueron concluyentes. Los ficheros del GEIPAN son © CNES, por eso se enlaza y no se aloja.",
       "description_en": "A 73-page report by GEPAN, the French space agency's (CNES) unit for the study of aerospace phenomena, on a biologist's sighting in his garden on the outskirts of Nancy. It contains the gendarmerie telex of the following day, the field investigation of October 29, the reconstruction of the scene, the analysis of the testimony, the experimental study of grass being raised by an electric field and the analyses of the amaranths at Paul Sabatier University in Toulouse, which were inconclusive. GEIPAN's files are © CNES, so the report is linked rather than hosted.",
       "source": "GEIPAN (CNES) · © CNES"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/amarante-nancy-1982-context.jpg",
-      "type": "image",
-      "title": "Contexto · un amaranto en flor (Amaranthus caudatus), la especie del macizo que el testigo encontró marchito",
-      "title_en": "Context · a flowering amaranth (Amaranthus caudatus), the species in the bed the witness found withered",
-      "source": "3836 - Amaranthus caudatus (Zieramaranth).JPG · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:3836_-_Amaranthus_caudatus_(Zieramaranth).JPG",
-      "description": "Imagen de contexto: un amaranto en flor (Amaranthus caudatus), la especie del macizo que el testigo encontró marchito. No es una foto del jardín del testigo.",
-      "description_en": "Context image: a flowering amaranth (Amaranthus caudatus), the species in the bed the witness found withered. It is not a photo of the witness's garden."
     }
   ],
   "classBasis": {

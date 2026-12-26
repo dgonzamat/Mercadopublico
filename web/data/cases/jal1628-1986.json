@@ -83,6 +83,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/jal1628-1986-portada.jpg",
+      "type": "image",
+      "title": "Transcripción de la radio del vuelo 1628, publicada por la FAA",
+      "title_en": "Radio transcript of Flight 1628, released by the FAA",
+      "source": "FAA, Región de Alaska — «Selected Material Relative to the FAA Investigation of Japan Air Lines flight 1628» (5 mar 1987), copia en NICAP · pp. 41-49 y 53 del PDF",
+      "source_en": "FAA, Alaskan Region — “Selected Material Relative to the FAA Investigation of Japan Air Lines flight 1628” (Mar 5, 1987), copy on NICAP · pp. 41-49 and 53 of the PDF",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/jal1628-1986-faa-extracto.pdf",
       "type": "pdf",
       "title": "FAA, Región de Alaska · comunicado, transcripción de radio y análisis de radar del vuelo JAL 1628 (extracto)",
@@ -94,18 +104,6 @@
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://www.nicap.org/docs/861117_flight1628.pdf",
       "page": 4
-    },
-    {
-      "src": "/pursue/jal1628-1986-esquema.png",
-      "src_en": "/pursue/jal1628-1986-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · las luces delante del avión",
-      "title_en": "Illustration · the lights ahead of the plane",
-      "description": "Los tres tripulantes describieron dos grupos de luces amarillas, ámbar y verdes, primero al frente y después por la izquierda. La cantidad de luces y las distancias son esquemáticas.",
-      "description_en": "The three crew members described two clusters of yellow, amber and green lights, first ahead and then to the left. The number of lights and the distances are schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-01",

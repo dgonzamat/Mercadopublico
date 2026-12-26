@@ -97,6 +97,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/new-mexico-cattle-mutilations-1979-portada.jpg",
+      "type": "image",
+      "title": "Informe del FBI en Albuquerque, 15 de enero de 1980",
+      "title_en": "FBI report from Albuquerque, January 15, 1980",
+      "source": "FBI, expediente «Animal Mutilation» (partes 3 y 5), vía archive.org",
+      "source_en": "FBI, “Animal Mutilation” file (parts 3 and 5), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/new-mexico-cattle-mutilations-1979-fbi.pdf",
       "type": "pdf",
       "title": "Expediente del FBI «Animal Mutilation»: informe de Gabe Valdez sobre la vaca de Manuel Gómez (1976) y memorando de cierre de Albuquerque (enero de 1980), 7 págs.",
@@ -108,18 +118,6 @@
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/AnimalMutilation",
       "page": 3
-    },
-    {
-      "src": "/pursue/new-mexico-cattle-mutilations-1979-esquema.png",
-      "src_en": "/pursue/new-mexico-cattle-mutilations-1979-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · una res y los animales carroñeros",
-      "title_en": "Illustration · a cow and the scavengers",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ]
 }

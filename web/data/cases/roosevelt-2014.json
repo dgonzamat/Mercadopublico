@@ -299,18 +299,6 @@
       "source_en": "U.S. Office of the Director of National Intelligence (ODNI)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/roosevelt-2014-context.jpg",
-      "type": "image",
-      "title": "Contexto · el portaaviones USS Theodore Roosevelt, cuyos pilotos registraron los objetos (Gimbal/GoFast)",
-      "title_en": "Context · the carrier USS Theodore Roosevelt, whose pilots recorded the objects (Gimbal/GoFast)",
-      "source": "USS Theodore Roosevelt at sea.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AUSS%20Theodore%20Roosevelt%20at%20sea.jpg",
-      "description": "Fotografía del portaaviones USS Theodore Roosevelt navegando con su ala aérea en cubierta. El escuadrón VFA-11, cuyos pilotos registraron los contactos desde 2014 y del que salieron los videos GIMBAL y GOFAST, formaba parte de esa ala aérea.",
-      "description_en": "Photograph of the carrier USS Theodore Roosevelt under way with its air wing on deck. Squadron VFA-11, whose pilots logged the contacts from 2014 and from which the GIMBAL and GOFAST videos came, was part of that air wing."
     }
   ],
   "evidenceReviewed": "2026-12-11",

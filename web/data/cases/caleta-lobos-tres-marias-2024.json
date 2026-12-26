@@ -81,18 +81,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/caleta-lobos-tres-marias-2024-orion.jpg",
-      "type": "image",
-      "title": "Contexto · el cinturón de Orión, las Tres Marías, sobre el desierto de Atacama",
-      "title_en": "Context · Orion's Belt, the Three Marys, over the Atacama Desert",
-      "description": "El telescopio VST del Observatorio Paranal, cerca de la costa de Antofagasta, bajo la Vía Láctea: a la izquierda, Betelgeuse, Bellatrix y las tres estrellas en línea del cinturón de Orión, que en Chile se llaman las Tres Marías. Es el sector del cielo que usó como referencia el comandante del ARG1364; no es una imagen de este caso.",
-      "description_en": "The VST telescope at Paranal Observatory, near the Antofagasta coast, under the Milky Way: on the left, Betelgeuse, Bellatrix and the three aligned stars of Orion's Belt, known in Chile as the Three Marys. It is the sector of the sky the ARG1364 captain used as a reference; it is not an image of this case.",
-      "source": "Orion Watches over Paranal - potw2009a.jpg (ESO/Y. Beletsky) · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Orion_Watches_over_Paranal_-_potw2009a.jpg"
-    },
-    {
       "role": "documento",
       "src": "/pursue/sefaa-caso-1984-caleta-lobos-2024.pdf",
       "type": "pdf",

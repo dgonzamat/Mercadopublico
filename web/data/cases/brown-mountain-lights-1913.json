@@ -80,6 +80,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/brown-mountain-lights-1913-portada.jpg",
+      "type": "image",
+      "title": "Mapa del Servicio Geológico con el origen de las luces",
+      "title_en": "U.S. Geological Survey map showing where the lights came from",
+      "source": "U.S. Geological Survey, Circular 646 (1971), pubs.usgs.gov",
+      "license": "Dominio público (obra del Gobierno de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/brown-mountain-lights-1913-usgs-circular-646.pdf",
       "type": "pdf",
       "title": "Mansfield, «Origin of the Brown Mountain Light in North Carolina» · USGS Circular 646 (extracto)",
@@ -90,18 +99,6 @@
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://pubs.usgs.gov/circ/1971/0646/report.pdf",
       "page": 6
-    },
-    {
-      "src": "/pursue/brown-mountain-lights-1913-esquema.png",
-      "src_en": "/pursue/brown-mountain-lights-1913-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · las luces de la montaña, un tren y un auto",
-      "title_en": "Illustration · the mountain lights, a train and a car",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",

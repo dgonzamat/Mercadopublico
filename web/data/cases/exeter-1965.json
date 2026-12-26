@@ -84,6 +84,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/exeter-1965-portada.jpg",
+      "type": "image",
+      "title": "Tarjeta de Blue Book del caso de Exeter",
+      "title_en": "Blue Book record card for the Exeter case",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/exeter-1965-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Exeter (septiembre de 1965): tarjeta, informe de la base de Pease, declaraciones de los tres testigos, carta de los patrulleros y respuestas de la Fuerza Aérea, 12 págs.",
@@ -94,18 +104,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1965-09-9373271-Exeter-NewHampshire"
-    },
-    {
-      "src": "/pursue/exeter-1965-esquema.png",
-      "src_en": "/pursue/exeter-1965-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · los tres testigos y las luces rojas",
-      "title_en": "Illustration · the three witnesses and the red lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

@@ -81,18 +81,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/copiapo-chamonate-2022-antares.jpg",
-      "type": "image",
-      "title": "Contexto · el lanzamiento del Antares con la nave Cygnus NG-18, isla Wallops, 7 de noviembre de 2022",
-      "title_en": "Context · the launch of Antares with the Cygnus NG-18 craft, Wallops Island, 7 November 2022",
-      "description": "Fotografía de la NASA del despegue del cohete Antares de Northrop Grumman a las 05:32 hora de la costa este de Estados Unidos, unas 17 horas antes de que las tripulaciones vieran las luces sobre Atacama. Es el lanzamiento que el SEFAA consideró posible origen de lo que vieron las tripulaciones. No es una imagen del fenómeno.",
-      "description_en": "NASA photograph of the lift-off of Northrop Grumman's Antares rocket at 05:32 US Eastern time, about 17 hours before the crews saw the lights over Atacama. It is the launch that SEFAA considered a possible origin of what the crews saw. It is not an image of the phenomenon.",
-      "source": "Antares CRS-18 Launch.jpg (NASA/Terry Zaperach, NASA Goddard Space Flight Center) · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Antares_CRS-18_Launch.jpg"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/10/CASO-N%C2%B0-1838-08112022-2.pdf",
       "type": "link",

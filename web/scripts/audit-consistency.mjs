@@ -517,6 +517,7 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "uruguay-luces-starlink-2026": "las fotos y videos de los vecinos son de prensa y redes, sin licencia libre; el resumen de la Fuerza Aérea solo se conoce por la prensa; Commons sin resultados (26 dic 2026)",
   "jenglot-2009": "las figuras del artículo son © Penerbit USM («For permission, please email»), sin licencia libre, y no muestran los jenglots enteros; las fotos de prensa y blogs no tienen licencia; Commons y Openverse sin resultados (22 dic 2026)",
   "bulawayo-1985": "la única fuente es el boletín de BUFORA n.º 21 (1986), con derechos; no se conoce documento oficial publicado de la Fuerza Aérea de Zimbabue ni hemeroteca accesible de The Herald o The Chronicle; archive.org seco",
   "colombia-globo-2023": "la FAC solo publicó un comunicado de texto con su escudo y su sitio prohíbe la reproducción; el Pentágono no difundió imagen del globo sobre Latinoamérica; DVIDS, Commons y archive.org secos",
@@ -1837,7 +1838,6 @@ if (fs.existsSync(regionsPath)) {
     "NASA-UAP-D020_Gemini-5-Technical-Debriefing_Part2_1965.pdf",
     "NASA-UAP-D021_Gemini-7-Technical-Debriefing_1965.pdf",
     "NASA-UAP-Independent-Study-Team-Final-Report-2023.pdf",
-    "USG-UAP-D002-Interagency_Correspondence_Concerning_Space_Fragments-1962_1964.pdf",
     "NASA-UAP-D022_Gemini-9-Debriefing_1966.pdf",
     "USG-UAP-D001_Congress-WhiteHouse-UFO-Correspondence_1998.pdf",
   ]);
@@ -2372,6 +2372,45 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // del dueño): el papel ya no la manda al final. La posición real la mide qa-relato.
   const detalle = fs.readFileSync(path.join(root, "app", "cases", "[slug]", "page.tsx"), "utf8");
   if (!/isCryptidPage \? withLeadImage\(/.test(detalle) || !/<LeadImage /.test(detalle)) record("ERROR", "app/cases/[slug]/page.tsx", 0, "E53 imagen inicial: la ficha de críptido ya no abre con su imagen bajo el título (withLeadImage + LeadImage).");
+  // Lo real va antes que el dibujo (26 dic 2026, decisión del dueño): una ficha
+  // UAP no lleva dibujo hecho con código si tiene una imagen real o un documento
+  // alojado del que sacar una página (`<id>-portada.jpg`). Las excepciones llevan
+  // su porqué; si la ficha gana imagen o pierde el dibujo, se sacan de aquí.
+  const DIBUJO_CON_DOCUMENTO = {
+    "lakenheath-bentwaters-1956": "el escaneo del expediente es casi ilegible",
+    "langley-drones-2023": "actas del Senado: la portada no nombra el caso",
+    "kuwait-oil-fields-1978": "cable transcrito en texto plano, sin original escaneado",
+    "genkai-nuclear-2025": "actas de la Dieta en texto corrido",
+    "virginia-coast-swarm-2025": "informe anual de AARO: la portada no nombra el caso",
+    "maury-island-1947": "secciones generales del expediente del FBI, sin una página del caso elegida",
+    "kecksburg-1965": "carpetas generales sobre fragmentos espaciales, sin una página del caso",
+    "varginha-1996": "carta de un congresista escrita treinta años después",
+    "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
+  };
+  const conDibujo = uapCases.filter((c) => (c.documents || []).some(esIlustracion));
+  const tapaReal = conDibujo.filter((c) =>
+    c.primaryDocument || c.documents.some((d) => (d.type === "image" && !esIlustracion(d)) || (d.type === "pdf" && !DIBUJO_CON_DOCUMENTO[c.id])));
+  if (tapaReal.length) record("ERROR", "data/cases", 0, `E53 dibujo en lugar de material real: ${tapaReal.length} ficha(s) — ${tapaReal.slice(0, 5).map((c) => c.id).join(", ")}${tapaReal.length > 5 ? "…" : ""}. Quita el \`-esquema.png\` y abre con la imagen real o con una página del documento (\`<id>-portada.jpg\`, role documento).`);
+  const sobran = Object.keys(DIBUJO_CON_DOCUMENTO).filter((id) => !conDibujo.some((c) => c.id === id && c.documents.some((d) => d.type === "pdf")));
+  // Fotos genéricas (decisión del dueño, 26 dic 2026: «las imágenes deben ser del
+  // suceso, no genéricas»): ni el buque, ni el monumento, ni el retrato, ni la
+  // causa probable. Una imagen `contexto` solo se admite si es del propio suceso.
+  const CONTEXTO_DEL_SUCESO = {
+    "1998-ky26-2026": "el propio objeto a escala",
+    "apollo12-streaks-1969": "placas de la misión publicadas por la NASA para el caso",
+    "colorado-springs-mach-triangle-2023": "representación del objeto hecha por el FBI",
+    "dark-triangle-lights-2011": "representación del objeto hecha por el FBI",
+    "eagle-river-1961": "la casa del testigo, fotografiada para el expediente",
+    "gemini4-mcdivitt-1965": "fotografía tomada en esa misión",
+    "glenn-fireflies-1962": "cámara a bordo de ese vuelo",
+    "loch-raven-1958": "el puente del suceso, fotografiado por la Fuerza Aérea para el expediente",
+    "mainbrace-1952": "las maniobras del suceso, en esas fechas",
+  };
+  const genericas = uapCases.filter((c) => !CONTEXTO_DEL_SUCESO[c.id] && (c.primaryDocument?.role === "contexto" || c.featuredDoc?.role === "contexto"
+    || (c.documents || []).some((d) => d.type === "image" && d.role === "contexto" && !esIlustracion(d))));
+  if (genericas.length) record("ERROR", "data/cases", 0, `E53 foto genérica: ${genericas.length} ficha(s) — ${genericas.slice(0, 5).map((c) => c.id).join(", ")}${genericas.length > 5 ? "…" : ""}. Las imágenes deben ser del suceso: quítala, o añádela a CONTEXTO_DEL_SUCESO con su porqué si lo es.`);
+  if (sobran.length) record("WARN", "scripts/audit-consistency.mjs", 0, `E53 DIBUJO_CON_DOCUMENTO: ${sobran.join(", ")} ya no necesita excepción; sácala de la lista.`);
+  if (!/export function withCaseLeadImage[\s\S]*?v\.paper\.find\([\s\S]*?-esquema/.test(fs.readFileSync(path.join(root, "lib", "caseVisuals.ts"), "utf8"))) record("ERROR", "lib/caseVisuals.ts", 0, "E53 imagen inicial: withCaseLeadImage ya no busca la imagen real antes que el dibujo.");
   if (sinPapel.length) record("ERROR", "data/cases", 0, `E53 elemento visual sin papel: ${sinPapel.length} sin \`role\` válido (prueba | documento | contexto): ${sinPapel.slice(0, 5).join(", ")}${sinPapel.length > 5 ? "…" : ""}.`);
 }
 

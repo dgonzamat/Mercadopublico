@@ -97,6 +97,8 @@ export interface DocEmbed {
   /** Versión inglesa de una imagen con texto propio (los esquemas hechos con código). */
   src_en?: string;
   role?: VisualRole;
+  /** `false`: documento que no debe abrir la ficha (una carátula en blanco). */
+  lead?: false;
   /** "link": documento sin copia embebible (solo existe en el sitio del
    *  emisor o en Commons). Se muestra como tarjeta con su descripción y un
    *  enlace al original; no cuenta como visual del caso. */

@@ -209,16 +209,6 @@
     "nohumano_abierto": 0.11,
     "indet": 0.15
   },
-  "primaryDocument": {
-    "role": "contexto",
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Skinwalker_Ranch_(10393732103).jpg?width=800",
-    "alt": "Letreros de «prohibido el paso» a la entrada del Skinwalker Ranch, Utah.",
-    "caption": "Entrada del Skinwalker Ranch en el condado de Uintah, Utah, foco del programa AAWSAP financiado por la DIA (2008–2010) y de tres décadas de medición instrumentada.",
-    "caption_en": "Entrance to Skinwalker Ranch in Uintah County, Utah, focus of the DIA-funded AAWSAP program (2008–2010) and of three decades of instrumented measurement.",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "href": "https://commons.wikimedia.org/wiki/File:Skinwalker_Ranch_(10393732103).jpg"
-  },
   "seoTitle": "Skinwalker Ranch: AAWSAP, experimentos de campo y AARO",
   "seoDescription": "El programa AAWSAP del DoD en Skinwalker Ranch (38 DIRDs, USD 22M vía DIA), las tres campañas de experimentos instrumentados (NIDS, BAASS, History) con sus resultados, y la revisión del AARO Historical Record Report (Vol. 1, 2024). Fuentes primarias.",
   "seoTitle_en": "AARO Historical Record Report — AAWSAP & Skinwalker Ranch",
@@ -238,16 +228,13 @@
   ],
   "documents": [
     {
-      "src": "/pursue/aawsap-skinwalker-2008-esquema.png",
-      "src_en": "/pursue/aawsap-skinwalker-2008-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/aawsap-skinwalker-2008-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el rancho bajo vigilancia",
-      "title_en": "Illustration · the ranch under watch",
-      "description": "La empresa vigiló el rancho las 24 horas desde agosto de 2009 y visitó la zona con cámaras. La casa y la cámara son esquemáticas.",
-      "description_en": "The company watched the ranch around the clock from August 2009 and surveyed the area with cameras. The house and the camera are schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Criatura que describió un testigo, dibujada para el informe, abril de 2010",
+      "title_en": "Creature described by a witness, drawn for the report, April 2010",
+      "source": "BAASS, DOW-UAP-D174 (PURSUE Release 07)",
+      "license": "Publicado por el Departamento de Guerra (PURSUE Release 07) · informe de un contratista (BAASS): la exención del 17 USC §105 para obras del Gobierno no está garantizada"
     },
     {
       "role": "documento",
