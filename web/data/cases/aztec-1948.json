@@ -103,16 +103,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/aztec-1948-esquema.png",
-      "src_en": "/pursue/aztec-1948-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/aztec-1948-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el choque inventado cerca de Aztec",
-      "title_en": "Illustration · the made-up crash near Aztec",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "El memorando del FBI que recogió el rumor, 22 de marzo de 1950",
+      "title_en": "The FBI memo that passed on the rumor, March 22, 1950",
+      "source": "FBI, vía archive.org",
+      "source_en": "FBI, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/hottel-memo"
     },
     {
       "role": "documento",

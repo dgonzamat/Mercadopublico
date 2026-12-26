@@ -117,16 +117,15 @@
   "evidenceReviewed": "2026-10-14",
   "documents": [
     {
-      "src": "/pursue/portage-county-1966-esquema.png",
-      "src_en": "/pursue/portage-county-1966-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/portage-county-1966-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · Dos policías persiguieron la luz unos 138 kilómetros antes del alba",
-      "title_en": "Illustration · Two deputies chased the light for some 86 miles before dawn",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "El objeto, dibujado por un testigo en el cuestionario de la Fuerza Aérea",
+      "title_en": "The object, drawn by a witness on the Air Force questionnaire",
+      "source": "Project Blue Book, vía archive.org (p. 30)",
+      "source_en": "Project Blue Book, via archive.org (p. 30)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1966-04-7104469-Ravenna-Mantua-Ohio"
     }
   ]
 }

@@ -219,6 +219,18 @@ Las seis fotos solo circulan en las láminas del Informe Condon, cuyo derecho de
 - Antes de alojar un extracto se revisa página a página y se tapa todo dato personal que el propio expediente trate como reservado; la descripción del documento lo dice.
 - No se enlaza ninguna fuente que identifique a una persona cuyo nombre tacha el expediente.
 
+### Registro (NO re-buscar) · material real para las fichas que abrían con dibujo (26 dic 2026)
+
+De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen o un documento del suceso. **Dónde apareció**: Blue Book en archive.org (Kecksburg, exp. 10129, dos fotos; Flatwoods; Portage County, dibujo del cuestionario; Hill; Labrador; Mainbrace), FBI (`hottel-memo` para Aztec; `fbi-ufo-files`, parte 3, para la isla Maury), CIA (0000015481 para Vernon; `5166d49399326091c6a6054c` para Finlandia), DTRA vía governmentattic.org (`DTRAphalanxRptsUAS2024.pdf`, pp. 200–203, Nueva Jersey), Nueva Zelanda (`NewZealandUFO`, AIR 1080/6/897 vol. 1, p. 157, Kaikōura), Brasil (IPM 908/1997, Varginha), Reino Unido (DEFE 24/2043/1 para Broad Haven y 24/2056/1 para Todmorden), Scientific American de 1886 (Maracaibo) y un cuadro del video de STS-48 (`pin3-sts48-turn`: la imagen es de la NASA, la copia no es oficial).
+
+**Cuidado con**: las fotos de radar de Kaikōura (pp. 144–146) son del 8 ene 1979, de la investigación, no del suceso; la primera página del PDF de Flatwoods es de otro caso (Fort Worth); el informe de la DTRA es de diciembre de 2024 y no sirve para Langley 2023; la p. 10 de los autos de Varginha muestra a una persona identificable.
+
+**Visto y no usado**: Quarouble (CIA 0005516194, p. 3): la frase útil son tres líneas ilegibles en un celular y las anteriores dan datos de salud del testigo. Mosul: solo una imagen filtrada. Minsk 1984: traducción de *Trud*, con derechos.
+
+**Seco**: sin expediente en Blue Book, Spitsbergen, Orange, Florencia, Tananarive, Trancas, Bogotá, Haynesville, Ashland, Westall, Congo, Itaipú y West Freugh; en los 384 documentos de la CIA con OVNI en el título, Spitsbergen, Tananarive, Oloron, Florencia, Valentich, Hessdalen, Greifswald y Emilcin (el de Moravia es de 1991, no de Vranov); en los DEFE 24, Livingston, Berwyn (solo peticiones posteriores) y West Freugh (un artículo posterior). Commons y Openverse dieron 429 y quedaron sin barrer.
+
+**Pendiente de una decisión del dueño**: Falcon Lake (`CanadaUFO`, parte 17, pp. 246 y 270–277, dibujo del objeto y fotos oficiales del lugar, lo que corrige el «no hay nada que alojar» del 13 nov), Shag Harbour (parte 17, pp. 35–36), Falconbridge (parte 9, pp. 125–126), Langenburg (parte 7, pp. 271–273) y Clarenville (parte 13, pp. 270–271), porque el 19 nov los extractos canadienses pasaron a enlace.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».

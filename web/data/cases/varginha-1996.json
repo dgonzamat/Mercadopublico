@@ -152,16 +152,14 @@
   ],
   "documents": [
     {
-      "src": "/pursue/varginha-1996-esquema.png",
-      "src_en": "/pursue/varginha-1996-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/varginha-1996-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · las tres jóvenes y la figura junto al muro",
-      "title_en": "Illustration · the three young women and the figure by the wall",
-      "description": "Las jóvenes hablaron de una criatura agachada junto a un muro; la investigación militar de 1997 consideró más probable que fuera un vecino del barrio. Siluetas esquemáticas.",
-      "description_en": "The young women spoke of a creature crouching by a wall; the 1997 military inquiry found it more likely to have been a local man. The outlines are schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Un militar niega ante el Ejército haber retirado una criatura, 13 de marzo de 1997",
+      "title_en": "A soldier denies to the Army having removed a creature, March 13, 1997",
+      "source": "Ejército de Brasil, investigación de 1997, vía archive.org",
+      "source_en": "Brazilian Army, 1997 inquiry, via archive.org",
+      "license": "Documento oficial público (Lei 9.610, art. 8.º, IV)"
     },
     {
       "role": "documento",

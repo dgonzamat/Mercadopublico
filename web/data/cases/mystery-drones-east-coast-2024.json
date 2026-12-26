@@ -130,16 +130,15 @@
   "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "src": "/pursue/mystery-drones-east-coast-2024-esquema.png",
-      "src_en": "/pursue/mystery-drones-east-coast-2024-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/mystery-drones-east-coast-2024-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · Miles de avisos de drones de noche en Nueva Jersey y la costa este",
-      "title_en": "Illustration · Thousands of reports of drones at night in New Jersey and the East Coast",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Informe militar de los drones detectados cerca de la estación naval Earle, 8 al 13 de diciembre de 2024",
+      "title_en": "Military report on drones detected near Naval Weapons Station Earle, December 8 to 13, 2024",
+      "source": "Agencia de Reducción de Amenazas de Defensa (DTRA), p. 201",
+      "source_en": "Defense Threat Reduction Agency (DTRA), p. 201",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://www.governmentattic.org/59docs/DTRAphalanxRptsUAS2024.pdf"
     }
   ]
 }

@@ -102,16 +102,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/finland-ghost-rockets-1946-esquema.png",
-      "src_en": "/pursue/finland-ghost-rockets-1946-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/finland-ghost-rockets-1946-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · la luz con estela sobre Helsinki",
-      "title_en": "Illustration · the light with its trail over Helsinki",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Memorando para el presidente de EE. UU. sobre los «cohetes fantasma», 22 de agosto de 1946",
+      "title_en": "Memo to the U.S. president on the “ghost rockets,” August 22, 1946",
+      "source": "Inteligencia central de EE. UU., vía archive.org",
+      "source_en": "U.S. central intelligence, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/cia-readingroom-document-5166d49399326091c6a6054c"
     }
   ],
   "classBasis": {
