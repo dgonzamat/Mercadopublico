@@ -16,7 +16,7 @@ import { ResearcherAvatar } from "@/components/ResearcherAvatar";
 import { researchersForCase } from "@/lib/researcherCases";
 import { DocumentsViewer, LeadImage } from "@/components/DocumentsViewer";
 import { RegionMap } from "@/components/RegionMap";
-import { caseShareImage, caseVisuals, withLeadImage } from "@/lib/caseVisuals";
+import { caseShareImage, caseVisuals, withCaseLeadImage, withLeadImage } from "@/lib/caseVisuals";
 import { caseDates } from "@/lib/seoData";
 import { splitLead } from "@/lib/splitLead";
 import { Eyebrow, H1, Caption } from "@/lib/typography";
@@ -278,7 +278,7 @@ export async function CaseDetailPage(
   const hasNarrative = Boolean(c.whatHappened || c.whyMatters);
   // En un críptido la primera imagen abre la ficha, bajo el título: en 45 de 69
   // quedaba a más de tres pantallas, después de las fuentes (dic 2026).
-  const { lead, ...visuals } = isCryptidPage ? withLeadImage(caseVisuals(c)) : { lead: undefined, ...caseVisuals(c) };
+  const { lead, ...visuals } = isCryptidPage ? withLeadImage(caseVisuals(c)) : withCaseLeadImage(caseVisuals(c));
   const hasEvidence = Boolean(c.evidence && c.evidence.length > 0);
   const hasSources = Boolean(c.sources && c.sources.length > 0);
   const hasRichContent = hasNarrative || hasEvidence || hasSources;

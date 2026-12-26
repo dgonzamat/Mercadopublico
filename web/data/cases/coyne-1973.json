@@ -103,16 +103,16 @@
       "fallbackUrl": "https://www.nicap.org/docs/coynefoiadoc1.jpg"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/coyne-1973-context.png",
+      "src": "/pursue/coyne-1973-esquema.png",
+      "src_en": "/pursue/coyne-1973-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un Bell UH-1 Iroquois, el tipo de helicóptero del caso Coyne",
-      "title_en": "Context · a Bell UH-1 Iroquois, the helicopter type of the Coyne case",
-      "source": "Bell UH-1 Iroquois 3-view line drawing.png · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABell%20UH-1%20Iroquois%203-view%20line%20drawing.png",
-      "description": "Dibujo de tres vistas (desde arriba, de frente y de perfil) de un helicóptero Bell UH-1 Iroquois, el mismo tipo de aparato que el UH-1H 68-15444 de la tripulación de Coyne. Sirve de referencia; no es una imagen del suceso.",
-      "description_en": "Three-view line drawing (top, front and side) of a Bell UH-1 Iroquois helicopter, the same type of aircraft as the UH-1H 68-15444 flown by Coyne's crew. It is for reference; it is not an image of the incident."
+      "role": "contexto",
+      "title": "Ilustración · la altitud del helicóptero durante el encuentro",
+      "title_en": "Illustration · the helicopter's altitude during the encounter",
+      "description": "Las altitudes de 2.500, 1.700 y 3.500 pies salen del informe que firmaron los cuatro tripulantes; la de 3.800, de la reconstrucción de Jennie Zeidman. El eje horizontal ordena los hechos y no mide el tiempo.",
+      "description_en": "The altitudes of 2,500, 1,700 and 3,500 feet come from the report signed by the four crew members; the 3,800 figure comes from Jennie Zeidman's reconstruction. The horizontal axis shows the order of events, not elapsed time.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-28",

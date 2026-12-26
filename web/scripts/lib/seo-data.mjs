@@ -87,7 +87,7 @@ export function imageSize(buf) {
 export function localImageDims(webDir, entries) {
   const dims = {};
   for (const c of entries) {
-    const srcs = [c.primaryDocument?.url, ...(c.documents ?? []).filter((d) => d.type === "image").map((d) => d.src)];
+    const srcs = [c.primaryDocument?.url, ...(c.documents ?? []).filter((d) => d.type === "image").flatMap((d) => [d.src, d.src_en])];
     for (const src of srcs) {
       if (!src || !src.startsWith("/") || dims[src]) continue;
       try {

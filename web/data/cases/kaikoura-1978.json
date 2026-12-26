@@ -94,16 +94,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/kaikoura-1978-context.jpg",
+      "src": "/pursue/kaikoura-1978-esquema.png",
+      "src_en": "/pursue/kaikoura-1978-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Kaikōura (Nueva Zelanda), donde el avión de carga filmó las luces",
-      "title_en": "Context · Kaikōura (New Zealand), where the cargo plane filmed the lights",
-      "source": "Kaikōura Peninsula coast, New Zealand (52385942035).jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AKaik%C5%8Dura%20Peninsula%20coast%2C%20New%20Zealand%20(52385942035).jpg",
-      "description": "La costa de Kaikōura, en el nordeste de la Isla Sur de Nueva Zelanda, frente a la cual las tripulaciones vieron las luces en diciembre de 1978. Fotografía de contexto del lugar, no del suceso.",
-      "description_en": "The Kaikōura coast, in the north-east of New Zealand's South Island, off which the aircrews saw the lights in December 1978. A context photograph of the place, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · la dirección de la luz filmada y la de la salida de Venus",
+      "title_en": "Illustration · the direction of the filmed light and of the rising Venus",
+      "description": "Vista desde arriba. La separación de 40 a 60 grados y los 50 minutos salen del cálculo con las efemérides de Venus que resume el relato. El rumbo del avión es aproximado.",
+      "description_en": "Seen from above. The 40-to-60-degree gap and the 50 minutes come from the calculation with the Venus ephemeris described in the account below. The aircraft's heading is approximate.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     },
     {
       "role": "documento",

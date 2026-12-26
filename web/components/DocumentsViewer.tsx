@@ -201,11 +201,12 @@ function DocCredit({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
  *  archivo entero. Una de contexto conserva su aviso: no registra el suceso. */
 export function LeadImage({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
   const title = locale === "es" ? doc.title : doc.title_en ?? doc.title;
+  const src = locale === "en" ? doc.src_en ?? doc.src : doc.src;
   return (
     <figure className="space-y-2">
-      <a href={doc.src} target="_blank" rel="noopener noreferrer" className="block">
+      <a href={src} target="_blank" rel="noopener noreferrer" className="block">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={doc.src} alt={title} {...imageDims(doc.src)} fetchPriority="high" className="mx-auto h-auto max-h-96 w-auto max-w-full border border-text/15 bg-surface-2 md:max-h-[30rem]" />
+        <img src={src} alt={title} {...imageDims(src)} fetchPriority="high" className="mx-auto h-auto max-h-96 w-auto max-w-full border border-text/15 bg-surface-2 md:max-h-[30rem]" />
       </a>
       <figcaption className="space-y-1">
         {visualRole(doc) === "contexto" && (
