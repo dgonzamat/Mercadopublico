@@ -1,0 +1,151 @@
+{
+  "id": "hawai-reentrada-1966",
+  "num": 856,
+  "name": "Hawái · luces en llamas vistas desde un barco, aviones y tierra",
+  "name_en": "Hawaii · flaming lights seen from a ship, aircraft and land",
+  "seoTitle": "Hawái 1966: los objetos en llamas eran restos de un cohete",
+  "seoTitle_en": "Hawaii 1966: the flaming objects were rocket debris",
+  "seoDescription": "Un barco de la Marina, un piloto de Qantas y otros testigos vieron objetos en llamas sobre Hawái en 1966. Eran restos del cohete de la misión Gemini 9.",
+  "seoDescription_en": "A Navy ship, a Qantas captain and others saw flaming objects over Hawaii in 1966. They were debris from the rocket used for the Gemini 9 mission.",
+  "year_start": 1966,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 22.0,
+    "lng": -159.5,
+    "place": "Kauai, Honolulu y el océano al noroeste, Hawái",
+    "place_en": "Kauai, Honolulu and the ocean to the northwest, Hawaii",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "reentrada",
+  "posterior": {
+    "mundano_natural": 0.97,
+    "humana_clasificada": 0,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0,
+    "indet": 0.03
+  },
+  "probability": 3,
+  "summary": "La noche del 29 de junio de 1966, varios objetos en llamas cruzaron el cielo de Hawái. Los vieron dos marinos del buque USNS Longview, un capitán de Qantas, un teniente coronel de la Guardia Nacional Aérea y gente de Kauai, y el radar de un avión registró una línea continua. La Fuerza Aérea los tomó primero por meteoros. En agosto, su red de vigilancia espacial confirmó que eran restos de un cohete ligado a la misión Gemini 9 que se deshacían al volver a la atmósfera.",
+  "summary_en": "On the night of June 29, 1966, several flaming objects crossed the sky of Hawaii. They were seen by two sailors on the ship USNS Longview, a Qantas captain, an Air National Guard lieutenant colonel and people on Kauai, and an aircraft's radar recorded one continuous line. The Air Force first took them for meteors. In August, its space tracking network confirmed that they were pieces of a rocket tied to the Gemini 9 mission, breaking up as they came back into the atmosphere.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/hawai-reentrada-1966-mensaje.jpg",
+      "type": "image",
+      "title": "El mensaje con lo que vio el buque Longview",
+      "title_en": "The message with what the Longview saw",
+      "description": "Segunda página del mensaje de la 326.ª División Aérea, enviado unas nueve horas y media después. Cuenta que el objeto pareció estallar con un destello y siguió como una sola luz, con un grupo de luces menores detrás. Las tachaduras son marcas de clasificación del original.",
+      "description_en": "Second page of the message from the 326th Air Division, sent about nine and a half hours later. It says the object appeared to explode with a bright flash and went on as a single light, with a group of lesser lights behind. The black marks are classification markings struck out in the original.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1966-06-8281866 (p. 3)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1966-06-8281866 (p. 3)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/hawai-reentrada-1966-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente completo: dos mensajes, la tarjeta y la comprobación",
+      "title_en": "The full file: two messages, the card and the check",
+      "description": "Ocho páginas. Tarjeta del caso (p. 1), mensaje con los avisos de pilotos y vecinos (pp. 2 a 4), mensaje con el del buque (pp. 5 a 7) y nota del 15 de agosto de 1966 sobre la consulta a la red de vigilancia espacial (p. 8). El original tacha los nombres de los vecinos de Kauai.",
+      "description_en": "Eight pages. Case card (p. 1), message with the reports from pilots and residents (pp. 2 to 4), message with the ship's report (pp. 5 to 7) and note of August 15, 1966, on the check with the space tracking network (p. 8). The original blacks out the names of the Kauai residents.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1966-06-8281866",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1966-06-8281866",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/hawai-reentrada-1966-atda.jpg",
+      "type": "image",
+      "title": "El blanco de acoplamiento que puso en órbita ese cohete",
+      "title_en": "The docking target that rocket put into orbit",
+      "description": "El ATDA fotografiado desde la nave Gemini 9 en junio de 1966, con la cubierta a medio abrir. No es lo que se vio sobre Hawái: lo que caía era el cohete que lo había lanzado.",
+      "description_en": "The ATDA photographed from the Gemini 9 spacecraft in June 1966, with its cover half open. It is not what was seen over Hawaii: what was falling was the rocket that had launched it.",
+      "source": "NASA, foto S66-37966",
+      "source_en": "NASA, photo S66-37966",
+      "license": "Dominio público · NASA"
+    }
+  ],
+  "whatHappened": "El 1 de junio de 1966, un cohete Atlas despegó de Florida con un aparato llamado ATDA. Era un blanco de repuesto al que debía acoplarse la nave tripulada Gemini 9. El aparato quedó en órbita, y también el cuerpo vacío del cohete, un cilindro de unos veinte metros de largo. A mediados de mes ese cuerpo se rompió en decenas de pedazos, por una causa que nunca se aclaró, y los pedazos fueron cayendo durante unas dos semanas.\n\nLa noche del 29 de junio, a las 21:48, el USNS Longview navegaba a más de 500 kilómetros al oeste-noroeste de Kauai. Era un buque de la Marina dedicado a seguir misiles y naves espaciales. El vigía de proa vio una luz al oeste, a poca altura. Entre cinco y diez segundos después, el objeto pareció estallar con un destello, sin ruido y sin que se viera caer nada.\n\nEl vigía avisó al puente y el primer oficial siguió el objeto con binoculares. Era ya una sola luz con una estela corta, y detrás iba un grupo de luces menores que mantenían entre sí la misma separación. Lo perdieron cerca del horizonte, hacia el este-sureste, tras dos minutos y medio o tres. A los dos les pareció demasiado rápido para un avión y demasiado lento para un meteoro.\n\nHacia las 22:00 llegaron avisos desde las islas. Los dieron el teniente coronel Duncan, del grupo de caza 154 de la Guardia Nacional Aérea de Hawái, el capitán McRae, del vuelo 531 de Qantas, y personas de Kauai cuyos nombres están tachados. Hablaban de trazos rojos que dejaban fuego detrás, muy altos y más rápidos que cualquier avión. Unos contaron entre cinco y ocho y otros, doce. Parecían ir en formación.\n\nEl radar de un avión también captó algo: una línea continua que cruzó la pantalla con rumbo 110 grados, hacia el este-sureste. El mensaje no dice qué avión era.\n\nLa división aérea de Hawái transmitió esos avisos menos de una hora y media después, con una primera identificación provisional: una lluvia de meteoros. El 15 de agosto, Project Blue Book, la oficina de la Fuerza Aérea que estudiaba estos casos, consultó a la red de vigilancia espacial, la SPADATS. La respuesta fue que a esa hora y en esa zona se había roto en varios pedazos, al volver a la atmósfera, un cohete ligado a la Gemini 9.",
+  "whatHappened_en": "On June 1, 1966, an Atlas rocket took off from Florida with a craft called the ATDA. It was a backup target for the crewed Gemini 9 spacecraft to dock with. The craft reached orbit, and so did the empty body of the rocket, a cylinder about 65 feet long. In the middle of the month that body broke into dozens of pieces, for a reason that was never established, and the pieces kept falling for about two weeks.\n\nAt 9:48 p.m. on June 29, the USNS Longview was sailing more than 300 miles west-northwest of Kauai. It was a Navy ship used to track missiles and spacecraft. The bow lookout saw a light in the west, low in the sky. Five to ten seconds later the object appeared to explode with a bright flash, with no sound and nothing seen to fall.\n\nThe lookout called the bridge, and the first officer followed the object with binoculars. By then it was a single light with a short trail, and behind it came a group of lesser lights that kept the same spacing. They lost it near the horizon, to the east-southeast, after two and a half to three minutes. Both men felt it was too fast for an aircraft and too slow for a meteor.\n\nAt about 10:00 p.m., reports came in from the islands. They were from Lieutenant Colonel Duncan, of the Hawaii Air National Guard's 154th Fighter Group, Captain McRae, of Qantas flight 531, and people on Kauai whose names are blacked out. They spoke of red streaks trailing fire, very high and faster than any aircraft. Some counted between five and eight, and others twelve. They seemed to be in formation.\n\nAn aircraft's radar also picked something up: one continuous line that crossed the screen on a heading of 110 degrees, toward the east-southeast. The message does not say which aircraft it was.\n\nThe air division in Hawaii sent out those reports less than an hour and a half later, with a first, tentative identification: a meteor storm. On August 15, Project Blue Book, the Air Force office that studied these cases, checked with the space tracking network, SPADATS. The answer was that a rocket tied to Gemini 9 had broken into several pieces on reentry at that time and in that area.",
+  "whyMatters": "El caso muestra cómo describe una reentrada quien no sabe qué está viendo. Los testigos hablaron de una explosión, de un número distinto de objetos, de una formación y de trayectorias que no coincidían: de norte a sur, de noroeste a sureste, hacia el este. Uno la vio cruzar el cielo en 30 segundos y otro en cuatro minutos. Las mismas confusiones aparecen en la reentrada de la sonda soviética Zond 4, menos de dos años después [[zond-iv-reentrada-1968]].\n\nAquí la explicación se puede comprobar. La última órbita publicada del cohete, de mediados de junio, permite calcular hacia dónde había girado su plano dos semanas después. El resultado pasa cerca del Longview a la hora de su aviso, y un objeto que cruzara Hawái en esa órbita llevaría un rumbo de unos 110 grados. Es el mismo que dio el radar del avión y casi el mismo por el que el barco perdió la luz.\n\nEl expediente nombra mal el objeto. Habla de un «Agena adapter target vehicle», como si fuera parte de un Agena, el cohete que servía de blanco en otras misiones. El Agena de la Gemini 9 se había perdido en mayo, y el ATDA era su sustituto. La nota a mano de los dos mensajes lo aclara en parte: «Rocket body», el cuerpo del cohete, «for Gemini 9».\n\nTambién queda por precisar qué pieza cayó. Según el catálogo de satélites, el cuerpo principal había caído el 22 de junio, y cinco de sus fragmentos figuran con fecha del 30. En hora universal, las 21:48 del 29 en Hawái ya eran las 07:48 del día 30. El catálogo no da horas, así que no se puede señalar un fragmento concreto.\n\nUn detalle del barco va en contra. Los marinos creyeron que el objeto pasó por delante de una nube, a menos de 10 millas y a unos 2.000 pies de altura. De ser así, no podía ser un resto espacial, que arde a decenas de kilómetros. De noche es fácil equivocarse sobre cuál de dos cosas está delante, y quienes lo vieron desde las islas lo situaron muy alto.",
+  "whyMatters_en": "The case shows how people describe a reentry when they do not know what they are watching. The witnesses spoke of an explosion, of different numbers of objects, of a formation and of paths that did not match: north to south, northwest to southeast, due east. One saw it cross the sky in 30 seconds and another in four minutes. The same confusions appear in the reentry of the Soviet Zond 4 probe less than two years later [[zond-iv-reentrada-1968]].\n\nHere the explanation can be tested. The rocket's last published orbit, from mid-June, makes it possible to calculate where its plane had turned two weeks later. The result passes close to the Longview at the time of its report, and an object crossing Hawaii in that orbit would be on a heading of about 110 degrees. That is the heading given by the aircraft's radar, and almost the direction in which the ship lost the light.\n\nThe file gets the object's name wrong. It speaks of an \"Agena adapter target vehicle,\" as if it were part of an Agena, the rocket used as a target on other missions. Gemini 9's Agena had been lost in May, and the ATDA was its replacement. The handwritten note on both messages partly clears this up: \"Rocket body,\" it says, \"for Gemini 9.\"\n\nIt also remains to be settled which piece fell. According to the satellite catalog, the main body had come down on June 22, and five of its fragments are listed under June 30. In universal time, 9:48 p.m. on the 29th in Hawaii was already 07:48 on the 30th. The catalog gives no times, so no particular fragment can be singled out.\n\nOne detail from the ship points the other way. The sailors thought the object passed in front of a cloud, less than 10 miles away and at about 2,000 feet. If so, it could not have been space debris, which burns tens of miles up. At night it is easy to misjudge which of two things is in front, and those who saw it from the islands placed it very high.",
+  "evidence": [
+    "Mensaje del USNS Longview (pp. 5 a 7 del extracto): 30 de junio a las 07:48 en hora universal, posición «23.21 north, 164.59 west». Luz a 280 grados y 15 de altura; perdida a 110 grados y 5 de altura. Mar en calma relativa y tres décimas partes del cielo con nubes. Según el historial de barcos de la Marina, el Longview apoyaba el programa espacial desde el polígono de misiles del Pacífico.",
+    "Mensaje de la 326.ª División Aérea (pp. 2 a 4 del extracto): avisos del teniente coronel Duncan, dos personas de Kauai y el capitán McRae, a las 08:00 en hora universal. El mensaje solo dice «154TH FTR GP»; la historia oficial del Ala 154 lo sitúa en la Guardia Nacional Aérea de Hawái, en la base Hickam. Las posiciones son el aeropuerto de Honolulu, dos en Kauai y un punto a 100 millas náuticas al norte de Honolulu. Los 12 minutos de diferencia con el barco sugieren una hora redondeada: a velocidad orbital, el trayecto dura menos de dos.",
+    "Radar de avión (pp. 3 y 4 del extracto): rumbo de 110 grados y «one continuous line» en la pantalla. No se conocen el avión, la distancia ni el nombre del operador.",
+    "Nota del 15 de agosto de 1966 (p. 8 del extracto): la SPADATS «verified the break up of an Agena adapter target vehicle at the time of the sighting in the area in question»; el cuerpo del cohete se rompió en varios pedazos al reentrar.",
+    "NASA, historial de fragmentaciones en órbita: el cuerpo del Atlas de la Gemini 9 (1966-046B) se rompió a mediados de junio de 1966 a unos 250 km de altura, por causa desconocida; sus restos cayeron entre el 21 de junio y el 4 de julio.",
+    "Catálogo GCAT de Jonathan McDowell: los fragmentos 1966-046E, F, G, H y J tienen fecha de caída el 30 de junio de 1966, sin hora.",
+    "Según un cálculo hecho para este caso con los datos orbitales que publica la NASA para el 13 de junio, el plano de la órbita quedaba la noche del suceso a menos de cinco grados del que pasa por el Longview. El margen depende de la altura que se suponga para cada fragmento."
+  ],
+  "evidence_en": [
+    "Message from the USNS Longview (pp. 5 to 7 of the extract): June 30 at 07:48 universal time, position \"23.21 north, 164.59 west.\" Light at 280 degrees and 15 degrees up; lost at 110 degrees and 5 degrees up. Light seas and three-tenths cloud cover. According to the Navy's ship histories, the Longview supported the space program in the Pacific Missile Range.",
+    "Message from the 326th Air Division (pp. 2 to 4 of the extract): reports from Lieutenant Colonel Duncan, two people on Kauai and Captain McRae, at 08:00 universal time. The message says only \"154TH FTR GP\"; the 154th Wing's official history places it in the Hawaii Air National Guard, at Hickam. The positions are Honolulu airport, two on Kauai and a point 100 nautical miles north of Honolulu. The 12-minute gap with the ship suggests a rounded time: at orbital speed the trip takes less than two.",
+    "Aircraft radar (pp. 3 and 4 of the extract): a heading of 110 degrees and \"one continuous line\" on the screen. The aircraft, the distance and the operator's name are not known.",
+    "Note of August 15, 1966 (p. 8 of the extract): SPADATS \"verified the break up of an Agena adapter target vehicle at the time of the sighting in the area in question\"; the rocket body broke into several pieces on reentry.",
+    "NASA, history of fragmentations in orbit: the Gemini 9 Atlas body (1966-046B) broke up in mid-June 1966 at an altitude of about 250 km, cause unknown; its debris came down between June 21 and July 4.",
+    "Jonathan McDowell's GCAT catalog: fragments 1966-046E, F, G, H and J have a decay date of June 30, 1966, with no time.",
+    "By a calculation made for this case from the orbital data NASA publishes for June 13, the plane of the orbit on the night of the event was within five degrees of the one passing over the Longview. The margin depends on the altitude assumed for each fragment."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1966-06-8281866, islas Hawái, 29 de junio de 1966 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1966-06-8281866, Hawaiian Islands, June 29, 1966 (U.S. National Archives)",
+      "url": "https://archive.org/details/1966-06-8281866-HawaiianIslands2321N164-59W-2BN-164W-",
+      "note": "Ocho páginas. La tarjeta concluye «Other (Missle Activity)».",
+      "note_en": "Eight pages. The card concludes \"Other (Missle Activity).\""
+    },
+    {
+      "name": "NASA, History of On-Orbit Satellite Fragmentations, 15.ª edición (2018)",
+      "name_en": "NASA, History of On-Orbit Satellite Fragmentations, 15th edition (2018)",
+      "url": "https://ntrs.nasa.gov/api/citations/20180008451/downloads/20180008451.pdf",
+      "note": "Pág. 54: ruptura del cuerpo del Atlas 1966-046B, última órbita y fechas de caída.",
+      "note_en": "P. 54: breakup of the Atlas body 1966-046B, last orbit and decay dates."
+    },
+    {
+      "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), satcat",
+      "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), satcat",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "Lanzamiento 1966-046: el ATDA cayó el 11 de julio; el cohete y sus fragmentos, entre el 21 de junio y el 4 de julio.",
+      "note_en": "Launch 1966-046: the ATDA came down on July 11; the rocket and its fragments between June 21 and July 4."
+    },
+    {
+      "name": "NASA, «Gemini IX and the Angry Alligator»",
+      "name_en": "NASA, \"Gemini IX and the Angry Alligator\"",
+      "url": "https://www.nasa.gov/history/gemini-ix-and-the-angry-alligator/",
+      "note": "Origen del ATDA y pérdida del Agena el 17 de mayo de 1966.",
+      "note_en": "Origin of the ATDA and loss of the Agena on May 17, 1966."
+    },
+    {
+      "name": "Marina de EE. UU., Dictionary of American Naval Fighting Ships, «Haiti Victory»",
+      "name_en": "U.S. Navy, Dictionary of American Naval Fighting Ships, \"Haiti Victory\"",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/h/haiti-victory.html",
+      "note": "El barco pasó a llamarse Longview en 1960 y apoyó el programa espacial desde el polígono de misiles del Pacífico.",
+      "note_en": "The ship was renamed Longview in 1960 and supported the space program in the Pacific Missile Range."
+    },
+    {
+      "name": "Departamento de Defensa de Hawái, «History of the 154th Wing»",
+      "name_en": "Hawaii Department of Defense, \"History of the 154th Wing\"",
+      "url": "https://dod.hawaii.gov/blog/history-of-the-154th-wing/",
+      "note": "El Grupo de Caza 154 se activó el 1 de diciembre de 1960 en la base Hickam.",
+      "note_en": "The 154th Fighter Group was activated on December 1, 1960, at Hickam Air Force Base."
+    }
+  ],
+  "classBasis": {
+    "es": "La nota de Blue Book del 15 de agosto de 1966 dice que la red SPADATS verificó la ruptura, a esa hora y en esa zona, del cohete del vehículo blanco de la Gemini 9. La tarjeta lo cierra como «Missle Activity» y lo atribuye a ese cuerpo de cohete. El catálogo GCAT da la caída de cinco fragmentos suyos el 30 de junio, fecha del suceso en hora universal, y el rumbo del radar es el de esa órbita. En contra: el catálogo pone la caída del cuerpo principal el 22 de junio, y los marinos creyeron ver el objeto delante de una nube baja.",
+    "en": "The Blue Book note of August 15, 1966, says the SPADATS network verified the breakup, at that time and in that area, of the rocket of the Gemini 9 target vehicle. The card closes it as \"Missle Activity\" and attributes it to that rocket body. The GCAT catalog dates the fall of five of its fragments to June 30, the date of the event in universal time, and the radar heading matches that orbit. Against it: the catalog puts the fall of the main body on June 22, and the sailors thought they saw the object in front of a low cloud.",
+    "source": "Project Blue Book, expediente 1966-06-8281866 (pp. 1 y 8 del extracto) · J. McDowell, GCAT satcat, 1966-046 · NASA, History of On-Orbit Satellite Fragmentations (2018), pág. 54",
+    "source_en": "Project Blue Book, file 1966-06-8281866 (pp. 1 and 8 of the extract) · J. McDowell, GCAT satcat, 1966-046 · NASA, History of On-Orbit Satellite Fragmentations (2018), p. 54",
+    "url": "https://archive.org/details/1966-06-8281866-HawaiianIslands2321N164-59W-2BN-164W-"
+  },
+  "evidenceReviewed": "2026-12-26"
+}
