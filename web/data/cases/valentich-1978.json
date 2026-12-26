@@ -85,16 +85,16 @@
       "source_en": "National Archives of Australia, B1497 · The Black Vault copy"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/valentich-1978-context.jpg",
+      "src": "/pursue/valentich-1978-esquema.png",
+      "src_en": "/pursue/valentich-1978-esquema-en.png",
       "type": "image",
-      "title": "Contexto · cabo Otway, sobre el estrecho de Bass donde desapareció Valentich",
-      "title_en": "Context · Cape Otway, over the Bass Strait where Valentich vanished",
-      "source": "Cape Otway (AU), Cape Otway Lighthouse, Telegraph Station -- 2019 -- 1179.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACape%20Otway%20(AU)%2C%20Cape%20Otway%20Lighthouse%2C%20Telegraph%20Station%20--%202019%20--%201179.jpg",
-      "description": "Casa de piedra blanca con galería sobre un promontorio de hierba; según el título, en el cabo Otway, el último punto de la costa que Valentich notificó, a las 19:00, antes de cruzar el estrecho de Bass. Es una foto reciente y no muestra el suceso.",
-      "description_en": "A white stone house with a veranda on a grassy headland; according to the title, at Cape Otway, the last point on the coast Valentich reported, at 7:00 PM, before crossing Bass Strait. It is a recent photograph and does not show the incident."
+      "role": "contexto",
+      "title": "Ilustración · la avioneta y las cuatro luces",
+      "title_en": "Illustration · the small plane and the four lights",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "astronomico",

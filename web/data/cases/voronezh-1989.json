@@ -131,16 +131,16 @@
       "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0000042346"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/voronezh-1989-context.jpg",
+      "src": "/pursue/voronezh-1989-esquema.png",
+      "src_en": "/pursue/voronezh-1989-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la ciudad de Vorónezh (Rusia), escenario del avistamiento del parque en 1989",
-      "title_en": "Context · the city of Voronezh (Russia), scene of the 1989 park sighting",
-      "source": "Voronezh. Central Market P7241263 3950.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AVoronezh.%20Central%20Market%20P7241263%203950.jpg",
-      "description": "Interior del Mercado Central de Voronezh, con puestos de comida y un techo de cristal con telas de colores. Es una imagen de contexto de la ciudad, sin relación con el parque ni con el suceso.",
-      "description_en": "Interior of the Central Market in Voronezh, with food stalls and a glass roof hung with colored fabric. It is a context image of the city, unrelated to the park or the incident."
+      "role": "contexto",
+      "title": "Ilustración · el parque, los niños y las figuras que describieron",
+      "title_en": "Illustration · the park, the children and the figures they described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-02"

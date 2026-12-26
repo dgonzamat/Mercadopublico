@@ -96,16 +96,16 @@
       "fallbackUrl": "https://archive.org/details/1965-09-9373271-Exeter-NewHampshire"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/exeter-1965-context.jpg",
+      "src": "/pursue/exeter-1965-esquema.png",
+      "src_en": "/pursue/exeter-1965-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Exeter (Nuevo Hampshire), escenario del avistamiento a baja altura",
-      "title_en": "Context · Exeter (New Hampshire), scene of the low-altitude sighting",
-      "source": "Water Street, Exeter NH.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWater%20Street%2C%20Exeter%20NH.jpg",
-      "description": "Water Street, en el centro de Exeter. El avistamiento ocurrió en campos junto a la Ruta 150, unos 5 km al suroeste de la ciudad.",
-      "description_en": "Water Street in downtown Exeter. The sighting took place over fields along Route 150, about 5 km southwest of town."
+      "role": "contexto",
+      "title": "Ilustración · los tres testigos y las luces rojas",
+      "title_en": "Illustration · the three witnesses and the red lights",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

@@ -107,14 +107,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/ellsworth-woods-1977-context.jpg",
+      "src": "/pursue/ellsworth-woods-1977-esquema.png",
+      "src_en": "/pursue/ellsworth-woods-1977-esquema-en.png",
       "type": "image",
-      "title": "Contexto · instalación de lanzamiento Minuteman Delta-09 (44th Missile Wing, Dakota del Sur)",
-      "title_en": "Context · Delta-09 Minuteman launch facility (44th Missile Wing, South Dakota)",
-      "source": "Minuteman Missile Delta-09 Missile Silo.jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMinuteman%20Missile%20Delta-09%20Missile%20Silo.jpg"
+      "role": "contexto",
+      "title": "Ilustración · el silo y el objeto que describió el guardia",
+      "title_en": "Illustration · the silo and the object the guard described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-03"

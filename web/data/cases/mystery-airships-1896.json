@@ -165,6 +165,18 @@
       "source": "Mystery airship 1896.jpg · Wikimedia Commons",
       "license": "Dominio público",
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMystery%20airship%201896.jpg"
+    },
+    {
+      "src": "/pursue/mystery-airships-1896-esquema.png",
+      "src_en": "/pursue/mystery-airships-1896-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el dirigible con reflector que describía la prensa",
+      "title_en": "Illustration · the airship with a searchlight that the press described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "objectDetail": "contagio_colectivo",

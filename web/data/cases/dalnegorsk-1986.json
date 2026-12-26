@@ -84,16 +84,16 @@
       "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0000042346"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/dalnegorsk-1986-context.jpg",
+      "src": "/pursue/dalnegorsk-1986-esquema.png",
+      "src_en": "/pursue/dalnegorsk-1986-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Dalnegorsk (Primorie, Rusia), al pie de la Altura 611",
-      "title_en": "Context · Dalnegorsk (Primorye, Russia), below Height 611",
-      "source": "Dalnegorsk, Primorsky Krai, Russia - panoramio.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADalnegorsk%2C%20Primorsky%20Krai%2C%20Russia%20-%20panoramio.jpg",
-      "description": "Un río helado entre bloques de viviendas, a la izquierda, y una ladera boscosa con nieve, a la derecha. Es una imagen de contexto de Dalnegorsk; no muestra el suceso.",
-      "description_en": "A river frozen between apartment blocks on the left and a wooded, snowy hillside on the right. It is a context image of Dalnegorsk; it does not show the event."
+      "role": "contexto",
+      "title": "Ilustración · la bola roja y el cerro de Dalnegorsk",
+      "title_en": "Illustration · the red ball and the Dalnegorsk hill",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

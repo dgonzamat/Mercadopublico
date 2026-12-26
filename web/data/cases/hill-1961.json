@@ -70,6 +70,20 @@
     "Marjorie Fish star-map analysis (from 1968): disputed correspondence between Betty Hill's drawing and the Zeta Reticuli region",
     "Dr. Benjamin Simon's professional opinion: the abduction memories were fantasies derived from Betty's dreams, not real events"
   ],
+  "documents": [
+    {
+      "src": "/pursue/hill-1961-esquema.png",
+      "src_en": "/pursue/hill-1961-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el auto de los Hill y la luz",
+      "title_en": "Illustration · the Hills’ car and the light",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ],
   "sources": [
     {
       "name": "Project Blue Book, expediente «Lincoln, New Hampshire», 20 de septiembre de 1961 (archive.org)",

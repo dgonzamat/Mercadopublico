@@ -104,16 +104,16 @@
       "fallbackUrl": "https://archive.org/details/1957-07-6961835-ForbesAFB-Kansas"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/rb47-1957-context.jpg",
+      "src": "/pursue/rb47-1957-esquema.png",
+      "src_en": "/pursue/rb47-1957-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un Boeing RB-47, el tipo de avión del encuentro ECM de 1957",
-      "title_en": "Context · a Boeing RB-47, the aircraft type of the 1957 ECM encounter",
-      "source": "Strategic Air Command B-47 Stratojets - 020903-o-9999r-001.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AStrategic%20Air%20Command%20B-47%20Stratojets%20-%20020903-o-9999r-001.jpg",
-      "description": "Un Boeing RB-47, el mismo tipo de avión que el del encuentro de 1957. Es una imagen de contexto, no del suceso.",
-      "description_en": "A Boeing RB-47, the same type of aircraft as the one in the 1957 encounter. It is a context image, not of the incident."
+      "role": "contexto",
+      "title": "Ilustración · el avión RB-47 y la luz",
+      "title_en": "Illustration · the RB-47 and the light",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

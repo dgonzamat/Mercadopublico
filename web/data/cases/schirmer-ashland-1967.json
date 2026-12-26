@@ -58,6 +58,20 @@
     "Condon Committee final report, case 42 of its study: no evidence of a physical object",
     "Radioactivity check with no result; a metallic chip found by the chief, explicable as \"ordinary corroded earthly waste\"; no other physical evidence or witnesses in the report"
   ],
+  "documents": [
+    {
+      "src": "/pursue/schirmer-ashland-1967-esquema.png",
+      "src_en": "/pursue/schirmer-ashland-1967-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el patrullero y el objeto que describió Schirmer",
+      "title_en": "Illustration · the patrol car and the object Schirmer described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ],
   "sources": [
     {
       "name": "UFO Evidence — 'Police Officer Herbert Schirmer Abduction' (Ashland, Nebraska, 3 dic 1967)",

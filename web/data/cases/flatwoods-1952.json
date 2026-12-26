@@ -48,6 +48,20 @@
     "Analysis filed in the Blue Book file (\"Fireball - September 12, 1952 - Flatwoods, W Va\"): a 5 to 6 second fireball, about 65 miles up when first seen, observed at several points between Cumberland, Maryland, and Ohio; a handwritten note says the computations tally with a meteorite",
     "Kathleen May and editor A. Lee Stewart described skid-like marks in the brush and grease stains the next day; nobody analyzed them"
   ],
+  "documents": [
+    {
+      "src": "/pursue/flatwoods-1952-esquema.png",
+      "src_en": "/pursue/flatwoods-1952-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · los siete vecinos y la lechuza de la explicación",
+      "title_en": "Illustration · the seven residents and the owl from the explanation",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ],
   "sources": [
     {
       "name": "Flatwoods monster — Wikipedia",

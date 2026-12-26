@@ -91,16 +91,16 @@
       "fallbackUrl": "https://discovery.nationalarchives.gov.uk/details/r/C11511541"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/cosford-1993-context.jpg",
+      "src": "/pursue/cosford-1993-esquema.png",
+      "src_en": "/pursue/cosford-1993-esquema-en.png",
       "type": "image",
-      "title": "Contexto · RAF Cosford (Shropshire, Inglaterra)",
-      "title_en": "Context · RAF Cosford (Shropshire, England)",
-      "source": "RAF Cosford - Vickers VC10 - geograph.org.uk - 5047934.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ARAF%20Cosford%20-%20Vickers%20VC10%20-%20geograph.org.uk%20-%205047934.jpg",
-      "description": "Un avión Vickers VC10 en RAF Cosford, la base de Shropshire donde una patrulla de la Policía de la RAF vio pasar dos luces la madrugada del 31 de marzo de 1993. Es una imagen del lugar, no del suceso.",
-      "description_en": "A Vickers VC10 aircraft at RAF Cosford, the Shropshire base where an RAF Police patrol saw two lights pass in the early hours of March 31, 1993. It is an image of the place, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · la patrulla y las dos luces sobre la base",
+      "title_en": "Illustration · the patrol and the two lights over the base",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

@@ -122,16 +122,16 @@
       "source_en": "St. Clair County (Illinois), CENCOM, via Darryl Barker"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/st-clair-triangle-2000-context.jpg",
+      "src": "/pursue/st-clair-triangle-2000-esquema.png",
+      "src_en": "/pursue/st-clair-triangle-2000-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Belleville (condado de St. Clair, Illinois)",
-      "title_en": "Context · Belleville (St. Clair County, Illinois)",
-      "source": "Main Street, Belleville, IL.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMain%20Street%2C%20Belleville%2C%20IL.jpg",
-      "description": "Main Street de Belleville, en el condado de St. Clair (Illinois), con el cine Lincoln al fondo. Foto actual, solo de contexto: Belleville no figura entre los pueblos donde se vio el objeto.",
-      "description_en": "Main Street in Belleville, St. Clair County, Illinois, with the Lincoln theater in the background. A present-day photo for context only: Belleville is not among the towns where the object was seen."
+      "role": "contexto",
+      "title": "Ilustración · los tres patrulleros y el objeto con luces",
+      "title_en": "Illustration · the three patrol cars and the object with lights",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

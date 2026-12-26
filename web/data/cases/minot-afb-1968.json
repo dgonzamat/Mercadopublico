@@ -114,16 +114,16 @@
       "fallbackUrl": "https://archive.org/details/1968-10-7170577-MinotAFB-NorthDakota"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/minot-afb-1968-context.jpg",
+      "src": "/pursue/minot-afb-1968-esquema.png",
+      "src_en": "/pursue/minot-afb-1968-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Base Aérea de Minot (Dakota del Norte)",
-      "title_en": "Context · Minot Air Force Base (North Dakota)",
-      "source": "Three UH-1N Iroquois fly in formation at Minot Air Force Base, North Dakota, August 21, 2025.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AThree%20UH-1N%20Iroquois%20fly%20in%20formation%20at%20Minot%20Air%20Force%20Base%2C%20North%20Dakota%2C%20August%2021%2C%202025.jpg",
-      "description": "Fotografía de 2025 de tres helicópteros UH-1N de la base aérea de Minot (Dakota del Norte) en vuelo de formación sobre las praderas de la zona, cuyo campo de misiles fue el escenario del suceso de 1968. Es una imagen de contexto, no un registro del suceso.",
-      "description_en": "2025 photograph of three UH-1N helicopters from Minot Air Force Base, North Dakota, flying in formation over the surrounding prairie, whose missile field was the scene of the 1968 events. It is a context image, not a record of the event."
+      "role": "contexto",
+      "title": "Ilustración · el B-52, la luz y los guardias en tierra",
+      "title_en": "Illustration · the B-52, the light and the guards on the ground",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-28",

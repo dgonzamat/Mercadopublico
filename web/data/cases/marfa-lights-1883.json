@@ -100,16 +100,16 @@
       "source_en": "Coronet 42(3), July 1957 (archive.org)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/marfa-lights-1883-context.jpg",
+      "src": "/pursue/marfa-lights-1883-esquema.png",
+      "src_en": "/pursue/marfa-lights-1883-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Marfa (Texas), cerca de Mitchell Flat donde se ven las luces",
-      "title_en": "Context · Marfa (Texas), near Mitchell Flat where the lights appear",
-      "source": "USA Marfa pano TX.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AUSA%20Marfa%20pano%20TX.jpg",
-      "description": "Vista panorámica de día de una calle de Marfa, con un edificio de dos plantas de color crema a la izquierda y la cúpula de un edificio público al fondo. No muestra las luces.",
-      "description_en": "Daytime panoramic view of a street in Marfa, with a two-story cream-colored building on the left and the dome of a public building in the background. It does not show the lights."
+      "role": "contexto",
+      "title": "Ilustración · los faros de la carretera al sur de Marfa",
+      "title_en": "Illustration · the headlights on the road south of Marfa",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",

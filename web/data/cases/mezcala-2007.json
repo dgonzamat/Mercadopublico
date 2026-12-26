@@ -86,16 +86,16 @@
       "source_en": "La Crónica Vespertino (Chilpancingo), reproduced on ovnisyfenomenosparanormales.wordpress.com"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/mezcala-2007-context.jpg",
+      "src": "/pursue/mezcala-2007-esquema.png",
+      "src_en": "/pursue/mezcala-2007-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Mezcala (Guerrero, México)",
-      "title_en": "Context · Mezcala (Guerrero, Mexico)",
-      "source": "Mezcala Bridge - Mexico edit1.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMezcala%20Bridge%20-%20Mexico%20edit1.jpg",
-      "description": "Fotografía panorámica actual del puente Mezcala, de la autopista México-Acapulco, sobre el valle del río Balsas, cerca del pueblo. Muestra el terreno de cerros que rodea Mezcala; no es del suceso.",
-      "description_en": "A recent panoramic photograph of the Mezcala Bridge, on the Mexico City-Acapulco highway, over the Balsas River valley near the town. It shows the hilly terrain around Mezcala; it is not from the event."
+      "role": "contexto",
+      "title": "Ilustración · la luz sobre el cerro de Mezcala",
+      "title_en": "Illustration · the light over the hill in Mezcala",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

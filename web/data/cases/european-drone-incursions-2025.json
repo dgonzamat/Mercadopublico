@@ -133,16 +133,16 @@
       "source_en": "Rigspolitiet · politi.dk (in Danish)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/european-drone-incursions-2025-context.jpg",
+      "src": "/pursue/european-drone-incursions-2025-esquema.png",
+      "src_en": "/pursue/european-drone-incursions-2025-esquema-en.png",
       "type": "image",
-      "title": "Contexto · aeropuerto de Copenhague (Kastrup), cerrado la noche del 22 de septiembre de 2025",
-      "title_en": "Context · Copenhagen Airport (Kastrup), closed on the night of 22 September 2025",
-      "source": "Copenhagen airport from air.jpg · Kallerna · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACopenhagen%20airport%20from%20air.jpg",
-      "description": "Vista aérea diurna del aeropuerto de Copenhague (Kastrup), que suspendió operaciones cerca de cuatro horas la noche del 22 de septiembre de 2025. Es una foto del lugar, no de esa noche ni de los objetos.",
-      "description_en": "Daytime aerial view of Copenhagen Airport (Kastrup), which suspended operations for close to four hours on the night of September 22, 2025. It is a photo of the place, not of that night or of the objects."
+      "role": "contexto",
+      "title": "Ilustración · los drones notificados sobre un aeropuerto",
+      "title_en": "Illustration · the drones reported over an airport",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

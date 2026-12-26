@@ -89,16 +89,16 @@
       "source_en": "The County (Presque Isle, Maine), Sep 21, 2016"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/allagash-1976-context.jpg",
+      "src": "/pursue/allagash-1976-esquema.png",
+      "src_en": "/pursue/allagash-1976-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la Reserva Fluvial de Allagash (Maine)",
-      "title_en": "Context · the Allagash Wilderness Waterway (Maine)",
-      "source": "Pancake ice on the Allagash River, Maine.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APancake%20ice%20on%20the%20Allagash%20River%2C%20Maine.jpg",
-      "description": "Fotografía del río Allagash, en el norte de Maine, con hielo en placas redondas flotando entre bosque. Muestra el paisaje de la reserva por la que viajaban en canoa; el suceso fue en agosto y en Eagle Lake, no en este tramo.",
-      "description_en": "A photograph of the Allagash River in northern Maine, with round plates of ice floating between forested banks. It shows the landscape of the waterway they were canoeing; the event took place in August at Eagle Lake, not on this stretch."
+      "role": "contexto",
+      "title": "Ilustración · la canoa y el haz de luz del relato",
+      "title_en": "Illustration · the canoe and the beam of light in the story",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

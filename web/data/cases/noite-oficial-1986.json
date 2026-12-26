@@ -92,16 +92,16 @@
       "description_en": "Confidential eight-page report that the acting commander of the Aerospace Defense Command (COMDA), Brigadier José Pessoa Cavalcanti de Albuquerque, sent to the General Air Command from Brasília on June 2, 1986. It is the primary source for the times and contacts of the night of May 19–20. After an introduction warning that it confines itself to a \"simple narration of the facts,\" it describes the limits of the radar network (air-traffic-control sets, manual initiation, weak contacts), recounts in chronological order, in UTC, the alert from the São José dos Campos tower, the PT-MBZ pilot's observation, the Anápolis blips, the five takeoffs and what each pilot saw or picked up, and closes with the list of constant features and the conclusion that the phenomena \"are solid and reflect in some way intelligence.\" Copy from the National Archive (file ARX.0.0.249)."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/noite-oficial-1986-context.jpg",
+      "src": "/pursue/noite-oficial-1986-esquema.png",
+      "src_en": "/pursue/noite-oficial-1986-esquema-en.png",
       "type": "image",
-      "title": "Contexto · São José dos Campos (Brasil), una de las zonas de los avistamientos de mayo de 1986",
-      "title_en": "Context · São José dos Campos (Brazil), one of the areas of the May 1986 sightings",
-      "source": "Pararangaba River - Eugênio de Melo - São José dos Campos - Brazil.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APararangaba%20River%20-%20Eug%C3%AAnio%20de%20Melo%20-%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20Brazil.jpg",
-      "description": "Fotografía del río Pararangaba a su paso por Eugênio de Melo, un distrito de São José dos Campos (São Paulo). Sobre esta ciudad vio las luces el operador de la torre de control la noche del 19 de mayo de 1986, y hacia su sector fueron guiados los dos F-5 que despegaron de Santa Cruz (Río de Janeiro); los Mirage de Anápolis (Goiás) fueron guiados hacia las señales del radar de aproximación de esa ciudad.",
-      "description_en": "Photograph of the Pararangaba River as it passes through Eugênio de Melo, a district of São José dos Campos (São Paulo). It was over this city that the control tower operator saw the lights on the night of May 19, 1986, and toward its sector that the two F-5s from Santa Cruz (Rio de Janeiro) were guided; the Mirages from Anápolis (Goiás) were guided toward the blips on that city's approach radar."
+      "role": "contexto",
+      "title": "Ilustración · los cinco cazas y las luces",
+      "title_en": "Illustration · the five fighters and the lights",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "mundanoType": "sin_propuesta",

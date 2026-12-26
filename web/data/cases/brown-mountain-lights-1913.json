@@ -92,16 +92,16 @@
       "page": 6
     },
     {
-      "role": "contexto",
-      "src": "/pursue/brown-mountain-lights-1913-context.png",
+      "src": "/pursue/brown-mountain-lights-1913-esquema.png",
+      "src_en": "/pursue/brown-mountain-lights-1913-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Brown Mountain (Carolina del Norte), donde aparecen las 'luces' recurrentes",
-      "title_en": "Context · Brown Mountain (North Carolina), where the recurring 'lights' appear",
-      "source": "Brown mountain trails.png · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABrown%20mountain%20trails.png",
-      "description": "Mapa topográfico de senderos de Brown Mountain, en Carolina del Norte, con las curvas de nivel, los arroyos, la cresta de Brown Mountain y el límite del condado de Burke. Sirve para situar la cresta sobre la que se ven las luces.",
-      "description_en": "Topographic trail map of Brown Mountain, North Carolina, showing contour lines, streams, Brown Mountain Ridge and the Burke County line. It locates the ridge over which the lights are seen."
+      "role": "contexto",
+      "title": "Ilustración · las luces de la montaña, un tren y un auto",
+      "title_en": "Illustration · the mountain lights, a train and a car",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",

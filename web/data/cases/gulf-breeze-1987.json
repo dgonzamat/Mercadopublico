@@ -88,16 +88,16 @@
       "source_en": "Gulf Breeze Sentinel and Daily News (Fort Walton Beach), reproduced by UFO Newsclipping Service (archive.org)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/gulf-breeze-1987-context.jpg",
+      "src": "/pursue/gulf-breeze-1987-esquema.png",
+      "src_en": "/pursue/gulf-breeze-1987-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Gulf Breeze (Florida)",
-      "title_en": "Context · Gulf Breeze (Florida)",
-      "source": "Gulf Breeze, Florida storm chase March 17, 2023.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AGulf%20Breeze%2C%20Florida%20storm%20chase%20March%2017%2C%202023.jpg",
-      "description": "Fotografía de un temporal sobre la bahía, tomada desde un puente de Gulf Breeze el 17 de marzo de 2023. Sitúa la localidad junto al agua; no guarda relación directa con el caso.",
-      "description_en": "A photograph of a storm over the bay, taken from a Gulf Breeze bridge on March 17, 2023. It places the town by the water; it has no direct connection with the case."
+      "role": "contexto",
+      "title": "Ilustración · la maqueta hallada en el ático",
+      "title_en": "Illustration · the model found in the attic",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

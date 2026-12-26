@@ -87,16 +87,16 @@
       "source": "Project Hessdalen (old.hessdalen.org) · © Project Hessdalen"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/hessdalen-1981-context.jpg",
+      "src": "/pursue/hessdalen-1981-esquema.png",
+      "src_en": "/pursue/hessdalen-1981-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el valle de Hessdalen (Noruega), donde se estudian las luces desde 1981",
-      "title_en": "Context · the Hessdalen valley (Norway), where the lights have been studied since 1981",
-      "source": "Hessdalen - Fo30141603210119.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AHessdalen%20-%20Fo30141603210119.jpg",
-      "description": "El valle de Hessdalen, en el centro de Noruega, donde se estudian las luces desde 1981. Imagen de contexto: no muestra el fenómeno.",
-      "description_en": "The Hessdalen valley in central Norway, where the lights have been studied since 1981. Context image: it does not show the phenomenon."
+      "role": "contexto",
+      "title": "Ilustración · las luces sobre el valle de Hessdalen",
+      "title_en": "Illustration · the lights over the Hessdalen valley",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

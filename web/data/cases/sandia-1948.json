@@ -51,6 +51,18 @@
       "source_en": "Department of Energy (PURSUE Release 02)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://www.war.gov/medialink/ufo/052226/release_02/documents/DOE-UAP-D002_JamesTuck_Correspondence.pdf"
+    },
+    {
+      "src": "/pursue/sandia-1948-esquema.png",
+      "src_en": "/pursue/sandia-1948-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · las bolas de fuego verdes sobre Nuevo México",
+      "title_en": "Illustration · the green fireballs over New Mexico",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "patterns": [

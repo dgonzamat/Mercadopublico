@@ -12,6 +12,8 @@ import json, os, subprocess, sys, tempfile
 
 from PIL import Image, ImageFont
 
+from escenas_b import CASOS_B
+from escenas_c import CASOS_C
 from esquemas import RAIZ, SALIDA
 from piezas import (AMBAR, BRUMA, CERCA, CLARO, GRIS, LEJOS, NOCHE, PAPEL, ROJO, TINTA, VERDE, antena, avion, buque, casa, caza, cerro,
                     disco, dron, elipse, esfera, estrellas, linea, luces, luz, haz, mar, meseta, mujer, palmera, persona, punto, rect, ser,
@@ -164,6 +166,8 @@ CASOS = {
     "manises-1979": (NOCHE, manises, "Dos luces rojas parecían seguir al avión, que se desvió a Valencia",
                      "Two red lights seemed to follow the plane, which diverted to Valencia"),
 }
+
+CASOS.update(CASOS_B | CASOS_C)
 
 
 def renglones(texto, ancho, tam, maximo):

@@ -84,16 +84,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/naval-chile-2014-context.jpg",
+      "src": "/pursue/naval-chile-2014-esquema.png",
+      "src_en": "/pursue/naval-chile-2014-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la bahía de Valparaíso (Chile)",
-      "title_en": "Context · Valparaíso Bay (Chile)",
-      "source": "La ciudad de Valparaíso desde el Cerro Artillería, Chile 2019.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALa%20ciudad%20de%20Valpara%C3%ADso%20desde%20el%20Cerro%20Artiller%C3%ADa%2C%20Chile%202019.jpg",
-      "description": "Fotografía de 2019 de la ciudad y la bahía de Valparaíso desde el cerro Artillería, con el puerto en primer plano. El helicóptero volaba frente a esta costa. Es una imagen de contexto, no un registro del suceso.",
-      "description_en": "2019 photograph of the city and bay of Valparaíso from Cerro Artillería, with the port in the foreground. The helicopter was flying off this coast. It is a context image, not a record of the event."
+      "role": "contexto",
+      "title": "Ilustración · el helicóptero naval y el avión lejano",
+      "title_en": "Illustration · the naval helicopter and the distant airliner",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

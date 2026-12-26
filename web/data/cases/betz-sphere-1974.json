@@ -87,16 +87,16 @@
       "source_en": "UFO Newsclipping Service no. 62 (June 1974), p. 9 · AP and UPI clippings (archive.org)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/betz-sphere-1974-context.jpg",
+      "src": "/pursue/betz-sphere-1974-esquema.png",
+      "src_en": "/pursue/betz-sphere-1974-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Fort George Island (Florida), donde la familia Betz halló la esfera",
-      "title_en": "Context · Fort George Island (Florida), where the Betz family found the sphere",
-      "source": "Fort George Island, Florida SAAM-1970.73 1.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AFort%20George%20Island%2C%20Florida%20SAAM-1970.73%201.jpg",
-      "description": "«Fort George Island, Florida», pintura de Thomas Moran de 1878 (Smithsonian American Art Museum), con palmeras, una laguna y un velero varado en la orilla. Es una imagen de contexto del lugar, casi un siglo anterior al hallazgo, no un registro de él.",
-      "description_en": "\"Fort George Island, Florida,\" an 1878 painting by Thomas Moran (Smithsonian American Art Museum), with palm trees, a lagoon and a sailing ship beached on the shore. It is a context image of the place, painted almost a century before the find, not a record of it."
+      "role": "contexto",
+      "title": "Ilustración · la esfera de acero en casa de los Betz",
+      "title_en": "Illustration · the steel sphere in the Betz home",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",
