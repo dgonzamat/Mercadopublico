@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/talavera-la-real-1976-portada.jpg",
+      "type": "image",
+      "title": "Informe de la agregaduría de Defensa en Caracas, 20 de abril de 1982",
+      "title_en": "Report from the Spanish defense attaché in Caracas, April 20, 1982",
+      "source": "Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
+      "source_en": "Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/talavera-la-real-1976-expediente-761112.pdf",
       "type": "pdf",
       "title": "Expediente 761112 del Mando Operativo Aéreo, «Avistamiento de fenómenos extraños en la base aérea de Talavera» (desclasificado en 1996), extracto de 10 págs.",
@@ -111,18 +121,6 @@
       "source_en": "Source: Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
       "license": "CC BY 4.0",
       "fallbackUrl": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/consulta/busqueda_referencia.do?campo=idtitulo&idValor=395902"
-    },
-    {
-      "src": "/pursue/talavera-la-real-1976-esquema.png",
-      "src_en": "/pursue/talavera-la-real-1976-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · la figura que describió el soldado",
-      "title_en": "Illustration · the figure the soldier described",
-      "description": "José Manuel Trejo habló de una figura de unos tres metros, de brazos largos sin manos ni pies. El expediente no trae parte del suceso.",
-      "description_en": "José Manuel Trejo spoke of a figure about 10 feet tall, with long arms and no hands or feet. The official file contains no report of the event.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-10"

@@ -84,6 +84,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/phoenix-lights-1997-portada.jpg",
+      "type": "image",
+      "title": "Carta de la base aérea de Luke sobre la noche del 13 de marzo, 1 de mayo de 1997",
+      "title_en": "Luke Air Force Base letter on the night of March 13, dated May 1, 1997",
+      "source": "Departamento de la Fuerza Aérea de EE. UU. (56 CS/SCBR, Luke AFB; 355 CS, Davis-Monthan AFB), vía The Black Vault",
+      "source_en": "U.S. Department of the Air Force (56 CS/SCBR, Luke AFB; 355 CS, Davis-Monthan AFB), via The Black Vault",
+      "license": "Dominio público (obra del Gobierno de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/phoenix-lights-1997-usaf-foia.pdf",
       "type": "pdf",
       "title": "Respuestas FOIA de la Fuerza Aérea sobre la noche del 13 de marzo de 1997: base de Luke (1 may 1997) y base de Davis-Monthan (8 ago 2013)",
@@ -94,18 +104,6 @@
       "source_en": "U.S. Department of the Air Force (56 CS/SCBR, Luke AFB; 355 CS, Davis-Monthan AFB), via The Black Vault",
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://www.theblackvault.com/documentarchive/the-phoenix-lights-incident-march-13th-1997/"
-    },
-    {
-      "src": "/pursue/phoenix-lights-1997-esquema.png",
-      "src_en": "/pursue/phoenix-lights-1997-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · las luces en V de las 20:00",
-      "title_en": "Illustration · the V of lights at 8 p.m.",
-      "description": "La formación de las 20:00, que para dos investigadores escépticos eran cinco aviones A-10. Las luces de las 22:00 fueron otro suceso, atribuido a bengalas. Dibujo sin escala.",
-      "description_en": "The 8 p.m. formation, which two skeptical researchers attribute to five A-10 aircraft. The 10 p.m. lights were a separate event, attributed to flares. Not to scale.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

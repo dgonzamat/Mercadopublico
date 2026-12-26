@@ -26,7 +26,7 @@ export function caseVisuals(c: UAPCase): { top: DocEmbed[]; paper: DocEmbed[]; c
   items.push(...(c.documents ?? []));
   if (c.primaryDocument) {
     const p = c.primaryDocument;
-    items.push({ type: "image", src: p.url, title: p.caption, title_en: p.caption_en, source: p.source, source_en: p.source_en, license: p.license, fallbackUrl: p.href, role: p.role });
+    items.push({ type: "image", src: p.url, title: p.caption, title_en: p.caption_en, source: p.source, source_en: p.source_en, license: p.license, fallbackUrl: p.href, role: p.role, lead: p.lead });
   }
   const proof = items.filter((d) => visualRole(d) === "prueba");
   return {
@@ -44,14 +44,20 @@ export function withLeadImage(v: ReturnType<typeof caseVisuals>) {
   return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };
 }
 
-/** Lo mismo para un caso UAP, con un criterio más estrecho: abre la imagen que
- *  registra el suceso o, si no hay, su esquema hecho con código. Una página de
- *  informe se queda con los documentos y una foto de contexto no abre nunca
- *  (el avión del mismo modelo se leería como el objeto). */
+/** Lo mismo para un caso UAP: lo real va antes que el dibujo (decisión del dueño,
+ *  26 dic 2026). Abre la imagen que registra el suceso; si no hay ninguna prueba,
+ *  la de un documento del caso; luego la foto de contexto marcada con `lead` (el
+ *  marcador, la réplica, el buque); y solo a falta de todas, el dibujo hecho con
+ *  código. Una foto de contexto sin `lead` no abre
+ *  nunca, ni un documento con `lead: false` (una carátula en blanco). */
 export function withCaseLeadImage(v: ReturnType<typeof caseVisuals>) {
-  const lead = v.top.find((d) => d.type === "image") ?? v.context.find((d) => /-esquema\.png$/.test(d.src));
+  const image = (d: DocEmbed) => d.type === "image";
+  const lead = v.top.find(image)
+    ?? (v.top.length ? undefined : v.paper.find((d) => image(d) && d.lead !== false))
+    ?? v.context.find((d) => d.lead)
+    ?? v.context.find((d) => /-esquema\.png$/.test(d.src));
   const rest = (list: DocEmbed[]) => list.filter((d) => d !== lead);
-  return { lead, top: rest(v.top), paper: v.paper, context: rest(v.context) };
+  return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };
 }
 
 /** Imagen que identifica la ficha fuera del sitio: la tarjeta al compartirla

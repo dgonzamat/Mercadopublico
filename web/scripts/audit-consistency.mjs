@@ -2372,6 +2372,26 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // del dueño): el papel ya no la manda al final. La posición real la mide qa-relato.
   const detalle = fs.readFileSync(path.join(root, "app", "cases", "[slug]", "page.tsx"), "utf8");
   if (!/isCryptidPage \? withLeadImage\(/.test(detalle) || !/<LeadImage /.test(detalle)) record("ERROR", "app/cases/[slug]/page.tsx", 0, "E53 imagen inicial: la ficha de críptido ya no abre con su imagen bajo el título (withLeadImage + LeadImage).");
+  // Lo real va antes que el dibujo (26 dic 2026, decisión del dueño): una ficha
+  // UAP no lleva dibujo hecho con código si tiene una imagen real o un documento
+  // alojado del que sacar una página (`<id>-portada.jpg`). Las excepciones llevan
+  // su porqué; si la ficha gana imagen o pierde el dibujo, se sacan de aquí.
+  const DIBUJO_CON_DOCUMENTO = {
+    "lakenheath-bentwaters-1956": "el escaneo del expediente es casi ilegible",
+    "langley-drones-2023": "actas del Senado: la portada no nombra el caso",
+    "kuwait-oil-fields-1978": "cable transcrito en texto plano, sin original escaneado",
+    "genkai-nuclear-2025": "actas de la Dieta en texto corrido",
+    "virginia-coast-swarm-2025": "informe anual de AARO: la portada no nombra el caso",
+    "maury-island-1947": "secciones generales del expediente del FBI, sin una página del caso elegida",
+    "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
+  };
+  const conDibujo = uapCases.filter((c) => (c.documents || []).some(esIlustracion));
+  const tapaReal = conDibujo.filter((c) =>
+    c.primaryDocument || c.documents.some((d) => (d.type === "image" && !esIlustracion(d)) || (d.type === "pdf" && !DIBUJO_CON_DOCUMENTO[c.id])));
+  if (tapaReal.length) record("ERROR", "data/cases", 0, `E53 dibujo en lugar de material real: ${tapaReal.length} ficha(s) — ${tapaReal.slice(0, 5).map((c) => c.id).join(", ")}${tapaReal.length > 5 ? "…" : ""}. Quita el \`-esquema.png\` y abre con la imagen real o con una página del documento (\`<id>-portada.jpg\`, role documento).`);
+  const sobran = Object.keys(DIBUJO_CON_DOCUMENTO).filter((id) => !conDibujo.some((c) => c.id === id && c.documents.some((d) => d.type === "pdf")));
+  if (sobran.length) record("WARN", "scripts/audit-consistency.mjs", 0, `E53 DIBUJO_CON_DOCUMENTO: ${sobran.join(", ")} ya no necesita excepción; sácala de la lista.`);
+  if (!/export function withCaseLeadImage[\s\S]*?v\.paper\.find\([\s\S]*?-esquema/.test(fs.readFileSync(path.join(root, "lib", "caseVisuals.ts"), "utf8"))) record("ERROR", "lib/caseVisuals.ts", 0, "E53 imagen inicial: withCaseLeadImage ya no busca la imagen real antes que el dibujo.");
   if (sinPapel.length) record("ERROR", "data/cases", 0, `E53 elemento visual sin papel: ${sinPapel.length} sin \`role\` válido (prueba | documento | contexto): ${sinPapel.slice(0, 5).join(", ")}${sinPapel.length > 5 ? "…" : ""}.`);
 }
 

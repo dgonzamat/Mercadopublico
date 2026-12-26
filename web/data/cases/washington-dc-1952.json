@@ -28,16 +28,14 @@
   "summary_en": "On the weekends of July 19 and 26, 1952, radar at Washington National Airport tracked unidentified blips over the capital, some near lights seen by airline pilots. The fighters sent up saw only lights that went out or that they took for ground lights. On July 29, General John Samford suggested at a press conference that temperature inversions could explain it; the Air Force's radar analysis and the 1968 Condon Report backed that cause, although Edward Ruppelt, head of Project Blue Book, wrote in 1956 that both nights were still carried as unknowns.",
   "documents": [
     {
-      "src": "/pursue/washington-dc-1952-esquema.png",
-      "src_en": "/pursue/washington-dc-1952-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/washington-dc-1952-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · las señales sobre la capital",
-      "title_en": "Illustration · the signals over the capital",
-      "description": "La Fuerza Aérea y el informe Condon atribuyeron las señales de radar a las condiciones de la atmósfera. El número de luces y su posición son esquemáticos.",
-      "description_en": "The Air Force and the Condon report attributed the radar signals to atmospheric conditions. The number and position of the lights are schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Informe de inteligencia aérea sobre los controladores de Washington, julio de 1952",
+      "title_en": "Air intelligence report on the Washington controllers, July 1952",
+      "source": "Departamento de Guerra de EE. UU. (PURSUE, entrega 09)",
+      "source_en": "U.S. Department of War (PURSUE Release 09)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
     },
     {
       "role": "documento",

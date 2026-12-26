@@ -92,6 +92,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/cecconi-treviso-1979-portada.jpg",
+      "type": "image",
+      "title": "Catálogo de avistamientos de 1979 de la Fuerza Aérea italiana",
+      "title_en": "Italian Air Force catalog of 1979 sightings",
+      "source": "Aeronautica Militare (aeronautica.difesa.it) — Archivio OVNI, periodo 1972–1990",
+      "license": "Acto oficial de la administración pública italiana, excluido del derecho de autor (Ley 633/1941, art. 5)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/cecconi-treviso-1979-archivio-am.pdf",
       "type": "pdf",
       "title": "Aeronautica Militare — ficha del 18 de junio de 1979 en el catálogo de avistamientos 1972–1990 (2 págs.)",
@@ -101,18 +110,6 @@
       "source": "Aeronautica Militare (aeronautica.difesa.it) — Archivio OVNI, periodo 1972–1990",
       "license": "Acto oficial de la administración pública italiana, excluido del derecho de autor (Ley 633/1941, art. 5)",
       "fallbackUrl": "https://www.aeronautica.difesa.it/wp-content/uploads/2023/05/Archivio_OVNI_periodo1972-1990.pdf"
-    },
-    {
-      "src": "/pursue/cecconi-treviso-1979-esquema.png",
-      "src_en": "/pursue/cecconi-treviso-1979-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el avión de Cecconi y el cilindro negro",
-      "title_en": "Illustration · Cecconi’s plane and the black cylinder",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

@@ -91,6 +91,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/atlantico-bethune-1951-portada.jpg",
+      "type": "image",
+      "title": "Declaración de un tripulante del vuelo 125, 10 de febrero de 1951",
+      "title_en": "Statement by a Flight 125 crew member, February 10, 1951",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/atlantico-bethune-1951-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Project Blue Book del vuelo 125, 10 de febrero de 1951 (17 págs.)",
@@ -102,18 +112,6 @@
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1951-02-7006481-49-50N50-03W-Atlantic-",
       "page": 13
-    },
-    {
-      "src": "/pursue/atlantico-bethune-1951-esquema.png",
-      "src_en": "/pursue/atlantico-bethune-1951-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el avión de la Marina y la luz sobre el Atlántico",
-      "title_en": "Illustration · the Navy plane and the light over the Atlantic",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

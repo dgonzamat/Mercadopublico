@@ -108,6 +108,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/colares-1977-portada.jpg",
+      "type": "image",
+      "title": "Croquis del registro de la Fuerza Aérea Brasileña, 2 de septiembre de 1977",
+      "title_en": "Sketch from the Brazilian Air Force log, September 2, 1977",
+      "source": "Arquivo Nacional (Brasil), ARX.0.0.184",
+      "source_en": "Arquivo Nacional (Brazil), ARX.0.0.184",
+      "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/colares-1977-registro-observacoes.pdf",
       "type": "pdf",
       "title": "I COMAR, «Registro de Observações de OVNI» (Operación Prato): portada y primeros registros, con croquis y mapas (extracto, 14 de 160 págs.)",
@@ -145,18 +155,6 @@
       "source_en": "Department of War · PURSUE Release 08",
       "license": "Publicado por el Departamento de Guerra (PURSUE Release 08) · informe de un contratista (BAASS): la exención del 17 USC §105 para obras del Gobierno no está garantizada",
       "fallbackUrl": "https://www.war.gov/medialink/ufo/release-08/documents/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf"
-    },
-    {
-      "src": "/pursue/colares-1977-esquema.png",
-      "src_en": "/pursue/colares-1977-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el haz que describían los vecinos",
-      "title_en": "Illustration · the beam residents described",
-      "description": "La Fuerza Aérea Brasileña examinó lesiones con aspecto de quemadura y no llegó a una conclusión sobre las luces. Dibujo sin escala.",
-      "description_en": "The Brazilian Air Force examined burn-like injuries and reached no conclusion about the lights. Not to scale.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

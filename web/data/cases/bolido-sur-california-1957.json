@@ -39,6 +39,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/bolido-sur-california-1957-portada.jpg",
+      "type": "image",
+      "title": "Télex de la defensa aérea con notas a mano sobre el meteoro",
+      "title_en": "Air defense teletype with handwritten notes about the meteor",
+      "source": "Fuerza Aérea de EE. UU., Project Blue Book, 27.ª División Aérea y 751.º Escuadrón de Control y Alerta Aérea (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, Project Blue Book, 27th Air Division and 751st Aircraft Control and Warning Squadron (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D210_Unresolved_UAP_Report_California-1957.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D210 — Tarjeta de Blue Book y siete télex de la defensa aérea sobre la luz del 30 de noviembre de 1957",
@@ -49,18 +59,6 @@
       "source_en": "U.S. Air Force, Project Blue Book, 27th Air Division and 751st Aircraft Control and Warning Squadron (PURSUE Release 08)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://www.war.gov/medialink/ufo/release-08/documents/DOW-UAP-D210_Unresolved_UAP_Report_California-1957.pdf"
-    },
-    {
-      "src": "/pursue/bolido-sur-california-1957-esquema.png",
-      "src_en": "/pursue/bolido-sur-california-1957-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · la luz azulada sobre la costa de California",
-      "title_en": "Illustration · the bluish light over the California coast",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "whatHappened": "La noche del sábado 30 de noviembre de 1957, poco después de las siete, una luz muy brillante cruzó en pocos segundos el cielo del sur de California. Seis personas repartidas desde la isla San Clemente, frente a la costa, hasta el desierto cerca de Blythe, junto a la frontera con Arizona, avisaron de una luz así. Sus relatos llegaron a la defensa aérea, que el 2 de diciembre los transmitió por télex, mensajes de teleimpresora, al Centro de Inteligencia Técnica Aérea (ATIC) de la Fuerza Aérea, entre otros destinatarios. La 27.ª División Aérea, la unidad de defensa aérea de la región, envió los seis avisos; el del piloto llegó además por el 751.º Escuadrón de Control y Alerta Aérea, la estación de radar del monte Laguna. Project Blue Book, el programa de la Fuerza Aérea que registraba estos avistamientos, los reunió en un solo expediente.\n\nA las 19:08, hora del Pacífico, el alférez Woolf, de la reserva de la Armada, volaba a 24.000 pies (unos 7.300 metros) en un caza F3D de la estación aeronaval de North Island, en San Diego, sobre la carretera 78, al sureste de Borrego Springs. Vio una bola del tamaño aparente de una pelota de béisbol envuelta en una llama blanca y azulada; la llama, echada hacia atrás, formaba un cono que acababa en una cola «del tamaño de un alfiler». Calculó que bajaba hacia el suelo desde muy por encima de su avión, del sureste hacia Los Ángeles, y que se consumió al cabo de 15 a 30 segundos, cuando ya estaba unos 30 grados por debajo de la horizontal de su vista. El télex anota que «parecía un meteoro enorme», sin decir de quién es la frase, y califica al piloto de testigo excelente.\n\nUn minuto después, el mayor Donald L. Heryford, del 4.º Destacamento Meteorológico de la 27.ª División Aérea, conducía a unas 30 millas (48 km) al oeste de Blythe cuando apareció una luz brillante al oeste. Vio dos objetos, uno tras otro. El primero, redondo y del tamaño aparente de una toronja, era al principio rojizo, a mitad del recorrido brilló con un color azulado y luego pareció consumirse; lo seguía otro mucho más pequeño, también azulado, que se apagó casi a la vez. Según la copia completa de su télex, la luz apareció a 35 grados de altura hacia el suroeste, trazó un arco hacia el noreste y se apagó a 15 grados en esa dirección, en unos 10 segundos. El propio Heryford dijo que lo visto sugería meteoros.\n\nA las 19:10 la vieron tres civiles. Smalley, un militar retirado del Ejército que viajaba hacia el este a unos 8 km de Oxnard, vio una bola azul y blanca, del tamaño de una pelota de béisbol, que describió un arco de sur a norte y se desvaneció en cinco segundos; lo contó al oficial de guardia de la base aérea de Oxnard. En Ventura, un vecino de apellido Down vio un objeto redondo, blanco y muy brillante, del tamaño de una toronja, cruzar el cielo de sur a norte en cinco segundos; el télex añade que, según se informó, estalló en llamas al norte de Santa Paula, cerca de un cañón que llama «Sextan». En San Bernardino, Robert S. Morgan vio una luz blanca azulada, del tamaño de una moneda de medio dólar y con estela del mismo color, ir del suroeste al nornoreste y desaparecer en tres segundos justo encima de las montañas, hacia el lago Arrowhead.\n\nEl sexto aviso vino de la isla San Clemente, donde estaba destinado el marinero Nolan Anderson, de la Estación Naval de Pruebas de Artillería. Anderson vio pasar justo por encima una estela de luz azulada, de unos 20 pies de largo según el télex, que llegó desde la zona de la isla Santa Catalina, siguió hacia el noreste, hacia el continente, y se perdió en el horizonte en unos cinco segundos. El oficial que preparó el aviso, el teniente Farr, escribió que parecía una estrella fugaz. Su hora no cuadra con la de los demás. El télex da dos veces las 03:46 en hora universal, las 19:46 en California, como calculó a mano un analista en el margen; la tarjeta resumen de Blue Book pone las 03:06, las 19:06. Si acierta el télex, Anderson vio una luz distinta 36 minutos después; si acierta la tarjeta, vio la misma, dos minutos antes que el piloto.\n\nEl centro de control de la defensa aérea de la 27.ª División Aérea hizo despegar cuatro cazas para buscar en la zona, primero dos desde North Island y después dos desde la base aérea de Oxnard, sin resultado. En el télex del aviso de Ventura, ese mismo centro transmitió que el observatorio del monte Wilson creía que el objeto era un meteoro. Las valoraciones de los oficiales que transmitieron los demás avisos coinciden: el director del monte Laguna, en los dos télex del aviso del piloto, habló de «un gran meteoro», el centro de control de «meteoro» y el capitán Fontes, del mismo centro, de «posiblemente un gran meteoro».",

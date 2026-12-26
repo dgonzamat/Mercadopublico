@@ -92,6 +92,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/rb47-1957-portada.jpg",
+      "type": "image",
+      "title": "Mensaje militar sobre el encuentro del RB-47, julio de 1957",
+      "title_en": "Military message on the RB-47 encounter, July 1957",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/rb47-1957-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book del RB-47 (julio de 1957): tarjeta, mensaje del 55.º Ala, cartas del Mando de Defensa Aérea, análisis de ATIC y carta de la CAA, 9 págs.",
@@ -102,18 +112,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1957-07-6961835-ForbesAFB-Kansas"
-    },
-    {
-      "src": "/pursue/rb47-1957-esquema.png",
-      "src_en": "/pursue/rb47-1957-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el avión RB-47 y la luz",
-      "title_en": "Illustration · the RB-47 and the light",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

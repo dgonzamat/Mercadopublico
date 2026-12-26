@@ -84,16 +84,13 @@
   },
   "documents": [
     {
-      "src": "/pursue/gorman-dogfight-1948-esquema.png",
-      "src_en": "/pursue/gorman-dogfight-1948-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/gorman-dogfight-1948-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el caza de Gorman y la luz sobre Fargo",
-      "title_en": "Illustration · Gorman’s fighter and the light over Fargo",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Ficha de la Fuerza Aérea sobre el caso, 1 de octubre de 1948",
+      "title_en": "Air Force checklist on the case, October 1, 1948",
+      "source": "Department of War / USAF (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
     },
     {
       "role": "documento",

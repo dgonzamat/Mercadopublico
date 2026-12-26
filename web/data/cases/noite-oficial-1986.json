@@ -80,6 +80,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/noite-oficial-1986-portada.jpg",
+      "type": "image",
+      "title": "Oficio con el que la defensa aérea de Brasil envió su informe, 2 de junio de 1986",
+      "title_en": "Cover letter of the Brazilian air defense report, June 2, 1986",
+      "source": "Arquivo Nacional (Brasil), ARX.0.0.249",
+      "source_en": "Arquivo Nacional (Brazil), ARX.0.0.249",
+      "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/noite-oficial-1986-comda-relatorio.pdf",
       "type": "pdf",
       "title": "«Relatório de Ocorrência» del Comando de Defensa Aeroespacial (COMDA), firmado por el brigadier José Pessoa Cavalcanti de Albuquerque (2 jun 1986), 8 págs.",
@@ -90,18 +100,6 @@
       "fallbackUrl": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0249/BR_DFANBSB_ARX_0_0_0249_d0001de0001.pdf",
       "description": "Informe confidencial de ocho páginas que el comandante interino del Comando de Defensa Aeroespacial (COMDA), brigadier José Pessoa Cavalcanti de Albuquerque, elevó al Comando General del Aire desde Brasília el 2 de junio de 1986. Es la fuente primaria de las horas y los contactos de la noche del 19 al 20 de mayo. Tras una introducción que advierte que se limita a una «narración simple de los hechos», describe las limitaciones de la red de radar (equipos de control de tráfico, iniciación manual, contactos débiles), relata en orden cronológico, con horas UTC, el aviso de la torre de São José dos Campos, la observación del piloto del PT-MBZ, las señales de Anápolis, los cinco despegues y lo que cada piloto vio o captó, y cierra con la lista de rasgos constantes y la conclusión de que los fenómenos «son sólidos y reflejan de cierta forma inteligencia». Copia del Arquivo Nacional (expediente ARX.0.0.249).",
       "description_en": "Confidential eight-page report that the acting commander of the Aerospace Defense Command (COMDA), Brigadier José Pessoa Cavalcanti de Albuquerque, sent to the General Air Command from Brasília on June 2, 1986. It is the primary source for the times and contacts of the night of May 19–20. After an introduction warning that it confines itself to a \"simple narration of the facts,\" it describes the limits of the radar network (air-traffic-control sets, manual initiation, weak contacts), recounts in chronological order, in UTC, the alert from the São José dos Campos tower, the PT-MBZ pilot's observation, the Anápolis blips, the five takeoffs and what each pilot saw or picked up, and closes with the list of constant features and the conclusion that the phenomena \"are solid and reflect in some way intelligence.\" Copy from the National Archive (file ARX.0.0.249)."
-    },
-    {
-      "src": "/pursue/noite-oficial-1986-esquema.png",
-      "src_en": "/pursue/noite-oficial-1986-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · los cinco cazas y las luces",
-      "title_en": "Illustration · the five fighters and the lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "mundanoType": "sin_propuesta",

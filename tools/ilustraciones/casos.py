@@ -200,7 +200,8 @@ def svg(cid):
 
 def main():
     global EN
-    ids = sys.argv[1:] or list(CASOS)
+    # Sin argumentos, solo las fichas que aún usan su dibujo: las que tienen material real lo dejaron (26 dic 2026).
+    ids = sys.argv[1:] or [i for i in CASOS if f"{i}-esquema.png" in open(os.path.join(RAIZ, "web", "data", "cases", i + ".json"), encoding="utf8").read()]
     with tempfile.TemporaryDirectory() as tmp:
         lista = []
         for i in ids:

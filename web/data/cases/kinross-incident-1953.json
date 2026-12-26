@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kinross-incident-1953-portada.jpg",
+      "type": "image",
+      "title": "Informe de la Fuerza Aérea sobre la pérdida del F-89",
+      "title_en": "Air Force report on the loss of the F-89",
+      "source": "USAF, Directorate of Flight Safety Research; escaneos publicados por UFO*BC",
+      "source_en": "USAF, Directorate of Flight Safety Research; scans published by UFO*BC",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/kinross-incident-1953-form14.pdf",
       "type": "pdf",
       "title": "Informe de accidente de la USAF sobre el F-89C 51-5853A (Form 14) y declaraciones del controlador y del investigador, 7 págs.",
@@ -111,18 +121,6 @@
       "source_en": "USAF, Directorate of Flight Safety Research; scans published by UFO*BC",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://ufobc.ca/kinross/otherTopics/usafDocs.html"
-    },
-    {
-      "src": "/pursue/kinross-incident-1953-esquema.png",
-      "src_en": "/pursue/kinross-incident-1953-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el caza y el avión que debía identificar",
-      "title_en": "Illustration · the fighter and the plane it was sent to identify",
-      "description": "Los dos aparatos se siguieron por radar desde tierra; nadie los vio juntos. La Fuerza Aérea identificó el otro avión como un Dakota canadiense y Canadá lo negó después. Dibujo sin escala.",
-      "description_en": "Both aircraft were tracked by ground radar; nobody saw them together. The Air Force identified the other plane as a Canadian Dakota, and Canada later denied it. Not to scale.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

@@ -47,6 +47,8 @@ export interface CaseSource {
 
 export interface CaseDocument {
   url: string;
+  /** Abre la ficha en lugar de un dibujo; ver DocEmbed.lead. */
+  lead?: boolean;
   alt: string;
   /** Texto alternativo en inglés (tarjeta social de la ruta inglesa). */
   alt_en?: string;
@@ -97,6 +99,9 @@ export interface DocEmbed {
   /** Versión inglesa de una imagen con texto propio (los esquemas hechos con código). */
   src_en?: string;
   role?: VisualRole;
+  /** `true`: foto de contexto del propio caso (marcador, réplica, buque) que abre
+   *  la ficha en lugar de un dibujo. `false`: documento que no debe abrirla. */
+  lead?: boolean;
   /** "link": documento sin copia embebible (solo existe en el sitio del
    *  emisor o en Commons). Se muestra como tarjeta con su descripción y un
    *  enlace al original; no cuenta como visual del caso. */

@@ -102,6 +102,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/minot-afb-1968-portada.jpg",
+      "type": "image",
+      "title": "Tarjeta de Blue Book del caso de Minot",
+      "title_en": "Blue Book record card for the Minot case",
+      "source": "Project Blue Book, expediente «24 Oct 68, Minot AFB, North Dakota» (NARA), espejo en archive.org · pp. 1, 3 y 4",
+      "source_en": "Project Blue Book, file “24 Oct 68, Minot AFB, North Dakota” (NARA), archive.org mirror · pp. 1, 3 and 4",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/minot-afb-1968-bluebook-extracto.pdf",
       "type": "pdf",
       "title": "Project Blue Book · tarjeta de conclusiones y memorando del 24 de octubre de 1968 (extracto)",
@@ -112,18 +122,6 @@
       "source_en": "Project Blue Book, file “24 Oct 68, Minot AFB, North Dakota” (NARA), archive.org mirror · pp. 1, 3 and 4",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1968-10-7170577-MinotAFB-NorthDakota"
-    },
-    {
-      "src": "/pursue/minot-afb-1968-esquema.png",
-      "src_en": "/pursue/minot-afb-1968-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el B-52, la luz y los guardias en tierra",
-      "title_en": "Illustration · the B-52, the light and the guards on the ground",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-28",
