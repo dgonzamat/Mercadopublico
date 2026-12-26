@@ -17,7 +17,8 @@ import { useState } from "react";
  * El mismo patrón sirve el reproductor de X (`platform="x"`) para el video
  * oficial que una institución publicó solo en X (Secretaría de Prensa de El
  * Salvador, vuelo 15 de Starship, nov 2026): tarjeta del post con su video,
- * de alto fijo por la misma razón.
+ * de alto fijo por la misma razón. Y el de YouTube (`platform="youtube"`, dic
+ * 2026), en 16:9, para la grabación que solo circula ahí (Port St. John 2026).
  */
 export default function FacebookVideo({
   src,
@@ -28,22 +29,25 @@ export default function FacebookVideo({
   src: string;
   title: string;
   locale: "es" | "en";
-  platform?: "facebook" | "x";
+  platform?: "facebook" | "x" | "youtube";
 }) {
   const [on, setOn] = useState(false);
   const es = locale === "es";
-  const name = platform === "x" ? "X" : "Facebook";
+  const name = platform === "x" ? "X" : platform === "youtube" ? "YouTube" : "Facebook";
   const box =
     platform === "x"
       ? "mx-auto h-[660px] w-full max-w-[360px] border border-text/15 bg-surface-2"
+      : platform === "youtube"
+      ? "aspect-video w-full border border-text/15 bg-surface-2"
       : "mx-auto aspect-[9/16] w-full max-w-[320px] border border-text/15 bg-surface-2";
   return (
     <div className={box}>
       {on ? (
         <iframe
-          src={src}
+          src={platform === "youtube" ? `${src}?autoplay=1` : src}
           title={title}
           allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
           allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
           className="h-full w-full"
         />
