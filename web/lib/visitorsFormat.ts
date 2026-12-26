@@ -101,6 +101,11 @@ export function fmtDay(day: string, locale: string): string {
   }
 }
 
+/** Tramo de días: "25 dic – 26 dic", o un solo día si coinciden. */
+export function dayRange(from: string, to: string, locale: "es" | "en"): string {
+  return from === to ? fmtDay(from, locale) : `${fmtDay(from, locale)} – ${fmtDay(to, locale)}`;
+}
+
 /** Fecha + hora en formato 12h (AM/PM), en la zona horaria del visitante. */
 export function fmtDateTime(iso: string, locale: string): string {
   try {

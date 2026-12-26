@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { T } from "@/components/T";
 import { useLocale } from "@/components/explorer/useLocale";
 import { supabase } from "@/lib/supabase/client";
-import { fmtDateTime, fmtNum } from "@/lib/visitorsFormat";
+import { dayRange, fmtDateTime, fmtNum } from "@/lib/visitorsFormat";
 import { VisitorsTable, type VisitorRow } from "@/components/VisitorsTable";
 import {
   VisitorsStats,
@@ -303,6 +303,16 @@ export function VisitorsPanel() {
     };
   }, [countryRows, dayRows, pageRowsRaw, subDayRows, subTotal, period]);
 
+  // Las visitas cubren todo el periodo elegido y las lecturas solo desde
+  // READS_SINCE: cada bloque dice su tramo para que no se comparen entre sí.
+  const visitDays = stats.dailyTotals;
+  const visitsRange = visitDays.length
+    ? {
+        es: dayRange(visitDays[0].day, visitDays[visitDays.length - 1].day, "es"),
+        en: dayRange(visitDays[0].day, visitDays[visitDays.length - 1].day, "en"),
+      }
+    : null;
+
   if (state === "unconfigured" || state === "error") {
     return (
       <p className="border-2 border-text bg-panel px-4 py-6 text-sm text-muted">
@@ -391,6 +401,12 @@ export function VisitorsPanel() {
           <T es="Todas las visitas" en="All visits" />
         </h2>
         <p className="mt-1 text-sm text-muted">
+          {visitsRange && (
+            <>
+              <T es={visitsRange.es} en={visitsRange.en} />
+              {". "}
+            </>
+          )}
           <T
             es="Incluye a quien se fue enseguida y puede incluir programas automáticos."
             en="Includes people who left right away and may include automated programs."

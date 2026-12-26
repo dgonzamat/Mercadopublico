@@ -1,6 +1,6 @@
 import { T } from "@/components/T";
 import { SHARED_HOST } from "@/lib/shareLink";
-import { countryName, flagEmoji, fmtDay, fmtNum } from "@/lib/visitorsFormat";
+import { countryName, dayRange, flagEmoji, fmtDay, fmtNum } from "@/lib/visitorsFormat";
 
 /** Primer día completo de lecturas (la migración 0013 se aplicó el 24 dic 2026 por la tarde). */
 export const READS_SINCE = "2026-12-25";
@@ -56,6 +56,10 @@ export function VisitorsReads({ data, locale }: { data: VisitorsReadsData; local
   const days = data.visitDays.map((d) => ({ day: d.key, count: readsOf.get(d.key) ?? 0 }));
   const max = Math.max(1, ...days.map((d) => d.count));
   const labels = days.length <= 31;
+  const first = days[0]?.day ?? READS_SINCE;
+  const last = days[days.length - 1]?.day ?? first;
+  // El día en curso (UTC, como el contador) aún suma: se dibuja distinto.
+  const today = new Date().toISOString().slice(0, 10);
   const pct = visits ? Math.round((total / visits) * 100) : 0;
 
   return (
@@ -70,15 +74,15 @@ export function VisitorsReads({ data, locale }: { data: VisitorsReadsData; local
         {visits > 0 && (
           <p className="mt-2 text-base text-text">
             <T
-              es={`${pct} % de las ${fmtNum(visits, "es")} visitas ${days.length > 1 ? "de esos días" : "de ese día"}`}
-              en={`${pct}% of the ${fmtNum(visits, "en")} visits ${days.length > 1 ? "on those days" : "that day"}`}
+              es={`${dayRange(first, last, "es")} · ${pct} % de ${fmtNum(visits, "es")} visitas`}
+              en={`${dayRange(first, last, "en")} · ${pct}% of ${fmtNum(visits, "en")} visits`}
             />
           </p>
         )}
         <p className="mt-1 text-sm text-muted">
           <T
-            es="Se quedaron 10 segundos o más e interactuaron con la página. Medido desde el 24 dic 2026; aquí se suma desde el 25, el primer día completo."
-            en="Stayed 10 seconds or more and interacted with the page. Measured since Dec 24, 2026; totals here start on the 25th, the first full day."
+            es="Al menos 10 segundos y alguna interacción. Datos desde el 25 dic 2026."
+            en="At least 10 seconds and some interaction. Data since Dec 25, 2026."
           />
         </p>
       </div>
@@ -104,15 +108,19 @@ export function VisitorsReads({ data, locale }: { data: VisitorsReadsData; local
                     <T es={fmtNum(d.count, "es")} en={fmtNum(d.count, "en")} />
                   </span>
                 )}
-                <div className="w-full bg-accent" style={{ height: `${Math.max((d.count / max) * 80, 2)}%` }} />
+                <div className={`w-full ${d.day === today ? "border-2 border-b-0 border-dashed border-accent" : "bg-accent"}`} style={{ height: `${Math.max((d.count / max) * 80, 2)}%` }} />
               </div>
             ))}
           </div>
-          <p className="mt-1 font-mono text-xs text-muted">
-            <T
-              es={`${fmtDay(days[0].day, "es")} – ${fmtDay(days[days.length - 1].day, "es")}`}
-              en={`${fmtDay(days[0].day, "en")} – ${fmtDay(days[days.length - 1].day, "en")}`}
-            />
+          <p className="mt-1 text-xs text-muted">
+            {last === today ? (
+              <T
+                es={`${dayRange(first, last, "es")}. La barra punteada es hoy, aún sin terminar.`}
+                en={`${dayRange(first, last, "en")}. The dashed bar is today, still in progress.`}
+              />
+            ) : (
+              <T es={dayRange(first, last, "es")} en={dayRange(first, last, "en")} />
+            )}
           </p>
         </div>
       )}
