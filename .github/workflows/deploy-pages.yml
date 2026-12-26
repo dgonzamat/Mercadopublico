@@ -93,6 +93,12 @@ jobs:
       - name: Add .nojekyll
         run: touch out/.nojekyll
 
+      # IndexNow: lista de páginas que cambian, calculada contra el sitio aún
+      # sin actualizar. Un fallo aquí nunca debe frenar la publicación.
+      - name: List changed pages for IndexNow
+        continue-on-error: true
+        run: node scripts/indexnow.mjs diff "$RUNNER_TEMP/indexnow.txt"
+
       # Único camino de publicación: rama gh-pages. `cname` reafirma el dominio
       # custom en cada deploy (además del public/CNAME que Next copia al export),
       # para que la verificación del dominio no se pierda.
@@ -105,3 +111,7 @@ jobs:
           force_orphan: true
           cname: uapcodex.org
           commit_message: "deploy: ${{ github.event.head_commit.message }}"
+
+      - name: Notify IndexNow (Bing, DuckDuckGo)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs send "$RUNNER_TEMP/indexnow.txt"
