@@ -84,6 +84,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/leibnitz-1960-portada.jpg",
+      "type": "image",
+      "title": "La foto de Schedelbauer, en un recorte del expediente",
+      "title_en": "Schedelbauer's photo, in a clipping from the file",
+      "source": "Edgar Schedelbauer, Wiener Montag",
+      "source_en": "Edgar Schedelbauer, Wiener Montag",
+      "license": "vía Blue Book"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/leibnitz-1960-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre la foto de Leibnitz (marzo de 1960), 8 págs., con el teletipo, la ficha del ATIC y los recortes de prensa",

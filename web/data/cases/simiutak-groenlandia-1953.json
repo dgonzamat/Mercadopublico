@@ -34,6 +34,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/simiutak-groenlandia-1953-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del objeto y su recorrido en el informe de 1953",
+      "title_en": "Drawing of the object and its path in the 1953 report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-simiutak-greenland-1953.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book «Simiutak, Greenland», 24 de junio de 1953: tarjeta, declaración jurada, informes y télex",

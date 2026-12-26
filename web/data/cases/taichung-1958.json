@@ -60,6 +60,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/taichung-1958-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del aparato que sacaron del mar los pescadores",
+      "title_en": "Drawing of the device the fishermen pulled from the sea",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/taichung-1958-blue-book.pdf",
       "type": "pdf",
       "title": "Legajo de Blue Book sobre el objeto de Taichung (1958): ficha, carta de la embajada, dibujo, nota de Gregory y evaluación del ATIC, 8 págs.",

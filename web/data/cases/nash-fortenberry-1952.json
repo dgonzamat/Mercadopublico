@@ -108,6 +108,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/nash-fortenberry-1952-portada.jpg",
+      "type": "image",
+      "title": "Croquis de la trayectoria sobre la bahía de Chesapeake",
+      "title_en": "Sketch of the flight path over Chesapeake Bay",
+      "source": "Proyecto Blue Book (NARA), escaneo publicado por NICAP",
+      "source_en": "Project Blue Book (NARA), scan published by NICAP",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/nash-fortenberry-1952-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Norfolk (julio de 1952): tarjeta, cable AFOIN 53722, informe de inteligencia AF Form 112 del mayor Sharpe con croquis y resumen de ATIC, 7 págs.",

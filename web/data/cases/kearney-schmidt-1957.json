@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/kearney-schmidt-1957-portada.jpg",
+      "type": "image",
+      "title": "Croquis de la nave según Schmidt, 1957",
+      "title_en": "Schmidt's sketch of the craft, 1957",
+      "source": "Departamento de Guerra de EE. UU., DOW-UAP-D192 (PURSUE Release 08)",
+      "source_en": "U.S. Department of War, DOW-UAP-D192 (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D192-Air_Intelligence_Information_Report_Nebraska-1957.pdf",
       "type": "pdf",
       "title": "Informe AISS-UFOB-388-57 del 1006.º Escuadrón de Servicio de Inteligencia Aérea sobre Reinhold Schmidt (13 de noviembre de 1957)",

@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/big-diomede-1953-portada.jpg",
+      "type": "image",
+      "title": "Mapa del informe con el punto donde se vio la luz",
+      "title_en": "Map from the report with the spot where the light was seen",
+      "source": "Fuerza Aérea de EE. UU., 5004.º Escuadrón de Servicio de Inteligencia Aérea (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, 5004th Air Intelligence Service Squadron (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D161-Air_Intelligence_Information_Report_Alaska-1953.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D161 — Informe de inteligencia aérea IR 5004-40-53 del 5004.º escuadrón sobre la luz de la Gran Diómedes",

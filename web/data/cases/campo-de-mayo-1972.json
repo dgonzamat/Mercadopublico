@@ -84,6 +84,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/campo-de-mayo-1972-portada.jpg",
+      "type": "image",
+      "title": "La esfera en tres momentos, dibujada por los pilotos",
+      "title_en": "The sphere at three moments, drawn by the pilots",
+      "source": "CIAE, Fuerza Aérea Argentina",
+      "source_en": "CIAE, Argentine Air Force",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/campo-de-mayo-1972-cefae2017.pdf",
       "type": "pdf",
       "title": "Fuerza Aérea Argentina, CEFAE — informe 2017, «Caso Campo de Mayo» (4 págs.): dibujos de los pilotos, trayectoria del Rigel y cruce con el registro de lanzamientos",

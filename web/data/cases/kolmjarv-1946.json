@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kolmjarv-1946-portada.jpg",
+      "type": "image",
+      "title": "El supuesto punto de caída en el lago, julio de 1946",
+      "title_en": "The presumed impact point in the lake, July 1946",
+      "source": "Försvarets forskningsanstalt (FOA), copia digital en archive.org (SwedishGhostRockets)",
+      "source_en": "Försvarets forskningsanstalt (FOA), digital copy at archive.org (SwedishGhostRockets)",
+      "license": "Dominio público · informe de una autoridad sueca de 1946 (ley sueca de derecho de autor, art. 9) y fotografías de 1946 (art. 49 a); archive.org los marca como dominio público"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/kolmjarv-1946-partes.pdf",
       "type": "pdf",
       "title": "Los primeros partes militares de Kölmjärv: el mensaje de Morjärv y el informe de Eric Malmberg del 29 de julio de 1946",

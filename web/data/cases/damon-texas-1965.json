@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/damon-texas-1965-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del objeto según McCoy, 1965",
+      "title_en": "Drawing of the object as described by McCoy, 1965",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/damon-texas-1965-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Damon, septiembre de 1965: la tarjeta, la evaluación, la investigación de Ellington y la declaración de los ayudantes",

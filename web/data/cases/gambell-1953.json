@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/gambell-1953-portada.jpg",
+      "type": "image",
+      "title": "Mapa del informe con el rumbo hacia la luz",
+      "title_en": "Map from the report with the bearing to the light",
+      "source": "Fuerza Aérea de EE. UU., 5004.º Escuadrón de Servicio de Inteligencia Aérea (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, 5004th Air Intelligence Service Squadron (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D162-Air_Intelligence_Information_Report_Alaska-1953.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D162 — Informe de inteligencia aérea IR 5004-42-53, «Light Observed West of Gambell»",

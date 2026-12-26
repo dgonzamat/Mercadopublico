@@ -109,6 +109,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/rincon-del-doll-1991-portada.jpg",
+      "type": "image",
+      "title": "El fragmento de metal analizado",
+      "title_en": "The metal fragment that was analyzed",
+      "source": "CIAE, Fuerza Aérea Argentina",
+      "source_en": "CIAE, Argentine Air Force",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/rincon-del-doll-1991-ciae.pdf",
       "type": "pdf",
       "title": "Fuerza Aérea Argentina, CIAE — informe 2021, caso «Rincón del Doll» y análisis de laboratorio del metal (16 págs.)",
