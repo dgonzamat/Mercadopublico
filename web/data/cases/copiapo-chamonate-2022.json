@@ -82,6 +82,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/copiapo-chamonate-2022-portada.jpg",
+      "type": "image",
+      "title": "Los avisos de los pilotos, en el informe oficial",
+      "title_en": "The pilots’ reports, in the official report",
+      "source": "DGAC de Chile, caso n.º 1838",
+      "source_en": "DGAC (Chile), case no. 1838",
+      "license": "© SEFAA"
+    },
+    {
+      "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/10/CASO-N%C2%B0-1838-08112022-2.pdf",
       "type": "link",
       "title": "Informe del SEFAA (DGAC de Chile), caso n.º 1838, Copiapó, 8 de noviembre de 2022",
@@ -90,18 +100,6 @@
       "description_en": "Three-page report by the official anomalous aerial phenomena section. It summarizes what the crews of three airline flights said by radio, identifies the aircraft and their positions with the synchronized radar video, rules out the only traffic to the south and proposes launch 2022-149 of the Cygnus NG-18 mission, but closes the case as \"Report\" (Relato) for lack of images. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
-    },
-    {
-      "src": "/pursue/copiapo-chamonate-2022-esquema.png",
-      "src_en": "/pursue/copiapo-chamonate-2022-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · Tres tripulaciones vieron dos luces lentas; el radar no registró nada",
-      "title_en": "Illustration · Three crews saw two slow lights; radar showed nothing",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {
