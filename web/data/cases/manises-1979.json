@@ -98,16 +98,16 @@
       "description_en": "Sixteen scanned pages of Spanish Air Force file 791111/791117/791128. They include the cover; the Air Operations Command summary sheet, which narrates the incidents of November 11, 17 and 28, 1979, lists the documents in the file and proposes its declassification (Torrejón, July 29, 1994); the telexes and letters that opened the information file after JK-297 landed at Manises, among them the Catalonia Air Sector letter of November 13; the Barcelona Control Center daily log for November 10–11; and the start of the transcript of tape 34, with the exchange between Barcelona and JK-297."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/manises-1979-context.jpg",
+      "src": "/pursue/manises-1979-esquema.png",
+      "src_en": "/pursue/manises-1979-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un Sud Aviation Caravelle, del tipo del avión de TAE desviado a Manises",
-      "title_en": "Context · a Sud Aviation Caravelle, the type of the TAE aircraft diverted to Manises",
-      "source": "Swissair Sud-Aviation Caravelle Soderstrom-1.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASwissair%20Sud-Aviation%20Caravelle%20Soderstrom-1.jpg",
-      "description": "Un Sud Aviation Caravelle de Swissair (matrícula HB-ICS) en una plataforma nevada, del tipo del avión desviado a Manises. No es el avión del suceso, el Supercaravelle de TAE con matrícula EC-CUM.",
-      "description_en": "A Swissair Sud Aviation Caravelle (registration HB-ICS) on a snowy apron, the type of aircraft diverted to Manises. It is not the aircraft involved, TAE's Supercaravelle registered EC-CUM."
+      "role": "contexto",
+      "title": "Ilustración · las dos luces rojas y el avión",
+      "title_en": "Illustration · the two red lights and the plane",
+      "description": "La tripulación vio las luces a su izquierda. Una explicación propuesta son las llamas de una refinería cercana a Cartagena. Dibujo sin escala.",
+      "description_en": "The crew saw the lights to their left. One proposed explanation is the flares of a refinery near Cartagena. Not to scale.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-06",

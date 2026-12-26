@@ -113,14 +113,16 @@
       "fallbackUrl": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/consulta/busqueda_referencia.do?campo=idtitulo&idValor=395902"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/talavera-la-real-1976-context.jpg",
+      "src": "/pursue/talavera-la-real-1976-esquema.png",
+      "src_en": "/pursue/talavera-la-real-1976-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Talavera la Real (Badajoz, España)",
-      "title_en": "Context · Talavera la Real (Badajoz, Spain)",
-      "source": "Base Aerea - Talavera la Real.JPG · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABase%20Aerea%20-%20Talavera%20la%20Real.JPG"
+      "role": "contexto",
+      "title": "Ilustración · la figura que describió el soldado",
+      "title_en": "Illustration · the figure the soldier described",
+      "description": "José Manuel Trejo habló de una figura de unos tres metros, de brazos largos sin manos ni pies. El expediente no trae parte del suceso.",
+      "description_en": "José Manuel Trejo spoke of a figure about 10 feet tall, with long arms and no hands or feet. The official file contains no report of the event.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-10"

@@ -96,16 +96,16 @@
       "fallbackUrl": "https://www.theblackvault.com/documentarchive/the-phoenix-lights-incident-march-13th-1997/"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/phoenix-lights-1997-context.jpg",
+      "src": "/pursue/phoenix-lights-1997-esquema.png",
+      "src_en": "/pursue/phoenix-lights-1997-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Phoenix (Arizona), sobre cuya área metropolitana se vieron las luces de 1997",
-      "title_en": "Context · Phoenix (Arizona), over whose metro area the 1997 lights were seen",
-      "source": "Downtown Phoenix Skyline Lights.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADowntown%20Phoenix%20Skyline%20Lights.jpg",
-      "description": "El centro de Phoenix iluminado de noche. No es una imagen del suceso: muestra la ciudad sobre cuya área metropolitana miles de personas vieron las luces del 13 de marzo de 1997.",
-      "description_en": "Downtown Phoenix lit up at night. It is not an image of the event: it shows the city over whose metro area thousands of people saw the lights of March 13, 1997."
+      "role": "contexto",
+      "title": "Ilustración · las luces en V de las 20:00",
+      "title_en": "Illustration · the V of lights at 8 p.m.",
+      "description": "La formación de las 20:00, que para dos investigadores escépticos eran cinco aviones A-10. Las luces de las 22:00 fueron otro suceso, atribuido a bengalas. Dibujo sin escala.",
+      "description_en": "The 8 p.m. formation, which two skeptical researchers attribute to five A-10 aircraft. The 10 p.m. lights were a separate event, attributed to flares. Not to scale.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

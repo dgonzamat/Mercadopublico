@@ -44,6 +44,16 @@ export function withLeadImage(v: ReturnType<typeof caseVisuals>) {
   return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };
 }
 
+/** Lo mismo para un caso UAP, con un criterio más estrecho: abre la imagen que
+ *  registra el suceso o, si no hay, su esquema hecho con código. Una página de
+ *  informe se queda con los documentos y una foto de contexto no abre nunca
+ *  (el avión del mismo modelo se leería como el objeto). */
+export function withCaseLeadImage(v: ReturnType<typeof caseVisuals>) {
+  const lead = v.top.find((d) => d.type === "image") ?? v.context.find((d) => /-esquema\.png$/.test(d.src));
+  const rest = (list: DocEmbed[]) => list.filter((d) => d !== lead);
+  return { lead, top: rest(v.top), paper: v.paper, context: rest(v.context) };
+}
+
 /** Imagen que identifica la ficha fuera del sitio: la tarjeta al compartirla
  *  (og:image) y la `image` del JSON-LD. Es la primera imagen de mapa de bits
  *  que registra el suceso o es un documento del caso; nunca una de contexto

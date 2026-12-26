@@ -113,14 +113,16 @@
       "source_en": "zianet.com (transcription with no stated author)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/dulce-schneider-1979-context.jpg",
+      "src": "/pursue/dulce-schneider-1979-esquema.png",
+      "src_en": "/pursue/dulce-schneider-1979-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Dulce (Nuevo México), al pie de la Mesa Archuleta",
-      "title_en": "Context · Dulce (New Mexico), at the foot of Archuleta Mesa",
-      "source": "D&RGW Boxcars At Dulce, New Mexico.jpg · Wikimedia Commons",
-      "license": "CC BY 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AD%26RGW%20Boxcars%20At%20Dulce%2C%20New%20Mexico.jpg"
+      "role": "contexto",
+      "title": "Ilustración · la base que describió Schneider",
+      "title_en": "Illustration · the base Schneider described",
+      "description": "Schneider habló de una base de siete niveles bajo Dulce. Las fuentes consultadas no aportan documentos de que existiera.",
+      "description_en": "Schneider spoke of a seven-level base under Dulce. The sources consulted offer no documents showing it existed.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-10"

@@ -113,16 +113,16 @@
       "fallbackUrl": "https://ufobc.ca/kinross/otherTopics/usafDocs.html"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/kinross-incident-1953-context.jpg",
+      "src": "/pursue/kinross-incident-1953-esquema.png",
+      "src_en": "/pursue/kinross-incident-1953-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un Northrop F-89 Scorpion, el tipo de caza desaparecido sobre el lago Superior",
-      "title_en": "Context · a Northrop F-89 Scorpion, the interceptor type lost over Lake Superior",
-      "source": "Northrop F-89 Scorpion at the Heritage Flight Museum.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Northrop%20F-89%20Scorpion%20at%20the%20Heritage%20Flight%20Museum.jpg",
-      "description": "Fotografía de un Northrop F-89 Scorpion, el tipo de caza interceptor que desapareció sobre el lago Superior el 23 de noviembre de 1953 con el teniente Felix Moncla y el teniente Robert L. Wilson a bordo.",
-      "description_en": "Photograph of a Northrop F-89 Scorpion, the type of interceptor that vanished over Lake Superior on November 23, 1953 with Lt. Felix Moncla and Lt. Robert L. Wilson aboard."
+      "role": "contexto",
+      "title": "Ilustración · el caza y el avión que debía identificar",
+      "title_en": "Illustration · the fighter and the plane it was sent to identify",
+      "description": "Los dos aparatos se siguieron por radar desde tierra; nadie los vio juntos. La Fuerza Aérea identificó el otro avión como un Dakota canadiense y Canadá lo negó después. Dibujo sin escala.",
+      "description_en": "Both aircraft were tracked by ground radar; nobody saw them together. The Air Force identified the other plane as a Canadian Dakota, and Canada later denied it. Not to scale.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

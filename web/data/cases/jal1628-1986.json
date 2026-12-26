@@ -96,16 +96,16 @@
       "page": 4
     },
     {
-      "role": "contexto",
-      "src": "/pursue/jal1628-1986-context.jpg",
+      "src": "/pursue/jal1628-1986-esquema.png",
+      "src_en": "/pursue/jal1628-1986-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el aeropuerto de Anchorage (Alaska), destino del vuelo JAL 1628",
-      "title_en": "Context · Anchorage airport (Alaska), destination of JAL flight 1628",
-      "source": "Anchorage International Airport and Cook Inlet.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAnchorage%20International%20Airport%20and%20Cook%20Inlet.jpg",
-      "description": "Vista aérea del aeropuerto internacional de Anchorage, en Alaska, junto a la ensenada de Cook, donde aterrizó el vuelo JAL 1628 la noche del 17 de noviembre de 1986 y donde el FAA entrevistó a la tripulación nada más aterrizar. Fotografía de contexto, no del suceso.",
-      "description_en": "Aerial view of Anchorage International Airport, Alaska, beside Cook Inlet, where flight JAL 1628 landed on the night of November 17, 1986 and where the FAA interviewed the crew right after landing. A context photograph, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · las luces delante del avión",
+      "title_en": "Illustration · the lights ahead of the plane",
+      "description": "Los tres tripulantes describieron dos grupos de luces amarillas, ámbar y verdes, primero al frente y después por la izquierda. La cantidad de luces y las distancias son esquemáticas.",
+      "description_en": "The three crew members described two clusters of yellow, amber and green lights, first ahead and then to the left. The number of lights and the distances are schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-01",

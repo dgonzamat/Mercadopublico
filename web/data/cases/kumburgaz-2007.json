@@ -100,16 +100,16 @@
       "source_en": "Anadolu Ajansı, via Memurlar.net (Feb 5, 2008), in Turkish"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/kumburgaz-2007-context.jpg",
+      "src": "/pursue/kumburgaz-2007-esquema.png",
+      "src_en": "/pursue/kumburgaz-2007-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Kumburgaz (Estambul), la costa desde donde se grabó el video de 2007",
-      "title_en": "Context · Kumburgaz (Istanbul), the coast from which the 2007 video was recorded",
-      "source": "Sunset Kumburgaz.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASunset%20Kumburgaz.jpg",
-      "description": "Puesta de sol sobre el mar de Mármara vista entre ramas desde la playa de Kumburgaz, en el extremo occidental de Estambul, la costa desde la que Yalman filmó. Foto de Wikimedia Commons (CC BY-SA 4.0): muestra el lugar, no el suceso ni las luces filmadas.",
-      "description_en": "Sunset over the Sea of Marmara seen through branches from the beach at Kumburgaz, on the western edge of Istanbul, the coast from which Yalman filmed. Photo from Wikimedia Commons (CC BY-SA 4.0): it shows the place, not the event or the lights that were filmed."
+      "role": "contexto",
+      "title": "Ilustración · el vigilante y la luz sobre el mar",
+      "title_en": "Illustration · the watchman and the light over the sea",
+      "description": "El observatorio turco que examinó las cintas de 2007 no pudo determinar a qué distancia estaban los objetos ni su tamaño. Dibujo sin escala.",
+      "description_en": "The Turkish observatory that examined the 2007 tapes could not determine how far away the objects were or how large. Not to scale.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-02"

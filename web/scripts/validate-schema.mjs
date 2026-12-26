@@ -44,7 +44,7 @@ const err = (where, msg) => errors.push(`${where}: ${msg}`);
 // aquí y en lib/types.ts a la vez, junto con quien la lee.
 const SUB_KEYS = {
   location: ["lat", "lng", "place", "place_en", "precision"],
-  documents: ["role", "src", "type", "title", "title_en", "description", "description_en", "source", "source_en", "license", "fallbackUrl", "page"],
+  documents: ["role", "src", "src_en", "type", "title", "title_en", "description", "description_en", "source", "source_en", "license", "fallbackUrl", "page"],
   sources: ["name", "name_en", "url", "note", "note_en"],
   primaryDocument: ["role", "url", "alt", "alt_en", "caption", "caption_en", "source", "source_en", "license", "href"],
   featuredDoc: ["role", "label", "label_en", "url", "note", "note_en"],
@@ -300,6 +300,8 @@ function validateDocEmbeds(w, docs) {
           err(dw, `type "pdf" exige src con extensión .pdf: "${d.src}"`);
         if (isStr(d.src) && d.type === "image" && !/\.(jpe?g|png|webp|gif)$/i.test(d.src))
           err(dw, `type "image" exige src con extensión de imagen (.jpg/.png/.webp/.gif): "${d.src}"`);
+        if (d.src_en !== undefined && !(isStr(d.src_en) && d.type === "image" && /^\/pursue\/.+-en\.png$/.test(d.src_en) && d.src_en === d.src.replace(/\.png$/, "-en.png")))
+          err(dw, `src_en solo vale en una imagen de /pursue y es su src con «-en»: "${d.src_en}"`);
         if (!isStr(d.title)) err(dw, "title obligatorio (string)");
         for (const f of ["title_en", "description", "description_en", "source", "source_en", "license"])
           if (d[f] !== undefined && !isStr(d[f])) err(dw, `${f} debe ser string`);

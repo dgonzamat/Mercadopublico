@@ -16,7 +16,7 @@ import { ResearcherAvatar } from "@/components/ResearcherAvatar";
 import { researchersForCase } from "@/lib/researcherCases";
 import { DocumentsViewer, LeadImage } from "@/components/DocumentsViewer";
 import { RegionMap } from "@/components/RegionMap";
-import { caseShareImage, caseVisuals, withLeadImage } from "@/lib/caseVisuals";
+import { caseShareImage, caseVisuals, withCaseLeadImage, withLeadImage } from "@/lib/caseVisuals";
 import { caseDates } from "@/lib/seoData";
 import { splitLead } from "@/lib/splitLead";
 import { Eyebrow, H1, Caption } from "@/lib/typography";
@@ -278,7 +278,7 @@ export async function CaseDetailPage(
   const hasNarrative = Boolean(c.whatHappened || c.whyMatters);
   // En un críptido la primera imagen abre la ficha, bajo el título: en 45 de 69
   // quedaba a más de tres pantallas, después de las fuentes (dic 2026).
-  const { lead, ...visuals } = isCryptidPage ? withLeadImage(caseVisuals(c)) : { lead: undefined, ...caseVisuals(c) };
+  const { lead, ...visuals } = isCryptidPage ? withLeadImage(caseVisuals(c)) : withCaseLeadImage(caseVisuals(c));
   const hasEvidence = Boolean(c.evidence && c.evidence.length > 0);
   const hasSources = Boolean(c.sources && c.sources.length > 0);
   const hasRichContent = hasNarrative || hasEvidence || hasSources;
@@ -315,8 +315,8 @@ export async function CaseDetailPage(
     summaryLen > 800
       ? "text-lg leading-relaxed text-text md:text-xl"
       : summaryLen > 500
-        ? "font-display text-lg leading-snug text-text md:text-2xl"
-        : "font-display text-xl leading-snug text-text md:text-3xl";
+        ? `font-display text-lg leading-snug text-text ${lead && !isCryptidPage ? "" : "md:text-2xl"}`
+        : `font-display text-xl leading-snug text-text ${lead && !isCryptidPage ? "" : "md:text-3xl"}`;
 
   // Los <script> de datos estructurados van fuera del <article>: como primeros
   // hijos recibían el margen de space-y y abrían un hueco de 64 px en móvil.
@@ -398,6 +398,9 @@ export async function CaseDetailPage(
           </div>
         </div>
 
+        {/* En PC la imagen va junto al resumen: encima, lo sacaba de la primera
+            pantalla. Un críptido la conserva a todo el ancho, porque es una foto. */}
+        <div className={lead && !isCryptidPage ? "grid grid-cols-1 gap-8 md:grid-cols-2" : "space-y-8"}>
         {lead && <LeadImage doc={lead} locale={locale} />}
 
         {/* Resúmenes de hasta 1.500 caracteres en letra grande empujaban todo
@@ -418,6 +421,7 @@ export async function CaseDetailPage(
             </div>
           );
         })()}
+        </div>
 
         {/* Una sola línea de cifras: año, lugar y país ya están sobre el título,
             y la categoría solo se dice cuando no es un incidente. El reparto

@@ -152,6 +152,18 @@
   ],
   "documents": [
     {
+      "src": "/pursue/varginha-1996-esquema.png",
+      "src_en": "/pursue/varginha-1996-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · las tres jóvenes y la figura junto al muro",
+      "title_en": "Illustration · the three young women and the figure by the wall",
+      "description": "Las jóvenes hablaron de una criatura agachada junto a un muro; la investigación militar de 1997 consideró más probable que fuera un vecino del barrio. Siluetas esquemáticas.",
+      "description_en": "The young women spoke of a creature crouching by a wall; the 1997 military inquiry found it more likely to have been a local man. The outlines are schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    },
+    {
       "role": "documento",
       "src": "/pursue/varginha-1996-burlison-cia-foia-2026.pdf",
       "type": "pdf",

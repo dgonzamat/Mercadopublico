@@ -94,6 +94,8 @@ export type VisualRole = "prueba" | "documento" | "contexto";
 
 export interface DocEmbed {
   src: string;
+  /** Versión inglesa de una imagen con texto propio (los esquemas hechos con código). */
+  src_en?: string;
   role?: VisualRole;
   /** "link": documento sin copia embebible (solo existe en el sitio del
    *  emisor o en Commons). Se muestra como tarjeta con su descripción y un

@@ -129,14 +129,16 @@
       "source_en": "UFO Times no. 4 (BUFORA, November 1989), pp. 6-9; copy on archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/ilkley-moor-1987-context.jpg",
+      "src": "/pursue/ilkley-moor-1987-esquema.png",
+      "src_en": "/pursue/ilkley-moor-1987-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Ilkley Moor (West Yorkshire, Inglaterra)",
-      "title_en": "Context · Ilkley Moor (West Yorkshire, England)",
-      "source": "Stream on Ilkley Moor.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AStream%20on%20Ilkley%20Moor.jpg"
+      "role": "contexto",
+      "title": "Ilustración · la figura que el testigo dijo haber fotografiado",
+      "title_en": "Illustration · the figure the witness said he photographed",
+      "description": "La altura, el color, la cabeza grande y los brazos largos salen del relato del testigo; el resto de la silueta es esquemático.",
+      "description_en": "The height, the color, the large head and the long arms come from the witness's account; the rest of the outline is schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",

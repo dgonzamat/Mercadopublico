@@ -238,6 +238,18 @@
   ],
   "documents": [
     {
+      "src": "/pursue/aawsap-skinwalker-2008-esquema.png",
+      "src_en": "/pursue/aawsap-skinwalker-2008-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el rancho bajo vigilancia",
+      "title_en": "Illustration · the ranch under watch",
+      "description": "La empresa vigiló el rancho las 24 horas desde agosto de 2009 y visitó la zona con cámaras. La casa y la cámara son esquemáticas.",
+      "description_en": "The company watched the ranch around the clock from August 2009 and surveyed the area with cameras. The house and the camera are schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    },
+    {
       "role": "documento",
       "src": "/pursue/DOW-UAP-D174-Utah_Ranch_Investigation_Report_April_2010.pdf",
       "type": "pdf",
