@@ -100,6 +100,18 @@
       "description_en": "Three-page version prepared for publication of the same case. It attributes the quotations to the meteorologist and the controller, states that the original images could not be obtained and classifies it as \"Probably explained\"; its header mistakenly dates the event to 2018. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/pudahuel-torre-2008-esquema.png",
+      "src_en": "/pursue/pudahuel-torre-2008-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Desde la torre vieron derivar 20 minutos un pequeño objeto plateado",
+      "title_en": "Illustration · From the tower they watched a small silver object drift for 20 minutes",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

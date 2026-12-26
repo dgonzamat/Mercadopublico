@@ -124,6 +124,18 @@
       "description_en": "Dispatch from the AFP agency from two days later; the Portuguese Air Force published no document of its own. It reports that military radar surveillance was stepped up and F-16s stood ready to take off (per Correio da Manhã), that Col. Carlos Barbosa told Lusa that military radars detected for two or three minutes \"a target… that was not identified as a plane,\" and that NAV, the company that manages the airspace, confirmed a sighting in the north and south of the country shortly before midnight on Tuesday. NAV's Paulo Lagarto said the Porto tower detected an object seen 25 minutes earlier at Montijo and Beja. It also cites the explanations ruled out and the Iridium satellite suggestion. Press material still under copyright, so it is linked.",
       "source": "Agence France-Presse, vía News24",
       "source_en": "Agence France-Presse, via News24"
+    },
+    {
+      "src": "/pursue/lisbon-radar-2004-esquema.png",
+      "src_en": "/pursue/lisbon-radar-2004-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Una luz con humo cruzó Portugal; Francia ensayó un misil esa noche",
+      "title_en": "Illustration · A smoking light crossed Portugal; France tested a missile that night",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

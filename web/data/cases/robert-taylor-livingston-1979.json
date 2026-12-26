@@ -88,5 +88,19 @@
     "nohumano_abierto": 0.16,
     "indet": 0.3
   },
-  "evidenceReviewed": "2026-10-03"
+  "evidenceReviewed": "2026-10-03",
+  "documents": [
+    {
+      "src": "/pursue/robert-taylor-livingston-1979-esquema.png",
+      "src_en": "/pursue/robert-taylor-livingston-1979-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un guardabosques contó que dos esferas con púas lo arrastraron",
+      "title_en": "Illustration · A forester said two spiked spheres dragged him along",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

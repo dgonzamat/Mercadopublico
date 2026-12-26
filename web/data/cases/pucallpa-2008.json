@@ -86,5 +86,19 @@
     "source_en": "Letter no. 01 from San Juan de Yarinacocha (30 Apr 2008), reproduced by Exploración OVNI (2012); ICER — Julio Chamorro; El Comercio, archive (2023) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 Nov 2024), base rate",
     "url": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF"
   },
-  "evidenceReviewed": "2026-11-01"
+  "evidenceReviewed": "2026-11-01",
+  "documents": [
+    {
+      "src": "/pursue/pucallpa-2008-esquema.png",
+      "src_en": "/pursue/pucallpa-2008-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un caserío de la selva pidió ayuda a la Fuerza Aérea por unas luces",
+      "title_en": "Illustration · A jungle hamlet asked the Air Force for help over strange lights",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -147,6 +147,18 @@
       "title_en": "Sud Ouest, November 27, 1979, on Franck Fontaine's disappearance",
       "description": "Artículo del diario regional Sud Ouest, el día siguiente al suceso, en la transcripción de Patrick Gross. Recoge lo que contaron Prévost y N'Diaye a la gendarmería y que los investigadores precisaron que esa noche no había niebla.",
       "description_en": "Article from the regional newspaper Sud Ouest, the day after the event, in Patrick Gross's transcription. It reports what Prévost and N'Diaye told the gendarmerie and that investigators noted there was no fog that night."
+    },
+    {
+      "src": "/pursue/cergy-pontoise-1979-esquema.png",
+      "src_en": "/pursue/cergy-pontoise-1979-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Dos jóvenes dijeron que su amigo desapareció en una niebla con luces",
+      "title_en": "Illustration · Two young men said their friend vanished in a mist full of lights",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

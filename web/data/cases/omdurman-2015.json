@@ -83,5 +83,19 @@
     "source": "Dabanga, «Sudan denies attack after engaging aerial target in Omdurman», 6 de mayo de 2015 (con Radio Tamazuj)",
     "source_en": "Dabanga, \"Sudan denies attack after engaging aerial target in Omdurman,\" May 6, 2015 (with Radio Tamazuj)",
     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-denies-attack-after-engaging-aerial-target-in-omdurman"
-  }
+  },
+  "documents": [
+    {
+      "src": "/pursue/omdurman-2015-esquema.png",
+      "src_en": "/pursue/omdurman-2015-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · La defensa antiaérea de Sudán disparó de noche contra una luz",
+      "title_en": "Illustration · Sudan's air defenses fired at a light in the night",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

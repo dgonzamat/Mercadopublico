@@ -82,5 +82,19 @@
     "source_en": "Vermont Daily Chronicle, \"The Buff Ledge UFO\" · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 Nov 2024), base rate",
     "url": "https://vermontdailychronicle.com/the-buff-ledge-ufo/"
   },
-  "evidenceReviewed": "2026-10-03"
+  "evidenceReviewed": "2026-10-03",
+  "documents": [
+    {
+      "src": "/pursue/buff-ledge-1968-esquema.png",
+      "src_en": "/pursue/buff-ledge-1968-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Dos jóvenes contaron que una luz se acercó al muelle del campamento",
+      "title_en": "Illustration · Two young people said a light came up to the camp dock",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -98,5 +98,19 @@
     "source_en": "Patrick Gross — “Les OVNIS vus de près: France 1954, 22-23 août, Vernon, Eure,” Explications section",
     "url": "https://ufologie.patrickgross.org/1954/23aug1954vernonf.htm"
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/vernon-1954-esquema.png",
+      "src_en": "/pursue/vernon-1954-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un joven dijo ver un cigarro rojo del que salieron cinco discos",
+      "title_en": "Illustration · A young man said he saw a red cigar shape release five discs",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -87,6 +87,18 @@
       "description_en": "Five-page report by the official anomalous aerial phenomena section. It transcribes the exchange between LXP337 and Santiago control, reconstructs the aircraft's descent, gathers the weather and a sky chart from DABIT, records the opinions of the Air Force and another adviser and narrows the origin to aerospace traffic or atmospheric luminescence. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/petorca-dabit-2018-esquema.png",
+      "src_en": "/pursue/petorca-dabit-2018-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El comandante vio destellos rojos que cruzaban a gran altura",
+      "title_en": "Illustration · The captain saw red flashes crossing at high altitude",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

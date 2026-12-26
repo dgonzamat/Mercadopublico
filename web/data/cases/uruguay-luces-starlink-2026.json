@@ -132,5 +132,19 @@
       "note_en": "Dates, sites, satellite counts and orbital inclinations of the Starlink launches in the period."
     }
   ],
-  "evidenceReviewed": "2026-11-20"
+  "evidenceReviewed": "2026-11-20",
+  "documents": [
+    {
+      "src": "/pursue/uruguay-luces-starlink-2026-esquema.png",
+      "src_en": "/pursue/uruguay-luces-starlink-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Varias filas de luces vistas en Uruguay eran satélites Starlink",
+      "title_en": "Illustration · Several rows of lights seen in Uruguay were Starlink satellites",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

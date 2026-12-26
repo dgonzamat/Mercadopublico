@@ -90,5 +90,19 @@
     "source_en": "J. D. Pettigrew, “The Min Min light and the Fata Morgana,” Clinical and Experimental Optometry 86(2) (2003) 109-120; ABC Science, “Mystery of the Min Min lights explained” (28 Mar 2003)",
     "url": "https://www.abc.net.au/science/archive/articles/2003/03/28/818193.htm"
   },
-  "evidenceReviewed": "2026-10-03"
+  "evidenceReviewed": "2026-10-03",
+  "documents": [
+    {
+      "src": "/pursue/min-min-lights-1838-esquema.png",
+      "src_en": "/pursue/min-min-lights-1838-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Viajeros de Queensland cuentan que una luz los sigue y no se deja alcanzar",
+      "title_en": "Illustration · Travelers in Queensland tell of a light that follows them, always out of reach",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

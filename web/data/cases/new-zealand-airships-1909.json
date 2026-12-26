@@ -181,5 +181,19 @@
     "source_en": "Bartholomew, R. E. — “The Great Zeppelin Scare of 1909,” NZ Skeptics (May 1, 1998)",
     "url": "https://articles.skeptics.nz/1998/05/01/the-great-zeppelin-scare-of-1909/"
   },
-  "evidenceReviewed": "2026-11-13"
+  "evidenceReviewed": "2026-11-13",
+  "documents": [
+    {
+      "src": "/pursue/new-zealand-airships-1909-esquema.png",
+      "src_en": "/pursue/new-zealand-airships-1909-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Escolares de Kelso dijeron ver pasar una nave con mástil y hélice",
+      "title_en": "Illustration · Schoolchildren in Kelso said they saw a craft with a mast and propeller",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

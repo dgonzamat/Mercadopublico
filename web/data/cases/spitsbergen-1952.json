@@ -78,5 +78,19 @@
     "source_en": "Randle, K., “Spitsbergen Crash/Retrieval and David Grusch,” A Different Perspective (May 2024)",
     "url": "http://kevinrandle.blogspot.com/2024/05/spitsbergen-crashretrieval-and-david.html"
   },
-  "evidenceReviewed": "2026-11-10"
+  "evidenceReviewed": "2026-11-10",
+  "documents": [
+    {
+      "src": "/pursue/spitsbergen-1952-esquema.png",
+      "src_en": "/pursue/spitsbergen-1952-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un diario publicó que hallaron un platillo en el Ártico; no hay pruebas",
+      "title_en": "Illustration · A newspaper said a saucer was found in the Arctic; there is no proof",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

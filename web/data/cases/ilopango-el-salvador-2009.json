@@ -83,5 +83,19 @@
     "nohumano_abierto": 0.025,
     "indet": 0.23
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/ilopango-el-salvador-2009-esquema.png",
+      "src_en": "/pursue/ilopango-el-salvador-2009-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Una foto de los aviones mostró una mancha que nadie había visto",
+      "title_en": "Illustration · A photo of the planes showed a speck no one had noticed",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -92,5 +92,19 @@
     "source": "Projekt Záře — «Incident nad Vranovem», entrevista a Tesařík en ČT-1 (1999) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), tasa base",
     "source_en": "Projekt Záře — “Incident nad Vranovem,” interview with Tesařík on ČT-1 (1999) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 Nov 2024), base rate",
     "url": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF"
-  }
+  },
+  "documents": [
+    {
+      "src": "/pursue/vranov-dyji-1987-esquema.png",
+      "src_en": "/pursue/vranov-dyji-1987-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · La tripulación no disparó al cilindro porque abajo había bañistas",
+      "title_en": "Illustration · The crew held fire on the cylinder because of the swimmers below",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

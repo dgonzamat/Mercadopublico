@@ -128,5 +128,19 @@
     "source": "Ministerio de Defensa Nacional de Rumanía — «Precizări MApN», comunicado n.º 45 (14 feb 2023)",
     "source_en": "Romanian Ministry of National Defence — \"Precizări MApN,\" statement No. 45 (Feb 14, 2023)",
     "url": "https://www.mapn.ro/cpresa/17799_Precizari-MApN"
-  }
+  },
+  "documents": [
+    {
+      "src": "/pursue/soroca-globo-2023-esquema.png",
+      "src_en": "/pursue/soroca-globo-2023-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Moldavia cerró su espacio aéreo por un objeto parecido a un globo",
+      "title_en": "Illustration · Moldova closed its airspace over an object that looked like a balloon",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

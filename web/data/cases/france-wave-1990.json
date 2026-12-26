@@ -107,6 +107,18 @@
       "description": "Expediente oficial francés de la oleada del 5 de noviembre de 1990, clasificado por el GEIPAN en la clase A (fenómeno identificado): la reentrada atmosférica de restos de un cohete. Reúne las actas de la gendarmería con los testimonios de esa noche. El GEIPAN es un servicio del CNES y sus documentos tienen derechos reservados, por eso va como enlace; el servidor limita las consultas seguidas.",
       "description_en": "Official French file on the wave of November 5, 1990, classified by GEIPAN in class A (identified phenomenon): the atmospheric re-entry of rocket debris. It gathers the gendarmerie reports with that night's testimony. GEIPAN is a CNES service and its documents are copyrighted, so it is given as a link; the server limits repeated requests.",
       "source": "GEIPAN · Centre national d'études spatiales (CNES)"
+    },
+    {
+      "src": "/pursue/france-wave-1990-esquema.png",
+      "src_en": "/pursue/france-wave-1990-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Francia vio pasar un «triángulo»: eran restos de un cohete al reentrar",
+      "title_en": "Illustration · France saw a “triangle” go by: it was a rocket stage reentering",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

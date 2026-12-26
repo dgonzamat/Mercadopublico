@@ -12,7 +12,7 @@ def bosque(y, xs, h=150, c=CERCA):
     return "".join(arbol(x, y, h * (1 + (x * 7 % 5) / 12), c) for x in xs)
 
 
-def pico(x, y, w, h, c, nieve=False):
+def pico(x, y, w, h, c=LEJOS, nieve=False):
     n = poli([(x, y - h), (x - w * .09, y - h * .82), (x - w * .03, y - h * .86), (x + w * .03, y - h * .8), (x + w * .09, y - h * .82)], PAPEL) if nieve else ""
     return poli([(x - w / 2, y), (x, y - h), (x + w / 2, y)], c) + n
 

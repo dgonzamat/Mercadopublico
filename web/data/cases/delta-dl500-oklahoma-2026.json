@@ -125,5 +125,19 @@
       "note_en": "Input data for the position and sunlight calculation: about 7,000 satellites with elements from December 8 to 18."
     }
   ],
-  "evidenceReviewed": "2026-12-18"
+  "evidenceReviewed": "2026-12-18",
+  "documents": [
+    {
+      "src": "/pursue/delta-dl500-oklahoma-2026-esquema.png",
+      "src_en": "/pursue/delta-dl500-oklahoma-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · La tripulación avisó de luces que parecían girar, muy por encima",
+      "title_en": "Illustration · The crew reported lights that seemed to circle, far above them",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -94,5 +94,19 @@
     "source": "Ramesh Vinayak, «UFO: Was it there?», India Today, 6 de febrero de 2006",
     "source_en": "Ramesh Vinayak, \"UFO: Was it there?,\" India Today, February 6, 2006",
     "url": "https://www.indiatoday.in/india/north/story/unidentified-flying-objects-ufo-sighting-in-himachal-pradesh-in-2005-120392-2012-11-01"
-  }
+  },
+  "documents": [
+    {
+      "src": "/pursue/samudra-tapu-2004-esquema.png",
+      "src_en": "/pursue/samudra-tapu-2004-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Glaciólogos vieron bajar un objeto blanco hacia su campamento",
+      "title_en": "Illustration · Glaciologists saw a white object come down the slope toward their camp",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

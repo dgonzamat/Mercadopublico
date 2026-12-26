@@ -90,6 +90,18 @@
       "description_en": "Three-page report by the official anomalous aerial phenomena section. It summarizes the Punta Arenas control report and audio, places flight LAN 081 near the BODOM waypoint, compares the first report with the captain's form, reviews the orbiting objects with Stellarium and CelesTrak and concludes that the International Space Station was most probable; it classifies the case as \"Resolved.\" A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/patagonia-lan081-2019-esquema.png",
+      "src_en": "/pursue/patagonia-lan081-2019-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El capitán vio cruzar un objeto con destellos frente a su avión",
+      "title_en": "Illustration · The captain saw a flashing object cross in front of his plane",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -73,5 +73,19 @@
     "source_en": "Irish Examiner — “UFO seen off Irish coast 'in all probability, were meteorites'” (12 Nov 2018)",
     "url": "https://www.irishexaminer.com/news/arid-30884774.html"
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/ireland-iaa-2018-esquema.png",
+      "src_en": "/pursue/ireland-iaa-2018-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Dos tripulaciones avisaron de luces muy rápidas junto a Irlanda",
+      "title_en": "Illustration · Two crews reported very fast lights near Ireland",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }
