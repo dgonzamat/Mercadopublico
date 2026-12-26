@@ -177,3 +177,32 @@ def mar(y, c=MAR):
 def estrellas(semilla):
     r = random.Random(semilla)
     return "".join(punto(r.randint(10, 1070), r.randint(10, 400), r.choice((2, 2, 3)), "#8fa0b0") for _ in range(38))
+
+
+def meseta(x, y, w, h, c=LEJOS):
+    return poli([(x - w / 2, y), (x - w * .34, y - h), (x + w * .34, y - h), (x + w / 2, y)], c)
+
+
+def esfera(x, y, r, c="#8e979b"):
+    return punto(x, y, r, c) + elipse(x - r * .3, y - r * .35, r * .36, r * .24, PAPEL, 'opacity="0.75"')
+
+
+def palmera(x, y, h, c="#0c1218"):
+    hojas = "".join(curva(f"M{x+h*.06} {y-h*.92} q{a*h*.2} {-h*.16+b*h} {a*h*.34} {b*h+h*.04}", c, 11) for a, b in ((-1, .1), (-1, -.03), (1, .1), (1, -.03), (-.5, .2), (.5, .2)))
+    return curva(f"M{x} {y} q{-h*.05} {-h*.5} {h*.06} {-h*.92}", c, 13) + hojas
+
+
+def tripode(x, y, h, c=PAPEL):
+    return linea(x, y - h * .7, x - h * .28, y, c, 6) + linea(x, y - h * .7, x + h * .28, y, c, 6) + linea(x, y - h * .7, x, y, c, 6) + rect(x - h * .3, y - h, h * .5, h * .32, c) + rect(x - h * .42, y - h * .92, h * .13, h * .16, c)
+
+
+def mujer(x, y, h, c=TINTA):
+    e = h / 100
+    d = "M0 -100 a9 9 0 1 1 -.01 0 Z M-8 -80 H8 L13 -52 L10 -51 L7 -64 L15 -18 H-15 L-7 -64 L-10 -51 L-13 -52 Z M-7 -18 H-2 V0 H-7 Z M2 -18 H7 V0 H2 Z"
+    return forma(d, x, y, e, relleno=c)
+
+
+def dron(x, y, w, c=PAPEL):
+    brazos = linea(x - w * .4, y - w * .08, x + w * .4, y - w * .08, c, w * .05)
+    helices = "".join(rect(x + s * w * .4 - w * .19, y - w * .17, w * .38, w * .035, c) + rect(x + s * w * .4 - w * .02, y - w * .16, w * .04, w * .1, c) for s in (-1, 1))
+    return brazos + helices + rect(x - w * .15, y - w * .14, w * .3, w * .16, c, f'rx="{w*.05}"') + punto(x, y + w * .06, w * .05, ROJO)

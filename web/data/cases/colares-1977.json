@@ -147,16 +147,16 @@
       "fallbackUrl": "https://www.war.gov/medialink/ufo/release-08/documents/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/colares-1977-context.jpg",
+      "src": "/pursue/colares-1977-esquema.png",
+      "src_en": "/pursue/colares-1977-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la costa del Pará (Brasil), región de la Operação Prato en Colares",
-      "title_en": "Context · the Pará coast (Brazil), region of Operação Prato in Colares",
-      "source": "Ilha de Mosqueiro (Mosqueiro Island) - Belém - Pará - Brazil.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AIlha%20de%20Mosqueiro%20(Mosqueiro%20Island)%20-%20Bel%C3%A9m%20-%20Par%C3%A1%20-%20Brazil.jpg",
-      "description": "Fotografía reciente de la isla de Mosqueiro, en el municipio de Belém, sobre la costa del Pará: la región donde la Fuerza Aérea Brasileña desplegó la Operação Prato en 1977.",
-      "description_en": "Recent photograph of Mosqueiro Island, part of the city of Belém, on the coast of Pará: the region where the Brazilian Air Force carried out Operation Prato in 1977."
+      "role": "contexto",
+      "title": "Ilustración · el haz que describían los vecinos",
+      "title_en": "Illustration · the beam residents described",
+      "description": "La Fuerza Aérea Brasileña examinó lesiones con aspecto de quemadura y no llegó a una conclusión sobre las luces. Dibujo sin escala.",
+      "description_en": "The Brazilian Air Force examined burn-like injuries and reached no conclusion about the lights. Not to scale.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

@@ -68,6 +68,18 @@
   },
   "documents": [
     {
+      "src": "/pursue/utsuro-bune-1803-esquema.png",
+      "src_en": "/pursue/utsuro-bune-1803-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el barco hueco y la mujer con una caja",
+      "title_en": "Illustration · the hollow boat and the woman with a box",
+      "description": "La forma del barco, las ventanas y la caja salen de los textos japoneses. Los colores y las proporciones son esquemáticos.",
+      "description_en": "The shape of the boat, the windows and the box come from the Japanese texts. Colors and proportions are schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    },
+    {
       "role": "documento",
       "src": "/pursue/Utsuro-bune-1803-Manjudo-drifted-ashore.png",
       "type": "image",

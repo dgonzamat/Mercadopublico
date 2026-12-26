@@ -104,16 +104,16 @@
       "page": 3
     },
     {
-      "role": "contexto",
-      "src": "/pursue/langley-drones-2023-context.jpg",
+      "src": "/pursue/langley-drones-2023-esquema.png",
+      "src_en": "/pursue/langley-drones-2023-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la Base Aérea de Langley (Virginia), sobrevolada por las incursiones de drones",
-      "title_en": "Context · Langley Air Force Base (Virginia), overflown by the drone incursions",
-      "source": "A T-38 Talon taxis down the runway at Langley Air Force Base, Virginia. March 26, 2012.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AA%20T-38%20Talon%20taxis%20down%20the%20runway%20at%20Langley%20Air%20Force%20Base%2C%20Virginia.%20March%2026%2C%202012.jpg",
-      "description": "Un reactor de la Fuerza Aérea de EE. UU. rueda por una pista de la base aérea de Langley, en Virginia. Es una imagen de contexto de la base: no muestra los drones ni corresponde a las noches de diciembre de 2023.",
-      "description_en": "A U.S. Air Force jet taxis on a runway at Langley Air Force Base, Virginia. It is a context image of the base: it does not show the drones and is not from the December 2023 nights."
+      "role": "contexto",
+      "title": "Ilustración · los drones sobre la base",
+      "title_en": "Illustration · the drones over the base",
+      "description": "Había desde pequeños cuadricópteros hasta aparatos de ala fija de unos 6 metros. La cantidad y el tamaño de los drones son esquemáticos.",
+      "description_en": "They ranged from small quadcopters to fixed-wing craft about 20 feet long. The number and size of the drones are schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     },
     {
       "role": "documento",
