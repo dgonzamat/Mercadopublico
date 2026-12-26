@@ -99,14 +99,16 @@
       "source_en": "Cynthia Hind, UFO Afrinews no. 3 (1990), via archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/kalahari-1989-context.jpg",
+      "src": "/pursue/kalahari-1989-esquema.png",
+      "src_en": "/pursue/kalahari-1989-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el desierto del Kalahari, en la frontera Sudáfrica–Botsuana",
-      "title_en": "Context · the Kalahari desert, on the South Africa–Botswana border",
-      "source": "Kalahari PICT0036.JPG · Wikimedia Commons",
-      "license": "CC BY-SA 2.5",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AKalahari%20PICT0036.JPG"
+      "role": "contexto",
+      "title": "Ilustración · los dos cazas y el disco del relato",
+      "title_en": "Illustration · the two fighters and the disc in the story",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -115,28 +115,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/campeche-2004-c26-metroliner-fam.jpg",
+      "src": "/pursue/campeche-2004-esquema.png",
+      "src_en": "/pursue/campeche-2004-esquema-en.png",
       "type": "image",
-      "title": "Ilustración de un Fairchild C-26 Metroliner en librea de la Fuerza Aérea Mexicana — el tipo de aeronave que registró el material FLIR",
-      "title_en": "Illustration of a Fairchild C-26 Metroliner in Mexican Air Force livery — the aircraft type that recorded the FLIR footage",
-      "source": "Wikimedia Commons · «Fairchild C-26 Metroliner FAM.jpg» (SOY GRANDE)",
-      "license": "CC BY-SA 4.0 · SOY GRANDE (Wikimedia Commons)",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fairchild_C-26_Metroliner_FAM.jpg",
-      "description": "Ilustración de un Fairchild C-26 Metroliner con los colores de la Fuerza Aérea Mexicana, el tipo de bimotor desde el que se grabó el video infrarrojo del 5 de marzo de 2004. Es una imagen de contexto, no un registro del suceso.",
-      "description_en": "Illustration of a Fairchild C-26 Metroliner in Mexican Air Force colors, the type of twin-engine aircraft from which the infrared video of March 5, 2004 was recorded. It is a context image, not a record of the event."
-    },
-    {
       "role": "contexto",
-      "src": "/pursue/campeche-2004-context.jpg",
-      "type": "image",
-      "title": "Contexto · Campeche (México), zona del video FLIR de la Fuerza Aérea Mexicana",
-      "title_en": "Context · Campeche (Mexico), area of the Mexican Air Force FLIR video",
-      "source": "San Francisco de Campeche, Campeche Mexico, dic 2023 - 13.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASan%20Francisco%20de%20Campeche%2C%20Campeche%20Mexico%2C%20dic%202023%20-%2013.jpg",
-      "description": "Fotografía de 2023 de la ciudad amurallada de San Francisco de Campeche, con el mar al fondo, capital del estado sobre cuya costa patrullaba el avión. Es una imagen de contexto, no un registro del suceso.",
-      "description_en": "2023 photograph of the walled city of San Francisco de Campeche, with the sea behind, capital of the state off whose coast the plane was patrolling. It is a context image, not a record of the event."
+      "title": "Ilustración · los once puntos del video y las plataformas",
+      "title_en": "Illustration · the eleven dots in the video and the platforms",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "featuredDoc": {

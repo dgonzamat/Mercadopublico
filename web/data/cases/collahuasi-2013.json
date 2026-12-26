@@ -97,16 +97,16 @@
       "source_en": "CEFAA (Chile's DGAC), via The UFO Chronicles"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/collahuasi-2013-context.jpg",
+      "src": "/pursue/collahuasi-2013-esquema.png",
+      "src_en": "/pursue/collahuasi-2013-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la mina Collahuasi (Tarapacá, Chile), donde el personal fotografió el objeto",
-      "title_en": "Context · the Collahuasi mine (Tarapacá, Chile), where staff photographed the object",
-      "source": "Paisaje cerca de la mina de Collahuasi, Chile, 2016-02-10, DD 16-21 PAN.JPG · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APaisaje%20cerca%20de%20la%20mina%20de%20Collahuasi%2C%20Chile%2C%202016-02-10%2C%20DD%2016-21%20PAN.JPG",
-      "description": "Paisaje del altiplano cerca de la mina Collahuasi, fotografiado en febrero de 2016. Foto de Wikimedia Commons (CC BY-SA 4.0); no es una imagen del suceso.",
-      "description_en": "Altiplano landscape near the Collahuasi mine, photographed in February 2016. Photo from Wikimedia Commons (CC BY-SA 4.0); it is not an image of the event."
+      "role": "contexto",
+      "title": "Ilustración · la mina y el disco que describieron los trabajadores",
+      "title_en": "Illustration · the mine and the disc the workers described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-29",

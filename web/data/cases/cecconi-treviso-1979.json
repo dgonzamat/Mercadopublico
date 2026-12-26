@@ -103,14 +103,16 @@
       "fallbackUrl": "https://www.aeronautica.difesa.it/wp-content/uploads/2023/05/Archivio_OVNI_periodo1972-1990.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/cecconi-treviso-1979-context.jpg",
+      "src": "/pursue/cecconi-treviso-1979-esquema.png",
+      "src_en": "/pursue/cecconi-treviso-1979-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Treviso (Italia), base del 2° Stormo cuyo piloto persiguió el objeto",
-      "title_en": "Context · Treviso (Italy), base of the 2° Stormo whose pilot chased the object",
-      "source": "Walls of Treviso (1).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWalls%20of%20Treviso%20(1).jpg"
+      "role": "contexto",
+      "title": "Ilustración · el avión de Cecconi y el cilindro negro",
+      "title_en": "Illustration · Cecconi’s plane and the black cylinder",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

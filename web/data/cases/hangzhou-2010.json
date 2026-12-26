@@ -83,16 +83,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/hangzhou-2010-context.jpg",
+      "src": "/pursue/hangzhou-2010-esquema.png",
+      "src_en": "/pursue/hangzhou-2010-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el aeropuerto internacional de Xiaoshan, Hangzhou (China)",
-      "title_en": "Context · Xiaoshan International Airport, Hangzhou (China)",
-      "source": "Hangzhou Xiaoshan Airport (7719450282).jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AHangzhou%20Xiaoshan%20Airport%20(7719450282).jpg",
-      "description": "Interior de la terminal del Aeropuerto Internacional Xiaoshan de Hangzhou, con tiendas libres de impuestos y pantallas de vuelos. Es una imagen de contexto del aeropuerto que cerró la noche del 7 de julio de 2010; no es de ese día.",
-      "description_en": "Inside the terminal of Hangzhou Xiaoshan International Airport, with duty-free shops and flight screens. It is a context image of the airport that closed on the night of July 7, 2010; it was not taken that day."
+      "role": "contexto",
+      "title": "Ilustración · la luz sobre el aeropuerto de Hangzhou",
+      "title_en": "Illustration · the light over Hangzhou airport",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

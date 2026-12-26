@@ -48,6 +48,20 @@
     "Deposition and medical report published in full in Flying Saucer Review (1966–1968); the case circulated internationally through APRO",
     "No other witness saw the encounter of October 16; there is no independent corroboration of the event"
   ],
+  "documents": [
+    {
+      "src": "/pursue/vilas-boas-1957-esquema.png",
+      "src_en": "/pursue/vilas-boas-1957-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el tractor y el objeto que describió el agricultor",
+      "title_en": "Illustration · the tractor and the object the farmer described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ],
   "sources": [
     {
       "name": "Fontes, O. T. / APRO — Informe médico y entrevista (1958), reproducido en Flying Saucer Review",

@@ -167,16 +167,16 @@
       "source": "Azteca Puebla (TV Azteca)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/popocatepetl-1992-context.jpg",
+      "src": "/pursue/popocatepetl-1992-esquema.png",
+      "src_en": "/pursue/popocatepetl-1992-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el volcán Popocatépetl (México)",
-      "title_en": "Context · the Popocatépetl volcano (Mexico)",
-      "source": "Mexico-Popocatepetl.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMexico-Popocatepetl.jpg",
-      "description": "Fotografía del volcán Popocatépetl con la cumbre nevada y una columna de vapor sobre el cráter, tomada desde los bosques y prados de su falda. No muestra ninguno de los episodios grabados por las cámaras: sirve para situar el volcán. Imagen de Wikimedia Commons (CC BY-SA 3.0).",
-      "description_en": "Photograph of the Popocatépetl volcano with its snow-capped summit and a plume of vapor above the crater, taken from the forests and meadows on its lower slopes. It shows none of the episodes recorded by the cameras: it is there to place the volcano. Image from Wikimedia Commons (CC BY-SA 3.0)."
+      "role": "contexto",
+      "title": "Ilustración · la cámara y la luz sobre el volcán",
+      "title_en": "Illustration · the camera and the light over the volcano",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

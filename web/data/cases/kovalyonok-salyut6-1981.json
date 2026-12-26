@@ -87,16 +87,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/kovalyonok-salyut6-1981-context.jpg",
+      "src": "/pursue/kovalyonok-salyut6-1981-esquema.png",
+      "src_en": "/pursue/kovalyonok-salyut6-1981-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la estación Salyut-6, desde donde el cosmonauta Kovalyonok observó el objeto",
-      "title_en": "Context · the Salyut-6 station, from which cosmonaut Kovalyonok observed the object",
-      "source": "Salyut 6 cine camera (53594100081).jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASalyut%206%20cine%20camera%20(53594100081).jpg",
-      "description": "Fotografía de una cámara de cine Beaulieu con su objetivo, junto a una placa que dice, en inglés, que fue una cámara soviética Beaulieu volada dos veces y usada por 29 cosmonautas en la estación Salyut 6. Es una imagen de contexto sobre los medios de la estación; no muestra el objeto ni consta que fuera la cámara de este episodio.",
-      "description_en": "Photograph of a Beaulieu movie camera and its lens, beside a plaque reading \"Twice-flown Soviet Beaulieu movie camera used by 29 cosmonauts on Salyut 6 station.\" It is a context image about the equipment on the station; it does not show the object, and nothing says this was the camera of this episode."
+      "role": "contexto",
+      "title": "Ilustración · la ventanilla de la estación y el objeto que describió Kovalyonok",
+      "title_en": "Illustration · the station window and the object Kovalyonok described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

@@ -90,16 +90,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/chiles-whitted-1948-context.jpg",
+      "src": "/pursue/chiles-whitted-1948-esquema.png",
+      "src_en": "/pursue/chiles-whitted-1948-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un Douglas DC-3 de Eastern Air Lines, el tipo de avión del avistamiento",
-      "title_en": "Context · an Eastern Air Lines Douglas DC-3, the aircraft type of the sighting",
-      "source": "Eastern Air Lines Douglas DC-3 NC18124 NASM.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AEastern%20Air%20Lines%20Douglas%20DC-3%20NC18124%20NASM.jpg",
-      "description": "Un Douglas DC-3 con los colores de Eastern Air Lines expuesto en un museo: el mismo tipo de avión que pilotaban Chiles y Whitted, no el aparato del avistamiento.",
-      "description_en": "A Douglas DC-3 in Eastern Air Lines colors on display in a museum: the same type of aircraft Chiles and Whitted were flying, not the plane from the sighting."
+      "role": "contexto",
+      "title": "Ilustración · el avión de línea y el objeto que describieron los pilotos",
+      "title_en": "Illustration · the airliner and the object the pilots described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     },
     {
       "role": "documento",

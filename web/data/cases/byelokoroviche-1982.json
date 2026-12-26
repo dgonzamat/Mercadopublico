@@ -51,6 +51,20 @@
     "ABC News, Prime Time Live, October 6, 1994: interviews describing a 900-foot disc hovering \"for hours\" and a 15-second activation",
     "Ministry of Defence file (Setka program) that Sokolov sold to George Knapp after meeting him in Moscow in 1993: nine pages of depositions, with no commission conclusions; Knapp's testimony to the U.S. Congress (2025)"
   ],
+  "documents": [
+    {
+      "src": "/pursue/byelokoroviche-1982-esquema.png",
+      "src_en": "/pursue/byelokoroviche-1982-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · las bengalas en paracaídas y el misil de la base",
+      "title_en": "Illustration · the parachute flares and the missile at the base",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ],
   "sources": [
     {
       "name": "Platov, Yu. V. y Sokolov, B. A. «Estudio de los objetos voladores no identificados en la URSS», Vestnik RAN (Boletín de la Academia de Ciencias de Rusia) 70(6): 507-515 (2000)",

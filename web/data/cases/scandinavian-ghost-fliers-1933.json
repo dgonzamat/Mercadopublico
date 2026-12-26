@@ -130,6 +130,18 @@
       "fallbackUrl": "https://digi.kansalliskirjasto.fi/sanomalehti/binding/1836359?page=3",
       "description": "Artículo de la página 3 del diario Hufvudstadsbladet de Helsinki del 13 de enero de 1934, «Spökflygarna ännu i rörelse» («Los aviadores fantasma, aún en movimiento»), con el subtítulo «Todos los intentos de atraparlos, sin resultado». Reúne dos despachos de la agencia FNB: desde Trondheim, un guardacostas de aduanas que salió a buscar dos aparatos vistos frente a Rørvik y Namdal volvió sin hallar rastro, y en Åndalsnes varias personas vieron uno a gran altura; desde Härnösand, la declaración del general Eric Virgin, jefe de la aviación sueca, que habla de «massuggestion» y «panikstämning».",
       "description_en": "Article from page 3 of the Helsinki newspaper Hufvudstadsbladet of January 13, 1934, \"Spökflygarna ännu i rörelse\" (\"The ghost fliers still on the move\"), subtitled \"All attempts to catch them fruitless.\" It carries two FNB agency dispatches: from Trondheim, a customs patrol boat sent to look for two aircraft seen off Rørvik and Namdal came back without finding any trace, and at Åndalsnes several people saw one at high altitude; from Härnösand, the statement by General Eric Virgin, head of the Swedish air force, speaking of \"massuggestion\" and \"panikstämning.\""
+    },
+    {
+      "src": "/pursue/scandinavian-ghost-fliers-1933-esquema.png",
+      "src_en": "/pursue/scandinavian-ghost-fliers-1933-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · un avión con reflector en la noche ártica",
+      "title_en": "Illustration · a plane with a searchlight in the Arctic night",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-13"

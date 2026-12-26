@@ -345,7 +345,7 @@ Las líneas que terminan en ↪ tienen su relato completo (casos, cifras, diagn�
 
 - **No** dejar un críptido sin imagen (decisión del dueño, 23 dic 2026): primero una real libre, del caso o de contexto; si no hay, una hecha con código en `tools/ilustraciones/esquemas.py`, solo con medidas y datos de la ficha y nunca una escena recreada, porque parecería un registro. Va como `<id>-esquema.png`, `role: "contexto"` y título «Ilustración · …»; no cuenta como visual del caso en E21 ni E63, así que el barrido se anota igual. Solo críptidos.
 
-- **No** hacer técnico el dibujo que abre un caso UAP (`tools/ilustraciones/casos.py`; decisión del dueño, 26 dic 2026): una escena de siluetas planas, una frase de dos renglones que diga quién lo cuenta y el pie con el número y «Dibujo, no es una foto del suceso»; la versión con gráficos y datos la rechazó por técnica. Va como `<id>-esquema.png` y `<id>-esquema-en.png` (`src_en`), `role: "contexto"`, y abre la ficha solo si no hay una imagen `prueba` (`withCaseLeadImage`). Son 20 fichas de prueba: antes de hacer más, compara sus lecturas con las de fichas parecidas.
+- **No** hacer técnico el dibujo que abre un caso UAP (`tools/ilustraciones/casos.py`; decisión del dueño, 26 dic 2026): una escena de siluetas planas, una frase de dos renglones que diga quién lo cuenta y el pie con el número y «Dibujo, no es una foto del suceso»; la versión con gráficos y datos la rechazó por técnica. Va como `<id>-esquema.png` y `<id>-esquema-en.png` (`src_en`), `role: "contexto"`, y abre la ficha solo si no hay una imagen `prueba` (`withCaseLeadImage`). Son 100 fichas (el dueño pidió completarlas el 26 dic 2026); las escenas viven en `casos.py`, `escenas_b.py` y `escenas_c.py`.
 
 ### Proceso y agentes
 

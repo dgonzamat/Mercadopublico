@@ -98,16 +98,16 @@
       "source_en": "Aerial Phenomena Research Organization (APRO), via archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/walton-1975-context.jpg",
+      "src": "/pursue/walton-1975-esquema.png",
+      "src_en": "/pursue/walton-1975-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Snowflake (Arizona), cerca de donde desapareció Travis Walton",
-      "title_en": "Context · Snowflake (Arizona), near where Travis Walton disappeared",
-      "source": "Snowflake, Arizona (16259708031).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASnowflake%2C%20Arizona%20(16259708031).jpg",
-      "description": "Vista aérea de Snowflake, en el norte de Arizona, la localidad cercana a la zona del bosque nacional Apache-Sitgreaves donde la cuadrilla de Mike Rogers dijo haber visto el objeto. Es una foto actual de Wikimedia Commons (CC BY-SA 2.0), no del suceso.",
-      "description_en": "Aerial view of Snowflake, in northern Arizona, the town near the part of the Apache-Sitgreaves National Forest where Mike Rogers's crew said they saw the object. It is a present-day photo from Wikimedia Commons (CC BY-SA 2.0), not of the event."
+      "role": "contexto",
+      "title": "Ilustración · la cuadrilla, el objeto y el haz de luz del relato",
+      "title_en": "Illustration · the crew, the object and the beam of light in the story",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-28",

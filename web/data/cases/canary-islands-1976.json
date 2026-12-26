@@ -100,16 +100,16 @@
       "description_en": "Extract of 12 of the 107 pages of Spanish Air Force file 760622 on the Canary Islands sightings of June 22, 1976, declassified in 1994. It holds the cover sheet of the Air Force Central Library; the confidential summary sheet of the Air Operations Command's Intelligence Section, with the account of the sightings (the corvette Atrevida from 21:27Z, the Gran Canaria witnesses at 21:30Z and the sergeant at Pozo de las Nieves at 21:45Z), the index of documents and the declassification proposal signed at Torrejón in June 1994; the letter with which the Air Zone sent report 01/76 to Madrid on July 21, 1976 and the general's \"personal interpretation\" of the same date; the report's index; the cipher telegram from the Chief of the Air Staff of July 1, 1976, the appointment of the investigating judge of June 25 and the Air Zone's deciphered reply. According to the index, the full file also holds the traffic data from the Las Palmas Control Center and the report of radar station EVA No. 8, meteorological information, the statements of the 13 witnesses, the judge's report, sketches and drawings of what the witnesses saw, the judge's interview with a doctor of medicine and surgery about the medical examination he carried out on one of them, a photograph that the index says has nothing to do with the sighting, the judge's statements to the Diario de Las Palmas published on May 19, 1977, and a letter from a witness who says he is bound to secrecy under military penalty. The file entered the Air Force Central Library on July 22, 1994."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/canary-islands-1976-context.jpg",
+      "src": "/pursue/canary-islands-1976-esquema.png",
+      "src_en": "/pursue/canary-islands-1976-esquema-en.png",
       "type": "image",
-      "title": "Contexto · las islas Canarias, sobre las que se vio el fenómeno de junio de 1976",
-      "title_en": "Context · the Canary Islands, over which the June 1976 phenomenon was seen",
-      "source": "Pajara (Fuerteventura, Spain), Mirador Astronómico de Sicasumbre, Ausblick -- 2025 -- 7140.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APajara%20(Fuerteventura%2C%20Spain)%2C%20Mirador%20Astron%C3%B3mico%20de%20Sicasumbre%2C%20Ausblick%20--%202025%20--%207140.jpg",
-      "description": "Paisaje árido de las islas Canarias, según el título; foto ilustrativa de la región, no del lugar ni de la noche del avistamiento.",
-      "description_en": "Arid landscape in the Canary Islands, according to the title; an illustrative photo of the region, not of the site or the night of the sighting."
+      "role": "contexto",
+      "title": "Ilustración · la esfera de luz vista desde la corbeta Atrevida",
+      "title_en": "Illustration · the sphere of light seen from the corvette Atrevida",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

@@ -77,16 +77,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/mexico-eclipse-1991-context.jpg",
+      "src": "/pursue/mexico-eclipse-1991-esquema.png",
+      "src_en": "/pursue/mexico-eclipse-1991-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el Zócalo de Ciudad de México",
-      "title_en": "Context · the Zócalo of Mexico City",
-      "source": "Monumental Flag, Zocalo, Mexico 20250907 p1.jpg · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMonumental%20Flag%2C%20Zocalo%2C%20Mexico%2020250907%20p1.jpg",
-      "description": "Fotografía actual (septiembre de 2025) del Zócalo de Ciudad de México, con la bandera monumental y el Palacio Nacional al fondo. Sirve para situar el lugar; no es del 11 de julio de 1991 ni muestra el eclipse ni el objeto.",
-      "description_en": "Recent photograph (September 2025) of the Zócalo in Mexico City, with the monumental flag and the National Palace behind it. It shows the place; it was not taken on July 11, 1991, and shows neither the eclipse nor the object."
+      "role": "contexto",
+      "title": "Ilustración · el eclipse y el punto brillante sobre Ciudad de México",
+      "title_en": "Illustration · the eclipse and the bright dot over Mexico City",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "astronomico",

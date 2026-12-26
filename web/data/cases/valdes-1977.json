@@ -116,16 +116,16 @@
       "source_en": "Le Provençal (May 18, 1977), on ufology.patrickgross.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/valdes-1977-context.jpg",
+      "src": "/pursue/valdes-1977-esquema.png",
+      "src_en": "/pursue/valdes-1977-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Arica (norte de Chile), cerca del avistamiento del cabo Valdés en Putre",
-      "title_en": "Context · Arica (northern Chile), near Corporal Valdés's sighting at Putre",
-      "source": "Arica - Chile - panoramio.jpg · Wikimedia Commons",
-      "license": "CC BY 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AArica%20-%20Chile%20-%20panoramio.jpg",
-      "description": "Arica, en la costa del norte de Chile, con el morro al fondo; es la capital de la región a la que pertenece Putre, que está tierra adentro, en el altiplano. Foto de Wikimedia Commons (CC BY 3.0): no muestra Pampa Lluscuma ni el lugar del suceso.",
-      "description_en": "Arica, on the coast of northern Chile, with its headland in the background; it is the capital of the region that includes Putre, which lies inland on the altiplano. Wikimedia Commons photo (CC BY 3.0): it does not show Pampa Lluscuma or the site of the events."
+      "role": "contexto",
+      "title": "Ilustración · la guardia y las dos luces en el altiplano",
+      "title_en": "Illustration · the guard and the two lights on the high plateau",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-02"

@@ -103,14 +103,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/aztec-1948-context.jpg",
+      "src": "/pursue/aztec-1948-esquema.png",
+      "src_en": "/pursue/aztec-1948-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Aztec (Nuevo México)",
-      "title_en": "Context · Aztec (New Mexico)",
-      "source": "Aztec New Mexico City Hall.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAztec%20New%20Mexico%20City%20Hall.jpg"
+      "role": "contexto",
+      "title": "Ilustración · el choque inventado cerca de Aztec",
+      "title_en": "Illustration · the made-up crash near Aztec",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     },
     {
       "role": "documento",
