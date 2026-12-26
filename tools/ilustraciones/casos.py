@@ -7,11 +7,12 @@ documentos». Un idioma por imagen y letra de 34 px o más, para que se lea en u
 """
 import json, math, os, subprocess, sys, tempfile
 
-from PIL import Image
+from PIL import Image, ImageFont
 
 from esquemas import CLARO, GRIS, PERSONA, RAIZ, ROJO, SALIDA, TINTA, flecha, forma, linea, t
 
-W, H, PIE = 1080, 810, 70
+W, H, PIE = 1080, 1010, 70
+FILA = 725  # donde empieza la franja de datos; el dibujo va entre 100 y 700
 FONDO = "#f2f3f1"  # el fondo del sitio (tailwind.config.ts, `bg`)
 EN = False
 
@@ -33,17 +34,20 @@ def nota(x, y, es, en, color=TINTA, ancla="middle", tam=34, peso=400):
 
 def jal():
     # 747-200F: 70,6 m; portaaviones clase Nimitz: 333 m. Son referencias, no datos del caso.
+    # Siluetas en metros, con la proa a la derecha y el origen en la popa.
     e, x = 980 / 666, 50
+    avion = ("M1 -8 L-1 -19 L6 -19 L15 -9 L50 -9.5 C55 -13 62 -12.5 66 -9 C69 -7.5 70.6 -6 70.6 -5 C70 -3 66 -2.5 62 -2.5 L44 -2.5 "
+             "L30 1.5 L25 1.5 L33 -2.5 L16 -3 Z")
+    buque = ("M0 -20 L333 -20 L329 -15 L310 0 L12 0 L4 -9 Z M96 -20 L96 -33 L103 -33 L103 -43 L109 -43 L109 -58 L111 -58 L111 -43 L121 -43 L121 -33 L131 -33 L131 -20 Z")
     s = titulo("El objeto creció de un relato al otro", "The object grew from one account to the next")
-    filas = ((170, 70.6, TINTA, "La noche del vuelo: como un 747 o mayor", "Night of the flight: a 747's size or larger", "71 m", "232 ft"),
-             (365, 333, GRIS, "Para comparar: un portaaviones", "For comparison: an aircraft carrier", "333 m", "1,092 ft"),
-             (560, 666, ROJO, "Enero de 1987: «dos veces» un portaaviones", "January 1987: “two times” an aircraft carrier", "unos 670 m", "about 2,200 ft"))
-    for y, m, c, es, en, mm, ft in filas:
-        s += nota(x, y, es, en, TINTA, "start", 36, 700)
-        s += f'<rect x="{x}" y="{y+24}" width="{m*e:.1f}" height="62" fill="{c}"/>'
-        dentro = m > 300
-        s += t(x + m * e - 20 if dentro else x + m * e + 20, y + 68, L(mm, ft), 38, FONDO if dentro else c, "end" if dentro else "start", 700)
-    return s
+    s += nota(x, 160, "La noche del vuelo: como un 747 o mayor", "Night of the flight: a 747's size or larger", TINTA, "start", 36, 700)
+    s += forma(avion, x + 2, 232, e) + t(x + 71 * e + 25, 230, L("71 m", "232 ft"), 36, TINTA, "start", 700)
+    s += nota(x, 325, "En enero de 1987: «dos veces» un portaaviones", "January 1987: “two times” an aircraft carrier", ROJO, "start", 36, 700)
+    s += f'<rect x="{x}" y="355" width="{666*e:.1f}" height="150" fill="{ROJO}" opacity="0.13"/><rect x="{x}" y="355" width="{666*e:.1f}" height="150" fill="none" stroke="{ROJO}" stroke-width="4" stroke-dasharray="14 10"/>'
+    s += forma(buque, x, 480, e) + forma(buque, x + 333 * e, 480, e)
+    s += linea(x, 545, x + 666 * e, 545, ROJO, 4) + linea(x, 532, x, 558, ROJO, 4) + linea(x + 666 * e, 532, x + 666 * e, 558, ROJO, 4)
+    s += t(W / 2, 600, L("unos 670 m", "about 2,200 ft"), 42, ROJO, "middle", 700)
+    return s + nota(W / 2, 672, "Todo está dibujado a la misma escala", "Everything is drawn to the same scale", GRIS)
 
 
 def coyne():
@@ -106,55 +110,92 @@ def phoenix():
 
 
 def kaikoura():
-    # Acimut de salida de Venus calculado con su declinación (~-17°) y la latitud (-43°): ~113°.
-    # La ficha sitúa la luz entre 40 y 60 grados más al norte.
-    s = titulo("La luz no estaba donde saldría Venus", "The light was not where Venus would rise")
-    ox, oy, R = 310, 440, 490
-    P = lambda az, r: (ox + r * math.sin(math.radians(az)), oy - r * math.cos(math.radians(az)))
-    a, b = P(53, R), P(73, R)
-    s += f'<path d="M{ox} {oy} L{a[0]:.1f} {a[1]:.1f} A{R} {R} 0 0 1 {b[0]:.1f} {b[1]:.1f} Z" fill="{ROJO}" opacity="0.8"/>'
-    v = P(113, R)
-    s += linea(ox, oy, *v, TINTA, 5, 'stroke-dasharray="14 12"') + f'<circle cx="{v[0]:.1f}" cy="{v[1]:.1f}" r="17" fill="{TINTA}"/>'
-    c, d = P(73, 235), P(113, 235)
-    s += f'<path d="M{c[0]:.1f} {c[1]:.1f} A235 235 0 0 1 {d[0]:.1f} {d[1]:.1f}" fill="none" stroke="{TINTA}" stroke-width="4"/>'
-    m = P(93, 255)
-    s += t(m[0], m[1] + 12, L("40 a 60 grados", "40 to 60 degrees"), 36, TINTA, "start", 700)
-    s += f'<g transform="translate({ox} {oy}) rotate(40)"><path d="M0 -62 C9 -52 9 -34 9 -20 L74 6 L74 20 L9 8 L7 40 L28 54 L28 64 L0 56 L-28 64 L-28 54 L-7 40 L-9 8 L-74 20 L-74 6 L-9 -20 C-9 -34 -9 -52 0 -62 Z" fill="{TINTA}"/></g>'
-    s += nota(ox - 40, oy + 120, "El avión, hacia|Blenheim", "The aircraft, bound|for Blenheim", TINTA, "middle", 34)
-    s += nota(1030, 175, "2:19|Luz filmada", "2:19 a.m.|Filmed light", ROJO, "end", 34, 700)
-    s += nota(1030, 698, "Venus sale unos 50 minutos después", "Venus rises about 50 minutes later", TINTA, "end", 34, 700)
-    s += flecha(110, 330, 110, 190) + t(110, 172, "N", 38, TINTA, "middle", 700)
-    return s
+    # Mirando al este, con el norte a la izquierda. Horas y ángulo, de la ficha; las alturas son esquemáticas.
+    s = titulo("Cuando filmaron la luz, Venus no había salido", "Venus had not risen when the light was filmed")
+    h = 430
+    s += f'<rect x="50" y="120" width="980" height="{h-120}" fill="{TINTA}"/><rect x="50" y="{h}" width="980" height="150" fill="{GRIS}"/>'
+    s += f'<circle cx="300" cy="300" r="62" fill="{FONDO}" opacity="0.18"/><circle cx="300" cy="300" r="40" fill="{FONDO}" opacity="0.35"/><circle cx="300" cy="300" r="22" fill="{FONDO}"/>'
+    s += nota(300, 178, "2:19, la luz filmada", "2:19 a.m., filmed light", FONDO, "middle", 36, 700)
+    s += f'<circle cx="800" cy="530" r="17" fill="none" stroke="{FONDO}" stroke-width="4" stroke-dasharray="7 6"/>'
+    s += flecha(800, 500, 800, 345, FONDO) + f'<circle cx="800" cy="322" r="15" fill="{FONDO}"/>'
+    s += nota(800, 222, "Venus sale unos|50 minutos después", "Venus rises about|50 minutes later", FONDO, "middle", 36, 700)
+    s += t(70, h + 45, L("Horizonte este", "Eastern horizon"), 34, FONDO, "start")
+    s += linea(300, 625, 800, 625, ROJO, 4) + linea(300, 611, 300, 639, ROJO, 4) + linea(800, 611, 800, 639, ROJO, 4)
+    return s + nota(550, 690, "Entre 40 y 60 grados de separación", "Between 40 and 60 degrees apart", ROJO, "middle", 38, 700)
 
 
 def ilkley():
     s = titulo("La figura que describió el testigo, a escala", "The figure the witness described, to scale")
-    e, y = 285, 655
-    s += linea(50, y, 1030, y, TINTA, 3) + forma(PERSONA, 215, y, 1.7 * e / 107, relleno=GRIS)
-    k = 1.2 * e / 100
-    # Cabeza grande y brazos largos y delgados, como en su relato; sin rasgos, porque la foto no los muestra.
-    s += (f'<g transform="translate(560 {y}) scale({k:.3f})" fill="{TINTA}" stroke="{TINTA}" stroke-linecap="round" stroke-linejoin="round">'
-          '<ellipse cx="0" cy="-83" rx="16" ry="17" stroke="none"/><path d="M-8 -62 L8 -62 L6 -32 L-6 -32 Z" stroke-width="6"/>'
-          '<path d="M-10 -61 L-19 -40 L-19 -14 M10 -61 L19 -40 L19 -14" fill="none" stroke-width="5"/>'
-          '<path d="M-4 -30 L-6 -3 M4 -30 L6 -3" fill="none" stroke-width="7"/></g>')
-    s += t(215, y - 1.7 * e - 22, L("1,70 m", "5 ft 7 in"), 38, GRIS, "middle", 700) + t(560, y - 1.2 * e - 22, L("1,2 m", "4 ft"), 40, ROJO, "middle", 700)
-    s += nota(215, y + 48, "Una persona", "A person", GRIS) + nota(560, y + 48, "La figura", "The figure", TINTA)
-    s += nota(700, 330, "Hay una sola foto,|muy borrosa", "There is one photo,|very blurred", TINTA, "start", 34, 700)
-    s += nota(700, 450, "Kodak no vio trucaje;|los escépticos creen|que es un montaje", "Kodak saw no fakery;|skeptics think it|was staged", TINTA, "start", 34)
+    e, y = 275, 640
+    s += linea(50, y, 1030, y, TINTA, 3) + forma(PERSONA, 240, y, 1.7 * e / 107, relleno=GRIS)
+    # Solo la altura, la cabeza y los brazos son del relato; sin rasgos, porque la foto no los muestra.
+    d = ("M0 -100 C13 -100 17 -90 16 -82 C15 -73 9 -67 4 -65 L4 -61 C9 -60 12 -57 13 -51 C15 -42 17 -33 18 -22 C18.5 -18 14 -17 13.5 -21 C12 -31 10.5 -38 8.5 -45 "
+         "C8 -37 8 -31 8.5 -24 C9 -16 8.5 -8 8 -2 C8 1 2.5 1 2.5 -2 C2.5 -10 1.5 -18 0 -25 C-1.5 -18 -2.5 -10 -2.5 -2 C-2.5 1 -8 1 -8 -2 C-8.5 -8 -9 -16 -8.5 -24 "
+         "C-8 -31 -8 -37 -8.5 -45 C-10.5 -38 -12 -31 -13.5 -21 C-14 -17 -18.5 -18 -18 -22 C-17 -33 -15 -42 -13 -51 C-12 -57 -9 -60 -4 -61 L-4 -65 C-9 -67 -15 -73 -16 -82 C-17 -90 -13 -100 0 -100 Z")
+    s += forma(d, 570, y, 1.2 * e / 100, relleno=TINTA)
+    s += t(240, y - 1.7 * e - 14, L("1,70 m", "5 ft 7 in"), 38, GRIS, "middle", 700) + t(570, y - 1.2 * e - 18, L("1,2 m", "4 ft"), 40, ROJO, "middle", 700)
+    for yy, x2, es, en in ((350, 632, "Cabeza grande", "Large head"), (445, 625, "Verde oscura", "Dark green"), (540, 640, "Brazos largos", "Long arms")):
+        s += linea(x2, yy, 715, yy, ROJO, 3) + nota(730, yy + 12, es, en, TINTA, "start", 36)
+    return s + nota(240, y + 46, "Una persona", "A person", GRIS) + nota(570, y + 46, "La figura", "The figure", TINTA)
+
+
+# La estructura es la misma en todos: título, dibujo, franja con tres datos y pie con el
+# número del caso. Cada caso elige uno de cinco tipos de dibujo y llena los tres datos.
+TIPOS = {
+    "recorrido": "por dónde se movió algo y a qué altura",
+    "tamano": "cuánto medía, junto a algo conocido",
+    "cielo": "dónde estaba la luz y qué astro o aeronave había cerca",
+    "radar": "qué mostró la pantalla y en qué orden",
+    "secuencia": "los pasos del suceso; vale para cualquier caso sin medidas",
+}
+CAMPOS = (("Testigos", "Witnesses"), ("Registro", "Record"), ("Explicación", "Explanation"))
+CASOS = {
+    "jal1628-1986": ("tamano", jal, ("Tres tripulantes de un carguero", "Three crew members of a cargo plane"),
+                     ("Ecos de radar, solo a ratos", "Radar returns, on and off"), ("Radar: eco doble del 747, según la FAA", "Radar: double echo of the 747, per the FAA")),
+    "coyne-1973": ("recorrido", coyne, ("Cuatro militares y vecinos en tierra", "Four soldiers and people on the ground"),
+                   ("Informe del Ejército firmado por los cuatro", "Army report signed by all four"), ("Un meteoro, según el escéptico Klass", "A meteor, according to skeptic Klass")),
+    "kinross-incident-1953": ("radar", kinross, ("Controladores de radar en tierra", "Radar controllers on the ground"),
+                              ("Informe de accidente de la Fuerza Aérea", "Air Force accident report"), ("Probable caída del caza al lago", "The fighter probably crashed in the lake")),
+    "phoenix-lights-1997": ("secuencia", phoenix, ("Miles de personas en Arizona", "Thousands of people across Arizona"),
+                            ("Videos de aficionados; nada en el radar", "Amateur videos; nothing on radar"), ("Bengalas a las 22:00; antes, en disputa", "Flares at 10 p.m.; earlier lights disputed")),
+    "kaikoura-1978": ("cielo", kaikoura, ("Tripulación y equipo de televisión", "Flight crew and a television team"),
+                      ("Película en color y radar de a bordo", "Color film and onboard radar"), ("Venus, según el informe oficial", "Venus, according to the official report")),
+    "ilkley-moor-1987": ("tamano", ilkley, ("Un ex policía, con seudónimo", "A former police officer, under a pseudonym"),
+                         ("Una sola foto, muy borrosa", "A single, very blurred photo"), ("Un montaje, según los escépticos", "Staged, according to skeptics")),
+}
+
+
+def renglones(texto, ancho, tam):
+    """Parte el texto en renglones que caben; falla si pasa de tres, para no salirse de la plantilla."""
+    f = ImageFont.truetype("LiberationSans-Regular.ttf", tam)
+    out = [""]
+    for p in texto.split():
+        if f.getlength(f"{out[-1]} {p}".strip()) <= ancho:
+            out[-1] = f"{out[-1]} {p}".strip()
+        else:
+            out.append(p)
+    if len(out) > 3:
+        raise ValueError(f"más de tres renglones: {texto}")
+    return "|".join(out)
+
+
+def franja(datos):
+    s = linea(50, FILA, W - 50, FILA, TINTA, 4)
+    for i, (campo, dato) in enumerate(zip(CAMPOS, datos)):
+        x = 50 + i * 337
+        s += t(x, FILA + 48, L(*campo), 34, ROJO, "start", 700)
+        s += "".join(t(x, FILA + 96 + n * 40, r, 34, TINTA, "start") for n, r in enumerate(renglones(L(*dato), 306, 34).split("|")))
     return s
 
 
-CASOS = {"jal1628-1986": jal, "coyne-1973": coyne, "kinross-incident-1953": kinross, "phoenix-lights-1997": phoenix,
-         "kaikoura-1978": kaikoura, "ilkley-moor-1987": ilkley}
-
-
 def svg(cid):
+    assert CASOS[cid][0] in TIPOS, cid
     num = json.load(open(os.path.join(RAIZ, "web", "data", "cases", cid + ".json"), encoding="utf8"))["num"]
     pie = (f'<rect x="0" y="{H-PIE}" width="{W}" height="{PIE}" fill="{TINTA}"/>'
            + t(50, H - 23, L(f"Caso nº {num}", f"Case No. {num}"), 32, FONDO, "start", 700)
            + t(W - 50, H - 23, L("Esquema hecho con código, no es un registro", "Code-drawn diagram, not a record of the event"), 30, CLARO, "end"))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Liberation Sans, Arial, sans-serif">'
-            f'<rect width="{W}" height="{H}" fill="{FONDO}"/>{CASOS[cid]()}{pie}</svg>')
+            f'<rect width="{W}" height="{H}" fill="{FONDO}"/>{CASOS[cid][1]()}{franja(CASOS[cid][2:])}{pie}</svg>')
 
 
 def main():

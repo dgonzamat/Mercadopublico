@@ -315,8 +315,8 @@ export async function CaseDetailPage(
     summaryLen > 800
       ? "text-lg leading-relaxed text-text md:text-xl"
       : summaryLen > 500
-        ? "font-display text-lg leading-snug text-text md:text-2xl"
-        : "font-display text-xl leading-snug text-text md:text-3xl";
+        ? `font-display text-lg leading-snug text-text ${lead && !isCryptidPage ? "" : "md:text-2xl"}`
+        : `font-display text-xl leading-snug text-text ${lead && !isCryptidPage ? "" : "md:text-3xl"}`;
 
   // Los <script> de datos estructurados van fuera del <article>: como primeros
   // hijos recibían el margen de space-y y abrían un hueco de 64 px en móvil.
@@ -398,6 +398,9 @@ export async function CaseDetailPage(
           </div>
         </div>
 
+        {/* En PC la imagen va junto al resumen: encima, lo sacaba de la primera
+            pantalla. Un críptido la conserva a todo el ancho, porque es una foto. */}
+        <div className={lead && !isCryptidPage ? "grid grid-cols-1 gap-8 md:grid-cols-2" : "space-y-8"}>
         {lead && <LeadImage doc={lead} locale={locale} />}
 
         {/* Resúmenes de hasta 1.500 caracteres en letra grande empujaban todo
@@ -418,6 +421,7 @@ export async function CaseDetailPage(
             </div>
           );
         })()}
+        </div>
 
         {/* Una sola línea de cifras: año, lugar y país ya están sobre el título,
             y la categoría solo se dice cuando no es un incidente. El reparto
