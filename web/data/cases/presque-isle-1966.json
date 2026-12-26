@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/presque-isle-1966-portada.jpg",
+      "type": "image",
+      "title": "Fotos de las marcas en la arena, 1 de agosto de 1966",
+      "title_en": "Photos of the marks in the sand, August 1, 1966",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/presque-isle-1966-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Presque Isle, agosto de 1966: la tarjeta, los informes, las marcas y las conclusiones",

@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/chorwon-corea-1952-portada.jpg",
+      "type": "image",
+      "title": "Croquis del recorrido de la luz, 31 de mayo de 1952",
+      "title_en": "Sketch of the light's path, May 31, 1952",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-chorwon-korea-1952.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book «Chorwon, Korea», 31 de mayo de 1952: tarjeta, informes 52-93 y 52-94, croquis y declaraciones de los dos guardias",

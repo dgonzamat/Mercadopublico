@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/anahuac-1957-portada.jpg",
+      "type": "image",
+      "title": "Dibujos que el testigo envió al Pentágono, 1957",
+      "title_en": "Drawings the witness sent to the Pentagon, 1957",
+      "source": "Project Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/anahuac-1957-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de la colonia Anáhuac, diciembre de 1957: la tarjeta, el sobre, el formulario, la respuesta de la Fuerza Aérea, los dibujos y la carta del testigo",

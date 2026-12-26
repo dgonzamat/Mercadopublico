@@ -108,6 +108,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/uzundzhovo-1957-portada.jpg",
+      "type": "image",
+      "title": "Croquis con la trayectoria de la luz, 1957",
+      "title_en": "Sketch with the path of the light, 1957",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/uzundzhovo-1957-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Uzundzhovo (Bulgaria, 1957), 5 págs.: tarjeta de registro e informe IR-734-57 de la agregaduría aérea en Turquía",

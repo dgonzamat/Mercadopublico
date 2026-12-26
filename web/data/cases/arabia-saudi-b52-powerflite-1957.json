@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/arabia-saudi-b52-powerflite-1957-portada.jpg",
+      "type": "image",
+      "title": "La pantalla del radar de cola, dibujada en el informe",
+      "title_en": "The tail radar display, drawn in the report",
+      "source": "Fuerza Aérea de EE. UU., 22.º Ala de Bombardeo (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, 22nd Bombardment Wing (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D155-Air_Intelligence_Information_Report_Saudi_Arabia-1957.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D155 — Informe de inteligencia aérea sobre el eco del B-52 número 394",

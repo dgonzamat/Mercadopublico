@@ -74,6 +74,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/abanico-norte-espana-1971-portada.jpg",
+      "type": "image",
+      "title": "La luz sobre Montserrat, en un dibujo del expediente",
+      "title_en": "The light over Montserrat, in a drawing from the file",
+      "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+      "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/norte-espana-1971-expediente-710223.pdf",
       "type": "pdf",
       "title": "Expediente 710223 del Ejército del Aire (extracto, 8 págs.): resumen del MOA de 1993, informe del teniente coronel informador y declaración y croquis desde Montserrat",

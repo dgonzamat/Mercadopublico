@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/temple-oklahoma-1966-portada.jpg",
+      "type": "image",
+      "title": "Dibujo de la nave en el expediente, con sus medidas",
+      "title_en": "Drawing of the craft in the file, with dimensions",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/temple-oklahoma-1966-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Temple, marzo a mayo de 1966: la tarjeta, el mensaje de Sheppard, el dibujo y el cuestionario",

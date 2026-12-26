@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/south-hill-1967-portada.jpg",
+      "type": "image",
+      "title": "El objeto sobre la carretera, dibujado para la investigación",
+      "title_en": "The object on the road, drawn for the investigation",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/south-hill-1967-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1967-04-7455516-SouthHill-Virginia",

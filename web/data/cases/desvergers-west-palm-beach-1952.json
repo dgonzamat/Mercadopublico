@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/desvergers-west-palm-beach-1952-portada.jpg",
+      "type": "image",
+      "title": "La gorra quemada, fotografiada para la Fuerza Aérea",
+      "title_en": "The burned cap, photographed for the Air Force",
+      "source": "Project Blue Book, expediente 1981, pp. 2, 7, 9 y 10 (archive.org)",
+      "source_en": "Project Blue Book, file 1981, pp. 2, 7, 9 and 10 (archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/desvergers-west-palm-beach-1952-gorra-fbi.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/pursue-uap-documents-2026",

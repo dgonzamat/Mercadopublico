@@ -65,6 +65,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/moron-puerto-serrano-1995-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del piloto en el cuestionario oficial",
+      "title_en": "The pilot's drawing in the official questionnaire",
+      "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+      "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/moron-1995-expediente-01-maest-95.pdf",
       "type": "pdf",
       "title": "Expediente 01-MAEST-95 del Ejército del Aire (extracto, 7 págs.): resumen del MOA, informe del oficial informador, nota sobre la cúpula y croquis del piloto",

@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/guantanamo-1960-portada.jpg",
+      "type": "image",
+      "title": "Copia de la foto del soldado, 21 de abril de 1960",
+      "title_en": "Copy of the soldier's photo, April 21, 1960",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/guantanamo-1960-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Guantánamo, 21 de abril de 1960: la foto, el análisis y la tarjeta",

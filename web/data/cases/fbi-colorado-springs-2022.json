@@ -35,6 +35,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/fbi-colorado-springs-2022-portada.jpg",
+      "type": "image",
+      "title": "Representación digital del FBI; no es una foto",
+      "title_en": "FBI digital rendering; not a photograph",
+      "source": "FBI (PURSUE Release 03)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/FBI-UAP-D001_FD-302_Unresolved-UAP-Report_ColoradoSprings_2022.pdf",
       "type": "pdf",
       "title": "FBI-UAP-D001 — FD-302, reporte de UAP no resuelto, Colorado Springs (2022)",

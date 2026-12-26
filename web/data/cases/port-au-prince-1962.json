@@ -87,6 +87,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/port-au-prince-1962-portada.jpg",
+      "type": "image",
+      "title": "Las posiciones del objeto, dibujadas por el ingeniero",
+      "title_en": "The object's positions, drawn by the engineer",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/port-au-prince-1962-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Puerto Príncipe (Haití, 1962), extracto de 12 págs.: ficha, carta del testigo, dibujos, informe de la misión y evaluación de la FTD",

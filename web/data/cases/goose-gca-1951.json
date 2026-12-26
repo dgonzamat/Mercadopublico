@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/goose-gca-1951-portada.jpg",
+      "type": "image",
+      "title": "Mapa del expediente con las tres señales del radar",
+      "title_en": "Map from the file with the three radar returns",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/goose-gca-1951-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de la base de Goose, septiembre de 1951: tarjeta, dos informes de inteligencia y el plano de las trayectorias",

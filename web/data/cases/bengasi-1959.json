@@ -94,6 +94,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/bengasi-1959-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del soldado en el cuestionario de 1959",
+      "title_en": "The soldier's drawing in the 1959 questionnaire",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/bengasi-1959-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Bengasi (febrero de 1959), extracto de 8 págs.: ficha de registro y cuestionario del testigo",
