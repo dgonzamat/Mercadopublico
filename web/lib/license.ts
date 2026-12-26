@@ -3,6 +3,7 @@
 // así que la ruta EN lo traduce aquí. Un rótulo sin traducción conocida
 // se muestra tal cual (las CC ya son iguales en los dos idiomas).
 const EN: Record<string, string> = {
+  "© de sus autores": "© their authors",
   "Dominio público": "Public domain",
   "Dominio público · obra del Gobierno de EE. UU.": "Public domain · US Government work",
   "Dominio público · obra del Gobierno de EE. UU. (17 USC §105)": "Public domain · US Government work (17 USC §105)",

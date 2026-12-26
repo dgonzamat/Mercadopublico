@@ -32,6 +32,7 @@ const INLINE_NONVIDEO_MAX = 4;
 // Mismo prefijo que admite validate-schema.mjs para los videos de Facebook.
 const FACEBOOK_EMBED = "https://www.facebook.com/plugins/video.php?href=";
 const X_EMBED = "https://platform.twitter.com/embed/Tweet.html?id=";
+const YOUTUBE_EMBED = "https://www.youtube-nocookie.com/embed/";
 
 // Una foto del lugar o del tipo de avión («Contexto · …») no es un documento
 // del caso: si es lo único que hay, el rótulo no puede decir «Documentos
@@ -80,12 +81,12 @@ export function DocumentsViewer({ docs, locale, heading, priority }: {
             {doc.type === "pdf" ? (
               <PdfDoc src={doc.src} fallbackUrl={doc.fallbackUrl} page={doc.page} locale={locale} />
             ) : doc.type === "video" ? (
-              doc.src.startsWith(FACEBOOK_EMBED) || doc.src.startsWith(X_EMBED) ? (
+              doc.src.startsWith(FACEBOOK_EMBED) || doc.src.startsWith(X_EMBED) || doc.src.startsWith(YOUTUBE_EMBED) ? (
                 <FacebookVideo
                   src={doc.src}
                   title={locale === "es" ? doc.title : doc.title_en ?? doc.title}
                   locale={locale}
-                  platform={doc.src.startsWith(X_EMBED) ? "x" : "facebook"}
+                  platform={doc.src.startsWith(X_EMBED) ? "x" : doc.src.startsWith(YOUTUBE_EMBED) ? "youtube" : "facebook"}
                 />
               ) : (
                 <DvidsVideo src={doc.src} title={locale === "es" ? doc.title : doc.title_en ?? doc.title} />

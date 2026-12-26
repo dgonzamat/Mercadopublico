@@ -65,6 +65,21 @@
     "Weather report from Space Coast Regional Airport (KTIX), December 18, 2026, 14:47 UTC (9:47 a.m. local time): \"02010KT 7SM SCT050,\" meaning wind from 20 degrees at 10 knots, 7 miles of visibility and scattered clouds at 5,000 ft. The sky is almost overcast in the first video and clearer in the second, so a single time for both is unconfirmed.",
     "Paper by Earle Williams and coauthors for the American Meteorological Society's radar conference: 6-inch and 12-inch aluminum spheres, tied to a helium balloon 1 to 2 meters wide and raised to between 100 and 160 meters with kite cord."
   ],
+  "documents": [
+    {
+      "role": "prueba",
+      "type": "video",
+      "src": "https://www.youtube-nocookie.com/embed/W5ECcXmMg_8",
+      "title": "Las dos grabaciones de la esfera en Grissom Parkway (Varbage Voyage, 21 dic 2026, 95 s)",
+      "title_en": "The two recordings of the sphere on Grissom Parkway (Varbage Voyage, Dec 21, 2026, 95 s)",
+      "description": "Reúne los dos videos del caso y termina con la presentación del canal. En el segundo se ven la esfera sobre los árboles, el remolque con la torre y el cilindro blanco y, en el pasto, el hombre con la caña de pescar. El título y la portada, con la frase «Mystery sphere!» (esfera misteriosa), son del canal. Se reproduce desde YouTube; el sitio no aloja una copia.",
+      "description_en": "It combines the case's two videos and ends with the channel's logo. The second shows the sphere above the trees, the trailer with the tower and the white cylinder and, on the grass, the man with the fishing rod. The title and the cover, which reads \"Mystery sphere!\", are the channel's. It plays from YouTube; the site hosts no copy.",
+      "fallbackUrl": "https://www.youtube.com/watch?v=W5ECcXmMg_8",
+      "source": "Varbage Voyage, YouTube",
+      "source_en": "Varbage Voyage, YouTube",
+      "license": "© de sus autores"
+    }
+  ],
   "sources": [
     {
       "name": "Metabunk, hilo «Metal orbs over Grissom Parkway in Port St. John, Florida» (22–23 dic 2026)",

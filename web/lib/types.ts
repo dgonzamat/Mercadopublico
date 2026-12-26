@@ -79,6 +79,7 @@ export interface CaseDocument {
  * La segunda excepción (nov 2026, decisión del dueño) es el reproductor oficial
  * de Facebook, solo para el video original del testigo cuando es el único
  * registro del suceso (`components/FacebookVideo.tsx`, que lo carga al pulsar).
+ * El mismo componente sirve el de X y, desde dic 2026, el de YouTube.
  */
 /**
  * Papel de un elemento visual en la ficha, y lo único que decide dónde se
