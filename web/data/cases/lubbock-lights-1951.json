@@ -106,5 +106,17 @@
     "source_en": "Air Force report cited by Lubbock Lights (lubbocklights.com), “Part of the reason we're named Lubbock Lights honors '51 UFO mystery”; E. J. Ruppelt, The Report on Unidentified Flying Objects (1956), ch. 8; Wikipedia, Lubbock Lights",
     "url": "https://lubbocklights.com/part-of-the-reason-were-named-lubbock-lights-honors-51-ufo-mystery-heres-the-story-of-how-answer-died-with-investigator/"
   },
-  "evidenceReviewed": "2026-11-12"
+  "evidenceReviewed": "2026-11-12",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/lubbock-lights-1951-portada.jpg",
+      "type": "image",
+      "title": "Una de las fotos de Carl Hart Jr., en el expediente de la Fuerza Aérea",
+      "title_en": "One of Carl Hart Jr.'s photos, in the Air Force file",
+      "source": "Expediente Blue Book 6982556, Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Blue Book file 6982556, U.S. National Archives, via archive.org",
+      "license": "Dominio público · expediente del Gobierno de EE. UU."
+    }
+  ]
 }

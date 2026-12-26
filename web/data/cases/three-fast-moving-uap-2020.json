@@ -39,6 +39,17 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/three-fast-moving-uap-2020-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial: el punto claro, en el centro",
+      "title_en": "Frame from the official video: the light dot, center",
+      "source": "DOW-UAP-PR079, DVIDS",
+      "source_en": "DOW-UAP-PR079, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1007816",
       "type": "video",

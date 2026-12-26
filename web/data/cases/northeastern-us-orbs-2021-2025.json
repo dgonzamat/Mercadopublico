@@ -48,6 +48,17 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/northeastern-us-orbs-2021-2025-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "FBI-UAP-PR003, DVIDS",
+      "source_en": "FBI-UAP-PR003, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1010267",
       "type": "video",

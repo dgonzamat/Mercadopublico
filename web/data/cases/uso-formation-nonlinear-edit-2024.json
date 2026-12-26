@@ -40,6 +40,17 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/uso-formation-nonlinear-edit-2024-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DOW-UAP-PR052, DVIDS",
+      "source_en": "DOW-UAP-PR052, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1007708",
       "type": "video",

@@ -38,6 +38,17 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/three-objects-fixed-formation-2023-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DOW-UAP-PR47, DVIDS",
+      "source_en": "DOW-UAP-PR47, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1006107",
       "type": "video",

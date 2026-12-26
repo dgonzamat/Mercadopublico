@@ -155,6 +155,18 @@
       "fallbackUrl": "https://www.facebook.com/reel/1526564019122540",
       "source": "Facebook",
       "license": "© Sara Jane Osborn"
+    },
+    {
+      "src": "/pursue/anchorage-jellyfish-2026-esquema.png",
+      "src_en": "/pursue/anchorage-jellyfish-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Una turista filmó una forma oscura con brazos; quizá era un volantín",
+      "title_en": "Illustration · A visitor filmed a dark shape with arms; it may have been a kite",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-12"

@@ -2383,13 +2383,34 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "maury-island-1947": "secciones generales del expediente del FBI, sin una página del caso elegida",
     "kecksburg-1965": "carpetas generales sobre fragmentos espaciales, sin una página del caso",
     "varginha-1996": "carta de un congresista escrita treinta años después",
+    "detroit-dome-object-1958": "memorando del FBI: las pocas líneas del objeto van entre datos personales del testigo",
+    "stephenville-2008": "correos de la FAA: enumeran aviones, no describen el objeto",
+    "bariloche-1995": "informe francés de 1999 que no trata este suceso",
+    "big-sur-vandenberg-1964": "lista de lanzamientos: una línea que no menciona el objeto",
+    "capilla-del-monte-1986": "fotos de otros años y de otros casos",
+    "farmington-1950": "informe de otro avistamiento, en Kirtland",
+    "tulsa-foto-1965": "fotos de una lámpara hechas en laboratorio, no la del testigo",
+    "arica-chacalluta-2018": "informe del SEFAA sin licencia abierta",
+    "caleta-lobos-tres-marias-2024": "informe del SEFAA sin licencia abierta",
+    "kerekere-congo-1965": "fotocopia casi ilegible",
+    "mainbrace-1952": "foto de la flota, no de los objetos",
     "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
   };
   const conDibujo = uapCases.filter((c) => (c.documents || []).some(esIlustracion));
   const tapaReal = conDibujo.filter((c) =>
-    c.primaryDocument || c.documents.some((d) => (d.type === "image" && !esIlustracion(d)) || (d.type === "pdf" && !DIBUJO_CON_DOCUMENTO[c.id])));
+    !DIBUJO_CON_DOCUMENTO[c.id] && (c.primaryDocument || c.documents.some((d) => (d.type === "image" && !esIlustracion(d)) || d.type === "pdf")));
   if (tapaReal.length) record("ERROR", "data/cases", 0, `E53 dibujo en lugar de material real: ${tapaReal.length} ficha(s) — ${tapaReal.slice(0, 5).map((c) => c.id).join(", ")}${tapaReal.length > 5 ? "…" : ""}. Quita el \`-esquema.png\` y abre con la imagen real o con una página del documento (\`<id>-portada.jpg\`, role documento).`);
-  const sobran = Object.keys(DIBUJO_CON_DOCUMENTO).filter((id) => !conDibujo.some((c) => c.id === id && c.documents.some((d) => d.type === "pdf")));
+  const sobran = Object.keys(DIBUJO_CON_DOCUMENTO).filter((id) => !conDibujo.some((c) => c.id === id && (c.primaryDocument || c.documents.some((d) => d.type === "pdf" || (d.type === "image" && !esIlustracion(d))))));
+  // Ninguna ficha UAP sin imagen al abrir (26 dic 2026, decisión del dueño): un
+  // video o un PDF solos no cuentan; se saca un cuadro (`lead: true`), una página
+  // o, a falta de material, un dibujo. Misma regla que withCaseLeadImage.
+  const abre = (c) => {
+    const items = [...(c.documents || []), ...(c.primaryDocument ? [{ ...c.primaryDocument, type: "image" }] : [])];
+    const hayPrueba = [...items, c.featuredDoc].some((d) => d?.role === "prueba");
+    return items.some((d) => d.type === "image" && (d.role === "prueba" || (d.role === "documento" && (d.lead === true || (!hayPrueba && d.lead !== false))) || /-esquema\.png$/.test(d.src || "")));
+  };
+  const sinInicial = uapCases.filter((c) => !abre(c)).map((c) => c.id);
+  if (sinInicial.length) record("ERROR", "data/cases", 0, `E53 sin imagen inicial: ${sinInicial.length} ficha(s) — ${sinInicial.slice(0, 5).join(", ")}${sinInicial.length > 5 ? "…" : ""}. Un cuadro de su video (\`role: documento\`, \`lead: true\`), una página del documento o un dibujo (tools/ilustraciones).`);
   // Fotos genéricas (decisión del dueño, 26 dic 2026: «las imágenes deben ser del
   // suceso, no genéricas»): ni el buque, ni el monumento, ni el retrato, ni la
   // causa probable. Una imagen `contexto` solo se admite si es del propio suceso.

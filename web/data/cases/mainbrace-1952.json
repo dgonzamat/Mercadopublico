@@ -109,6 +109,18 @@
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:USS_Wright_(CVL-49),_HMS_Illustrious_(R87)_and_HMS_Eagle_(R05)_underway_in_the_North_Sea_in_September_1952_(IWM_A32288).jpg",
       "description": "Fotografía del Imperial War Museum (A32288) de la flota aliada en el mar del Norte durante la operación Mainbrace, en septiembre de 1952. Muestra el escenario del ejercicio, no ninguno de los avistamientos.",
       "description_en": "Imperial War Museum photograph (A32288) of the allied fleet in the North Sea during Operation Mainbrace, September 1952. It shows the setting of the exercise, not any of the sightings."
+    },
+    {
+      "src": "/pursue/mainbrace-1952-esquema.png",
+      "src_en": "/pursue/mainbrace-1952-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · En plenas maniobras navales hubo varios avisos de objetos en el cielo",
+      "title_en": "Illustration · Several objects in the sky were reported during the naval exercise",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-28",

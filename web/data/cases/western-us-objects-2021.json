@@ -43,6 +43,17 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/western-us-objects-2021-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial: los tres trazos claros",
+      "title_en": "Frame from the official video: the three light streaks",
+      "source": "DVIDS",
+      "source_en": "DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/885190",
       "type": "video",

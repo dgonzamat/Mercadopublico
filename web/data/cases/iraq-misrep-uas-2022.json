@@ -65,6 +65,17 @@
   "documents": [
     {
       "role": "documento",
+      "lead": true,
+      "src": "/pursue/iraq-misrep-uas-2022-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DOW-UAP-PR141, DVIDS",
+      "source_en": "DOW-UAP-PR141, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D106_mission-report-iraq-2022.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D106 · el parte de misión completo, con la narrativa que dice «UAPs» y el casillero que dice «UAS» (PURSUE Release 06)",

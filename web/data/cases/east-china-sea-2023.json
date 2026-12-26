@@ -65,6 +65,17 @@
   },
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/east-china-sea-2023-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DOW-UAP-PR148, DVIDS",
+      "source_en": "DOW-UAP-PR148, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1023405",
       "type": "video",

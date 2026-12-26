@@ -45,13 +45,14 @@ export function withLeadImage(v: ReturnType<typeof caseVisuals>) {
 }
 
 /** Lo mismo para un caso UAP: lo real va antes que el dibujo (decisión del dueño,
- *  26 dic 2026). Abre la imagen que registra el suceso; si no hay ninguna prueba,
- *  la de un documento del caso; y solo a falta de las dos, el dibujo hecho con
+ *  26 dic 2026). Abre el cuadro del video marcado con `lead: true`; si no, la imagen
+ *  que registra el suceso; si no hay ninguna prueba, la de un documento del caso; y solo a falta de las dos, el dibujo hecho con
  *  código. No abre nunca una foto de contexto, ni un documento con
  *  `lead: false` (una carátula en blanco). */
 export function withCaseLeadImage(v: ReturnType<typeof caseVisuals>) {
   const image = (d: DocEmbed) => d.type === "image";
-  const lead = v.top.find(image)
+  const lead = v.paper.find((d) => image(d) && d.lead === true)
+    ?? v.top.find(image)
     ?? (v.top.length ? undefined : v.paper.find((d) => image(d) && d.lead !== false))
     ?? v.context.find((d) => /-esquema\.png$/.test(d.src));
   const rest = (list: DocEmbed[]) => list.filter((d) => d !== lead);
