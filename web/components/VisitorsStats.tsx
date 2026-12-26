@@ -64,7 +64,7 @@ export function VisitorsStats({ data, locale = "en" }: { data: VisitorsStatsData
         {/* Con el dedup por dispositivo (24 h) + por IP (server, migración
             0005), la métrica es ~visitantes únicos diarios, no sesiones. */}
         <Card
-          label={<T es="Visitantes" en="Visitors" />}
+          label={<T es="Visitas" en="Visits" />}
           value={<T es={fmtNum(total, "es")} en={fmtNum(total, "en")} />}
         />
         <Card
