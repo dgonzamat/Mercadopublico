@@ -2259,3 +2259,11 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | bear-lake-monstruo-1868 | clasificación | MEDIA: la carta no «hizo ver cosas»: había avistamientos contados antes | no |
 | bear-lake-monstruo-1868 | cifra/hora | MEDIA: la velocidad de locomotora era del primer animal; 35 yardas, no 35 metros | no |
 | bear-lake-monstruo-1868 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| lehi-pat-roach-1973 | atribución | ALTA: lo de la madre en la mesa salió en una sesión conjunta, después de que ella hablara del hombre | no |
+| lehi-pat-roach-1973 | omisión | ALTA: Roach ya decía en la primera sesión que la habían examinado, antes de la charla sobre Betty Hill | no |
+| lehi-pat-roach-1973 | omisión | MEDIA: las fuentes difieren en si llamó Roach o los vecinos, y otros habían visto al merodeador | no |
+| lehi-pat-roach-1973 | cifra/hora | MEDIA: el orden de los dibujos y su nivel de detalle estaban mal | no |
+| lehi-pat-roach-1973 | omisión | MEDIA: Roach dijo que sus hijos le habían descrito a los seres antes | no |
+| lehi-pat-roach-1973 | atribución | MEDIA: Eghigian solo aclara que no la acusa de mentir; el jefe de policía era de una localidad cercana | no |
+| lehi-pat-roach-1973 | ausencia | BAJA: Randle no entrevistó a los dos niños; no consta que nadie lo hiciera | no |
+| lehi-pat-roach-1973 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
