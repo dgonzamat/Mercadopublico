@@ -18,12 +18,12 @@ export default function VisitantesPage() {
           <T es="Tráfico del sitio" en="Site traffic" />
         </Eyebrow>
         <H1>
-          <T es="Visitantes por país" en="Visitors by country" />
+          <T es="Lecturas y visitas" en="Reads and visits" />
         </H1>
         <Lede>
           <T
-            es="De dónde llegan los lectores del sitio. Contamos solo el país: nunca la IP ni datos personales."
-            en="Where the site's readers come from. We count only the country: never the IP or personal data."
+            es="Cuánta gente lee el sitio, desde dónde y cómo llega."
+            en="How many people read the site, where they are and how they arrive."
           />
         </Lede>
       </header>

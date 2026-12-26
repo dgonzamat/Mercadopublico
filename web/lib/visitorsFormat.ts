@@ -44,6 +44,7 @@ export function countryName(cc: string, locale: "es" | "en"): string {
 const SECTION_LABEL: Record<string, { es: string; en: string }> = {
   "": { es: "Inicio", en: "Home" },
   cases: { es: "Casos", en: "Cases" },
+  cryptids: { es: "Críptidos", en: "Cryptids" },
   probabilidades: { es: "Probabilidades", en: "Probabilities" },
   atlas: { es: "Atlas", en: "Atlas" },
   researchers: { es: "Actores", en: "Actors" },
@@ -69,23 +70,27 @@ function prettySlug(slug: string): string {
   return s.replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
+/** Suma cada página con su espejo español (/es/x + /x), de mayor a menor. */
+export function mergeMirrors(rows: { path: string; count: number }[]): { path: string; count: number }[] {
+  const sum = new Map<string, number>();
+  for (const r of rows) {
+    const path = r.path.replace(/^\/es(?=\/|$)/, "") || "/";
+    sum.set(path, (sum.get(path) ?? 0) + r.count);
+  }
+  return [...sum].map(([path, count]) => ({ path, count })).sort((a, b) => b.count - a.count);
+}
+
 /**
  * Ruta → etiqueta legible en es/en. "/" → Inicio; "/cases" → Casos;
- * "/cases/rendlesham-1980" → "Casos · Rendlesham 1980". Rutas desconocidas
- * caen al propio path.
+ * "/cases/rendlesham-1980" → "Rendlesham 1980". Rutas desconocidas caen al
+ * propio path.
  */
 export function pageLabel(path: string, locale: "es" | "en"): string {
   const clean = path.split("?")[0].split("#")[0];
-  const all = clean.split("/").filter(Boolean); // ["cases","slug"]
-  // Espejo español: /es/cases/x → «Casos · X (ES)», para distinguirlo de su
-  // gemela inglesa en la lista (nov 2026: salía la ruta cruda).
-  const isEs = all[0] === "es";
-  const parts = isEs ? all.slice(1) : all;
+  const parts = clean.split("/").filter(Boolean); // ["cases","slug"]
   const section = SECTION_LABEL[parts[0] ?? ""];
   if (!section) return clean || "/";
-  const head = section[locale];
-  const label = parts.length <= 1 ? head : `${head} · ${prettySlug(parts.slice(1).join("/"))}`;
-  return isEs ? `${label} (ES)` : label;
+  return parts.length <= 1 ? section[locale] : prettySlug(parts.slice(1).join("/"));
 }
 
 /** Día (YYYY-MM-DD) → "25 jun" en es/en, fijado a UTC para no desfasar. */

@@ -1,29 +1,37 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { T } from "@/components/T";
 import { useLocale } from "@/components/explorer/useLocale";
 import { supabase } from "@/lib/supabase/client";
-import { dayRange, fmtDateTime, fmtNum } from "@/lib/visitorsFormat";
-import { VisitorsTable, type VisitorRow } from "@/components/VisitorsTable";
 import {
-  VisitorsStats,
-  type VisitorsStatsData,
-} from "@/components/VisitorsStats";
+  countryName,
+  dayRange,
+  flagEmoji,
+  fmtDateTime,
+  fmtNum,
+  mergeMirrors,
+  pageLabel,
+} from "@/lib/visitorsFormat";
+import { VisitorsRank } from "@/components/VisitorsRank";
+import { VisitorsStats, type VisitorsStatsData } from "@/components/VisitorsStats";
 import {
+  DOMAIN_LABEL,
   READS_SINCE,
   VisitorsReads,
   type KeyCount,
   type VisitorsReadsData,
 } from "@/components/VisitorsReads";
-import { VisitorsPages, type PageRow } from "@/components/VisitorsPages";
-import { VisitorsReferrers, type ReferrerRow } from "@/components/VisitorsReferrers";
-import {
-  VisitorsSubscribers,
-  type VisitorsSubscribersData,
-} from "@/components/VisitorsSubscribers";
-import { continentOf, type Continent } from "@/lib/continents";
 
+interface PageRow {
+  path: string;
+  count: number;
+}
+interface ReferrerRow {
+  domain: string;
+  count: number;
+}
 interface CountryRow {
   country: string;
   count: number;
@@ -88,16 +96,15 @@ export function VisitorsPanel() {
   const [dayRows, setDayRows] = useState<DayRow[]>([]);
   const [pageRowsRaw, setPageRowsRaw] = useState<PageRow[]>([]);
   const [referrerRows, setReferrerRows] = useState<ReferrerRow[]>([]);
-  const [subDayRows, setSubDayRows] = useState<DayRow[]>([]);
   const [subTotal, setSubTotal] = useState<number | null>(null);
   // Clics en «Apoya UAP Codex» (migración 0009): mide la intención de aportar
   // antes de abrir aportes. Pocas filas (día × lugar del botón), así que se
   // leen crudas y se suman aquí.
-  const [support, setSupport] = useState<{ footer: number; about: number; header: number } | null>(null);
+  const [support, setSupport] = useState<number | null>(null);
   // Lecturas (migración 0013). null = no cargaron: el bloque no se muestra.
   const [reads, setReads] = useState<VisitorsReadsData | null>(null);
   const [updatedAt, setUpdatedAt] = useState<string | null>(null);
-  const [period, setPeriod] = useState<Period>("all");
+  const [period, setPeriod] = useState<Period>("7d");
   const [state, setState] = useState<State>(
     supabase ? "loading" : "unconfigured",
   );
@@ -156,7 +163,7 @@ export function VisitorsPanel() {
       });
 
       void sb
-        .rpc("visits_pages_agg", { p_since: since, p_limit: 50 })
+        .rpc("visits_pages_agg", { p_since: since, p_limit: 200 })
         .then(({ data }) => {
           if (!alive || !data) return;
           setPageRowsRaw(
@@ -201,25 +208,11 @@ export function VisitorsPanel() {
         });
       });
 
-      void sb.rpc("subscriber_day_agg", { p_since: since }).then(({ data }) => {
-        if (!alive || !data) return;
-        setSubDayRows(
-          (data as Array<{ day: string; count: unknown }>).map((r) => ({
-            day: r.day,
-            count: num(r.count),
-          })),
-        );
-      });
-
-      let q = sb.from("support_intent").select("source, clicks");
+      let q = sb.from("support_intent").select("clicks");
       if (since) q = q.gte("day", since);
       void q.then(({ data, error }) => {
         if (!alive || error || !data) return;
-        const sum = { footer: 0, about: 0, header: 0 };
-        for (const r of data as Array<{ source: string; clicks: unknown }>) {
-          if (r.source === "footer" || r.source === "about" || r.source === "header") sum[r.source] += num(r.clicks);
-        }
-        setSupport(sum);
+        setSupport((data as Array<{ clicks: unknown }>).reduce((s, r) => s + num(r.clicks), 0));
       });
 
       void sb
@@ -255,53 +248,19 @@ export function VisitorsPanel() {
     };
   }, [period]);
 
-  const { rows, total, stats, pageRows, subscribers } = useMemo(() => {
-    const today = utcDayMinus(0);
-
-    const list: VisitorRow[] = countryRows; // ya viene ordenado desc del server
-    const totalVisits = list.reduce((s, r) => s + r.count, 0);
-
-    const dailyTotals = dayRows; // ya viene ascendente por día
-    const peak = dailyTotals.reduce<{ day: string; count: number } | null>(
-      (best, d) => (!best || d.count > best.count ? d : best),
-      null,
-    );
-
-    const byRegion: Record<string, number> = {};
-    for (const r of countryRows) {
-      const region: Continent | "XX" = continentOf(r.country) ?? "XX";
-      byRegion[region] = (byRegion[region] ?? 0) + r.count;
-    }
-    const byContinent = Object.entries(byRegion)
-      .map(([key, count]) => ({ key: key as Continent | "XX", count }))
-      .sort((a, b) => b.count - a.count);
-
-    const statsData: VisitorsStatsData = {
-      total: totalVisits,
-      countries: list.length,
-      avgPerDay: (() => {
-        const d = daysElapsed(period, dailyTotals);
-        return d > 0 ? totalVisits / d : 0;
-      })(),
-      peak,
-      dailyTotals,
-      byContinent,
-    };
-
-    const subsData: VisitorsSubscribersData = {
-      total: subTotal,
-      activeToday: subDayRows.find((r) => r.day === today)?.count ?? 0,
-      daily: subDayRows,
-    };
-
+  const stats = useMemo<VisitorsStatsData>(() => {
+    const total = countryRows.reduce((s, r) => s + r.count, 0);
+    const elapsed = daysElapsed(period, dayRows);
     return {
-      rows: list,
-      total: totalVisits,
-      stats: statsData,
-      pageRows: pageRowsRaw,
-      subscribers: subsData,
+      total,
+      countries: countryRows.length,
+      avgPerDay: elapsed > 0 ? total / elapsed : 0,
+      peak: dayRows.reduce<DayRow | null>((best, d) => (!best || d.count > best.count ? d : best), null),
+      dailyTotals: dayRows, // ya viene ascendente por día
     };
-  }, [countryRows, dayRows, pageRowsRaw, subDayRows, subTotal, period]);
+  }, [countryRows, dayRows, period]);
+  const pages = useMemo(() => mergeMirrors(pageRowsRaw), [pageRowsRaw]);
+  const referrersTotal = referrerRows.reduce((s, r) => s + r.count, 0);
 
   // Las visitas cubren todo el periodo elegido y las lecturas solo desde
   // READS_SINCE: cada bloque dice su tramo para que no se comparen entre sí.
@@ -325,7 +284,7 @@ export function VisitorsPanel() {
   }
 
   if (state === "loading") {
-    // Skeleton que imita el layout (filtros + tarjetas + listas) para evitar
+    // Skeleton que imita el layout (filtros + lecturas + listas) para evitar
     // el salto de contenido cuando llegan los datos. animate-pulse en bloques.
     return (
       <section
@@ -341,14 +300,7 @@ export function VisitorsPanel() {
             />
           ))}
         </div>
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          {[0, 1, 2, 3].map((i) => (
-            <div
-              key={i}
-              className="h-20 animate-pulse border-2 border-text/30 bg-panel"
-            />
-          ))}
-        </div>
+        <div className="h-96 animate-pulse border-2 border-text/30 bg-panel" />
         <div className="space-y-2">
           {[0, 1, 2, 3, 4].map((i) => (
             <div
@@ -365,11 +317,11 @@ export function VisitorsPanel() {
   }
 
   // Nota: con state === "empty" (cero visitas) NO cortamos: mostramos el panel
-  // completo igual, así se ven los filtros y el bloque de suscriptores. Cada
+  // completo igual, así se ven los filtros. Cada
   // sección tiene su propio estado vacío.
 
   return (
-    <section className="space-y-5">
+    <section className="space-y-8">
       {/* Filtro de periodo */}
       <div className="flex flex-wrap gap-2" role="group" aria-label={locale === "es" ? "Periodo" : "Period"}>
         {PERIODS.map((p) => {
@@ -396,100 +348,121 @@ export function VisitorsPanel() {
       {reads && <VisitorsReads data={reads} locale={locale} />}
 
       {/* Dato secundario: todas las visitas, sin filtrar */}
-      <div className="pt-3">
-        <h2 className="text-lg font-semibold text-text">
-          <T es="Todas las visitas" en="All visits" />
-        </h2>
-        <p className="mt-1 text-sm text-muted">
-          {visitsRange && (
-            <>
-              <T es={visitsRange.es} en={visitsRange.en} />
-              {". "}
-            </>
-          )}
-          <T
-            es="Incluye a quien se fue enseguida y puede incluir programas automáticos."
-            en="Includes people who left right away and may include automated programs."
-          />
-        </p>
-      </div>
-      <VisitorsStats data={stats} locale={locale} />
-
-      {/* Suscriptores (usuarios autenticados) */}
-      <VisitorsSubscribers data={subscribers} locale={locale} />
-
-      {/* Donaciones: clics en «Apoya UAP Codex» (migración 0009). Aún no se
-          cobra nada: mide cuánta gente estaría dispuesta a aportar antes de
-          abrir donaciones. El % es sobre los visitantes-día del periodo. */}
-      {support && (
-        <div className="space-y-3 border-2 border-text bg-panel px-3 py-3">
-          <p className="text-sm font-semibold text-muted">
-            <T es="Donaciones" en="Donations" />
-          </p>
-          <p className="text-sm text-text">
+      <div className="space-y-4 border-t-2 border-text pt-6">
+        <div>
+          <h2 className="text-lg font-semibold text-text">
+            <T es="Todas las visitas" en="All visits" />
+          </h2>
+          <p className="mt-1 text-sm text-muted">
+            {visitsRange && (
+              <>
+                <T es={visitsRange.es} en={visitsRange.en} />
+                {". "}
+              </>
+            )}
             <T
-              es="Personas que pulsaron «Apoya UAP Codex». Las donaciones aún no están abiertas: esto mide la intención de aportar."
-              en="People who clicked “Support UAP Codex”. Donations are not open yet: this measures the intention to contribute."
+              es="Incluye a quien se fue enseguida y puede incluir programas automáticos."
+              en="Includes people who left right away and may include automated programs."
             />
           </p>
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
-            {[
-              { es: "Dispuestos a aportar", en: "Willing to give", v: fmtNum(support.footer + support.about + support.header, "es"), vEn: fmtNum(support.footer + support.about + support.header, "en") },
-              {
-                es: "De los visitantes",
-                en: "Of visitors",
-                v: stats.total ? `${fmtNum(((support.footer + support.about + support.header) / stats.total) * 100, "es", { maximumFractionDigits: 1 })} %` : "—",
-                vEn: stats.total ? `${fmtNum(((support.footer + support.about + support.header) / stats.total) * 100, "en", { maximumFractionDigits: 1 })}%` : "—",
-              },
-              { es: "Desde la barra superior", en: "From top bar", v: fmtNum(support.header, "es"), vEn: fmtNum(support.header, "en") },
-              { es: "Desde el pie", en: "From footer", v: fmtNum(support.footer, "es"), vEn: fmtNum(support.footer, "en") },
-              { es: "Desde Metodología", en: "From Method", v: fmtNum(support.about, "es"), vEn: fmtNum(support.about, "en") },
-            ].map((c) => (
-              <div key={c.en} className="border-2 border-text bg-bg px-3 py-3">
-                <p className="font-mono text-xs uppercase tracking-widest text-muted">
-                  <T es={c.es} en={c.en} />
-                </p>
-                <p className="mt-1 text-xl font-semibold text-text">
-                  <T es={c.v} en={c.vEn} />
-                </p>
-              </div>
-            ))}
-          </div>
         </div>
-      )}
-
-      {/* Tabla por país */}
-      <p className="text-sm font-semibold text-muted">
-        <T es="Por país" en="By country" />
-      </p>
-      <VisitorsTable rows={rows} total={total} />
-
-      {/* Páginas más visitadas */}
-      <VisitorsPages rows={pageRows} />
-
-      {/* De dónde llegan (dominio de la página de entrada) */}
-      <VisitorsReferrers rows={referrerRows} />
-
-      {updatedAt && (
-        <p className="font-mono text-[11px] uppercase tracking-widest text-muted">
-          <T es="Actualizado" en="Updated" />{": "}
-          <span className="text-text">
-            <T
-              es={fmtDateTime(updatedAt, "es")}
-              en={fmtDateTime(updatedAt, "en")}
-            />
-          </span>
-        </p>
-      )}
-
-      <div className="border-t-2 border-text pt-4">
-        <p className="font-mono text-[11px] uppercase tracking-widest text-muted">
-          <T
-            es="Agregado por país · sin cookies ni IPs"
-            en="Aggregated by country · no cookies or IPs"
-          />
-        </p>
+        <VisitorsStats data={stats} locale={locale} />
       </div>
+
+      <div className="grid gap-8 sm:grid-cols-2">
+        {/* Se cuentan páginas abiertas, no visitas: va sin porcentaje para que no
+            parezca parte del mismo total. */}
+        <VisitorsRank
+          title={<T es="Páginas más vistas" en="Most viewed pages" />}
+          note={<T es="Veces que se abrió cada página, en los dos idiomas" en="Times each page was opened, in both languages" />}
+          rows={pages.slice(0, 20).map((r) => ({
+            key: r.path,
+            count: r.count,
+            label: (
+              <Link href={r.path} className="underline decoration-text/30 underline-offset-4 hover:text-accent">
+                <T es={pageLabel(r.path, "es")} en={pageLabel(r.path, "en")} />
+              </Link>
+            ),
+          }))}
+          more={{ es: "Ver más páginas", en: "Show more pages" }}
+        />
+        <VisitorsRank
+          title={<T es="De dónde llegan" en="Where visits come from" />}
+          note={<T es="Sitio desde el que entraron; se registra desde el 20 nov 2026" en="Site they came from; recorded since Nov 20, 2026" />}
+          rows={referrerRows.map((r) => {
+            const l = DOMAIN_LABEL[r.domain];
+            return { key: r.domain, count: r.count, label: l ? <T es={l.es} en={l.en} /> : r.domain };
+          })}
+          total={referrersTotal}
+          more={{ es: "Ver los demás sitios", en: "Show the other sites" }}
+        />
+      </div>
+
+      <VisitorsRank
+        title={<T es="Países de las visitas" en="Countries of all visits" />}
+        rows={countryRows.map((r) => ({
+          key: r.country,
+          count: r.count,
+          label: (
+            <>
+              <span aria-hidden>{flagEmoji(r.country)} </span>
+              <T es={countryName(r.country, "es")} en={countryName(r.country, "en")} />
+            </>
+          ),
+        }))}
+        total={stats.total}
+        more={{
+          es: `Ver los ${countryRows.length} países`,
+          en: `Show all ${countryRows.length} countries`,
+        }}
+      />
+
+      {/* Suscriptores y clics en «Apoya UAP Codex» (migración 0009; las
+          donaciones aún no están abiertas). Cifras de una sola línea. */}
+      {(subTotal !== null || support !== null) && (
+        <section>
+          <h3 className="text-base font-semibold text-text">
+            <T es="Suscriptores y apoyo" en="Subscribers and support" />
+          </h3>
+          <dl className="text-sm text-text">
+            {subTotal !== null && (
+              <div className="flex justify-between gap-3 border-b border-text/15 py-2">
+                <dt>
+                  <T es="Suscriptores registrados, en total" en="Registered subscribers, all time" />
+                </dt>
+                <dd className="font-mono text-xs">
+                  <T es={fmtNum(subTotal, "es")} en={fmtNum(subTotal, "en")} />
+                </dd>
+              </div>
+            )}
+            {support !== null && (
+              <div className="flex justify-between gap-3 border-b border-text/15 py-2">
+                <dt>
+                  <T es="Clics en «Apoya UAP Codex» en el periodo" en="Clicks on “Support UAP Codex” in the period" />
+                </dt>
+                <dd className="font-mono text-xs">
+                  <T es={fmtNum(support, "es")} en={fmtNum(support, "en")} />
+                </dd>
+              </div>
+            )}
+          </dl>
+        </section>
+      )}
+
+      <p className="text-xs text-muted">
+        {updatedAt && (
+          <>
+            <T
+              es={`Actualizado: ${fmtDateTime(updatedAt, "es").replace(/\.$/, "")}. `}
+              en={`Updated: ${fmtDateTime(updatedAt, "en")}. `}
+            />
+          </>
+        )}
+        <T
+          es="Cifras agregadas, sin cookies ni direcciones IP. Los días cambian a medianoche UTC."
+          en="Aggregate figures, no cookies or IP addresses. Days change at midnight UTC."
+        />
+      </p>
     </section>
   );
 }
