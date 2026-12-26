@@ -114,6 +114,18 @@
       "description": "Expediente oficial francés del caso de Maurice Masse: la cronología de las tres actas de la gendarmería, la constancia de que no hubo otros testigos ni indicios, y la clasificación «D» que el GEIPAN le da por defecto, sin investigación propia. El GEIPAN es un servicio del CNES y sus documentos tienen derechos reservados, por eso va como enlace; el servidor limita las consultas seguidas.",
       "description_en": "Official French file on Maurice Masse's case: the chronology of the three gendarmerie reports, the record that there were no other witnesses or traces, and the \"D\" classification GEIPAN gives it by default, without an investigation of its own. GEIPAN is a CNES service and its documents are copyrighted, so it is given as a link; the server limits repeated requests.",
       "source": "GEIPAN · Centre national d'études spatiales (CNES)"
+    },
+    {
+      "src": "/pursue/valensole-1965-esquema.png",
+      "src_en": "/pursue/valensole-1965-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un agricultor contó que halló un objeto posado en su campo de lavanda",
+      "title_en": "Illustration · A farmer said he found an object resting in his lavender field",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

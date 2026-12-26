@@ -119,5 +119,19 @@
     "source_en": "Grunge, \"Inside The 1977 UFO Sightings In Broad Haven, Wales\"",
     "url": "https://www.grunge.com/1395545/1977-ufo-sightings-broad-haven-wales/"
   },
-  "evidenceReviewed": "2026-11-11"
+  "evidenceReviewed": "2026-11-11",
+  "documents": [
+    {
+      "src": "/pursue/broad-haven-1977-esquema.png",
+      "src_en": "/pursue/broad-haven-1977-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Quince alumnos dijeron ver un objeto plateado junto al patio",
+      "title_en": "Illustration · Fifteen pupils said they saw a silver object by the playground",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

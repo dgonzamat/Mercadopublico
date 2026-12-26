@@ -154,5 +154,19 @@
       "note_en": "The November 7, 2026, \"jellyfish\" over Komi, after another Soyuz-2.1b launch from Plesetsk."
     }
   ],
-  "evidenceReviewed": "2026-11-23"
+  "evidenceReviewed": "2026-11-23",
+  "documents": [
+    {
+      "src": "/pursue/plesetsk-medusa-2026-esquema.png",
+      "src_en": "/pursue/plesetsk-medusa-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · La forma de medusa coincidió con el lanzamiento de un cohete Soyuz",
+      "title_en": "Illustration · The jellyfish shape matched the launch of a Soyuz rocket",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -152,5 +152,19 @@
     "source_en": "Colombian Air Force, statement 003/2023 (Feb 4, 2023) · Pentagon, statement by Brig. Gen. Pat Ryder (Feb 3, 2023) · Ministry of Foreign Affairs of China, press conference (Feb 6, 2023) · Costa Rica Foreign Ministry, via Reuters / Voice of America (Feb 6, 2023)",
     "url": "https://www.fac.mil.co/es/comunicados/comunicado-0032023"
   },
-  "evidenceReviewed": "2026-12-04"
+  "evidenceReviewed": "2026-12-04",
+  "documents": [
+    {
+      "src": "/pursue/colombia-globo-2023-esquema.png",
+      "src_en": "/pursue/colombia-globo-2023-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Colombia siguió un objeto parecido a un globo hasta que salió del país",
+      "title_en": "Illustration · Colombia tracked a balloon-like object until it left the country",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

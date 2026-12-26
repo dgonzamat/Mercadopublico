@@ -83,5 +83,19 @@
     "source_en": "S. Novella, \"The Skeptics' Guide to the Universe\" (2018), p. 39, cited on Wikipedia; E. H. Taves, Skeptical Inquirer 12 (1987)",
     "url": "https://en.wikipedia.org/wiki/Whitley_Strieber"
   },
-  "evidenceReviewed": "2026-10-03"
+  "evidenceReviewed": "2026-10-03",
+  "documents": [
+    {
+      "src": "/pursue/communion-1985-esquema.png",
+      "src_en": "/pursue/communion-1985-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un escritor contó que unos seres lo sacaron de su cabaña de noche",
+      "title_en": "Illustration · A writer said that beings took him from his cabin at night",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

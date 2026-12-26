@@ -72,5 +72,19 @@
     "nohumano_abierto": 0.08,
     "indet": 0.56
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/west-freugh-1957-esquema.png",
+      "src_en": "/pursue/west-freugh-1957-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Tres radares siguieron durante 36 minutos el mismo objeto",
+      "title_en": "Illustration · Three radars tracked the same object for 36 minutes",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

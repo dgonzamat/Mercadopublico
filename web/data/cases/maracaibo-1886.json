@@ -91,5 +91,19 @@
     "source_en": "Nikitin, A. I. — “Ball lightning and unidentified flying objects (UFOs),” Physics & Astronomy International Journal (MedCrave) · Cowgill, W., Scientific American 55:389 (1886), via Science Frontiers",
     "url": "https://medcraveonline.com/PAIJ/ball-lightning-and-unidentified-flying-objects-ufos.html"
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/maracaibo-1886-esquema.png",
+      "src_en": "/pursue/maracaibo-1886-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Una familia despertó con un zumbido y una luz que llenó la choza",
+      "title_en": "Illustration · A family woke to a hum and a light that filled their hut",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -84,5 +84,19 @@
     "source_en": "Sixth Tone — “The Astronomer Who Calmed China's UFO Craze” (May 20, 2023)",
     "url": "https://www.sixthtone.com/news/1012934"
   },
-  "evidenceReviewed": "2026-10-03"
+  "evidenceReviewed": "2026-10-03",
+  "documents": [
+    {
+      "src": "/pursue/china-spiral-1981-esquema.png",
+      "src_en": "/pursue/china-spiral-1981-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Una multitud vio abrirse en el cielo una enorme espiral de luz",
+      "title_en": "Illustration · A crowd watched an enormous spiral of light open in the sky",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

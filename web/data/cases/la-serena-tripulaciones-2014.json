@@ -91,6 +91,18 @@
       "description_en": "Eight-page report by the official anomalous aerial phenomena committee, now SEFAA. It records the Santiago control note on the five crews, a radar screenshot with controller annotations, the accounts of the CC-CDY air ambulance pilot and co-pilot and of the LXP325 pilot, the La Serena weather, a sky chart and the launch data for the Chinese FY-2G satellite, which it proposes as the most probable origin. Its header carries no classification. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/la-serena-tripulaciones-2014-esquema.png",
+      "src_en": "/pursue/la-serena-tripulaciones-2014-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Cinco tripulaciones vieron subir sobre el mar un objeto de dos colas",
+      "title_en": "Illustration · Five crews saw an object with two tails rise over the ocean",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

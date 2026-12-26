@@ -140,5 +140,19 @@
       "note_en": "Paywalled. Its address summarizes the story: Malaysia says the \"jellyfish\" light over Sabah was a Chinese rocket, not aliens."
     }
   ],
-  "evidenceReviewed": "2026-12-03"
+  "evidenceReviewed": "2026-12-03",
+  "documents": [
+    {
+      "src": "/pursue/sabah-medusa-larga-marcha-2026-esquema.png",
+      "src_en": "/pursue/sabah-medusa-larga-marcha-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · La luz en forma de cono coincidió con un cohete chino",
+      "title_en": "Illustration · The cone of light matched the launch of a Chinese rocket",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

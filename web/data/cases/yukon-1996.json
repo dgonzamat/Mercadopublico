@@ -104,5 +104,19 @@
     "source_en": "Molczan, T. — “Old Unknown Identified as a Re-entry,” SeeSat-L list (30 Apr 2012)",
     "url": "http://www.satobs.org/seesat/Apr-2012/0331.html"
   },
-  "evidenceReviewed": "2026-11-09"
+  "evidenceReviewed": "2026-11-09",
+  "documents": [
+    {
+      "src": "/pursue/yukon-1996-esquema.png",
+      "src_en": "/pursue/yukon-1996-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Veintidós testigos vieron pasar una enorme hilera de luces",
+      "title_en": "Illustration · Twenty-two witnesses watched a huge row of lights go by",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

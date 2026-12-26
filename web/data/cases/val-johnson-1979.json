@@ -97,5 +97,19 @@
       "note_en": "Period account of the Manitoba conference (16 Mar 1980) with Johnson and officers Doolittle and Winskowski: damage and track measurements, and the conclusion that ball lightning does not explain the damage."
     }
   ],
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/val-johnson-1979-esquema.png",
+      "src_en": "/pursue/val-johnson-1979-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Una luz se lanzó sobre el patrullero, que quedó con daños",
+      "title_en": "Illustration · A light rushed at the patrol car, which was left damaged",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -81,5 +81,19 @@
     "source_en": "Juan Carlos Victorio, Misterios del Aire (May 19, 2014)",
     "url": "http://misteriosdelaire.blogspot.com/2014/05/incidente-ovni-de-un-avion-militar.html"
   },
-  "evidenceReviewed": "2026-09-29"
+  "evidenceReviewed": "2026-09-29",
+  "documents": [
+    {
+      "src": "/pursue/fh227-pluna-1975-esquema.png",
+      "src_en": "/pursue/fh227-pluna-1975-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El piloto vio una luz que subió a su altura y acompañó al avión",
+      "title_en": "Illustration · The pilot saw a light climb to his altitude and keep pace with the plane",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

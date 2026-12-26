@@ -94,5 +94,19 @@
       "note_en": "Secondary source: the training area has been used by the U.S. Army since 1951."
     }
   ],
-  "evidenceReviewed": "2026-11-13"
+  "evidenceReviewed": "2026-11-13",
+  "documents": [
+    {
+      "src": "/pursue/ingolstadt-1979-esquema.png",
+      "src_en": "/pursue/ingolstadt-1979-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Policías de varias localidades vieron luces plateadas de cinco puntas",
+      "title_en": "Illustration · Police in several towns saw silvery five-pointed lights",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -120,6 +120,18 @@
       "description_en": "The 8-page preprint that started the case. It describes two meteor stations, in Kyiv and in Vinarivka, 120 km apart, with ZWO ASI 178 MC and 294 Pro cameras filming the daytime sky at under 1 ms exposure, and the two kinds of object its authors call \"Cosmics,\" luminous, and \"Phantoms,\" dark. It estimates distance by colorimetry and gives sizes of 3 to 12 m and speeds of up to 15 km/s; the same method, applied to a water tower in the frame, gives \"0 ± 1 km\" for an actual distance of about 300 m. arXiv non-exclusive license, not a free one, so it is linked.",
       "source": "arXiv (Observatorio Astronómico Principal, Academia Nacional de Ciencias de Ucrania)",
       "source_en": "arXiv (Main Astronomical Observatory, National Academy of Sciences of Ukraine)"
+    },
+    {
+      "src": "/pursue/kyiv-mao-observations-2022-esquema.png",
+      "src_en": "/pursue/kyiv-mao-observations-2022-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Astrónomos de Kyiv grabaron manchas y puntos rápidos de día",
+      "title_en": "Illustration · Kyiv astronomers recorded fast dark spots and points by day",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ]
 }

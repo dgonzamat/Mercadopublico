@@ -104,6 +104,18 @@
       "description": "Única fuente del relato: no hay documento oficial publicado. Según cuatro fuentes, el piloto del F-15 derribado sobre Irán en abril contó en el interrogatorio de inteligencia que vio varios drones «moving as one with smaller drones below the bigger drones like legs»; otra fuente habló de un «minefield of drones». Los funcionarios discrepan sobre cómo leerlo y si el piloto, que sufrió una conmoción y ya había sido derribado por fuego amigo kuwaití, podía relatarlo con claridad. Los informes iniciales veían posible que la formación facilitara el derribo. La Fuerza Aérea remitió al CENTCOM, que no respondió a las preguntas, y la ODNI no contestó.",
       "description_en": "The only source for the account: no official document has been released. According to four sources, the pilot of the F-15 downed over Iran in April told intelligence debriefers he saw several drones \"moving as one with smaller drones below the bigger drones like legs\"; another source spoke of a \"minefield of drones.\" Officials disagree on how to read it and on whether the pilot, who was concussed and had already been downed by Kuwaiti friendly fire, could recount it clearly. Initial reports saw it as possible that the formation enabled the shootdown. The Air Force referred queries to CENTCOM, which did not address them, and ODNI did not reply.",
       "source": "CNN"
+    },
+    {
+      "src": "/pursue/f15e-jellyfish-drones-iran-2026-esquema.png",
+      "src_en": "/pursue/f15e-jellyfish-drones-iran-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El piloto habló de drones que se movían juntos, como una medusa",
+      "title_en": "Illustration · The pilot spoke of drones moving as one, like a jellyfish",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-03"
