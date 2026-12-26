@@ -97,16 +97,6 @@
       "source_en": "Project Blue Book · NARA, microfilm T-1206 (archive.org copy, “1951-02-7006612-EastAfrica”, pp. 1-3)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1951-02-7006612-EastAfrica"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/kilimanjaro-1951-context.jpg",
-      "type": "image",
-      "title": "Contexto · el monte Kilimanjaro (Tanzania), sobre el que la tripulación de EAA observó el objeto",
-      "title_en": "Context · Mount Kilimanjaro (Tanzania), over which the EAA crew observed the object",
-      "source": "Kilimanjaro, Tanzania, 2024-05-22, DD 110.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AKilimanjaro%2C%20Tanzania%2C%202024-05-22%2C%20DD%20110.jpg"
     }
   ],
   "misidSubtype": "aeronave",

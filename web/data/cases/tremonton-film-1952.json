@@ -126,18 +126,6 @@
       "description_en": "Digitization of a 16mm Kodachrome print of the film Delbert C. Newhouse shot near Tremonton on July 2, 1952, released by the Department of War on September 18, 2026, in the sixth PURSUE batch as DOW-UAP-PR159, “Historical Film of Reported UFOs, Utah, 1952.” The official video description identifies the camera as a handheld Bell & Howell Auto Master, confirms that Newhouse observed and filmed the group of objects and submitted the footage to the Air Force shortly afterward, and sums up Blue Book’s verdict: the limited detail and lack of fixed reference points prevented a conclusive resolution. From the 55-second mark the film switches to footage unrelated to the case, apparently a demonstration of sewing equipment; it infers that the surviving footage may be a composite or reused print, and notes that the available record does not establish how or when the materials were combined. According to the documents submitted with the film (DOW-UAP-D102), the footage was originally paired with mountain scenery from Idaho, which this digitization does not preserve."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/tremonton-film-1952-context.jpg",
-      "type": "image",
-      "title": "Contexto · el valle del Bear River (Utah), cerca de Tremonton",
-      "title_en": "Context · the Bear River valley (Utah), near Tremonton",
-      "source": "Bear River Migratory Bird Refuge 2016-10-14 2428.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABear%20River%20Migratory%20Bird%20Refuge%202016-10-14%202428.jpg",
-      "description": "Foto del Refugio de Aves Migratorias del río Bear, en Utah, tomada el 14 de octubre de 2016 y publicada en Wikimedia Commons (CC BY-SA 4.0). Sirve para situar el paisaje del valle cercano a Tremonton; no es una imagen del suceso.",
-      "description_en": "Photo of the Bear River Migratory Bird Refuge, Utah, taken on October 14, 2016, and published on Wikimedia Commons (CC BY-SA 4.0). It shows the landscape of the valley near Tremonton; it is not an image of the incident."
-    },
-    {
       "role": "documento",
       "src": "/pursue/DOW-UAP-D103_blue-book-photo-file-tremonton-1952.pdf",
       "type": "pdf",

@@ -74,20 +74,6 @@
     "nohumano_abierto": 0.12,
     "indet": 0.32
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/buff-ledge-1968-context.jpg",
-      "type": "image",
-      "title": "Contexto · el lago Champlain (Vermont), junto al campamento Buff Ledge",
-      "title_en": "Context · Lake Champlain (Vermont), by Camp Buff Ledge",
-      "source": "Lake Champlain flooding.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALake%20Champlain%20flooding.jpg",
-      "description": "Fotografía de un muelle de madera y una orilla inundada del lago Champlain bajo un cielo nublado, con la copa de los árboles al fondo y una caseta medio cubierta por el agua. Según el título del archivo en Wikimedia Commons, muestra una crecida del lago. Ilustra el lago, no el muelle del campamento ni la noche de 1968.",
-      "description_en": "Photograph of a wooden dock and a flooded shore of Lake Champlain under an overcast sky, with trees in the background and a shed half covered by water. According to the file title on Wikimedia Commons, it shows the lake in flood. It illustrates the lake, not the camp's dock or the night of 1968."
-    }
-  ],
   "objectDetail": "sugestion",
   "classBasis": {
     "es": "La explicación convencional de las fuentes cubre solo la capa de la abducción: el relato se recuperó bajo hipnosis, y los escépticos apuntan a «falsos recuerdos, sugestión durante la hipnosis u otros fenómenos psicológicos». Para las luces sobre el lago, vistas también por otros empleados, ninguna fuente propone un objeto concreto: Lapp pensó primero que era Venus, pero la luz empezó a moverse. Para esa capa, la falta de un análisis publicado no es prueba contra una causa ordinaria: AARO dio por resueltos en 2024 174 casos, todos como «objetos convencionales», aunque «muchos otros casos siguen sin resolver».",

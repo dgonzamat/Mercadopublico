@@ -132,18 +132,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/isla-robert-1956-peninsula-coppermine.jpg",
-      "type": "image",
-      "title": "Contexto · la península Coppermine, en la isla Robert, donde estaba el refugio",
-      "title_en": "Context · the Coppermine Peninsula, on Robert Island, where the refuge stood",
-      "description": "Foto de 2005 de la península Coppermine, en la isla Robert (islas Shetland del Sur). Es una imagen del lugar, no del fenómeno: del avistamiento no se ha publicado ninguna foto.",
-      "description_en": "2005 photo of the Coppermine Peninsula, on Robert Island (South Shetland Islands). It is an image of the place, not of the phenomenon: no photo of the sighting has been published.",
-      "source": "Coppermine-Peninsula.jpg (Apcbg) · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Coppermine-Peninsula.jpg"
-    },
-    {
       "role": "documento",
       "src": "https://archive.org/details/UFO_Chile_Issue_02",
       "type": "link",

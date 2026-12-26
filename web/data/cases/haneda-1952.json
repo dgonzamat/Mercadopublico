@@ -96,18 +96,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1952-08-6997086-HanedaAFB-Japan"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/haneda-1952-context.jpg",
-      "type": "image",
-      "title": "Contexto · el aeropuerto de Haneda (Tokio), sede del contacto radar-visual de 1952",
-      "title_en": "Context · Haneda Airport (Tokyo), site of the 1952 radar-visual contact",
-      "source": "Haneda airport 4.jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AHaneda%20airport%204.jpg",
-      "description": "El aeropuerto de Haneda (Tokio) en la actualidad: un avión de Japan Airlines remolcado en la plataforma. Fotografía de contexto del lugar; en 1952 el aeródromo operaba como base aérea estadounidense y la luz se vio desde su torre de control.",
-      "description_en": "Haneda Airport (Tokyo) today: a Japan Airlines aircraft being towed on the ramp. A context photograph of the place; in 1952 the airfield operated as a U.S. air base and the light was watched from its control tower."
     }
   ],
   "evidenceReviewed": "2026-11-10",

@@ -95,20 +95,6 @@
     "indet": 0.15
   },
   "name_en": "Yukon · 22 witnesses see a huge row of lights",
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/yukon-1996-context.jpg",
-      "type": "image",
-      "title": "Contexto · el Territorio del Yukón (Canadá)",
-      "title_en": "Context · Yukon Territory (Canada)",
-      "source": "View of Ogilvie Mountains, Yukon, Canada.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AView%20of%20Ogilvie%20Mountains%2C%20Yukon%2C%20Canada.jpg",
-      "description": "Fotografía de los montes Ogilvie, en el Yukón, con un mar de nubes sobre los valles boscosos. Muestra el paisaje del territorio; no es la carretera North Klondike ni ninguno de los lugares de los avistamientos.",
-      "description_en": "A photograph of the Ogilvie Mountains in Yukon, with a sea of clouds over the forested valleys. It shows the territory's landscape; it is not the North Klondike Highway or any of the sighting locations."
-    }
-  ],
   "misidSubtype": "espacial",
   "objectDetail": "reentrada",
   "classBasis": {

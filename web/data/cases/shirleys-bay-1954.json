@@ -131,18 +131,6 @@
   "evidenceReviewed": "2026-10-12",
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/shirleys-bay-1954-context.jpg",
-      "type": "image",
-      "title": "Contexto · letrero a la entrada de la zona restringida de Shirleys Bay, cerca de Ottawa, donde funcionó la estación de Project Magnet (foto de 2010)",
-      "title_en": "Context · sign at the entrance to the Shirleys Bay restricted area, near Ottawa, where the Project Magnet station operated (2010 photo)",
-      "source": "Shirleys Bay sign.jpg · D. Gordon E. Robertson · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Shirleys_Bay_sign.jpg",
-      "description": "Letrero a la entrada de la zona restringida de Shirleys Bay, cerca de Ottawa, donde funcionó la estación de Project Magnet; foto de 2010.",
-      "description_en": "Sign at the entrance to the restricted area at Shirleys Bay, near Ottawa, where the Project Magnet station operated; photo from 2010."
-    },
-    {
       "role": "documento",
       "src": "https://mysteriesofcanada.com/canada/wilbert-smith/",
       "type": "link",

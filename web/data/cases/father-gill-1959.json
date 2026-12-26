@@ -91,16 +91,6 @@
       "source_en": "Project Blue Book · NARA, microfilm T-1206 (archive.org copy, “1959-06-8406927-NewGuinea”, pp. 1, 11 and 2)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1959-06-8406927-NewGuinea"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/father-gill-1959-context.jpg",
-      "type": "image",
-      "title": "Contexto · Boianai (Papúa Nueva Guinea)",
-      "title_en": "Context · Boianai (Papua New Guinea)",
-      "source": "All Saints Church, Boianai, Papua New Guinea (9602443073).jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAll%20Saints%20Church%2C%20Boianai%2C%20Papua%20New%20Guinea%20(9602443073).jpg"
     }
   ],
   "misidSubtype": "astronomico",

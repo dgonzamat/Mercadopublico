@@ -111,18 +111,6 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/air-france-3532-1994-context.jpg",
-      "type": "image",
-      "title": "Contexto · un Airbus A320, el tipo de avión del vuelo Air France 3532",
-      "title_en": "Context · an Airbus A320, the aircraft type of Air France flight 3532",
-      "source": "Lufthansa Airbus A320-211 D-AIQT 01.jpg · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALufthansa%20Airbus%20A320-211%20D-AIQT%2001.jpg",
-      "description": "Un Airbus A320 de Lufthansa, del mismo tipo que el avión del vuelo Air France 3532. Es una foto de contexto: no muestra el avión del suceso.",
-      "description_en": "A Lufthansa Airbus A320, the same type as the aircraft of Air France flight 3532. It is a context photo: it does not show the aircraft involved."
-    },
-    {
       "role": "documento",
       "src": "/pursue/255_413270_ufos_and_defense_what_should_we_prepare_for.pdf",
       "page": 15,

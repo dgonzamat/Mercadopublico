@@ -101,18 +101,6 @@
       "source_en": "U.S. Department of State (published by the NSA in its UFO collection; archive.org mirror)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/NSAUFO"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/deception-island-1965-context.jpg",
-      "type": "image",
-      "title": "Contexto · isla Decepción (Antártida), la caldera volcánica donde tres bases informaron de luces en 1965",
-      "title_en": "Context · Deception Island (Antarctica), the volcanic caldera where three bases reported lights in 1965",
-      "source": "Deception Island (195760163).jpeg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADeception%20Island%20(195760163).jpeg",
-      "description": "Laderas de ceniza y nieve de la caldera volcánica de la isla Decepción, en las Shetland del Sur, donde en 1965 había bases argentina, chilena y británica. Es una imagen del lugar, no del suceso.",
-      "description_en": "Ash and snow slopes of the volcanic caldera of Deception Island, in the South Shetlands, where Argentina, Chile and Britain had bases in 1965. It is an image of the place, not of the event."
     }
   ],
   "misidSubtype": "astronomico",

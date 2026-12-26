@@ -96,18 +96,6 @@
       "description_en": "Message from the Canadian radar station itself on November 11, 1975, held in the National Research Council records (RG 77). It describes a spherical object that \"appeared to be rotating,\" seen intermittently for about two hours with broken cloud, and gives the heights the radar recorded: about 42,000 feet at 11:15Z, 50,000 at 11:20Z and 72,000 at 11:29Z. It is Canadian Crown copyright with no open license, so it is not hosted here and NICAP's copy is linked instead.",
       "source": "Archivos Públicos de Canadá (RG 77, vol. 308), vía NICAP",
       "source_en": "Public Archives of Canada (RG 77, vol. 308), via NICAP"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/falconbridge-norad-1975-context.jpg",
-      "type": "image",
-      "title": "Contexto · Falconbridge (Sudbury, Ontario), sede de la estación de radar de NORAD",
-      "title_en": "Context · Falconbridge (Sudbury, Ontario), site of the NORAD radar station",
-      "source": "Sudbury fullsizeoutput 324a (30570597098).jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASudbury%20fullsizeoutput%20324a%20(30570597098).jpg",
-      "description": "Vista de Falconbridge, cerca de Sudbury (Ontario), donde estaba la estación de radar de NORAD que siguió el objeto. Es una imagen del lugar, no del suceso.",
-      "description_en": "View of Falconbridge, near Sudbury, Ontario, home of the NORAD radar station that tracked the object. It shows the place, not the incident."
     }
   ],
   "misidSubtype": "aeronave",

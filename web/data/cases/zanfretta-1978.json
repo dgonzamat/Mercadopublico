@@ -93,16 +93,6 @@
       "source_en": "Arma dei Carabinieri, Compagnia di Chiavari (copy published by Rino Di Stefano)",
       "license": "Acto oficial de la administración pública italiana, excluido del derecho de autor (Ley 633/1941, art. 5)",
       "fallbackUrl": "https://www.rinodistefano.com/docs/Primo-Rapporto-Comando-Carabinieri-caso-Zanfretta.pdf"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/zanfretta-1978-context.jpg",
-      "type": "image",
-      "title": "Contexto · Torriglia (Génova, Italia), cerca del caso Zanfretta",
-      "title_en": "Context · Torriglia (Genoa, Italy), near the Zanfretta case",
-      "source": "Torriglia Genova Liguria Italia Italy Genoa - panoramio.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ATorriglia%20Genova%20Liguria%20Italia%20Italy%20Genoa%20-%20panoramio.jpg"
     }
   ],
   "classBasis": {

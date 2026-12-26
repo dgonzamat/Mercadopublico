@@ -104,18 +104,6 @@
       "description_en": "Gendarmerie file published by GEIPAN. The telex of January 9, 1981 summarizes the landing on the 8th at about 17:00: an ovoid object about 3 m across, matt gray, with no portholes or antennas, that set down and left vertically, the whole observation lasting \"about 1 minute\"; and two arcs of a circle \"resembling tyre skid marks.\" Report no. 28 (closed on February 4) describes the ground, two concentric circles with black striations, the soil and grass samples sent to CNES, and seven photographs of the site and the traces. GEIPAN documents are © CNES, so it is linked only.",
       "source": "Gendarmería Nacional (brigada de Draguignan); expediente GEIPAN 1981-01-00849",
       "source_en": "Gendarmerie nationale (Draguignan brigade); GEIPAN file 1981-01-00849"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/trans-en-provence-1981-context.jpg",
-      "type": "image",
-      "title": "Contexto · la región de Draguignan (Var, Francia), cerca de Trans-en-Provence",
-      "title_en": "Context · the Draguignan area (Var, France), near Trans-en-Provence",
-      "source": "Draguignan centre-ville, vue aérienne.jpg · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADraguignan%20centre-ville%2C%20vue%20a%C3%A9rienne.jpg",
-      "description": "Vista aérea del centro de Draguignan, la ciudad vecina de Trans-en-Provence, en el Var. Foto de Wikimedia Commons (CC BY 4.0): sitúa la región del caso; no muestra el terreno de Nicolaï ni las huellas.",
-      "description_en": "Aerial view of central Draguignan, the town next to Trans-en-Provence, in the Var. Wikimedia Commons photo (CC BY 4.0): it places the region of the case; it does not show Nicolaï's land or the traces."
     }
   ],
   "classBasis": {

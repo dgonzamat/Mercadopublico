@@ -82,16 +82,6 @@
       "source_en": "US Department of State, Central Foreign Policy Files 1973–79 (NARA RG 59), telegrams 1976RABAT05209 and 1976STATE247538; text taken from WikiLeaks PlusD",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://wikileaks.org/plusd/cables/1976RABAT05209_b.html"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/morocco-gendarmerie-1976-context.jpg",
-      "type": "image",
-      "title": "Contexto · Rabat (Marruecos), sede de la Gendarmería Real",
-      "title_en": "Context · Rabat (Morocco), seat of the Royal Gendarmerie",
-      "source": "Honor guard at Mausoleum of Mohammed V, Rabat, Morocco.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AHonor%20guard%20at%20Mausoleum%20of%20Mohammed%20V%2C%20Rabat%2C%20Morocco.jpg"
     }
   ],
   "misidSubtype": "espacial",

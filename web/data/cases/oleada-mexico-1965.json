@@ -78,18 +78,6 @@
       "source_en": "U.S. Department of State (published by the NSA in its UFO collection; archive.org mirror)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/NSAUFO"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/oleada-mexico-1965-context.jpg",
-      "type": "image",
-      "title": "Contexto · el Ángel de la Independencia, Ciudad de México",
-      "title_en": "Context · the Angel of Independence, Mexico City",
-      "source": "Angel de la independencia170409.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAngel%20de%20la%20independencia170409.jpg",
-      "description": "Fotografía reciente del Ángel de la Independencia en Ciudad de México: una columna con la Victoria alada dorada sobre un basamento con escalinata, rodeada de rascacielos, con gente y bicicletas al pie. No es una imagen del 1 de octubre de 1965.",
-      "description_en": "Recent photograph of the Ángel de la Independencia in Mexico City: a column topped by the gilded winged Victory on a stepped base, surrounded by skyscrapers, with people and bicycles at its foot. It is not an image from October 1, 1965."
     }
   ],
   "objectDetail": "contagio_colectivo",

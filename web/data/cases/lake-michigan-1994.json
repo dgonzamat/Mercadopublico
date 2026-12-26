@@ -111,18 +111,6 @@
       "description_en": "A 24-minute audio file uploaded to archive.org in 2009 by John Greenewald (The Black Vault). It is an edited compilation: an opening voice-over dates it to March 8, 1994 at 21:30 and presents it as a copy of the master tape, and another voice comments between segments. It holds residents' calls about strings of lights to the east-southeast and the dispatcher's conversation with the Weather Service radar operator, who follows returns at about 6,000 and then 12,000 feet, sees three \"in a triangle\" near South Haven, Benton Harbor and Decatur, calls them \"huge returns\" like nothing he had seen, and says three are moving toward Chicago.",
       "source": "Despacho del 911 del condado de Ottawa (Michigan), vía The Black Vault (archive.org)",
       "source_en": "Ottawa County (Michigan) 911 dispatch, via The Black Vault (archive.org)"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/lake-michigan-1994-context.jpg",
-      "type": "image",
-      "title": "Contexto · la costa del lago Michigan en Holland, de donde llegaron las primeras llamadas al 911 la noche del 8 de marzo de 1994",
-      "title_en": "Context · the Lake Michigan shore at Holland, where the first 911 calls came from on the night of March 8, 1994",
-      "description": "Fotografía de 2010 del faro del puerto de Holland, conocido como «Big Red», y de la playa del lago Michigan al anochecer. Es una imagen de contexto, no un registro del suceso.",
-      "description_en": "2010 photograph of the Holland Harbor Light, known as \"Big Red,\" and the Lake Michigan beach at dusk. It is a context image, not a record of the event.",
-      "source": "Holland Harbor Light US-MI - windy night.jpg · Wikimedia Commons (Kramer, Flickr)",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Holland_Harbor_Light_US-MI_-_windy_night.jpg"
     }
   ]
 }

@@ -83,19 +83,5 @@
     "nohumano_abierto": 0.025,
     "indet": 0.23
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/ilopango-el-salvador-2009-context.jpg",
-      "type": "image",
-      "title": "Contexto · el aeropuerto de Ilopango (El Salvador)",
-      "title_en": "Context · Ilopango Airport (El Salvador)",
-      "source": "32-0001 Aeropuerto de Ilopango.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3A32-0001%20Aeropuerto%20de%20Ilopango.jpg",
-      "description": "Fachada del edificio del aeropuerto de Ilopango, con los rótulos «Aeropuerto» y «Museo Nacional de Aviación». Es una imagen de contexto del lugar; no muestra el objeto.",
-      "description_en": "Front of the Ilopango airport building, with the signs \"Aeropuerto\" and \"Museo Nacional de Aviación.\" It is a context image of the place; it does not show the object."
-    }
-  ],
   "evidenceReviewed": "2026-10-02"
 }

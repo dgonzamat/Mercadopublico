@@ -85,18 +85,6 @@
     "nohumano_abierto": 0.1,
     "indet": 0.21
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/vranov-dyji-1987-context.jpg",
-      "type": "image",
-      "title": "Contexto · un helicóptero Mil Mi-24, el tipo implicado en el incidente de Vranov nad Dyjí",
-      "title_en": "Context · a Mil Mi-24 helicopter, the type involved in the Vranov nad Dyjí incident",
-      "source": "Czech Air Force Mil Mi-24 Hind 3362 - Radom Air Show - 20180825 0926 4675 DxO.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACzech%20Air%20Force%20Mil%20Mi-24%20Hind%203362%20-%20Radom%20Air%20Show%20-%2020180825%200926%204675%20DxO.jpg"
-    }
-  ],
   "evidenceReviewed": "2026-09-29",
   "classBasis": {
     "es": "Ninguna fuente propone una causa. El piloto, Tesařík, no dio explicación; el helicóptero del lado austríaco que menciona lo escoltaba la otra tripulación, sobre Mikulov, y nadie lo propone como el objeto. La falta de un análisis publicado no es prueba contra una causa ordinaria: en su informe de 2024, AARO dio por resueltos 174 casos, todos como «objetos convencionales», entre ellos globos, aves, drones, satélites y aviones. El mismo informe añade que «muchos otros casos siguen sin resolver», así que la cifra es la tasa entre los casos resueltos, no entre todos.",
