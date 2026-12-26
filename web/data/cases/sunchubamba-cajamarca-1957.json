@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/sunchubamba-cajamarca-1957-portada.jpg",
+      "type": "image",
+      "title": "Las posiciones del objeto medidas con teodolito",
+      "title_en": "The object's positions, measured with a theodolite",
+      "source": "Departamento de Guerra de EE. UU., DOW-UAP-D202 (PURSUE Release 08)",
+      "source_en": "U.S. Department of War, DOW-UAP-D202 (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D202-Air_Intelligence_Information_Report_Peru-1957.pdf",
       "type": "pdf",
       "title": "Informe IR-364-57 de la agregaduría aérea en Lima, con las tablas del teodolito (29 de noviembre de 1957)",

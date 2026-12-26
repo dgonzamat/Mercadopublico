@@ -91,6 +91,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/st-gallen-1963-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/st-gallen-1963-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre St. Gallen (agosto de 1963), extracto de 2 págs.: ficha de registro y carta de los testigos",

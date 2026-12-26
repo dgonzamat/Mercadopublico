@@ -109,6 +109,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/walesville-1954-portada.jpg",
+      "type": "image",
+      "title": "El inicio del informe del accidente, 1954",
+      "title_en": "The opening of the accident report, 1954",
+      "source": "Fuerza Aérea de EE. UU., Dirección de Seguridad Aeroespacial, vía NICAP",
+      "source_en": "U.S. Air Force, Directorate of Aerospace Safety, via NICAP",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/usaf-f94c-walesville-1954-summary.pdf",
       "type": "pdf",
       "title": "Resumen de circunstancias del accidente del F-94C del 2 de julio de 1954 (USAF, 1967)",

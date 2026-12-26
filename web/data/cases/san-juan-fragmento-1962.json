@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/san-juan-fragmento-1962-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta de Blue Book sobre los casos argentinos",
+      "title_en": "The Blue Book card on the Argentine cases",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/san-juan-fragmento-1962-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1962-06-8667478-Argentina",

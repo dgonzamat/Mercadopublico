@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/holloman-1948-portada.jpg",
+      "type": "image",
+      "title": "En qué coincidieron los tres observadores",
+      "title_en": "What the three observers agreed on",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/holloman-1948-bluebook.pdf",
       "type": "pdf",
       "title": "Los relatos de los tres observadores de Holloman y las respuestas de los expertos",

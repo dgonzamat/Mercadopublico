@@ -34,6 +34,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/prince-christian-groenlandia-1954-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-prince-christian-groenlandia-1954.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Prince Christian, Groenlandia (29 de agosto de 1954): tarjeta y télex, 9 págs.",

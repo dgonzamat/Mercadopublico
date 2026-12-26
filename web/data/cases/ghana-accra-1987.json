@@ -86,6 +86,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ghana-accra-1987-portada.jpg",
+      "type": "image",
+      "title": "Lo que contó un piloto militar, en el cable de 1987",
+      "title_en": "What a military pilot described, in the 1987 cable",
+      "source": "Defense Intelligence Agency · respuesta FOIA (copia de The Black Vault, «ghana-ufos-dia-1987.pdf»)",
+      "source_en": "Defense Intelligence Agency · FOIA response (The Black Vault copy, “ghana-ufos-dia-1987.pdf”)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/ghana-accra-1987-dia-iir-6835012987.pdf",
       "type": "pdf",
       "title": "Agregaduría de Defensa de EE. UU. en Accra, informe IIR 6 835 0129 87 «Unidentified Flying Object» y respuestas de la DIA (agosto y octubre de 1987, 7 págs.)",

@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/wheelus-libia-1956-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en Blue Book, octubre de 1956",
+      "title_en": "The case summary in Blue Book, October 1956",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-wheelus-libia-1956.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de la base aérea de Wheelus, Libia (17-18 de octubre de 1956): tarjeta, extracto del informe IR-1-56 y nota de la FTD de 1965, 7 págs.",

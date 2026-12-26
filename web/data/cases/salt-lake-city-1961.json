@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/salt-lake-city-1961-portada.jpg",
+      "type": "image",
+      "title": "El piloto describe el objeto en la entrevista de 1961",
+      "title_en": "The pilot describes the object in the 1961 interview",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/salt-lake-city-1961-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1961-10-8681464-SaltLakeCity-Utah",

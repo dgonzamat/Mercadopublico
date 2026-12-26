@@ -109,6 +109,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/mayaguana-1963-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/mayaguana-1963-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Mayaguana (enero de 1963): tarjeta de registro y mensaje de la base Patrick, 3 págs.",

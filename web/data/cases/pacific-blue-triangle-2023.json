@@ -54,6 +54,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/pacific-blue-triangle-2023-portada.jpg",
+      "type": "image",
+      "title": "Descripción del testigo en el correo desclasificado",
+      "title_en": "The witness's description in the declassified email",
+      "source": "Departamento de Guerra (PURSUE, primera entrega)",
+      "source_en": "Department of War (PURSUE, Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/dow-uap-d51-email-correspondence-pacific-time-zone-march-2023.pdf",
       "type": "pdf",
       "title": "Correos con la AFOSI sobre el resumen del informe (DOW-UAP-D51), 6 págs.",

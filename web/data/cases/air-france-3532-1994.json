@@ -112,6 +112,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/air-france-3532-1994-portada.jpg",
+      "type": "image",
+      "title": "El vuelo AF 3532 en el informe COMETA",
+      "title_en": "Flight AF 3532 in the COMETA report",
+      "source": "NASA (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/255_413270_ufos_and_defense_what_should_we_prepare_for.pdf",
       "page": 15,
       "type": "pdf",

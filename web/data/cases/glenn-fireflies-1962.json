@@ -83,6 +83,15 @@
   },
   "documents": [
     {
+      "role": "documento",
+      "src": "/pursue/glenn-fireflies-1962-portada.jpg",
+      "type": "image",
+      "title": "Glenn compara las luces con luciérnagas, en su informe de 1962",
+      "title_en": "Glenn compares the lights to fireflies, in his 1962 debriefing",
+      "source": "NASA (PURSUE Release 03)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "contexto",
       "src": "/pursue/NASA-Friendship7-Glenn-Mercury-Atlas6-1962.jpg",
       "type": "image",

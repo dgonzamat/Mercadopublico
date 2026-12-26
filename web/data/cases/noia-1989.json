@@ -80,6 +80,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/noia-1989-portada.jpg",
+      "type": "image",
+      "title": "La detección en radar, en el expediente militar",
+      "title_en": "The radar detection, in the military file",
+      "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+      "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/noia-1989-expediente-891205.pdf",
       "type": "pdf",
       "title": "Expediente 891205 del Ejército del Aire (extracto, 4 págs.): resumen e índice del MOA, oficio de remisión del jefe del EVA 10 y parte del brigada de servicio",

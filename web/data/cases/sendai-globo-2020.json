@@ -47,6 +47,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/sendai-globo-2020-portada.jpg",
+      "type": "image",
+      "title": "El texto del comunicado japonés de febrero de 2023",
+      "title_en": "The text of Japan's February 2023 statement",
+      "source": "Ministerio de Defensa de Japón",
+      "source_en": "Japan Ministry of Defense",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/sendai-globo-2020-mod.pdf",
       "type": "pdf",
       "title": "Ministerio de Defensa de Japón: comunicado sobre los objetos con forma de globo vistos en el espacio aéreo japonés (14 de febrero de 2023)",

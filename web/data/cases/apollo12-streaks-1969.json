@@ -28,6 +28,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/apollo12-streaks-1969-portada.jpg",
+      "type": "image",
+      "title": "El diálogo con Houston en la transcripción de la NASA",
+      "title_en": "The exchange with Houston in the NASA transcript",
+      "source": "NASA · Department of War (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/nasa-uap-d1-apollo-12-transcript-1969.pdf",
       "type": "pdf",
       "title": "NASA-UAP-D1 — transcripción aire-tierra de Apollo 12 (nov 1969): partículas vía telescopio y debris",

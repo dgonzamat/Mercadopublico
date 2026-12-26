@@ -68,6 +68,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/oleada-mexico-1965-portada.jpg",
+      "type": "image",
+      "title": "El aerograma con «Platillos voladores en Mexicali»",
+      "title_en": "The airgram listing “Flying Saucers in Mexicali”",
+      "source": "Departamento de Estado de EE. UU. (publicado por la NSA en su colección sobre ovnis; espejo de archive.org)",
+      "source_en": "U.S. Department of State (published by the NSA in its UFO collection; archive.org mirror)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/oleada-mexico-1965-mexicali-airgram.pdf",
       "type": "pdf",
       "title": "Aerograma A-11 del consulado de EE. UU. en Mexicali, «Political Report for August 1965» (14 de septiembre de 1965): página de resumen, 1 pág.",

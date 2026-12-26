@@ -126,6 +126,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/loring-afb-1975-portada.jpg",
+      "type": "image",
+      "title": "Lo que dice de Loring un informe de 2009",
+      "title_en": "What a 2009 report says about Loring",
+      "source": "Department of War · PURSUE Release 07 (23 oct 2026)",
+      "source_en": "Department of War · PURSUE Release 07 (Oct 23, 2026)",
+      "license": "Publicado por el Departamento de Guerra (PURSUE Release 07) · informe de un contratista (BAASS): la exención del 17 USC §105 para obras del Gobierno no está garantizada"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D170-BAASS_Montly_Report_April_2009.pdf",
       "page": 37,
       "type": "pdf",

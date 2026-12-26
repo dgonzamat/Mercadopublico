@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/condamine-1951-portada.jpg",
+      "type": "image",
+      "title": "Dibujo de los objetos en el informe australiano",
+      "title_en": "Drawing of the objects in the Australian report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/condamine-1951-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Condamine, febrero de 1951: tarjeta, carta del agregado aéreo y las dos entrevistas de la RAAF",

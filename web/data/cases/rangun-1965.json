@@ -82,6 +82,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/rangun-1965-portada.jpg",
+      "type": "image",
+      "title": "El telegrama desde Rangún, marzo de 1965",
+      "title_en": "The cable from Rangoon, March 1965",
+      "source": "Fuente: Project Blue Book, Archivos Nacionales de EE. UU. (copia en archive.org)",
+      "source_en": "Source: Project Blue Book, U.S. National Archives (copy on archive.org)",
+      "license": "Dominio público (gobierno de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/rangun-1965-blue-book.pdf",
       "type": "pdf",
       "title": "Project Blue Book, Rangún, 25 de marzo de 1965: tarjeta resumen y mensaje del agregado aéreo (2 págs.)",

@@ -85,6 +85,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/seria-1953-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en Blue Book, febrero de 1953",
+      "title_en": "The case summary in Blue Book, February 1953",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/seria-1953-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Seria (febrero de 1953): tarjeta de registro y documento ATIC 108383, 2 págs.",

@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/port-moresby-film-1953-portada.jpg",
+      "type": "image",
+      "title": "El relato del testigo que filmó el objeto",
+      "title_en": "The account of the witness who filmed the object",
+      "source": "Project Blue Book, expediente 1953-08-6979562, pp. 1, 2, 4, 5, 7 y 8 (archive.org)",
+      "source_en": "Project Blue Book, file 1953-08-6979562, pp. 1, 2, 4, 5, 7 and 8 (archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/port-moresby-film-1953-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1953-08-6979562-PortMoresby-NewGuinea",

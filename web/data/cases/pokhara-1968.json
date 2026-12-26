@@ -102,6 +102,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/pokhara-1968-portada.jpg",
+      "type": "image",
+      "title": "Telegrama de la embajada en Katmandú, agosto de 1968",
+      "title_en": "Cable from the embassy in Kathmandu, August 1968",
+      "source": "Departamento de Estado de EE. UU. (NARA, RG 59), vía National Security Archive",
+      "source_en": "U.S. Department of State (NARA, RG 59), via National Security Archive",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/CIA-UAP-016-himalaya-1968-informe.pdf",
       "type": "pdf",
       "title": "Informe de la CIA sobre avistamientos en Ladakh, Nepal, Sikkim y Bután (11 de abril de 1968)",

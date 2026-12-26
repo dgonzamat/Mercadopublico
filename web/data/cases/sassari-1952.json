@@ -39,6 +39,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/sassari-1952-portada.jpg",
+      "type": "image",
+      "title": "El relato del testigo, traducido por la embajada",
+      "title_en": "The witness's account, translated by the embassy",
+      "source": "Agregaduría aérea de EE. UU. en Roma (PURSUE Release 07)",
+      "source_en": "U.S. Air Attaché in Rome (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D157-Air_Intelligence_Information_Report_Italy-1952.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D157 — Informe de inteligencia aérea del agregado en Roma sobre la esfera de Sassari",

@@ -42,6 +42,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/suva-1963-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto en el informe de 1963",
+      "title_en": "The object's description in the 1963 report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/suva-1963-bluebook-extracto.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Fiyi (abril de 1963): tarjeta, acta de la RNZAF, aerograma A-196 y Fiji Times, 5 págs.",

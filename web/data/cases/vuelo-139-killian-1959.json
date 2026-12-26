@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/vuelo-139-killian-1959-portada.jpg",
+      "type": "image",
+      "title": "El relato del capitán en el informe de agosto de 1959",
+      "title_en": "The captain's account in the August 1959 report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/vuelo-139-killian-1959-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1959-02-9079193-Pennsylvania",

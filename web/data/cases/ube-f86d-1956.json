@@ -41,6 +41,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ube-f86d-1956-portada.jpg",
+      "type": "image",
+      "title": "El informe, con el pequeño croquis del objeto",
+      "title_en": "The report, with its small sketch of the object",
+      "source": "Fuerza Aérea de EE. UU., Fuerzas Aéreas del Lejano Oriente (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, Far East Air Forces (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D205_Air_Intelligence_Information_Report_Japan-1956.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D205 — Informe de inteligencia aérea sobre el objeto que captó el radar de un F-86D cerca de Ube",

@@ -40,6 +40,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/redlands-1968-portada.jpg",
+      "type": "image",
+      "title": "Lo que recogieron los investigadores, febrero de 1968",
+      "title_en": "What the investigators recorded, February 1968",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/redlands-1968-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1968-02-6889701-Redlands-California",

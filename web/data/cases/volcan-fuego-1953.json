@@ -99,6 +99,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/volcan-fuego-1953-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en el informe de 1953",
+      "title_en": "The case summary in the 1953 report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/volcan-fuego-1953-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre el objeto del Volcán de Fuego (Guatemala, 1953), extracto de 8 de sus 9 págs.: ficha, informe de la OSI, dibujo y mapa",

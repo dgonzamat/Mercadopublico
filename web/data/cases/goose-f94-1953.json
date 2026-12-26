@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/goose-f94-1953-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto en el mensaje de 1953",
+      "title_en": "The pilot's account in the 1953 message",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/goose-f94-1953-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1953-05-6384753-GooseAFB-Labrador",

@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/west-midlands-2008-portada.jpg",
+      "type": "image",
+      "title": "Respuesta oficial sobre el caso, noviembre de 2008",
+      "title_en": "Official reply about the case, November 2008",
+      "source": "The National Archives (Reino Unido), DEFE 24/2450/1",
+      "source_en": "The National Archives (UK), DEFE 24/2450/1",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "prueba",
       "src": "https://www.ufoscans.com/raw/British%20UFO%20Files/defe-24-2450-1.pdf",
       "type": "link",
       "title": "Informe Airprox 055/08 del UK Airprox Board sobre las luces que rodearon al helicóptero de la policía (DEFE 24/2450/1, págs. 43-45 del escaneo)",

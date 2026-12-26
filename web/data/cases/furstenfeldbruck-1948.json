@@ -96,6 +96,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/furstenfeldbruck-1948-portada.jpg",
+      "type": "image",
+      "title": "La nota de Blue Book sobre el caso n.º 222",
+      "title_en": "The Blue Book note on case no. 222",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/furstenfeldbruck-1948-blue-book-222.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book del incidente 222 (Fürstenfeldbruck, 1948), 9 págs., con el informe de la base y las revisiones de 1949",

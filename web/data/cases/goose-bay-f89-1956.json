@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/goose-bay-f89-1956-portada.jpg",
+      "type": "image",
+      "title": "El mensaje sobre los dos cazas F-89, 1956",
+      "title_en": "The message about the two F-89 fighters, 1956",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/goose-bay-f89-1956-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1956-02-7340519-GooseBay-Labrador",

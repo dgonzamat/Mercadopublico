@@ -90,6 +90,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/karachi-1961-portada.jpg",
+      "type": "image",
+      "title": "El mensaje sobre las tres luces, abril de 1961",
+      "title_en": "The message about the three lights, April 1961",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/karachi-1961-bluebook-extracto.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Karachi (abril de 1961): tarjeta y mensaje del agregado aéreo, 3 págs.",

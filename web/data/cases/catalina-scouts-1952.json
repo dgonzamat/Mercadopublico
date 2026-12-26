@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/catalina-scouts-1952-portada.jpg",
+      "type": "image",
+      "title": "El relato de los tres scouts en el informe de 1952",
+      "title_en": "The three scouts' account in the 1952 report",
+      "source": "Fuerza Aérea de EE. UU., 807.º Grupo de Base Aérea, base aérea de March (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, 807th Air Base Group, March Air Force Base (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D179_Unresolved_UAP_Report_Catalina_Island-1952.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D179 — Informe de inteligencia aérea MAFB-1 del 807.º Grupo de Base Aérea, base aérea de March (28 ago 1952)",

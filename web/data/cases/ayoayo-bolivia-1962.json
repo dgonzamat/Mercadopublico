@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ayoayo-bolivia-1962-portada.jpg",
+      "type": "image",
+      "title": "El mensaje de los agregados militares, julio de 1962",
+      "title_en": "The military attachés' message, July 1962",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-ayoayo-bolivia-1962.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Ayoayo, Bolivia (junio de 1962): tarjeta y telegrama de los agregados en La Paz, 2 págs.",

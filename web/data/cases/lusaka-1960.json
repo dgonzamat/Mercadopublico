@@ -43,6 +43,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/lusaka-1960-portada.jpg",
+      "type": "image",
+      "title": "El telegrama desde Salisbury, 20 de mayo de 1960",
+      "title_en": "The cable from Salisbury, May 20, 1960",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/lusaka-1960-bluebook-extracto.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Rodesia (mayo de 1960): tarjeta, telegrama 335 y respuesta de la Fuerza Aérea, 5 págs.",

@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/manassas-1952-portada.jpg",
+      "type": "image",
+      "title": "El informe de la estación de radar, julio de 1952",
+      "title_en": "The radar station's report, July 1952",
+      "source": "Departamento de Guerra (PURSUE, entrega 09) · DOW-UAP-D227",
+      "source_en": "Department of War (PURSUE, Release 09) · DOW-UAP-D227",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D227-Air_Intelligence_Information_Report_Virginia-1952.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D227 · Informe de inteligencia del 647.º escuadrón de control y alerta, Manassas, 26 de julio de 1952, con siete declaraciones",

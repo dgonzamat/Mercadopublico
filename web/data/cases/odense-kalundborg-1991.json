@@ -93,6 +93,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/odense-kalundborg-1991-portada.jpg",
+      "type": "image",
+      "title": "La noticia checoslovaca sobre esa misma noche",
+      "title_en": "The Czechoslovak news item about that same night",
+      "source": "Fuente: CIA, colección OVNI, vía UFOScans",
+      "source_en": "Source: CIA, UFO collection, via UFOScans",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "https://www.ufoscans.com/flv-ufo-materiale-side1-99/",
       "type": "link",
       "title": "Cuestionarios de la Fuerza Aérea danesa del 18 de enero de 1991: Odense, nota al dorso y Kalundborg (3 págs.)",
