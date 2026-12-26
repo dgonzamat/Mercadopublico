@@ -107,6 +107,18 @@
       "source_en": "30th Space Wing, History Office, via Department of War (PURSUE, Release 01)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/pursue-uap-documents-2026"
+    },
+    {
+      "src": "/pursue/big-sur-vandenberg-1964-esquema.png",
+      "src_en": "/pursue/big-sur-vandenberg-1964-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un teniente contó que un disco lanzó haces contra la ojiva de un misil",
+      "title_en": "Illustration · A lieutenant said a disc fired beams at a missile warhead",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

@@ -113,6 +113,18 @@
       "fallbackUrl": "https://www.war.gov/medialink/ufo/release-07/documents/USG-UAP-D002-Interagency_Correspondence_Concerning_Space_Fragments-1962_1964.pdf",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "page": 18
+    },
+    {
+      "src": "/pursue/kerekere-congo-1965-esquema.png",
+      "src_en": "/pursue/kerekere-congo-1965-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Según un informe, un objeto explotó y dejó un trozo de metal",
+      "title_en": "Illustration · According to a report, an object exploded and left a piece of metal",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-27",

@@ -113,6 +113,17 @@
   },
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/tremonton-film-1952-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DOW-UAP-PR159, DVIDS",
+      "source_en": "DOW-UAP-PR159, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1023402",
       "type": "video",

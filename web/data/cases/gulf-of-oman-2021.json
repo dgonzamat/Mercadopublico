@@ -37,6 +37,17 @@
   "documents": [
     {
       "role": "documento",
+      "lead": true,
+      "src": "/pursue/gulf-of-oman-2021-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DOW-UAP-PR121, DVIDS",
+      "source_en": "DOW-UAP-PR121, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D101_IIR_Unresolved-UAP-Report-Gulf-of-Oman_2021.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D101 — Reporte de Información de Inteligencia (IIR) de AFSOC, Golfo de Omán (publicado 27 abr 2022)",

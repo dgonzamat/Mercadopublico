@@ -36,6 +36,17 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/mt-etna-object-2018-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DVIDS",
+      "source_en": "DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/944201",
       "type": "video",

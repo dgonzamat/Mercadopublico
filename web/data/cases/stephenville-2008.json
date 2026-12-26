@@ -92,6 +92,18 @@
       "source_en": "Federal Aviation Administration (FAA), via The Black Vault",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://documents.theblackvault.com/documents/Stephenville/FAAStephenville.pdf"
+    },
+    {
+      "src": "/pursue/stephenville-2008-esquema.png",
+      "src_en": "/pursue/stephenville-2008-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Decenas de vecinos dijeron ver algo enorme y silencioso al anochecer",
+      "title_en": "Illustration · Dozens of residents said they saw something huge and silent at dusk",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

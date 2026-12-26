@@ -56,6 +56,18 @@
       "source_en": "U.S. Air Force, Air Defense Command (PURSUE Release 08)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://www.war.gov/medialink/ufo/release-08/documents/DOW-UAP-D197-Air_Intelligence_Information_Report_Michigan-1957.pdf"
+    },
+    {
+      "src": "/pursue/detroit-dome-object-1958-esquema.png",
+      "src_en": "/pursue/detroit-dome-object-1958-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un joven llamó al FBI: dijo ver un objeto redondo con una cúpula",
+      "title_en": "Illustration · A young man called the FBI: he said he saw a round object with a dome",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "patterns": [],

@@ -56,6 +56,17 @@
   ],
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/colorado-law-enforcement-2023-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "LLE-UAP-PR004, DVIDS",
+      "source_en": "LLE-UAP-PR004, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1023416",
       "type": "video",

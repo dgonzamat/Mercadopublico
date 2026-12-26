@@ -91,18 +91,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/calama-orbitales-2023-esquema.jpg",
-      "type": "image",
-      "title": "Contexto · por qué un satélite puede brillar en plena noche",
-      "title_en": "Context · why a satellite can shine in the middle of the night",
-      "description": "Esquema del Observatorio Europeo Austral: un observador solo ve los satélites que están sobre su horizonte y fuera de la sombra de la Tierra, iluminados por un Sol que para él ya se puso. Es el mecanismo que el SEFAA propuso para este reporte; no es una imagen del fenómeno.",
-      "description_en": "Diagram by the European Southern Observatory: an observer only sees the satellites that are above their horizon and outside the Earth's shadow, lit by a Sun that has already set for them. It is the mechanism SEFAA proposed for this report; it is not an image of the phenomenon.",
-      "source": "Schematic showing the satellites that would be visible at a given time and place (eso2004b).jpg (ESO/L. Calçada) · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Schematic_showing_the_satellites_that_would_be_visible_at_a_given_time_and_place_(eso2004b).jpg"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/03/CASO-N%C2%B01937-25112023.pdf",
       "type": "link",
@@ -112,6 +100,18 @@
       "description_en": "Four-page report by the official anomalous aerial phenomena section. It quotes the Iquique controller's report with the exchange about the solar plant, searches for the flight in traffic records, rules out that day's Starlink launch, models the sky and space traffic toward 233° and concludes that several orbiting objects could have produced what was reported. It closes it as \"Report\" (Relato), although its header says \"Resolved.\" A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/calama-learjet-2023-esquema.png",
+      "src_en": "/pursue/calama-learjet-2023-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un piloto avisó de una luz que, según dijo, los estaba siguiendo",
+      "title_en": "Illustration · A pilot reported a light, saying it was following them",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

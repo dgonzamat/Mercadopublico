@@ -79,6 +79,18 @@
       "fallbackUrl": "https://x.com/SecPrensaSV/status/2121442656501080409",
       "source": "X",
       "license": "© Secretaría de Prensa de la Presidencia de El Salvador"
+    },
+    {
+      "src": "/pursue/starship-vuelo-15-centroamerica-2026-esquema.png",
+      "src_en": "/pursue/starship-vuelo-15-centroamerica-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Desde varios países filmaron una luz con cono: era la nave Starship",
+      "title_en": "Illustration · People in several countries filmed a light with a cone: it was Starship",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "sources": [

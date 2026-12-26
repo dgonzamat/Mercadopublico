@@ -36,6 +36,17 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/south-asian-object-2023-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial: el objeto, a la derecha; a la izquierda, un avión",
+      "title_en": "Frame from the official video: the object, right; an aircraft, left",
+      "source": "DVIDS",
+      "source_en": "DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/880270",
       "type": "video",

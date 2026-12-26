@@ -54,6 +54,17 @@
   "documents": [
     {
       "role": "documento",
+      "lead": true,
+      "src": "/pursue/middle-east-misrep-uap-2025-portada.jpg",
+      "type": "image",
+      "title": "Cuadro del video oficial",
+      "title_en": "Frame from the official video",
+      "source": "DOW-UAP-PR135, DVIDS",
+      "source_en": "DOW-UAP-PR135, DVIDS",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D108_mission-report-middle-east-2025.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D108 · el parte del 29 de julio de 2025, con la descripción «seis objetos esféricos pequeños agrupados» y el módulo UAP rellenado a medias (PURSUE Release 06)",
