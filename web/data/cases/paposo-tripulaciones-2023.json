@@ -100,18 +100,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/paposo-tripulaciones-2023-paranal.jpg",
-      "type": "image",
-      "title": "Contexto · satélites visibles a simple vista desde Paranal, a unos 40 km de la ruta",
-      "title_en": "Context · satellites visible to the naked eye from Paranal, some 40 km from the route",
-      "description": "Ilustración anotada del Observatorio Europeo Austral sobre el cielo de su observatorio de Paranal, junto a la costa de Paposo, durante el crepúsculo: los círculos marcan los satélites de las grandes constelaciones que serían lo bastante brillantes para verse a simple vista. No es una imagen del fenómeno; muestra el mecanismo que el SEFAA propuso para este y otros avisos de la zona.",
-      "description_en": "Annotated illustration by the European Southern Observatory of the sky over its Paranal observatory, near the Paposo coast, during twilight: the circles mark the satellites of the large constellations that would be bright enough to see with the naked eye. It is not an image of the phenomenon; it shows the mechanism SEFAA proposed for this and other reports in the area.",
-      "source": "Night sky at ESO's Paranal Observatory around twilight, Eso2004a.jpg (ESO/Y. Beletsky/L. Calçada) · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Night_sky_at_ESO%27s_Paranal_Observatory_around_twilight,_Eso2004a.jpg"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/08/CASO-N%C2%B0-1931-06112023.pdf",
       "type": "link",

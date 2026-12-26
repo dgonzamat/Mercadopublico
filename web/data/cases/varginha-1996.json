@@ -152,6 +152,18 @@
   ],
   "documents": [
     {
+      "src": "/pursue/varginha-1996-esquema.png",
+      "src_en": "/pursue/varginha-1996-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · las tres jóvenes y la figura junto al muro",
+      "title_en": "Illustration · the three young women and the figure by the wall",
+      "description": "Las jóvenes hablaron de una criatura agachada junto a un muro; la investigación militar de 1997 consideró más probable que fuera un vecino del barrio. Siluetas esquemáticas.",
+      "description_en": "The young women spoke of a creature crouching by a wall; the 1997 military inquiry found it more likely to have been a local man. The outlines are schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    },
+    {
       "role": "documento",
       "src": "/pursue/varginha-1996-burlison-cia-foia-2026.pdf",
       "type": "pdf",
@@ -172,17 +184,6 @@
       "description_en": "On June 9, 2026, on the Capitol steps, Representatives Eric Burlison, Jared Moskowitz, Anna Paulina Luna and Tim Burchett held a press conference with whistleblower David Grusch, hosted by journalist Leslie Kean and documentary maker James Fox. They set out three demands: presidential declassification of files Grusch had identified by name, passage of the UAP Disclosure Act, and stronger whistleblower protections with international coordination. The lawmakers cited Varginha 1996 among the records to be declassified. Grusch said the government is aware of several kinds of non-human intelligence, up to what he called \"sentient plasmoid life.\" The conference presented no new material evidence."
     }
   ],
-  "primaryDocument": {
-    "role": "contexto",
-    "lead": true,
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nave_Espacial_de_Varginha.jpg?width=800",
-    "alt": "Torre de agua con forma de platillo volador en Varginha, Brasil.",
-    "caption": "Torre de agua con forma de disco que recuerda el caso, en Varginha",
-    "caption_en": "Saucer-shaped water tower that commemorates the case, in Varginha",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "href": "https://commons.wikimedia.org/wiki/File:Nave_Espacial_de_Varginha.jpg"
-  },
   "posterior": {
     "mundano_natural": 0.4,
     "humana_clasificada": 0.06,

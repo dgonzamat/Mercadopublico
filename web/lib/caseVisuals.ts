@@ -26,7 +26,7 @@ export function caseVisuals(c: UAPCase): { top: DocEmbed[]; paper: DocEmbed[]; c
   items.push(...(c.documents ?? []));
   if (c.primaryDocument) {
     const p = c.primaryDocument;
-    items.push({ type: "image", src: p.url, title: p.caption, title_en: p.caption_en, source: p.source, source_en: p.source_en, license: p.license, fallbackUrl: p.href, role: p.role, lead: p.lead });
+    items.push({ type: "image", src: p.url, title: p.caption, title_en: p.caption_en, source: p.source, source_en: p.source_en, license: p.license, fallbackUrl: p.href, role: p.role });
   }
   const proof = items.filter((d) => visualRole(d) === "prueba");
   return {
@@ -46,15 +46,13 @@ export function withLeadImage(v: ReturnType<typeof caseVisuals>) {
 
 /** Lo mismo para un caso UAP: lo real va antes que el dibujo (decisión del dueño,
  *  26 dic 2026). Abre la imagen que registra el suceso; si no hay ninguna prueba,
- *  la de un documento del caso; luego la foto de contexto marcada con `lead` (el
- *  marcador, la réplica, el buque); y solo a falta de todas, el dibujo hecho con
- *  código. Una foto de contexto sin `lead` no abre
- *  nunca, ni un documento con `lead: false` (una carátula en blanco). */
+ *  la de un documento del caso; y solo a falta de las dos, el dibujo hecho con
+ *  código. No abre nunca una foto de contexto, ni un documento con
+ *  `lead: false` (una carátula en blanco). */
 export function withCaseLeadImage(v: ReturnType<typeof caseVisuals>) {
   const image = (d: DocEmbed) => d.type === "image";
   const lead = v.top.find(image)
     ?? (v.top.length ? undefined : v.paper.find((d) => image(d) && d.lead !== false))
-    ?? v.context.find((d) => d.lead)
     ?? v.context.find((d) => /-esquema\.png$/.test(d.src));
   const rest = (list: DocEmbed[]) => list.filter((d) => d !== lead);
   return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };

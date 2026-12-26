@@ -50,6 +50,19 @@
     "Intelligence community assessment cited by Biden (February 16, 2023): the three small objects were most likely balloons tied to private companies, recreation or research institutions, with nothing to suggest a link to China's program or that they were surveillance vehicles from any other country; Biden added that it was not yet known exactly what they were",
     "Northern Illinois Bottlecap Balloon Brigade's K9YO balloon: last position at 00:48 UTC on February 11, 2023 near Hagemeister Island, Alaska (club blog, February 14); the club said on the 17th that linking it to the shootdown was not supported by facts, and Kirby said that same day that they could not confirm it, although his answer placed that object over Lake Huron"
   ],
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/yukon-derribo-2023-portada.jpg",
+      "type": "image",
+      "title": "La Casa Blanca anuncia el derribo, 11 de febrero de 2023",
+      "title_en": "The White House announces the shootdown, February 11, 2023",
+      "source": "Casa Blanca (archivo de la administración Biden)",
+      "source_en": "The White House (Biden administration archive)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/02/11/readout-of-president-bidens-call-with-prime-minister-trudeau-of-canada-2/"
+    }
+  ],
   "sources": [
     {
       "name": "Defensa Nacional de Canadá — «Minister Anand provides an important national security update» (discurso, conferencia de prensa del 11 feb 2023)",
@@ -172,21 +185,6 @@
     "nohumano_abierto": 0.01,
     "indet": 0.17
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/yukon-derribo-2023-f22-contexto.jpg",
-      "type": "image",
-      "title": "Contexto · un F-22 del 3.er Ala en la base Elmendorf-Richardson (Alaska)",
-      "title_en": "Context · a 3rd Wing F-22 at Joint Base Elmendorf-Richardson, Alaska",
-      "source": "Fuerza Aérea de EE. UU. (Alejandro Peña), vía DVIDS",
-      "source_en": "U.S. Air Force (Alejandro Peña), via DVIDS",
-      "license": "Dominio público · obra del Gobierno de EE. UU.",
-      "fallbackUrl": "https://www.dvidshub.net/image/8098551/3rd-wing-f-22-raptors-launch-jber-ak",
-      "description": "Un caza F-22 Raptor del 3.er Ala despega de la base conjunta Elmendorf-Richardson, en Alaska, el 31 de octubre de 2023. Es una imagen de contexto, no del suceso: dos F-22 de esta base siguieron el objeto sobre Alaska en febrero de 2023, y un F-22 lo derribó sobre el Yukón el día 11. La única foto conocida del objeto es un documento del gobierno canadiense obtenido por acceso a la información, sin licencia que permita alojarlo.",
-      "description_en": "A 3rd Wing F-22 Raptor takes off from Joint Base Elmendorf-Richardson, Alaska, on October 31, 2023. It is a context image, not of the event: two F-22s from this base followed the object over Alaska in February 2023, and an F-22 shot it down over Yukon on the 11th. The only known photo of the object is a Canadian government record obtained through access to information, with no license that allows hosting it."
-    }
-  ],
   "evidenceReviewed": "2026-12-04",
   "classBasis": {
     "es": "El presidente Biden, 16 de febrero de 2023, sobre los objetos de Alaska, Canadá y el lago Hurón: «La evaluación actual de la comunidad de inteligencia es que estos tres objetos eran muy probablemente globos vinculados a empresas privadas, actividades recreativas o instituciones de investigación que estudian el clima o realizan otras investigaciones científicas». Se le oponen la falta de restos y el memorando para Trudeau, que dejaba sin verificar su función, su propulsión y su vínculo con algún Estado.",

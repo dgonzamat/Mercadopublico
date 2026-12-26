@@ -207,7 +207,7 @@ export function LeadImage({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" 
   const context = visualRole(doc) === "contexto" && !isContextDoc(doc) && !/-esquema\.png$/.test(doc.src);
   const credit = [sourceLabel(doc, locale), licenseLabel(doc.license, locale)].filter(Boolean).join(" · ");
   // Solo se imprime el crédito que la licencia obliga a dar; el resto queda en el enlace.
-  const mustCredit = !!doc.license && !/^(Dominio público|Public domain|Documento oficial|Acto oficial|CC0)/.test(doc.license);
+  const mustCredit = !!doc.license && !/^(Dominio público|Publicado por el Departamento|Public domain|Documento oficial|Acto oficial|CC0)/.test(doc.license);
   return (
     <figure className="space-y-2">
       <a href={src} title={credit || undefined} target="_blank" rel="noopener noreferrer" className="block">

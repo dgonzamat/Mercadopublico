@@ -111,17 +111,6 @@
       "note_en": "Primary document, embedded in this case's viewer."
     }
   ],
-  "primaryDocument": {
-    "role": "contexto",
-    "lead": true,
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kecksburg_UFO.JPG?width=800",
-    "alt": "Réplica del objeto en forma de bellota erigida como monumento en Kecksburg, Pensilvania.",
-    "caption": "Réplica del objeto, levantada como monumento en Kecksburg",
-    "caption_en": "Replica of the object, put up as a monument in Kecksburg",
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "href": "https://commons.wikimedia.org/wiki/File:Kecksburg_UFO.JPG"
-  },
   "evidenceReviewed": "2026-11-06",
   "classBasis": {
     "es": "La capa que explica es el bólido visto en seis estados y Ontario. Memorando para el registro de Blue Book, 10 de diciembre de 1965: el avistamiento de Pensilvania «es probablemente un bólido o un meteoro». No explica el supuesto objeto caído en el bosque de Kecksburg.",
@@ -156,6 +145,18 @@
       "source_en": "LBJ Library, National Security File, Charles E. Johnson files (PURSUE Release 07)",
       "fallbackUrl": "https://www.war.gov/medialink/ufo/release-07/documents/USG-UAP-D002-Interagency_Correspondence_Concerning_Space_Fragments-1962_1964.pdf",
       "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "src": "/pursue/kecksburg-1965-esquema.png",
+      "src_en": "/pursue/kecksburg-1965-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el bólido y el bosque de Kecksburg",
+      "title_en": "Illustration · the fireball and the Kecksburg woods",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ]
 }

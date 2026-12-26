@@ -78,18 +78,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/petorca-dabit-2018-magallanes.jpg",
-      "type": "image",
-      "title": "Contexto · las nubes de Magallanes sobre el cerro Tololo, en Chile",
-      "title_en": "Context · the Magellanic Clouds over Cerro Tololo, Chile",
-      "description": "La Gran y la Pequeña Nube de Magallanes sobre los telescopios del observatorio interamericano del cerro Tololo, en la región de Coquimbo. No es una imagen del suceso: muestra la referencia que el comandante del LXP337 dio, con reservas, al describir la ruta de los destellos («como la nube de Magallanes»), dos galaxias satélite de la Vía Láctea que se ven como manchas difusas en el cielo oscuro del centro y el norte de Chile.",
-      "description_en": "The Large and Small Magellanic Clouds over the telescopes of the Cerro Tololo Inter-American Observatory, in the Coquimbo region. It is not an image of the event: it shows the reference the captain of LXP337 gave, with a hedge, when describing the path of the flashes (\"like the Magellanic Cloud\"), two satellite galaxies of the Milky Way that appear as diffuse patches in the dark skies of central and northern Chile.",
-      "source": "Large and Small Magellanic Clouds over Cerro Tololo (noirlab2030c).jpg (CTIO/NOIRLab/NSF/AURA/H. Stockebrand) · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Large_and_Small_Magellanic_Clouds_over_Cerro_Tololo_(noirlab2030c).jpg"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2023/09/CASO-N%C2%B0792-12022018.pdf",
       "type": "link",
