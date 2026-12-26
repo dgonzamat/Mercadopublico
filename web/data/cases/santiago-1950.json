@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/santiago-1950-portada.jpg",
+      "type": "image",
+      "title": "Declaración y croquis de un sargento de la embajada",
+      "title_en": "Statement and sketch by an embassy sergeant",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/santiago-1950-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Santiago, 28 de marzo de 1950: tarjeta, informe del agregado aéreo y declaración del sargento",

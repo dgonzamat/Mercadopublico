@@ -27,6 +27,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/apollo11-debriefing-1969-portada.jpg",
+      "type": "image",
+      "title": "Los tres astronautas comentan el objeto, 31 de julio de 1969",
+      "title_en": "The three astronauts discuss the object, July 31, 1969",
+      "source": "NASA · Department of War (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf",
       "type": "pdf",
       "title": "NASA-UAP-D4 — Apollo 11 Technical Crew Debriefing (31 jul 1969)",

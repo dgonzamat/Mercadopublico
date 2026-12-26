@@ -66,6 +66,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/trindade-1958-portada.jpg",
+      "type": "image",
+      "title": "Informe del agregado naval de EE. UU., 11 de marzo de 1958",
+      "title_en": "Report by the U.S. naval attaché, March 11, 1958",
+      "source": "Project Blue Book, expediente «16 Jan 58, Trinidade Island» (NARA), espejo en archive.org · pp. 1, 2, 10–14",
+      "source_en": "Project Blue Book, file “16 Jan 58, Trinidade Island” (NARA), archive.org mirror · pp. 1, 2, 10–14",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/trindade-1958-bluebook-oni.pdf",
       "type": "pdf",
       "title": "Project Blue Book · tarjeta «fraude» e informe 39-58 de la Inteligencia Naval de EE. UU. (extracto)",

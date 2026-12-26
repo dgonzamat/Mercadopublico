@@ -95,6 +95,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/budapest-1947-portada.jpg",
+      "type": "image",
+      "title": "Tarjeta de Blue Book: «datos insuficientes»",
+      "title_en": "Blue Book card: “Insufficient data for evaluation”",
+      "source": "Fuerza Aérea de EE. UU., Project Blue Book (copia de archive.org)",
+      "source_en": "U.S. Air Force, Project Blue Book (archive.org copy)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/budapest-1947-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Project Blue Book sobre Hungría, junio de 1947 (3 págs.): tarjeta del caso, evaluación de Hynek e índice de incidentes",

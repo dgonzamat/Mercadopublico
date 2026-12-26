@@ -81,6 +81,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/father-gill-1959-portada.jpg",
+      "type": "image",
+      "title": "Croquis firmado por los testigos, 26 de junio de 1959",
+      "title_en": "Sketch signed by the witnesses, June 26, 1959",
+      "source": "Project Blue Book · NARA, microfilm T-1206 (copia de archive.org, «1959-06-8406927-NewGuinea», págs. 1, 11 y 2)",
+      "source_en": "Project Blue Book · NARA, microfilm T-1206 (archive.org copy, “1959-06-8406927-NewGuinea”, pp. 1, 11 and 2)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/father-gill-1959-agregado-aereo.pdf",
       "type": "pdf",
       "title": "Project Blue Book, expediente «New Guinea», junio-julio de 1959: ficha, informe del agregado aéreo en Australia (21 ene 1960) y hoja firmada del 26 de junio (3 págs.)",

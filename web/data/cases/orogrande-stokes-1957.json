@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/orogrande-stokes-1957-portada.jpg",
+      "type": "image",
+      "title": "Croquis de las dos pasadas del objeto, hecho de memoria",
+      "title_en": "Sketch of the object's two passes, drawn from memory",
+      "source": "Fuerza Aérea de EE. UU., 1006.º Escuadrón de Servicio de Inteligencia Aérea (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, 1006th Air Intelligence Service Squadron (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D194-Air_Intelligence_Information_Report_New_Mexico-1957.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D194 — Informe de inteligencia aérea sobre el avistamiento de James Stokes",

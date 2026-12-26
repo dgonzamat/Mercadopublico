@@ -95,6 +95,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/levelland-1957-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del objeto hecho de memoria por un testigo, 1957",
+      "title_en": "Sketch of the object drawn from memory by a witness, 1957",
+      "source": "Departamento de Guerra de EE. UU., DOW-UAP-D191 (PURSUE Release 08)",
+      "source_en": "U.S. Department of War, DOW-UAP-D191 (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D191-Air_Intelligence_Information_Report_Texas-1957.pdf",
       "type": "pdf",
       "title": "Informe AISS-UFOB-386-57 del 1006.º AISS sobre Levelland (8 de noviembre de 1957): relatos de seis testigos, croquis, mapa, comprobaciones y juicio final, 21 págs.",

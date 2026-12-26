@@ -74,6 +74,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ellsworth-afb-1953-portada.jpg",
+      "type": "image",
+      "title": "Relato de Blue Book sobre la noche del 5 de agosto de 1953",
+      "title_en": "Blue Book account of the night of August 5, 1953",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/ellsworth-afb-1953-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Rapid City–Blackhawk (agosto de 1953): tarjeta, informe T53-11156 y cartas de Atwell y Hynek, 8 págs.",

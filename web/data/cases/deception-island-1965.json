@@ -91,6 +91,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/deception-island-1965-portada.jpg",
+      "type": "image",
+      "title": "Aerograma de la embajada en Buenos Aires, 4 de septiembre de 1965",
+      "title_en": "Airgram from the embassy in Buenos Aires, September 4, 1965",
+      "source": "Departamento de Estado de EE. UU. (publicado por la NSA en su colección sobre ovnis; espejo de archive.org)",
+      "source_en": "U.S. Department of State (published by the NSA in its UFO collection; archive.org mirror)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/deception-island-1965-dos-airgram.pdf",
       "type": "pdf",
       "title": "Aerograma A-208 de la embajada de EE. UU. en Buenos Aires, «Celestial Body Observed over Antarctica» (4 de septiembre de 1965), 1 pág.",

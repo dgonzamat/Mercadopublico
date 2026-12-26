@@ -76,6 +76,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/molebka-m-triangle-1983-portada.jpg",
+      "type": "image",
+      "title": "Nota de la prensa soviética sobre la huella de 62 metros",
+      "title_en": "Note on Soviet press reports of the 62-meter imprint",
+      "source": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (copia de archive.org)",
+      "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/voronezh-1989-fbis-nota-prensa.pdf",
       "type": "pdf",
       "title": "FBIS, Foreign Press Note «USSR: Media Report Multitude of UFO Sightings» (22 nov 1989, 5 págs.)",

@@ -99,6 +99,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/la-joya-arequipa-1980-portada.jpg",
+      "type": "image",
+      "title": "Informe del agregado de defensa de EE. UU. en Lima, 1980",
+      "title_en": "Report by the U.S. defense attaché in Lima, 1980",
+      "source": "Defense Intelligence Agency · respuesta FOIA (copia de The Black Vault, págs. 11-12 de «dia2ufo.pdf»)",
+      "source_en": "Defense Intelligence Agency · FOIA response (The Black Vault copy, pp. 11-12 of “dia2ufo.pdf”)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/la-joya-1980-dia-ir-6876014680.pdf",
       "type": "pdf",
       "title": "USDAO Lima, informe de inteligencia IR 6 876 0146 80, «UFO sighted in Peru» (recibido el 3 de junio de 1980, 2 págs.)",

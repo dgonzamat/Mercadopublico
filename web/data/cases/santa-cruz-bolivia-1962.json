@@ -79,6 +79,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/santa-cruz-bolivia-1962-portada.jpg",
+      "type": "image",
+      "title": "Carta de un testigo sobre la noche del 6 de agosto de 1962",
+      "title_en": "A witness's letter about the night of August 6, 1962",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-santa-cruz-bolivia-1962.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Santa Cruz, Bolivia (agosto de 1962): tarjeta e informe del agregado aéreo, 3 págs.",

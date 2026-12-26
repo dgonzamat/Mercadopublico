@@ -112,6 +112,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/cash-landrum-1980-portada.jpg",
+      "type": "image",
+      "title": "Memorando del Ejército sobre los helicópteros del caso",
+      "title_en": "Army memorandum on the helicopters in the case",
+      "source": "Inspección General del Ejército de EE. UU., liberado por FOIA (copia de Curt Collins)",
+      "source_en": "U.S. Army Inspector General, released under FOIA (copy from Curt Collins)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/cash-landrum-1980-army-ig.pdf",
       "type": "pdf",
       "title": "Inspección General del Ejército de EE. UU. (1982): solicitud FOIA de Whiting, carta de entrega del inspector general, respuesta al congresista Wyden y memorando del teniente coronel Sarran, 7 págs.",

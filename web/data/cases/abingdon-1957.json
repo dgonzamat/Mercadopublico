@@ -39,6 +39,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/abingdon-1957-portada.jpg",
+      "type": "image",
+      "title": "El objeto según tres testigos, en el informe de 1957",
+      "title_en": "The object as three witnesses drew it, in the 1957 report",
+      "source": "Departamento de Guerra de EE. UU., DOW-UAP-D204 (PURSUE Release 08)",
+      "source_en": "U.S. Department of War, DOW-UAP-D204 (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D204-Air_Intelligence_Information_Report_Virginia-1957.pdf",
       "type": "pdf",
       "title": "Informe de inteligencia aérea IR-1-57 sobre el objeto visto en Abingdon y Lebanon, con los croquis de los tres testigos (1957)",
