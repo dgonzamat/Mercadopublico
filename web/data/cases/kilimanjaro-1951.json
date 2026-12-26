@@ -87,6 +87,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kilimanjaro-1951-portada.jpg",
+      "type": "image",
+      "title": "Despacho del consulado en Dar es Salaam, 23 de febrero de 1951",
+      "title_en": "Dispatch from the consulate in Dar es Salaam, February 23, 1951",
+      "source": "Project Blue Book · NARA, microfilm T-1206 (copia de archive.org, «1951-02-7006612-EastAfrica», págs. 1-3)",
+      "source_en": "Project Blue Book · NARA, microfilm T-1206 (archive.org copy, “1951-02-7006612-EastAfrica”, pp. 1-3)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/kilimanjaro-1951-consulado.pdf",
       "type": "pdf",
       "title": "Project Blue Book, expediente «East Africa», 19 feb 1951: ficha ATIC y despacho del consulado de EE. UU. en Dar es Salaam (3 págs.)",

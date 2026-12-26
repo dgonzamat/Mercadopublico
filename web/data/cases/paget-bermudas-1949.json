@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/paget-bermudas-1949-portada.jpg",
+      "type": "image",
+      "title": "Mapa del expediente con el rumbo del objeto y el del globo",
+      "title_en": "Map from the file with the paths of the object and the balloon",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-paget-bermuda-1949.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book «Paget, Bermuda», 20 de junio de 1949: tarjeta, informe de inteligencia, relato del testigo, mapa y memorando del meteorólogo",

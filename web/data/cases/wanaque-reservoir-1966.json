@@ -85,6 +85,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/wanaque-reservoir-1966-portada.jpg",
+      "type": "image",
+      "title": "Memorando de la Fuerza Aérea, 12 de enero de 1966",
+      "title_en": "Air Force memorandum, January 12, 1966",
+      "source": "Project Blue Book, expediente «11 Jan 66, Wayne, New Jersey» (NARA), espejo en archive.org · pp. 1, 8–14",
+      "source_en": "Project Blue Book, file “11 Jan 66, Wayne, New Jersey” (NARA), archive.org mirror · pp. 1, 8–14",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/wanaque-reservoir-1966-bluebook.pdf",
       "type": "pdf",
       "title": "Project Blue Book · tarjeta, memorandos y télex de la Defensa Aérea de Nueva York (extracto)",

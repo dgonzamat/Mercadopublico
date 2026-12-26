@@ -78,6 +78,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/general-teran-1967-portada.jpg",
+      "type": "image",
+      "title": "Aerograma del consulado en Monterrey, 17 de febrero de 1967",
+      "title_en": "Airgram from the consulate in Monterrey, February 17, 1967",
+      "source": "Departamento de Estado de EE.UU., vía la colección de documentos sobre ovnis de la NSA (archive.org)",
+      "source_en": "U.S. Department of State, via the NSA's UFO document collection (archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/state-dept-airgram-a41-monterrey-1967.pdf",
       "type": "pdf",
       "title": "Aerograma A-41 del consulado de EE.UU. en Monterrey (17 feb 1967): objeto no identificado caído cerca de General Terán, 1 pág.",

@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/uruguay-bola-luminosa-1958-portada.jpg",
+      "type": "image",
+      "title": "Conclusiones de la comisión uruguaya, traducidas al inglés",
+      "title_en": "Findings of the Uruguayan committee, translated into English",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/uruguay-bola-luminosa-1958-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Uruguay, 7 de julio de 1958: la tarjeta y el informe del agregado aéreo",

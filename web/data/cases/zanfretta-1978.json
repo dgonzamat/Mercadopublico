@@ -83,6 +83,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/zanfretta-1978-portada.jpg",
+      "type": "image",
+      "title": "Télex de los Carabinieri con el relato de Zanfretta",
+      "title_en": "Carabinieri telex with Zanfretta's account",
+      "source": "Arma dei Carabinieri, Compagnia di Chiavari (copia publicada por Rino Di Stefano)",
+      "source_en": "Arma dei Carabinieri, Compagnia di Chiavari (copy published by Rino Di Stefano)",
+      "license": "Acto oficial de la administración pública italiana, excluido del derecho de autor (Ley 633/1941, art. 5)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/zanfretta-1978-telex-carabinieri.pdf",
       "type": "pdf",
       "title": "Télex de la compañía de Carabinieri de Chiavari al Ministerio del Interior y al Estado Mayor de la Aeronáutica (8 dic 1978, 1 pág.)",

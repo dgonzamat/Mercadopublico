@@ -38,6 +38,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/triangulo-negro-sitio-federal-2026-portada.jpg",
+      "type": "image",
+      "title": "Recreación adjunta a la declaración al FBI; no es una foto",
+      "title_en": "Re-creation attached to the FBI statement; not a photograph",
+      "source": "Federal Bureau of Investigation (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/FBI-UAP-D043-FD_302_Unidentified_Aerial_Object_Observation_Report-2026.pdf",
       "type": "pdf",
       "title": "FBI-UAP-D043 — FD-302 con la declaración firmada de los agentes",

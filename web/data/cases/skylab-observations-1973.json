@@ -37,6 +37,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/skylab-observations-1973-portada.jpg",
+      "type": "image",
+      "title": "Garriott describe el objeto rojizo ante la NASA",
+      "title_en": "Garriott describes the reddish object to NASA",
+      "source": "NASA · Department of War (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf",
       "type": "pdf",
       "title": "NASA-UAP-D7 — debriefings técnicos de las tres tripulaciones de Skylab (1973-1974)",

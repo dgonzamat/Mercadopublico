@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/ivdel-1959-portada.jpg",
+      "type": "image",
+      "title": "Nota manuscrita de la estación meteorológica de Ivdel, 1959",
+      "title_en": "Handwritten note from the Ivdel weather station, 1959",
+      "source": "Expediente penal de la muerte del grupo Diátlov (fiscalía de la región de Sverdlovsk, 1959), escaneos de dyatlovpass.com",
+      "source_en": "Criminal case file on the deaths of the Dyatlov group (Sverdlovsk regional prosecutor's office, 1959), scans from dyatlovpass.com",
+      "license": "Dominio público · documento oficial ruso, excluido del derecho de autor por el artículo 1259 del Código Civil de Rusia"
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/ivdel-1959-expediente.pdf",
       "type": "pdf",
       "title": "Expediente penal del paso Diátlov: la nota de la estación meteorológica de Ivdel, un recorte de prensa y dos radiogramas",

@@ -88,6 +88,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/edwards-afb-1965-portada.jpg",
+      "type": "image",
+      "title": "Informe de la base Edwards, 21 de diciembre de 1965",
+      "title_en": "Edwards base report, December 21, 1965",
+      "source": "Project Blue Book, expediente «7 Oct 65, Edwards AFB, California» (NARA), espejo en archive.org · pp. 1, 2, 16–23 y 32",
+      "source_en": "Project Blue Book, file “7 Oct 65, Edwards AFB, California” (NARA), archive.org mirror · pp. 1, 2, 16–23 and 32",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/edwards-afb-1965-bluebook.pdf",
       "type": "pdf",
       "title": "Project Blue Book · tarjeta, informe del Centro de Pruebas de Vuelo y evaluación del radar (extracto)",

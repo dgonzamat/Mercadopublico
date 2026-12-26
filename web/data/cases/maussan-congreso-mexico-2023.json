@@ -84,6 +84,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/maussan-congreso-mexico-2023-portada.jpg",
+      "type": "image",
+      "title": "Cable de la embajada de EE. UU. sobre la audiencia",
+      "title_en": "U.S. embassy cable about the hearing",
+      "source": "Embajada de EE. UU. en México, vía Departamento de Estado (PURSUE, primera entrega)",
+      "source_en": "U.S. Embassy in Mexico, via Department of State (PURSUE, Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/059uap00013.pdf",
       "type": "pdf",
       "title": "Cable de la embajada de EE. UU. en México sobre la audiencia (16 de septiembre de 2023)",

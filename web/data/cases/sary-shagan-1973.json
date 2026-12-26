@@ -35,6 +35,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/sary-shagan-1973-portada.jpg",
+      "type": "image",
+      "title": "Informe de la CIA con el relato de la masa verde",
+      "title_en": "CIA report with the account of the green mass",
+      "source": "CIA · Department of War (PURSUE Release 02)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/CIA-UAP-D001_Intelligence_Information_Report_USSR_1973.pdf",
       "type": "pdf",
       "title": "CIA-UAP-D001 — informe HUMINT de inteligencia, URSS (1973)",

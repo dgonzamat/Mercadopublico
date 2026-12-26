@@ -94,6 +94,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/trinidad-1957-portada.jpg",
+      "type": "image",
+      "title": "Dibujo de un testigo en el cuestionario oficial",
+      "title_en": "A witness's drawing in the official questionnaire",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/trinidad-1957-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Puerto España (Trinidad, 1957), extracto de 9 págs.: ficha de registro y cuestionario del testigo",

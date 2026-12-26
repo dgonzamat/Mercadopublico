@@ -107,6 +107,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/malmstrom-1967-portada.jpg",
+      "type": "image",
+      "title": "Historia del ala de misiles: el apagado del grupo Echo",
+      "title_en": "Missile wing history: the Echo Flight shutdown",
+      "source": "341st Strategic Missile Wing History, 1 Jan–31 Mar 1967 (excerpts), desclasificada por Malmstrom AFB (FOIA, 2001), copia en The Black Vault · pp. 3, 5, 7, 9–15 del PDF",
+      "source_en": "341st Strategic Missile Wing History, 1 Jan–31 Mar 1967 (excerpts), declassified by Malmstrom AFB (FOIA, 2001), copy on The Black Vault · pp. 3, 5, 7, 9–15 of the PDF",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/malmstrom-1967-341smw-history.pdf",
       "type": "pdf",
       "title": "Historia de la 341.ª Ala de Misiles Estratégicos, enero–marzo de 1967 (extracto) y respuesta FOIA de 2001",

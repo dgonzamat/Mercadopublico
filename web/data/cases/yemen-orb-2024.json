@@ -96,6 +96,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/yemen-orb-2024-portada.jpg",
+      "type": "image",
+      "title": "La audiencia de 2025 en que el Congreso volvió a ver el video",
+      "title_en": "The 2025 hearing where Congress replayed the video",
+      "source": "Cámara de Representantes de EE. UU., Comité de Supervisión (GPO, govinfo)",
+      "source_en": "U.S. House of Representatives, Committee on Oversight (GPO, govinfo)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/yemen-orb-2024-house-hearing.pdf",
       "type": "pdf",
       "title": "Audiencia de la Cámara de Representantes del 9 de septiembre de 2025 (Serie 119-44): presentación del video de Yemen por el congresista Burlison, 4 págs.",

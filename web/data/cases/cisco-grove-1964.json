@@ -81,6 +81,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/cisco-grove-1964-portada.jpg",
+      "type": "image",
+      "title": "Télex de la Fuerza Aérea con el relato del cazador",
+      "title_en": "Air Force teletype with the hunter's account",
+      "source": "Project Blue Book · 1964-09-9421270-SactoArea-California, pp. 1, 10, 13, 12 y 2 (NARA, espejo en archive.org)",
+      "source_en": "Project Blue Book · 1964-09-9421270-SactoArea-California, pp. 1, 10, 13, 12 and 2 (NARA, archive.org mirror)",
+      "license": "Dominio público (obra del Gobierno de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/cisco-grove-1964-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Project Blue Book · «Sacto Area», 4 de septiembre de 1964",

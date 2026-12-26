@@ -67,6 +67,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ib435-palma-madrid-1969-portada.jpg",
+      "type": "image",
+      "title": "Resumen del expediente del vuelo IB-435",
+      "title_en": "Summary page from the flight IB-435 file",
+      "source": "Biblioteca Central del Ejército del Aire y del Espacio",
+      "source_en": "Central Library of the Spanish Air and Space Force",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/ib435-1969-expediente-690225.pdf",
       "type": "pdf",
       "title": "Expediente 690225 del Ejército del Aire (extracto, 11 págs.): resumen del MOA, informe del Sector Aéreo de Valencia, declaración del comandante, conclusiones del informador y croquis de Venus",

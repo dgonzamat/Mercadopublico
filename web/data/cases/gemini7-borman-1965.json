@@ -27,6 +27,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/gemini7-borman-1965-portada.jpg",
+      "type": "image",
+      "title": "Transcripción del diálogo entre Gemini 7 y Houston",
+      "title_en": "Transcript of the exchange between Gemini 7 and Houston",
+      "source": "NASA · Department of War (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/255_t_763_r1b_transcripts.pdf",
       "type": "pdf",
       "title": "Transcripción primaria GT-7 (cinta T-00763) — comentario PAO del vuelo Gemini 7/6 (dic 1965)",

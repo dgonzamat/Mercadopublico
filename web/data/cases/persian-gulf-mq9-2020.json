@@ -83,6 +83,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/persian-gulf-mq9-2020-portada.jpg",
+      "type": "image",
+      "title": "Parte de misión del 27 de agosto de 2020",
+      "title_en": "Mission report, August 27, 2020",
+      "source": "Mando Central de EE. UU., vía Departamento de Guerra (PURSUE, primera entrega)",
+      "source_en": "U.S. Central Command, via Department of War (PURSUE, Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D60-misrep-golfo-persico-2020-08-08.pdf",
       "type": "pdf",
       "title": "Informe de misión del 8 de agosto de 2020 (DOW-UAP-D60)",

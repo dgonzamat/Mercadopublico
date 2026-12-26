@@ -63,6 +63,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/goulburn-sea-fury-1954-portada.jpg",
+      "type": "image",
+      "title": "Informe del piloto, 2 de septiembre de 1954",
+      "title_en": "The pilot's report, September 2, 1954",
+      "source": "Extracto de NAA MP926/1, 3079/101/1",
+      "source_en": "Excerpt from NAA MP926/1, 3079/101/1",
+      "license": "Dominio público (obra del Gobierno de Australia anterior a 1975)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/goulburn-sea-fury-1954-naa-mp926.pdf",
       "type": "pdf",
       "title": "Expediente de la Armada australiana (NAA MP926/1): informe del teniente O'Farrell, parte del radar de Nowra, evaluación de Inteligencia Naval y respuesta del comité (4 págs.)",

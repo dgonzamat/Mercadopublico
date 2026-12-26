@@ -86,6 +86,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/haneda-1952-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del objeto según el personal de la torre de Haneda",
+      "title_en": "Drawing of the object as described by Haneda tower personnel",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/haneda-1952-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Haneda (agosto de 1952): tarjeta, informe de inteligencia IR-35-52 de FEAF con croquis y declaraciones, y nota del capitán James, 11 págs.",

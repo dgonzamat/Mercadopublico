@@ -40,6 +40,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/colorado-springs-triangle-2023-portada.jpg",
+      "type": "image",
+      "title": "Representación digital del FBI; no es una foto",
+      "title_en": "FBI digital rendering; not a photograph",
+      "source": "Federal Bureau of Investigation (PURSUE Release 05)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/FBI-UAP-D026_FD-302_Dark-Translucent-Triangle_2023.pdf",
       "type": "pdf",
       "title": "FBI-UAP-D026 — FD-302, declaración del testigo (enero 2026)",

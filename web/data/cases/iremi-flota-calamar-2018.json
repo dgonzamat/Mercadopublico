@@ -80,6 +80,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/iremi-flota-calamar-2018-portada.jpg",
+      "type": "image",
+      "title": "Fotografía incluida en el informe oficial chileno",
+      "title_en": "Photograph included in the official Chilean report",
+      "source": "DGAC de Chile",
+      "source_en": "DGAC (Chile)",
+      "license": "© SEFAA"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/sefaa-caso-899-iremi-2018.pdf",
       "type": "pdf",
       "title": "Informe del SEFAA (DGAC de Chile), caso n.º 899, IREMI (UL302), reporte del 4 de diciembre de 2018",

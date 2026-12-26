@@ -85,6 +85,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/gulf-of-aden-mq9-2020-2024-portada.jpg",
+      "type": "image",
+      "title": "Reporte de la tripulación del dron, 4 de septiembre de 2020",
+      "title_en": "Drone crew report, September 4, 2020",
+      "source": "Mando Central de EE. UU., vía Departamento de Guerra (PURSUE, primera entrega)",
+      "source_en": "U.S. Central Command, via Department of War (PURSUE, Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D57-range-fouler-golfo-aden-2020-09-04.pdf",
       "type": "pdf",
       "title": "Formulario de la tripulación del 4 de septiembre de 2020 (DOW-UAP-D57)",

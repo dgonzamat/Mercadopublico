@@ -103,6 +103,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/wurtsmith-afb-1975-portada.jpg",
+      "type": "image",
+      "title": "Parte de la noche del 30 de octubre de 1975 en Wurtsmith",
+      "title_en": "Report on the night of October 30, 1975, at Wurtsmith",
+      "source": "Estado Mayor Conjunto y Fuerza Aérea de EE. UU. · copia FOIA publicada por NICAP",
+      "source_en": "Joint Chiefs of Staff and U.S. Air Force · FOIA copy published by NICAP",
+      "license": "Obra del Gobierno de EE. UU., dominio público (17 USC §105)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/wurtsmith-afb-1975-nmcc-oprep.pdf",
       "type": "pdf",
       "title": "Memorando del NMCC, informe operativo y télex del 379.º Ala sobre Wurtsmith (30-31 oct 1975)",

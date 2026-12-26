@@ -113,6 +113,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/seoul-blue-house-1976-portada.jpg",
+      "type": "image",
+      "title": "Cable de la embajada en Seúl, 15 de octubre de 1976",
+      "title_en": "Cable from the embassy in Seoul, October 15, 1976",
+      "source": "US Department of State, Central Foreign Policy Files 1973–79 (NARA RG 59), telegramas 1976STATE255220 y 1976SEOUL08287; texto tomado de WikiLeaks PlusD",
+      "source_en": "US Department of State, Central Foreign Policy Files 1973–79 (NARA RG 59), telegrams 1976STATE255220 and 1976SEOUL08287; text taken from WikiLeaks PlusD",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/seoul-blue-house-1976-state-cables.pdf",
       "type": "pdf",
       "title": "Cables del Departamento de Estado de EE. UU. sobre el fuego antiaéreo en Seúl (14 y 15 de octubre de 1976)",

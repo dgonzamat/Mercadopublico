@@ -123,6 +123,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/harare-airport-2008-portada.jpg",
+      "type": "image",
+      "title": "Informe de la CIA sobre el objeto del 2 de julio de 2008",
+      "title_en": "CIA report on the object of July 2, 2008",
+      "source": "Central Intelligence Agency (PURSUE Release 03)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/CIA-UAP-017_Placement_on_High_Alert_Due_to_Perceived_Aggressive_Foreign_Posturing.pdf",
       "type": "pdf",
       "title": "CIA-UAP-017 — alerta alta por postura agresiva extranjera percibida (Harare, 2008)",

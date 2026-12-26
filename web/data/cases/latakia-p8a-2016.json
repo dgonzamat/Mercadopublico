@@ -66,6 +66,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/latakia-p8a-2016-portada.jpg",
+      "type": "image",
+      "title": "Lámina militar con capturas del objeto, 18 de noviembre de 2016",
+      "title_en": "Military slide with stills of the object, November 18, 2016",
+      "source": "Department of War / CENTCOM (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/dow-uap-d55-mission-report-syria-november-2016.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D55 — Mission Report (MISREP), Siria, noviembre de 2016",
