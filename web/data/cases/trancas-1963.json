@@ -95,14 +95,16 @@
       "source_en": "La Gaceta (Tucumán), copy reproduced on Factor el Blog (Alejandro Agostinelli)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/trancas-1963-context.jpg",
+      "src": "/pursue/trancas-1963-esquema.png",
+      "src_en": "/pursue/trancas-1963-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Trancas (Tucumán, Argentina)",
-      "title_en": "Context · Trancas (Tucumán, Argentina)",
-      "source": "Iglesia de Trancas.jpeg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AIglesia%20de%20Trancas.jpeg"
+      "role": "contexto",
+      "title": "Ilustración · la finca de los Moreno y los objetos junto a las vías",
+      "title_en": "Illustration · the Moreno farm and the objects by the railway",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",

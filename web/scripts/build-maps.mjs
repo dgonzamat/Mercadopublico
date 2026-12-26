@@ -90,6 +90,29 @@ function coarsePath(projection, min = 1.5) {
   };
 }
 
+// Mismo trazo en coordenadas relativas y sin puntos repetidos: con el redondeo a
+// píxeles enteros, pinta lo mismo y pesa cerca de la mitad. Los mapas viajan en
+// public/ y cuentan en el presupuesto de GitHub Pages (E38, dic 2026).
+function compact(d) {
+  let out = "", x = 0, y = 0;
+  const num = (n) => (n < 0 ? `${n}` : ` ${n}`);
+  for (const sub of (d ?? "").split("M").slice(1)) {
+    const closed = sub.endsWith("Z");
+    const pts = sub.replace("Z", "").split("L").map((s) => s.split(",").map(Number));
+    const [sx, sy] = pts[0];
+    let seg = "", cx = sx, cy = sy;
+    for (const [px, py] of pts.slice(1)) {
+      if (px === cx && py === cy) continue;
+      seg += num(px - cx) + num(py - cy);
+      cx = px; cy = py;
+    }
+    if (!seg) continue;
+    out += (`m${num(sx - x)}${num(sy - y)}l${seg}`).replace(/([ml]) /g, "$1") + (closed ? "z" : "");
+    [x, y] = closed ? [sx, sy] : [cx, cy];
+  }
+  return out;
+}
+
 function niceKm(km) {
   return [10, 20, 25, 50, 100, 200, 250, 500, 1000].reduce((best, s) => (s <= km ? s : best), 10);
 }
@@ -201,18 +224,18 @@ function regionMap(c, locale) {
   const mark = precision === "exact"
     ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="${C.accent}" opacity="0.15"/>
     <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.5" fill="${C.accent}" stroke="${C.bg}" stroke-width="2"/>`
-    : `<path d="${p(geoCircle().center(center).radius(deg(APPROX_KM))())}" fill="${C.accent}" fill-opacity="0.12" stroke="${C.accent}" stroke-width="1.2" stroke-dasharray="4 3"/>`;
+    : `<path d="${compact(p(geoCircle().center(center).radius(deg(APPROX_KM))()))}" fill="${C.accent}" fill-opacity="0.12" stroke="${C.accent}" stroke-width="1.2" stroke-dasharray="4 3"/>`;
   const label = place
     ? `<text x="${tx.toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="${anchor}" ${FONT} font-size="13" font-weight="600" fill="${C.text}" stroke="${C.bg}" stroke-width="3" paint-order="stroke">${esc(place)}</text>`
     : "";
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">
 <rect width="${W}" height="${H}" fill="${C.sea}"/>
-<path d="${p(geoGraticule10())}" fill="none" stroke="${C.border}" stroke-width="0.4" opacity="0.6"/>
-<path d="${p(landHere)}" fill="${C.panel}" stroke="${C.muted}" stroke-width="0.6"/>
-<path d="${p(bordersHere)}" fill="none" stroke="${C.muted}" stroke-width="0.6" stroke-dasharray="3 2"/>
+<path d="${compact(p(geoGraticule10()))}" fill="none" stroke="${C.border}" stroke-width="0.4" opacity="0.6"/>
+<path d="${compact(p(landHere))}" fill="${C.panel}" stroke="${C.muted}" stroke-width="0.6"/>
+<path d="${compact(p(bordersHere))}" fill="none" stroke="${C.muted}" stroke-width="0.6" stroke-dasharray="3 2"/>
 ${nearCases.map(([nx, ny]) => `<circle cx="${nx.toFixed(1)}" cy="${ny.toFixed(1)}" r="3" fill="${C.muted}" opacity="0.55"/>`).join("")}
-${hasStates ? `<path d="${p(usStateLines)}" fill="none" stroke="${C.muted}" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.8"/>` : ""}
+${hasStates ? `<path d="${compact(p(usStateLines))}" fill="none" stroke="${C.muted}" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.8"/>` : ""}
 ${[...labels, ...stateLabels].filter((l) => !l.drop).map((l) => `<text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="middle" ${FONT} font-size="${l.size}" letter-spacing="1.2" fill="${C.muted}">${esc(l.name.toUpperCase())}</text>`).join("")}
 ${cityLabels.map((l) => `<circle cx="${l.cx.toFixed(1)}" cy="${l.cy.toFixed(1)}" r="2" fill="${C.text}" opacity="0.7"/><text x="${l.tx.toFixed(1)}" y="${(l.cy + 3.5).toFixed(1)}" text-anchor="${l.anchor}" ${FONT} font-size="10" fill="${C.text}" opacity="0.8" stroke="${C.panel}" stroke-width="2.5" paint-order="stroke">${esc(l.name)}</text>`).join("")}
 ${mark}
@@ -223,7 +246,7 @@ ${label}
 <text y="-5">${barKm} km</text>
 </g>
 <circle cx="${W - 50}" cy="50" r="38" fill="${C.sea}" stroke="${C.muted}" stroke-width="0.8"/>
-<path d="${gp(land110)}" fill="${C.panel}" stroke="${C.muted}" stroke-width="0.4"/>
+<path d="${compact(gp(land110))}" fill="${C.panel}" stroke="${C.muted}" stroke-width="0.4"/>
 <circle cx="${gx.toFixed(1)}" cy="${gy.toFixed(1)}" r="3" fill="${C.accent}"/>
 </svg>
 `;

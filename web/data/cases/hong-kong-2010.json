@@ -69,6 +69,18 @@
       "source_en": "Source: Hong Kong Observatory (hko.gov.hk); the images belong to the Hong Kong government, which allows them to be reproduced only for non-commercial purposes and under conditions, so they stay linked",
       "description": "La página del Observatorio con el texto del comunicado y sus dos figuras: la foto de la cámara meteorológica de Cheung Chau del 8 de septiembre a las 21:00:09, en la que alguien vio un ovni, y la de la noche siguiente a las 21:00:07, con la misma mancha brillante en el mismo sitio. El Observatorio la atribuye a una lámpara cercana reflejada en el vidrio que protege la cámara. La página incluye también el enlace a Google Street View del farol de la entrada del túnel de Tai Lam.",
       "description_en": "The Observatory's page with the text of the statement and its two figures: the photo from the Cheung Chau weather camera on September 8 at 21:00:09, in which someone saw a UFO, and the one from the next night at 21:00:07, with the same bright spot in the same place. The Observatory attributes it to a nearby lamp reflected in the glass that protects the camera. The page also includes the Google Street View link to the street lamp at the entrance of the Tai Lam Tunnel."
+    },
+    {
+      "src": "/pursue/hong-kong-2010-esquema.png",
+      "src_en": "/pursue/hong-kong-2010-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Hubo ocho avisos en noche de tormenta; tres señalaban un farol",
+      "title_en": "Illustration · Eight reports came in on a stormy night; three pointed to a street lamp",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "sources": [

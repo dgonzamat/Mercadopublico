@@ -75,20 +75,6 @@
       "note_en": "First-person account by the main witness, ten years on: green sphere taken for a meteorite, cigar-shaped «fuselage», blackout, La Sakay 100 km away and Coze's survey; includes the letter of witness Grimout."
     }
   ],
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/tananarive-1954-context.jpg",
-      "type": "image",
-      "title": "Contexto · Antananarivo (Madagascar)",
-      "title_en": "Context · Antananarivo (Madagascar)",
-      "source": "Lake Anosy, Central Antananarivo, Capital of Madagascar, Photo by Sascha Grabow.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALake%20Anosy%2C%20Central%20Antananarivo%2C%20Capital%20of%20Madagascar%2C%20Photo%20by%20Sascha%20Grabow.jpg",
-      "description": "Vista de Antananarivo, la antigua Tananarive, capital de Madagascar.",
-      "description_en": "View of Antananarivo, formerly Tananarive, the capital of Madagascar."
-    }
-  ],
   "misidSubtype": "astronomico",
   "objectDetail": "meteoro",
   "classBasis": {
@@ -98,5 +84,19 @@
     "source_en": "Patrick Gross, \"Tananarive, Madagascar, 1954\" (citing Eric Maillot, Cercle Zététique, and the Fandrosoam-Baovao of January 21, 1955) · Ion Hobana, \"OZN. Observatori credibili, relatări incredibile,\" chapter \"O observaţie excepţională\" (Grimout's letter)",
     "url": "https://ufologie.patrickgross.org/htm/tana54.htm"
   },
-  "evidenceReviewed": "2026-11-10"
+  "evidenceReviewed": "2026-11-10",
+  "documents": [
+    {
+      "src": "/pursue/tananarive-1954-esquema.png",
+      "src_en": "/pursue/tananarive-1954-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Miles de personas vieron una luz verde seguida de un objeto metálico",
+      "title_en": "Illustration · Thousands saw a green light followed by a metallic object",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

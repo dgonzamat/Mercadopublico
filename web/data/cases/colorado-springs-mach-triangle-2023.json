@@ -41,6 +41,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/colorado-springs-mach-triangle-2023-portada.jpg",
+      "type": "image",
+      "title": "El relato del testigo en la entrevista del FBI",
+      "title_en": "The witness's account in the FBI interview",
+      "source": "Federal Bureau of Investigation (PURSUE Release 05)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/FBI-UAP-D030_FD-302_Large-Triangle-with-Red-Lights_2023.pdf",
       "type": "pdf",
       "title": "FBI-UAP-D030 — FD-302, declaración del testigo (octubre 2025)",

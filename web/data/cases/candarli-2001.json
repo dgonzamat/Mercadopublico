@@ -80,16 +80,16 @@
       "source": "ABC News"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/candarli-2001-context.jpg",
+      "src": "/pursue/candarli-2001-esquema.png",
+      "src_en": "/pursue/candarli-2001-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Çandarlı (costa del Egeo, Turquía)",
-      "title_en": "Context · Çandarlı (Aegean coast, Turkey)",
-      "source": "Çandarlı Castle 09.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3A%C3%87andarl%C4%B1%20Castle%2009.jpg",
-      "description": "Una fortaleza de piedra con torres almenadas y una bandera turca, bajo un cielo despejado. Es una imagen de contexto de Çandarlı; no muestra el suceso.",
-      "description_en": "A stone fortress with crenellated towers and a Turkish flag under a clear sky. It is a context image of Çandarlı; it does not show the event."
+      "role": "contexto",
+      "title": "Ilustración · Dos pilotos turcos dijeron que un objeto brillante rodeó su avión",
+      "title_en": "Illustration · Two Turkish pilots said a bright object circled their plane",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

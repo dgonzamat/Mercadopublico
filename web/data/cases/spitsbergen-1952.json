@@ -71,18 +71,6 @@
     "nohumano_abierto": 0.0,
     "indet": 0.07
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/spitsbergen-1952-context.jpg",
-      "type": "image",
-      "title": "Contexto · Longyearbyen (Spitsbergen, Svalbard, Noruega)",
-      "title_en": "Context · Longyearbyen (Spitsbergen, Svalbard, Norway)",
-      "source": "Longyearbyen-as-of-2022.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALongyearbyen-as-of-2022.jpg"
-    }
-  ],
   "classBasis": {
     "es": "Kevin Randle (2024), tras revisar los expedientes de Blue Book: el caso figura allí como fraude; según otras fuentes, la Fuerza Aérea noruega dijo al agregado que la historia era «definitivamente falsa»; y «no parece haber prueba de que el accidente ocurriera», pues el relato «parece venir de un periódico que inventó los detalles». Randle cita además «Majic Eyes Only» de Ryan Wood: en 1985 el Ministerio de Defensa noruego respondió a Philip Mantle que «toda la historia parece completamente infundada», y varias personas citadas en los artículos y resúmenes de inteligencia «simplemente no existían».",
     "en": "Kevin Randle (2024), after going through the Blue Book files: the case \"is labeled as a hoax by them\"; according to other sources the Norwegian Air Force told the attaché that \"the story was definitely false\"; and \"there seems to be no evidence that the crash took place.\" Randle also quotes Ryan Wood's \"Majic Eyes Only\": in 1985 the Norwegian Ministry of Defense told Philip Mantle that \"The whole story seems utterly unfounded,\" and \"several of those people cited in both newspaper articles and official intelligence summaries ... simply did not exist.\"",
@@ -90,5 +78,19 @@
     "source_en": "Randle, K., “Spitsbergen Crash/Retrieval and David Grusch,” A Different Perspective (May 2024)",
     "url": "http://kevinrandle.blogspot.com/2024/05/spitsbergen-crashretrieval-and-david.html"
   },
-  "evidenceReviewed": "2026-11-10"
+  "evidenceReviewed": "2026-11-10",
+  "documents": [
+    {
+      "src": "/pursue/spitsbergen-1952-esquema.png",
+      "src_en": "/pursue/spitsbergen-1952-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un diario publicó que hallaron un platillo en el Ártico; no hay pruebas",
+      "title_en": "Illustration · A newspaper said a saucer was found in the Arctic; there is no proof",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -121,16 +121,16 @@
       "source_en": "NARCAP (National Aviation Reporting Center on Anomalous Phenomena), copy on The Black Vault"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/chicago-ohare-2006-context.jpg",
+      "src": "/pursue/chicago-ohare-2006-esquema.png",
+      "src_en": "/pursue/chicago-ohare-2006-esquema-en.png",
       "type": "image",
-      "title": "Contexto · terminal B del aeropuerto O'Hare de Chicago (el disco se vio sobre la puerta C17)",
-      "title_en": "Context · Terminal B at Chicago O'Hare Airport (the disc was seen over gate C17)",
-      "source": "Concourse B, Chicago O'Hare airport.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AConcourse%20B%2C%20Chicago%20O'Hare%20airport.jpg",
-      "description": "Pasillo de la terminal B de O'Hare, con carteles de United, en una foto actual. Es solo de contexto: la puerta C17, sobre la que se vio el objeto, está en la terminal C.",
-      "description_en": "A corridor in O'Hare's Concourse B, with United signs, in a present-day photo. Context only: Gate C17, over which the object was seen, is in Concourse C."
+      "role": "contexto",
+      "title": "Ilustración · Empleados de una aerolínea vieron un disco gris sobre la puerta C17",
+      "title_en": "Illustration · Airline workers saw a gray disc above gate C17",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-14",

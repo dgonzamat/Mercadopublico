@@ -92,16 +92,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/maury-island-1947-context.jpg",
+      "src": "/pursue/maury-island-1947-esquema.png",
+      "src_en": "/pursue/maury-island-1947-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Maury Island (Puget Sound, Washington)",
-      "title_en": "Context · Maury Island (Puget Sound, Washington)",
-      "source": "Des Moines, Washington with Puget Sounds and Maury and Vashon Island (1292124062).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADes%20Moines%2C%20Washington%20with%20Puget%20Sounds%20and%20Maury%20and%20Vashon%20Island%20(1292124062).jpg",
-      "description": "Vista aérea de Des Moines (Washington), con su puerto deportivo en primer plano y, al otro lado del estrecho de Puget, la Isla Maury. Es una imagen de contexto de las aguas donde Dahl situó su avistamiento.",
-      "description_en": "Aerial view of Des Moines, Washington, with its marina in the foreground and Maury Island across Puget Sound. It is a context image of the waters where Dahl placed his sighting."
+      "role": "contexto",
+      "title": "Ilustración · el barco y los objetos en forma de dona",
+      "title_en": "Illustration · the boat and the donut-shaped objects",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     },
     {
       "role": "documento",

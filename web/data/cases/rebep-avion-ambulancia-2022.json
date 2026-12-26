@@ -84,18 +84,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/rebep-ambulancia-2022-king-air.jpg",
-      "type": "image",
-      "title": "Contexto · un Beechcraft King Air 200 configurado como avión ambulancia",
-      "title_en": "Context · a Beechcraft King Air 200 configured as an air ambulance",
-      "description": "Avión del mismo modelo que el del caso, en otro país. Es una imagen del tipo de aeronave, no del fenómeno: del avistamiento no se entregó ninguna imagen.",
-      "description_en": "An aircraft of the same model as the one in the case, in another country. It is an image of the aircraft type, not of the phenomenon: no image of the sighting was handed over.",
-      "source": "King Air 200 air ambulance.JPG (Trevor MacInnis) · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:King_Air_200_air_ambulance.JPG"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2022/10/Informe-de-Publicacion-de-caso-N%C2%B0-1752-31012022.pdf",
       "type": "link",
@@ -105,6 +93,18 @@
       "description_en": "Six-page report by the official anomalous aerial phenomena section. It quotes the Iquique controller's log with the pilot's communications, reconstructs the flight and the sky visible from REBEP, lists the eleven satellites that could have been seen, summarizes the first officer's report and an adviser's radar analysis, and closes the case as \"Report\" (Relato) because what was reported could not be confirmed. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/rebep-avion-ambulancia-2022-esquema.png",
+      "src_en": "/pursue/rebep-avion-ambulancia-2022-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El piloto avisó de una luz rápida a gran altura; el radar no la vio",
+      "title_en": "Illustration · The pilot reported a fast light high above; radar did not see it",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

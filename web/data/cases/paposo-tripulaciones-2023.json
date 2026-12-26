@@ -100,18 +100,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/paposo-tripulaciones-2023-paranal.jpg",
-      "type": "image",
-      "title": "Contexto · satélites visibles a simple vista desde Paranal, a unos 40 km de la ruta",
-      "title_en": "Context · satellites visible to the naked eye from Paranal, some 40 km from the route",
-      "description": "Ilustración anotada del Observatorio Europeo Austral sobre el cielo de su observatorio de Paranal, junto a la costa de Paposo, durante el crepúsculo: los círculos marcan los satélites de las grandes constelaciones que serían lo bastante brillantes para verse a simple vista. No es una imagen del fenómeno; muestra el mecanismo que el SEFAA propuso para este y otros avisos de la zona.",
-      "description_en": "Annotated illustration by the European Southern Observatory of the sky over its Paranal observatory, near the Paposo coast, during twilight: the circles mark the satellites of the large constellations that would be bright enough to see with the naked eye. It is not an image of the phenomenon; it shows the mechanism SEFAA proposed for this and other reports in the area.",
-      "source": "Night sky at ESO's Paranal Observatory around twilight, Eso2004a.jpg (ESO/Y. Beletsky/L. Calçada) · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Night_sky_at_ESO%27s_Paranal_Observatory_around_twilight,_Eso2004a.jpg"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/08/CASO-N%C2%B0-1931-06112023.pdf",
       "type": "link",
@@ -121,6 +109,18 @@
       "description_en": "Five-page report by the official anomalous aerial phenomena section. It transcribes the audio between Iquique control and flights SKU307, LXP901 and JAT007, places the three aircraft with the synchronized radar video, reconstructs the visible sky with the pass of the Tiangong station and closes the case as \"Report\" (Relato) because the objects could not be identified. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/paposo-tripulaciones-2023-esquema.png",
+      "src_en": "/pursue/paposo-tripulaciones-2023-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Tres tripulaciones avisaron de luces altas que aparecían y desaparecían",
+      "title_en": "Illustration · Three crews reported high lights that came and went",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

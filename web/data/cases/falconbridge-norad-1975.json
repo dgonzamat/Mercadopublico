@@ -98,16 +98,16 @@
       "source_en": "Public Archives of Canada (RG 77, vol. 308), via NICAP"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/falconbridge-norad-1975-context.jpg",
+      "src": "/pursue/falconbridge-norad-1975-esquema.png",
+      "src_en": "/pursue/falconbridge-norad-1975-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Falconbridge (Sudbury, Ontario), sede de la estación de radar de NORAD",
-      "title_en": "Context · Falconbridge (Sudbury, Ontario), site of the NORAD radar station",
-      "source": "Sudbury fullsizeoutput 324a (30570597098).jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASudbury%20fullsizeoutput%20324a%20(30570597098).jpg",
-      "description": "Vista de Falconbridge, cerca de Sudbury (Ontario), donde estaba la estación de radar de NORAD que siguió el objeto. Es una imagen del lugar, no del suceso.",
-      "description_en": "View of Falconbridge, near Sudbury, Ontario, home of the NORAD radar station that tracked the object. It shows the place, not the incident."
+      "role": "contexto",
+      "title": "Ilustración · Tres militares canadienses vieron el objeto que seguía el radar",
+      "title_en": "Illustration · Three Canadian servicemen saw the object the radar was tracking",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

@@ -120,18 +120,6 @@
       "fallbackUrl": "https://sefaa.dgac.gob.cl/wp-content/uploads/2024/03/CASO-N%C2%B01918-08092023-1.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/antofagasta-nube-tripulaciones-2023-minotaur.jpg",
-      "type": "image",
-      "title": "Contexto · la estela iluminada de un cohete sobre el cielo nocturno (Minotaur I, Vandenberg, 2005)",
-      "title_en": "Context · the sunlit plume of a rocket in the night sky (Minotaur I, Vandenberg, 2005)",
-      "description": "Fotografía de la Fuerza Aérea de Estados Unidos de la estela que dejó un cohete Minotaur I tras despegar de la base de Vandenberg, en California: el propelente expulsado a gran altitud refleja la luz del Sol, que ya está bajo el horizonte para quien mira desde tierra, y forma una nube brillante sobre un cielo oscuro. No es una imagen del fenómeno de Antofagasta, cuyas fotos el SEFAA no publicó completas; ilustra el mecanismo que la oficina propuso.",
-      "description_en": "US Air Force photograph of the plume left by a Minotaur I rocket after lift-off from Vandenberg base, California: propellant expelled at high altitude reflects the light of the Sun, already below the horizon for an observer on the ground, and forms a bright cloud against a dark sky. It is not an image of the Antofagasta phenomenon, whose photos SEFAA did not publish in full; it illustrates the mechanism the office proposed.",
-      "source": "Twilight phenomenon in the wake of a Minotaur I launch from Vandenberg AFB (U.S. Air Force/Staff Sgt. LeeAnn Sunn-Wagner) · Wikimedia Commons",
-      "license": "Dominio público (obra del Gobierno de EE. UU.)",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Twilight_phenomenon_in_the_wake_of_a_Minotaur_I_launch_from_Vandenberg_AFB,_CaIif.jpg"
-    },
-    {
       "role": "documento",
       "src": "/pursue/sefaa-caso-1918-antofagasta-2023.pdf",
       "type": "pdf",

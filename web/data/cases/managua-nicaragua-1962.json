@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/managua-nicaragua-1962-portada.jpg",
+      "type": "image",
+      "title": "El telegrama desde Managua, 13 de agosto de 1962",
+      "title_en": "The cable from Managua, August 13, 1962",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-managua-nicaragua-1962.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Managua, Nicaragua (12 a 14 de agosto de 1962): tarjeta y cuatro telegramas, 5 págs.",

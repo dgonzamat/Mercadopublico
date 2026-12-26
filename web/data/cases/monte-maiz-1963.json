@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/monte-maiz-1963-portada.jpg",
+      "type": "image",
+      "title": "El relato del camionero, traducido al inglés",
+      "title_en": "The truck driver's account, in English translation",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/monte-maiz-1963-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre el camionero de Monte Maíz, octubre de 1963",

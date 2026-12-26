@@ -80,18 +80,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/pudahuel-torre-2008-aeropuerto.jpg",
-      "type": "image",
-      "title": "Contexto · el aeropuerto Arturo Merino Benítez desde el aire, en 2014",
-      "title_en": "Context · Arturo Merino Benítez airport from the air, in 2014",
-      "description": "Vista aérea del aeropuerto internacional de Santiago, en Pudahuel, tomada desde un avión en noviembre de 2014: la terminal, las plataformas y las pistas con sus calles de rodaje. No es una imagen del suceso; muestra el aeródromo sobre el que se vio el objeto en 2008 y en cuyo perímetro el CEFAA encontró las bolsas plásticas.",
-      "description_en": "Aerial view of Santiago international airport, in Pudahuel, taken from an aircraft in November 2014: the terminal, the aprons and the runways with their taxiways. It is not an image of the event; it shows the airfield over which the object was seen in 2008 and on whose perimeter CEFAA found the plastic bags.",
-      "source": "Aero Merino Benitez aire.JPG (Ivotoledo45) · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Aero_Merino_Benitez_aire.JPG"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2023/09/CASO-N%C2%B0820-06052018.pdf",
       "type": "link",
@@ -112,6 +100,18 @@
       "description_en": "Three-page version prepared for publication of the same case. It attributes the quotations to the meteorologist and the controller, states that the original images could not be obtained and classifies it as \"Probably explained\"; its header mistakenly dates the event to 2018. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/pudahuel-torre-2008-esquema.png",
+      "src_en": "/pursue/pudahuel-torre-2008-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Desde la torre vieron derivar 20 minutos un pequeño objeto plateado",
+      "title_en": "Illustration · From the tower they watched a small silver object drift for 20 minutes",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -71,14 +71,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/florence-stadium-1954-context.jpg",
+      "src": "/pursue/florence-stadium-1954-esquema.png",
+      "src_en": "/pursue/florence-stadium-1954-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el estadio de Florencia, sobre el que se vio el OVNI durante un partido",
-      "title_en": "Context · the Florence stadium, over which the UFO was seen during a match",
-      "source": "Firenze, stadio artemio franchi, campo da gioco, 10,0.jpg · Wikimedia Commons",
-      "license": "CC BY 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AFirenze%2C%20stadio%20artemio%20franchi%2C%20campo%20da%20gioco%2C%2010%2C0.jpg"
+      "role": "contexto",
+      "title": "Ilustración · el estadio de Florencia y los objetos sobre el público",
+      "title_en": "Illustration · the Florence stadium and the objects above the crowd",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

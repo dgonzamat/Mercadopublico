@@ -71,6 +71,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/cairo-film-1956-portada.jpg",
+      "type": "image",
+      "title": "El análisis de la película, 18 de julio de 1956",
+      "title_en": "The analysis of the film, July 18, 1956",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-egypt-1956-1960.pdf",
       "type": "pdf",
       "title": "Expedientes de Blue Book de Egipto: la película de El Cairo (1956) y el mensaje naval de 1960, 8 págs.",

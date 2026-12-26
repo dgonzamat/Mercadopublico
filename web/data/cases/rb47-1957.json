@@ -92,6 +92,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/rb47-1957-portada.jpg",
+      "type": "image",
+      "title": "Mensaje militar sobre el encuentro del RB-47, julio de 1957",
+      "title_en": "Military message on the RB-47 encounter, July 1957",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/rb47-1957-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book del RB-47 (julio de 1957): tarjeta, mensaje del 55.º Ala, cartas del Mando de Defensa Aérea, análisis de ATIC y carta de la CAA, 9 págs.",
@@ -102,18 +112,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1957-07-6961835-ForbesAFB-Kansas"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/rb47-1957-context.jpg",
-      "type": "image",
-      "title": "Contexto · un Boeing RB-47, el tipo de avión del encuentro ECM de 1957",
-      "title_en": "Context · a Boeing RB-47, the aircraft type of the 1957 ECM encounter",
-      "source": "Strategic Air Command B-47 Stratojets - 020903-o-9999r-001.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AStrategic%20Air%20Command%20B-47%20Stratojets%20-%20020903-o-9999r-001.jpg",
-      "description": "Un Boeing RB-47, el mismo tipo de avión que el del encuentro de 1957. Es una imagen de contexto, no del suceso.",
-      "description_en": "A Boeing RB-47, the same type of aircraft as the one in the 1957 encounter. It is a context image, not of the incident."
     }
   ],
   "misidSubtype": "aeronave",

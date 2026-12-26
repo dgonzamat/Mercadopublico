@@ -95,18 +95,6 @@
       "source_en": "US Navy, shown at a public congressional hearing, via DVIDS",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://www.dvidshub.net/video/843593"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/uss-russell-2019-context.jpg",
-      "type": "image",
-      "title": "Contexto · el USS Russell (DDG-59), buque del video de la 'pirámide' de 2019",
-      "title_en": "Context · USS Russell (DDG-59), ship of the 2019 'pyramid' video",
-      "source": "US Navy 030901-N-4033C-023 Guided missile destroyer USS Russell (DDG 59) passes Hospital Point, Hawaii, after returning from a routine four-month deployment to the Western Pacific Ocean.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AUS%20Navy%20030901-N-4033C-023%20Guided%20missile%20destroyer%20USS%20Russell%20(DDG%2059)%20passes%20Hospital%20Point%2C%20Hawaii%2C%20after%20returning%20from%20a%20routine%20four-month%20deployment%20to%20the%20Western%20Pacific%20Ocean.jpg",
-      "description": "Foto de la Marina de EE. UU. del 1 de septiembre de 2003: el destructor USS Russell (DDG-59) pasa por Hospital Point, en Hawái, al volver de un despliegue de cuatro meses en el Pacífico occidental. Sirve de referencia del buque; no es una imagen del suceso.",
-      "description_en": "U.S. Navy photo of September 1, 2003: the destroyer USS Russell (DDG-59) passes Hospital Point, Hawaii, returning from a four-month deployment to the Western Pacific. It shows the ship for reference; it is not an image of the incident."
     }
   ],
   "misidSubtype": "aeronave",

@@ -122,16 +122,13 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/harare-airport-2008-context.jpg",
+      "role": "documento",
+      "src": "/pursue/harare-airport-2008-portada.jpg",
       "type": "image",
-      "title": "Contexto · el aeropuerto internacional de Harare (Zimbabue)",
-      "title_en": "Context · Harare International Airport (Zimbabwe)",
-      "source": "Harare International Airport.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AHarare%20International%20Airport.jpg",
-      "description": "El aeropuerto internacional de Harare, sobre el que se vio el objeto. Imagen de contexto, no del suceso.",
-      "description_en": "Harare International Airport, over which the object was seen. A context image, not of the event."
+      "title": "Informe de la CIA sobre el objeto del 2 de julio de 2008",
+      "title_en": "CIA report on the object of July 2, 2008",
+      "source": "Central Intelligence Agency (PURSUE Release 03)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
     },
     {
       "role": "documento",

@@ -2035,3 +2035,227 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | trunko-margate-1924 | atribución | MEDIA: Shuker solo atribuye a Venables el tamaño menor | no |
 | trunko-margate-1924 | cifra/hora | MEDIA: Green fecha el avistamiento, no la declaración jurada | no |
 | trunko-margate-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa en español, sin hallazgos de comprensión | no |
+| nenana-1952 | atribución | MEDIA: lo que iba deprisa era el acercamiento del caza, no el cruce de la señal | no |
+| nenana-1952 | omisión | MEDIA: la señal volvió siete minutos después de cambiar el ritmo del radar | no |
+| nenana-1952 | omisión | MEDIA: un controlador ya había visto rebotes en el monte Rainier, con otro aspecto | no |
+| nenana-1952 | cifra/hora | BAJA: las 20:00 GMT del meteoro no cuadran con «cuatro horas antes» | no |
+| nenana-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| guam-andersen-1952 | omisión | ALTA: el testigo que gritó «estrella fugaz» dejó de creerlo enseguida | no |
+| guam-andersen-1952 | cifra/hora | MEDIA: los dos pilotos dieron alturas distintas | no |
+| guam-andersen-1952 | omisión | MEDIA: el revisor anotó «Not valid» bajo el argumento contra el meteoro | no |
+| guam-andersen-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| point-conception-1952 | lógica | MEDIA: «nada de lo que volaba» excluía más de lo que la cifra permite; ahora, «ningún avión de entonces» | no |
+| point-conception-1952 | cifra/hora | MEDIA: las misiones del operador se leen 10 o 19; se dan las dos lecturas | no |
+| point-conception-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| fukuoka-f94-1953 | cálculo | ALTA: Sirio quedaba cerca del rumbo que dan las coordenadas para el comienzo; se dice y se explica por qué no encaja | no |
+| fukuoka-f94-1953 | cálculo | MEDIA: la velocidad sale de la línea recta y es algo mayor si se cuenta la curva | no |
+| fukuoka-f94-1953 | ausencia | BAJA: «nadie más vio» pasa a «nadie más dijo haber visto» | no |
+| fukuoka-f94-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| mankato-f51-1951 | omisión | MEDIA: el sondeo de la noche, más cercano a la hora, da menos viento que el de la mañana | no |
+| mankato-f51-1951 | omisión | MEDIA: quien califica al observador es uno de los dos pilotos | no |
+| mankato-f51-1951 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| marruecos-bolido-1952 | atribución | MEDIA: el mecánico dijo «entre él y el avión», no «por debajo» | no |
+| marruecos-bolido-1952 | atribución | MEDIA: una de las dos cartas alemanas es de un particular de Constanza, no de un observatorio | no |
+| marruecos-bolido-1952 | cifra/hora | MEDIA: en el Informe Condon son trece de unos treinta informes, y «suele», no «casi siempre» | no |
+| marruecos-bolido-1952 | atribución | MEDIA: las chispas y la duración de la estela iban más allá de lo que dice la American Meteor Society | no |
+| marruecos-bolido-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| monje-marino-1546 | atribución | ALTA: Rondelet suponía la piel sin escamas; no se la contaron | no |
+| monje-marino-1546 | ausencia | ALTA: «nadie conservó el cuerpo» contradecía a Gesner, que dice que lo secaron | no |
+| monje-marino-1546 | atribución | MEDIA: de Paxton y Holland solo se consultó una nota del portal, no el resumen | no |
+| monje-marino-1546 | ausencia | MEDIA: «el primero en buscar un animal real» no tenía fuente | no |
+| monje-marino-1546 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| minhocao-1877 | clasificación | ALTA: ninguna fuente explica las zanjas de Lages; la base de la clase lo dice ahora | no |
+| minhocao-1877 | atribución | MEDIA: Müller escribe «sobre todo» tras lluvias largas y no menciona lluvia en Lages | no |
+| minhocao-1877 | atribución | MEDIA: los Branco son testigos presenciales según Müller, aunque no diga que vieran al animal | no |
+| minhocao-1877 | atribución | MEDIA: Nature propuso el gliptodonte como pregunta | no |
+| minhocao-1877 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| nandi-bear-1912 | omisión | ALTA: Corbett menciona a otro testigo, Kennet | no |
+| nandi-bear-1912 | omisión | ALTA: Heuvelmans propone qué pudo ver Corbett | no |
+| nandi-bear-1912 | omisión | ALTA: Hickes descartó la hiena al acercarse | no |
+| nandi-bear-1912 | atribución | MEDIA: Percival da una opinión y admite estar «a oscuras» | no |
+| nandi-bear-1912 | visual | MEDIA: la huella es de Magadi, no del encuentro; pasa de prueba a documento | no |
+| nandi-bear-1912 | atribución | MEDIA: Buxton habla del «Gadett» y no del oso Nandi | no |
+| nandi-bear-1912 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| guepardo-rey-1926 | atribución | MEDIA: el cruce y el cuerpo robusto son la descripción de Cooper, y Pocock desmintió lo segundo | no |
+| guepardo-rey-1926 | atribución | MEDIA: el nombre de leopardos de Mazoe lo da el funcionario Jackson | no |
+| guepardo-rey-1926 | visual | MEDIA: se retira del PDF la página de 1939, que puede seguir protegida en EE. UU. | no |
+| guepardo-rey-1926 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| twin-falls-1947 | atribución | MEDIA: según el padre, los álamos «no solo se doblaron»; la ficha negaba que se doblaran | no |
+| twin-falls-1947 | atribución | MEDIA: el FBI dio por sincero al padre, no a los niños | no |
+| twin-falls-1947 | omisión | MEDIA: la conclusión tachada de la tarjeta parece «Unidentified» | no |
+| twin-falls-1947 | omisión | MEDIA: el informe Grudge contó el caso entre 34 sin explicación inmediata | no |
+| twin-falls-1947 | visual | MEDIA: tres páginas del extracto estaban mal descritas | no |
+| twin-falls-1947 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| andrews-combs-1948 | visual | ALTA: la imagen del relato cortaba el final de cada línea; rehecha | no |
+| andrews-combs-1948 | visual | MEDIA: la nota de los meteorólogos no se leía en el extracto; rehecha | no |
+| andrews-combs-1948 | atribución | MEDIA: el tercer piloto no dejó relato propio | no |
+| andrews-combs-1948 | omisión | MEDIA: el informe Grudge, la suposición de Hynek sobre el avión y las fechas del primer informe | no |
+| andrews-combs-1948 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| luke-f84-1953 | visual | ALTA: faltaba en el extracto el dictamen que sustenta la clase, y dos tapaduras caían en otra página; rehecho | no |
+| luke-f84-1953 | cifra/hora | MEDIA: páginas citadas con una de diferencia | no |
+| luke-f84-1953 | omisión | MEDIA: la estela se marcaba más al final, «as though the object were accelerating» | no |
+| luke-f84-1953 | omisión | MEDIA: Ruppelt ponía reparos a la hipótesis del meteoro | no |
+| luke-f84-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| carswell-b36-1953 | omisión | MEDIA: Blue Book pidió el dictamen diciendo que las señales se movían, contra lo que dijo el operador | no |
+| carswell-b36-1953 | omisión | MEDIA: el formulario marca a la vez «tres veces mayor» e «igual a un avión» | no |
+| carswell-b36-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| baden-pensilvania-1965 | léxico/voz | MEDIA: el título daba por hechos el disco y la quemadura | no |
+| baden-pensilvania-1965 | atribución | MEDIA: el informe no dice que el disco pasara sobre la casa | no |
+| baden-pensilvania-1965 | omisión | MEDIA: las cifras del testigo no cuadran entre sí, y una nota a mano aclara la hora | no |
+| baden-pensilvania-1965 | privacidad | MEDIA: dos páginas del extracto dejaban un perfil reconocible; recortadas | no |
+| baden-pensilvania-1965 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| rumoi-hokkaido-1953 | visual | ALTA: la línea de Venus seguía después de su puesta, y no se decía que la hora también se ajustó; rehecha | no |
+| rumoi-hokkaido-1953 | cifra/hora | MEDIA: eran unas tres horas después de la puesta del sol, no casi tres | no |
+| rumoi-hokkaido-1953 | omisión | MEDIA: en Nemuro la luz pareció subir y volver a bajar | no |
+| rumoi-hokkaido-1953 | omisión | MEDIA: el informe ya separaba el objeto de una «estrella o planeta» situada donde estaba Júpiter | no |
+| rumoi-hokkaido-1953 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| champ-mansi-1977 | omisión | ALTA: las versiones de la pareja sobre el negativo y la copia no coinciden | no |
+| champ-mansi-1977 | ausencia | ALTA: «nunca pudo ubicar el lugar» daba por hecho lo que ella dijo; en 2002 no quería que se supiera | no |
+| champ-mansi-1977 | omisión | MEDIA: Radford añade que la foto por sí sola casi no tiene valor | no |
+| champ-mansi-1977 | cifra/hora | MEDIA: Radford defendía el tronco antes de 2009 | no |
+| champ-mansi-1977 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| ness-dinsdale-1960 | ausencia | ALTA: el informe sí supone un cuerpo de animal; la ficha decía que no hablaba de un monstruo | no |
+| ness-dinsdale-1960 | omisión | ALTA: JARIC tenía un segundo argumento, que el bote se distinguía y el objeto no | no |
+| ness-dinsdale-1960 | omisión | MEDIA: Watson escribió sin la película completa, y Raynor dice que JARIC no notó cortes | no |
+| ness-dinsdale-1960 | omisión | MEDIA: el catálogo registra otro informe de JARIC, el 65/269 | no |
+| ness-dinsdale-1960 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| bluff-creek-huellas-1958 | omisión | MEDIA: Daegling escribe que Wallace admitió huellas falsas desde 1958 | no |
+| bluff-creek-huellas-1958 | omisión | MEDIA: Daegling y Sanderson se contradicen sobre la ausencia de Wallace | no |
+| bluff-creek-huellas-1958 | ausencia | MEDIA: «nadie midió en su momento» excedía la fuente | no |
+| bluff-creek-huellas-1958 | visual | MEDIA: el enlace a Sanderson era una subida sin autorización; pasa a HathiTrust | no |
+| bluff-creek-huellas-1958 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| tigre-queensland-1871 | clasificación | ALTA: ninguna fuente identifica al animal del muchacho; la base lo dice ahora y «ordinaria» baja de 0,73 a 0,60 | no |
+| tigre-queensland-1871 | atribución | MEDIA: Lumholtz buscaba el yarri, no el animal de la carta | no |
+| tigre-queensland-1871 | atribución | MEDIA: Krefft se citaba a través de Heuvelmans; ahora por su nota de 1873 | no |
+| tigre-queensland-1871 | omisión | MEDIA: faltaban los argumentos de Burton a favor | no |
+| tigre-queensland-1871 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| golfo-mexico-b29-1952 | omisión | ALTA: el telegrama afirmaba que los destellos coincidían en hora y dirección con el radar | no |
+| golfo-mexico-b29-1952 | omisión | MEDIA: el sondeo de Burwood se tomó a unas 175 millas y Thayer usa la hora de las 05:25 | no |
+| golfo-mexico-b29-1952 | cifra/hora | MEDIA: el telegrama y la declaración dan horas distintas; se escriben las dos | no |
+| golfo-mexico-b29-1952 | clasificación | MEDIA: el parte lo firman seis tripulantes, cinco con radar; el tier sube de A a S (reglas 3, 7 y 11) | no |
+| golfo-mexico-b29-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| ellenton-savannah-river-1952 | omisión | MEDIA: en el caso parecido de los cuatro óvalos, tres de los testigos estaban seguros de que no eran gansos | no |
+| ellenton-savannah-river-1952 | atribución | BAJA: la cita sobre el globo era ambigua | no |
+| ellenton-savannah-river-1952 | atribución | BAJA: la lista de copias de la carta de Hoover está en la p. 149 | no |
+| ellenton-savannah-river-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| walnut-lake-1952 | omisión | ALTA: faltaban el tercer aviso del mismo testigo y el sesgo que señala Printy | no |
+| walnut-lake-1952 | privacidad | MEDIA: los empleos de dos testigos quedaban legibles en el extracto; tapados | no |
+| walnut-lake-1952 | atribución | MEDIA: «los siete» atribuía a todo el grupo lo que dijeron algunos | no |
+| walnut-lake-1952 | cifra/hora | MEDIA: la primera hoja sitúa todo entre las 21:15 y las 21:45; la duración se había sumado aparte | no |
+| walnut-lake-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| cayo-hueso-radar-1950 | omisión | MEDIA: la conclusión se apoya en la opinión del cuartel general y no menciona el reactor que proponía la unidad | no |
+| cayo-hueso-radar-1950 | atribución | MEDIA: el motivo de no guiar un caza no era el que daba la carta | no |
+| cayo-hueso-radar-1950 | atribución | BAJA: la lista de preguntas | no |
+| cayo-hueso-radar-1950 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| shreveport-disco-1947 | atribución | MEDIA: no quedaba claro quién escribió lo de «La.» (Hoover, no Ladd) | no |
+| shreveport-disco-1947 | atribución | MEDIA: Washington también pidió noticias del caso, no solo copias de las fotos | no |
+| shreveport-disco-1947 | atribución | MEDIA: el caso lo cerró el Ejército; el FBI nunca lo asumió | no |
+| shreveport-disco-1947 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| madrid-medicos-1955 | omisión | ALTA: los dos F-86 recién llegados iban al despiece y no podían explicar el caso | no |
+| madrid-medicos-1955 | omisión | MEDIA: faltaban la velocidad que calculó el testigo y que lo describía como una esfera | no |
+| madrid-medicos-1955 | atribución | MEDIA: la corrección del tamaño aparente la propuso el compañero | no |
+| madrid-medicos-1955 | cifra/hora | BAJA: la puesta de sol tras las sierras contradecía el horizonte despejado que describe el testigo | no |
+| madrid-medicos-1955 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| orang-pendek-1924 | omisión | MEDIA: faltaba la conclusión de Dammerman sobre el orangután, quizá desaparecido del sur de Sumatra | no |
+| orang-pendek-1924 | atribución | BAJA: que el animal cruzaba el palmar lo decía el capataz | no |
+| orang-pendek-1924 | clasificación | BAJA: el tier A sale de la regla 4 y no de la 3 | no |
+| orang-pendek-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| steller-mono-marino-1741 | omisión | ALTA: faltaba la respuesta de Littlepage a las objeciones sobre las orejas y la cola | no |
+| steller-mono-marino-1741 | omisión | MEDIA: Stejneger halló en otros grabados de Gesner unas orejas y una cola como las del relato | no |
+| steller-mono-marino-1741 | atribución | MEDIA: los detalles añadidos eran recuerdos de Gesner, no memoria a secas | no |
+| steller-mono-marino-1741 | cifra/hora | BAJA: la aleta de arriba es el doble de larga | no |
+| steller-mono-marino-1741 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| oso-macfarlane-1864 | atribución | MEDIA: que fuera la madre consta solo en una nota añadida al registro | no |
+| oso-macfarlane-1864 | omisión | MEDIA: MacFarlane era el recolector, y el blog sitúa la muerte en otro lugar | no |
+| oso-macfarlane-1864 | ausencia | MEDIA: «nadie vio nada raro» excedía la fuente | no |
+| oso-macfarlane-1864 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| marozi-1931 | clasificación | MEDIA: el resumen del estudio no aclara si la muestra es de la piel o del cráneo | no |
+| marozi-1931 | omisión | MEDIA: faltaban el tamaño y la melena de los leones de Foran, y que «marozi» es una palabra kikuyu para «león» | no |
+| marozi-1931 | atribución | BAJA: el estudio es genético; no consta que sea del genoma entero | no |
+| marozi-1931 | visual | BAJA: la foto del zoológico de Berlín se publicó en 1908 y solo da contexto | no |
+| marozi-1931 | lectura | El lector ciego no corrió (sin credencial en la nube, 24 dic 2026); el orquestador releyó la prosa, sin hallazgos de comprensión | no |
+| davis-monthan-b36-1952 | omisión | MEDIA: la partida de los objetos difiere entre el informe de 1952 (uno gira y se detiene) y el relato de 1966; Hynek creía conservada solo una parte del informe | no |
+| davis-monthan-b36-1952 | cifra/hora | BAJA: el relato de 1966 sitúa el suceso en las horas previas al mediodía, no a una hora fija; fechas de las búsquedas de McDonald | no |
+| davis-monthan-b36-1952 | léxico/voz | BAJA: «a very mediocre memory» es memoria muy mediocre, no «mediocre» | no |
+| davis-monthan-b36-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| lake-city-tennessee-1955 | clasificación | ALTA: la base proponía estelas iluminadas por el Sol, que ninguna fuente sostiene; se retira y queda `sin_propuesta` | no |
+| lake-city-tennessee-1955 | omisión | MEDIA: el informe da alturas de 45° y 60°, juzga improbables estrellas y planetas, y la duración del capitán difiere entre teletipo (5–6 min) e informe (10 min) | no |
+| lake-city-tennessee-1955 | atribución | MEDIA: el civil de Alexandria vio dos objetos parecidos, no consta que fueran los mismos | no |
+| lake-city-tennessee-1955 | cifra/hora | BAJA: Oak Ridge queda a unos 23 km de la estación | no |
+| lake-city-tennessee-1955 | visual | MEDIA: la p. 14 del extracto alojado dejaba leer el empleo del testigo civil; tapado | no |
+| lake-city-tennessee-1955 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| wayne-city-illinois-1963 | atribución | ALTA: el informe dice «corresponding time» y que la Luna y Júpiter estaban donde el joven vio la luz; la ficha decía que el equipo los encontró al repetir la ruta | no |
+| wayne-city-illinois-1963 | omisión | ALTA: la hoja de viaje y la Luna baja de los días 9 y 10 limitan lo que el equipo pudo comprobar | no |
+| wayne-city-illinois-1963 | cifra/hora | MEDIA: el equipo llegó en la madrugada del sábado 10; la primera luz queda a unos 50° de la Luna | no |
+| wayne-city-illinois-1963 | atribución | MEDIA: según el informe, ella nunca vio el objeto como él lo describía | no |
+| wayne-city-illinois-1963 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| vins-sur-caramy-1957 | atribución | MEDIA: solo las dos mujeres se escondieron; la carta a Ohio del 25 de abril la firman Guieu y el director de Ouranos | no |
+| vins-sur-caramy-1957 | omisión | MEDIA: el contraespionaje desmintió a Guieu el 17 de abril que interviniera; no figuran en el legajo los informes de la gendarmería | no |
+| vins-sur-caramy-1957 | cifra/hora | BAJA: páginas del extracto y fecha de la respuesta de 1964 | no |
+| vins-sur-caramy-1957 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| bornholm-radar-1956 | cifra/hora | MEDIA: la nota a mano pone 21:10 donde el tercer aviso aclara que eran las 20:50; a las 21:10 cambiaron de rumbo | no |
+| bornholm-radar-1956 | omisión | MEDIA: la sección de misiles no los excluye, solo dice que no encajan con las pruebas estadounidenses | no |
+| bornholm-radar-1956 | clasificación | MEDIA: `adversaria` alta para una hipótesis que ninguna fuente propone: 0,12→0,06, a `mundano_natural` 0,78; probability sin cambio | no |
+| bornholm-radar-1956 | visual | BAJA: la p. 10 del extracto es la respuesta, no la consulta | no |
+| bornholm-radar-1956 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| marville-radar-1966 | omisión | ALTA: la señal apareció 55° a estribor (p. 23); en línea recta y con el rumbo anotado habría pasado a unos 37 km del caza, no por debajo | no |
+| marville-radar-1966 | omisión | BAJA: hojas de otros casos (globo del CNES, Cascade) dentro del mismo expediente, fuera del extracto | no |
+| marville-radar-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| challenger-megalodon-1875 | atribución | MEDIA: la intención de Tschernezky y la cifra de 24.267 años son de Greenfield; el museo de Londres no da motivos; los dientes recientes son de California y Baja California | no |
+| challenger-megalodon-1875 | cifra/hora | BAJA: la estación 285 es ocho días posterior; hubo dientes también en el Atlántico | no |
+| challenger-megalodon-1875 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| picamaderos-arkansas-2004 | atribución | MEDIA: Collinson llama «best evidence» al blanco del lomo; «lo contó en internet» no tenía fuente: añadida la de Gallagher en Audubon | no |
+| picamaderos-arkansas-2004 | omisión | MEDIA: el plan de 2010 señala la confusión con la especie común como alternativa más probable | no |
+| picamaderos-arkansas-2004 | cifra/hora | BAJA: aleteos por segundo del video y de las filmaciones de Ohio | no |
+| picamaderos-arkansas-2004 | lugar | BAJA: longitud corregida a -91,24 | no |
+| picamaderos-arkansas-2004 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| ape-canyon-1924 | clasificación | ALTA: la clase cubre las piedras y las huellas, no los animales vistos de día; en Kelso se creía sinceros a los mineros | no |
+| ape-canyon-1924 | atribución | MEDIA: qué dijo Welch y qué dijo Huffman | no |
+| ape-canyon-1924 | omisión | MEDIA: el espíritu guía del folleto de 1967, las fotos del 19 de julio y la publicación de Patterson en 1966 | no |
+| ape-canyon-1924 | cifra/hora | BAJA: fecha de la noticia de los chicos del campamento (21 de julio) | no |
+| ape-canyon-1924 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| pauline-serpiente-marina-1875 | cifra/hora | ALTA: la declaración de 1877 dice «several feet» el día 13, no 40 pies | no |
+| pauline-serpiente-marina-1875 | atribución | ALTA: una explicación natural en la Illustrirte Zeitung de 1877 es anterior a la de Lee | no |
+| pauline-serpiente-marina-1875 | clasificación | MEDIA: Paxton no da ninguna causa por probada y dice que la forma encajaría mejor con una serpiente o anguila | no |
+| pauline-serpiente-marina-1875 | omisión | MEDIA: la versión del segundo oficial Landells (cuatro o cinco ballenas) y las dudas de Lee sobre la altura | no |
+| pauline-serpiente-marina-1875 | ausencia | BAJA: «pocos relatos tienen tantos firmantes» sin fuente; se quita | no |
+| pauline-serpiente-marina-1875 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| kirksville-radar-1952 | omisión | ALTA: el operador del tercer objeto dijo que la otra unidad, «Reject», no lo seguía | no |
+| kirksville-radar-1952 | ausencia | MEDIA: «nadie vio nada» pasa a «no consta que nadie lo viera» | no |
+| kirksville-radar-1952 | cifra/hora | MEDIA: la velocidad en nudos es del informe, no de los operadores; una o dos señales el 23 de junio | no |
+| kirksville-radar-1952 | cifra/hora | BAJA: rumbos distintos del quinto objeto en el mensaje y en el informe | no |
+| kirksville-radar-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| dillon-montana-1949 | cifra/hora | ALTA: el viento en Dillon era del sureste, no del suroeste (flecha del parte) | no |
+| dillon-montana-1949 | omisión | MEDIA: el mapa del informe sitúa el aeropuerto a unas cuatro millas | no |
+| dillon-montana-1949 | cifra/hora | BAJA: dos fechas para el aviso inicial, 6 y 7 de abril | no |
+| dillon-montana-1949 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| mckinney-texas-1956 | omisión | MEDIA: los vientos hacia McKinney son los de 30.000 a 50.000 pies; más arriba podían ir al revés | no |
+| mckinney-texas-1956 | omisión | MEDIA: el observador creía que el objeto estaba al menos a 100 millas de altura | no |
+| mckinney-texas-1956 | cifra/hora | MEDIA: la separación de 7 grados con Venus no cuadra con las posiciones que dio; puesta del Sol a las 18:49 | no |
+| mckinney-texas-1956 | atribución | MEDIA: el dibujo es una copia hecha por el observador | no |
+| mckinney-texas-1956 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| hawai-reentrada-1966 | ausencia | MEDIA: la función del Longview y la unidad del teniente coronel no tenían fuente; se añaden dos | no |
+| hawai-reentrada-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| gaylesville-alabama-1966 | omisión | ALTA: el viento de superficie en Rome a la hora del suceso soplaba al este-sureste, contra la hipótesis de globos que la ficha sugería | no |
+| gaylesville-alabama-1966 | atribución | MEDIA: el cielo sin nubes es lo que contó el testigo; Rome anota tres octavos | no |
+| gaylesville-alabama-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| bunker-hill-base-1959 | cifra/hora | ALTA: la hora y la distancia de la nota a mano admiten dos lecturas (12:00 o 17:00; 20 o 70 millas) | no |
+| bunker-hill-base-1959 | léxico/voz | BAJA: «no tuvo dudas» y «se buscó a medias» iban más allá del expediente | no |
+| bunker-hill-base-1959 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| kellas-gato-negro-1984 | atribución | MEDIA: el «les daba la razón» de Shuker era sobre los avisos, no sobre los guardas | no |
+| kellas-gato-negro-1984 | omisión | MEDIA: Frank Turk coincidió con el museo en el gato montés negro | no |
+| kellas-gato-negro-1984 | atribución | MEDIA: se quita un manual consultado solo en fragmentos de búsqueda | no |
+| kellas-gato-negro-1984 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| kongamato-melland-1923 | atribución | MEDIA: la duda de los informantes abarca la piel y los dientes; Pitman se conoce por un blog | no |
+| kongamato-melland-1923 | omisión | MEDIA: Melland no aplicó al kongamato la objeción de las huellas; el avistamiento de Brown de 1956 | no |
+| kongamato-melland-1923 | cifra/hora | MEDIA: coordenadas del pantano de Jiundu | no |
+| kongamato-melland-1923 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| van-meter-visitante-1903 | atribución | ALTA: la carta de 1903 se conoce por lo que cita Smith, y decía «parece que» el diario la fabricó | no |
+| van-meter-visitante-1903 | omisión | MEDIA: el diario llamó a la central para preguntar por el supuesto autor | no |
+| van-meter-visitante-1903 | atribución | MEDIA: la razón de los autores del libro la da Smith, no el libro | no |
+| van-meter-visitante-1903 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| bear-lake-monstruo-1868 | omisión | ALTA: el diario descartó la ilusión óptica y creyó que los testigos vieron «algo notable» | no |
+| bear-lake-monstruo-1868 | atribución | ALTA: la confesión se conoce de segunda mano, por el biógrafo de Rich | no |
+| bear-lake-monstruo-1868 | clasificación | MEDIA: la carta no «hizo ver cosas»: había avistamientos contados antes | no |
+| bear-lake-monstruo-1868 | cifra/hora | MEDIA: la velocidad de locomotora era del primer animal; 35 yardas, no 35 metros | no |
+| bear-lake-monstruo-1868 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |

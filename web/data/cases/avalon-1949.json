@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/avalon-1949-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Fuerza Aérea de EE. UU., Project Blue Book (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, Project Blue Book (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D181_Unresolved_UAP_Report_Catalina_Island-1949.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D181 — Tarjeta de Blue Book, ficha de control y carta de Percy E. Mackey a Kenneth Arnold",

@@ -113,6 +113,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/seoul-blue-house-1976-portada.jpg",
+      "type": "image",
+      "title": "Cable de la embajada en Seúl, 15 de octubre de 1976",
+      "title_en": "Cable from the embassy in Seoul, October 15, 1976",
+      "source": "US Department of State, Central Foreign Policy Files 1973–79 (NARA RG 59), telegramas 1976STATE255220 y 1976SEOUL08287; texto tomado de WikiLeaks PlusD",
+      "source_en": "US Department of State, Central Foreign Policy Files 1973–79 (NARA RG 59), telegrams 1976STATE255220 and 1976SEOUL08287; text taken from WikiLeaks PlusD",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/seoul-blue-house-1976-state-cables.pdf",
       "type": "pdf",
       "title": "Cables del Departamento de Estado de EE. UU. sobre el fuego antiaéreo en Seúl (14 y 15 de octubre de 1976)",
@@ -123,18 +133,6 @@
       "source_en": "US Department of State, Central Foreign Policy Files 1973–79 (NARA RG 59), telegrams 1976STATE255220 and 1976SEOUL08287; text taken from WikiLeaks PlusD",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://wikileaks.org/plusd/cables/1976SEOUL08287_b.html"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/seoul-blue-house-1976-context.jpg",
-      "type": "image",
-      "title": "Contexto · la Casa Azul (Cheong Wa Dae), Seúl",
-      "title_en": "Context · the Blue House (Cheong Wa Dae), Seoul",
-      "source": "Blue House Seoul 3.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABlue%20House%20Seoul%203.jpg",
-      "description": "Fotografía actual de los edificios principales de la Casa Azul (Cheong Wa Dae), en Seúl, residencia y oficina del presidente surcoreano en 1976. El espacio aéreo restringido sobre este recinto es el que las baterías antiaéreas defendían la noche del 14 de octubre de 1976.",
-      "description_en": "Present-day photograph of the main buildings of the Blue House (Cheong Wa Dae) in Seoul, the South Korean president's residence and office in 1976. The restricted airspace over this compound is what the anti-aircraft batteries were guarding on the night of October 14, 1976."
     }
   ],
   "misidSubtype": "aeronave",

@@ -94,6 +94,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/nuccetelli-vandenberg-2003-portada.jpg",
+      "type": "image",
+      "title": "Testimonio escrito de Nuccetelli sobre el cuadrado rojo",
+      "title_en": "Nuccetelli's written testimony on the red square",
+      "source": "Cámara de Representantes de EE. UU.",
+      "source_en": "U.S. House of Representatives",
+      "license": "Documento oficial · Cámara de Representantes de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/nuccetelli-written-testimony-2025.pdf",
       "type": "pdf",
       "title": "Testimonio escrito de Jeffrey Nuccetelli ante el Comité de Supervisión de la Cámara (9 sep 2025, 3 págs.)",

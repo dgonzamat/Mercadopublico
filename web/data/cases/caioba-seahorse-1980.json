@@ -87,6 +87,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/caioba-seahorse-1980-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del objeto según el capitán del remolcador",
+      "title_en": "Drawing of the object as described by the tug's captain",
+      "source": "Arquivo Nacional (Brasil), ARX.0.0.201",
+      "source_en": "Arquivo Nacional (Brazil), ARX.0.0.201",
+      "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/caioba-seahorse-1980-relatorio-clfbi.pdf",
       "type": "pdf",
       "title": "Informe de la Fuerza Aérea sobre el remolcador Caioba Seahorse (Natal, 1980), extracto de 36 de sus 43 págs., con declaraciones y dibujos de los testigos",

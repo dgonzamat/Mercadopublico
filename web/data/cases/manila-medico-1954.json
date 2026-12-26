@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/manila-medico-1954-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/manila-medico-1954-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Manila, noviembre de 1954: tarjeta, informe IR-359-54 y dos croquis",

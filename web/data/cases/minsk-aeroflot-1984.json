@@ -90,16 +90,16 @@
       "source_en": "CIA Reading Room, document 0005516658, via archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/minsk-aeroflot-1984-context.jpg",
+      "src": "/pursue/minsk-aeroflot-1984-esquema.png",
+      "src_en": "/pursue/minsk-aeroflot-1984-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un Tupolev Tu-134 de Aeroflot, el tipo de avión del caso Minsk",
-      "title_en": "Context · an Aeroflot Tupolev Tu-134, the aircraft type of the Minsk case",
-      "source": "MercerMJ Aeroflot Tupolev Tu-134 (8664128490).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMercerMJ%20Aeroflot%20Tupolev%20Tu-134%20(8664128490).jpg",
-      "description": "Un Tupolev Tu-134 con los colores y el rótulo de Aeroflot rodando por una pista, en una foto de archivo. Es el mismo tipo de avión que el vuelo 8352, no ese avión.",
-      "description_en": "A Tupolev Tu-134 in Aeroflot colors and lettering rolling along a runway, in an archive photograph. It is the same type of aircraft as flight 8352, not that aircraft."
+      "role": "contexto",
+      "title": "Ilustración · La tripulación vio una luz que lanzaba haces y cambiaba de forma",
+      "title_en": "Illustration · The crew saw a light that cast beams and changed shape",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

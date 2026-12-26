@@ -80,6 +80,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/brown-mountain-lights-1913-portada.jpg",
+      "type": "image",
+      "title": "Mapa del Servicio Geológico con el origen de las luces",
+      "title_en": "U.S. Geological Survey map showing where the lights came from",
+      "source": "U.S. Geological Survey, Circular 646 (1971), pubs.usgs.gov",
+      "license": "Dominio público (obra del Gobierno de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/brown-mountain-lights-1913-usgs-circular-646.pdf",
       "type": "pdf",
       "title": "Mansfield, «Origin of the Brown Mountain Light in North Carolina» · USGS Circular 646 (extracto)",
@@ -90,18 +99,6 @@
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://pubs.usgs.gov/circ/1971/0646/report.pdf",
       "page": 6
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/brown-mountain-lights-1913-context.png",
-      "type": "image",
-      "title": "Contexto · Brown Mountain (Carolina del Norte), donde aparecen las 'luces' recurrentes",
-      "title_en": "Context · Brown Mountain (North Carolina), where the recurring 'lights' appear",
-      "source": "Brown mountain trails.png · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABrown%20mountain%20trails.png",
-      "description": "Mapa topográfico de senderos de Brown Mountain, en Carolina del Norte, con las curvas de nivel, los arroyos, la cresta de Brown Mountain y el límite del condado de Burke. Sirve para situar la cresta sobre la que se ven las luces.",
-      "description_en": "Topographic trail map of Brown Mountain, North Carolina, showing contour lines, streams, Brown Mountain Ridge and the Burke County line. It locates the ridge over which the lights are seen."
     }
   ],
   "misidSubtype": "luces_tierra",

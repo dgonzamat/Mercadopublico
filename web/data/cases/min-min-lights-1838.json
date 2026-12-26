@@ -82,20 +82,6 @@
       "note_en": "Cites as the earliest written account a passage from \"Six Months in South Australia\" (T. Horton James, 1838, pp. 201-202) and corrects it in an added note: it took place in eastern Victoria, about 1,500 km south of Min Min, and is not associated with the light."
     }
   ],
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/min-min-lights-1838-context.jpg",
-      "type": "image",
-      "title": "Contexto · Boulia (Queensland), en el Channel Country de las luces Min Min",
-      "title_en": "Context · Boulia (Queensland), in the Channel Country of the Min Min lights",
-      "source": "Good Shepherd Catholic Church, Boulia, 2019.jpg · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AGood%20Shepherd%20Catholic%20Church%2C%20Boulia%2C%202019.jpg",
-      "description": "Fachada de una iglesia católica de madera blanca (Good Shepherd Catholic Church) en Boulia, Queensland. Es una imagen de contexto del lugar, no un registro de la luz.",
-      "description_en": "Front of a white wooden Catholic church (Good Shepherd Catholic Church) in Boulia, Queensland. It is a context image of the place, not a record of the light."
-    }
-  ],
   "objectDetail": "optico",
   "classBasis": {
     "es": "Jack Pettigrew explica la luz Min Min como un espejismo de tipo Fata Morgana: según su artículo, «pueden intervenir fuentes de luz tanto naturales como artificiales», y muchas de sus propiedades extrañas «se explican por las condiciones ópticas inusuales de la Fata Morgana». En la entrevista con ABC Science dijo que las luces son «un espejismo invertido de fuentes de luz que están, en algunos casos, a cientos de kilómetros más allá del horizonte». La clase cubre las luces observadas; la tradición anterior es otra capa.",
@@ -104,5 +90,19 @@
     "source_en": "J. D. Pettigrew, “The Min Min light and the Fata Morgana,” Clinical and Experimental Optometry 86(2) (2003) 109-120; ABC Science, “Mystery of the Min Min lights explained” (28 Mar 2003)",
     "url": "https://www.abc.net.au/science/archive/articles/2003/03/28/818193.htm"
   },
-  "evidenceReviewed": "2026-10-03"
+  "evidenceReviewed": "2026-10-03",
+  "documents": [
+    {
+      "src": "/pursue/min-min-lights-1838-esquema.png",
+      "src_en": "/pursue/min-min-lights-1838-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Viajeros de Queensland cuentan que una luz los sigue y no se deja alcanzar",
+      "title_en": "Illustration · Travelers in Queensland tell of a light that follows them, always out of reach",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

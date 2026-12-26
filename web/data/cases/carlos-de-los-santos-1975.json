@@ -92,16 +92,16 @@
       "source": "APRO · Archives for the Unexplained (archive.org)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/carlos-de-los-santos-1975-context.jpg",
+      "src": "/pursue/carlos-de-los-santos-1975-esquema.png",
+      "src_en": "/pursue/carlos-de-los-santos-1975-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el aeropuerto internacional de Ciudad de México",
-      "title_en": "Context · Mexico City International Airport",
-      "source": "Aeropuerto Internacional Benito Juárez.jpg · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAeropuerto%20Internacional%20Benito%20Ju%C3%A1rez.jpg",
-      "description": "Fotografía reciente, no de 1975, del Aeropuerto Internacional Benito Juárez visto a distancia entre los edificios de Ciudad de México, con aviones comerciales en las pistas y bruma sobre la ciudad. Es el aeropuerto en el que aterrizó De los Santos; no muestra el suceso.",
-      "description_en": "A recent photograph, not from 1975, of Benito Juárez International Airport seen from a distance among the buildings of Mexico City, with airliners on the runways and haze over the city. It is the airport where De los Santos landed; it does not show the event."
+      "role": "contexto",
+      "title": "Ilustración · la avioneta y los tres discos del relato",
+      "title_en": "Illustration · the small plane and the three discs in the account",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "objectDetail": "medica",

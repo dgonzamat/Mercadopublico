@@ -84,16 +84,13 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/gorman-dogfight-1948-context.jpg",
+      "role": "documento",
+      "src": "/pursue/gorman-dogfight-1948-portada.jpg",
       "type": "image",
-      "title": "Contexto · un P-51 Mustang, el tipo de caza del 'dogfight' de Gorman",
-      "title_en": "Context · a P-51 Mustang, the fighter type of the Gorman dogfight",
-      "source": "P-51 Mustang edit1.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AP-51%20Mustang%20edit1.jpg",
-      "description": "Un P-51 Mustang, el tipo de caza que pilotaba Gorman (en 1948 ya se designaba F-51). Imagen de contexto: no es el avión del suceso ni muestra la luz.",
-      "description_en": "A P-51 Mustang, the type of fighter Gorman flew (by 1948 it was designated F-51). Context image: it is not the aircraft involved and does not show the light."
+      "title": "Ficha de la Fuerza Aérea sobre el caso, 1 de octubre de 1948",
+      "title_en": "Air Force checklist on the case, October 1, 1948",
+      "source": "Department of War / USAF (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
     },
     {
       "role": "documento",

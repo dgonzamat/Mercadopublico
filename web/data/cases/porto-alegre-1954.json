@@ -39,6 +39,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/porto-alegre-1954-portada.jpg",
+      "type": "image",
+      "title": "El relato del mayor brasileño en el informe",
+      "title_en": "The Brazilian major's account in the report",
+      "source": "Project Blue Book, legajo 1954-12-6962652 «Porto Alegre, Brazil», espejo en archive.org · pp. 1–3",
+      "source_en": "Project Blue Book, file 1954-12-6962652 \"Porto Alegre, Brazil,\" archive.org mirror · pp. 1–3",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/porto-alegre-1954-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1954-12-6962652-PortoAlegre-Brazil",

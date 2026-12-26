@@ -79,16 +79,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/petrozavodsk-1977-context.jpg",
+      "src": "/pursue/petrozavodsk-1977-esquema.png",
+      "src_en": "/pursue/petrozavodsk-1977-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Petrozavodsk (Carelia), donde se vio el fenómeno de la 'medusa'",
-      "title_en": "Context · Petrozavodsk (Karelia), where the 'jellyfish' phenomenon was seen",
-      "source": "Petrozavodsk Bay (2).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APetrozavodsk%20Bay%20(2).jpg",
-      "description": "Vista aérea actual de la ribera de Petrozavodsk, capital de Karelia, la ciudad sobre la que se vio el fenómeno de 1977. Es una foto de contexto del lugar, no del suceso.",
-      "description_en": "A present-day aerial view of the Petrozavodsk waterfront, capital of Karelia, the city over which the 1977 phenomenon was seen. It is a context photo of the place, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · la «medusa» luminosa sobre Petrozavodsk",
+      "title_en": "Illustration · the glowing “jellyfish” over Petrozavodsk",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     },
     {
       "role": "documento",

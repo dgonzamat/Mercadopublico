@@ -95,6 +95,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ilkley-moor-1987-portada.jpg",
+      "type": "image",
+      "title": "Respuesta del Ministerio de Defensa británico sobre Ilkley, julio de 1988",
+      "title_en": "British Ministry of Defence reply about Ilkley, July 1988",
+      "source": "The National Archives (Reino Unido), DEFE 24/1931",
+      "source_en": "The National Archives (UK), DEFE 24/1931",
+      "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/ilkley-moor-1987-defe24-1931.pdf",
       "type": "pdf",
       "title": "Expediente DEFE 24/1931: respuestas del Ministerio de Defensa a MUFORA sobre el caso de Ilkley (julio, octubre y diciembre de 1988)",
@@ -127,16 +137,6 @@
       "description_en": "Article by Jenny Randles in the British UFO Research Association's magazine. It says the case reached her in a letter of December 3, 1987 from a former police officer who claimed to have photographed a landed UFO and a small entity on Ilkley Moor two days earlier; that the witness gave the negative to the group DIGAP; and that Peter Hough arranged photo analysis by three sources, Kodak among them, studies of the compass and the site by university departments, and a clinical psychologist's evaluation with hypnosis. It concludes that the photo's nature has been neither proved nor disproved and that the witness seems sincere.",
       "source": "UFO Times n.º 4 (BUFORA, noviembre de 1989), págs. 6-9; copia en archive.org",
       "source_en": "UFO Times no. 4 (BUFORA, November 1989), pp. 6-9; copy on archive.org"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/ilkley-moor-1987-context.jpg",
-      "type": "image",
-      "title": "Contexto · Ilkley Moor (West Yorkshire, Inglaterra)",
-      "title_en": "Context · Ilkley Moor (West Yorkshire, England)",
-      "source": "Stream on Ilkley Moor.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AStream%20on%20Ilkley%20Moor.jpg"
     }
   ],
   "misidSubtype": "luces_tierra",

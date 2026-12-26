@@ -41,6 +41,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/avalon-1955-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso, marzo de 1955",
+      "title_en": "The case card, March 1955",
+      "source": "Fuerza Aérea de EE. UU., Project Blue Book y 670.º Escuadrón de Control y Alerta Aérea (PURSUE Release 07; repetido como DOW-UAP-D209 en el Release 08)",
+      "source_en": "U.S. Air Force, Project Blue Book and 670th Aircraft Control and Warning Squadron (PURSUE Release 07; repeated as DOW-UAP-D209 in Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D177_Unresolved_UAP_Report_Catalina_Island-1955.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D177 — Tarjetas de Blue Book y télex del 670.º Escuadrón de Control y Alerta Aérea, San Pedro",

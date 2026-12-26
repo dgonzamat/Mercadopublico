@@ -63,6 +63,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/karachi-1952-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en Blue Book, diciembre de 1952",
+      "title_en": "The case summary in Blue Book, December 1952",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-karachi-1952.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Karachi (diciembre de 1952): ficha y resumen de inteligencia de las Fuerzas Aéreas del Lejano Oriente, 6 págs.",

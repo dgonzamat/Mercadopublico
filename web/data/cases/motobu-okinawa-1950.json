@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/motobu-okinawa-1950-portada.jpg",
+      "type": "image",
+      "title": "Informe sobre la detección de radar del 27 de marzo de 1950",
+      "title_en": "Report on the radar detection of March 27, 1950",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-motobu-okinawa-1950.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de la península de Motobu, Okinawa (marzo de 1950): tarjeta e informe IR-1-50 de la 20.ª Fuerza Aérea, 3 págs.",

@@ -78,18 +78,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/petorca-dabit-2018-magallanes.jpg",
-      "type": "image",
-      "title": "Contexto · las nubes de Magallanes sobre el cerro Tololo, en Chile",
-      "title_en": "Context · the Magellanic Clouds over Cerro Tololo, Chile",
-      "description": "La Gran y la Pequeña Nube de Magallanes sobre los telescopios del observatorio interamericano del cerro Tololo, en la región de Coquimbo. No es una imagen del suceso: muestra la referencia que el comandante del LXP337 dio, con reservas, al describir la ruta de los destellos («como la nube de Magallanes»), dos galaxias satélite de la Vía Láctea que se ven como manchas difusas en el cielo oscuro del centro y el norte de Chile.",
-      "description_en": "The Large and Small Magellanic Clouds over the telescopes of the Cerro Tololo Inter-American Observatory, in the Coquimbo region. It is not an image of the event: it shows the reference the captain of LXP337 gave, with a hedge, when describing the path of the flashes (\"like the Magellanic Cloud\"), two satellite galaxies of the Milky Way that appear as diffuse patches in the dark skies of central and northern Chile.",
-      "source": "Large and Small Magellanic Clouds over Cerro Tololo (noirlab2030c).jpg (CTIO/NOIRLab/NSF/AURA/H. Stockebrand) · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Large_and_Small_Magellanic_Clouds_over_Cerro_Tololo_(noirlab2030c).jpg"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2023/09/CASO-N%C2%B0792-12022018.pdf",
       "type": "link",
@@ -99,6 +87,18 @@
       "description_en": "Five-page report by the official anomalous aerial phenomena section. It transcribes the exchange between LXP337 and Santiago control, reconstructs the aircraft's descent, gathers the weather and a sky chart from DABIT, records the opinions of the Air Force and another adviser and narrows the origin to aerospace traffic or atmospheric luminescence. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/petorca-dabit-2018-esquema.png",
+      "src_en": "/pursue/petorca-dabit-2018-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El comandante vio destellos rojos que cruzaban a gran altura",
+      "title_en": "Illustration · The captain saw red flashes crossing at high altitude",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

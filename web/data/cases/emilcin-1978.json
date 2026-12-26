@@ -96,17 +96,19 @@
       "note_en": "Secondary: compilation by the Polish investigators (Blania-Bolnar, Wawrzonek, Bzowski and others) with the footprints found in the clearing and the account of the boy Adam Popiołek."
     }
   ],
+  "evidenceReviewed": "2026-10-03",
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/emilcin-1978-context.jpg",
+      "src": "/pursue/emilcin-1978-esquema.png",
+      "src_en": "/pursue/emilcin-1978-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el monumento OVNI de Emilcin (Polonia), que marca el caso de Jan Wolski",
-      "title_en": "Context · the Emilcin UFO monument (Poland), marking the Jan Wolski case",
-      "source": "IMG-230825481 EMILCIN in Poland UFO monument.jpg · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AIMG-230825481%20EMILCIN%20in%20Poland%20UFO%20monument.jpg"
+      "role": "contexto",
+      "title": "Ilustración · Un granjero polaco contó que dos seres subieron a su carro",
+      "title_en": "Illustration · A Polish farmer said two beings climbed onto his cart",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
-  ],
-  "evidenceReviewed": "2026-10-03"
+  ]
 }

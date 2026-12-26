@@ -39,6 +39,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/fbi-multiple-red-lights-2026-portada.jpg",
+      "type": "image",
+      "title": "Recreación digital del FBI; no es una foto",
+      "title_en": "FBI digital re-creation; not a photograph",
+      "source": "Federal Bureau of Investigation (PURSUE Release 05)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/FBI-UAP-D037_FD-302_Multiple-Red-Lights_2026.pdf",
       "type": "pdf",
       "title": "FBI-UAP-D037 — FD-302, testimonio del testigo principal (entrevista presencial)",

@@ -140,18 +140,6 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/lake-huron-2023-context.jpg",
-      "type": "image",
-      "title": "Contexto · el lago Hurón, sobre el que un F-16 derribó un objeto en febrero de 2023",
-      "title_en": "Context · Lake Huron, over which an F-16 shot down an object in February 2023",
-      "source": "Lake Huron in winter.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALake%20Huron%20in%20winter.jpg",
-      "description": "Fotografía del lago Hurón tomada desde el espacio, con nieve y hielo en sus orillas. Es una imagen de contexto del lugar, no del suceso: el objeto cayó en lo que se creía el lado canadiense del lago, en aguas muy profundas, y nunca se recuperó.",
-      "description_en": "Photograph of Lake Huron taken from space, with snow and ice along its shores. It is a context image of the place, not of the event: the object came down in what was believed to be the Canadian side of the lake, in very deep water, and was never recovered."
-    },
-    {
       "role": "prueba",
       "src": "https://www.dvidshub.net/video/embed/1007784",
       "type": "video",

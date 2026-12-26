@@ -82,6 +82,18 @@
       "fallbackUrl": "https://wikileaks.org/plusd/cables/1979KUWAIT00486_e.html",
       "description": "Telegrama sin clasificar de la Embajada de EE. UU. en Kuwait al Departamento de Estado, del 29 de enero de 1979, firmado por el embajador Frank Maestrone, con copia a la Secretaría de Defensa, el mando europeo, la NASA, la CIA y la NSA, entre otros. Resume el informe de la comisión del KISR (ocho avistamientos entre noviembre y el 14 de diciembre; rechaza el espionaje), cita a su representante, Ratib Abu Id, recoge el testimonio de un alto directivo de la Kuwait Oil Company sobre el apagado y el rearranque solos del bombeo, la especulación local sobre helicópteros o aerodeslizadores que salían de Irán, y que la defensa aérea no reaccionó porque esa noche estaba cerrada. Transcripción literal de la copia de WikiLeaks PlusD, sin las marcas repetidas de revisión; desclasificado el 20 de marzo de 2014. Documento del gobierno federal de EE. UU., de dominio público.",
       "description_en": "Unclassified telegram from the U.S. Embassy in Kuwait to the State Department, dated January 29, 1979 and signed by Ambassador Frank Maestrone, copied to the Secretary of Defense, the European Command, NASA, the CIA and the NSA, among others. It summarizes the KISR committee report (eight sightings between November and December 14; espionage rejected), quotes its representative, Ratib Abu Id, records a senior Kuwait Oil Company official's account of the pumping shutting down and restarting by itself, local speculation about helicopters or hovercraft coming out of Iran, and that the air defense did not react because it was closed down for the night. Verbatim transcription of the WikiLeaks PlusD copy, without the repeated review markings; declassified on March 20, 2014. A U.S. federal government document in the public domain."
+    },
+    {
+      "src": "/pursue/kuwait-oil-fields-1978-esquema.png",
+      "src_en": "/pursue/kuwait-oil-fields-1978-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · el objeto que describieron los técnicos en el campo petrolero",
+      "title_en": "Illustration · the object the technicians described in the oil field",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

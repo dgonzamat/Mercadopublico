@@ -44,6 +44,20 @@ export function withLeadImage(v: ReturnType<typeof caseVisuals>) {
   return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };
 }
 
+/** Lo mismo para un caso UAP: lo real va antes que el dibujo (decisión del dueño,
+ *  26 dic 2026). Abre la imagen que registra el suceso; si no hay ninguna prueba,
+ *  la de un documento del caso; y solo a falta de las dos, el dibujo hecho con
+ *  código. No abre nunca una foto de contexto, ni un documento con
+ *  `lead: false` (una carátula en blanco). */
+export function withCaseLeadImage(v: ReturnType<typeof caseVisuals>) {
+  const image = (d: DocEmbed) => d.type === "image";
+  const lead = v.top.find(image)
+    ?? (v.top.length ? undefined : v.paper.find((d) => image(d) && d.lead !== false))
+    ?? v.context.find((d) => /-esquema\.png$/.test(d.src));
+  const rest = (list: DocEmbed[]) => list.filter((d) => d !== lead);
+  return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };
+}
+
 /** Imagen que identifica la ficha fuera del sitio: la tarjeta al compartirla
  *  (og:image) y la `image` del JSON-LD. Es la primera imagen de mapa de bits
  *  que registra el suceso o es un documento del caso; nunca una de contexto

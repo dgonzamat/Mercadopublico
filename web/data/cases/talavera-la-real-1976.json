@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/talavera-la-real-1976-portada.jpg",
+      "type": "image",
+      "title": "Resumen del caso en el expediente del Mando Operativo Aéreo",
+      "title_en": "Case summary in the Spanish Air Operations Command file",
+      "source": "Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
+      "source_en": "Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/talavera-la-real-1976-expediente-761112.pdf",
       "type": "pdf",
       "title": "Expediente 761112 del Mando Operativo Aéreo, «Avistamiento de fenómenos extraños en la base aérea de Talavera» (desclasificado en 1996), extracto de 10 págs.",
@@ -111,16 +121,6 @@
       "source_en": "Source: Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
       "license": "CC BY 4.0",
       "fallbackUrl": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/consulta/busqueda_referencia.do?campo=idtitulo&idValor=395902"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/talavera-la-real-1976-context.jpg",
-      "type": "image",
-      "title": "Contexto · Talavera la Real (Badajoz, España)",
-      "title_en": "Context · Talavera la Real (Badajoz, Spain)",
-      "source": "Base Aerea - Talavera la Real.JPG · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABase%20Aerea%20-%20Talavera%20la%20Real.JPG"
     }
   ],
   "evidenceReviewed": "2026-11-10"

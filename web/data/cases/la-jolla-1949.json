@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/la-jolla-1949-portada.jpg",
+      "type": "image",
+      "title": "Lo que contó la testigo, 17 de junio de 1949",
+      "title_en": "What the witness reported, June 17, 1949",
+      "source": "Departamento de Guerra de EE. UU. — PURSUE, entrega 08 (DOW-UAP-D213)",
+      "source_en": "U.S. Department of War — PURSUE, Release 08 (DOW-UAP-D213)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D213-Unresolved_UAP_Report_California-1949.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D213 — Memorando de la OSI sobre la testigo de La Jolla y legajo del caso 372 (La Jolla y Glendale), 1949",

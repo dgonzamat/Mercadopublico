@@ -109,16 +109,16 @@
       "source": "GEIPAN · Centre national d'études spatiales (CNES)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/france-wave-1990-context.jpg",
+      "src": "/pursue/france-wave-1990-esquema.png",
+      "src_en": "/pursue/france-wave-1990-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la Gendarmería francesa, que recopiló los reportes de la oleada del 5-nov-1990",
-      "title_en": "Context · the French Gendarmerie, which gathered the reports of the 5 Nov 1990 wave",
-      "source": "Gendarmerie-Nationale-Dinan-byRundvald.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AGendarmerie-Nationale-Dinan-byRundvald.jpg",
-      "description": "Fotografía de un cuartel de la Gendarmería Nacional francesa, en Dinan (Bretaña). Las brigadas de la gendarmería levantaron las 233 actas de testigos que reunió el SEPRA. Es una imagen de contexto, no un registro del suceso.",
-      "description_en": "Photograph of a French National Gendarmerie station in Dinan, Brittany. Gendarmerie brigades drew up the 233 witness reports that SEPRA gathered. It is a context image, not a record of the event."
+      "role": "contexto",
+      "title": "Ilustración · Francia vio pasar un «triángulo»: eran restos de un cohete al reentrar",
+      "title_en": "Illustration · France saw a “triangle” go by: it was a rocket stage reentering",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

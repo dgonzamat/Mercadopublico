@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/palos-verdes-1965-portada.jpg",
+      "type": "image",
+      "title": "El reporte recibido por la Fuerza Aérea, agosto de 1965",
+      "title_en": "The report received by the Air Force, August 1965",
+      "source": "Fuerza Aérea de EE. UU., Project Blue Book, División de Sistemas Espaciales y 6592.º Grupo de Apoyo (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, Project Blue Book, Space Systems Division and 6592d Support Group (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D208-Unresolved_UAP_Report_California-1965.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D208 — Expediente de Blue Book del avistamiento de Palos Verdes, 8 de agosto de 1965",

@@ -72,18 +72,6 @@
     "nohumano_abierto": 0.06,
     "indet": 0.31
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/fh227-pluna-1975-context.jpg",
-      "type": "image",
-      "title": "Contexto · un Fairchild F-27, del tipo del avión de PLUNA escoltado por la luz",
-      "title_en": "Context · a Fairchild F-27, the type of the PLUNA aircraft escorted by the light",
-      "source": "2024 Milwaukee Air and Water Show 059 (United States Army Golden Knights Parachute Team Fokker F27 Friendship).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3A2024%20Milwaukee%20Air%20and%20Water%20Show%20059%20(United%20States%20Army%20Golden%20Knights%20Parachute%20Team%20Fokker%20F27%20Friendship).jpg"
-    }
-  ],
   "misidSubtype": "astronomico",
   "objectDetail": "planeta_estrella",
   "classBasis": {
@@ -93,5 +81,19 @@
     "source_en": "Juan Carlos Victorio, Misterios del Aire (May 19, 2014)",
     "url": "http://misteriosdelaire.blogspot.com/2014/05/incidente-ovni-de-un-avion-militar.html"
   },
-  "evidenceReviewed": "2026-09-29"
+  "evidenceReviewed": "2026-09-29",
+  "documents": [
+    {
+      "src": "/pursue/fh227-pluna-1975-esquema.png",
+      "src_en": "/pursue/fh227-pluna-1975-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El piloto vio una luz que subió a su altura y acompañó al avión",
+      "title_en": "Illustration · The pilot saw a light climb to his altitude and keep pace with the plane",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

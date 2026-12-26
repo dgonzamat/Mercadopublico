@@ -141,16 +141,16 @@
       "fallbackUrl": "https://www.nrc.gov/docs/ML2117/ML21179A021.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/hudson-valley-1983-context.jpg",
+      "src": "/pursue/hudson-valley-1983-esquema.png",
+      "src_en": "/pursue/hudson-valley-1983-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el valle del Hudson (Nueva York), escenario de la oleada del 'Boomerang'",
-      "title_en": "Context · the Hudson Valley (New York), scene of the 'Boomerang' wave",
-      "source": "Entrance to Highlands, Hudson River, by Deloss Barnum.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AEntrance%20to%20Highlands%2C%20Hudson%20River%2C%20by%20Deloss%20Barnum.jpg",
-      "description": "Tarjeta estereoscópica del fotógrafo Deloss Barnum, «Entrance to Highlands, Hudson River»: la entrada a las Highlands del río Hudson. Es una imagen del paisaje del valle, sin relación directa con los avistamientos.",
-      "description_en": "Stereograph card by photographer Deloss Barnum, \"Entrance to Highlands, Hudson River\": the entrance to the Hudson River Highlands. It is an image of the valley's landscape, with no direct connection to the sightings."
+      "role": "contexto",
+      "title": "Ilustración · el bumerán de luces sobre el valle",
+      "title_en": "Illustration · the boomerang of lights over the valley",
+      "description": "Los vecinos hablaban de una V o un bumerán con luces de colores. La cantidad de luces y sus colores son esquemáticos.",
+      "description_en": "Residents spoke of a V or boomerang with colored lights. The number of lights and their colors are schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

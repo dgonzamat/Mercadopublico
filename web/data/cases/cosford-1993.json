@@ -79,6 +79,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/cosford-1993-portada.jpg",
+      "type": "image",
+      "title": "Informe de la Policía de la RAF en Cosford, marzo de 1993",
+      "title_en": "RAF Police report from Cosford, March 1993",
+      "source": "The National Archives (Reino Unido), DEFE 24/2086",
+      "source_en": "The National Archives (UK), DEFE 24/2086",
+      "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/cosford-1993-defe24-2086.pdf",
       "type": "pdf",
       "title": "Expediente DEFE 24/2086: informe de la Policía de la RAF en Cosford y minutas de Sec(AS)2a del 16 y el 22 de abril de 1993",
@@ -89,18 +99,6 @@
       "source_en": "The National Archives (UK), DEFE 24/2086, pp. 57-58, 75-76 and 52-53 of the PDF; digital copy on archive.org (BritishUFOFiles)",
       "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)",
       "fallbackUrl": "https://discovery.nationalarchives.gov.uk/details/r/C11511541"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/cosford-1993-context.jpg",
-      "type": "image",
-      "title": "Contexto · RAF Cosford (Shropshire, Inglaterra)",
-      "title_en": "Context · RAF Cosford (Shropshire, England)",
-      "source": "RAF Cosford - Vickers VC10 - geograph.org.uk - 5047934.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ARAF%20Cosford%20-%20Vickers%20VC10%20-%20geograph.org.uk%20-%205047934.jpg",
-      "description": "Un avión Vickers VC10 en RAF Cosford, la base de Shropshire donde una patrulla de la Policía de la RAF vio pasar dos luces la madrugada del 31 de marzo de 1993. Es una imagen del lugar, no del suceso.",
-      "description_en": "A Vickers VC10 aircraft at RAF Cosford, the Shropshire base where an RAF Police patrol saw two lights pass in the early hours of March 31, 1993. It is an image of the place, not of the event."
     }
   ],
   "misidSubtype": "espacial",

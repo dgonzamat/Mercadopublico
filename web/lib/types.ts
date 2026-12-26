@@ -79,6 +79,7 @@ export interface CaseDocument {
  * La segunda excepción (nov 2026, decisión del dueño) es el reproductor oficial
  * de Facebook, solo para el video original del testigo cuando es el único
  * registro del suceso (`components/FacebookVideo.tsx`, que lo carga al pulsar).
+ * El mismo componente sirve el de X y, desde dic 2026, el de YouTube.
  */
 /**
  * Papel de un elemento visual en la ficha, y lo único que decide dónde se
@@ -94,7 +95,11 @@ export type VisualRole = "prueba" | "documento" | "contexto";
 
 export interface DocEmbed {
   src: string;
+  /** Versión inglesa de una imagen con texto propio (los esquemas hechos con código). */
+  src_en?: string;
   role?: VisualRole;
+  /** `false`: documento que no debe abrir la ficha (una carátula en blanco). */
+  lead?: false;
   /** "link": documento sin copia embebible (solo existe en el sitio del
    *  emisor o en Commons). Se muestra como tarjeta con su descripción y un
    *  enlace al original; no cuenta como visual del caso. */

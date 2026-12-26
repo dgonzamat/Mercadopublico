@@ -72,19 +72,19 @@
     "nohumano_abierto": 0.08,
     "indet": 0.56
   },
+  "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/west-freugh-1957-context.jpg",
+      "src": "/pursue/west-freugh-1957-esquema.png",
+      "src_en": "/pursue/west-freugh-1957-esquema-en.png",
       "type": "image",
-      "title": "Contexto · RAF West Freugh (Escocia)",
-      "title_en": "Context · RAF West Freugh (Scotland)",
-      "source": "West Freugh Airfield - geograph.org.uk - 434249.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWest%20Freugh%20Airfield%20-%20geograph.org.uk%20-%20434249.jpg",
-      "description": "Las cúpulas blancas que protegen antenas de radar en RAF West Freugh, en el suroeste de Escocia, sede de la unidad de pruebas de bombardeo cuyos radares siguieron el objeto en abril de 1957. Fotografía de contexto del lugar, no del suceso.",
-      "description_en": "The white domes protecting radar antennas at RAF West Freugh, in south-west Scotland, home of the bombing trials unit whose radars tracked the object in April 1957. A context photograph of the place, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · Tres radares siguieron durante 36 minutos el mismo objeto",
+      "title_en": "Illustration · Three radars tracked the same object for 36 minutes",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
-  ],
-  "evidenceReviewed": "2026-10-02"
+  ]
 }

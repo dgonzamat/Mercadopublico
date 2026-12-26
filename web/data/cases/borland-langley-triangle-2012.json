@@ -96,6 +96,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/borland-langley-triangle-2012-portada.jpg",
+      "type": "image",
+      "title": "Testimonio escrito de Borland ante el Congreso",
+      "title_en": "Borland's written testimony to Congress",
+      "source": "Cámara de Representantes de EE. UU.",
+      "source_en": "U.S. House of Representatives",
+      "license": "Documento oficial · Cámara de Representantes de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/borland-written-testimony-2025.pdf",
       "type": "pdf",
       "title": "Testimonio escrito de Dylan Borland ante el Comité de Supervisión de la Cámara (9 sep 2025, 2 págs.)",

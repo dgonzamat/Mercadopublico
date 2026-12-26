@@ -78,16 +78,16 @@
       "source_en": "Pravda (Apr 15, 1991), FBIS translation; CIA reading room, archive.org mirror"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/sasovo-1991-context.jpg",
+      "src": "/pursue/sasovo-1991-esquema.png",
+      "src_en": "/pursue/sasovo-1991-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Sasovo (óblast de Riazán, Rusia)",
-      "title_en": "Context · Sasovo (Ryazan Oblast, Russia)",
-      "source": "Welcome sign in Sasovo, Ryazan Oblast, Russia.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWelcome%20sign%20in%20Sasovo%2C%20Ryazan%20Oblast%2C%20Russia.jpg",
-      "description": "Cartel de entrada a Sasovo, con el escudo de la ciudad. Es una foto actual de contexto del lugar, no del suceso.",
-      "description_en": "The entrance sign of Sasovo, with the town's coat of arms. It is a present-day context photo of the place, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · Una explosión nocturna dejó un cráter de 28 metros junto a la ciudad",
+      "title_en": "Illustration · A night explosion left a crater 92 feet wide near the town",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

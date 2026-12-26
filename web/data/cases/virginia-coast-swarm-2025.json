@@ -94,17 +94,16 @@
       "fallbackUrl": "https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/virginia-coast-swarm-2025-context.jpg",
+      "src": "/pursue/virginia-coast-swarm-2025-esquema.png",
+      "src_en": "/pursue/virginia-coast-swarm-2025-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la Estación Naval de Norfolk en 2011, la mayor base naval del mundo y la instalación militar dominante de la costa de Virginia donde se informó de los objetos",
-      "title_en": "Context · Naval Station Norfolk in 2011, the world's largest naval base and the dominant military installation on the Virginia coast where the objects were reported",
-      "source": "US Navy 110707-N-XZ912-104, foto de Mass Communication Specialist 1st Class Christopher B. Stoltz · Wikimedia Commons",
-      "source_en": "US Navy 110707-N-XZ912-104, photo by Mass Communication Specialist 1st Class Christopher B. Stoltz · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:US%20Navy%20110707-N-XZ912-104%20An%20aerial%20view%20of%20Norfolk%20Naval%20Station%2C%20the%20largest%20naval%20base%20in%20the%20world.jpg",
-      "description": "Vista aérea de una base naval a orillas del agua, con muelles y buques de guerra amarrados, entre ellos un portaaviones; según el título, la Estación Naval de Norfolk. Es una imagen de contexto de la costa de Virginia, no del suceso.",
-      "description_en": "Aerial view of a naval base on the water's edge, with piers and warships moored, including an aircraft carrier; according to the title, Naval Station Norfolk. It is a context image of the Virginia coast, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · los buques, los objetos y los dos sistemas de superficie",
+      "title_en": "Illustration · the ships, the objects and the two surface systems",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

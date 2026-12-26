@@ -67,17 +67,6 @@
     "Uruguayan Air Force Statement No. 4/2023 (May 2, 2023), signed by the president of CRIDOVNI: the lights seen at around 12:30 a.m. on February 11, 2023, from the Almirón hot springs and the Paysandú airport, to the south at about 15 degrees, and other reports from February 10 to 13, were passes of Starlink satellites.",
     "Uruguayan Air Force news item of July 31, 2026: working meetings and technical workshops between CRIDOVNI and AARO on analysis methods and procedures for ruling out conventional phenomena."
   ],
-  "primaryDocument": {
-    "role": "contexto",
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starlink_over_M.B_Gonnet_01.jpg?width=960",
-    "alt": "Trazos paralelos de satélites Starlink en fila sobre un cielo nocturno, fotografiados con exposición larga desde Gonnet, La Plata, Argentina.",
-    "alt_en": "Parallel trails of Starlink satellites in a line across a night sky, photographed in a long exposure from Gonnet, La Plata, Argentina.",
-    "caption": "Un tren de satélites Starlink fotografiado el 13 de mayo de 2020 desde Gonnet, en La Plata (Argentina), en la orilla del Río de la Plata opuesta a Montevideo. Es una foto de referencia, no de los avistamientos de 2026.",
-    "caption_en": "A train of Starlink satellites photographed on May 13, 2020, from Gonnet, in La Plata, Argentina, on the shore of the Río de la Plata across from Montevideo. It is a reference photo, not one of the 2026 sightings.",
-    "source": "Wikimedia Commons (BugWarp)",
-    "license": "CC BY-SA 4.0",
-    "href": "https://commons.wikimedia.org/wiki/File:Starlink_over_M.B_Gonnet_01.jpg"
-  },
   "sources": [
     {
       "name": "EFE, «Uruguay atribuye a satélites Starlink luces reportadas en el cielo», en swissinfo.ch (16 feb 2026)",
@@ -143,5 +132,19 @@
       "note_en": "Dates, sites, satellite counts and orbital inclinations of the Starlink launches in the period."
     }
   ],
-  "evidenceReviewed": "2026-11-20"
+  "evidenceReviewed": "2026-11-20",
+  "documents": [
+    {
+      "src": "/pursue/uruguay-luces-starlink-2026-esquema.png",
+      "src_en": "/pursue/uruguay-luces-starlink-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Varias filas de luces vistas en Uruguay eran satélites Starlink",
+      "title_en": "Illustration · Several rows of lights seen in Uruguay were Starlink satellites",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

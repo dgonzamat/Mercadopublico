@@ -110,16 +110,16 @@
       "source_en": "National Research Council of Canada, RG 77, vol. 310 (Library and Archives Canada), via archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/shag-harbour-1967-context.jpg",
+      "src": "/pursue/shag-harbour-1967-esquema.png",
+      "src_en": "/pursue/shag-harbour-1967-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Shag Harbour (Nueva Escocia, Canadá)",
-      "title_en": "Context · Shag Harbour (Nova Scotia, Canada)",
-      "source": "Shag Harbour.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AShag%20Harbour.jpg",
-      "description": "Vista aérea actual de la costa de Shag Harbour (Nueva Escocia), con las casas a lo largo de la orilla y la bahía en primer plano. Es una foto de Wikimedia Commons (CC BY-SA 4.0), no del suceso.",
-      "description_en": "Present-day aerial view of the Shag Harbour shoreline (Nova Scotia), with houses along the shore and the bay in the foreground. It is a photo from Wikimedia Commons (CC BY-SA 4.0), not of the event."
+      "role": "contexto",
+      "title": "Ilustración · la hilera de luces que bajaba hacia el mar",
+      "title_en": "Illustration · the row of lights going down to the sea",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-06",

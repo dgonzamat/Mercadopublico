@@ -92,18 +92,6 @@
     "nohumano_abierto": 0.09,
     "indet": 0.3
   },
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/chulucanas-2001-context.jpg",
-      "type": "image",
-      "title": "Contexto · Chulucanas (Piura, Perú), donde se filmaron las luces de 2001",
-      "title_en": "Context · Chulucanas (Piura, Peru), where the 2001 lights were filmed",
-      "source": "Ciudad de Chulucanas, Piura PERÙ.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACiudad%20de%20Chulucanas%2C%20Piura%20PER%C3%99.jpg"
-    }
-  ],
   "evidenceReviewed": "2026-09-29",
   "mundanoType": "sin_propuesta",
   "classBasis": {
@@ -112,5 +100,19 @@
     "source": "Choy, A. — «Perú: El Incidente Chulucanas» (2005); El Comercio; RPP; Infobae · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), tasa base",
     "source_en": "Choy, A. — “Perú: El Incidente Chulucanas” (2005); El Comercio; RPP; Infobae · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 Nov 2024), base rate",
     "url": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF"
-  }
+  },
+  "documents": [
+    {
+      "src": "/pursue/chulucanas-2001-esquema.png",
+      "src_en": "/pursue/chulucanas-2001-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un video muestra luces naranjas y rojas sobre una procesión en Perú",
+      "title_en": "Illustration · A video shows orange and red lights over a religious procession in Peru",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/manchester-ba5061-1995-portada.jpg",
+      "type": "image",
+      "title": "El reporte del controlador de tránsito aéreo, 1995",
+      "title_en": "The air traffic controller's report, 1995",
+      "source": "The National Archives (Reino Unido), DEFE 24/1961",
+      "source_en": "The National Archives (UK), DEFE 24/1961",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/manchester-ba5061-1995-defe24-1961.pdf",
       "type": "pdf",
       "title": "Parte de incidente del controlador de aproximación de Manchester y nota del Ministerio de Defensa (DEFE 24/1961)",

@@ -88,5 +88,19 @@
     "source_en": "Randle, K. — “Fort Itaipu and Olavo Fontes Revisited,” A Different Perspective (2016), on Boaventura's investigation",
     "url": "http://kevinrandle.blogspot.com/2016/06/fort-itaipu-and-olavo-fontes-revisited.html"
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/fort-itaipu-1957-esquema.png",
+      "src_en": "/pursue/fort-itaipu-1957-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Dos centinelas habrían sufrido quemaduras bajo un disco anaranjado",
+      "title_en": "Illustration · Two sentries were said to have been burned beneath an orange disc",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

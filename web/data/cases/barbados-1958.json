@@ -94,6 +94,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/barbados-1958-portada.jpg",
+      "type": "image",
+      "title": "El dibujo de la testigo en su carta de 1958",
+      "title_en": "The witness's drawing in her 1958 letter",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/barbados-1958-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Barbados (abril de 1958): carta del testigo, cartas de la Marina y tarjeta, 8 págs.",

@@ -83,19 +83,19 @@
     "nohumano_abierto": 0.025,
     "indet": 0.23
   },
+  "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/ilopango-el-salvador-2009-context.jpg",
+      "src": "/pursue/ilopango-el-salvador-2009-esquema.png",
+      "src_en": "/pursue/ilopango-el-salvador-2009-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el aeropuerto de Ilopango (El Salvador)",
-      "title_en": "Context · Ilopango Airport (El Salvador)",
-      "source": "32-0001 Aeropuerto de Ilopango.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3A32-0001%20Aeropuerto%20de%20Ilopango.jpg",
-      "description": "Fachada del edificio del aeropuerto de Ilopango, con los rótulos «Aeropuerto» y «Museo Nacional de Aviación». Es una imagen de contexto del lugar; no muestra el objeto.",
-      "description_en": "Front of the Ilopango airport building, with the signs \"Aeropuerto\" and \"Museo Nacional de Aviación.\" It is a context image of the place; it does not show the object."
+      "role": "contexto",
+      "title": "Ilustración · Una foto de los aviones mostró una mancha que nadie había visto",
+      "title_en": "Illustration · A photo of the planes showed a speck no one had noticed",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
-  ],
-  "evidenceReviewed": "2026-10-02"
+  ]
 }

@@ -93,5 +93,19 @@
     "source_en": "Fossa, L. — “Isla Alien, el documental que indaga sobre el mito de Friendship y su intrincada relación con la dictadura,” Interferencia (12 Nov 2023)",
     "url": "https://interferencia.cl/articulos/isla-alien-el-documental-que-indaga-sobre-el-mito-de-friendship-y-su-intrincada-relacion"
   },
-  "evidenceReviewed": "2026-10-04"
+  "evidenceReviewed": "2026-10-04",
+  "documents": [
+    {
+      "src": "/pursue/friendship-island-chile-1984-esquema.png",
+      "src_en": "/pursue/friendship-island-chile-1984-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · la radio, el barco y la isla del relato",
+      "title_en": "Illustration · the radio, the boat and the island in the story",
+      "description": "Nunca hubo pruebas verificables de la comunidad ni de la embarcación. El paisaje es esquemático.",
+      "description_en": "There was never verifiable proof of the community or the boat. The landscape is schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

@@ -33,6 +33,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kadena-okinawa-1951-portada.jpg",
+      "type": "image",
+      "title": "La velocidad del eco de radar, según el informe",
+      "title_en": "The radar echo's speed, according to the report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-kadena-okinawa-1951.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Kadena, Okinawa (3 de octubre de 1951): tarjeta, hoja del ATIC, informe IR-25-52 y dos diagramas, extracto de 16 págs.",

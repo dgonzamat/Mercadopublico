@@ -119,6 +119,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/voronezh-1989-portada.jpg",
+      "type": "image",
+      "title": "Nota del servicio de prensa extranjera de EE. UU., 22 de noviembre de 1989",
+      "title_en": "U.S. foreign press note, November 22, 1989",
+      "source": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (copia de archive.org)",
+      "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/voronezh-1989-fbis-nota-prensa.pdf",
       "type": "pdf",
       "title": "FBIS, Foreign Press Note «USSR: Media Report Multitude of UFO Sightings» (22 nov 1989, 5 págs.)",
@@ -129,18 +139,6 @@
       "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0000042346"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/voronezh-1989-context.jpg",
-      "type": "image",
-      "title": "Contexto · la ciudad de Vorónezh (Rusia), escenario del avistamiento del parque en 1989",
-      "title_en": "Context · the city of Voronezh (Russia), scene of the 1989 park sighting",
-      "source": "Voronezh. Central Market P7241263 3950.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AVoronezh.%20Central%20Market%20P7241263%203950.jpg",
-      "description": "Interior del Mercado Central de Voronezh, con puestos de comida y un techo de cristal con telas de colores. Es una imagen de contexto de la ciudad, sin relación con el parque ni con el suceso.",
-      "description_en": "Interior of the Central Market in Voronezh, with food stalls and a glass roof hung with colored fabric. It is a context image of the city, unrelated to the park or the incident."
     }
   ],
   "evidenceReviewed": "2026-10-02"

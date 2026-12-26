@@ -88,14 +88,16 @@
       "source": "Patrick Gross, «The attic» (ufology.patrickgross.org)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/oloron-gaillac-1952-context.jpg",
+      "src": "/pursue/oloron-gaillac-1952-esquema.png",
+      "src_en": "/pursue/oloron-gaillac-1952-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Oloron-Sainte-Marie (Francia), donde cayeron los 'cabellos de ángel' de 1952",
-      "title_en": "Context · Oloron-Sainte-Marie (France), where the 1952 'angel hair' fell",
-      "source": "Cathedrale Sainte-Marie Oloron portail.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACathedrale%20Sainte-Marie%20Oloron%20portail.jpg"
+      "role": "contexto",
+      "title": "Ilustración · Vecinos vieron un cilindro y esferas rojas mientras caían filamentos",
+      "title_en": "Illustration · Townspeople saw a cylinder and red spheres while threads fell",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

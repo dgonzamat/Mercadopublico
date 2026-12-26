@@ -79,16 +79,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/cluj-barnea-1968-context.jpg",
+      "src": "/pursue/cluj-barnea-1968-esquema.png",
+      "src_en": "/pursue/cluj-barnea-1968-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Cluj (Rumanía), donde Emil Barnea tomó las fotografías",
-      "title_en": "Context · Cluj (Romania), where Emil Barnea took the photographs",
-      "source": "Cluj-Napoca as seen from Cetățuia Park.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACluj-Napoca%20as%20seen%20from%20Cet%C4%83%C8%9Buia%20Park.jpg",
-      "description": "Vista de Cluj-Napoca desde el parque de Cetățuia, la colina desde la que se lanzó un globo meteorológico el día de las fotos, a 4 o 5 km del claro del bosque de Baciu. Foto de Wikimedia Commons (CC BY-SA 4.0); no es de la época del suceso.",
-      "description_en": "View of Cluj-Napoca from Cetățuia Park, the hill from which a weather balloon was launched on the day of the photos, 4 to 5 km from the clearing in the Baciu forest. Photo from Wikimedia Commons (CC BY-SA 4.0); it is not from the time of the event."
+      "role": "contexto",
+      "title": "Ilustración · Barnea y su compañera ante el bosque de Baciu",
+      "title_en": "Illustration · Barnea and his companion by the Baciu forest",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

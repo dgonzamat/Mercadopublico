@@ -85,6 +85,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/wanaque-reservoir-1966-portada.jpg",
+      "type": "image",
+      "title": "Memorando de la Fuerza Aérea, 12 de enero de 1966",
+      "title_en": "Air Force memorandum, January 12, 1966",
+      "source": "Project Blue Book, expediente «11 Jan 66, Wayne, New Jersey» (NARA), espejo en archive.org · pp. 1, 8–14",
+      "source_en": "Project Blue Book, file “11 Jan 66, Wayne, New Jersey” (NARA), archive.org mirror · pp. 1, 8–14",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/wanaque-reservoir-1966-bluebook.pdf",
       "type": "pdf",
       "title": "Project Blue Book · tarjeta, memorandos y télex de la Defensa Aérea de Nueva York (extracto)",
@@ -95,18 +105,6 @@
       "source_en": "Project Blue Book, file “11 Jan 66, Wayne, New Jersey” (NARA), archive.org mirror · pp. 1, 8–14",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1966-01-8722320-Wayne-NewJersey"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/wanaque-reservoir-1966-context.jpg",
-      "type": "image",
-      "title": "Contexto · el embalse de Wanaque (Nueva Jersey)",
-      "title_en": "Context · the Wanaque Reservoir (New Jersey)",
-      "source": "WanaqueReservoir.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWanaqueReservoir.jpg",
-      "description": "El embalse de Wanaque (Nueva Jersey) visto desde la orilla, entre colinas boscosas. Foto actual de Wikimedia Commons (CC BY-SA 4.0): muestra el lugar, no el suceso ni las luces.",
-      "description_en": "Wanaque Reservoir, New Jersey, seen from the shore between wooded hills. Present-day Wikimedia Commons photo (CC BY-SA 4.0): it shows the place, not the events or the lights."
     }
   ],
   "misidSubtype": "aeronave",

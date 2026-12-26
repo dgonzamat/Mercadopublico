@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/bonnybridge-1992-portada.jpg",
+      "type": "image",
+      "title": "Carta del Ministerio de Defensa, 13 de abril de 1993",
+      "title_en": "Ministry of Defence letter, April 13, 1993",
+      "source": "The National Archives (Reino Unido), DEFE 24/1963",
+      "source_en": "The National Archives (UK), DEFE 24/1963",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/bonnybridge-1992-defe24-1963.pdf",
       "type": "pdf",
       "title": "Expediente DEFE 24/1963: respuesta del Ministerio de Defensa sobre la oleada de Bonnybridge (13 de abril de 1993)",
@@ -122,16 +132,6 @@
       "description_en": "Letter from the editor of SPI Enigmas, the magazine of the group Strange Phenomena Investigations, filed in DEFE 24/1963 (p. 250 of the archive.org copy). It asks the ministry for information on a spate of sightings in central Scotland, particularly over Bonnybridge, which it says have been occurring since November 1992 and continue; it says Edinburgh, Glasgow and Cumbernauld airports could not clarify them, and asks whether they could be military exercises, the Aurora aircraft or drone tests over populated areas. It is the letter the ministry answers on April 13; it is a private letter, not a Crown work.",
       "source": "The National Archives (Reino Unido), DEFE 24/1963; copia digital en archive.org (BritishUFOFiles)",
       "source_en": "The National Archives (UK), DEFE 24/1963; digital copy on archive.org (BritishUFOFiles)"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/bonnybridge-1992-context.jpg",
-      "type": "image",
-      "title": "Contexto · Bonnybridge (Escocia), corazón del 'triángulo de Falkirk'",
-      "title_en": "Context · Bonnybridge (Scotland), heart of the 'Falkirk Triangle'",
-      "source": "The Broomhill Inn, Bonnybridge - geograph.org.uk - 986712.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AThe%20Broomhill%20Inn%2C%20Bonnybridge%20-%20geograph.org.uk%20-%20986712.jpg"
     }
   ],
   "misidSubtype": "aeronave",

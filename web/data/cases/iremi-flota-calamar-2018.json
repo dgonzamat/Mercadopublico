@@ -79,16 +79,14 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/iremi-flota-calamar-2018-lamparas.jpg",
+      "role": "documento",
+      "src": "/pursue/iremi-flota-calamar-2018-portada.jpg",
       "type": "image",
-      "title": "Contexto · lámparas de un barco calamarero",
-      "title_en": "Context · the lamps of a squid-fishing boat",
-      "description": "Hileras de potentes lámparas de descarga en el aparejo de un barco de pesca de calamar con poteras, fotografiado en puerto en Lakes Entrance (Australia) en 2007. No es una imagen del suceso ni de la flota que vio el LXP2371: muestra el tipo de iluminación con que estos barcos atraen al calamar de noche, la causa que el SEFAA dio para la mancha de luz.",
-      "description_en": "Rows of powerful discharge lamps in the rigging of a squid-jigging boat, photographed in port at Lakes Entrance (Australia) in 2007. It is not an image of the event or of the fleet LXP2371 saw: it shows the kind of lighting these boats use to draw squid at night, the cause SEFAA gave for the patch of light.",
-      "source": "Squid jigger electric lamps.JPG (Bluedawe) · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Squid_jigger_electric_lamps.JPG"
+      "title": "Fotografía incluida en el informe oficial chileno",
+      "title_en": "Photograph included in the official Chilean report",
+      "source": "DGAC de Chile",
+      "source_en": "DGAC (Chile)",
+      "license": "© SEFAA"
     },
     {
       "role": "documento",

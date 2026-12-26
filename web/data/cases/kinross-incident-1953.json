@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kinross-incident-1953-portada.jpg",
+      "type": "image",
+      "title": "Informe de la Fuerza Aérea sobre la pérdida del F-89",
+      "title_en": "Air Force report on the loss of the F-89",
+      "source": "USAF, Directorate of Flight Safety Research; escaneos publicados por UFO*BC",
+      "source_en": "USAF, Directorate of Flight Safety Research; scans published by UFO*BC",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/kinross-incident-1953-form14.pdf",
       "type": "pdf",
       "title": "Informe de accidente de la USAF sobre el F-89C 51-5853A (Form 14) y declaraciones del controlador y del investigador, 7 págs.",
@@ -111,18 +121,6 @@
       "source_en": "USAF, Directorate of Flight Safety Research; scans published by UFO*BC",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://ufobc.ca/kinross/otherTopics/usafDocs.html"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/kinross-incident-1953-context.jpg",
-      "type": "image",
-      "title": "Contexto · un Northrop F-89 Scorpion, el tipo de caza desaparecido sobre el lago Superior",
-      "title_en": "Context · a Northrop F-89 Scorpion, the interceptor type lost over Lake Superior",
-      "source": "Northrop F-89 Scorpion at the Heritage Flight Museum.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Northrop%20F-89%20Scorpion%20at%20the%20Heritage%20Flight%20Museum.jpg",
-      "description": "Fotografía de un Northrop F-89 Scorpion, el tipo de caza interceptor que desapareció sobre el lago Superior el 23 de noviembre de 1953 con el teniente Felix Moncla y el teniente Robert L. Wilson a bordo.",
-      "description_en": "Photograph of a Northrop F-89 Scorpion, the type of interceptor that vanished over Lake Superior on November 23, 1953 with Lt. Felix Moncla and Lt. Robert L. Wilson aboard."
     }
   ],
   "misidSubtype": "aeronave",

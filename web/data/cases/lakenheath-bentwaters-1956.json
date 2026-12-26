@@ -105,16 +105,16 @@
       "fallbackUrl": "https://archive.org/details/1956-08-7069309-Bentwaters-Lakenheath-England"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/lakenheath-bentwaters-1956-context.jpg",
+      "src": "/pursue/lakenheath-bentwaters-1956-esquema.png",
+      "src_en": "/pursue/lakenheath-bentwaters-1956-esquema-en.png",
       "type": "image",
-      "title": "Contexto · RAF Lakenheath (Inglaterra), base del incidente radar-visual",
-      "title_en": "Context · RAF Lakenheath (England), base of the radar-visual incident",
-      "source": "Lakenheath Military airfield - geograph.org.uk - 53241.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALakenheath%20Military%20airfield%20-%20geograph.org.uk%20-%2053241.jpg",
-      "description": "Fotografía reciente del aeródromo de RAF Lakenheath (Suffolk), con un caza en la pista. En 1956 la base, operada por la Fuerza Aérea de EE. UU., albergaba el centro de control de tránsito aéreo por radar cuyos operadores siguieron las señales durante la segunda parte de la noche.",
-      "description_en": "Recent photograph of the airfield at RAF Lakenheath (Suffolk), with a fighter on the runway. In 1956 the base, operated by the U.S. Air Force, housed the radar air traffic control center whose operators tracked the blips during the second part of the night."
+      "role": "contexto",
+      "title": "Ilustración · la pantalla del radar y el caza de la RAF",
+      "title_en": "Illustration · the radar screen and the RAF fighter",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-28",

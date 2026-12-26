@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/artesia-globo-1951-portada.jpg",
+      "type": "image",
+      "title": "El segundo avistamiento en el informe de 1952",
+      "title_en": "The second sighting in the 1952 report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/artesia-globo-1951-bluebook.pdf",
       "type": "pdf",
       "title": "Los papeles de Blue Book sobre Artesia: tarjeta, carta del primer testigo y entrevistas de 1952",

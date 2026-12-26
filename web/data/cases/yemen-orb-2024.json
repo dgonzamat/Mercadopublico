@@ -96,6 +96,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/yemen-orb-2024-portada.jpg",
+      "type": "image",
+      "title": "La audiencia de 2025 en que el Congreso volvió a ver el video",
+      "title_en": "The 2025 hearing where Congress replayed the video",
+      "source": "Cámara de Representantes de EE. UU., Comité de Supervisión (GPO, govinfo)",
+      "source_en": "U.S. House of Representatives, Committee on Oversight (GPO, govinfo)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/yemen-orb-2024-house-hearing.pdf",
       "type": "pdf",
       "title": "Audiencia de la Cámara de Representantes del 9 de septiembre de 2025 (Serie 119-44): presentación del video de Yemen por el congresista Burlison, 4 págs.",
@@ -119,18 +129,6 @@
       "source_en": "Department of War (PURSUE, Release 01)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/pursue-uap-documents-2026"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/yemen-orb-2024-context.jpg",
-      "type": "image",
-      "title": "Contexto · el mar Rojo, frente a cuya costa yemení se grabó la esfera",
-      "title_en": "Context · the Red Sea, off whose Yemeni coast the orb was recorded",
-      "source": "Red Sea coast.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ARed%20Sea%20coast.jpg",
-      "description": "Foto de la costa del mar Rojo al atardecer, con rocas en primer plano. Ilustra el lugar; no muestra el suceso.",
-      "description_en": "Photo of a Red Sea shore at sunset, with rocks in the foreground. It illustrates the setting and does not show the event."
     }
   ],
   "misidSubtype": "aeronave",

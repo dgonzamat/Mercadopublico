@@ -88,19 +88,19 @@
     "nohumano_abierto": 0.16,
     "indet": 0.3
   },
+  "evidenceReviewed": "2026-10-03",
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/robert-taylor-livingston-1979-context.jpg",
+      "src": "/pursue/robert-taylor-livingston-1979-esquema.png",
+      "src_en": "/pursue/robert-taylor-livingston-1979-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Livingston (Escocia), donde Robert Taylor tuvo el encuentro de Dechmont Law",
-      "title_en": "Context · Livingston (Scotland), site of Robert Taylor's Dechmont Law encounter",
-      "source": "Livingston North railway station, West Lothian - geograph.org.uk - 3707656.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALivingston%20North%20railway%20station%2C%20West%20Lothian%20-%20geograph.org.uk%20-%203707656.jpg",
-      "description": "La estación de tren de Livingston North, en West Lothian (Escocia). No es una imagen del suceso ni de Dechmont Law: muestra la localidad cerca de la cual Robert Taylor dijo haber visto la cúpula en 1979.",
-      "description_en": "Livingston North railway station, in West Lothian, Scotland. It is not an image of the event or of Dechmont Law: it shows the town near which Robert Taylor said he saw the dome in 1979."
+      "role": "contexto",
+      "title": "Ilustración · Un guardabosques contó que dos esferas con púas lo arrastraron",
+      "title_en": "Illustration · A forester said two spiked spheres dragged him along",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
-  ],
-  "evidenceReviewed": "2026-10-03"
+  ]
 }

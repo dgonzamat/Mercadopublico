@@ -44,6 +44,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/espiral-h2a-2017-portada.jpg",
+      "type": "image",
+      "title": "Captura del video de los bomberos y su negativo",
+      "title_en": "Still from the firefighters' video and its negative",
+      "source": "CIAE, Fuerza Aérea Argentina",
+      "source_en": "CIAE, Argentine Air Force",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/espiral-h2a-2017-cefae.pdf",
       "type": "pdf",
       "title": "Fuerza Aérea Argentina, CEFAe — informe 2017, «Caso avistamiento masivo del 9/10/2017» (6 págs.): el video de General Ramírez, la foto de Montevideo y la trayectoria del H-2A",

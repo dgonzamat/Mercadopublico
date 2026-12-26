@@ -1,0 +1,131 @@
+{
+  "id": "rumoi-hokkaido-1953",
+  "num": 828,
+  "name": "Rumoi · dos militares fotografían una luz que cambia de color",
+  "seoTitle": "Ovni de Rumoi, Hokkaido, 1953: la luz atribuida a Venus",
+  "name_en": "Rumoi · two airmen photograph a light that changes color",
+  "seoTitle_en": "Rumoi UFO, Hokkaido, Japan, 1953: a light blamed on Venus",
+  "year_start": 1953,
+  "country": "JP",
+  "country_name": "Japón",
+  "flag": "🇯🇵",
+  "location": {
+    "lat": 43.95,
+    "lng": 141.667,
+    "place": "Rumoi, costa noroeste de Hokkaido, Japón",
+    "place_en": "Rumoi, northwestern coast of Hokkaido, Japan",
+    "precision": "exact"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "planeta_estrella",
+  "posterior": {
+    "mundano_natural": 0.88,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.005,
+    "nohumano_abierto": 0.005,
+    "indet": 0.08
+  },
+  "probability": 9,
+  "summary": "La noche del 1 de marzo de 1953, dos militares de un puesto de radar estadounidense en Rumoi, al norte de Japón, vieron al oeste una luz muy brillante que pasaba del verde amarillento al rosa. Se apagó y volvió varias veces durante 36 minutos, mientras bajaba hacia el horizonte. Uno de ellos la fotografió. La Fuerza Aérea concluyó que era Venus. Un cálculo de la posición de los planetas lo respalda: Venus se ponía por el oeste a esa hora, con Júpiter más arriba, en la misma parte del cielo.",
+  "summary_en": "On the night of March 1, 1953, two airmen at a U.S. radar post in Rumoi, northern Japan, saw a very bright light in the west that went from yellowish green to pink. It faded and came back several times over 36 minutes as it sank toward the horizon. One of them photographed it. The Air Force concluded that it was Venus. A calculation of the planets' positions supports this: Venus was setting in the west at that hour, with Jupiter higher up in the same part of the sky.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/rumoi-hokkaido-1953-fotos.jpg",
+      "type": "image",
+      "title": "Las tres fotografías enviadas con el informe",
+      "title_en": "The three photographs sent with the report",
+      "description": "Las tomó el personal del puesto con la cámara apuntando al oeste y en exposición larga. Por el texto del informe, las dos de arriba serían las del 1 de marzo; en esta copia no se distingue el trazo de la luz, y alguien rodeó una zona a mano. La de abajo es del 6 de marzo, de una luz parecida: las rayas finas son estrellas que avanzan con el giro de la Tierra. Las palabras tachadas al pie son un sello de clasificación.",
+      "description_en": "Personnel at the post took them with the camera pointing west, as time exposures. Going by the report's text, the two at the top would be those of March 1; in this copy the light's streak cannot be made out, and someone circled an area by hand. The one at the bottom is from March 6 and shows a similar light: the thin lines are stars moving with the Earth's rotation. The crossed-out words at the foot are a classification stamp.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 8)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 8)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-9556159-MisawaandNorthwestHokkaido-Japan"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/rumoi-hokkaido-1953-calculo.jpg",
+      "type": "image",
+      "title": "La foto del 6 de marzo con el recorrido calculado de Venus y Júpiter",
+      "title_en": "The March 6 photo with the calculated paths of Venus and Jupiter",
+      "description": "Es la fotografía del expediente, oscurecida, con cuatro líneas añadidas para este caso. Marcan el camino de Júpiter, Venus y dos estrellas de Aries, Hamal y Sheratan, según las efemérides para Rumoi. La escala, la orientación de la cámara y la hora exacta, que el informe solo da en un intervalo, se ajustaron para que las cuatro encajaran a la vez, con un error de hasta un grado, más o menos. Las manchas brillantes caen sobre los dos planetas.",
+      "description_en": "This is the photograph from the file, darkened, with four lines added for this case. They mark the paths of Jupiter, Venus and two stars in Aries, Hamal and Sheratan, from ephemerides for Rumoi. The camera's scale and orientation, and the exact time, which the report gives only as a range, were adjusted so that all four would fit at once, with an error of up to about one degree. The bright patches fall on the two planets.",
+      "source": "Fotografía de Project Blue Book (p. 8) con líneas calculadas con las efemérides DE421 del JPL",
+      "source_en": "Project Blue Book photograph (p. 8) with lines calculated from the JPL DE421 ephemerides",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-9556159-MisawaandNorthwestHokkaido-Japan"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/rumoi-hokkaido-1953-bluebook.pdf",
+      "type": "pdf",
+      "title": "Expediente de Blue Book: tarjeta, mensaje, informe y declaraciones",
+      "title_en": "Blue Book file: card, message, report and statements",
+      "description": "Seis de las nueve páginas. La tarjeta concluye «Astronomical (VENUS)». Siguen el primer mensaje, el informe del mayor Dole, las declaraciones de los dos testigos y los datos de las fotografías. Se han tapado los números de servicio militar y se ha aumentado el contraste.",
+      "description_en": "Six of the nine pages. The card concludes \"Astronomical (VENUS).\" Then come the first message, Major Dole's report, the statements of the two witnesses and the details of the photographs. The military service numbers have been masked and the contrast raised.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1953-03-9556159-MisawaandNorthwestHokkaido-Japan"
+    }
+  ],
+  "whatHappened": "En 1953 la Fuerza Aérea de EE. UU. tenía pequeños puestos de radar en Hokkaido, la isla del norte de Japón. Uno estaba en Rumoi, en la costa que mira al oeste. El 1 de marzo, a las 20:25, unas tres horas después de la puesta del sol, el mecánico de radar John H. Hughes vio desde allí un objeto parecido a una estrella. El cielo estaba despejado, con algunas nubes dispersas.\n\nHughes lo situó justo al oeste, a unos 35 grados sobre el horizonte. Primero le pareció verde amarillento y después de un rosa apagado. La luz se apagaba entre 10 y 20 segundos y volvía. Luego brilló con fuerza unos diez minutos, desapareció varios minutos y regresó dos veces más.\n\nLe daba la impresión de acercarse y alejarse, y de vibrar o dar saltos. Declaró que ninguna estrella hacía algo parecido y que las nubes no le parecieron la causa de los apagones. La vio por última vez a las 21:01. Para entonces había bajado a unos 10 grados y se había corrido un poco hacia el norte.\n\nEl sargento Gordon C. Ward, operador de radar, estaba de servicio y solo pudo mirarla unos dos minutos. Le habían avisado de que había vuelto «the unusual object that was seen several nights previous», el objeto raro de noches anteriores. La describió como una estrella, pero mucho más brillante, que subía y bajaba. Pidió a otro puesto que la buscara para calcular su distancia. A los 13 minutos le contestaron que no la veían.\n\nHughes tomó fotografías en exposición larga, con el obturador abierto. El primer mensaje salió de la base de Misawa el 3 de marzo y decía que no había tráfico aéreo en la zona. El informe completo es del día 12. Lo firmó el mayor Francis S. Dole, oficial de inteligencia del grupo de radar, y ya daba una explicación. Parecía el mismo objeto visto el 25 y el 26 de febrero y otras veces ese mes, y se creía que era una estrella.",
+  "whatHappened_en": "In 1953 the U.S. Air Force had small radar posts on Hokkaido, Japan's northern island. One was at Rumoi, on the coast that faces west. On March 1, at 8:25 p.m., about three hours after sunset, radar mechanic John H. Hughes saw a starlike object from there. The sky was clear, with a few scattered clouds.\n\nHughes placed it due west, about 35 degrees above the horizon. At first it looked yellowish green to him, and later a dull pink. The light would go out for 10 to 20 seconds and come back. Then it shone brightly for about ten minutes, disappeared for several more, and returned twice.\n\nIt gave him the impression of moving closer and farther away, and of bouncing or vibrating. He stated that no star was doing anything like it, and that the clouds did not seem to be what made it fade. He last saw it at 9:01 p.m. By then it had dropped to about 10 degrees and shifted slightly to the north.\n\nStaff Sergeant Gordon C. Ward, a radar operator, was on duty and could only watch it for about two minutes. He had been told that \"the unusual object that was seen several nights previous\" was back. He described it as similar to a star but much brighter, bobbing up and down. He asked another post to look for it, so that its distance could be worked out. Thirteen minutes later they answered that they could not see it.\n\nHughes took photographs as time exposures, with the shutter held open. The first message left Misawa Air Base on March 3 and said there was no air traffic in the area. The full report is dated March 12. It was signed by Major Francis S. Dole, the radar group's intelligence officer, and already gave an explanation. It seemed to be the same object seen on February 25 and 26 and at other times that month, and it was believed to be a star.",
+  "whyMatters": "La Fuerza Aérea afinó después esa idea: la tarjeta del caso dice Venus. Se puede comprobar con un cálculo de la posición de los planetas para Rumoi y esa hora. A las 20:25, Venus estaba casi al oeste, a unos 8 grados de altura, y brillaba cerca de su máximo. A las 21:01 le quedaban menos de 2 grados. Se puso once minutos después.\n\nEso explica bien el rumbo, el descenso lento y el corrimiento hacia el norte. También los colores, los saltos y los apagones. Tan cerca del horizonte, la luz cruza mucho más aire, que la hace temblar, la tiñe y la debilita. El desvanecimiento final coincide con el momento en que el planeta se ocultaba.\n\nLa altura no cuadra. Hughes dijo 35 grados y Ward, 30, mucho más que los 8 de Venus. El primer mensaje, en cambio, decía 15. Quien mira un astro bajo suele creerlo más alto, pero hay otra posibilidad: Júpiter estaba también al oeste, a 26 grados, y era el segundo planeta más brillante. Los testigos pudieron fijarse en uno, en otro o en ambos. A las 21:01, sin embargo, Júpiter seguía a 20 grados y no tenía por qué apagarse.\n\nLas fotografías ayudan, aunque la mejor es de otra noche. El 6 de marzo se retrató en Rumoi una luz que el informe consideraba del mismo tipo. Dejó un trazo grande en el centro y otro más abajo, a la derecha. Un cálculo hecho para este caso con la fecha, la hora y el lugar del informe pone a Júpiter y a Venus en esos dos sitios. Además, los trazos siguen la misma dirección que los de las estrellas.\n\nNo fue un error aislado. El 12 de febrero, en Nemuro, al otro extremo de la isla, se vio una luz roja, verde y blanca al oeste, y Blue Book también la atribuyó a Venus. El 25 de febrero, otra de las fechas del informe, los dos planetas estaban a esa hora casi en el mismo sitio. En diciembre, un coronel en un caza F-84 había perseguido unas luces al oeste, también atribuidas a un planeta [[hokkaido-f84-1952]]. La luz que otro caza siguió en enero sobre Misawa es distinta: apareció en su radar, y un planeta no devuelve señal [[misawa-f94-1953]].",
+  "whyMatters_en": "The Air Force later narrowed that idea down: the card on the case says Venus. This can be checked by calculating the positions of the planets for Rumoi at that hour. At 8:25 p.m., Venus was almost due west, about 8 degrees up, and shining near its brightest. At 9:01 it was less than 2 degrees up. It set eleven minutes later.\n\nThat accounts well for the bearing, the slow descent and the shift to the north. It also covers the colors, the bouncing and the fading. So close to the horizon, light passes through far more air, which makes it shimmer, tints it and dims it. The final fade matches the moment when the planet was going down.\n\nThe height does not fit. Hughes said 35 degrees and Ward 30, far more than Venus's 8. The first message, however, said 15. People often judge a low object in the sky to be higher than it is, but there is another possibility: Jupiter was also in the west, at 26 degrees, and was the second-brightest planet. The witnesses may have fixed on one, the other or both. At 9:01, though, Jupiter was still 20 degrees up and had no reason to go out.\n\nThe photographs help, although the best one is from another night. On March 6, a light that the report considered to be of the same kind was photographed at Rumoi. It left one large streak in the center and another lower down, to the right. A calculation made for this case from the date, time and place in the report puts Jupiter and Venus in those two spots. The streaks also run in the same direction as those of the stars.\n\nIt was not an isolated mistake. On February 12, at Nemuro, at the other end of the island, a red, green and white light was seen in the west, and Blue Book put that down to Venus too. On February 25, another of the dates in the report, the two planets were in almost the same place at that hour. In December, a colonel in an F-84 fighter had chased lights in the west, also put down to a planet [[hokkaido-f84-1952]]. The light another fighter followed over Misawa in January is different: it showed up on radar, and a planet returns no signal [[misawa-f94-1953]].",
+  "evidence": [
+    "Declaración de Hughes (p. 6): «No star that I observed at the time gave any appearance or effect like this». Acimut de unos 270 grados al principio y, al final, unos 280, con la cifra central casi borrada; el resumen de Dole pone 230 (p. 5), que situaría la luz al suroeste. La tarjeta repite 280.",
+    "Declaración de Ward (p. 6): «similar to a star except it was much brighter», a 270 grados de rumbo y unos 30 de altura. Pidió ayuda a otro puesto a las 20:35 y la respuesta llegó a las 20:48.",
+    "Primer mensaje, del grupo de radar 511, en Misawa (p. 3): luz amarilla y naranja, rumbo de 270 grados, 15 de altura, desaparición a las 21:05. Un radar había detectado un barco en la zona.",
+    "Datos de las fotografías, firmados por el coronel Chester H. Morneau (p. 7): cámara Bolsey B-1. La primera, entre las 20:25 y las 20:35; la segunda, entre las 20:40 y las 20:45, con un trazo arriba a la izquierda «believed to be bright star or planet», justo donde estaba Júpiter respecto de Venus; la tercera, el 6 de marzo entre las 20:30 y las 21:35.",
+    "Tarjeta de Blue Book (p. 1), en un formulario de 1963: «Venus is low on the Western horizon & extremely bright in March 53». Da una duración de una hora y 16 minutos, que no coincide con los 36 minutos del informe.",
+    "Efemérides DE421 del JPL para 43° 57′ N, 141° 40′ E, con refracción. A las 20:25 (11:25 GMT): Venus, altura 7,8 grados y acimut 281, magnitud −4,8; Júpiter, 26,4 y 267, magnitud −2,2. A las 21:01: Venus, 1,7 y 287; Júpiter, 19,9 y 273. Venus se puso a las 21:12.",
+    "Nemuro, 12 de febrero de 1953, 20:30: luz «flashing red green white», rumbo de 290 grados y 1 de altura. El mensaje dice que subió a 15 o 20 grados y volvió a bajar; la tarjeta concluye Venus y atribuye la subida a una ilusión o a la refracción. Las mismas efemérides ponen el planeta a unos 3 grados de altura y 276 de rumbo."
+  ],
+  "evidence_en": [
+    "Hughes's statement (p. 6): \"No star that I observed at the time gave any appearance or effect like this.\" Azimuth of about 270 degrees at first and about 280 at the end, with the middle digit almost erased; Dole's summary gives 230 (p. 5), which would put the light in the southwest. The card repeats 280.",
+    "Ward's statement (p. 6): \"similar to a star except it was much brighter,\" at a bearing of 270 degrees and about 30 degrees up. He asked another post for help at 8:35 p.m., and the answer came at 8:48.",
+    "First message, from the 511th radar group at Misawa (p. 3): yellow and orange light, bearing 270 degrees, 15 degrees up, gone at 9:05 p.m. A radar had picked up a ship in the area.",
+    "Details of the photographs, signed by Colonel Chester H. Morneau (p. 7): Bolsey B-1 camera. The first, between 8:25 and 8:35 p.m.; the second, between 8:40 and 8:45, with a streak at upper left \"believed to be bright star or planet,\" just where Jupiter stood in relation to Venus; the third, on March 6 between 8:30 and 9:35 p.m.",
+    "Blue Book card (p. 1), on a 1963 form: \"Venus is low on the Western horizon & extremely bright in March 53.\" It gives a duration of one hour and 16 minutes, which does not match the report's 36 minutes.",
+    "JPL DE421 ephemerides for 43° 57′ N, 141° 40′ E, with refraction. At 8:25 p.m. (1125 GMT): Venus, altitude 7.8 degrees and azimuth 281, magnitude −4.8; Jupiter, 26.4 and 267, magnitude −2.2. At 9:01 p.m.: Venus, 1.7 and 287; Jupiter, 19.9 and 273. Venus set at 9:12 p.m.",
+    "Nemuro, February 12, 1953, 8:30 p.m.: light \"flashing red green white,\" bearing 290 degrees and 1 degree up. The message says it climbed to 15 or 20 degrees and came back down; the card concludes Venus and puts the climb down to illusion or refraction. The same ephemerides put the planet about 3 degrees up at a bearing of 276."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book — expediente 1953-03-9556159, «Misawa and Northwest Hokkaido, Japan» (archive.org)",
+      "name_en": "Project Blue Book — file 1953-03-9556159, \"Misawa and Northwest Hokkaido, Japan\" (archive.org)",
+      "url": "https://archive.org/details/1953-03-9556159-MisawaandNorthwestHokkaido-Japan",
+      "note": "Nueve páginas. El título menciona Misawa porque desde allí se envió el mensaje; los testigos estaban en Rumoi.",
+      "note_en": "Nine pages. The title mentions Misawa because the message was sent from there; the witnesses were at Rumoi."
+    },
+    {
+      "name": "Project Blue Book — expediente 1953-02-9552669, «Misawa AB, Japan», 12 de febrero de 1953 (archive.org)",
+      "name_en": "Project Blue Book — file 1953-02-9552669, \"Misawa AB, Japan,\" February 12, 1953 (archive.org)",
+      "url": "https://archive.org/details/1953-02-9552669-MisawaAB-Japan",
+      "note": "La luz vista desde Nemuro, atribuida a Venus.",
+      "note_en": "The light seen from Nemuro, attributed to Venus."
+    },
+    {
+      "name": "NASA/JPL, efemérides planetarias (DE421, usadas con el programa Skyfield)",
+      "name_en": "NASA/JPL, planetary ephemerides (DE421, used with the Skyfield software)",
+      "url": "https://rhodesmill.org/skyfield/planets.html",
+      "note": "Datos con los que se calcularon las posiciones de Venus y Júpiter.",
+      "note_en": "Data used to calculate the positions of Venus and Jupiter."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta concluye «Astronomical (VENUS)» y anota que el planeta estaba bajo y muy brillante al oeste (p. 1). El mayor Dole ya había escrito que se creía que era una estrella (p. 5), y el coronel Morneau no vio datos para otra explicación (p. 7). Las efemérides confirman a Venus en ese rumbo y a punto de ponerse. En contra, los testigos dieron una altura mucho mayor, más cercana a la de Júpiter.",
+    "en": "The card concludes \"Astronomical (VENUS)\" and notes that the planet was low and very bright in the west (p. 1). Major Dole had already written that it was believed to be a star (p. 5), and Colonel Morneau saw no information to support another explanation (p. 7). Ephemerides confirm Venus on that bearing and about to set. Against this, the witnesses gave a much greater height, closer to Jupiter's.",
+    "source": "Project Blue Book, expediente 1953-03-9556159 (tarjeta, p. 1; informe de Dole, p. 5; comentario de Morneau, p. 7)",
+    "source_en": "Project Blue Book, file 1953-03-9556159 (card, p. 1; Dole's report, p. 5; Morneau's comment, p. 7)",
+    "url": "https://archive.org/details/1953-03-9556159-MisawaandNorthwestHokkaido-Japan"
+  },
+  "evidenceReviewed": "2026-12-24"
+}

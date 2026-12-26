@@ -61,6 +61,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/zond-iv-reentrada-1968-portada.jpg",
+      "type": "image",
+      "title": "Parte de Lynchburg sobre las luces del 3 de marzo de 1968",
+      "title_en": "Lynchburg report on the lights of March 3, 1968",
+      "source": "Project Blue Book, expediente 1968-03-6958071 (archive.org)",
+      "source_en": "Project Blue Book, file 1968-03-6958071 (archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/zond-iv-reentrada-1968-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book del 3 de marzo de 1968: la tarjeta, el informe de Lynchburg y la carta de Nashville",

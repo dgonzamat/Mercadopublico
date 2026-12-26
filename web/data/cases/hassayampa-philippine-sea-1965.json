@@ -63,6 +63,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/hassayampa-philippine-sea-1965-portada.jpg",
+      "type": "image",
+      "title": "El mensaje naval del USS Hassayampa",
+      "title_en": "The naval message from USS Hassayampa",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-hassayampa-1965.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book del USS Hassayampa (mayo de 1965): ficha, nota de la DIA y mensaje naval, 4 págs.",

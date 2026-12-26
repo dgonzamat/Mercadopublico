@@ -85,14 +85,16 @@
       "source": "Aerial Phenomena Research Organization · Internet Archive (AFU)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/fort-beaufort-1971-context.jpg",
+      "src": "/pursue/fort-beaufort-1972-esquema.png",
+      "src_en": "/pursue/fort-beaufort-1972-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Fort Beaufort (Cabo Oriental, Sudáfrica)",
-      "title_en": "Context · Fort Beaufort (Eastern Cape, South Africa)",
-      "source": "9 2 028 0011-Officers Mess Museum-Fort Beaufort-s.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3A9%202%20028%200011-Officers%20Mess%20Museum-Fort%20Beaufort-s.jpg"
+      "role": "contexto",
+      "title": "Ilustración · Un granjero y un policía dispararon contra un objeto que volaba bajo",
+      "title_en": "Illustration · A farmer and a police officer shot at a low-flying object",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

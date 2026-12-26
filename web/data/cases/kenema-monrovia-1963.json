@@ -106,6 +106,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kenema-monrovia-1963-portada.jpg",
+      "type": "image",
+      "title": "El mensaje desde Monrovia, noviembre de 1963",
+      "title_en": "The message from Monrovia, November 1963",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-kenema-monrovia-1963.pdf",
       "type": "pdf",
       "title": "Expedientes de Blue Book de Kenema y Monrovia (noviembre y diciembre de 1963): carta del testigo, dos tarjetas, el mensaje del agregado y las respuestas de la Fuerza Aérea, 7 págs.",

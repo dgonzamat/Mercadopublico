@@ -39,6 +39,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/bolido-sur-california-1957-portada.jpg",
+      "type": "image",
+      "title": "Télex de la defensa aérea con notas a mano sobre el meteoro",
+      "title_en": "Air defense teletype with handwritten notes about the meteor",
+      "source": "Fuerza Aérea de EE. UU., Project Blue Book, 27.ª División Aérea y 751.º Escuadrón de Control y Alerta Aérea (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, Project Blue Book, 27th Air Division and 751st Aircraft Control and Warning Squadron (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D210_Unresolved_UAP_Report_California-1957.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D210 — Tarjeta de Blue Book y siete télex de la defensa aérea sobre la luz del 30 de noviembre de 1957",

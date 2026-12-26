@@ -106,14 +106,16 @@
       "source": "CNN"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/f15e-jellyfish-drones-iran-2026-context.jpg",
+      "src": "/pursue/f15e-jellyfish-drones-iran-2026-esquema.png",
+      "src_en": "/pursue/f15e-jellyfish-drones-iran-2026-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un F-15 Strike Eagle de la USAF, del tipo derribado sobre Irán en 2026",
-      "title_en": "Context · a USAF F-15 Strike Eagle, of the type downed over Iran in 2026",
-      "source": "F-15EX Eagle II.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AF-15EX%20Eagle%20II.jpg"
+      "role": "contexto",
+      "title": "Ilustración · El piloto habló de drones que se movían juntos, como una medusa",
+      "title_en": "Illustration · The pilot spoke of drones moving as one, like a jellyfish",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-03"

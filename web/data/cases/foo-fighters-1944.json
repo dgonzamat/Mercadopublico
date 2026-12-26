@@ -29,6 +29,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/foo-fighters-1944-portada.jpg",
+      "type": "image",
+      "title": "Carta del Ministerio del Aire británico, 13 de marzo de 1945",
+      "title_en": "British Air Ministry letter, March 13, 1945",
+      "source": "Department of War (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/331_120752_german_armament_foo-fighters_1944-1945.pdf",
       "type": "pdf",
       "title": "SHAEF / Air Ministry — mensajes sobre 'night phenomena (foo-fighters)', flak rockets y el 415th Night Fighter Squadron (1944-1945)",

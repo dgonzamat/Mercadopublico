@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/agoura-kelly-johnson-1953-portada.jpg",
+      "type": "image",
+      "title": "Dibujo de Kelly Johnson, 18 de diciembre de 1953",
+      "title_en": "Drawing by Kelly Johnson, December 18, 1953",
+      "source": "Fuerza Aérea de EE. UU., Proyecto Blue Book; Lockheed Aircraft Corporation (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, Project Blue Book; Lockheed Aircraft Corporation (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D206_Unresolved_UAP_Report_California-1953.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D206 — Declaraciones de Kelly Johnson y de la tripulación del WV-2 de Lockheed, con la tarjeta de Blue Book",

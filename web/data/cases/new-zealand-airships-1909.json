@@ -184,17 +184,16 @@
   "evidenceReviewed": "2026-11-13",
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/new-zealand-airships-1909-context.jpg",
+      "src": "/pursue/new-zealand-airships-1909-esquema.png",
+      "src_en": "/pursue/new-zealand-airships-1909-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Kelso (Otago) desde el aire en 1956, el pueblo sobre cuya escuela se vio la nave del 23 de julio de 1909",
-      "title_en": "Context · Kelso (Otago) from the air in 1956, the township over whose school the July 23, 1909 airship was seen",
-      "description": "Fotografía aérea de Kelso y del valle del Pomahaka con las Blue Mountains al fondo, tomada en noviembre de 1956 por Whites Aviation y conservada en la Alexander Turnbull Library (WA-42614). Es una imagen de contexto, no un registro del suceso.",
-      "description_en": "Aerial photograph of Kelso and the Pomahaka valley with the Blue Mountains behind, taken in November 1956 by Whites Aviation and held by the Alexander Turnbull Library (WA-42614). It is a context image, not a record of the event.",
-      "source": "Kelso, Otago · Whites Aviation, Alexander Turnbull Library, WA-42614 (también en Wikimedia Commons como FL27145622.jp2.jpg)",
-      "source_en": "Kelso, Otago · Whites Aviation, Alexander Turnbull Library, WA-42614 (also on Wikimedia Commons as FL27145622.jp2.jpg)",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://natlib.govt.nz/records/32050997"
+      "role": "contexto",
+      "title": "Ilustración · Escolares de Kelso dijeron ver pasar una nave con mástil y hélice",
+      "title_en": "Illustration · Schoolchildren in Kelso said they saw a craft with a mast and propeller",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ]
 }

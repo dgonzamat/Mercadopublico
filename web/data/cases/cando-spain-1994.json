@@ -87,16 +87,16 @@
       "source": "Meteoritics & Planetary Science · NASA ADS"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/cando-spain-1994-context.jpg",
+      "src": "/pursue/cando-spain-1994-esquema.png",
+      "src_en": "/pursue/cando-spain-1994-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Cando (Galicia, España), donde se encontró el cráter",
-      "title_en": "Context · Cando (Galicia, Spain), where the crater was found",
-      "source": "Churche of San Tirso de Cando, Cando, Outes, A coruña.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AChurche%20of%20San%20Tirso%20de%20Cando%2C%20Cando%2C%20Outes%2C%20A%20coru%C3%B1a.jpg",
-      "description": "La iglesia de San Tirso de Cando, en la parroquia de Cando (Outes, A Coruña), donde apareció el socavón de A Pedrada. Foto de Wikimedia Commons (CC BY 2.0); no muestra el socavón ni es de la época del suceso.",
-      "description_en": "The church of San Tirso de Cando, in the parish of Cando (Outes, A Coruña), where the A Pedrada gouge appeared. Photo from Wikimedia Commons (CC BY 2.0); it does not show the gouge and is not from the time of the event."
+      "role": "contexto",
+      "title": "Ilustración · Muchos vieron bajar una luz al amanecer; después apareció un hoyo",
+      "title_en": "Illustration · Many saw a light come down at dawn; later a crater was found",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

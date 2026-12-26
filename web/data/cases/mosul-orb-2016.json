@@ -112,14 +112,16 @@
       "description_en": "2022 video taken by an MQ-9 in the Middle East that Kirkpatrick showed at the hearing: according to the DVIDS record, an apparent silver, orb-like object crosses the sensor's field of view. It is the footage the press linked to the \"Mosul Orb,\" but it is not the Mosul recording. The official record says: \"AARO assesses the object in the clip is not exhibiting anomalous behavior, the object remains unidentified. This video is a representative example of many of the cases AARO receives where there is limited data surrounding the observation. These cases are retained in AARO's active archive pending the discovery of additional information/data that may lead to case resolution.\""
     },
     {
-      "role": "contexto",
-      "src": "/pursue/mosul-orb-2016-context.png",
+      "src": "/pursue/mosul-orb-2016-esquema.png",
+      "src_en": "/pursue/mosul-orb-2016-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Mosul (Irak), sobre cuya área, según Jeremy Corbell, una plataforma de EE.UU. grabó la esfera",
-      "title_en": "Context · Mosul (Iraq), over whose area, according to Jeremy Corbell, a US platform recorded the orb",
-      "source": "Collage of Mosul.png · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACollage%20of%20Mosul.png"
+      "role": "contexto",
+      "title": "Ilustración · la esfera sobre Mosul",
+      "title_en": "Illustration · the sphere over Mosul",
+      "description": "No se han publicado el tamaño, la altura ni la distancia de la esfera. El dibujo no está a escala.",
+      "description_en": "The sphere's size, altitude and distance have not been published. The drawing is not to scale.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-02"

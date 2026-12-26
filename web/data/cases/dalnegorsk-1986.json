@@ -72,6 +72,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/voronezh-1989-portada.jpg",
+      "type": "image",
+      "title": "Nota del servicio de prensa extranjera de EE. UU. que cita el caso, 22 de noviembre de 1989",
+      "title_en": "U.S. foreign press note that cites the case, November 22, 1989",
+      "source": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (copia de archive.org)",
+      "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/voronezh-1989-fbis-nota-prensa.pdf",
       "type": "pdf",
       "title": "FBIS, Foreign Press Note «USSR: Media Report Multitude of UFO Sightings» (22 nov 1989, 5 págs.)",
@@ -82,18 +92,6 @@
       "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0000042346"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/dalnegorsk-1986-context.jpg",
-      "type": "image",
-      "title": "Contexto · Dalnegorsk (Primorie, Rusia), al pie de la Altura 611",
-      "title_en": "Context · Dalnegorsk (Primorye, Russia), below Height 611",
-      "source": "Dalnegorsk, Primorsky Krai, Russia - panoramio.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADalnegorsk%2C%20Primorsky%20Krai%2C%20Russia%20-%20panoramio.jpg",
-      "description": "Un río helado entre bloques de viviendas, a la izquierda, y una ladera boscosa con nieve, a la derecha. Es una imagen de contexto de Dalnegorsk; no muestra el suceso.",
-      "description_en": "A river frozen between apartment blocks on the left and a wooded, snowy hillside on the right. It is a context image of Dalnegorsk; it does not show the event."
     }
   ],
   "classBasis": {

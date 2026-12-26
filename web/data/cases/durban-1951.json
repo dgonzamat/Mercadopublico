@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/durban-1951-portada.jpg",
+      "type": "image",
+      "title": "El relato de un testigo, copiado del diario",
+      "title_en": "A witness's account, copied from the newspaper",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/durban-1951-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1951-02-7006842-Durban-S-Africa",

@@ -97,6 +97,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/belice-1962-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/belice-1962-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Cayo Ambergris (julio de 1962): tarjeta, nota del SAC y carta de la testigo, 3 págs.",

@@ -124,16 +124,16 @@
       "source_en": "UFO Research Australia / UFO Research South Australia, via archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/knowles-nullarbor-1988-context.jpg",
+      "src": "/pursue/knowles-nullarbor-1988-esquema.png",
+      "src_en": "/pursue/knowles-nullarbor-1988-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la llanura de Nullarbor (Australia), escenario del caso de la familia Knowles",
-      "title_en": "Context · the Nullarbor Plain (Australia), scene of the Knowles family case",
-      "source": "Eyre Highway, South Australia (on Nullarbor Plain).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AEyre%20Highway%2C%20South%20Australia%20(on%20Nullarbor%20Plain).jpg",
-      "description": "Imagen de contexto, no del suceso: una carretera recta que cruza la llanura de Nullarbor entre matorral bajo, fotografiada de día desde dentro de un auto. Muestra el tipo de paisaje, llano y casi despoblado, por el que viajaba la familia Knowles.",
-      "description_en": "A context image, not of the incident: a straight road across the Nullarbor Plain through low scrub, photographed in daylight from inside a car. It shows the kind of flat, almost empty landscape the Knowles family was driving through."
+      "role": "contexto",
+      "title": "Ilustración · La familia dijo que un objeto con forma de huevo levantó su auto",
+      "title_en": "Illustration · The family said an egg-shaped object lifted their car",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-10-02"

@@ -63,6 +63,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/truk-1953-portada.jpg",
+      "type": "image",
+      "title": "Análisis de Blue Book: «probablemente un avión»",
+      "title_en": "Blue Book analysis: “Probably aircraft”",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/truk-1953-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Truk (febrero de 1953): tarjeta, dos mensajes de la Flota del Pacífico, hoja de análisis y listado de FTD, 5 págs.",

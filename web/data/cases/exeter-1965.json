@@ -84,6 +84,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/exeter-1965-portada.jpg",
+      "type": "image",
+      "title": "Tarjeta de Blue Book del caso de Exeter",
+      "title_en": "Blue Book record card for the Exeter case",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/exeter-1965-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Exeter (septiembre de 1965): tarjeta, informe de la base de Pease, declaraciones de los tres testigos, carta de los patrulleros y respuestas de la Fuerza Aérea, 12 págs.",
@@ -94,18 +104,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1965-09-9373271-Exeter-NewHampshire"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/exeter-1965-context.jpg",
-      "type": "image",
-      "title": "Contexto · Exeter (Nuevo Hampshire), escenario del avistamiento a baja altura",
-      "title_en": "Context · Exeter (New Hampshire), scene of the low-altitude sighting",
-      "source": "Water Street, Exeter NH.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWater%20Street%2C%20Exeter%20NH.jpg",
-      "description": "Water Street, en el centro de Exeter. El avistamiento ocurrió en campos junto a la Ruta 150, unos 5 km al suroeste de la ciudad.",
-      "description_en": "Water Street in downtown Exeter. The sighting took place over fields along Route 150, about 5 km southwest of town."
     }
   ],
   "misidSubtype": "aeronave",

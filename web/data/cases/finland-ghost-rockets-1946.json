@@ -102,16 +102,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/finland-ghost-rockets-1946-context.jpg",
+      "src": "/pursue/finland-ghost-rockets-1946-esquema.png",
+      "src_en": "/pursue/finland-ghost-rockets-1946-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Finlandia, escenario de los «cohetes fantasma» de 1946",
-      "title_en": "Context · Finland, scene of the 1946 \"ghost rockets\"",
-      "source": "Äkäslompolo and Ylläs in Kolari, Lapland, Finland, 2018 September.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3A%C3%84k%C3%A4slompolo%20and%20Yll%C3%A4s%20in%20Kolari%2C%20Lapland%2C%20Finland%2C%202018%20September.jpg",
-      "description": "Fotografía de contexto: un lago en calma con un cerro boscoso al fondo, en otoño. No muestra ningún suceso de la oleada.",
-      "description_en": "Context photograph: a still lake with a forested hill in the background, in autumn. It does not show any event of the wave."
+      "role": "contexto",
+      "title": "Ilustración · la luz con estela sobre Helsinki",
+      "title_en": "Illustration · the light with its trail over Helsinki",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -3,6 +3,7 @@ import fs from "fs";
 import path from "path";
 import type { MetadataRoute } from "next";
 import { cases, cryptids, researchers, entityMorphologies } from "@/lib/data";
+import { decades } from "@/lib/decades";
 import { posts } from "@/lib/posts";
 import { SITE_URL } from "@/lib/site";
 import { groups as sourceGroups } from "@/components/FuentesCategoryView";
@@ -43,6 +44,36 @@ function gitLastModified(): Map<string, Date> {
     }
   } catch {
     /* sin git o sin historia — fallback a build time */
+  }
+  return map;
+}
+
+/**
+ * Fecha real por perfil de actor. Los 141 perfiles viven en un solo archivo,
+ * así que la fecha del archivo hacía que editar uno declarara cambiados todos
+ * (y sus espejos /es/), y Google descarta un `lastmod` que no es exacto.
+ * `git blame` da la fecha de cada línea; la del perfil es la más reciente entre
+ * las suyas. Sin git o sin historia, el perfil cae a la fecha del archivo.
+ */
+function researcherLastModified(): Map<string, Date> {
+  const map = new Map<string, Date>();
+  try {
+    const out = execSync("git blame --line-porcelain -- data/researchers.json", {
+      encoding: "utf8",
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    let id: string | null = null;
+    let time = 0;
+    for (const line of out.split("\n")) {
+      if (line.startsWith("committer-time ")) time = Number(line.slice(15)) * 1000;
+      if (!line.startsWith("\t")) continue;
+      // Cada perfil abre con su `id` a cuatro espacios (los anidados van más adentro).
+      const start = line.match(/^\t {4}"id": "([^"]+)"/);
+      if (start) id = start[1];
+      if (id && time > (map.get(id)?.getTime() ?? 0)) map.set(id, new Date(time));
+    }
+  } catch {
+    /* sin git o sin historia — fallback a la fecha del archivo */
   }
   return map;
 }
@@ -98,6 +129,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
+  // Una década cambia cuando cambia la última de sus fichas.
+  const decadeRoutes = decades.map((d) => ({
+    url: `${SITE_URL}/cases/decade/${d.slug}/`,
+    lastModified: new Date(Math.max(...d.cases.map((c) => dateFor(`data/cases/${c.id}.json`).getTime()))),
+    changeFrequency: "weekly" as const,
+    priority: 0.7,
+  }));
+
   // Críptidos: colección aparte (25 nov 2026), con sus propias URL; no entran
   // en caseRoutes ni en ningún conteo de casos.
   const cryptidRoutes = cryptids.map((c) => ({
@@ -118,9 +157,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     }));
 
+  const researcherDates = researcherLastModified();
   const researcherRoutes = researchers.map((r) => ({
     url: `${SITE_URL}/researchers/${r.id}/`,
-    lastModified: dateFor("data/researchers.json"),
+    lastModified: researcherDates.get(r.id) ?? dateFor("data/researchers.json"),
     changeFrequency: "monthly" as const,
     priority: 0.5,
   }));
@@ -156,6 +196,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return withSpanishMirrors([
     ...sourceRoutes,
     ...staticRoutes,
+    ...decadeRoutes,
     ...caseRoutes,
     ...cryptidRoutes,
     ...entityRoutes,

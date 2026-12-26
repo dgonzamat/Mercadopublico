@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/white-sands-1957-portada.jpg",
+      "type": "image",
+      "title": "Relato de la patrulla militar en el informe de 1957",
+      "title_en": "The military patrol's account in the 1957 report",
+      "source": "Departamento de Guerra de EE. UU., DOW-UAP-D193 (PURSUE Release 08)",
+      "source_en": "U.S. Department of War, DOW-UAP-D193 (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D193-Air_Intelligence_Information_Report_New_Mexico-1957.pdf",
       "type": "pdf",
       "title": "Informe AISS-UFOB-389-57 del 1006.º Escuadrón de Servicios de Inteligencia Aérea sobre las dos patrullas de White Sands, 1957",

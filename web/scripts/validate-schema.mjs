@@ -44,9 +44,9 @@ const err = (where, msg) => errors.push(`${where}: ${msg}`);
 // aquí y en lib/types.ts a la vez, junto con quien la lee.
 const SUB_KEYS = {
   location: ["lat", "lng", "place", "place_en", "precision"],
-  documents: ["role", "src", "type", "title", "title_en", "description", "description_en", "source", "source_en", "license", "fallbackUrl", "page"],
+  documents: ["role", "lead", "src", "src_en", "type", "title", "title_en", "description", "description_en", "source", "source_en", "license", "fallbackUrl", "page"],
   sources: ["name", "name_en", "url", "note", "note_en"],
-  primaryDocument: ["role", "url", "alt", "alt_en", "caption", "caption_en", "source", "source_en", "license", "href"],
+  primaryDocument: ["role", "lead", "url", "alt", "alt_en", "caption", "caption_en", "source", "source_en", "license", "href"],
   featuredDoc: ["role", "label", "label_en", "url", "note", "note_en"],
   researcher: ["id", "name", "flag", "born", "death", "section", "section_label", "section_label_en", "credentials", "credentials_en", "framework", "bio_short", "bio_short_en", "bio", "bio_en", "works", "sources", "documents", "photo", "photo_credit", "photo_license", "seoTitle", "seoDescription"],
   works: ["year", "title", "title_en", "contribution", "contribution_en"],
@@ -107,6 +107,11 @@ const isFacebookVideo = (v) => {
 // de El Salvador). El id del post es numérico; nada más se admite.
 const X_EMBED = "https://platform.twitter.com/embed/Tweet.html?id=";
 const isXVideo = (v) => typeof v === "string" && v.startsWith(X_EMBED) && /^\d+(&theme=light)?$/.test(v.slice(X_EMBED.length));
+// Reproductor de YouTube (26 dic 2026, decisión del dueño): para la grabación del
+// suceso que solo circula ahí (Port St. John 2026), en el dominio sin cookies
+// hasta reproducir. El id de un video tiene 11 caracteres; nada más se admite.
+const YOUTUBE_EMBED = "https://www.youtube-nocookie.com/embed/";
+const isYouTubeVideo = (v) => typeof v === "string" && v.startsWith(YOUTUBE_EMBED) && /^[\w-]{11}$/.test(v.slice(YOUTUBE_EMBED.length));
 const isHttpUrl = (v) => typeof v === "string" && /^https?:\/\/\S+$/.test(v);
 // Bandera: dos símbolos indicadores regionales (emoji de país, p. ej. 🇦🇷).
 const isFlag = (v) =>
@@ -275,7 +280,7 @@ function validateDocEmbeds(w, docs) {
         const dw = `${w}.documents[${j}]`;
         onlyKeys(dw, d, "documents");
         const isDvids = isStr(d.src) && d.src.startsWith(DVIDS_EMBED);
-        const isFb = isFacebookVideo(d.src) || isXVideo(d.src);
+        const isFb = isFacebookVideo(d.src) || isXVideo(d.src) || isYouTubeVideo(d.src);
         if (!isStr(d.src)) err(dw, "src obligatorio (string)");
         else if (d.type === "link") {
           // Tarjeta sin visor: el src es el original, fuera del sitio.
@@ -291,15 +296,17 @@ function validateDocEmbeds(w, docs) {
         if (isDvids && d.type !== "video")
           err(dw, `el player de DVIDS solo admite type "video", no "${d.type}": "${d.src}"`);
         if (d.type === "video" && !isDvids && !isFb)
-          err(dw, `type "video" exige src del player de DVIDS (${DVIDS_EMBED}<id>) o el reproductor de Facebook o de X de un video original (${FACEBOOK_EMBED}<url del video>, ${X_EMBED}<id del post>): "${d.src}"`);
+          err(dw, `type "video" exige src del player de DVIDS (${DVIDS_EMBED}<id>) o el reproductor de Facebook, de X o de YouTube (${FACEBOOK_EMBED}<url del video>, ${X_EMBED}<id del post>, ${YOUTUBE_EMBED}<id del video>): "${d.src}"`);
         if (isFb && (d.type !== "video" || d.role !== "prueba"))
-          err(dw, `el reproductor de Facebook o de X solo admite type "video" con role "prueba" (el video original del testigo): "${d.src}"`);
+          err(dw, `el reproductor de Facebook, de X o de YouTube solo admite type "video" con role "prueba" (la grabación del suceso): "${d.src}"`);
         if (d.type === "video" && isDvids && !/^\d+$/.test(d.src.slice(DVIDS_EMBED.length)))
           err(dw, `src de DVIDS debe terminar en el id numérico del video: "${d.src}"`);
         if (isStr(d.src) && d.type === "pdf" && !/\.pdf$/i.test(d.src))
           err(dw, `type "pdf" exige src con extensión .pdf: "${d.src}"`);
         if (isStr(d.src) && d.type === "image" && !/\.(jpe?g|png|webp|gif)$/i.test(d.src))
           err(dw, `type "image" exige src con extensión de imagen (.jpg/.png/.webp/.gif): "${d.src}"`);
+        if (d.src_en !== undefined && !(isStr(d.src_en) && d.type === "image" && /^\/pursue\/.+-en\.png$/.test(d.src_en) && d.src_en === d.src.replace(/\.png$/, "-en.png")))
+          err(dw, `src_en solo vale en una imagen de /pursue y es su src con «-en»: "${d.src_en}"`);
         if (!isStr(d.title)) err(dw, "title obligatorio (string)");
         for (const f of ["title_en", "description", "description_en", "source", "source_en", "license"])
           if (d[f] !== undefined && !isStr(d[f])) err(dw, `${f} debe ser string`);

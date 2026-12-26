@@ -91,14 +91,16 @@
       "source_en": "U.S. Department of State (NARA, 1978 electronic telegrams), via WikiLeaks PlusD"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/bolivia-el-taire-1978-context.jpg",
+      "src": "/pursue/bolivia-el-taire-1978-esquema.png",
+      "src_en": "/pursue/bolivia-el-taire-1978-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Bermejo (Tarija, Bolivia), cerca del cerro El Taire",
-      "title_en": "Context · Bermejo (Tarija, Bolivia), near El Taire hill",
-      "source": "Kirche in Bermejo.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AKirche%20in%20Bermejo.jpg"
+      "role": "contexto",
+      "title": "Ilustración · La prensa habló de un objeto caído en la frontera; nadie lo encontró",
+      "title_en": "Illustration · The press told of an object that fell by the border; no one found it",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

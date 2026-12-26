@@ -100,16 +100,16 @@
       "source_en": "Lok Sabha, Parliament of India (Digital Sansad)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/imphal-airport-2023-context.jpg",
+      "src": "/pursue/imphal-airport-2023-esquema.png",
+      "src_en": "/pursue/imphal-airport-2023-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la plataforma y la torre de control del aeropuerto de Imphal, sobre la que se vio el objeto",
-      "title_en": "Context · the apron and control tower of Imphal airport, over which the object was seen",
-      "source": "Arrival in Imphal through the Imphal International Airport 01.jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Arrival_in_Imphal_through_the_Imphal_International_Airport_01.jpg",
-      "description": "Fotografía de la plataforma del aeropuerto de Imphal, con autobuses de IndiGo, el ala de un avión y, al fondo, el edificio de la torre de control. No es del día del suceso: solo sitúa el lugar.",
-      "description_en": "Photograph of the apron at Imphal airport, with IndiGo buses, an aircraft wing and, in the background, the control tower building. It was not taken on the day of the incident: it only shows the place."
+      "role": "contexto",
+      "title": "Ilustración · Un objeto blanco sobre la torre cerró el aeropuerto casi tres horas",
+      "title_en": "Illustration · A white object above the tower shut the airport for almost three hours",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

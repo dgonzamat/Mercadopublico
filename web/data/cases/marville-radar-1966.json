@@ -1,0 +1,117 @@
+{
+  "id": "marville-radar-1966",
+  "num": 848,
+  "name": "Marville · el radar de un caza capta algo a gran velocidad",
+  "seoTitle": "Marville 1966: lo que captó el radar de un caza F-4",
+  "name_en": "Marville · a fighter's radar picks up something very fast",
+  "seoTitle_en": "Marville 1966: what an F-4 fighter's radar picked up",
+  "seoDescription": "El 16 de agosto de 1966, el radar de un F-4 estadounidense siguió durante menos de 40 segundos algo muy veloz en el noreste de Francia. Los dos tripulantes no vieron nada.",
+  "seoDescription_en": "On August 16, 1966, the radar of a U.S. F-4 tracked something very fast over northeastern France for under 40 seconds. The two crewmen saw nothing.",
+  "year_start": 1966,
+  "country": "FR",
+  "country_name": "Francia",
+  "flag": "🇫🇷",
+  "location": {
+    "lat": 49.417,
+    "lng": 5.333,
+    "place": "Cerca de la base aérea de Marville, noreste de Francia",
+    "place_en": "Near Marville air base, northeastern France",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "instrumento",
+  "objectDetail": "sensor_radar",
+  "posterior": {
+    "mundano_natural": 0.66,
+    "humana_clasificada": 0.09,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.2
+  },
+  "probability": 23,
+  "summary": "El 16 de agosto de 1966, dos pilotos estadounidenses entrenaban en un caza F-4D sobre el noreste de Francia, cerca de la base canadiense de Marville. Su radar mostró algo que se acercaba a 2.700 millas por hora (4.300 km/h) o más, el máximo que podía marcar. Pasó por debajo en menos de 40 segundos. Los pilotos pusieron el avión boca abajo para buscarlo y no vieron nada. Los especialistas de la Fuerza Aérea descartaron un avión, dudaron de un misil y dejaron dos posibilidades sin pruebas: un eco sin objeto o un fallo pasajero. El caso se cerró como señal falsa.",
+  "summary_en": "On August 16, 1966, two American pilots were training in an F-4D fighter over northeastern France, near the Canadian base at Marville. Their radar showed something closing at 2,700 mph or more, the most it could register. It passed beneath them in under 40 seconds. The pilots rolled the plane upside down to look for it and saw nothing. Air Force specialists ruled out an aircraft, doubted it was a missile and left two possibilities without evidence: an echo with no object behind it or a momentary malfunction. The case was closed as a false target.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/marville-radar-1966-mensaje.jpg",
+      "type": "image",
+      "title": "El informe de la unidad: el paso bajo el avión",
+      "title_en": "The unit's report: the pass beneath the plane",
+      "description": "Fragmento del mensaje que la 36.ª Ala de Cazas Tácticos envió desde Bitburg (Alemania) el 19 de agosto de 1966, tres días después. Describe cómo la señal pasó por debajo del F-4 y la maniobra de los pilotos para intentar verla.",
+      "description_en": "Excerpt from the message sent by the 36th Tactical Fighter Wing from Bitburg, Germany, on August 19, 1966, three days later. It describes how the signal passed beneath the F-4 and the pilots' maneuver to try to see it.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 27)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 27)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1966-08-8728893-Marville-France"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/marville-radar-1966-bluebook.pdf",
+      "type": "pdf",
+      "title": "El expediente: tarjeta, informe y análisis del radar",
+      "title_en": "The file: card, report and radar analysis",
+      "description": "Las cinco páginas del legajo que tratan del caso: la tarjeta (p. 1), el informe de la unidad (pp. 2 a 4) y el análisis de los especialistas en electrónica, del 7 de septiembre de 1966 (p. 5). Los números de identificación militar se han cubierto en esta copia. Las otras 27 páginas del escaneo no tienen relación: son un folleto y un mapa turístico de Montana, y los avisos de un globo científico francés con su traducción en un impreso de la cárcel del condado de Cascade, en Montana.",
+      "description_en": "The five pages of the file that deal with the case: the card (p. 1), the unit's report (pp. 2 to 4) and the electronics specialists' analysis of September 7, 1966 (p. 5). Military service numbers have been covered in this copy. The other 27 pages of the scan are unrelated: a tourist brochure and map of Montana, and warning labels from a French scientific balloon with a translation on a form from the Cascade County jail, in Montana.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1966-08-8728893-Marville-France"
+    }
+  ],
+  "whatHappened": "En el verano de 1966 todavía había bases extranjeras en Francia, aunque el presidente De Gaulle ya había anunciado la salida de su país del mando militar de la OTAN. Una de ellas era Marville, cerca de la frontera belga, donde volaba la Fuerza Aérea de Canadá. Los cazas estadounidenses de Bitburg, en la vecina Alemania, también se entrenaban en ese cielo.\n\nEl 16 de agosto, a las 13:00 de Greenwich (las dos de la tarde en Francia), un F-4D del 23.º Escuadrón de Cazas Tácticos practicaba la interceptación de otros aviones a 36.000 pies, unos 11.000 metros. Lo mandaba el capitán Paul R. Gregory, con 1.885 horas de vuelo. Detrás iba el teniente Craig A. Schorzman, con 323. Volaban hacia el este-noreste a algo menos que la velocidad del sonido.\n\nEl radar del avión mostró entonces algo a 28 millas náuticas (52 kilómetros), a la derecha y a la misma altura. La señal era mayor que la que daba otro F-4. Los pilotos la siguieron mientras se acercaba. La distancia entre los dos se cerraba a 2.700 millas por hora, unos 4.300 kilómetros por hora. Podía ser más, porque la computadora del avión no marcaba cifras superiores.\n\nLa trayectoria era casi recta, con una ligera curva hacia el caza y rumbo oeste-suroeste. Lo que fuera pasó por debajo, a una altura que no se pudo medir. El radar lo perdió cuando apuntaba 55 grados hacia abajo, con la misma velocidad. Los pilotos pusieron el avión boca abajo para buscarlo con la vista. La maniobra llevó varios segundos y, para entonces, aquello ya había quedado muy atrás. No vieron nada. Todo duró menos de 40 segundos.\n\nNo lo persiguieron, por la velocidad. Había calima a su altura, con unos 13 kilómetros de visibilidad, y nubes más abajo. Los tripulantes de otro F-4 cercano no vieron el objeto, pero estaban ocupados interceptando a un tercer avión. Los dos pilotos fueron interrogados nada más aterrizar. Estaban seguros de lo que había mostrado el radar, que funcionó perfectamente antes y después. La unidad lo comunicó tres días más tarde.",
+  "whatHappened_en": "In the summer of 1966 there were still foreign bases in France, although President de Gaulle had already announced his country's departure from NATO's military command. One of them was Marville, near the Belgian border, home to Canadian air force squadrons. American fighters from Bitburg, in neighboring Germany, trained in that sky.\n\nOn August 16, at 13:00 Greenwich time (two in the afternoon in France), an F-4D of the 23rd Tactical Fighter Squadron was practicing intercepts of other aircraft at 36,000 feet. Its commander was Capt. Paul R. Gregory, with 1,885 flying hours. Behind him sat 1st Lt. Craig A. Schorzman, with 323. They were heading east-northeast at just under the speed of sound.\n\nThe plane's radar then showed something 28 nautical miles away (32 miles), off to the right and at the same altitude. The signal was larger than another F-4 would give. The pilots tracked it as it approached. The distance between the two was closing at 2,700 mph. It could have been more, because the plane's computer did not register higher figures.\n\nThe path was almost straight, curving slightly toward the fighter, on a west-southwest heading. Whatever it was passed beneath them, at an altitude that could not be measured. The radar lost it while pointing 55 degrees down, still at the same speed. The pilots rolled the plane upside down to look for it. The maneuver took several seconds, and by then the thing was well behind them. They saw nothing. The whole thing lasted less than 40 seconds.\n\nThey did not give chase because of the speed. There was haze at their altitude, with visibility of about 8 miles, and clouds farther down. The crew of another F-4 nearby did not see the object, but they were busy intercepting a third aircraft. The two pilots were debriefed immediately after landing. Both were sure of what the radar had shown, and the set worked perfectly before and after. The unit reported it three days later.",
+  "whyMatters": "El informe de Bitburg se tomó en serio a sus pilotos, pero no se atrevió a decir qué era. Una trayectoria casi recta y tan veloz hacía pensar en un misil. El tamaño de la señal lo contradecía, según el oficial que firmó el informe, y más aún en algo que venía de frente. Las cifras tampoco cuadran del todo: con el rumbo anotado y en línea recta, aquello habría pasado a decenas de kilómetros del caza, no por debajo.\n\nEl centro de tecnología extranjera de la Fuerza Aérea, en Ohio, pasó el caso a sus especialistas en electrónica. Su análisis, del 7 de septiembre, empieza por reconocer que los datos no alcanzan para una conclusión firme. Descarta un avión, porque ninguno conocido volaba a 2.300 millas por hora, una cifra que el texto da sin explicar cómo la obtuvo. Tampoco cree en un misil, salvo que llevara una baliza en la frecuencia del radar del F-4, y piensa que otros lo habrían notado.\n\nQuedaban dos salidas. Una era un «ángel», el nombre que los operadores daban a los ecos que aparecen donde no se ve nada; en los años sesenta se discutía si los causaban aves, insectos o irregularidades del aire. La otra, una avería momentánea. Los autores las ofrecieron solo como posibilidades, porque no había «ninguna prueba positiva» de ninguna de las dos. Y las basaron en que los otros F-4 no habían notado nada raro, sin mencionar que al menos uno estaba ocupado con otro avión.\n\nAñadieron una tercera, remota: un encuentro accidental, o quizá provocado, con un aparato de guerra electrónica. Un repetidor que devuelve al radar señales con distancia y ángulo falsos habría podido crear lo que vieron los pilotos. La Fuerza Aérea y los franceses, decían, probablemente estaban experimentando con equipos así.\n\nLa tarjeta final simplificó todo eso. Anotó «False targets», señales falsas, y añadió que el análisis del radar las creía responsables. El análisis no había llegado tan lejos. Nada en el expediente indica que se preguntara a los radares de tierra, a los canadienses de Marville o a los franceses, que podían haber confirmado o descartado un objeto real.",
+  "whyMatters_en": "The Bitburg report took its pilots seriously but did not venture to say what it was. A nearly straight path at that speed suggested a missile. The size of the signal argued against it, according to the reporting officer, especially in something coming head-on. The figures do not quite add up either: on the recorded heading and in a straight line, the thing would have passed more than 20 miles from the fighter, not beneath it.\n\nThe Air Force's foreign technology center in Ohio passed the case to its electronics specialists. Their analysis, dated September 7, begins by admitting that the data were not enough for a firm conclusion. It rules out an aircraft, because none known flew at 2,300 mph, a figure the text gives without saying how it was reached. Nor does it believe in a missile, unless it carried a beacon on the F-4 radar's frequency, and it thinks others would have noticed one.\n\nThat left two ways out. One was an \"angel,\" the operators' name for echoes that appear where nothing can be seen; in the 1960s it was debated whether birds, insects or irregularities in the air caused them. The other was a momentary malfunction. The authors offered them only as possibilities, because there was \"no positive evidence\" for either. And they based them on the fact that the other F-4s had noted nothing unusual, without mentioning that at least one was busy with another plane.\n\nThey added a third, remote one: an accidental, or perhaps intentional, encounter with an electronic warfare device. A repeater that sends signals with false range and angle back to the radar could have created what the pilots saw. The Air Force and the French, they said, were probably experimenting with such equipment.\n\nThe final card simplified all that. It recorded \"False targets\" and added that the radar analysis believed them responsible. The analysis had not gone that far. Nothing in the file shows that anyone asked the ground radars, the Canadians at Marville or the French, who could have confirmed or ruled out a real object.",
+  "evidence": [
+    "Informe de la 36.ª Ala de Cazas Tácticos, 19 de agosto de 1966 (pp. 2 a 4 del extracto): «One UFO was observed on airborne radar and was not seen visually». El radar era un APQ-109, en modo de interceptación aérea.",
+    "La duración casi cuadra con la velocidad: 28 millas náuticas a 2.700 millas por hora llevan unos 43 segundos, y el informe habla de menos de 40. El rumbo no cuadra: la señal apareció 55 grados a la derecha del morro. Desde ahí, una trayectoria recta con el rumbo anotado (255 grados) habría pasado a unos 37 kilómetros del caza, no por debajo, según un cálculo con las cifras del informe.",
+    "La posición no cuadra del todo. El informe dice 8 millas náuticas al sureste de la base de Marville, pero sus coordenadas (49° 25' N, 5° 20' E) caen a unas 4 millas náuticas al suroeste.",
+    "El oficial que informa, de inteligencia del ala, opina que una trayectoria así sugiere «a missile or similar object», pero que el tamaño de la señal lo niega (p. 4 del extracto).",
+    "Análisis de la dirección de electrónica, 7 de septiembre de 1966 (p. 5): «The only possibilities appear to be either an “angel” or a momentary equipment malfunction». Un repetidor de engaño electrónico queda como posibilidad remota.",
+    "Tarjeta del caso (p. 1): 40 segundos, radar de avión, rumbo suroeste, conclusión «Other (False targets)»."
+  ],
+  "evidence_en": [
+    "Report of the 36th Tactical Fighter Wing, August 19, 1966 (pp. 2 to 4 of the extract): \"One UFO was observed on airborne radar and was not seen visually.\" The radar was an APQ-109, in air intercept mode.",
+    "The duration nearly fits the speed: 28 nautical miles at 2,700 mph take about 43 seconds, and the report says less than 40. The heading does not fit: the signal appeared 55 degrees to the right of the nose. From there, a straight path on the recorded heading (255 degrees) would have passed about 23 miles from the fighter, not beneath it, by a calculation from the figures in the report.",
+    "The position does not quite fit. The report says 8 nautical miles southeast of the Marville base, but its coordinates (49° 25' N, 5° 20' E) fall about 4 nautical miles to the southwest.",
+    "The reporting officer, from the wing's intelligence section, thinks such a path suggests \"a missile or similar object,\" but that the size of the signal negates it (p. 4 of the extract).",
+    "Analysis by the Electronics Directorate, September 7, 1966 (p. 5): \"The only possibilities appear to be either an 'angel' or a momentary equipment malfunction.\" An electronic deception repeater is left as a remote possibility.",
+    "Case card (p. 1): 40 seconds, aircraft radar, southwest course, conclusion \"Other (False targets).\""
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1966-08-8728893, Marville (Francia), 16 de agosto de 1966 (archive.org)",
+      "name_en": "Project Blue Book, file 1966-08-8728893, Marville, France, August 16, 1966 (archive.org)",
+      "url": "https://archive.org/details/1966-08-8728893-Marville-France",
+      "note": "De las 32 páginas, solo cinco tratan del caso (1, 12, 23, 27 y 28).",
+      "note_en": "Of the 32 pages, only five deal with the case (1, 12, 23, 27 and 28)."
+    },
+    {
+      "name": "T. H. Roelofs, «Characteristics of Trackable Radar Angels», Universidad Cornell, 1963 (DTIC)",
+      "name_en": "T. H. Roelofs, \"Characteristics of Trackable Radar Angels,\" Cornell University, 1963 (DTIC)",
+      "url": "https://apps.dtic.mil/sti/pdfs/AD0408361.pdf",
+      "note": "Qué eran los «ángeles» del radar y la discusión de la época sobre sus causas.",
+      "note_en": "What radar \"angels\" were and the debate at the time about their causes."
+    },
+    {
+      "name": "Forgotten Airfields, ficha de Marville",
+      "name_en": "Forgotten Airfields, Marville page",
+      "url": "https://www.forgottenairfields.com/airfield-marville-1144.html",
+      "note": "Coordenadas de la base y fechas de la presencia canadiense, de abril de 1955 a abril de 1967.",
+      "note_en": "Coordinates of the base and dates of the Canadian presence, April 1955 to April 1967."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book concluye «Other (False targets)», señales falsas (p. 1 del extracto). El análisis en que se apoya solo ofrece dos posibilidades, un «ángel» del radar o una avería momentánea, y admite que «there is no positive evidence supporting either condition» (p. 5). En contra: los dos pilotos estaban seguros del contacto y el radar funcionó perfectamente antes y después (p. 4). El mismo análisis deja como posibilidad remota un equipo de engaño electrónico, estadounidense o francés.",
+    "en": "The Blue Book card concludes \"Other (False targets)\" (p. 1 of the extract). The analysis behind it offers only two possibilities, a radar \"angel\" or a momentary malfunction, and admits that \"there is no positive evidence supporting either condition\" (p. 5). Against: both pilots were sure of the contact and the radar worked perfectly before and after (p. 4). The same analysis leaves an American or French electronic deception device as a remote possibility.",
+    "source": "Project Blue Book, expediente 1966-08-8728893 (pp. 1, 4 y 5 del extracto)",
+    "source_en": "Project Blue Book, file 1966-08-8728893 (pp. 1, 4 and 5 of the extract)",
+    "url": "https://archive.org/details/1966-08-8728893-Marville-France"
+  },
+  "evidenceReviewed": "2026-12-25"
+}

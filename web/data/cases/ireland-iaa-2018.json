@@ -66,20 +66,6 @@
       "note_en": "Contemporary press; secondary to The Times."
     }
   ],
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/ireland-iaa-2018-context.jpg",
-      "type": "image",
-      "title": "Contexto · el aeropuerto de Shannon (Irlanda), cuyo control aéreo recibió los reportes",
-      "title_en": "Context · Shannon Airport (Ireland), whose ATC received the reports",
-      "source": "Shannon Airport 2020-07-12 01.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AShannon%20Airport%202020-07-12%2001.jpg",
-      "description": "Terminal de pasajeros del aeropuerto de Shannon, en el condado de Clare (Irlanda), en una foto actual. El control aéreo de Shannon recibió los avisos de los pilotos aquella mañana; la foto no muestra el suceso.",
-      "description_en": "The passenger terminal at Shannon Airport, County Clare, Ireland, in a present-day photo. Shannon air traffic control received the pilots' calls that morning; the photo does not show the event."
-    }
-  ],
   "classBasis": {
     "es": "El Irish Examiner cita al periodista aeronáutico Gerry Byrne: «Con toda probabilidad eran meteoritos, y no es raro que los meteoritos entren con un ángulo bajo, una trayectoria baja, en la atmósfera terrestre»; en la propia frecuencia, el piloto del Virgin aludió a un meteoro u otro objeto reentrando en la atmósfera y a «múltiples objetos siguiendo el mismo tipo de trayectoria». Pero no es la conclusión de la Irish Aviation Authority, que en ese momento acababa de abrir su investigación, y el piloto del Virgin dejó abierta también una reentrada.",
     "en": "The Irish Examiner quotes aviation journalist Gerry Byrne: \"In all probability they were meteorites and it's not uncommon for meteorites to come in at a low angle, a low trajectory into the Earth's atmosphere\"; on the frequency itself, the Virgin pilot referred to a meteor or another object re-entering the Earth's atmosphere and to \"multiple objects following the same sort of trajectory.\" But it is not the conclusion of the Irish Aviation Authority, which had just opened its investigation, and the Virgin pilot also left a re-entry open.",
@@ -87,5 +73,19 @@
     "source_en": "Irish Examiner — “UFO seen off Irish coast 'in all probability, were meteorites'” (12 Nov 2018)",
     "url": "https://www.irishexaminer.com/news/arid-30884774.html"
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/ireland-iaa-2018-esquema.png",
+      "src_en": "/pursue/ireland-iaa-2018-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Dos tripulaciones avisaron de luces muy rápidas junto a Irlanda",
+      "title_en": "Illustration · Two crews reported very fast lights near Ireland",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

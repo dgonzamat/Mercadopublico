@@ -82,6 +82,23 @@
     { "id": "serpiente-osborne", "group": "serpientes_marinas", "es": "Serpiente marina del Osborne", "en": "Osborne sea serpent" },
     { "id": "ornitorrinco", "group": "descubiertos", "es": "Ornitorrinco", "en": "Platypus" },
     { "id": "sirena-fiyi", "group": "sirenas", "es": "Sirena de Fiyi", "en": "Feejee Mermaid" },
-    { "id": "trunko", "group": "globsters", "es": "Trunko", "en": "Trunko" }
+    { "id": "trunko", "group": "globsters", "es": "Trunko", "en": "Trunko" },
+    { "id": "monje-marino", "group": "sirenas", "es": "Monje marino", "en": "Sea monk" },
+    { "id": "minhocao", "group": "supervivientes_fosiles", "es": "Minhocão", "en": "Minhocão" },
+    { "id": "oso-nandi", "group": "supervivientes_fosiles", "es": "Oso de Nandi", "en": "Nandi bear" },
+    { "id": "guepardo-rey", "group": "felinos", "es": "Guepardo rey", "en": "King cheetah" },
+    { "id": "champ", "group": "lacustres", "es": "Champ (lago Champlain)", "en": "Champ (Lake Champlain)" },
+    { "id": "tigre-queensland", "group": "supervivientes_fosiles", "es": "Tigre de Queensland", "en": "Queensland tiger" },
+    { "id": "orang-pendek", "group": "hominidos", "es": "Orang pendek", "en": "Orang pendek" },
+    { "id": "mono-marino-steller", "group": "sirenas", "es": "Mono marino de Steller", "en": "Steller's sea ape" },
+    { "id": "oso-macfarlane", "group": "supervivientes_fosiles", "es": "Oso de MacFarlane", "en": "MacFarlane's bear" },
+    { "id": "marozi", "group": "felinos", "es": "Marozi (león moteado)", "en": "Marozi (spotted lion)" },
+    { "id": "megalodon", "group": "supervivientes_fosiles", "es": "Megalodón", "en": "Megalodon" },
+    { "id": "picamaderos-marfil", "group": "extintos_recientes", "es": "Picamaderos picomarfil", "en": "Ivory-billed woodpecker" },
+    { "id": "serpiente-pauline", "group": "serpientes_marinas", "es": "Serpiente marina del Pauline", "en": "Pauline sea serpent" },
+    { "id": "gato-kellas", "group": "felinos", "es": "Gato de Kellas", "en": "Kellas cat" },
+    { "id": "kongamato", "group": "pterosaurios_vivos", "es": "Kongamato", "en": "Kongamato" },
+    { "id": "visitante-van-meter", "group": "humanoides_alados", "es": "Visitante de Van Meter", "en": "Van Meter Visitor" },
+    { "id": "monstruo-bear-lake", "group": "lacustres", "es": "Monstruo de Bear Lake", "en": "Bear Lake Monster" }
   ]
 }

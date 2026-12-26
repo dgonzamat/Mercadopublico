@@ -29,6 +29,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/washington-dc-1952-portada.jpg",
+      "type": "image",
+      "title": "Informe de inteligencia aérea sobre los controladores de Washington, julio de 1952",
+      "title_en": "Air intelligence report on the Washington controllers, July 1952",
+      "source": "Departamento de Guerra de EE. UU. (PURSUE, entrega 09)",
+      "source_en": "U.S. Department of War (PURSUE Release 09)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D216-Air_Intelligence_Information_Report_Washington_DC-1952.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D216 — Informe del controlador Barnes y de los controladores de Washington sobre la primera noche (19 y 20 de julio de 1952)",

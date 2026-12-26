@@ -82,6 +82,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/blenheim-1959-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del objeto, corregido en la entrevista de 1959",
+      "title_en": "Drawing of the object, revised in the 1959 interview",
+      "source": "Fuerza de Defensa de Nueva Zelanda",
+      "source_en": "New Zealand Defence Force",
+      "license": "Crown copyright"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blenheim-1959-rnzaf-air-244-10-1-extract.pdf",
       "type": "pdf",
       "title": "RNZAF, archivo AIR 244/10/1: el avistamiento de Moreland (1959-1979)",

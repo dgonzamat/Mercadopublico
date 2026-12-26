@@ -32,6 +32,7 @@ const INLINE_NONVIDEO_MAX = 4;
 // Mismo prefijo que admite validate-schema.mjs para los videos de Facebook.
 const FACEBOOK_EMBED = "https://www.facebook.com/plugins/video.php?href=";
 const X_EMBED = "https://platform.twitter.com/embed/Tweet.html?id=";
+const YOUTUBE_EMBED = "https://www.youtube-nocookie.com/embed/";
 
 // Una foto del lugar o del tipo de avión («Contexto · …») no es un documento
 // del caso: si es lo único que hay, el rótulo no puede decir «Documentos
@@ -80,12 +81,12 @@ export function DocumentsViewer({ docs, locale, heading, priority }: {
             {doc.type === "pdf" ? (
               <PdfDoc src={doc.src} fallbackUrl={doc.fallbackUrl} page={doc.page} locale={locale} />
             ) : doc.type === "video" ? (
-              doc.src.startsWith(FACEBOOK_EMBED) || doc.src.startsWith(X_EMBED) ? (
+              doc.src.startsWith(FACEBOOK_EMBED) || doc.src.startsWith(X_EMBED) || doc.src.startsWith(YOUTUBE_EMBED) ? (
                 <FacebookVideo
                   src={doc.src}
                   title={locale === "es" ? doc.title : doc.title_en ?? doc.title}
                   locale={locale}
-                  platform={doc.src.startsWith(X_EMBED) ? "x" : "facebook"}
+                  platform={doc.src.startsWith(X_EMBED) ? "x" : doc.src.startsWith(YOUTUBE_EMBED) ? "youtube" : "facebook"}
                 />
               ) : (
                 <DvidsVideo src={doc.src} title={locale === "es" ? doc.title : doc.title_en ?? doc.title} />
@@ -196,34 +197,31 @@ function DocCredit({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
   );
 }
 
-/** Imagen que abre la ficha de un críptido, bajo el título. Con la altura
- *  acotada, para que un escaneo vertical no empuje el resumen; el enlace abre el
- *  archivo entero. Una de contexto conserva su aviso: no registra el suceso. */
+/** Imagen que abre la ficha, bajo el título. Con la altura acotada, para que un
+ *  escaneo vertical no empuje el resumen; el enlace abre el archivo entero. El pie
+ *  dice en una línea qué es, con autor y licencia si la licencia los exige
+ *  (decisión del dueño, 26 dic 2026: aviso, título, «Ver más» y crédito apilados
+ *  eran relleno), y el dibujo de un caso no lleva pie, porque ya dice que lo es. */
 export function LeadImage({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
   const title = locale === "es" ? doc.title : doc.title_en ?? doc.title;
+  const src = locale === "en" ? doc.src_en ?? doc.src : doc.src;
+  const context = visualRole(doc) === "contexto" && !isContextDoc(doc) && !/-esquema\.png$/.test(doc.src);
+  const credit = [sourceLabel(doc, locale), licenseLabel(doc.license, locale)].filter(Boolean).join(" · ");
+  // Solo se imprime el crédito que la licencia obliga a dar; el resto queda en el enlace.
+  const mustCredit = !!doc.license && !/^(Dominio público|Publicado por el Departamento|Public domain|Documento oficial|Acto oficial|CC0)/.test(doc.license);
   return (
     <figure className="space-y-2">
-      <a href={doc.src} target="_blank" rel="noopener noreferrer" className="block">
+      <a href={src} title={credit || undefined} target="_blank" rel="noopener noreferrer" className="block">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={doc.src} alt={title} {...imageDims(doc.src)} fetchPriority="high" className="mx-auto h-auto max-h-96 w-auto max-w-full border border-text/15 bg-surface-2 md:max-h-[30rem]" />
+        <img src={src} alt={title} {...imageDims(src)} fetchPriority="high" className="mx-auto h-auto max-h-96 w-auto max-w-full border border-text/15 bg-surface-2 md:max-h-[30rem]" />
       </a>
-      <figcaption className="space-y-1">
-        {visualRole(doc) === "contexto" && (
-          <p className="text-sm font-semibold text-accent">
-            <T locale={locale} es="Contexto (no son imágenes del suceso)" en="Context (not images of the event)" />
-          </p>
-        )}
-        <p className="text-sm leading-snug text-text">{title}</p>
-        {doc.description && (
-          <details className="text-sm leading-relaxed text-muted">
-            <summary className="cursor-pointer text-accent">
-              <T locale={locale} es="Ver más" en="Read more" />
-            </summary>
-            <p className="mt-1">{locale === "es" ? doc.description : doc.description_en ?? doc.description}</p>
-          </details>
-        )}
-        <DocCredit doc={doc} locale={locale} />
-      </figcaption>
+      {!doc.src_en && (
+        <figcaption className="text-xs leading-snug text-muted">
+          {context && (locale === "es" ? "Contexto · " : "Context · ")}
+          {title}
+          {mustCredit && ` · ${credit}`}
+        </figcaption>
+      )}
     </figure>
   );
 }

@@ -76,6 +76,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/molebka-m-triangle-1983-portada.jpg",
+      "type": "image",
+      "title": "Nota de la prensa soviética sobre la huella de 62 metros",
+      "title_en": "Note on Soviet press reports of the 62-meter imprint",
+      "source": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (copia de archive.org)",
+      "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/voronezh-1989-fbis-nota-prensa.pdf",
       "type": "pdf",
       "title": "FBIS, Foreign Press Note «USSR: Media Report Multitude of UFO Sightings» (22 nov 1989, 5 págs.)",
@@ -86,18 +96,6 @@
       "source_en": "FBIS (CIA), Foreign Press Note · CIA Reading Room 0000042346 (archive.org copy)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0000042346"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/molebka-m-triangle-1983-context.jpg",
-      "type": "image",
-      "title": "Contexto · el óblast de Perm (Rusia), región del 'triángulo M' de Molebka",
-      "title_en": "Context · Perm Krai (Russia), region of the Molebka 'M-triangle'",
-      "source": "Kungursky District, Perm Krai, Russia - panoramio (26).jpg · Wikimedia Commons",
-      "license": "CC BY 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AKungursky%20District%2C%20Perm%20Krai%2C%20Russia%20-%20panoramio%20(26).jpg",
-      "description": "Un paso de madera con farolas esféricas sobre un cañaveral, con una escalera y una cabaña entre abetos al fondo. Es una imagen de contexto de la región; no muestra el suceso.",
-      "description_en": "A wooden walkway with globe lamps over a reed bed, with a staircase and a small shelter among spruce trees in the background. It is a context image of the region; it does not show the event."
     }
   ],
   "classBasis": {

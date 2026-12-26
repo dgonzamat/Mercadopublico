@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/el-paso-juarez-1952-portada.jpg",
+      "type": "image",
+      "title": "Los grupos de luces, dibujados por el ingeniero",
+      "title_en": "The groups of lights, drawn by the engineer",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/el-paso-juarez-1952-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de El Paso y Ciudad Juárez, septiembre de 1952: tarjeta, mensaje, dos informes de inteligencia, la carta del testigo y sus croquis",

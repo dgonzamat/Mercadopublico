@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/leary-carter-1969-portada.jpg",
+      "type": "image",
+      "title": "El caso de Carter en una hoja informativa de la NASA, 1978",
+      "title_en": "Carter's case in a 1978 NASA fact sheet",
+      "source": "NASA · Biblioteca Presidencial Jimmy Carter (NARA)",
+      "source_en": "NASA · Jimmy Carter Presidential Library (NARA)",
+      "license": "Dominio público (obra del Gobierno federal de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "type": "link",
       "src": "https://www.archives.gov/news/articles/do-records-show-proof-of-ufos",
       "title": "El formulario de Carter para el International UFO Bureau, 18 de septiembre de 1973",

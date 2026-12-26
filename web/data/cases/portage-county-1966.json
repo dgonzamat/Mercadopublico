@@ -114,5 +114,19 @@
     "source_en": "Project Blue Book — file “Ravenna-Mantua, Ohio,” 17 Apr 1966 (analysis, satellite note and phone conversations with Bill Powers, 18 Apr 1966) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 Nov 2024), base rate",
     "url": "https://archive.org/details/1966-04-7104469-Ravenna-Mantua-Ohio"
   },
-  "evidenceReviewed": "2026-10-14"
+  "evidenceReviewed": "2026-10-14",
+  "documents": [
+    {
+      "src": "/pursue/portage-county-1966-esquema.png",
+      "src_en": "/pursue/portage-county-1966-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Dos policías persiguieron la luz unos 138 kilómetros antes del alba",
+      "title_en": "Illustration · Two deputies chased the light for some 86 miles before dawn",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

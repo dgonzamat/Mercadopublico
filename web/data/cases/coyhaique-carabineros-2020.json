@@ -77,18 +77,6 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/coyhaique-carabineros-2020-ciudad.jpg",
-      "type": "image",
-      "title": "Contexto · Coyhaique vista desde la Reserva Nacional Coyhaique",
-      "title_en": "Context · Coyhaique seen from the Coyhaique National Reserve",
-      "description": "Vista panorámica de la ciudad junto a la que está el aeródromo Teniente Vidal, punto de referencia que dio el piloto. Es una imagen del lugar, tomada de día en 2013, no del fenómeno: del avistamiento no se entregó ninguna imagen.",
-      "description_en": "Panoramic view of the city beside which lies Teniente Vidal aerodrome, the reference point the pilot gave. It is an image of the place, taken by day in 2013, not of the phenomenon: no image of the sighting was handed over.",
-      "source": "Coyhaique desde la RNC.jpg (Rakela) · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Coyhaique_desde_la_RNC.jpg"
-    },
-    {
       "role": "documento",
       "src": "https://sefaa.dgac.gob.cl/wp-content/uploads/2022/06/INFORME-CASO-N%C2%B0-1101.pdf",
       "type": "link",
@@ -98,6 +86,18 @@
       "description_en": "Two-page report by the official anomalous aerial phenomena section. It quotes the pilot's account, explains how his flight was identified from the flight plans and the passenger manifest of the other aircraft on the route, reproduces his email declining to cooperate further and closes the case as a \"Report\" (Relato) for lack of study material. A DGAC work with no open license, so it is linked rather than hosted.",
       "source": "SEFAA, Dirección General de Aeronáutica Civil de Chile",
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
+    },
+    {
+      "src": "/pursue/coyhaique-carabineros-2020-esquema.png",
+      "src_en": "/pursue/coyhaique-carabineros-2020-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Un piloto de Carabineros vio una luz ovalada de color azul verde",
+      "title_en": "Illustration · A Chilean police pilot saw an oval, blue-green light",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

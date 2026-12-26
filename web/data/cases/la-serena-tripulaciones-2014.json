@@ -93,16 +93,16 @@
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/la-serena-tripulaciones-2014-cz3a.jpg",
+      "src": "/pursue/la-serena-tripulaciones-2014-esquema.png",
+      "src_en": "/pursue/la-serena-tripulaciones-2014-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el cohete Larga Marcha 3A, el tipo que lanzó el satélite FY-2G",
-      "title_en": "Context · the Long March 3A rocket, the type that launched the FY-2G satellite",
-      "description": "Representación digital de un cohete chino Larga Marcha 3A (CZ-3A), el modelo que puso en órbita el satélite Fengyun 2G desde Xichang el 31 de diciembre de 2014 y que el comité propuso como origen de lo visto. No es una imagen del fenómeno ni del lanzamiento de ese día.",
-      "description_en": "Digital rendering of a Chinese Long March 3A (CZ-3A) rocket, the model that put the Fengyun 2G satellite into orbit from Xichang on December 31, 2014 and that the committee proposed as the origin of what was seen. It is not an image of the phenomenon or of that day's launch.",
-      "source": "CZ-3A rendering.jpg (Shujianyang) · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:CZ-3A_rendering.jpg"
+      "role": "contexto",
+      "title": "Ilustración · Cinco tripulaciones vieron subir sobre el mar un objeto de dos colas",
+      "title_en": "Illustration · Five crews saw an object with two tails rise over the ocean",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -99,16 +99,16 @@
       "source_en": "BUFORA Journal, vol. 4, no. 2 (spring 1974), pp. 27-28; copy on archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/berwyn-mountain-1974-context.jpg",
+      "src": "/pursue/berwyn-mountain-1974-esquema.png",
+      "src_en": "/pursue/berwyn-mountain-1974-esquema-en.png",
       "type": "image",
-      "title": "Contexto · los montes Berwyn (Gales), cerca de Llandrillo",
-      "title_en": "Context · the Berwyn mountains (Wales), near Llandrillo",
-      "source": "Berwyn mountains - geograph.org.uk - 979691.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABerwyn%20mountains%20-%20geograph.org.uk%20-%20979691.jpg",
-      "description": "Imagen de contexto: los montes Berwyn, en Gales, cerca de Llandrillo. No es una foto del suceso de 1974.",
-      "description_en": "Context image: the Berwyn Mountains, in Wales, near Llandrillo. It is not a photo of the 1974 event."
+      "role": "contexto",
+      "title": "Ilustración · Hubo un estruendo y una luz: un terremoto y un meteoro la misma noche",
+      "title_en": "Illustration · A boom and a light: an earthquake and a meteor on the same night",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

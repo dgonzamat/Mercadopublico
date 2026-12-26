@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/naha-f94-1953-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en el informe de Blue Book",
+      "title_en": "The case summary in the Blue Book report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/naha-f94-1953-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Okinawa, 7 de febrero de 1953: tarjeta, tres mensajes y análisis",

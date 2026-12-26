@@ -112,6 +112,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/cash-landrum-1980-portada.jpg",
+      "type": "image",
+      "title": "Memorando del Ejército sobre los helicópteros del caso",
+      "title_en": "Army memorandum on the helicopters in the case",
+      "source": "Inspección General del Ejército de EE. UU., liberado por FOIA (copia de Curt Collins)",
+      "source_en": "U.S. Army Inspector General, released under FOIA (copy from Curt Collins)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/cash-landrum-1980-army-ig.pdf",
       "type": "pdf",
       "title": "Inspección General del Ejército de EE. UU. (1982): solicitud FOIA de Whiting, carta de entrega del inspector general, respuesta al congresista Wyden y memorando del teniente coronel Sarran, 7 págs.",
@@ -122,16 +132,6 @@
       "source_en": "U.S. Army Inspector General, released under FOIA (copy from Curt Collins)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://app.box.com/s/w8uvmyulh1s4lbent7oh"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/cash-landrum-1980-context.jpg",
-      "type": "image",
-      "title": "Contexto · helicópteros CH-47 Chinook, del tipo que escoltaba al objeto según los testigos",
-      "title_en": "Context · CH-47 Chinook helicopters, of the type escorting the object per the witnesses",
-      "source": "An Army CH-47 Chinook helicopter during a training exercise (210120-A-II094-096M).jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAn%20Army%20CH-47%20Chinook%20helicopter%20during%20a%20training%20exercise%20(210120-A-II094-096M).jpg"
     }
   ],
   "evidenceReviewed": "2026-11-09"

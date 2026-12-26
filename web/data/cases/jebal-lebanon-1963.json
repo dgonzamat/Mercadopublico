@@ -85,6 +85,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/jebal-lebanon-1963-portada.jpg",
+      "type": "image",
+      "title": "El relato de los profesores en el informe de 1963",
+      "title_en": "The professors' account in the 1963 report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/jebal-lebanon-1963-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Jebal (Líbano, 1963), extracto de 6 págs.: ficha de registro, informes del agregado naval y mensaje de la Fuerza Aérea",

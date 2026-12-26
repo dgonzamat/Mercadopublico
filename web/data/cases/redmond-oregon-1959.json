@@ -81,6 +81,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/redmond-oregon-1959-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en el expediente de Blue Book",
+      "title_en": "The case summary in the Blue Book file",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/redmond-oregon-1959-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Redmond (septiembre de 1959): tarjeta, télex del 24 de septiembre, registros de la FAA de Redmond y Seattle, télex del 827.º escuadrón y conclusiones de ATIC, 13 págs.",
@@ -91,18 +101,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1959-09-6958382-Redmond-Oregon"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/redmond-oregon-1959-context.jpg",
-      "type": "image",
-      "title": "Contexto · Redmond (Oregón), donde la policía y la FAA siguieron la luz y seis F-102 la buscaron sin encontrarla",
-      "title_en": "Context · Redmond (Oregon), where police and the FAA tracked the light and six F-102s searched for it without finding it",
-      "source": "Redmond, Oregon, Business Hwy 97.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ARedmond%2C%20Oregon%2C%20Business%20Hwy%2097.jpg",
-      "description": "Calle principal del centro de Redmond (Oregón), bajo el arco con el nombre de la ciudad, en una foto actual. En 1959, un policía de esta ciudad y un especialista de la FAA de su aeropuerto observaron la luz del caso.",
-      "description_en": "Main street of downtown Redmond, Oregon, under the arch bearing the town's name, in a present-day photo. In 1959 a police officer from this town and an FAA specialist at its airport watched the light in this case."
     }
   ],
   "misidSubtype": "astronomico",

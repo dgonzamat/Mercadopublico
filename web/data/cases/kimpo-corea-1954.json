@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kimpo-corea-1954-portada.jpg",
+      "type": "image",
+      "title": "La declaración de un controlador de la torre, 1954",
+      "title_en": "A tower controller's statement, 1954",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-kimpo-corea-1954.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Kimpo, Corea (19 de septiembre de 1954): tarjeta, informe IR-4-54 y declaraciones, 8 págs.",

@@ -38,6 +38,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/seymour-indiana-1953-portada.jpg",
+      "type": "image",
+      "title": "Informe de la Fuerza Aérea sobre los dos anillos, enero de 1954",
+      "title_en": "Air Force report on the two rings, January 1954",
+      "source": "Fuerza Aérea de EE. UU., 2466.º Centro de Entrenamiento de Combate de la Reserva (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, 2466th Air Force Reserve Combat Training Center (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D164-Flying_Object_Report_Indiana-1954.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D164 — Informe UFOB del 2466.º Centro de Entrenamiento de Combate de la Reserva, base aérea de Atterbury",

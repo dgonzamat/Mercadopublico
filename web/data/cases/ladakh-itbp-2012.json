@@ -122,16 +122,16 @@
       "source_en": "Lok Sabha, Parliament of India (Digital Library, elibrary.sansad.in)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/ladakh-itbp-2012-context.jpg",
+      "src": "/pursue/ladakh-itbp-2012-esquema.png",
+      "src_en": "/pursue/ladakh-itbp-2012-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el lago Pangong Tso, en Ladakh (India), donde la ITBP registró las luces",
-      "title_en": "Context · Pangong Tso lake, in Ladakh (India), where the ITBP logged the lights",
-      "source": "Pangong Tso 2.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APangong%20Tso%202.jpg",
-      "description": "El lago Pangong Tso, entre montañas áridas, en Ladakh; el puesto de la ITBP en Thakung estaba cerca del lago. Foto de Wikimedia Commons (CC BY-SA 4.0): muestra el lugar, no el suceso ni las luces.",
-      "description_en": "Pangong Tso lake, among barren mountains in Ladakh; the ITBP post at Thakung was near the lake. Photo from Wikimedia Commons (CC BY-SA 4.0): it shows the place, not the event or the lights."
+      "role": "contexto",
+      "title": "Ilustración · Guardias fronterizos anotaron más de cien avisos de esferas de luz",
+      "title_en": "Illustration · Border guards logged more than a hundred sightings of glowing spheres",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-12",

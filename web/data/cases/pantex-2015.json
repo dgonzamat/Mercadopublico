@@ -100,18 +100,6 @@
       "fallbackUrl": "https://www.war.gov/medialink/ufo/052226/release_02/documents/DOE-UAP-D001_PANTEX_Image.pdf"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/pantex-2015-context.jpg",
-      "type": "image",
-      "title": "Contexto · la planta Pantex (Amarillo, Texas), sobre la que se reportaron drones",
-      "title_en": "Context · the Pantex Plant (Amarillo, Texas), over which drones were reported",
-      "source": "Pantex plant aeriel unknown data.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APantex%20plant%20aeriel%20unknown%20data.jpg",
-      "description": "Vista de la planta Pantex, cerca de Amarillo (Texas). Es una imagen del lugar, no del suceso.",
-      "description_en": "View of the Pantex Plant, near Amarillo, Texas. It shows the place, not the incident."
-    },
-    {
       "role": "documento",
       "src": "/pursue/DOE-UAP-D001_PANTEX_Image.pdf",
       "type": "pdf",

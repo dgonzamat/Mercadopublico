@@ -72,6 +72,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/burgos-1975-portada.jpg",
+      "type": "image",
+      "title": "Croquis del lugar en el expediente militar",
+      "title_en": "Sketch of the site in the military file",
+      "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+      "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/burgos-1975-expediente-750101.pdf",
       "type": "pdf",
       "title": "Expediente 750101 del Ejército del Aire (extracto, 12 págs.): resumen del MOA, informe del comandante militar aéreo de Burgos, declaración del conductor, conclusiones, nota informativa de la Academia, croquis, recortes de prensa, respuesta de la CNIE y la nota «En las proximidades de Burgos» del expediente Bis",

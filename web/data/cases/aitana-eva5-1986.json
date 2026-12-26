@@ -93,6 +93,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/aitana-eva5-1986-portada.jpg",
+      "type": "image",
+      "title": "Télex del radar de Aitana con las tres detecciones de 1986",
+      "title_en": "Teletype from the Aitana radar with the three 1986 detections",
+      "source": "Biblioteca Central del Ejército del Aire",
+      "source_en": "Central Library of the Spanish Air Force",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/EVA5-JUL94_Aitana_1986.pdf",
       "type": "pdf",
       "title": "Ejército del Aire — expediente EVA-5 JUL 94, «Avistamiento de fenómenos extraños» (8 págs., desclasificado en 1998)",

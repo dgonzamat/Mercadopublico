@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/puerto-maldonado-1951-portada.jpg",
+      "type": "image",
+      "title": "La noticia de El Comercio, traducida en el informe",
+      "title_en": "The El Comercio story, translated in the report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/puerto-maldonado-1951-bluebook.pdf",
       "type": "pdf",
       "title": "Tarjeta de Blue Book e informe del agregado aéreo en Lima sobre la foto del disco de Madre de Dios (agosto de 1951)",

@@ -177,5 +177,19 @@
     "source": "Dhaka Tribune, «Downed UFO likely a gas balloon, debris linked to Faridpur casualties» (13 dic 2026)",
     "source_en": "Dhaka Tribune, \"Downed UFO likely a gas balloon, debris linked to Faridpur casualties\" (Dec 13, 2026)",
     "url": "https://www.dhakatribune.com/bangladesh/427479/downed-ufo-likely-a-gas-balloon-debris-linked-to"
-  }
+  },
+  "documents": [
+    {
+      "src": "/pursue/faridpur-objeto-derribado-2026-esquema.png",
+      "src_en": "/pursue/faridpur-objeto-derribado-2026-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · La Fuerza Aérea dijo haber derribado un objeto; no aclaró qué era",
+      "title_en": "Illustration · The Air Force said it shot down an object, but not what it was",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

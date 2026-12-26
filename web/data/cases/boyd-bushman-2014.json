@@ -86,16 +86,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/boyd-bushman-2014-context.png",
+      "src": "/pursue/boyd-bushman-2014-esquema.png",
+      "src_en": "/pursue/boyd-bushman-2014-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Tucson (Arizona)",
-      "title_en": "Context · Tucson (Arizona)",
-      "source": "Charles Bolsius House, Tucson, Arizona, Old Fort Lowell, 2024.png · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACharles%20Bolsius%20House%2C%20Tucson%2C%20Arizona%2C%20Old%20Fort%20Lowell%2C%202024.png",
-      "description": "Fotografía de contexto: una casa de ladrillo con lámparas encendidas al atardecer, rodeada de un jardín de desierto. No muestra a Bushman ni ningún hecho del caso.",
-      "description_en": "Context photograph: a brick house with lit lanterns at dusk, surrounded by a desert garden. It does not show Bushman or any event of the case."
+      "role": "contexto",
+      "title": "Ilustración · la foto del supuesto extraterrestre",
+      "title_en": "Illustration · the photo of the supposed alien",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -1,0 +1,143 @@
+{
+  "id": "shreveport-disco-1947",
+  "num": 837,
+  "name": "Shreveport · un disco de aluminio cae en plena calle",
+  "seoTitle": "Disco volador de Shreveport, 1947: la broma de taller",
+  "name_en": "Shreveport · an aluminum disc drops into the street",
+  "seoTitle_en": "Shreveport flying disc, 1947: a workshop prank",
+  "year_start": 1947,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 32.51,
+    "lng": -93.75,
+    "place": "Shreveport, Luisiana",
+    "place_en": "Shreveport, Louisiana",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "fraude",
+  "posterior": {
+    "mundano_natural": 0.99,
+    "humana_clasificada": 0,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0,
+    "indet": 0.01
+  },
+  "probability": 1,
+  "summary": "El disco que cayó en una calle de Shreveport, en Luisiana, el 7 de julio de 1947 era una broma de taller. Un hombre lo vio llegar girando y dijo que echaba humo y fuego. Lo recogió y avisó a la base aérea de Barksdale. Era una chapa de aluminio con el cebador de un tubo fluorescente y piezas de ventilador. Al día siguiente, un empleado de una fábrica de ventiladores confesó que lo había hecho para gastarle una broma a su jefe y que lo lanzó desde la azotea. El Ejército cerró el caso y el FBI lo dio por un engaño.",
+  "summary_en": "The disc that fell into a street in Shreveport, Louisiana, on July 7, 1947, was a workshop prank. A man saw it come spinning in and said it was giving off smoke and fire. He picked it up and alerted the Barksdale air base. It was a sheet of aluminum with a fluorescent-light starter and fan parts. The next day, a man who worked at a fan factory confessed that he had made it to play a joke on his boss and had thrown it from the roof. The Army closed the case, and the FBI called it a hoax.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/shreveport-disco-1947-foto.jpg",
+      "type": "image",
+      "title": "El disco, por la cara de las piezas",
+      "title_en": "The disc, from the side with the parts",
+      "description": "Una de las tres fotografías que el Ejército envió a Washington. Se ven el cebador en el centro y los alambres de cobre en espiral que iban a los condensadores, casi perdidos en las zonas blancas. Lo que se conserva es una fotocopia muy contrastada.",
+      "description_en": "One of the three photographs the Army sent to Washington. The starter can be seen in the center, with the coiled copper wires that ran to the condensers, which are almost lost in the white areas. What survives is a high-contrast photocopy.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., 7 de julio de 1947",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, July 7, 1947",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
+      "src": "/pursue/shreveport-disco-1947-foto-reverso.jpg",
+      "type": "image",
+      "title": "La cara lisa del disco",
+      "title_en": "The smooth side of the disc",
+      "description": "El reverso, con las cabezas de los cuatro remaches que sujetaban los condensadores y el tornillo central. El testigo dijo que esta cara miraba al suelo durante el vuelo.",
+      "description_en": "The other side, with the heads of the four rivets that held the condensers and the central screw. The witness said this side faced the ground in flight.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., 7 de julio de 1947",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, July 7, 1947",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/shreveport-disco-1947-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente con la confesión",
+      "title_en": "The file with the confession",
+      "description": "Seis páginas: la tarjeta, que concluye «Other (HOAX)» (p. 1); el resumen del mensaje del FBI, con una nota del 10 de julio (p. 2); el telegrama de Barksdale (p. 3); la carta de envío (p. 4), y el informe del 23 de julio, con el examen del disco y la confesión (pp. 5 y 6). Los nombres y las direcciones están tapados.",
+      "description_en": "Six pages: the card, which concludes \"Other (HOAX)\" (p. 1); the summary of the FBI message, with a note dated July 10 (p. 2); the telegram from Barksdale (p. 3); the cover letter (p. 4); and the July 23 report, with the examination of the disc and the confession (pp. 5 and 6). Names and addresses have been covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., 7 de julio de 1947",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, July 7, 1947",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/shreveport-disco-1947-nota-hoover.jpg",
+      "type": "image",
+      "title": "La queja manuscrita de J. Edgar Hoover",
+      "title_en": "J. Edgar Hoover's handwritten complaint",
+      "description": "Al pie de un memorando de julio de 1947, el director del FBI escribió que antes de colaborar debían exigir acceso a los discos recuperados: «For instance in the La. case the Army grabbed it». «La.» es la abreviatura de Luisiana. Encima, uno de sus subordinados había anotado que la mayoría de los discos hallados eran bromas.",
+      "description_en": "At the foot of a July 1947 memo, the FBI director wrote that before cooperating they must insist on access to recovered discs: \"For instance in the La. case the Army grabbed it.\" \"La.\" is the abbreviation for Louisiana. Above it, one of his subordinates had noted that most of the discs found were pranks.",
+      "source": "FBI, expediente 62-HQ-83894, sección 1, p. 127",
+      "source_en": "FBI, file 62-HQ-83894, section 1, p. 127",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/pursue-uap-documents-2026"
+    }
+  ],
+  "whatHappened": "El lunes 7 de julio de 1947, a las 18:05, un hombre estaba en un lote de autos usados de Shreveport. Oyó algo que giraba en el aire y levantó la vista. Vio un disco que pasaba por encima de un cartel publicitario, a unos 60 metros de altura según él, muy rápido, y que cayó en la calle cerca de donde estaba.\n\nEl país llevaba dos semanas hablando de «discos voladores». El hombre contó que el aparato despedía humo y fuego por los lados y que sonaba como el silbato de un policía. El fuego se apagó al caer, dijo, y al recogerlo no estaba caliente. Avisó a la base aérea de Barksdale, junto a la ciudad, que se quedó con el disco.\n\nEsa noche, el FBI de Nueva Orleans envió un mensaje a Washington. Hablaba de un disco delgado de aluminio de 16 pulgadas (41 centímetros), con dos bobinas unidas por alambres de cobre a una pieza central. Esa pieza se parecía al cebador de un tubo fluorescente y llevaba escrito «Made in USA».\n\nLos militares lo examinaron. Era una plancha redonda de aluminio de poco más de un milímetro y medio, con un cebador corriente atornillado en el centro. En los bordes había dos condensadores, sujetos con tiras de aluminio y remaches. Estaban manchados de hollín.\n\nEl 8 de julio apareció el autor, que trabajaba en una fábrica local de ventiladores eléctricos. Contó que había hecho el disco para gastarle una broma a su jefe, con el cebador de una lámpara y dos condensadores de ventilador. El hollín se lo puso con un soplete, para que pareciera que había girado a gran velocidad.\n\nLuego subió a la azotea y lo lanzó delante del auto de su jefe. El jefe no se dio cuenta y se marchó. El bromista vio que otro hombre lo recogía y no dijo nada. Pensó que cualquiera notaría que no era peligroso y que era obra de un bromista. Según declaró, nunca quiso causar tanto revuelo.",
+  "whatHappened_en": "On Monday, July 7, 1947, at 6:05 p.m., a man was standing in a used car lot in Shreveport. He heard something whirling through the air and looked up. He saw a disc coming over a billboard, about 200 feet up by his account and moving very fast, and it fell into the street near him.\n\nThe country had been talking about \"flying discs\" for two weeks. The man said the thing was spouting smoke and fire from its sides and sounded like a policeman's whistle. The fire went out when it landed, he said, and it was not hot when he picked it up. He alerted the Barksdale air base, next to the city, which kept the disc.\n\nThat night, the FBI in New Orleans sent a message to Washington. It described a thin aluminum disc 16 inches across, with two coils joined by copper wires to a piece in the center. That piece looked like the starter on a fluorescent light and was marked \"Made in USA.\"\n\nThe military examined it. It was a round aluminum plate about a sixteenth of an inch thick, with an ordinary starter screwed to the center. Near the edges were two condensers, held down with aluminum straps and rivets. They were smeared with soot.\n\nOn July 8 the maker came to light: a man who worked at a local electric fan factory. He said he had built the disc to play a joke on his boss, using the starter from a light and two fan condensers. He had put the soot on with a torch, to make it look as if the disc had been whirling at high speed.\n\nThen he climbed to the roof and sailed it in front of his boss's car. The boss did not notice and drove away. The prankster saw another man pick it up and said nothing. He thought anyone could tell that it was not dangerous and that it was the work of a practical joker. He never meant to cause such a stir, he stated.",
+  "whyMatters": "Es un caso resuelto con el objeto en la mano y la confesión de quien lo hizo, algo poco común en este tipo de historias. Por eso permite medir a un testigo. El hombre que lo recogió no mintió sobre lo esencial: algo cayó girando del cielo. Pero le atribuyó una altura de 60 metros, mucha velocidad y fuego, y la confesión solo habla de una chapa lanzada a mano desde una azotea y de hollín puesto con un soplete.\n\nEl fuego queda sin explicar del todo. El Shreveport Times del 8 de julio supuso que alguien había untado el disco con algo inflamable y lo había encendido antes de lanzarlo. El resumen de la confesión no menciona nada parecido. El diario ya daba por hecho que era una broma, aunque la atribuyó a alguien del oficio de la radio.\n\nLa historia llegó más lejos que el disco. A mediados de julio, el director del FBI, J. Edgar Hoover, puso una condición para ayudar a los militares con los platillos: ver los objetos recuperados. En la misma hoja, un subordinado suyo advertía que la mayor parte de los discos hallados eran bromas. «En el caso de La.», escribió Hoover, «el Ejército lo agarró y no nos dejó tenerlo ni para un examen rápido». Leída sin contexto, parece hablar de una nave escondida.\n\nLa abreviatura está escrita a mano y se lee mal, pero la copia a máquina que hizo el propio FBI pone «La.», de Luisiana. El caso de Luisiana que recogen los papeles de la agencia de esos días es este. La queja calla que la orden de apartarse salió de su propia sede. La noche del 7 de julio, Washington había dicho a la oficina de Nueva Orleans que dejara el asunto en manos del servicio de inteligencia del Ejército y que se limitara a pedir noticias y copias de las fotos.\n\nA fines de julio, la inteligencia aérea aseguró que el FBI podría examinar todos los discos recuperados. Para entonces, el de Shreveport llevaba dos semanas aclarado.",
+  "whyMatters_en": "This case was solved with the object in hand and a confession from the man who made it, which is rare in stories of this kind. That makes it possible to test a witness. The man who picked it up did not lie about the main point: something did come spinning out of the sky. But he gave it a height of 200 feet, great speed and fire, while the confession speaks only of a metal plate sailed by hand from a roof and of soot put on with a torch.\n\nThe fire is not fully explained. The Shreveport Times of July 8 guessed that someone had coated the disc with something flammable and lit it before launching. The summary of the confession mentions nothing of the sort. The paper already took it for a gag, though it credited a radio man.\n\nThe story traveled farther than the disc. In mid-July the FBI's director, J. Edgar Hoover, set a condition for helping the military with the saucers: seeing the recovered objects. On the same sheet, one of his subordinates warned that most of the discs found were pranks. \"In the La. case,\" Hoover wrote, \"the Army grabbed it & would not let us have it for cursory examination.\" Read out of context, it seems to speak of a hidden craft.\n\nThe abbreviation is handwritten and hard to read, but the FBI's own typed copy has \"La.,\" for Louisiana. The Louisiana case recorded in the agency's papers from those days is this one. The complaint leaves out that the order to stand aside came from his own headquarters. On the night of July 7, Washington had told the New Orleans office to leave the matter to Army intelligence and ask only for updates and copies of the photos.\n\nIn late July, Air Force intelligence promised that the FBI could examine every recovered disc. By then, the one from Shreveport had been cleared up for two weeks.",
+  "evidence": [
+    "Informe de Barksdale, 23 de julio de 1947 (pp. 5 y 6 del extracto): entrevista al testigo el día 7, examen del disco y declaración del autor el día 8. «Investigation was discontinued immediately upon uncovering enough evidence».",
+    "Los papeles no coinciden en el tamaño: 16 pulgadas (41 cm) en el mensaje del FBI (p. 2) y 18 (46 cm) en el telegrama de Barksdale (p. 3).",
+    "El testigo dijo que avisó de inmediato, pero la oficina de Barksdale anotó el aviso a las 21:00, casi tres horas después de la caída (p. 5).",
+    "Una nota a mano del 10 de julio al pie del resumen dice que, según el FBI, era un engaño («hoax») (p. 2). El telegrama del 23 de julio responde a una consulta de Washington y repite que era una broma (p. 3).",
+    "La tarjeta marca que no hay fotos (p. 1), aunque la carta de envío adjunta tres (p. 4) y las tres están en el expediente.",
+    "Memorando interno del FBI, 7 de julio, 21:50 (sección 1, p. 134): se indicó a Nueva Orleans que dejara actuar a la inteligencia del Ejército «and not take any jurisdiction for the FBI».",
+    "Sidney Shalett contó el episodio en el Saturday Evening Post del 7 de mayo de 1949, sin nombrar la ciudad («a Southern city»), como ejemplo de engaño con confesión."
+  ],
+  "evidence_en": [
+    "Barksdale report, July 23, 1947 (pp. 5 and 6 of the extract): interview with the witness on July 7, examination of the disc and the maker's statement on July 8. \"Investigation was discontinued immediately upon uncovering enough evidence.\"",
+    "The papers disagree on the size: 16 inches in the FBI message (p. 2) and 18 in the Barksdale telegram (p. 3).",
+    "The witness said he gave the alert immediately, but the Barksdale office logged it at 9 p.m., almost three hours after the fall (p. 5).",
+    "A handwritten note of July 10 at the foot of the summary says that, according to the FBI, it was a hoax (p. 2). The telegram of July 23 answers a query from Washington and repeats that it was a practical joke (p. 3).",
+    "The card marks that there are no photos (p. 1), although the cover letter encloses three (p. 4) and all three are in the file.",
+    "Internal FBI memo, July 7, 9:50 p.m. (section 1, p. 134): New Orleans was told to let Army intelligence handle it \"and not take any jurisdiction for the FBI.\"",
+    "Sidney Shalett told the story in the Saturday Evening Post of May 7, 1949, without naming the city (\"a Southern city\"), as an example of a hoax with a confession."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente de Shreveport (Luisiana), 7 de julio de 1947",
+      "name_en": "Project Blue Book, Shreveport, Louisiana, file, July 7, 1947",
+      "note": "Se cita por el extracto con los nombres tapados. El original deja leer el nombre del testigo en una página, y por eso no se enlaza.",
+      "note_en": "Cited from the extract with names covered. The original leaves the witness's name legible on one page, so it is not linked."
+    },
+    {
+      "name": "FBI, expediente 62-HQ-83894 sobre platillos volantes, sección 1 (archive.org)",
+      "name_en": "FBI, file 62-HQ-83894 on flying discs, section 1 (archive.org)",
+      "url": "https://archive.org/details/pursue-uap-documents-2026",
+      "note": "Nota de Hoover (p. 127), su transcripción y la respuesta militar (p. 131) y el memorando de la noche del 7 de julio (p. 134).",
+      "note_en": "Hoover's note (p. 127), its transcription and the military's reply (p. 131) and the memo from the night of July 7 (p. 134)."
+    },
+    {
+      "name": "Shreveport Times, 8 de julio de 1947, p. 3, reproducido por Patrick Gross",
+      "name_en": "Shreveport Times, July 8, 1947, p. 3, reproduced by Patrick Gross",
+      "url": "https://ufologie.patrickgross.org/press/shreveporttimes8jul1947.htm",
+      "note": "Fragmento de la noticia: la hipótesis del baño inflamable y de un autor del oficio de la radio.",
+      "note_en": "Part of the news story: the guess about a flammable coating and a radio man."
+    },
+    {
+      "name": "Sidney Shalett, «What You Can Believe About Flying Saucers», Saturday Evening Post, 7 de mayo de 1949",
+      "name_en": "Sidney Shalett, \"What You Can Believe About Flying Saucers,\" Saturday Evening Post, May 7, 1949",
+      "note": "Consultado en la cita que reproduce el blog The Saucers That Time Forgot, que da el nombre del testigo y no se enlaza.",
+      "note_en": "Consulted in the passage quoted by the blog The Saucers That Time Forgot, which gives the witness's name and is not linked."
+    }
+  ],
+  "classBasis": {
+    "es": "El autor confesó el 8 de julio de 1947 ante la oficina de inteligencia de Barksdale: hizo el disco para gastarle una broma a su jefe y lo lanzó desde la azotea (pp. 5 y 6 del extracto). El examen del objeto halló las piezas que él describió, y la tarjeta de la Fuerza Aérea concluye «Other (HOAX)» (p. 1).",
+    "en": "The maker confessed on July 8, 1947, to the Barksdale intelligence office: he built the disc to play a joke on his boss and sailed it from the roof (pp. 5 and 6 of the extract). The examination of the object found the parts he described, and the Air Force card concludes \"Other (HOAX)\" (p. 1).",
+    "source": "Project Blue Book, expediente de Shreveport: informe de Barksdale, 23 de julio de 1947 (pp. 5 y 6), y tarjeta (p. 1)",
+    "source_en": "Project Blue Book, Shreveport file: Barksdale report, July 23, 1947 (pp. 5 and 6), and card (p. 1)"
+  },
+  "evidenceReviewed": "2026-12-24"
+}

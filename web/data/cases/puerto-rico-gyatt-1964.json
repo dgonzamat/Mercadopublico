@@ -47,6 +47,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/puerto-rico-gyatt-1964-portada.jpg",
+      "type": "image",
+      "title": "Memorando de la CIA sobre el objeto, 1 de febrero de 1965",
+      "title_en": "CIA memorandum on the object, February 1, 1965",
+      "source": "CIA, tramitado vía canal de control BYEMAN/OXCART (PURSUE Release 05)",
+      "source_en": "CIA, routed via the BYEMAN/OXCART control channel (PURSUE Release 05)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/CIAUAPD022_UnidentifiedFlyingObjectReportednearPuertoRico_1965.pdf",
       "type": "pdf",
       "title": "CIAUAPD022 — Memorando CIA/BYEMAN sobre el UFO de Puerto Rico (1 y 11 feb 1965)",

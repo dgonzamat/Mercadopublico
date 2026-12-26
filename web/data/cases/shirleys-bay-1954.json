@@ -131,18 +131,6 @@
   "evidenceReviewed": "2026-10-12",
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/shirleys-bay-1954-context.jpg",
-      "type": "image",
-      "title": "Contexto · letrero a la entrada de la zona restringida de Shirleys Bay, cerca de Ottawa, donde funcionó la estación de Project Magnet (foto de 2010)",
-      "title_en": "Context · sign at the entrance to the Shirleys Bay restricted area, near Ottawa, where the Project Magnet station operated (2010 photo)",
-      "source": "Shirleys Bay sign.jpg · D. Gordon E. Robertson · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Shirleys_Bay_sign.jpg",
-      "description": "Letrero a la entrada de la zona restringida de Shirleys Bay, cerca de Ottawa, donde funcionó la estación de Project Magnet; foto de 2010.",
-      "description_en": "Sign at the entrance to the restricted area at Shirleys Bay, near Ottawa, where the Project Magnet station operated; photo from 2010."
-    },
-    {
       "role": "documento",
       "src": "https://mysteriesofcanada.com/canada/wilbert-smith/",
       "type": "link",
@@ -150,6 +138,18 @@
       "title_en": "Project Magnet / Second Storey · government UFO programs (Canada)",
       "description": "Project Magnet fue el programa de estudio de ovnis aprobado por el Departamento de Transporte de Canadá (Transport Canada) el 2 de diciembre de 1950 y dirigido por el ingeniero de radio Wilbert B. Smith, que montó una estación de instrumentos en Shirleys Bay, cerca de Ottawa, para detectar perturbaciones asociadas al fenómeno; estuvo activo formalmente hasta 1954. En abril de 1952 el gobierno creó además Project Second Storey, un comité del Defence Research Board que evaluó los informes y los consideró poco fiables. Las conclusiones de Smith sobre un origen extraterrestre y una propulsión magnética fueron interpretación personal, no postura oficial: su departamento y el comité no las respaldaron. Del período se conserva correspondencia conjunta entre EE. UU. y Canadá publicada en la cuarta entrega de PURSUE (DOWUAPD095).",
       "description_en": "Project Magnet was the UFO study program approved by Transport Canada on December 2, 1950 and directed by radio engineer Wilbert B. Smith, who set up an instrument station at Shirleys Bay, near Ottawa, to detect disturbances associated with the phenomenon; it was formally active until 1954. In April 1952 the government also created Project Second Storey, a Defence Research Board committee that assessed the reports and judged them unreliable. Smith's conclusions about an extraterrestrial origin and magnetic propulsion were his personal interpretation, not official policy: neither his department nor the committee endorsed them. Joint U.S.–Canada correspondence from the period was published in the fourth PURSUE release (DOWUAPD095)."
+    },
+    {
+      "src": "/pursue/shirleys-bay-1954-esquema.png",
+      "src_en": "/pursue/shirleys-bay-1954-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El instrumento marcó una desviación; nadie vio nada y no hay gráfico",
+      "title_en": "Illustration · The instrument showed a deflection; no one saw anything and no chart exists",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ]
 }

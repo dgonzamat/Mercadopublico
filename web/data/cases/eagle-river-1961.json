@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/eagle-river-1961-portada.jpg",
+      "type": "image",
+      "title": "El relato del testigo en el informe de 1961",
+      "title_en": "The witness's account in the 1961 report",
+      "source": "Fuerza Aérea de EE.UU., Project Blue Book, vía Internet Archive",
+      "source_en": "U.S. Air Force, Project Blue Book, via Internet Archive",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/eagle-river-1961-bluebook-extracto.pdf",
       "type": "pdf",
       "title": "Project Blue Book, caso Eagle River (abril de 1961): tarjeta de registro, resumen del ATIC, carta de la FDA, memorando de Hynek, informe del 676.º Escuadrón de Radar, denuncia al sheriff y análisis del laboratorio (15 págs.)",

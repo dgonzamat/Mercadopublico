@@ -91,6 +91,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/kirtland-afb-1957-portada.jpg",
+      "type": "image",
+      "title": "La trayectoria del objeto sobre la base, 1957",
+      "title_en": "The object's path over the base, 1957",
+      "source": "Fuerza Aérea de EE. UU., 1006.º Escuadrón del Servicio de Inteligencia Aérea (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, 1006th Air Intelligence Service Squadron (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D195-Air_Intelligence_Information_Report_New_Mexico-1957.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D195 — Informe de inteligencia aérea de la Fuerza Aérea sobre el objeto de Kirtland (13 de noviembre de 1957)",
@@ -114,18 +124,6 @@
       "source_en": "Project Blue Book Indexes, 1947-1969 · 1957 index, p. 16 (NARA, archive.org mirror)",
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://archive.org/details/ProjectBlueBookIndexes"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/kirtland-afb-1957-context.jpg",
-      "type": "image",
-      "title": "Contexto · la Base Aérea de Kirtland (Nuevo México)",
-      "title_en": "Context · Kirtland Air Force Base (New Mexico)",
-      "source": "Deb Haaland visits Kirtland Air Force Base, Albuquerque, New Mexico (2019-02-05) 03.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADeb%20Haaland%20visits%20Kirtland%20Air%20Force%20Base%2C%20Albuquerque%2C%20New%20Mexico%20(2019-02-05)%2003.jpg",
-      "description": "Visita de Deb Haaland a la Base Aérea de Kirtland, en Albuquerque, el 5 de febrero de 2019. No es una imagen del suceso de 1957: muestra la base, que sigue en servicio.",
-      "description_en": "Deb Haaland visiting Kirtland Air Force Base, Albuquerque, on February 5, 2019. It is not an image of the 1957 event: it shows the base, which is still in service."
     }
   ],
   "misidSubtype": "aeronave",

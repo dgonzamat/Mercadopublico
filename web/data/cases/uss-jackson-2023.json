@@ -108,14 +108,16 @@
       "source_en": "U.S. House of Representatives, Committee on Oversight"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/uss-jackson-2023-context.png",
+      "src": "/pursue/uss-jackson-2023-esquema.png",
+      "src_en": "/pursue/uss-jackson-2023-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el USS Jackson (LCS-6), buque del incidente transmedium reportado por Wiggins",
-      "title_en": "Context · USS Jackson (LCS-6), ship of the transmedium incident reported by Wiggins",
-      "source": "USS Jackson (LCS-6) at Guam.png · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AUSS%20Jackson%20(LCS-6)%20at%20Guam.png"
+      "role": "contexto",
+      "title": "Ilustración · el USS Jackson y la luz que contó el suboficial",
+      "title_en": "Illustration · the USS Jackson and the light the petty officer described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

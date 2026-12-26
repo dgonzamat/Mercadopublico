@@ -86,14 +86,16 @@
       "source_en": "SENASA (Argentina), translation by the Institute of Hispanic Ufology, via ufology.patrickgross.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/mutilaciones-ganado-2002-context.jpg",
+      "src": "/pursue/mutilaciones-ganado-2002-esquema.png",
+      "src_en": "/pursue/mutilaciones-ganado-2002-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la provincia de La Pampa (Argentina)",
-      "title_en": "Context · La Pampa province (Argentina)",
-      "source": "Plaza San Martín, Santa Rosa, La Pampa, Argentina, 2026.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APlaza%20San%20Mart%C3%ADn%2C%20Santa%20Rosa%2C%20La%20Pampa%2C%20Argentina%2C%202026.jpg"
+      "role": "contexto",
+      "title": "Ilustración · Veterinarios revisaron animales muertos: los cortes eran de zorros y roedores",
+      "title_en": "Illustration · Vets examined the dead cattle: the cuts came from foxes and rodents",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

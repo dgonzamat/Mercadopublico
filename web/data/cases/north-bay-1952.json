@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/north-bay-1952-portada.jpg",
+      "type": "image",
+      "title": "El caso en un despacho de la embajada en Ottawa",
+      "title_en": "The case in a dispatch from the embassy in Ottawa",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/north-bay-1952-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre North Bay, 12 de abril de 1952: informe de la RCAF, mensajes del agregado aéreo y recortes de prensa",

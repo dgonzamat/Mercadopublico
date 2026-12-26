@@ -26,6 +26,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/tajik-air-1994-portada.jpg",
+      "type": "image",
+      "title": "Cable de la embajada en Dusambé con el relato de la tripulación",
+      "title_en": "Cable from the embassy in Dushanbe with the crew's account",
+      "source": "U.S. Department of State · Department of War (PURSUE)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/dos-uap-d2-cable-2-kazakhstan-january-1994.pdf",
       "type": "pdf",
       "title": "DOS-UAP-D2 — cable del Departamento de Estado, Kazajistán (enero 1994)",

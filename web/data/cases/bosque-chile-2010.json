@@ -88,5 +88,19 @@
     "source_en": "Kean, L. — HuffPost, 15 Nov 2012 (Maccabee's report)",
     "url": "https://www.huffpost.com/entry/ufo-chile_b_2123947"
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/bosque-chile-2010-esquema.png",
+      "src_en": "/pursue/bosque-chile-2010-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · El objeto solo se vio después, al pasar despacio la grabación",
+      "title_en": "Illustration · The object was only noticed later, playing the footage slowly",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

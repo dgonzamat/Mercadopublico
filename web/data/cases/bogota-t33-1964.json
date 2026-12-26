@@ -69,16 +69,16 @@
       "source": "El Tiempo (Colombia)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/bogota-t33-1964-context.jpg",
+      "src": "/pursue/bogota-t33-1964-esquema.png",
+      "src_en": "/pursue/bogota-t33-1964-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el aeropuerto El Dorado de Bogotá (Colombia)",
-      "title_en": "Context · El Dorado Airport in Bogotá (Colombia)",
-      "source": "Apron or Ramp internacional airport \"El Dorado\", Bogotá, Colombia.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AApron%20or%20Ramp%20internacional%20airport%20%22El%20Dorado%22%2C%20Bogot%C3%A1%2C%20Colombia.jpg",
-      "description": "Fotografía actual de la plataforma del aeropuerto El Dorado de Bogotá al atardecer, con aviones de Avianca y otras aerolíneas y autobuses de pista en primer plano. Muestra el aeropuerto donde estaba la torre de Russi; no es del suceso.",
-      "description_en": "A recent photograph of the apron at Bogotá's El Dorado airport at dusk, with Avianca and other airliners and ramp buses in the foreground. It shows the airport where Russi's tower stood; it is not from the event."
+      "role": "contexto",
+      "title": "Ilustración · Un controlador contó que un objeto amarillo estuvo sobre la torre de Bogotá",
+      "title_en": "Illustration · A controller said a yellow object hung above the Bogotá tower",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

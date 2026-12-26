@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/minneapolis-globos-1951-portada.jpg",
+      "type": "image",
+      "title": "El relato de un ingeniero desde el avión, 1951",
+      "title_en": "An engineer's account from the plane, 1951",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/minneapolis-globos-1951-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1951-10-7011244-Minneapolis-Minnesota",

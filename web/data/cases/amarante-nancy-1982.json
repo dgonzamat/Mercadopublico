@@ -85,16 +85,16 @@
       "source": "GEIPAN (CNES) · © CNES"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/amarante-nancy-1982-context.jpg",
+      "src": "/pursue/amarante-nancy-1982-esquema.png",
+      "src_en": "/pursue/amarante-nancy-1982-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un amaranto en flor (Amaranthus caudatus), la especie del macizo que el testigo encontró marchito",
-      "title_en": "Context · a flowering amaranth (Amaranthus caudatus), the species in the bed the witness found withered",
-      "source": "3836 - Amaranthus caudatus (Zieramaranth).JPG · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:3836_-_Amaranthus_caudatus_(Zieramaranth).JPG",
-      "description": "Imagen de contexto: un amaranto en flor (Amaranthus caudatus), la especie del macizo que el testigo encontró marchito. No es una foto del jardín del testigo.",
-      "description_en": "Context image: a flowering amaranth (Amaranthus caudatus), the species in the bed the witness found withered. It is not a photo of the witness's garden."
+      "role": "contexto",
+      "title": "Ilustración · Un biólogo contó que un objeto flotó veinte minutos en su jardín",
+      "title_en": "Illustration · A biologist said an object hovered in his garden for twenty minutes",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

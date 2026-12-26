@@ -84,6 +84,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/phoenix-lights-1997-portada.jpg",
+      "type": "image",
+      "title": "Carta de la base aérea de Luke sobre la noche del 13 de marzo, 1 de mayo de 1997",
+      "title_en": "Luke Air Force Base letter on the night of March 13, dated May 1, 1997",
+      "source": "Departamento de la Fuerza Aérea de EE. UU. (56 CS/SCBR, Luke AFB; 355 CS, Davis-Monthan AFB), vía The Black Vault",
+      "source_en": "U.S. Department of the Air Force (56 CS/SCBR, Luke AFB; 355 CS, Davis-Monthan AFB), via The Black Vault",
+      "license": "Dominio público (obra del Gobierno de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/phoenix-lights-1997-usaf-foia.pdf",
       "type": "pdf",
       "title": "Respuestas FOIA de la Fuerza Aérea sobre la noche del 13 de marzo de 1997: base de Luke (1 may 1997) y base de Davis-Monthan (8 ago 2013)",
@@ -94,18 +104,6 @@
       "source_en": "U.S. Department of the Air Force (56 CS/SCBR, Luke AFB; 355 CS, Davis-Monthan AFB), via The Black Vault",
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://www.theblackvault.com/documentarchive/the-phoenix-lights-incident-march-13th-1997/"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/phoenix-lights-1997-context.jpg",
-      "type": "image",
-      "title": "Contexto · Phoenix (Arizona), sobre cuya área metropolitana se vieron las luces de 1997",
-      "title_en": "Context · Phoenix (Arizona), over whose metro area the 1997 lights were seen",
-      "source": "Downtown Phoenix Skyline Lights.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADowntown%20Phoenix%20Skyline%20Lights.jpg",
-      "description": "El centro de Phoenix iluminado de noche. No es una imagen del suceso: muestra la ciudad sobre cuya área metropolitana miles de personas vieron las luces del 13 de marzo de 1997.",
-      "description_en": "Downtown Phoenix lit up at night. It is not an image of the event: it shows the city over whose metro area thousands of people saw the lights of March 13, 1997."
     }
   ],
   "misidSubtype": "aeronave",

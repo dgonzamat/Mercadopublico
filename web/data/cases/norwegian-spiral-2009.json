@@ -60,20 +60,6 @@
       "note_en": "Bulava launched 9 Dec 2009 at 06:45 UTC from the White Sea; third-stage failure."
     }
   ],
-  "documents": [
-    {
-      "role": "contexto",
-      "src": "/pursue/norwegian-spiral-2009-bulava.jpg",
-      "type": "image",
-      "title": "La causa, no el suceso: un lanzamiento del misil balístico intercontinental Bulava (RSM-56) desde submarino. La espiral del 9 de diciembre de 2009 fue una prueba fallida de este mismo sistema —la tercera etapa giró y expulsó su combustible, dibujando la espiral—; esta foto oficial muestra un lanzamiento nominal del arma cuyo fallo produjo el fenómeno.",
-      "title_en": "The cause, not the event: a launch of the submarine-launched Bulava (RSM-56) intercontinental ballistic missile. The 9 December 2009 spiral was a failed test of this same system —the third stage spun and vented its fuel, drawing the spiral—; this official photo shows a nominal launch of the weapon whose malfunction produced the phenomenon.",
-      "source": "Ministry of Defence of the Russian Federation (mil.ru) · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Bulava_SLBM_launched.jpg",
-      "description": "Foto oficial de un lanzamiento del misil balístico intercontinental Bulava (RSM-56) desde un submarino. No es una imagen de la espiral: muestra un lanzamiento normal del mismo sistema cuya prueba fallida del 9 de diciembre de 2009 produjo el fenómeno.",
-      "description_en": "Official photo of a submarine launch of the Bulava (RSM-56) intercontinental ballistic missile. It is not an image of the spiral: it shows a normal launch of the same system whose failed test on December 9, 2009 produced the phenomenon."
-    }
-  ],
   "posterior": {
     "mundano_natural": 0.9,
     "humana_clasificada": 0.04,
@@ -91,5 +77,19 @@
     "source_en": "NBC News / Reuters — “Russia admits missile caused UFO lights” (10 Dec 2009)",
     "url": "https://www.nbcnews.com/id/wbna34362960"
   },
-  "evidenceReviewed": "2026-10-02"
+  "evidenceReviewed": "2026-10-02",
+  "documents": [
+    {
+      "src": "/pursue/norwegian-spiral-2009-esquema.png",
+      "src_en": "/pursue/norwegian-spiral-2009-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Miles vieron una espiral en el cielo: era un misil ruso fallido",
+      "title_en": "Illustration · Thousands saw a spiral in the sky: it was a failed Russian missile",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

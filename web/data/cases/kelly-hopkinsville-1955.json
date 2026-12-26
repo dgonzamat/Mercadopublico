@@ -91,6 +91,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/kelly-hopkinsville-1955-portada.jpg",
+      "type": "image",
+      "title": "La Fuerza Aérea pide datos del «incidente de Hopkinsville», 1957",
+      "title_en": "The Air Force asks for data on the “Hopkinsville Incident,” 1957",
+      "source": "Project Blue Book · 1955-08-6972585-OLDGREENWICH-CONNECTICUT, pp. 72, 61, 71 y 70 (NARA, espejo en archive.org)",
+      "source_en": "Project Blue Book · 1955-08-6972585-OLDGREENWICH-CONNECTICUT, pp. 72, 61, 71 and 70 (NARA, archive.org mirror)",
+      "license": "Dominio público (obra del Gobierno de EE. UU.)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/kelly-hopkinsville-1955-blue-book.pdf",
       "type": "pdf",
       "title": "Correspondencia de la Fuerza Aérea sobre el incidente de Hopkinsville (1957)",
@@ -101,16 +111,6 @@
       "source_en": "Project Blue Book · 1955-08-6972585-OLDGREENWICH-CONNECTICUT, pp. 72, 61, 71 and 70 (NARA, archive.org mirror)",
       "license": "Dominio público (obra del Gobierno de EE. UU.)",
       "fallbackUrl": "https://archive.org/details/1955-08-6972585-OLDGREENWICH-CONNECTICUT"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/kelly-hopkinsville-1955-context.jpg",
-      "type": "image",
-      "title": "Contexto · Hopkinsville (Kentucky), cerca de la granja del célebre 'asedio'",
-      "title_en": "Context · Hopkinsville (Kentucky), near the farm of the famous 'siege'",
-      "source": "Hopkinsville First Presbyterian.JPG · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AHopkinsville%20First%20Presbyterian.JPG"
     }
   ],
   "misidSubtype": "animal",

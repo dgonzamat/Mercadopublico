@@ -95,14 +95,16 @@
       "source_en": "Washington Star-News, Oct 13, 1973 (UPI) · UFO Newsclipping Service no. 53-54, p. 2 (archive.org)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/pascagoula-1973-context.jpg",
+      "src": "/pursue/pascagoula-1973-esquema.png",
+      "src_en": "/pursue/pascagoula-1973-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Pascagoula (Misisipi), a orillas del río donde ocurrió la abducción reportada",
-      "title_en": "Context · Pascagoula (Mississippi), by the river where the reported abduction occurred",
-      "source": "East Pascagoula River Light.JPG · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AEast%20Pascagoula%20River%20Light.JPG"
+      "role": "contexto",
+      "title": "Ilustración · Dos pescadores contaron que tres seres los metieron en una nave",
+      "title_en": "Illustration · Two fishermen said three beings took them into a craft",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -91,6 +91,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/atlantico-bethune-1951-portada.jpg",
+      "type": "image",
+      "title": "Declaración de un tripulante del vuelo 125, 10 de febrero de 1951",
+      "title_en": "Statement by a Flight 125 crew member, February 10, 1951",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/atlantico-bethune-1951-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Project Blue Book del vuelo 125, 10 de febrero de 1951 (17 págs.)",

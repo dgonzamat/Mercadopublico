@@ -95,6 +95,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/levelland-1957-portada.jpg",
+      "type": "image",
+      "title": "Dibujo del objeto hecho de memoria por un testigo, 1957",
+      "title_en": "Sketch of the object drawn from memory by a witness, 1957",
+      "source": "Departamento de Guerra de EE. UU., DOW-UAP-D191 (PURSUE Release 08)",
+      "source_en": "U.S. Department of War, DOW-UAP-D191 (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D191-Air_Intelligence_Information_Report_Texas-1957.pdf",
       "type": "pdf",
       "title": "Informe AISS-UFOB-386-57 del 1006.º AISS sobre Levelland (8 de noviembre de 1957): relatos de seis testigos, croquis, mapa, comprobaciones y juicio final, 21 págs.",
@@ -118,18 +128,6 @@
       "source_en": "Project Blue Book (NARA), via archive.org",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://archive.org/details/1957-11-7229541-VicinityLevelland-Texas"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/levelland-1957-context.jpg",
-      "type": "image",
-      "title": "Contexto · Levelland (Texas), donde el objeto detuvo los motores de varios vehículos",
-      "title_en": "Context · Levelland (Texas), where the object stalled several vehicles",
-      "source": "Levelland Texas 2024 streets (28).jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALevelland%20Texas%202024%20streets%20(28).jpg",
-      "description": "Una calle de Levelland (Texas) en 2024. No es una imagen del suceso de 1957: muestra la localidad alrededor de cuyas carreteras se produjeron los avistamientos.",
-      "description_en": "A street in Levelland, Texas, in 2024. It is not an image of the 1957 event: it shows the town around whose roads the sightings took place."
     }
   ],
   "evidenceReviewed": "2026-11-20",

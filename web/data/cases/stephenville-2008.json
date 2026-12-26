@@ -92,18 +92,6 @@
       "source_en": "Federal Aviation Administration (FAA), via The Black Vault",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://documents.theblackvault.com/documents/Stephenville/FAAStephenville.pdf"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/stephenville-2008-context.jpg",
-      "type": "image",
-      "title": "Contexto · Stephenville (Texas)",
-      "title_en": "Context · Stephenville (Texas)",
-      "source": "Downtown Stephenville 2024.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADowntown%20Stephenville%202024.jpg",
-      "description": "Centro de Stephenville (Texas) en 2024, con el edificio de la Crow's Opera House y otros de ladrillo. Foto actual, solo de contexto: no muestra nada relacionado con el avistamiento.",
-      "description_en": "Downtown Stephenville, Texas, in 2024, with the Crow's Opera House building and other brick storefronts. A present-day photo for context only: it shows nothing related to the sighting."
     }
   ],
   "misidSubtype": "aeronave",

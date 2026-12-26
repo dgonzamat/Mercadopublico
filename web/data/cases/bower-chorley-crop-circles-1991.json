@@ -78,14 +78,16 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/bower-chorley-crop-circles-1991-context.jpg",
+      "src": "/pursue/bower-chorley-crop-circles-1991-esquema.png",
+      "src_en": "/pursue/bower-chorley-crop-circles-1991-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un círculo de las cosechas en Wiltshire, del tipo que Bower y Chorley confesaron falsificar",
-      "title_en": "Context · a crop circle in Wiltshire, of the kind Bower and Chorley confessed to faking",
-      "source": "Crop Circle Visitor Centre ^ Exhibition - geograph.org.uk - 8241724.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACrop%20Circle%20Visitor%20Centre%20%5E%20Exhibition%20-%20geograph.org.uk%20-%208241724.jpg"
+      "role": "contexto",
+      "title": "Ilustración · los dos hombres con sus tablas en el cultivo",
+      "title_en": "Illustration · the two men with their planks in the field",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

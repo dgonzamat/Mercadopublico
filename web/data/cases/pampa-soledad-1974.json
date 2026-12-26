@@ -103,5 +103,19 @@
     "source_en": "Cine y Literatura; La Voz del Norte (16 Aug 2020); Inexplicata, “Highways to High Strangeness” (2011) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 Nov 2024), base rate",
     "url": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF"
   },
-  "evidenceReviewed": "2026-10-03"
+  "evidenceReviewed": "2026-10-03",
+  "documents": [
+    {
+      "src": "/pursue/pampa-soledad-1974-esquema.png",
+      "src_en": "/pursue/pampa-soledad-1974-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · Cinco artistas contaron que unas luces siguieron su auto por el desierto",
+      "title_en": "Illustration · Five performers said lights followed their car across the desert",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ]
 }

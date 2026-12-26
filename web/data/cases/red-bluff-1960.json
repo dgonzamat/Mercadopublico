@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/red-bluff-1960-portada.jpg",
+      "type": "image",
+      "title": "El relato de los dos patrulleros en el informe",
+      "title_en": "The two patrolmen's account in the report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/red-bluff-1960-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Red Bluff, agosto de 1960: la tarjeta, el informe de McClellan y el memorando del ATIC",

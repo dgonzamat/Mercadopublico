@@ -80,16 +80,16 @@
       "source_en": "GEIPAN (CNES), file “PV AERO (1951208633)” · © CNES"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/orange-caritat-1951-context.jpg",
+      "src": "/pursue/orange-caritat-1951-esquema.png",
+      "src_en": "/pursue/orange-caritat-1951-esquema-en.png",
       "type": "image",
-      "title": "Contexto · un SE.535 Mistral, la versión francesa del de Havilland Vampire que volaba la 5.ª Escuadra",
-      "title_en": "Context · an SE.535 Mistral, the French-built version of the de Havilland Vampire flown by the 5th Fighter Wing",
-      "source": "S.N.C.A.S.E. SE.535 Mistral (28479693102).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:S.N.C.A.S.E._SE.535_Mistral_%E2%80%987-CE_-_Mistral_-_S.N.C.A.S.E._-_535_-_N%E3%82%9C4%E2%80%99_(28479693102).jpg",
-      "description": "Imagen de contexto: un SE.535 Mistral expuesto en un museo, la versión francesa del caza a reacción de Havilland Vampire que volaba la 5.ª Escuadra. No es una imagen del suceso ni de los aviones de la patrulla.",
-      "description_en": "Context image: an SE.535 Mistral on display in a museum, the French version of the de Havilland Vampire jet fighter flown by the 5th Fighter Wing. It is not an image of the incident or of the patrol's aircraft."
+      "role": "contexto",
+      "title": "Ilustración · Dos pilotos persiguieron un objeto plateado que subió y se alejó",
+      "title_en": "Illustration · Two pilots chased a silver object that climbed and drew away",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -83,6 +83,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/vietnam-dmz-1968-portada.jpg",
+      "type": "image",
+      "title": "Los marines informan de «ovnis» lentos en la zona desmilitarizada, junio de 1968",
+      "title_en": "The Marines report slow-moving \"UFO's\" in the DMZ, June 1968",
+      "source": "Cuerpo de Marines de EE. UU., III MAF (copia desclasificada publicada por Project 1947)",
+      "source_en": "U.S. Marine Corps, III MAF (declassified copy published by Project 1947)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/vietnam-dmz-1968-iii-maf-chronology.pdf",
       "type": "pdf",
       "title": "Crónica de mando de la III Fuerza Anfibia de Marines, junio de 1968: carátula, cartas de remisión y págs. 16-17 del resumen de inteligencia, 6 págs.",
@@ -93,18 +103,6 @@
       "source_en": "U.S. Marine Corps, III MAF (declassified copy published by Project 1947)",
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "http://www.project1947.com/articles/vietnam_command_chron_june_68.pdf"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/vietnam-dmz-1968-context.jpg",
-      "type": "image",
-      "title": "Contexto · el crucero USS Boston, alcanzado por fuego amigo durante el incidente de la DMZ",
-      "title_en": "Context · the cruiser USS Boston, hit by friendly fire during the DMZ incident",
-      "source": "USS Boston (CAG-1) and USS Canberra (CAG-2) underway in the Caribbean Sea on 22 April 1958 (NH 98289).jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AUSS%20Boston%20(CAG-1)%20and%20USS%20Canberra%20(CAG-2)%20underway%20in%20the%20Caribbean%20Sea%20on%2022%20April%201958%20(NH%2098289).jpg",
-      "description": "Foto aérea de dos cruceros navegando en paralelo, con los nombres «BOSTON» y «CANBERRA» en la popa: el USS Boston, uno de los buques alcanzados por fuego amigo en junio de 1968, junto al USS Canberra. No muestra el incidente.",
-      "description_en": "Aerial photograph of two cruisers steaming side by side, with the names \"BOSTON\" and \"CANBERRA\" on their sterns: USS Boston, one of the ships hit by friendly fire in June 1968, alongside USS Canberra. It does not show the incident."
     }
   ],
   "classBasis": {

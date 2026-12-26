@@ -57,6 +57,20 @@
     "Polygraph test by Bob DrDak, a retired FBI examiner: signs of deception on part of Bledsoe's answers.",
     "The report of NASA's UAP Independent Study Team (September 2023) does not mention Bledsoe."
   ],
+  "documents": [
+    {
+      "src": "/pursue/bledsoe-cape-fear-2007-esquema.png",
+      "src_en": "/pursue/bledsoe-cape-fear-2007-esquema-en.png",
+      "type": "image",
+      "role": "contexto",
+      "title": "Ilustración · los tres objetos anaranjados junto al río",
+      "title_en": "Illustration · the three orange objects by the river",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
+    }
+  ],
   "sources": [
     {
       "name": "MUFON (Mutual UFO Network) — expediente de caso (2007-2008)",

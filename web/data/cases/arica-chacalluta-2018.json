@@ -81,18 +81,6 @@
       "source_en": "SEFAA, Chile's Directorate General of Civil Aviation (DGAC)",
       "fallbackUrl": "https://sefaa.dgac.gob.cl/wp-content/uploads/2025/11/CASO-N%C2%B0-794-20022018.pdf",
       "license": "Informe oficial publicado por el SEFAA; el sitio no declara licencia, se reproduce con crédito a la fuente"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/arica-chacalluta-2018-context.jpg",
-      "type": "image",
-      "title": "Contexto · la plataforma del aeropuerto de Chacalluta, en Arica, en el año 2000",
-      "title_en": "Context · the apron at Chacalluta airport, Arica, in 2000",
-      "source": "109ae - Ladeco Airlines Boeing 737-2E1; CC-CYT@ARI;14.09.2000 (5398325424).jpg · Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:109ae_-_Ladeco_Airlines_Boeing_737-2E1;_CC-CYT@ARI;14.09.2000_(5398325424).jpg",
-      "description": "Foto de contexto de la plataforma del aeropuerto de Chacalluta, en Arica, tomada en el año 2000, dieciocho años antes del suceso.",
-      "description_en": "Context photo of the apron at Chacalluta airport, in Arica, taken in 2000, eighteen years before the event."
     }
   ],
   "classBasis": {

@@ -83,6 +83,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/jal1628-1986-portada.jpg",
+      "type": "image",
+      "title": "Transcripción de la radio del vuelo 1628, publicada por la FAA",
+      "title_en": "Radio transcript of Flight 1628, released by the FAA",
+      "source": "FAA, Región de Alaska — «Selected Material Relative to the FAA Investigation of Japan Air Lines flight 1628» (5 mar 1987), copia en NICAP · pp. 41-49 y 53 del PDF",
+      "source_en": "FAA, Alaskan Region — “Selected Material Relative to the FAA Investigation of Japan Air Lines flight 1628” (Mar 5, 1987), copy on NICAP · pp. 41-49 and 53 of the PDF",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/jal1628-1986-faa-extracto.pdf",
       "type": "pdf",
       "title": "FAA, Región de Alaska · comunicado, transcripción de radio y análisis de radar del vuelo JAL 1628 (extracto)",
@@ -94,18 +104,6 @@
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://www.nicap.org/docs/861117_flight1628.pdf",
       "page": 4
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/jal1628-1986-context.jpg",
-      "type": "image",
-      "title": "Contexto · el aeropuerto de Anchorage (Alaska), destino del vuelo JAL 1628",
-      "title_en": "Context · Anchorage airport (Alaska), destination of JAL flight 1628",
-      "source": "Anchorage International Airport and Cook Inlet.jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAnchorage%20International%20Airport%20and%20Cook%20Inlet.jpg",
-      "description": "Vista aérea del aeropuerto internacional de Anchorage, en Alaska, junto a la ensenada de Cook, donde aterrizó el vuelo JAL 1628 la noche del 17 de noviembre de 1986 y donde el FAA entrevistó a la tripulación nada más aterrizar. Fotografía de contexto, no del suceso.",
-      "description_en": "Aerial view of Anchorage International Airport, Alaska, beside Cook Inlet, where flight JAL 1628 landed on the night of November 17, 1986 and where the FAA interviewed the crew right after landing. A context photograph, not of the event."
     }
   ],
   "evidenceReviewed": "2026-11-01",

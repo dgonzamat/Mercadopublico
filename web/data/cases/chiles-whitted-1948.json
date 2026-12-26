@@ -90,16 +90,13 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/chiles-whitted-1948-context.jpg",
+      "role": "documento",
+      "src": "/pursue/chiles-whitted-1948-portada.jpg",
       "type": "image",
-      "title": "Contexto · un Douglas DC-3 de Eastern Air Lines, el tipo de avión del avistamiento",
-      "title_en": "Context · an Eastern Air Lines Douglas DC-3, the aircraft type of the sighting",
-      "source": "Eastern Air Lines Douglas DC-3 NC18124 NASM.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AEastern%20Air%20Lines%20Douglas%20DC-3%20NC18124%20NASM.jpg",
-      "description": "Un Douglas DC-3 con los colores de Eastern Air Lines expuesto en un museo: el mismo tipo de avión que pilotaban Chiles y Whitted, no el aparato del avistamiento.",
-      "description_en": "A Douglas DC-3 in Eastern Air Lines colors on display in a museum: the same type of aircraft Chiles and Whitted were flying, not the plane from the sighting."
+      "title": "Ficha de la Fuerza Aérea sobre el caso, 24 de julio de 1948",
+      "title_en": "Air Force checklist on the case, July 24, 1948",
+      "source": "Department of War / USAF (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
     },
     {
       "role": "documento",

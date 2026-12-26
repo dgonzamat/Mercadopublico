@@ -118,16 +118,16 @@
       "source": "Victorian Flying Saucer Research Society · Internet Archive"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/westall-1966-context.jpg",
+      "src": "/pursue/westall-1966-esquema.png",
+      "src_en": "/pursue/westall-1966-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Westall (Melbourne, Australia), el suburbio donde está la escuela",
-      "title_en": "Context · Westall (Melbourne, Australia), the suburb where the school stands",
-      "source": "WestallPlatform2.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWestallPlatform2.jpg",
-      "description": "Vista de Westall, el suburbio de Melbourne donde está la escuela. Imagen de contexto, no del suceso.",
-      "description_en": "A view of Westall, the Melbourne suburb where the school stands. A context image, not of the event."
+      "role": "contexto",
+      "title": "Ilustración · Alumnos y un profesor vieron un objeto bajar tras los pinos",
+      "title_en": "Illustration · Pupils and a teacher saw an object come down behind the pines",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

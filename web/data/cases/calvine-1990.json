@@ -78,6 +78,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/calvine-1990-portada.jpg",
+      "type": "image",
+      "title": "Nota manuscrita del Ministerio de Defensa sobre Calvine",
+      "title_en": "Handwritten Ministry of Defence note on Calvine",
+      "source": "The National Archives (Reino Unido), DEFE 24/1940",
+      "source_en": "The National Archives (UK), DEFE 24/1940",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/calvine-1990-defe24-1940.pdf",
       "type": "pdf",
       "title": "Expediente DEFE 24/1940: nota del incidente de Calvine, minuta del 14 de septiembre de 1990 y líneas para responder al Daily Record",
@@ -88,18 +98,6 @@
       "source_en": "The National Archives (UK), DEFE 24/1940, pp. 114-116 of the PDF; digital copy on archive.org (BritishUFOFiles)",
       "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)",
       "fallbackUrl": "https://discovery.nationalarchives.gov.uk/details/r/C11483085"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/calvine-1990-context.jpg",
-      "type": "image",
-      "title": "Contexto · Pitlochry (Perthshire, Escocia), cerca de donde se tomó la fotografía de Calvine",
-      "title_en": "Context · Pitlochry (Perthshire, Scotland), near where the Calvine photograph was taken",
-      "source": "Pitlochry, Perthshire (50248925367).jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3APitlochry%2C%20Perthshire%20(50248925367).jpg",
-      "description": "Calle principal de Pitlochry, en Perthshire (Escocia), con tiendas de piedra y colinas boscosas al fondo. Es una imagen de contexto: Calvine está unas 20 millas al norte, junto a la carretera A9.",
-      "description_en": "The main street of Pitlochry in Perthshire, Scotland, with stone shops and wooded hills behind. It is a context image: Calvine lies about 20 miles to the north, beside the A9 road."
     }
   ],
   "classBasis": {

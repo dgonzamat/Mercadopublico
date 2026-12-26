@@ -34,6 +34,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/bermudas-1962-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto en el mensaje de 1962",
+      "title_en": "The object's description in the 1962 message",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-bermuda-1962.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book «Bermuda», 18 de agosto de 1962: tarjeta y mensajes de la base de Kindley y de la División de Tecnología Extranjera",

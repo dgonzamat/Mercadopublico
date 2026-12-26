@@ -1,0 +1,128 @@
+{
+  "id": "cayo-hueso-radar-1950",
+  "num": 836,
+  "name": "Cayo Hueso · radar y pilotos detectan un avión sin luces",
+  "seoTitle": "Cayo Hueso 1950: el avión sin luces que detectó la Marina",
+  "name_en": "Key West · radar and pilots detect a plane without lights",
+  "seoTitle_en": "Key West 1950: the unlit aircraft the Navy detected",
+  "year_start": 1950,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 24.6,
+    "lng": -81.9,
+    "place": "Alrededores de la base naval de Cayo Hueso, Florida",
+    "place_en": "Around the naval air station at Key West, Florida",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "avion",
+  "posterior": {
+    "mundano_natural": 0.84,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.03,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.07
+  },
+  "probability": 9,
+  "summary": "Las noches del 14 y el 15 de noviembre de 1950, una unidad de la Marina de EE. UU. que entrenaba cazas nocturnos cerca de Cayo Hueso, en Florida, se topó con un avión que volaba sin luces en su zona de ejercicios. Lo mostró el radar de tierra las dos noches y lo vieron pilotos en vuelo; uno describió un largo fuselaje plateado. Los marinos lo tomaron por un reactor parecido al bombardero B-45. La Fuerza Aérea concluyó en 1951 que era, con toda probabilidad, un avión amigo, pero nadie llegó a identificarlo.",
+  "summary_en": "On the nights of November 14 and 15, 1950, a U.S. Navy unit training night fighters near Key West, Florida, came across an aircraft flying without lights in its exercise area. Ground radar showed it on both nights, and pilots saw it in flight; one described a long silver fuselage. The Navy men took it for a jet much like the B-45 bomber. In 1951 the Air Force concluded that it was most probably a friendly aircraft, but no one ever identified it.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/cayo-hueso-radar-1950-carta.jpg",
+      "type": "image",
+      "title": "La carta de la unidad que dio aviso",
+      "title_en": "The letter from the unit that raised the alarm",
+      "description": "Carta de trámite rápido de la unidad de entrenamiento de Cayo Hueso, del 21 de noviembre de 1950, una semana después del primer incidente. Cuenta las dos noches: hora, altura, posición, velocidad y lo que vieron los pilotos. La firma está tachada.",
+      "description_en": "Speed letter from the Key West training unit, dated November 21, 1950, a week after the first incident. It covers both nights: time, altitude, position, speed and what the pilots saw. The signature has been blacked out.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (p. 15)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (p. 15)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1950-11-9618413-KeyWest-Fla"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/cayo-hueso-radar-1950-bluebook.pdf",
+      "type": "pdf",
+      "title": "Extracto del expediente: la carta, las preguntas y las respuestas",
+      "title_en": "Extract from the file: the letter, the questions and the answers",
+      "description": "Diez páginas en orden de fecha. Tarjeta del caso (p. 1), carta de la Marina (p. 2), envío como posible avión no convencional (p. 3), nota de los especialistas en electrónica (p. 4), preguntas a la unidad (pp. 5 y 6), opinión del cuartel general de la Fuerza Aérea (p. 7), respuesta de la unidad (pp. 8 y 9) y conclusión (p. 10). El legajo original tiene veinte páginas; siete son de otro caso, un supuesto cohete visto sobre el Pacífico en 1949.",
+      "description_en": "Ten pages in date order. Case card (p. 1), Navy letter (p. 2), forwarding as a possible unconventional aircraft (p. 3), note from the electronics specialists (p. 4), questions to the unit (pp. 5 and 6), opinion of Air Force headquarters (p. 7), the unit's reply (pp. 8 and 9) and conclusion (p. 10). The original file runs to twenty pages; seven belong to another case, a supposed rocket seen over the Pacific in 1949.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1950-11-9618413-KeyWest-Fla"
+    }
+  ],
+  "whatHappened": "En noviembre de 1950, una unidad de la Marina enseñaba a volar y combatir de noche en Boca Chica, el aeródromo naval de Cayo Hueso, en el extremo sur de Florida. Usaba cazas de hélice F6F-5N, una versión del Hellcat con radar en el ala. El ejercicio consistía en que un caza, guiado desde un radar de tierra, encontrara a otro que hacía de blanco con las luces apagadas. La Marina tenía asignada allí una zona de advertencia para esas prácticas.\n\nEl martes 14, hacia las ocho de la noche, el radar de tierra captó a ratos otro aparato, a 30 millas al norte de la base y a unos 15.000 pies (4.600 metros). Iba hacia el sur a 480 millas por hora, unos 770 kilómetros por hora. Giró a la derecha y se borró de la pantalla. Uno de los cazas lo tuvo un momento en su propio radar, a milla y media, pero no pudo acercarse lo suficiente para verlo.\n\nEl piloto del otro caza, el que hacía de blanco, sí lo vio pasar cerca de la base a gran velocidad. La primera carta de la unidad pone ese avistamiento a las 20:15. Una respuesta posterior dice que ocurrió poco después del contacto de radar en el aire, y que el radar de tierra tuvo contactos breves durante unos cinco minutos.\n\nLa noche siguiente, a las nueve, se repitió. El radar de tierra mostró un aparato a menos de tres millas de dos cazas en pleno ejercicio, a 42 millas al oeste de la base y a la misma altura. Según la unidad, los siguió. Un piloto con experiencia vio un avión de fuselaje largo y plateado, sin luces. Le calculó más del doble de la velocidad de los cazas, que iban a 160 nudos (unos 300 kilómetros por hora).\n\nLa base preguntó al servicio que llevaba el registro de los vuelos militares. Le contestaron que no conocían ningún avión previsto ni ningún plan de vuelo en esa zona. El 21 de noviembre, la unidad informó de los dos incidentes a su mando en Jacksonville. Lo que denunciaba era un avión no identificado que volaba a oscuras en su zona de prácticas.",
+  "whatHappened_en": "In November 1950, a Navy unit was teaching pilots to fly and fight at night at Boca Chica, the naval airfield at Key West, at the southern tip of Florida. It used F6F-5N propeller fighters, a version of the Hellcat with radar in the wing. In the exercise, one fighter, guided from a ground radar, had to find another that played the target with its lights off. The Navy had a warning area assigned there for this training.\n\nOn Tuesday the 14th, at about eight in the evening, the ground radar picked up another aircraft on and off, 30 miles north of the station and at about 15,000 feet. It was heading south at 480 mph. It turned right and faded from the screen. One of the fighters had it on its own radar for a moment, a mile and a half away, but could not get close enough to see it.\n\nThe pilot of the other fighter, the one playing the target, did see it go by near the station at high speed. The unit's first letter puts that sighting at 8:15 p.m. A later reply says it came shortly after the airborne radar contact, and that the ground radar had brief contacts over about five minutes.\n\nThe next night, at nine, it happened again. The ground radar showed an aircraft within three miles of two fighters in the middle of an exercise, 42 miles west of the station and at the same altitude. According to the unit, it followed them. One experienced pilot saw a plane with a long silver fuselage and no lights. He judged it to be going more than twice as fast as the fighters, which were cruising at 160 knots (about 185 mph).\n\nThe station checked with the service that kept track of military flights. It was told that no aircraft was known to be scheduled there and no flight plan had been filed for the area. On November 21, the unit reported both incidents to its command in Jacksonville. Its complaint was about an unidentified aircraft flying dark through its training area.",
+  "whyMatters": "El asunto llegó a los archivos de platillos volantes por la vía administrativa. El mando de defensa aérea del este lo reenvió en diciembre a los técnicos de la Fuerza Aérea, en Ohio, porque quizá se trataba de un «avión no convencional». La Marina no había usado esas palabras.\n\nLos especialistas en electrónica respondieron que los datos del radar podían ser correctos, aunque veían indicios de que el tiempo atmosférico había influido. Faltaba información, dijeron, y en marzo sus jefes redactaron una lista de preguntas. En abril de 1951, el cuartel general en Washington se adelantó a las respuestas: creía más probable que fueran aviones civiles de transporte DC-6 o Constellation, o militares en entrenamiento. Explicó también por qué el registro de vuelos no servía de prueba: un avión militar en prácticas locales no tenía que avisar si volaba guiándose por la vista.\n\nLa unidad de Cayo Hueso contestó en junio con otra idea. La señal era un poco menor que la de un bombardero B-29 y tan débil como la de un caza a reacción F-80. Con ese radar, los reactores casi no se veían en línea recta y aparecían al virar. Sospechaba que el intruso había estado haciendo pasadas de ataque simuladas contra el caza que llevaba las luces encendidas. El controlador y los pilotos coincidían: era un reactor de forma parecida al B-45, el primer bombardero a reacción de la Fuerza Aérea. Lo único fuera de lo común era que volara sin luces.\n\nLa velocidad favorece a los marinos. Un DC-6 llegaba a unas 330 millas por hora y el radar había medido 480, un ritmo normal para un B-45. El fuselaje plateado también encaja con un avión. Además, las dos noches había algo de luz: según un cálculo con la fecha y la hora, la Luna estaba sobre el horizonte, iluminada entre un tercio y algo menos de la mitad.\n\nEn julio de 1951, el centro de inteligencia técnica cerró el asunto: «most probably, a friendly aircraft», un avión amigo con toda probabilidad, y sin pruebas de que fuera de un tipo no convencional. Quedaron preguntas sin responder. No se conoce qué avión era ni de qué base salió, y el expediente no muestra que nadie preguntara a los escuadrones de B-45. La unidad admitió que no podía dar un trazado de la ruta, y tampoco figuran los nombres ni las declaraciones de los pilotos.",
+  "whyMatters_en": "The matter reached the flying-saucer files through paperwork. In December, the eastern air defense command forwarded it to the Air Force's technical staff in Ohio because it might involve an \"unconventional aircraft.\" The Navy had not used those words.\n\nThe electronics specialists replied that the radar data could be correct, though they saw signs that weather had played a part. They said information was missing, and in March their superiors drew up a list of questions. In April 1951, headquarters in Washington got ahead of the answers: it thought DC-6 or Constellation civil transports, or military planes in training, more likely. It also explained why the flight records proved nothing: a military plane on local training did not have to give notice if it was flying by visual rules.\n\nThe Key West unit answered in June with a different idea. The signal was slightly smaller than a B-29 bomber's and as weak as that of an F-80 jet fighter. On that radar, jets were almost invisible flying straight and showed up when they turned. The unit suspected that the intruder had been making mock attack runs on the fighter that had its lights on. The controller and the pilots agreed: it was a jet shaped much like the B-45, the Air Force's first jet bomber. The only thing out of the ordinary was that it flew without lights.\n\nThe speed favors the Navy men. A DC-6 could do about 330 mph, and the radar had measured 480, a normal pace for a B-45. The silver fuselage also fits an airplane. And there was some light on both nights: by a calculation from the date and time, the Moon was above the horizon, between one third and just under half lit.\n\nIn July 1951, the technical intelligence center closed the matter: it was \"most probably, a friendly aircraft,\" with no substantial evidence of an unconventional type. Some questions went unanswered. It is not known what plane it was or where it came from, and nothing in the file shows anyone asking the B-45 squadrons. The unit admitted it could not supply a track of the route, and the pilots' names and statements are missing too.",
+  "evidence": [
+    "Carta de la unidad, 21 de noviembre de 1950 (p. 2 del extracto), sobre la primera noche: radar de tierra a ratos, 480 millas por hora, rumbo sur, giro a la derecha. Un F6F-5N lo captó a milla y media: «unable to close for visual contact», sin poder acercarse para verlo.",
+    "La misma carta, sobre la segunda noche: «long silver fuselage, no lights», fuselaje largo y plateado, sin luces. La señal en el radar era el doble de la de un F6F.",
+    "Respuesta de la unidad, 19 de junio de 1951 (pp. 8 y 9 del extracto): el radar de tierra era un modelo SX de la Marina y el del caza, un AN/APS-6. No había barcos ni tierra que pudieran dar un eco en la zona. Tampoco se intentó guiar un caza hacia el intruso la segunda noche, porque la señal era muy débil y solo se notaba cuando el aparato maniobraba.",
+    "La carta y la respuesta no casan del todo. En noviembre, el aparato «followed the F6F-5Ns», siguió a los cazas; en junio, la unidad habla de contactos momentáneos, sin trayectoria suficiente para intentar una interceptación (p. 9 del extracto).",
+    "Opinión del cuartel general, 12 de abril de 1951 (p. 7 del extracto): nada apuntaba a un avión no convencional. Recuerda que en Florida no había centro del servicio de vuelos militares; el de la base Maxwell atendía todo el sureste.",
+    "Conclusión del centro de inteligencia técnica, julio de 1951 (p. 10 del extracto): «There is no substantial evidence that the unidentified aircraft was of an unconventional type». Se apoya en la opinión del cuartel general, un transporte civil o un avión militar en prácticas, y no menciona el reactor que proponía la unidad. La tarjeta lleva anotado a mano «A/C», avión (p. 1)."
+  ],
+  "evidence_en": [
+    "Letter from the unit, November 21, 1950 (p. 2 of the extract), on the first night: ground radar on and off, 480 mph, heading south, right turn. An F6F-5N picked it up at a mile and a half, \"unable to close for visual contact.\"",
+    "The same letter, on the second night: \"long silver fuselage, no lights.\" The radar return was twice the size of an F6F's.",
+    "The unit's reply, June 19, 1951 (pp. 8 and 9 of the extract): the ground radar was a Navy model SX and the fighter's was an AN/APS-6. There were no ships or land in the area that could return an echo. No attempt was made to guide a fighter to the intruder on the second night, because the signal was very weak and noticeable only while the aircraft was maneuvering.",
+    "The letter and the reply do not fully agree. In November, the aircraft \"followed the F6F-5Ns\"; in June, the unit speaks of momentary contacts, without enough of a track to attempt an intercept (p. 9 of the extract).",
+    "Headquarters opinion, April 12, 1951 (p. 7 of the extract): nothing pointed to an unconventional aircraft. It notes that Florida had no military flight service center; the one at Maxwell handled the whole Southeast.",
+    "Conclusion of the technical intelligence center, July 1951 (p. 10 of the extract): \"There is no substantial evidence that the unidentified aircraft was of an unconventional type.\" It relies on the headquarters opinion, a civil transport or a military plane in training, and does not mention the jet the unit proposed. The card carries the handwritten note \"A/C,\" aircraft (p. 1)."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1950-11-9618413, Cayo Hueso (Florida), 14 y 15 de noviembre de 1950 (archive.org)",
+      "name_en": "Project Blue Book, file 1950-11-9618413, Key West, Florida, November 14 and 15, 1950 (archive.org)",
+      "url": "https://archive.org/details/1950-11-9618413-KeyWest-Fla",
+      "note": "Veinte páginas; las 6 a 11 y la 13 son de otro caso, del 18 de noviembre de 1949.",
+      "note_en": "Twenty pages; pages 6 to 11 and 13 belong to another case, from November 18, 1949."
+    },
+    {
+      "name": "Marina de EE. UU., manual de radar COMINCH P-08 (HyperWar), modelo SX",
+      "name_en": "U.S. Navy, COMINCH P-08 radar manual (HyperWar), model SX",
+      "url": "https://ibiblio.org/hyperwar/USN/ref/RADONEA/COMINCH-P-08-03.html",
+      "note": "Características del radar de tierra que usaba la unidad.",
+      "note_en": "Characteristics of the ground radar the unit was using."
+    },
+    {
+      "name": "«The AN/APS-6 Aircraft Radar» (HyperWar)",
+      "url": "https://www.ibiblio.org/hyperwar/USN/ref/NightFighterRadars/USNFRadar2.html",
+      "note": "El radar del F6F-5N, montado en el ala derecha para buscar aviones de noche.",
+      "note_en": "The F6F-5N's radar, mounted in the right wing to find aircraft at night."
+    },
+    {
+      "name": "Strategic Air Command & Aerospace Museum, ficha del B-45",
+      "name_en": "Strategic Air Command & Aerospace Museum, B-45 page",
+      "url": "https://www.sacmuseum.org/?p=598",
+      "note": "Velocidad de crucero de 458 millas por hora y máxima de 579.",
+      "note_en": "Cruising speed of 458 mph and maximum of 579."
+    },
+    {
+      "name": "Delta Flight Museum, «Douglas DC-6, 1948-1968»",
+      "url": "https://www.deltamuseum.org/research/history/aircraft/propellers/propellers/douglas-dc-6-1948-1968",
+      "note": "Velocidad del DC-6: 328 millas por hora.",
+      "note_en": "DC-6 speed: 328 mph."
+    }
+  ],
+  "classBasis": {
+    "es": "El centro de inteligencia técnica de la Fuerza Aérea concluyó en julio de 1951 que era «most probably, a friendly aircraft», un avión amigo (p. 10 del extracto). La unidad que lo detectó también lo tuvo por un avión, un reactor parecido al B-45 (p. 9). En contra: el aparato no se identificó, el registro de vuelos militares no conocía ninguno en la zona, y la idea del cuartel general de que fuera un DC-6 o un Constellation no casa con las 480 millas por hora del radar.",
+    "en": "In July 1951 the Air Force's technical intelligence center concluded that it was \"most probably, a friendly aircraft\" (p. 10 of the extract). The unit that detected it also took it for an airplane, a jet much like the B-45 (p. 9). Against: the aircraft was not identified, the military flight records showed none in the area, and headquarters' idea of a DC-6 or a Constellation does not fit the radar's 480 mph.",
+    "source": "Project Blue Book, expediente 1950-11-9618413 (pp. 9 y 10 del extracto)",
+    "source_en": "Project Blue Book, file 1950-11-9618413 (pp. 9 and 10 of the extract)",
+    "url": "https://archive.org/details/1950-11-9618413-KeyWest-Fla"
+  },
+  "evidenceReviewed": "2026-12-24"
+}

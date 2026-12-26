@@ -100,6 +100,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/seremban-1952-portada.jpg",
+      "type": "image",
+      "title": "La noticia del Straits Times, copiada en el informe",
+      "title_en": "The Straits Times story, copied into the report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/seremban-1952-blue-book.pdf",
       "type": "pdf",
       "title": "Tarjeta de Blue Book e informe del capitán Myers sobre el avistamiento de Seremban y Batu Pahat (septiembre de 1952), 2 págs.",

@@ -72,16 +72,16 @@
   },
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/rs33-magenta-1933-context.jpg",
+      "src": "/pursue/rs33-magenta-1933-esquema.png",
+      "src_en": "/pursue/rs33-magenta-1933-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Magenta (Lombardía, Italia)",
-      "title_en": "Context · Magenta (Lombardy, Italy)",
-      "source": "Magenta-municipio1.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AMagenta-municipio1.jpg",
-      "description": "Fotografía de la fachada del ayuntamiento de Magenta (Lombardía), según el título del archivo en Wikimedia Commons: un edificio amarillo con postigos verdes, un arco de entrada y cinco banderas sobre el balcón. Ilustra el lugar al que se asocia el relato; no es un documento ni una imagen del suceso de 1933.",
-      "description_en": "Photograph of the front of Magenta's town hall (Lombardy), according to the file title on Wikimedia Commons: a yellow building with green shutters, an arched entrance and five flags above the balcony. It shows the place the story is tied to; it is neither a document nor an image of the alleged 1933 event."
+      "role": "contexto",
+      "title": "Ilustración · la nave que mencionan los papeles",
+      "title_en": "Illustration · the craft the papers mention",
+      "description": "Los documentos proceden de una única fuente anónima y ningún archivo independiente los ha confirmado. La forma de la nave es esquemática.",
+      "description_en": "The documents come from a single anonymous source, and no independent archive has confirmed them. The shape of the craft is schematic.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/terre-haute-1951-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso, 25 de octubre de 1951",
+      "title_en": "The case summary, October 25, 1951",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org (expedientes 7011055 y 7011119)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org (files 7011055 and 7011119)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/terre-haute-1951-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1951-10-7011055-TerreHaute-Indiana",

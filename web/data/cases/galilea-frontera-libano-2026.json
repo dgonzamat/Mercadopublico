@@ -146,16 +146,16 @@
       "source_en": "Israel Defense Forces, via JNS"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/galilea-frontera-libano-2026-aldea.jpg",
+      "src": "/pursue/galilea-frontera-libano-2026-esquema.png",
+      "src_en": "/pursue/galilea-frontera-libano-2026-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Entrada de Arab el-Aramsha, junto a la frontera con el Líbano",
-      "title_en": "Context · Entrance to Arab el-Aramsha, beside the Lebanese border",
-      "description": "La entrada y las casas de la aldea beduina de Arab el-Aramsha, en la cresta de Adamit, pegada a la frontera. Es una imagen del lugar, tomada en octubre de 2018, no del objeto: las imágenes del suceso (el video de la cámara de seguridad y la foto del corresponsal) tienen derechos de autor y no se alojan aquí.",
-      "description_en": "The entrance and houses of the Bedouin village of Arab el-Aramsha, on the Adamit ridge, right against the border. It is an image of the place, taken in October 2018, not of the object: the images of the event (the security camera video and the correspondent's photo) are copyrighted and are not hosted here.",
-      "source": "104738 the bedouin village of arab al armasha on the leba PikiWiki Israel.jpg (Shlomo Roded, PikiWiki Israel) · Wikimedia Commons",
-      "license": "CC BY 2.5",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:104738_the_bedouin_village_of_arab_al_armasha_on_the_leba_PikiWiki_Israel.jpg"
+      "role": "contexto",
+      "title": "Ilustración · Un objeto cruzó desde el Líbano y activó las alertas; no se halló",
+      "title_en": "Illustration · An object crossed from Lebanon and set off the alerts; it was not found",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "mundanoType": "misid",

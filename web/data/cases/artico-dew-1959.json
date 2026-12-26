@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/artico-dew-1959-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto en el mensaje de 1959",
+      "title_en": "The object's description in the 1959 message",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/artico-dew-1959-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book del 18 de junio de 1959: la tarjeta, la carta del Mando de Defensa Aérea y el mensaje de la Línea DEW",

@@ -81,14 +81,16 @@
       "source_en": "De Waarheid (Oct 31, 1980), via Delpher (National Library of the Netherlands)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/soesterberg-1979-context.jpg",
+      "src": "/pursue/soesterberg-1979-esquema.png",
+      "src_en": "/pursue/soesterberg-1979-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la base aérea de Soesterberg (Países Bajos)",
-      "title_en": "Context · Soesterberg Air Base (Netherlands)",
-      "source": "Vliegbasis Soesterberg 2.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AVliegbasis%20Soesterberg%202.jpg"
+      "role": "contexto",
+      "title": "Ilustración · Doce militares vieron un gran triángulo con luces sobre la pista",
+      "title_en": "Illustration · Twelve servicemen saw a large triangle with lights above the runway",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

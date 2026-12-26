@@ -106,14 +106,16 @@
       "source_en": "MUFON Ontario, via archive.org (Archives for the Unexplained)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/carp-guardian-1991-context.jpg",
+      "src": "/pursue/carp-guardian-1991-esquema.png",
+      "src_en": "/pursue/carp-guardian-1991-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el Diefenbunker en Carp (Ontario, Canadá)",
-      "title_en": "Context · the Diefenbunker in Carp (Ontario, Canada)",
-      "source": "Diefenbunker.JPG · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADiefenbunker.JPG"
+      "role": "contexto",
+      "title": "Ilustración · Un anónimo envió un video y documentos falsos sobre un objeto posado",
+      "title_en": "Illustration · An anonymous sender mailed a video and fake documents on a landed object",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

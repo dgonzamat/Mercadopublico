@@ -87,16 +87,16 @@
       "source_en": "Flying Saucer Review, vol. 27, no. 2 (1981); copy on archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/todmorden-godfrey-1980-context.jpg",
+      "src": "/pursue/todmorden-godfrey-1980-esquema.png",
+      "src_en": "/pursue/todmorden-godfrey-1980-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Todmorden (West Yorkshire, Inglaterra)",
-      "title_en": "Context · Todmorden (West Yorkshire, England)",
-      "source": "Todmorden Town Hall Interior.jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ATodmorden%20Town%20Hall%20Interior.jpg",
-      "description": "Salón del ayuntamiento de Todmorden (Todmorden Town Hall), en West Yorkshire. Foto de Wikimedia Commons (CC0): sitúa el pueblo del caso; no muestra Burnley Road ni el lugar del avistamiento.",
-      "description_en": "The main hall of Todmorden Town Hall, West Yorkshire. Wikimedia Commons photo (CC0): it places the town of the case; it does not show Burnley Road or the site of the sighting."
+      "role": "contexto",
+      "title": "Ilustración · el patrullero y el objeto que describió Godfrey",
+      "title_en": "Illustration · the patrol car and the object Godfrey described",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

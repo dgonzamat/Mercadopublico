@@ -1,0 +1,114 @@
+{
+  "id": "lake-city-tennessee-1955",
+  "num": 844,
+  "name": "Lake City · militares de un radar ven dos objetos naranjas",
+  "name_en": "Lake City · radar station crew see two orange objects",
+  "seoTitle": "Lake City 1955: dos objetos naranjas sobre Tennessee",
+  "seoTitle_en": "Lake City 1955: two orange objects over Tennessee",
+  "seoDescription": "Seis militares de una estación de radar y un civil vieron dos objetos naranjas al anochecer en Tennessee en 1955. El radar no los captó.",
+  "seoDescription_en": "Six men from a radar station and a civilian saw two orange objects at dusk in Tennessee in 1955. The radar did not pick them up.",
+  "year_start": 1955,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 36.2,
+    "lng": -84.17,
+    "place": "Estación de radar de Lake City (hoy Rocky Top), Tennessee",
+    "place_en": "Lake City (now Rocky Top) radar station, Tennessee",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.58,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.32
+  },
+  "probability": 35,
+  "summary": "Al anochecer del 20 de noviembre de 1955, militares de la estación de radar de Lake City, en Tennessee, vieron dos objetos alargados de color naranja que iban hacia el oeste. Seis de ellos declararon, igual que un civil que vio dos parecidos desde Alexandria, más de 150 kilómetros al oeste. El radar no los captó y dos cazas salieron a buscarlos sin resultado. Un mando lo atribuyó a Venus, pero los datos del propio informe no encajan con el planeta, y la Fuerza Aérea dejó el caso como no identificado.",
+  "summary_en": "At dusk on November 20, 1955, servicemen from the Lake City radar station in Tennessee saw two elongated orange objects heading west. Six of them gave statements, as did a civilian who saw two similar ones from Alexandria, more than 100 miles to the west. The radar did not pick them up, and two fighters went looking for them without result. One headquarters put it down to Venus, but the report's own data do not fit the planet, and the Air Force left the case as unidentified.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/lake-city-tennessee-1955-teletipo.jpg",
+      "type": "image",
+      "title": "El mensaje que envió la estación dos días después",
+      "title_en": "The message the station sent two days later",
+      "description": "Primera página del teletipo del 22 de noviembre de 1955. Describe dos objetos brillantes y elípticos, plateados y amarillos, separados unas cinco millas, que se parecían a dos dirigibles e iban de este a oeste.",
+      "description_en": "First page of the teletype of November 22, 1955. It describes two bright, shiny, elliptical objects, silver and yellow, about five miles apart, similar to two dirigibles and tracking east to west.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1955-11-7339914 (p. 10)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1955-11-7339914 (p. 10)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/lake-city-tennessee-1955-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente: teletipo, siete declaraciones y conclusiones",
+      "title_en": "The file: teletype, seven statements and conclusions",
+      "description": "Quince páginas en orden. Tarjeta del caso (p. 1), teletipo del 22 de noviembre (pp. 2 a 4), informe del 10 de diciembre con siete declaraciones (pp. 5 a 12), comprobaciones (p. 13) y opiniones del oficial que lo preparó y del mando que lo aprobó (pp. 14 y 15). En esta copia están cubiertos un domicilio y el empleo y el nombre del testigo civil; el original tacha ese nombre en una línea y lo deja leer en otra.",
+      "description_en": "Fifteen pages in order. Case card (p. 1), teletype of November 22 (pp. 2 to 4), report of December 10 with seven statements (pp. 5 to 12), checks made (p. 13) and the opinions of the officer who prepared it and the headquarters that approved it (pp. 14 and 15). This copy covers a home address and the civilian witness's job and name; the original blacks out that name on one line and leaves it readable on another.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1955-11-7339914",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1955-11-7339914",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "En 1955, el escuadrón 663 de la Fuerza Aérea vigilaba el cielo con un radar cerca de Lake City, un pueblo del este de Tennessee. A unos veinte kilómetros estaba Oak Ridge, uno de los centros de la industria nuclear del país, donde cinco años antes ya había habido alarmas por objetos en el radar [[oak-ridge-1950]].\n\nEl domingo 20 de noviembre, a las 17:20, el Sol estaba a punto de ponerse. El capitán encargado de las operaciones del escuadrón estaba con su hijo en el patio de su casa, en Oak Ridge, y vio hacia el oeste dos objetos alargados, semitransparentes y de un naranja vivo. Le recordaron nubes pequeñas iluminadas por el Sol, pero iban muy deprisa, se acercaban y se alejaban entre sí. Los siguió unos diez minutos hasta que bajaron del horizonte.\n\nA partir de las 17:30, tres operadores de radar y un teniente los vieron desde lo alto de una colina, junto a la estación. Los describieron como elípticos y de aspecto metálico, con los bordes bien marcados. Para tres eran naranjas o amarillos anaranjados; para el teniente, plateados y amarillos. Los veían hacia el suroeste, a entre 20 y 45 grados de altura, y los perdieron por el oeste. Cada uno dio una duración: 4, 10, 15 y 20 minutos.\n\nUn sargento que conducía al este de Oak Ridge los vio a las 17:45 por el parabrisas: dos cuerpos con forma de cigarro, del tamaño de un avión de transporte sin alas, altos y lentos. El último testigo fue un civil de Alexandria, más de 150 kilómetros al oeste. A las 17:53, hora de Lake City, dos cigarros rojizos cruzaron su cielo de este a oeste en medio minuto.\n\nEl radar de la estación no registró nada. Su centro de control hizo despegar dos cazas F-86D, que volvieron sin encontrar los objetos. El 22 de noviembre, la estación envió un teletipo con los primeros relatos y la conclusión de que no podía determinar la causa. Un equipo de la Fuerza Aérea reunió después las siete declaraciones y las firmó en un informe del 10 de diciembre.",
+  "whatHappened_en": "In 1955, the Air Force's 663rd squadron watched the sky with a radar near Lake City, a town in eastern Tennessee. About 14 miles away was Oak Ridge, one of the centers of the country's nuclear industry, where five years earlier there had already been alarms over objects on radar [[oak-ridge-1950]].\n\nAt 5:20 p.m. on Sunday, November 20, the Sun was about to set. The squadron's operations officer, a captain, was with his son in the yard of their home in Oak Ridge when he saw two oblong, semitransparent, bright orange objects to the west. They reminded him of small clouds lit by the Sun, but they were moving very fast, toward and away from each other. He followed them for about ten minutes until they sank below the horizon.\n\nFrom 5:30 on, three radar operators and a lieutenant saw them from the top of a hill by the station. They described them as elliptical and metallic-looking, with sharp edges. To three of them they were orange or yellow-orange; to the lieutenant, silver and yellow. They saw them to the southwest, between 20 and 45 degrees up, and lost them in the west. Each gave a different duration: 4, 10, 15 and 20 minutes.\n\nA sergeant driving east of Oak Ridge saw them through his windshield at 5:45: two cigar-shaped bodies the size of a transport plane without wings, high up and slow. The last witness was a civilian in Alexandria, more than 100 miles to the west. At 5:53, Lake City time, two reddish cigars crossed his sky from east to west in half a minute.\n\nThe station's radar recorded nothing. Its control center sent up two F-86D fighters, which came back without finding the objects. On November 22, the station sent a teletype with the first accounts and the conclusion that it could not determine a cause. An Air Force team then collected the seven statements and signed them off in a report dated December 10.",
+  "whyMatters": "La explicación que propuso el mando fue Venus. El cuartel general que aprobó el informe había encontrado dos inversiones térmicas, capas de aire más cálido que pueden deformar una luz lejana, y opinó que los testigos habían visto el planeta a través de ellas.\n\nEl propio informe la contradice. Según un cálculo con la fecha, la hora y las coordenadas del informe, Venus brillaba esa tarde en el suroeste, a unos diez grados del horizonte. Los objetos eran dos, estaban dos o más veces más altos y acabaron al oeste. Además, uno de los operadores de radar contó que había visto también la «Evening Star», el lucero de la tarde. Venus estaba en el cielo, pero aparte.\n\nEl capitán pensó en un globo arrastrado por la corriente en chorro. El viento lo complica: a todas las alturas medidas sobre el suelo soplaba del norte o del noroeste, y los objetos iban hacia el oeste. La tarjeta de la Fuerza Aérea lo anota: «motion against wind», movimiento contra el viento. El oficial que preparó el informe descartó los meteoros por la duración y los aviones por el rumbo errático y la falta de eco en el radar. Se inclinó por algún fenómeno óptico o atmosférico, sin decir cuál.\n\nEl teletipo resume el relato del capitán con las palabras «like contrail», como una estela de avión. Él negó después que lo fueran, aunque decía que parecían pequeñas nubes. Según el oficial que preparó el informe, un avión habría salido en el radar, y dos testigos vieron los objetos detenerse. El expediente recoge una consulta sobre las aerolíneas, pero no menciona ninguna sobre vuelos militares.\n\nLos relatos tampoco casan del todo. Para uno los objetos parecían un guisante con el brazo extendido; para otro, un balón de fútbol americano. El teletipo habla de una trayectoria recta y el informe de un rumbo errático. Faltan, además, cuatro testigos de Oak Ridge: sus cuestionarios tenían que pasar por la seguridad de la Comisión de Energía Atómica y no llegaron a tiempo. La tarjeta final no recogió Venus ni ninguna otra causa, y concluyó «Unidentified».",
+  "whyMatters_en": "The explanation that came from above was Venus. The headquarters that approved the report had found two temperature inversions, layers of warmer air that can distort a distant light, and was of the opinion that the witnesses had seen the planet through them.\n\nThe report itself contradicts this. By a calculation from the report's date, time and coordinates, Venus was shining that evening in the southwest, about ten degrees above the horizon. There were two objects, they were two or more times higher, and they ended up in the west. One of the radar operators also said he had seen the \"Evening Star.\" Venus was in the sky, but separately.\n\nThe captain thought of a balloon carried along by the jet stream. The wind makes that hard: at every height measured above the ground it blew from the north or northwest, and the objects were heading west. The Air Force card notes it: \"motion against wind.\" The officer who prepared the report ruled out meteors because of the duration, and aircraft because of the erratic course and the lack of a radar return. He leaned toward some optical or weather phenomenon, without saying which.\n\nThe teletype sums up the captain's account with the words \"like contrail.\" He later said they were not contrails, although they did look like small clouds. According to the officer who prepared the report, an aircraft would have shown up on radar, and two witnesses saw the objects stand still. The file records a check on airline flights but does not mention one on military flights.\n\nThe accounts do not fully agree either. To one witness the objects looked the size of a pea at arm's length; to another, a football. The teletype speaks of a straight path and the report of an erratic course. Four witnesses from Oak Ridge are also missing: their questionnaires had to be cleared by Atomic Energy Commission security and did not arrive in time. The final card adopted neither Venus nor any other cause and concluded \"Unidentified.\"",
+  "evidence": [
+    "Teletipo de la estación, 22 de noviembre de 1955 (pp. 2 a 4 del extracto): dos objetos separados unas 5 millas, con 2.000 pies de diferencia de altura, parecidos a dirigibles o a globos de barrera. Se veían a la vez «together and apart», juntos y separados, en trayectoria recta.",
+    "Capitán, a las 17:20 (p. 6 del extracto): al oeste, a 30 o 35 grados de altura; «similar to a cloud lit up by the sun at twilight», como una nube iluminada por el Sol al anochecer. Negó que fueran estelas. Calculó más de 800 millas por hora. Dio diez minutos de duración; el teletipo, cinco o seis. Los perdió en el horizonte hacia las 17:30, cuando dos operadores empezaban a verlos a 45 grados desde Lake City.",
+    "Operador de radar de 18 años, a las 17:30 (p. 9 del extracto): objetos a 45 grados de altura y, aparte, «SOURCE observed the Evening Star», vio el lucero de la tarde.",
+    "Civil de Alexandria, a las 17:53 hora de Lake City (p. 12 del extracto): 30 segundos, del sur al oeste, de 60 a 30 grados de altura. El informe sitúa el lugar a 130 millas; con sus propias coordenadas salen unas 104. A esa hora, un operador de Lake City seguía viendo objetos a 45 grados, al suroeste (p. 10): con esos ángulos, para ser los mismos tendrían que estar a más de 150 kilómetros de altura.",
+    "Comprobaciones (p. 13 del extracto): cielo despejado; viento del noroeste a 80 nudos a 30.000 pies y a 100 nudos a 45.000; el radar no siguió los objetos; dos F-86D no lograron interceptarlos. Las aerolíneas no habían visto nada.",
+    "Opinión del mando que aprobó el informe (p. 15 del extracto): «probably caused by the viewing of the planet Venus», probablemente Venus visto a través de dos inversiones térmicas. El oficial que lo preparó había considerado improbable que fueran estrellas o planetas, por su tamaño, su forma y la duración (p. 14).",
+    "Tarjeta de Blue Book (p. 1 del extracto): «Unknown» y «Unidentified». El investigador escéptico Tim Printy revisó en 2018 los casos de ese semestre y también lo dejó sin identificar."
+  ],
+  "evidence_en": [
+    "The station's teletype, November 22, 1955 (pp. 2 to 4 of the extract): two objects about 5 miles apart, with a 2,000-foot difference in altitude, similar to dirigibles or barrage balloons. They moved \"together and apart\" on a straight path.",
+    "Captain, at 5:20 p.m. (p. 6 of the extract): to the west, 30 to 35 degrees up; \"similar to a cloud lit up by the sun at twilight.\" He said they were not contrails. He estimated more than 800 mph. He gave a duration of ten minutes; the teletype, five or six. He lost them at the horizon at about 5:30, just as two operators began to see them 45 degrees up from Lake City.",
+    "Radar operator, age 18, at 5:30 p.m. (p. 9 of the extract): objects 45 degrees up and, separately, \"SOURCE observed the Evening Star.\"",
+    "Civilian in Alexandria, at 5:53 p.m. Lake City time (p. 12 of the extract): 30 seconds, from south to west, from 60 down to 30 degrees. The report puts the place 130 miles away; its own coordinates give about 104. At that moment an operator at Lake City was still seeing objects 45 degrees up, to the southwest (p. 10): by those angles, to be the same ones they would have to be more than 90 miles high.",
+    "Checks made (p. 13 of the extract): clear sky; wind from the northwest at 80 knots at 30,000 feet and 100 knots at 45,000; the radar did not track the objects; two F-86Ds could not complete an intercept. The airlines had seen nothing.",
+    "Opinion of the headquarters that approved the report (p. 15 of the extract): \"probably caused by the viewing of the planet Venus\" through two temperature inversions. The officer who prepared it had thought stars or planets unlikely because of the size, the shape and the duration (p. 14).",
+    "Blue Book card (p. 1 of the extract): \"Unknown\" and \"Unidentified.\" The skeptical researcher Tim Printy reviewed that half-year's cases in 2018 and also left it unidentified."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1955-11-7339914, Lake City (Tennessee), 20 de noviembre de 1955 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1955-11-7339914, Lake City, Tennessee, November 20, 1955 (U.S. National Archives)",
+      "note": "Diecisiete páginas; dos son copias. No se enlaza el original porque deja leer el nombre del testigo civil, que él mismo tacha.",
+      "note_en": "Seventeen pages; two are duplicates. The original is not linked because it leaves readable the civilian witness's name, which it also blacks out."
+    },
+    {
+      "name": "Tim Printy, «Project Blue Book case review: July-December 1955», SUNlite 10-6 (2018)",
+      "name_en": "Tim Printy, \"Project Blue Book case review: July-December 1955,\" SUNlite 10-6 (2018)",
+      "url": "http://www.astronomyufo.com/UFO/SUNlite10_6.pdf",
+      "note": "Revisión escéptica: coincide con Blue Book en dejarlo sin identificar.",
+      "note_en": "Skeptical review: agrees with Blue Book in leaving it unidentified."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna causa propuesta se sostiene. Venus, la opinión del mando (p. 15 del extracto), estaba a unos diez grados de altura en el suroeste, según un cálculo con los datos del informe; los objetos eran dos, se veían a entre 20 y 45 grados, y un testigo vio aparte el lucero de la tarde (p. 9). Un globo, idea del capitán (p. 6), tendría que ir contra el viento (pp. 1 y 13). La tarjeta concluye «Unidentified». La falta de causa no prueba que no fuera ordinaria: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+    "en": "No proposed cause holds up. Venus, the headquarters' opinion (p. 15 of the extract), was about ten degrees up in the southwest, by a calculation from the report's data; there were two objects, seen between 20 and 45 degrees up, and one witness saw the evening star separately (p. 9). A balloon, the captain's idea (p. 6), would have had to go against the wind (pp. 1 and 13). The card concludes \"Unidentified.\" The lack of a cause does not prove it was not an ordinary one: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+    "source": "Project Blue Book, expediente 1955-11-7339914 (pp. 1, 6, 9, 13 y 15 del extracto) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Project Blue Book, file 1955-11-7339914 (pp. 1, 6, 9, 13 and 15 of the extract) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+  },
+  "evidenceReviewed": "2026-12-25"
+}

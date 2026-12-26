@@ -87,16 +87,16 @@
       "source_en": "Canadian Press / Flying Saucer Review, via archive.org"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/langenburg-1974-context.jpg",
+      "src": "/pursue/langenburg-1974-esquema.png",
+      "src_en": "/pursue/langenburg-1974-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Langenburg (Saskatchewan, Canadá)",
-      "title_en": "Context · Langenburg (Saskatchewan, Canada)",
-      "source": "Langenburg Saskatchewan crossing.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALangenburg%20Saskatchewan%20crossing.jpg",
-      "description": "Fotografía en color de Langenburg, muy posterior al suceso: un paso a nivel del ferrocarril bajo una gran nube de tormenta. Solo sitúa el lugar; no muestra la granja de Fuhr ni el campo de los anillos.",
-      "description_en": "Color photograph of Langenburg, taken long after the incident: a railroad crossing under a large thundercloud. It only shows the place; it does not show Fuhr's farm or the field with the rings."
+      "role": "contexto",
+      "title": "Ilustración · Un agricultor contó que cinco cuencos giraban sobre su campo de colza",
+      "title_en": "Illustration · A farmer said five bowl shapes were spinning over his canola field",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

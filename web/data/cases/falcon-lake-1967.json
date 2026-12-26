@@ -86,16 +86,16 @@
       "source_en": "Condon, E. U. (director), “Scientific Study of Unidentified Flying Objects” (1968), NCAS transcription"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/falcon-lake-1967-context.jpg",
+      "src": "/pursue/falcon-lake-1967-esquema.png",
+      "src_en": "/pursue/falcon-lake-1967-esquema-en.png",
       "type": "image",
-      "title": "Contexto · el parque Whiteshell (Manitoba, Canadá), zona del encuentro de Stefan Michalak",
-      "title_en": "Context · Whiteshell Provincial Park (Manitoba, Canada), area of Stefan Michalak's encounter",
-      "source": "Whiteshell River, Pine Point Trail, Whiteshell Provincial Park, Manitoba (492603) (9501380732).jpg · Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AWhiteshell%20River%2C%20Pine%20Point%20Trail%2C%20Whiteshell%20Provincial%20Park%2C%20Manitoba%20(492603)%20(9501380732).jpg",
-      "description": "Bosque y agua en el parque provincial Whiteshell (Manitoba, Canadá), la zona donde Stefan Michalak prospectaba el 20 de mayo de 1967. Es una foto del paisaje de la zona, no del lugar exacto del suceso.",
-      "description_en": "Forest and water in Whiteshell Provincial Park (Manitoba, Canada), the area where Stefan Michalak was prospecting on May 20, 1967. It is a photo of the area's landscape, not of the exact site of the encounter."
+      "role": "contexto",
+      "title": "Ilustración · Un prospector contó que tocó un disco y un chorro de gas lo quemó",
+      "title_en": "Illustration · A prospector said he touched a disc and a blast of gas burned him",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

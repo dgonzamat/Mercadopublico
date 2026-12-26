@@ -82,6 +82,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/zaragoza-1980-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en el expediente militar",
+      "title_en": "The case summary in the military file",
+      "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+      "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/zaragoza-1980-expediente-800329.pdf",
       "type": "pdf",
       "title": "Expediente 800329/31 del Ejército del Aire (extracto, 16 págs.): resumen del MOA, índice, informe del capitán de día, oficio del Mando Aéreo de Transporte, tráfico, meteorología, declaraciones de los dos testigos, informe del juez e interpretación del teniente general",

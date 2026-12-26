@@ -106,16 +106,16 @@
       "source_en": "Gendarmerie nationale (Draguignan brigade); GEIPAN file 1981-01-00849"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/trans-en-provence-1981-context.jpg",
+      "src": "/pursue/trans-en-provence-1981-esquema.png",
+      "src_en": "/pursue/trans-en-provence-1981-esquema-en.png",
       "type": "image",
-      "title": "Contexto · la región de Draguignan (Var, Francia), cerca de Trans-en-Provence",
-      "title_en": "Context · the Draguignan area (Var, France), near Trans-en-Provence",
-      "source": "Draguignan centre-ville, vue aérienne.jpg · Wikimedia Commons",
-      "license": "CC BY 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ADraguignan%20centre-ville%2C%20vue%20a%C3%A9rienne.jpg",
-      "description": "Vista aérea del centro de Draguignan, la ciudad vecina de Trans-en-Provence, en el Var. Foto de Wikimedia Commons (CC BY 4.0): sitúa la región del caso; no muestra el terreno de Nicolaï ni las huellas.",
-      "description_en": "Aerial view of central Draguignan, the town next to Trans-en-Provence, in the Var. Wikimedia Commons photo (CC BY 4.0): it places the region of the case; it does not show Nicolaï's land or the traces."
+      "role": "contexto",
+      "title": "Ilustración · Un vecino contó que un objeto se posó y dejó una marca en el suelo",
+      "title_en": "Illustration · A local man said an object landed and left a mark on the ground",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/round-bay-1952-portada.jpg",
+      "type": "image",
+      "title": "El relato del testigo, tomado por la Fuerza Aérea",
+      "title_en": "The witness's account, taken by the Air Force",
+      "source": "Departamento de Guerra de EE. UU. — PURSUE, entrega 09 (DOW-UAP-D217)",
+      "source_en": "U.S. Department of War — PURSUE, Release 09 (DOW-UAP-D217)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D217-Air_Intelligence_Information_Report_Washington_DC-1952.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D217 · Informe de inteligencia IR-1-52 del Mando de Investigación y Desarrollo Aéreo sobre Round Bay, 17 de julio de 1952, con el relato del testigo",

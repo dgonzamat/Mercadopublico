@@ -116,16 +116,16 @@
       "source": "GEIPAN · Centre national d'études spatiales (CNES)"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/valensole-1965-context.jpg",
+      "src": "/pursue/valensole-1965-esquema.png",
+      "src_en": "/pursue/valensole-1965-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Valensole (Provenza), donde Maurice Masse vio aterrizar el objeto",
-      "title_en": "Context · Valensole (Provence), where Maurice Masse saw the object land",
-      "source": "Coucher-de-soleil-plateau-Valensole-Provence-France.jpg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ACoucher-de-soleil-plateau-Valensole-Provence-France.jpg",
-      "description": "Fotografía actual de un campo de lavanda en la meseta de Valensole (Provenza), al atardecer. Muestra el paisaje de la zona; no es una imagen de 1965.",
-      "description_en": "Present-day photograph of a lavender field on the Valensole plateau (Provence), at sunset. It shows the landscape of the area; it is not an image from 1965."
+      "role": "contexto",
+      "title": "Ilustración · Un agricultor contó que halló un objeto posado en su campo de lavanda",
+      "title_en": "Illustration · A farmer said he found an object resting in his lavender field",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

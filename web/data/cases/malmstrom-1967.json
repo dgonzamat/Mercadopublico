@@ -107,6 +107,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/malmstrom-1967-portada.jpg",
+      "type": "image",
+      "title": "Historia del ala de misiles: el apagado del grupo Echo",
+      "title_en": "Missile wing history: the Echo Flight shutdown",
+      "source": "341st Strategic Missile Wing History, 1 Jan–31 Mar 1967 (excerpts), desclasificada por Malmstrom AFB (FOIA, 2001), copia en The Black Vault · pp. 3, 5, 7, 9–15 del PDF",
+      "source_en": "341st Strategic Missile Wing History, 1 Jan–31 Mar 1967 (excerpts), declassified by Malmstrom AFB (FOIA, 2001), copy on The Black Vault · pp. 3, 5, 7, 9–15 of the PDF",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/malmstrom-1967-341smw-history.pdf",
       "type": "pdf",
       "title": "Historia de la 341.ª Ala de Misiles Estratégicos, enero–marzo de 1967 (extracto) y respuesta FOIA de 2001",
@@ -118,18 +128,6 @@
       "license": "Dominio público · obra del Gobierno de EE. UU.",
       "fallbackUrl": "https://documents.theblackvault.com/documents/ufos/malmstromufo.pdf",
       "page": 5
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/malmstrom-1967-context.jpg",
-      "type": "image",
-      "title": "Contexto · la base aérea de Malmstrom (Montana), sede del apagón de misiles Minuteman",
-      "title_en": "Context · Malmstrom Air Force Base (Montana), site of the Minuteman missile shutdown",
-      "source": "Launch Control Facility after construction at Malmstrom AFB, Montana.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALaunch%20Control%20Facility%20after%20construction%20at%20Malmstrom%20AFB%2C%20Montana.jpg",
-      "description": "Fotografía aérea en blanco y negro de una instalación de control de lanzamiento de la base aérea de Malmstrom (Montana), recién construida, según el título del archivo en Wikimedia Commons: el edificio de superficie, vallado y con sus antenas, que da servicio a la tripulación del centro de lanzamiento subterráneo. No es una imagen del suceso y no consta que sea la del escuadrón Echo.",
-      "description_en": "Black-and-white aerial photograph of a launch control facility at Malmstrom Air Force Base, Montana, newly built, according to the file title on Wikimedia Commons: the fenced surface building, with its antennas, that serves the crew of the underground launch control center. It is not an image of the incident and there is no indication that it is the Echo squadron facility."
     }
   ],
   "evidenceReviewed": "2026-09-28",

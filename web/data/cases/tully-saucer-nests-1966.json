@@ -98,6 +98,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/tully-saucer-nests-1966-portada.jpg",
+      "type": "image",
+      "title": "Cuestionario oficial con las respuestas del testigo de Tully",
+      "title_en": "Official questionnaire with the Tully witness's answers",
+      "source": "National Archives of Australia, A703 580/1/1 Part 5 (espejo de The Black Vault con permiso del NAA); se omiten los recortes de prensa",
+      "source_en": "National Archives of Australia, A703 580/1/1 Part 5 (The Black Vault mirror, with the NAA's permission); the press clippings are omitted",
+      "license": "Dominio público (obra del Gobierno de Australia anterior a 1975)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/tully-saucer-nests-1966-raaf-a703.pdf",
       "type": "pdf",
       "title": "RAAF, expediente A703 580/1/1 parte 5 (extracto, 5 págs.): carta del Operational Command con el veredicto de las trombas, formulario de avistamiento de Townsville y seguimiento",
@@ -108,18 +118,6 @@
       "fallbackUrl": "https://documents.theblackvault.com/documents/ufos/australia/A703_580-1-1_Part%205_645646.pdf",
       "description": "Cinco páginas del expediente de la RAAF sobre el caso (Archivos Nacionales de Australia, A703 580/1/1 parte 5). La primera es la carta del Mando Operacional del 17 de febrero de 1966, firmada por el teniente de vuelo T. D. Wright, que remite al Departamento del Aire la investigación de la base de Townsville y dice: «este cuartel general cree que las depresiones de la hierba del pantano fueron causadas por pequeñas trombas de agua aisladas». Siguen las dos páginas del formulario de avistamiento con las respuestas de Pedley y las notas del sargento A. V. Moylan, fechadas el 26 de enero (la sospecha del helicóptero, la objeción del terreno despejado y el remolino de Kurrimine Beach); una minuta de la base de Townsville que confirma que no había aeronaves militares ni civiles en la zona; y la carta de Moylan del 26 de enero que devuelve el formulario y remite la muestra de hierba tomada el 21 de enero a las 15:30.",
       "description_en": "Five pages from the RAAF file on the case (National Archives of Australia, A703 580/1/1 part 5). The first is the Operational Command letter of February 17, 1966, signed by Flight Lieutenant T. D. Wright, which forwards the RAAF Base Townsville investigation to the Department of Air and states: \"This headquarters believes that the depressions of the swamp grass were caused by small isolated waterspouts.\" Then come the two pages of the sighting form with Pedley's answers and the notes of Sergeant A. V. Moylan, dated January 26 (the helicopter suspicion, the objection about the cleared land and the Kurrimine Beach whirlwind); a Townsville base minute confirming that no service or civil aircraft were in the area; and Moylan's letter of January 26 returning the form and forwarding the grass sample taken on January 21 at 3:30 pm."
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/tully-saucer-nests-1966-context.jpg",
-      "type": "image",
-      "title": "Contexto · Tully (Queensland), la localidad de los «nidos de platillo»",
-      "title_en": "Context · Tully (Queensland), the town of the \"saucer nests\"",
-      "source": "Butler Street, Tully, Queensland, 1935.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AButler%20Street%2C%20Tully%2C%20Queensland%2C%201935.jpg",
-      "description": "Fotografía antigua en blanco y negro de una calle comercial de Tully, con autos de época y comercios con soportales; es anterior al caso y no muestra Horseshoe Lagoon ni los nidos.",
-      "description_en": "An old black-and-white photograph of a shopping street in Tully, with period cars and shops with covered verandas; it predates the case and does not show Horseshoe Lagoon or the nests."
     }
   ],
   "classBasis": {

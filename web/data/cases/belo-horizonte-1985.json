@@ -90,6 +90,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/belo-horizonte-1985-portada.jpg",
+      "type": "image",
+      "title": "Dos de las fotos que tomó el piloto, 1985",
+      "title_en": "Two of the photos taken by the pilot, 1985",
+      "source": "Arquivo Nacional (Brasil), ARX.0.0.250",
+      "source_en": "Arquivo Nacional (Brazil), ARX.0.0.250",
+      "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/belo-horizonte-1985-arx-250.pdf",
       "type": "pdf",
       "title": "Legajo de la Fuerza Aérea sobre el ovni de Belo Horizonte (30 nov 1985), 11 de sus 13 págs.: transcripción de la radio, informe del piloto, croquis y fotos",

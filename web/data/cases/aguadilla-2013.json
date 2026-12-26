@@ -136,18 +136,6 @@
       "fallbackUrl": "https://www.dvidshub.net/video/955936",
       "description": "Reconstrucción digital de la trayectoria del avión y del objeto, hecha con el programa Systems Toolkit por la AARO y un socio de la comunidad de inteligencia y publicada en DVIDS. Sostiene su conclusión de que los dos objetos viajaron en línea recta hacia el suroeste a la velocidad del viento, sobre tierra y sin entrar en el agua.",
       "description_en": "Digital reconstruction of the aircraft's and the object's paths, made with the Systems Toolkit software by AARO and an Intelligence Community partner and published on DVIDS. It supports their conclusion that the two objects traveled in a straight line to the southwest at wind speed, over land and without entering the water."
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/aguadilla-2013-context.jpg",
-      "type": "image",
-      "title": "Contexto · el aeropuerto de Aguadilla (Puerto Rico), donde una cámara de CBP filmó el objeto",
-      "title_en": "Context · Aguadilla Airport (Puerto Rico), where a CBP camera filmed the object",
-      "source": "Aguadilla airport.jpg · Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAguadilla%20airport.jpg",
-      "description": "Fotografía del Aeropuerto Rafael Hernández, en Aguadilla, de cuya pista despegó el avión de la CBP a las 21:16 del 25 de abril de 2013 y sobre cuyo espacio aéreo pasó el objeto. Junto a la pista está el radar militar de Punta Borinquen, cuyos datos se denegaron.",
-      "description_en": "Photograph of Rafael Hernández Airport in Aguadilla, from whose runway the CBP aircraft took off at 21:16 on April 25, 2013 and over whose airspace the object passed. Beside the runway is the Punta Borinquen military radar, whose data were denied."
     }
   ],
   "misidSubtype": "aeronave",

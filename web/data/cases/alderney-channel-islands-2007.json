@@ -98,6 +98,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/alderney-channel-islands-2007-portada.jpg",
+      "type": "image",
+      "title": "El caso de Alderney en la lista oficial de 2007",
+      "title_en": "The Alderney case in the official 2007 list",
+      "source": "Ministerio de Defensa del Reino Unido",
+      "source_en": "UK Ministry of Defence",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/mod-ufo-reports-2007-alderney-extracto.pdf",
       "type": "pdf",
       "title": "Lista de informes OVNI del Ministerio de Defensa británico para 2007 (primera página)",

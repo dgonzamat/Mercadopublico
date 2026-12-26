@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/fontana-goc-1956-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Fuerza Aérea de EE. UU., Project Blue Book y 669.º Escuadrón de Control y Alerta Aérea (PURSUE Release 08)",
+      "source_en": "U.S. Air Force, Project Blue Book and 669th Aircraft Control and Warning Squadron (PURSUE Release 08)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D207-Unresolved_UAP_Report_California-1956.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D207 — Tarjeta de Blue Book y télex del 669.º Escuadrón de Control y Alerta Aérea sobre tres avisos en California",

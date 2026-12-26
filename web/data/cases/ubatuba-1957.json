@@ -80,16 +80,16 @@
       "source": "Scientific Study of Unidentified Flying Objects (1969) · NCAS"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/ubatuba-1957-context.jpg",
+      "src": "/pursue/ubatuba-1957-esquema.png",
+      "src_en": "/pursue/ubatuba-1957-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Ubatuba (São Paulo, Brasil)",
-      "title_en": "Context · Ubatuba (São Paulo, Brazil)",
-      "source": "Brasil Ubatuba beaches.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ABrasil%20Ubatuba%20beaches.jpg",
-      "description": "Vista de una bahía de la costa de Ubatuba, con playa, selva y montañas al fondo. Es una imagen de contexto del lugar, no un registro del suceso.",
-      "description_en": "View of a bay on the Ubatuba coast, with a beach, forest and mountains in the background. It is a context image of the place, not a record of the event."
+      "role": "contexto",
+      "title": "Ilustración · Una carta anónima habló de un disco que explotó sobre la playa",
+      "title_en": "Illustration · An anonymous letter told of a disc that exploded over the beach",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

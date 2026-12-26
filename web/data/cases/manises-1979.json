@@ -86,6 +86,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/manises-1979-portada.jpg",
+      "type": "image",
+      "title": "Transcripción de la radio del vuelo JK-297, 11 de noviembre de 1979",
+      "title_en": "Radio transcript of flight JK-297, November 11, 1979",
+      "source": "Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
+      "source_en": "Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/manises-1979-expediente-791111.pdf",
       "type": "pdf",
       "title": "Expediente 791111/791117/791128 del Ejército del Aire (extracto, 16 de 147 págs.): ficha del Mando Operativo Aéreo, parte diario y comienzo de la transcripción de la cinta",
@@ -96,18 +106,6 @@
       "fallbackUrl": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/consulta/registro.do?control=BMDB20160070545",
       "description": "Dieciséis páginas escaneadas del expediente 791111/791117/791128 del Ejército del Aire. Incluyen la portada; la ficha resumen del Mando Operativo Aéreo, que narra los incidentes del 11, 17 y 28 de noviembre de 1979, enumera los documentos del expediente y propone su desclasificación (Torrejón, 29 de julio de 1994); los télex y escritos con que se abrió el expediente de información tras el aterrizaje del JK-297 en Manises, entre ellos el del Sector Aéreo de Cataluña del 13 de noviembre; el parte diario del Centro de Control de Barcelona del 10 al 11 de noviembre; y el comienzo de la transcripción de la cinta 34, con el diálogo entre Barcelona y el JK-297.",
       "description_en": "Sixteen scanned pages of Spanish Air Force file 791111/791117/791128. They include the cover; the Air Operations Command summary sheet, which narrates the incidents of November 11, 17 and 28, 1979, lists the documents in the file and proposes its declassification (Torrejón, July 29, 1994); the telexes and letters that opened the information file after JK-297 landed at Manises, among them the Catalonia Air Sector letter of November 13; the Barcelona Control Center daily log for November 10–11; and the start of the transcript of tape 34, with the exchange between Barcelona and JK-297."
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/manises-1979-context.jpg",
-      "type": "image",
-      "title": "Contexto · un Sud Aviation Caravelle, del tipo del avión de TAE desviado a Manises",
-      "title_en": "Context · a Sud Aviation Caravelle, the type of the TAE aircraft diverted to Manises",
-      "source": "Swissair Sud-Aviation Caravelle Soderstrom-1.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ASwissair%20Sud-Aviation%20Caravelle%20Soderstrom-1.jpg",
-      "description": "Un Sud Aviation Caravelle de Swissair (matrícula HB-ICS) en una plataforma nevada, del tipo del avión desviado a Manises. No es el avión del suceso, el Supercaravelle de TAE con matrícula EC-CUM.",
-      "description_en": "A Swissair Sud Aviation Caravelle (registration HB-ICS) on a snowy apron, the type of aircraft diverted to Manises. It is not the aircraft involved, TAE's Supercaravelle registered EC-CUM."
     }
   ],
   "evidenceReviewed": "2026-11-06",

@@ -95,16 +95,16 @@
       "source_en": "U.S. Department of State (NARA, 1975 electronic telegrams), via WikiLeaks PlusD"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/algeria-min-defense-1975-context.jpg",
+      "src": "/pursue/algeria-min-defense-1975-esquema.png",
+      "src_en": "/pursue/algeria-min-defense-1975-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Argel (Argelia), sede del Ministerio de Defensa Nacional",
-      "title_en": "Context · Algiers (Algeria), seat of the Ministry of National Defence",
-      "source": "At night in Algiers, Algeria.jpg · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3AAt%20night%20in%20Algiers%2C%20Algeria.jpg",
-      "description": "Argel de noche. En la capital argelina, el Ministerio de Defensa Nacional citó el 7 de marzo de 1975 al jefe de la misión estadounidense. Es una foto de contexto: no muestra el ministerio ni el suceso.",
-      "description_en": "Algiers at night. In the Algerian capital, the Ministry of National Defence called in the head of the U.S. mission on March 7, 1975. It is a context photo: it does not show the ministry or the sightings."
+      "role": "contexto",
+      "title": "Ilustración · Argelia preguntó a Washington por unas máquinas vistas cinco veces",
+      "title_en": "Illustration · Algeria asked Washington about machines sighted five times",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-09-28",

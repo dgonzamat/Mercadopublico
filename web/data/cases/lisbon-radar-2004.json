@@ -126,16 +126,16 @@
       "source_en": "Agence France-Presse, via News24"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/lisbon-radar-2004-context.jpg",
+      "src": "/pursue/lisbon-radar-2004-esquema.png",
+      "src_en": "/pursue/lisbon-radar-2004-esquema-en.png",
       "type": "image",
-      "title": "Contexto · Lisboa (Portugal), una de las zonas donde se vio la luz el 1 de junio de 2004",
-      "title_en": "Context · Lisbon (Portugal), one of the areas where the light was seen on June 1, 2004",
-      "source": "Lisbon Skyline (217154099).jpeg · Wikimedia Commons",
-      "license": "CC BY 3.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File%3ALisbon%20Skyline%20(217154099).jpeg",
-      "description": "Imagen de contexto, no del suceso: el barrio del Parque de las Naciones, en Lisboa, al atardecer, visto desde el agua. El contacto de radar lo captaron los radares de defensa de la Fuerza Aérea Portuguesa, según su portavoz; las fuentes no dicen dónde estaban esos radares.",
-      "description_en": "A context image, not of the incident: Lisbon's Parque das Nações district at sunset, seen from the water. The radar contact was picked up by the Portuguese Air Force's defense radars, according to its spokesperson; the sources do not say where those radars were."
+      "role": "contexto",
+      "title": "Ilustración · Una luz con humo cruzó Portugal; Francia ensayó un misil esa noche",
+      "title_en": "Illustration · A smoking light crossed Portugal; France tested a missile that night",
+      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
+      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
+      "source": "Dibujo de UAP Codex con los datos de esta ficha",
+      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "espacial",

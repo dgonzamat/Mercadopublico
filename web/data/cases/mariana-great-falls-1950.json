@@ -124,6 +124,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/mariana-great-falls-1950-portada.jpg",
+      "type": "image",
+      "title": "Los cálculos de la Marina sobre la película de Montana",
+      "title_en": "The Navy's calculations on the Montana film",
+      "source": "Department of War · PURSUE Release 05 (U.S. Naval Photographic Interpretation Center)",
+      "source_en": "Department of War · PURSUE Release 05 (U.S. Naval Photographic Interpretation Center)",
+      "license": "Dominio público · obra del Gobierno de EE. UU. (17 USC §105)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D098_Film-Analysis-of-Unidentified-Objects_1953.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D098 · informe del laboratorio de interpretación fotográfica de la Marina con su análisis final de las películas de Utah y Montana (4 de mayo de 1953): extracto de 7 páginas (PURSUE Release 05)",
