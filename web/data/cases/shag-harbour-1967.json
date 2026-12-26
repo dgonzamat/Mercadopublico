@@ -100,6 +100,17 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/shag-harbour-1967-portada.jpg",
+      "type": "image",
+      "title": "Télex del centro de rescate de Halifax, 5 de octubre de 1967",
+      "title_en": "Halifax rescue center telex, October 5, 1967",
+      "source": "Biblioteca y Archivos de Canadá, RG 77, vol. 310",
+      "source_en": "Library and Archives Canada, RG 77, vol. 310",
+      "license": "uso no comercial",
+      "fallbackUrl": "https://archive.org/details/CanadaUFO"
+    },
+    {
+      "role": "documento",
       "src": "https://archive.org/details/CanadaUFO/Canada%20-%20FOIA%20Part%2017%20-%20Pages%204801-5100/page/n34/mode/1up",
       "type": "link",
       "title": "Télex del RCC Halifax del 5 de octubre de 1967 y mensajes de la búsqueda submarina (RG 77, vol. 310), págs. 35–44 de la parte 17",
@@ -108,18 +119,6 @@
       "description_en": "Priority telex from the Rescue Coordination Center Halifax to Canadian Forces Headquarters, dated 051320Z OCT 67, in UFO-report format: event at 0210Z on October 5, night clear with no moon; observer, Cpl. Wercicky of the Barrington Passage RCMP, with six other witnesses. A dark object in excess of 60 feet with four white lights in a horizontal line \"descended rapidly to water with high whistling sound\" and gave a bright flash on hitting the water; the single light left floating remained for a long time and sank (handwritten correction \"SANK\") before the RCMP could get a boat to it. Aircraft, flares and other leads were checked with nil results. The telex does not say how they were ruled out: it only records that the check found nothing; it is a headquarters memorandum that records the RCC discounting aircraft, flares and floats. Maritime Command's messages on the diver search follow; they mention no sonar, magnetometers or disturbances on the seabed.",
       "source": "Consejo Nacional de Investigación de Canadá, RG 77, vol. 310 (Library and Archives Canada), vía archive.org",
       "source_en": "National Research Council of Canada, RG 77, vol. 310 (Library and Archives Canada), via archive.org"
-    },
-    {
-      "src": "/pursue/shag-harbour-1967-esquema.png",
-      "src_en": "/pursue/shag-harbour-1967-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · la hilera de luces que bajaba hacia el mar",
-      "title_en": "Illustration · the row of lights going down to the sea",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "evidenceReviewed": "2026-11-06",
