@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/matador-texas-1951-portada.jpg",
+      "type": "image",
+      "title": "El relato de la testigo, 16 de octubre de 1951",
+      "title_en": "The witness's account, October 16, 1951",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "type": "pdf",
       "src": "/pursue/matador-texas-1951-bluebook.pdf",
       "fallbackUrl": "https://archive.org/details/1951-08-7008697-Matador-Texas",

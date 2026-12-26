@@ -102,6 +102,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/panama-canal-zone-1958-portada.jpg",
+      "type": "image",
+      "title": "El informe del Ejército sobre los ecos de radar",
+      "title_en": "The Army report on the radar returns",
+      "source": "Project Blue Book, expediente «1958-03-6963741-PanamaCanalZone» (NARA), espejo en archive.org · pp. 1, 11-14 y 17",
+      "source_en": "Project Blue Book, file “1958-03-6963741-PanamaCanalZone” (NARA), archive.org mirror · pp. 1, 11-14 and 17",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/panama-canal-zone-1958-bluebook-extracto.pdf",
       "type": "pdf",
       "title": "Project Blue Book · tarjeta, análisis de Hoffman e informe IR-4-58 de la Zona del Canal (extracto)",

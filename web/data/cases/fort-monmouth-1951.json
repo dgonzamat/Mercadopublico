@@ -80,6 +80,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/fort-monmouth-1951-portada.jpg",
+      "type": "image",
+      "title": "El caso, contado por Ruppelt en una charla transcrita",
+      "title_en": "The case, as Ruppelt told it in a transcribed talk",
+      "source": "Department of War · PURSUE Release 06 (18 sep 2026)",
+      "source_en": "Department of War · PURSUE Release 06 (Sep 18, 2026)",
+      "license": "Dominio público · obra del Gobierno de EE. UU. (17 USC §105)"
+    },
+    {
+      "role": "documento",
       "src": "https://www.dvidshub.net/video/embed/1023407",
       "type": "video",
       "title": "DOW-UAP-PR160 · audio de la presentación del capitán Edward J. Ruppelt, marzo de 1952 (PURSUE Release 06)",

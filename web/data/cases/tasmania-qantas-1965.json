@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/tasmania-qantas-1965-portada.jpg",
+      "type": "image",
+      "title": "El mensaje sobre la estela que vio el avión de Qantas",
+      "title_en": "The message about the vapor trail seen from the Qantas plane",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/tasmania-qantas-1965-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre el mar de Tasmania, 13 de enero de 1965: la tarjeta, el recorte de prensa y los mensajes",

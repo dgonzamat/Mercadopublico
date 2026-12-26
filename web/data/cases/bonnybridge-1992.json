@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/bonnybridge-1992-portada.jpg",
+      "type": "image",
+      "title": "Carta del Ministerio de Defensa, 13 de abril de 1993",
+      "title_en": "Ministry of Defence letter, April 13, 1993",
+      "source": "The National Archives (Reino Unido), DEFE 24/1963",
+      "source_en": "The National Archives (UK), DEFE 24/1963",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/bonnybridge-1992-defe24-1963.pdf",
       "type": "pdf",
       "title": "Expediente DEFE 24/1963: respuesta del Ministerio de Defensa sobre la oleada de Bonnybridge (13 de abril de 1993)",

@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/uruguay-cilindro-1958-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto en el informe uruguayo",
+      "title_en": "The object's description in the Uruguayan report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/uruguay-cilindro-1958-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1958-05-7227300-Uruguay",

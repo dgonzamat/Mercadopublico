@@ -78,6 +78,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/nadi-fiji-1962-portada.jpg",
+      "type": "image",
+      "title": "El mensaje sobre el vuelo de Qantas, mayo de 1962",
+      "title_en": "The message about the Qantas flight, May 1962",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/nadi-fiji-1962-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book del vuelo 586 de Qantas (mayo de 1962): tarjeta de registro y mensaje de la 326.ª División Aérea, 3 págs.",

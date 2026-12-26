@@ -101,6 +101,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/anapolis-2001-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto de Mirage en el informe de 2001",
+      "title_en": "The Mirage pilot's account in the 2001 report",
+      "source": "Fuente: Arquivo Nacional (Brasil), fondo ARX, ARX.0.0.603, ARX.0.0.601 y ARX.0.0.602",
+      "source_en": "Source: Arquivo Nacional (Brazil), ARX fonds, ARX.0.0.603, ARX.0.0.601 and ARX.0.0.602",
+      "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/anapolis-2001-relatorio-e-ocorrencias.pdf",
       "type": "pdf",
       "title": "Informe de la Base Aérea de Anápolis sobre el objeto del 23 de marzo de 2001 y formularios civiles de Catalão y Paracatu del mismo día (6 págs.)",

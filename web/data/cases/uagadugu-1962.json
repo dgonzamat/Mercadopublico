@@ -88,6 +88,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/uagadugu-1962-portada.jpg",
+      "type": "image",
+      "title": "Telegrama de la embajada sobre las dos piezas, 1962",
+      "title_en": "Embassy telegram about the two pieces, 1962",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-uagadugu-1962.pdf",
       "type": "pdf",
       "title": "Expedientes de Blue Book de Alto Volta (octubre de 1962): dos tarjetas, el telegrama del agregado aéreo y el mensaje Moon Dust, 4 págs.",

@@ -40,6 +40,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/guam-f86d-1956-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto en el informe de 1956",
+      "title_en": "The pilot's account in the 1956 report",
+      "source": "Fuerza Aérea de EE. UU., Fuerzas Aéreas del Lejano Oriente (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, Far East Air Forces (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D156-Air_Intelligence_Information_Report_Guam-1956.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D156 — Informe de inteligencia aérea sobre la luz que persiguió un F-86D sobre Guam",

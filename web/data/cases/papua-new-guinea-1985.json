@@ -34,6 +34,15 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/papua-new-guinea-1985-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto en el cable de 1985",
+      "title_en": "The pilot's account in the 1985 cable",
+      "source": "U.S. Department of State (PURSUE Release 01)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf",
       "type": "pdf",
       "title": "DOS-UAP-D1 — cable de la embajada de EE.UU. en Port Moresby a USCINCPAC (28 ene 1985)",

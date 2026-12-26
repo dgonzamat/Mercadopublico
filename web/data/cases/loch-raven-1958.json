@@ -37,6 +37,16 @@
   "category": "incident",
   "documents": [
     {
+      "role": "documento",
+      "src": "/pursue/loch-raven-1958-portada.jpg",
+      "type": "image",
+      "title": "El relato de los testigos, grabado en 1958",
+      "title_en": "The witnesses' account, recorded in 1958",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "contexto",
       "src": "/pursue/loch-raven-1958-bridge.jpg",
       "type": "image",

@@ -101,6 +101,15 @@
   },
   "documents": [
     {
+      "role": "documento",
+      "src": "/pursue/gemini4-mcdivitt-1965-portada.jpg",
+      "type": "image",
+      "title": "McDivitt habla del objeto en el informe posvuelo, 1965",
+      "title_en": "McDivitt on the object in the post-flight debriefing, 1965",
+      "source": "NASA (PURSUE Release 03)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
       "role": "contexto",
       "src": "/pursue/NASA-Gemini4-GT4-EarthSky-OuterSpace-1965.jpg",
       "type": "image",

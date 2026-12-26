@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/corea-f94-1952-portada.jpg",
+      "type": "image",
+      "title": "El contacto de radar, en el informe de 1952",
+      "title_en": "The radar contact, in the 1952 report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-korea-f94-1952.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book «North Korea», mayo de 1952: las 11 hojas del suceso del 26 de mayo y de los globos con luz de esa zona",

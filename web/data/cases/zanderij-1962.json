@@ -87,6 +87,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/zanderij-1962-portada.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso en el Proyecto Blue Book",
+      "title_en": "The case card from Project Blue Book",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-zanderij-1962.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre la luz vista en Zanderij (noviembre de 1962): ficha de registro y carta del testigo, 2 págs.",

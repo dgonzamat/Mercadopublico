@@ -145,6 +145,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/puddy-moorooduc-1972-portada.jpg",
+      "type": "image",
+      "title": "Respuestas de la testigo en el cuestionario de 1972",
+      "title_en": "The witness's answers in the 1972 questionnaire",
+      "source": "Archivos Nacionales de Australia, serie A703, control 580/1/1, partes 17 y 18 (escaneo en UFOScans)",
+      "source_en": "National Archives of Australia, series A703, control 580/1/1, parts 17 and 18 (scan on UFOScans)",
+      "license": "Dominio público en Australia · documento del Commonwealth de 1972 cuyo copyright venció a los 50 años de hacerse (Copyright Act 1968, reforma vigente desde 2019)"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/puddy-moorooduc-1972-raaf-a703.pdf",
       "type": "pdf",
       "title": "RAAF, memorandos y evaluación de los informes de Puddy (julio y agosto de 1972)",

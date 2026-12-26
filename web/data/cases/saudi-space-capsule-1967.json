@@ -82,6 +82,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/saudi-space-capsule-1967-portada.jpg",
+      "type": "image",
+      "title": "El cable sobre la charla con el rey Faisal, 1968",
+      "title_en": "The cable about the talk with King Faisal, 1968",
+      "source": "Archivos Nacionales de EE.UU., RG 59, expediente SP 16 US (NAID 580618), vía el blog The Text Message",
+      "source_en": "U.S. National Archives, RG 59, file SP 16 US (NAID 580618), via The Text Message blog",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/state-dept-saudi-space-capsule-1968.pdf",
       "type": "pdf",
       "title": "Telegramas del Departamento de Estado sobre la «cápsula espacial» saudí (jun–nov 1968): 176782, JIDDA 4467, 263406 y JIDDA 6045, 7 págs.",

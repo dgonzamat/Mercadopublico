@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/moses-lake-1953-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto en el informe de 1953",
+      "title_en": "The object's description in the 1953 report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/moses-lake-1953-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1953-01-9543745-LarsonAFB-MosesLake-Washington",

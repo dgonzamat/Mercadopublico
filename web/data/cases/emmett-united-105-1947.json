@@ -40,6 +40,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/emmett-united-105-1947-portada.jpg",
+      "type": "image",
+      "title": "El relato del copiloto, 9 de julio de 1947",
+      "title_en": "The co-pilot's account, July 9, 1947",
+      "source": "FBI, expediente 62-HQ-83894 (publicado en PURSUE, entrega 01); Proyecto Sign, Proyecto Grudge y Project Blue Book (Archivos Nacionales de EE. UU.), vía archive.org y NICAP",
+      "source_en": "FBI, file 62-HQ-83894 (published in PURSUE Release 01); Project Sign, Project Grudge and Project Blue Book (U.S. National Archives), via archive.org and NICAP",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/emmett-united-105-1947-navy-airforce.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/download/wargovUFO/65_HS1-834228961_62-HQ-83894_Serial_130.pdf",

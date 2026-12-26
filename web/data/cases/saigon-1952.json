@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/saigon-1952-portada.jpg",
+      "type": "image",
+      "title": "El relato de un testigo en el informe de 1952",
+      "title_en": "A witness's account in the 1952 report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/saigon-1952-bluebook.pdf",
       "type": "pdf",
       "fallbackUrl": "https://archive.org/details/1952-05-9614241-Saigon-Indo-China",

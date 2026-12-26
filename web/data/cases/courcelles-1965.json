@@ -87,6 +87,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/courcelles-1965-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto, traducida en el expediente",
+      "title_en": "The object's description, translated in the file",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/courcelles-1965-blue-book.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre el avistamiento de Courcelles (agosto de 1965), 4 págs.: ficha de la FTD, traducción inglesa y relato manuscrito en francés",

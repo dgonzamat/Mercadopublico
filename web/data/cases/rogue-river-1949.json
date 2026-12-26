@@ -36,6 +36,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/rogue-river-1949-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto en el informe de 1949",
+      "title_en": "The object's description in the 1949 report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/rogue-river-1949-heaphy-af112.pdf",
       "type": "pdf",
       "title": "Relato y dibujo de Don Heaphy, enviados por el laboratorio Ames a la Fuerza Aérea en junio de 1949",

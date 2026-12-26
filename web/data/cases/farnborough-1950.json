@@ -112,6 +112,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/farnborough-1950-portada.jpg",
+      "type": "image",
+      "title": "El segundo avistamiento en el informe británico de 1951",
+      "title_en": "The second sighting in the 1951 British report",
+      "source": "The National Archives (Reino Unido), DEFE 44/119",
+      "source_en": "The National Archives (UK), DEFE 44/119",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/farnborough-1950-defe44-119.pdf",
       "type": "pdf",
       "title": "DSI/JTIC Report No. 7, «Unidentified Flying Objects» (junio de 1951, TNA DEFE 44/119), portada y página 3: los párrafos sobre Farnborough",

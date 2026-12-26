@@ -40,6 +40,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/hampton-1952-portada.jpg",
+      "type": "image",
+      "title": "El movimiento de las luces, según el informe",
+      "title_en": "How the lights moved, according to the report",
+      "source": "Departamento de Guerra (PURSUE, entrega 09) · DOW-UAP-D261",
+      "source_en": "Department of War (PURSUE, Release 09) · DOW-UAP-D261",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/DOW-UAP-D261-Project_Blue_Book_Case_File_Virginia-1952.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D261 · Expediente de Blue Book de Hampton, 11 de agosto de 1952: mensaje del día siguiente, informe de Langley, hoja de trabajo y tarjeta «Possibly Balloon»",

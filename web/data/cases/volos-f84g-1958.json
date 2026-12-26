@@ -37,6 +37,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/volos-f84g-1958-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto griego en el informe de 1958",
+      "title_en": "The Greek pilot's account in the 1958 report",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/volos-f84g-1958-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Volos, 13 de noviembre de 1958: la tarjeta, el informe del agregado aéreo y la hoja de análisis",

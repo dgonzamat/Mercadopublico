@@ -75,6 +75,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/puente-almuhey-1968-portada.jpg",
+      "type": "image",
+      "title": "La descripción del objeto en el informe militar",
+      "title_en": "The object's description in the military report",
+      "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+      "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+      "license": "CC BY 4.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/puente-almuhey-1968-expediente-681112.pdf",
       "type": "pdf",
       "title": "Expediente 6811/12RV del Ejército del Aire (completo sin la portada, 12 págs.): resumen del MOA, cuadro de avistamientos, escrito de la Primera Región Aérea, informe del aeródromo de León y seis declaraciones de testigos",

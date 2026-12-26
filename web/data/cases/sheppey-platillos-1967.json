@@ -42,6 +42,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/sheppey-platillos-1967-portada.jpg",
+      "type": "image",
+      "title": "Carta oficial sobre la broma de los platillos, 1997",
+      "title_en": "Official letter about the saucer hoax, 1997",
+      "source": "The National Archives (Reino Unido), DEFE 24/1986/1",
+      "source_en": "The National Archives (UK), DEFE 24/1986/1",
+      "license": "Open Government Licence v3.0"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/sheppey-platillos-1967-defe24-1986.pdf",
       "type": "pdf",
       "title": "Papeles del Ministerio de Defensa sobre el engaño de los platillos de 1967 (extracto de DEFE 24/1986/1)",

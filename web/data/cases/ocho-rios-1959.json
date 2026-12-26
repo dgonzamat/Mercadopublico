@@ -82,6 +82,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/ocho-rios-1959-portada.jpg",
+      "type": "image",
+      "title": "Carta de un testigo, 10 de julio de 1959",
+      "title_en": "A witness's letter, July 10, 1959",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/ocho-rios-1959-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre Ocho Ríos (julio de 1959): tarjeta, cartas de los testigos y avisos de tres barcos, 10 págs.",

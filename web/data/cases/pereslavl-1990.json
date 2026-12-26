@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/pereslavl-1990-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto soviético, en un cable traducido",
+      "title_en": "The Soviet pilot's account, in a translated dispatch",
+      "source": "CIA, documento C05516709 (C00175435); copia de The Black Vault",
+      "source_en": "CIA, document C05516709 (C00175435); copy from The Black Vault",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/pereslavl-1990-fbis-pn90-123.pdf",
       "type": "pdf",
       "title": "Nota de prensa extranjera FB PN 90-123 de la FBIS: «USSR: UFO Sightings No. 2 -- General Maltsev Comments» (22 de mayo de 1990)",

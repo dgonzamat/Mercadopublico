@@ -95,6 +95,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/adamski-desert-center-1952-portada.jpg",
+      "type": "image",
+      "title": "Lo que Adamski contó al FBI",
+      "title_en": "What Adamski told the FBI",
+      "source": "FBI, expediente de George Adamski, copia en archive.org (george-adamski-final)",
+      "source_en": "FBI, George Adamski file, copy on archive.org (george-adamski-final)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/adamski-desert-center-1952-fbi-memo-1953.pdf",
       "type": "pdf",
       "title": "FBI, memorando de San Diego del 28 de enero de 1953 sobre la entrevista con Adamski",

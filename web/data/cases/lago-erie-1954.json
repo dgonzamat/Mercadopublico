@@ -35,6 +35,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/lago-erie-1954-portada.jpg",
+      "type": "image",
+      "title": "El resumen del caso en el informe del FBI",
+      "title_en": "The case summary in the FBI report",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/lago-erie-1954-bluebook.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book sobre el lago Erie, 25 de julio de 1954: la tarjeta, la carta de la OSI y el informe del FBI",

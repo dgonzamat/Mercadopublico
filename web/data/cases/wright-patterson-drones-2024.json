@@ -134,6 +134,16 @@
   "documents": [
     {
       "role": "prueba",
+      "src": "/pursue/wright-patterson-drones-2024-portada.jpg",
+      "type": "image",
+      "title": "El relato del incidente en el informe policial de la base",
+      "title_en": "The account of the incident in the base police report",
+      "source": "Fuerza Aérea de EE. UU., 88.ª Ala de Base Aérea (vía The Black Vault)",
+      "source_en": "U.S. Air Force, 88th Air Base Wing (via The Black Vault)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "prueba",
       "src": "/pursue/wright-patterson-drones-2024-usaf-informes-extracto.pdf",
       "type": "pdf",
       "title": "Fuerza Aérea de EE. UU., base Wright-Patterson · partes de incidente y declaraciones juradas de la guardia, 11, 13 y 16 de diciembre de 2024 (extracto, 17 págs.)",
@@ -146,7 +156,7 @@
       "fallbackUrl": "https://documents2.theblackvault.com/documents/usaf/2025-01757-F.pdf"
     },
     {
-      "role": "prueba",
+      "role": "documento",
       "src": "/pursue/wright-patterson-drones-2024-faa-skywatch.pdf",
       "type": "pdf",
       "title": "FAA · registros SkyWatch de los avisos de drones en torno a Wright-Patterson, 14 a 19 de diciembre de 2024 (9 págs.)",

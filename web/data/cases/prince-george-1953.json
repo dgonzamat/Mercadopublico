@@ -39,6 +39,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/prince-george-1953-portada.jpg",
+      "type": "image",
+      "title": "El movimiento del objeto según el informe de 1953",
+      "title_en": "How the object moved, according to the 1953 report",
+      "source": "Fuerza Aérea de EE. UU., 918.º Escuadrón de Control y Alerta Aérea (PURSUE Release 07)",
+      "source_en": "U.S. Air Force, 918th Aircraft Control and Warning Squadron (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D158-Flying_Object_Report_Canada-1953.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D158 — Informe de objetos voladores del 918.º Escuadrón de Control y Alerta Aérea, Prince George",

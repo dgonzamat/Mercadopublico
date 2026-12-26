@@ -62,6 +62,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/nanyuki-kenya-1950-portada.jpg",
+      "type": "image",
+      "title": "El relato del golfista, copiado del diario",
+      "title_en": "The golfer's account, copied from the newspaper",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/blue-book-nanyuki-kenya-1950.pdf",
       "type": "pdf",
       "title": "Expediente de Blue Book de Nanyuki, Kenia (diciembre de 1950): ficha e informe del Ejército de EE. UU. desde Etiopía, 4 págs.",

@@ -40,6 +40,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/hassleholm-dc3-1953-portada.jpg",
+      "type": "image",
+      "title": "El relato del piloto, traducido en el informe",
+      "title_en": "The pilot's account, translated in the report",
+      "source": "Agregaduría aérea de EE. UU. en Estocolmo (PURSUE Release 07)",
+      "source_en": "U.S. Air Attaché in Stockholm (PURSUE Release 07)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "/pursue/DOW-UAP-D163-Air_Intelligence_Information_Report_Sweden-1953.pdf",
       "type": "pdf",
       "title": "DOW-UAP-D163 — Informe de inteligencia aérea del agregado en Estocolmo sobre el avistamiento de Hässleholm",
