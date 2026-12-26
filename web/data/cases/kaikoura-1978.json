@@ -94,16 +94,15 @@
   ],
   "documents": [
     {
-      "src": "/pursue/kaikoura-1978-esquema.png",
-      "src_en": "/pursue/kaikoura-1978-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/kaikoura-1978-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · la luz filmada desde el avión",
-      "title_en": "Illustration · the light filmed from the plane",
-      "description": "La luz se veía hacia el este, sobre el mar. Su tamaño y su distancia no se conocen; el dibujo no está a escala.",
-      "description_en": "The light was seen to the east, over the sea. Its size and distance are unknown; the drawing is not to scale.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Mapa oficial de las luces y los ecos de radar del 30 y 31 de diciembre de 1978",
+      "title_en": "Official map of the lights and radar returns of December 30 and 31, 1978",
+      "source": "Fuerza de Defensa de Nueva Zelanda, vía archive.org",
+      "source_en": "New Zealand Defence Force, via archive.org",
+      "license": "Crown copyright (Nueva Zelanda)",
+      "fallbackUrl": "https://archive.org/details/NewZealandUFO"
     },
     {
       "role": "documento",

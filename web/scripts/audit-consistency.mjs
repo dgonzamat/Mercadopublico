@@ -525,7 +525,6 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "bosque-chile-2010": "Commons seco; sin imagen libre del incidente",
   "byelokoroviche-1982": "Commons seco; sin imagen libre del incidente",
   "delphos-ring-1971": "Commons seco; sin imagen libre del incidente",
-  "mystery-drones-east-coast-2024": "sin imagen libre; archive.org/wargovUFO sin hits",
   "val-johnson-1979": "solo una reconstrucción amateur y un doc CIA ajeno — ambos engañosos",
   // Barrido de oct 2026 (Commons + archive.org + Openverse, detalle en docs/registros.md):
   "bledsoe-cape-fear-2007": "testimonio personal; solo fotos y entrevistas con copyright; barrido seco",
@@ -2380,9 +2379,6 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "kuwait-oil-fields-1978": "cable transcrito en texto plano, sin original escaneado",
     "genkai-nuclear-2025": "actas de la Dieta en texto corrido",
     "virginia-coast-swarm-2025": "informe anual de AARO: la portada no nombra el caso",
-    "maury-island-1947": "secciones generales del expediente del FBI, sin una página del caso elegida",
-    "kecksburg-1965": "carpetas generales sobre fragmentos espaciales, sin una página del caso",
-    "varginha-1996": "carta de un congresista escrita treinta años después",
     "detroit-dome-object-1958": "memorando del FBI: las pocas líneas del objeto van entre datos personales del testigo",
     "stephenville-2008": "correos de la FAA: enumeran aviones, no describen el objeto",
     "bariloche-1995": "informe francés de 1999 que no trata este suceso",
@@ -2393,7 +2389,6 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "arica-chacalluta-2018": "informe del SEFAA sin licencia abierta",
     "caleta-lobos-tres-marias-2024": "informe del SEFAA sin licencia abierta",
     "kerekere-congo-1965": "fotocopia casi ilegible",
-    "mainbrace-1952": "foto de la flota, no de los objetos",
     "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
   };
   const conDibujo = uapCases.filter((c) => (c.documents || []).some(esIlustracion));

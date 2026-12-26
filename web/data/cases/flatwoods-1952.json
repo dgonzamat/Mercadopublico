@@ -50,16 +50,15 @@
   ],
   "documents": [
     {
-      "src": "/pursue/flatwoods-1952-esquema.png",
-      "src_en": "/pursue/flatwoods-1952-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/flatwoods-1952-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · los siete vecinos y la lechuza de la explicación",
-      "title_en": "Illustration · the seven residents and the owl from the explanation",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "La ficha de la Fuerza Aérea sobre el bólido de esa noche",
+      "title_en": "The Air Force sheet on that night's fireball",
+      "source": "Project Blue Book, vía archive.org (p. 2)",
+      "source_en": "Project Blue Book, via archive.org (p. 2)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/xxxx-xx-6384139-Flatwoods-WestVirginia"
     }
   ],
   "sources": [

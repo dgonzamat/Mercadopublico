@@ -98,6 +98,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/uss-jackson-2023-portada.jpg",
+      "type": "image",
+      "title": "Declaración escrita de Wiggins ante el Congreso, 9 de septiembre de 2025",
+      "title_en": "Wiggins's written statement to Congress, September 9, 2025",
+      "source": "Cámara de Representantes de EE. UU.",
+      "source_en": "U.S. House of Representatives",
+      "license": "Documento oficial · Cámara de Representantes de EE. UU."
+    },
+    {
+      "role": "documento",
       "src": "https://oversight.house.gov/wp-content/uploads/2025/09/Wiggins-Written-Statement.pdf",
       "type": "link",
       "title": "Declaración escrita del suboficial mayor Alexandro C. Wiggins ante el Comité de Supervisión de la Cámara (9 sep 2025)",
@@ -106,18 +116,6 @@
       "description_en": "Five-page statement, cleared for open publication by the Defense Department's prepublication and security review office on September 4, 2025 and submitted in a personal capacity. Wiggins places the event on February 15, 2023 at about 19:15 PST in the W-291 warning area off Southern California, aboard USS Jackson (LCS-6). He says he saw a light rising from the waterline, corroborated on the Star SAFIRE EO/IR display; that the object linked up with three other \"Tic-Tac\"-like objects and that all four departed at once, with no sonic boom, and dropped off radar. He cites the frames published by Weaponized. It is a personal statement, so it is linked.",
       "source": "Cámara de Representantes de EE. UU., Comité de Supervisión",
       "source_en": "U.S. House of Representatives, Committee on Oversight"
-    },
-    {
-      "src": "/pursue/uss-jackson-2023-esquema.png",
-      "src_en": "/pursue/uss-jackson-2023-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el USS Jackson y la luz que contó el suboficial",
-      "title_en": "Illustration · the USS Jackson and the light the petty officer described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "aeronave",

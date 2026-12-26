@@ -77,6 +77,16 @@
   "documents": [
     {
       "role": "documento",
+      "src": "/pursue/todmorden-godfrey-1980-portada.jpg",
+      "type": "image",
+      "title": "El Ministerio de Defensa respondió en 2005 que no tenía el informe de Godfrey",
+      "title_en": "The Ministry of Defence said in 2005 it had no report from Godfrey",
+      "source": "Ministerio de Defensa del Reino Unido",
+      "source_en": "UK Ministry of Defence",
+      "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)"
+    },
+    {
+      "role": "documento",
       "src": "https://archive.org/details/the-flying-saucer-review-ultimate-collection/153.FSR.pdf/page/n3/mode/1up",
       "type": "link",
       "title": "Jenny Randles, «A Policeman's Lot» (informe MUFORA/UFOIN del 3 de junio de 1981 y posdata del 11 de junio), Flying Saucer Review 27(2)",
@@ -85,18 +95,6 @@
       "description_en": "First published report of the Manchester UFO Research Association investigation, with the officer under the pseudonym \"PC Alan Davies.\" It recounts that on November 28, 1980, at about 5:15 a.m., on Burnley Road (Todmorden), he saw a dome-shaped object about 20 feet across rotating five feet above the road, sketched it on his clipboard and saw the road \"wet and dry in blotches\" beneath it, and then suddenly found himself farther on with no memory of how, hearing a voice. The postscript estimates about ten minutes lost, records the ball of light seen by four officers near Halifax at 4:50 a.m. and a caretaker's report at 5:45 a.m., and announces regression hypnosis.",
       "source": "Flying Saucer Review, vol. 27, n.º 2 (1981); copia en archive.org",
       "source_en": "Flying Saucer Review, vol. 27, no. 2 (1981); copy on archive.org"
-    },
-    {
-      "src": "/pursue/todmorden-godfrey-1980-esquema.png",
-      "src_en": "/pursue/todmorden-godfrey-1980-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el patrullero y el objeto que describió Godfrey",
-      "title_en": "Illustration · the patrol car and the object Godfrey described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "classBasis": {

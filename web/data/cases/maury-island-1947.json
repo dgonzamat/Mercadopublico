@@ -92,16 +92,15 @@
   ],
   "documents": [
     {
-      "src": "/pursue/maury-island-1947-esquema.png",
-      "src_en": "/pursue/maury-island-1947-esquema-en.png",
+      "role": "documento",
+      "src": "/pursue/maury-island-1947-portada.jpg",
       "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · el barco y los objetos en forma de dona",
-      "title_en": "Illustration · the boat and the donut-shaped objects",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Télex del FBI: las rocas salieron de un pozo de grava, 7 de agosto de 1947",
+      "title_en": "FBI teletype: the rocks came from a gravel pit, August 7, 1947",
+      "source": "FBI, vía archive.org",
+      "source_en": "FBI, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/fbi-ufo-files"
     },
     {
       "role": "documento",
