@@ -327,4 +327,6 @@ CASOS_D = {
         "Un joven llamó al FBI: dijo ver un objeto redondo con una cúpula", "A young man called the FBI: he said he saw a round object with a dome"),
     "stephenville-2008": ("#4a4a66", lambda: rect(0, 330, W, 200, "#c98a68", 'opacity="0.55"') + luces(((330, 170), (450, 150), (570, 140), (690, 150), (810, 170)), 14) + suelo(510) + valla(570) + casa(170, 545, 150, OSCURO) + "".join(persona(x, 592, h, PAPEL) for x, h in ((500, 130), (560, 125), (640, 110), (700, 130))),
         "Decenas de vecinos dijeron ver algo enorme y silencioso al anochecer", "Dozens of residents said they saw something huge and silent at dusk"),
+    "lehi-pat-roach-1973": (NOCHE, lambda: estrellas(332) + cerro(780, 520, 900, 170, LEJOS) + suelo(510) + casa(330, 560, 300, "#6b6a78") + rect(212, 440, 56, 50, AMBAR) + patrulla(870, 590, 270) + mujer(560, 590, 150, PAPEL) + persona(625, 592, 95, PAPEL) + persona(665, 592, 75, PAPEL),
+        "Avisó a la policía de un intruso; dos años después habló de seres", "She reported an intruder; two years later she spoke of beings"),
 }
