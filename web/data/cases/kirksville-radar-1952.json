@@ -1,0 +1,140 @@
+{
+  "id": "kirksville-radar-1952",
+  "num": 853,
+  "name": "Kirksville · un radar militar ve pasar seis objetos veloces",
+  "name_en": "Kirksville · military radar shows six very fast objects",
+  "seoTitle": "Kirksville 1952: seis objetos veloces en un radar militar",
+  "seoTitle_en": "Kirksville 1952: six very fast objects on military radar",
+  "seoDescription": "La noche del 12 de julio de 1952, un radar de la Fuerza Aérea en Misuri mostró seis objetos a miles de kilómetros por hora. No consta que nadie los viera.",
+  "seoDescription_en": "On the night of July 12, 1952, an Air Force radar in Missouri showed six objects moving at thousands of miles per hour. No visual sighting is on record.",
+  "year_start": 1952,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 40.298,
+    "lng": -92.576,
+    "place": "Estación de radar de Kirksville, Misuri",
+    "place_en": "Kirksville radar station, Missouri",
+    "precision": "exact"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "instrumento",
+  "objectDetail": "sensor_radar",
+  "posterior": {
+    "mundano_natural": 0.7,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.04,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.2
+  },
+  "probability": 23,
+  "summary": "La noche del 12 de julio de 1952, el radar de una estación de la Fuerza Aérea en Kirksville, Misuri, mostró seis veces algo que se alejaba en línea casi recta a entre 2.800 y 8.900 kilómetros por hora. Cada señal duró pocos minutos y era tan grande como la de un bombardero. Cinco operadores y un teniente firmaron declaraciones, y se fotografió la pantalla. No consta que nadie lo viera en el cielo. La Fuerza Aérea lo atribuyó, sin seguridad, al tiempo, y lo dejó en su lista de no identificados; un investigador posterior apuntó a la interferencia de otro radar.",
+  "summary_en": "On the night of July 12, 1952, the radar at an Air Force station in Kirksville, Missouri, showed something moving away in a nearly straight line six times, at between 1,700 and 5,500 miles per hour. Each signal lasted a few minutes at most and was as large as a bomber's. Five operators and a lieutenant signed statements, and the screen was photographed. There is no record of anyone seeing it in the sky. The Air Force tentatively blamed the weather but kept it on its list of unidentified cases; a later researcher pointed to interference from another radar.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/kirksville-radar-1952-pantalla.jpg",
+      "type": "image",
+      "title": "Una de las siete fotos de la pantalla del radar",
+      "title_en": "One of the seven photos of the radar screen",
+      "description": "El centro es la estación y los círculos marcan la distancia. La mancha blanca y las nubes sueltas son ecos cercanos y de tormenta. A la derecha hay cuatro marcas alineadas hacia el borde, cada vez más lejos. El objeto seis dejó cuatro puntos según el informe, pero la foto no lleva hora ni número y no puede asegurarse que sea él.",
+      "description_en": "The center is the station and the circles mark distance. The white blob and the loose clouds are nearby and storm echoes. On the right are four marks lined up toward the edge, each farther out. The report says object six left four plots, but the photo carries no time or number, so it cannot be tied to that object for certain.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1952-07-7274433 (p. 2)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1952-07-7274433 (p. 2)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/kirksville-radar-1952-expediente.pdf",
+      "type": "pdf",
+      "title": "El resumen, el mensaje, los seis informes y siete declaraciones",
+      "title_en": "The summary, the message, the six reports and seven statements",
+      "description": "Veintidós páginas elegidas de las 42 del microfilme. Resumen de la Fuerza Aérea (p. 1), mensaje urgente enviado esa misma noche (pp. 2 y 3), un informe por objeto (pp. 4 a 15) y siete de las dieciséis declaraciones firmadas (pp. 16 a 22). Las tachaduras son del original y cubren los sellos de secreto.",
+      "description_en": "Twenty-two pages chosen from the 42 on the microfilm. Air Force summary (p. 1), urgent message sent that same night (pp. 2 and 3), one report per object (pp. 4 to 15) and seven of the sixteen signed statements (pp. 16 to 22). The black marks are in the original and cover the secrecy stamps.",
+      "source": "Project Blue Book (USAF), microfilme de Maxwell, rollo 12, digitalizado por el grupo NICAP",
+      "source_en": "Project Blue Book (USAF), Maxwell microfilm, roll 12, digitized by the group NICAP",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "En 1952, el escuadrón 790 de la Fuerza Aérea vigilaba el cielo del centro de Estados Unidos con un radar instalado cerca de Kirksville, en el norte de Misuri. La antena daba cuatro vueltas por minuto. En la pantalla redonda, cada avión aparecía como un punto que avanzaba un poco en cada vuelta.\n\nEl sábado 12 de julio, a las nueve de la noche, otra unidad de nombre en clave «Prevail» llamó para preguntar si Kirksville veía algo al sureste. Los operadores lo encontraron a 108 millas náuticas (200 kilómetros). La señal se alejaba y se apagó a las 234 millas náuticas. Aparecía solo una de cada dos vueltas de la antena, y en cada salto había avanzado unas 12 millas. El informe le dio unos 1.500 nudos, cerca de 2.800 kilómetros por hora, más del doble de la velocidad del sonido.\n\nAntes de las diez pasaron otros tres: uno hacia el norte, otro hacia el sur y otro hacia el noroeste, con velocidades parecidas. Poco después de las once llegaron los dos últimos, con tres minutos de diferencia y los dos hacia el norte. Se veían en todas las vueltas y saltaban 20 millas cada vez. El informe les puso 4.800 nudos, unos 8.900 kilómetros por hora, y un minuto de duración.\n\nLos operadores describieron una señal clara y tan grande como la de un bombardero B-29 o mayor. Intentaron medir la altura y no lo consiguieron. No había tráfico aéreo conocido en esas zonas, y nadie pidió cazas porque las señales duraban demasiado poco. Tampoco hay constancia de que alguien mirara al cielo y viera algo.\n\nA la una de la madrugada, el escuadrón envió un mensaje urgente con los seis objetos y avisó de que seguían apareciendo. El teniente de guardia, Thomas Hogge, escribió que aquello no volaba como ningún avión que él conociera. Quince declaraciones de cinco operadores acompañaron la suya. El centro de inteligencia técnica de la Fuerza Aérea pidió después que los observadores rellenaran ocho cuestionarios sobre el radar; las respuestas no figuran en la copia publicada.",
+  "whatHappened_en": "In 1952, the Air Force's 790th squadron watched the skies of the central United States with a radar near Kirksville, in northern Missouri. The antenna turned four times a minute. On the round screen, each aircraft showed up as a dot that moved a little with every turn.\n\nAt nine in the evening on Saturday, July 12, another unit, code-named \"Prevail,\" called to ask whether Kirksville could see something to the southeast. The operators found it 108 nautical miles away (124 miles). The signal was moving away and faded at 234 nautical miles. It appeared only on every other turn of the antenna, and with each jump it had covered about 12 miles. The report gave it about 1,500 knots, some 1,700 miles per hour, more than twice the speed of sound.\n\nThree more went by before ten: one toward the north, one toward the south and one toward the northwest, at similar speeds. Shortly after eleven came the last two, three minutes apart and both heading north. They showed on every turn and jumped 20 miles each time. The report gave them 4,800 knots, about 5,500 miles per hour, and a duration of one minute.\n\nThe operators described a clear signal as large as that of a B-29 bomber or larger. They tried to measure its height and could not. There was no known air traffic in those areas, and nobody asked for fighters because the signals were too brief. There is also no record of anyone looking up and seeing something.\n\nAt one in the morning the squadron sent an urgent message listing the six objects and warning that more kept appearing. The lieutenant on duty, Thomas Hogge, wrote that it did not fly like any aircraft he knew. Fifteen statements by five operators went with his. The Air Force's technical intelligence center later asked the observers to fill out eight questionnaires about the radar; the answers are not in the published copy.",
+  "whyMatters": "La Fuerza Aérea dejó dos respuestas. En el resumen que guardó con los informes escribió «Possibly due to weather conditions», quizá por el tiempo, porque había tormentas en la zona. En la lista oficial de casos, Kirksville figura en cambio como no identificado.\n\nEl tiempo explica poco. Las nubes de tormenta estaban al oeste y al noroeste y se movían hacia el sureste; las señales salieron en cuatro direcciones. Dos operadores declararon que no había mal tiempo cerca de las que ellos siguieron.\n\nEl investigador Brad Sparks, autor de un catálogo de casos sin explicar, señaló otra causa: las emisiones de un segundo radar. Todas las señales se alejaban de la estación casi en línea recta y ninguna cruzó la pantalla. Las cuatro primeras aparecían solo en vueltas alternas. El estudio sobre ovnis de la Universidad de Colorado, de 1969, explica que una interferencia puede repetirse casi al ritmo de la antena y parecer un objeto que atraviesa la pantalla.\n\nEsa idea tampoco está probada. El escuadrón consultó a las estaciones vecinas y anotó que sus antenas no apuntaban hacia Kirksville. Según el propio Sparks, las señales no llegaban al centro ni al borde de la pantalla, algo raro en una interferencia. Tres de ellas, además, se desviaron entre 7 y 18 grados. Y fue «Prevail» quien avisó de la primera, lo que indica que otra unidad también la tenía; los documentos no dicen con qué aparato.\n\nUn objeto real tendría que cumplir una condición difícil. Según un cálculo hecho para este caso con la curvatura de la Tierra, para verse a las 255 millas náuticas donde se perdió el tercero hacía falta volar a unos 13.000 metros o más, salvo que el aire curvara el haz más de lo normal. Ningún avión tripulado alcanzó el doble de la velocidad del sonido hasta finales de 1953. Quedan así unas señales bien documentadas y ninguna prueba de que hubiera algo en el aire.",
+  "whyMatters_en": "The Air Force left two answers. In the summary it filed with the reports it wrote \"Possibly due to weather conditions,\" because there were storms in the area. In the official list of cases, however, Kirksville appears as unidentified.\n\nWeather explains little. The storm clouds were to the west and northwest and moving southeast; the signals went off in four directions. Two operators stated that there was no bad weather near the ones they followed.\n\nThe researcher Brad Sparks, author of a catalog of unexplained cases, pointed to another cause: the transmissions of a second radar. All the signals moved away from the station in nearly straight lines, and none crossed the screen. The first four appeared only on alternate turns. The University of Colorado UFO study of 1969 explains that interference can repeat at almost the same pace as the antenna and look like an object crossing the screen.\n\nThat idea is not proven either. The squadron checked with neighboring stations and noted that their antennas were not pointing at Kirksville. By Sparks's own account, the signals reached neither the center nor the edge of the screen, which is odd for interference. Three of them also drifted between 7 and 18 degrees. And it was \"Prevail\" that reported the first one, which suggests another unit had it too; the documents do not say on what equipment.\n\nA real object would have to meet a hard condition. By a calculation made for this case from the curvature of the Earth, to be seen at the 255 nautical miles where the third one was lost, it had to be flying at about 43,000 feet or higher, unless the air bent the beam more than usual. No crewed aircraft reached twice the speed of sound until late 1953. What remains is a set of well-documented signals and no proof that anything was in the air.",
+  "evidence": [
+    "Mensaje del escuadrón, enviado a las 07:01 GMT del 13 de julio, la 1:01 en Misuri (pp. 2 y 3 del extracto): seis objetos entre las 03:00 y las 05:07 GMT, vistos por dos equipos de operadores, tres controladores, tres oficiales de electrónica y dos equipos de mantenimiento. «Objects continue to be sighted», siguen viéndose objetos.",
+    "Objeto uno (pp. 4 y 5): de 142 grados y 108 millas náuticas a 134 grados y 234 millas náuticas, con nueve puntos. El informe le da dos minutos y cuarto; un operador, cuatro minutos (p. 16). Con vueltas alternas de 15 segundos, los nueve puntos ocupan cuatro minutos y dan unos 1.900 nudos; los operadores estimaron de 1.440 a 1.500 millas por hora.",
+    "Objetos cinco y seis (pp. 12 a 15 y 20 y 21): los dos a 4 grados, de 143 a 222 y de 152 a 212 millas náuticas, visibles en cada vuelta. Avanzaban 20 millas por vuelta, unas 4.800 por hora.",
+    "Declaración de un operador (p. 17): «Prevail called us to inquire if we had a target in that area», la otra unidad preguntó si tenían algo en esa zona, y al encontrarlo la avisaron. Sobre el tercer objeto, el mismo operador declaró que, hasta donde sabía, otra unidad, «Reject», no lo estaba siguiendo.",
+    "Comprobación de interferencias (pp. 3 y 5): «checked adjacent stations antennas not in opposition», las antenas de las estaciones vecinas no estaban enfrentadas a la de Kirksville. Dos de los seis informes escriben en cambio «not in operation», no funcionaban (pp. 7 y 9).",
+    "Los documentos no coinciden en algunas horas: el cuarto objeto pasó a las 03:30 GMT según el informe y a las 03:40 según tres operadores. El mensaje hace desaparecer el quinto a 320 grados; el informe y el operador, a 4.",
+    "Resumen de la Fuerza Aérea (p. 1): «Solution: Possibly due to weather conditions». El investigador escéptico Tim Printy anota que Blue Book lo tenía como no identificado y, tras revisarlo, lo mantiene así.",
+    "Antecedente: Sparks recoge que el mismo radar siguió otra señal muy rápida hacia el norte, quizá dos, el 23 de junio de 1952. La lista de Blue Book de ese mes incluye Kirksville como no identificado y anota que el expediente falta."
+  ],
+  "evidence_en": [
+    "The squadron's message, sent at 07:01 GMT on July 13, 1:01 a.m. in Missouri (pp. 2 and 3 of the extract): six objects between 03:00 and 05:07 GMT, seen by two operations crews, three controllers, three electronics officers and two maintenance crews. \"Objects continue to be sighted.\"",
+    "Object one (pp. 4 and 5): from 142 degrees and 108 nautical miles to 134 degrees and 234 nautical miles, with nine plots. The report gives it two and a quarter minutes; one operator, four minutes (p. 16). At alternate 15-second turns, nine plots take four minutes and give about 1,900 knots; the operators estimated 1,440 to 1,500 miles per hour.",
+    "Objects five and six (pp. 12 to 15 and 20 and 21): both at 4 degrees, from 143 to 222 and from 152 to 212 nautical miles, visible on every turn. They advanced 20 miles per turn, about 4,800 an hour.",
+    "One operator's statement (p. 17): \"Prevail called us to inquire if we had a target in that area.\" When they found it, they called the other unit back. Of the third object, the same operator stated that, to his knowledge, another unit, \"Reject,\" was not tracking it.",
+    "Interference check (pp. 3 and 5): \"checked adjacent stations antennas not in opposition,\" meaning the neighboring antennas were not facing Kirksville's. Two of the six reports say instead \"not in operation\" (pp. 7 and 9).",
+    "The documents disagree on some times: the fourth object went by at 03:30 GMT according to the report and at 03:40 according to three operators. The message has the fifth fading at 320 degrees; the report and the operator say 4.",
+    "Air Force summary (p. 1): \"Solution: Possibly due to weather conditions.\" The skeptical researcher Tim Printy notes that Blue Book carried it as unidentified and, after reviewing it, leaves it that way.",
+    "Earlier incident: Sparks records that the same radar followed another very fast signal toward the north, possibly two, on June 23, 1952. Blue Book's list for that month includes Kirksville as unidentified and notes that the case file is missing."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, Kirksville (Misuri), 13 de julio de 1952: resumen, mensaje, fotos e informes (microfilme de Maxwell, rollo 12, NICAP, primera parte)",
+      "name_en": "Project Blue Book, Kirksville, Missouri, July 13, 1952: summary, message, photos and reports (Maxwell microfilm, roll 12, NICAP, part one)",
+      "url": "http://www.nicap.org/docs/520712kirksville_docs1.pdf",
+      "note": "Veintiséis páginas. Los documentos usan la hora de Greenwich, por eso fechan el caso el 13 de julio.",
+      "note_en": "Twenty-six pages. The documents use Greenwich time, which is why they date the case July 13."
+    },
+    {
+      "name": "Project Blue Book, Kirksville (Misuri), 13 de julio de 1952: declaraciones firmadas (microfilme de Maxwell, rollo 12, NICAP, segunda parte)",
+      "name_en": "Project Blue Book, Kirksville, Missouri, July 13, 1952: signed statements (Maxwell microfilm, roll 12, NICAP, part two)",
+      "url": "http://www.nicap.org/docs/520712kirksville_docs2.pdf",
+      "note": "Quince declaraciones de cinco operadores y una del teniente de guardia.",
+      "note_en": "Fifteen statements by five operators and one by the lieutenant on duty."
+    },
+    {
+      "name": "Project Blue Book, expediente 1952-07-7274433, Kirksville (Misuri) (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1952-07-7274433, Kirksville, Missouri (U.S. National Archives)",
+      "url": "https://archive.org/details/1952-07-7274433-Kirksville-Missouri-1436-",
+      "note": "Solo la portada y las siete fotos de la pantalla.",
+      "note_en": "Only the cover sheet and the seven photos of the screen."
+    },
+    {
+      "name": "NICAP, directorio del caso de Kirksville, con el análisis de Brad Sparks",
+      "name_en": "NICAP, Kirksville case directory, with Brad Sparks's analysis",
+      "url": "http://www.nicap.org/520712kirksville_dir.htm",
+      "note": "Propone una posible interferencia de otro radar y explica qué encaja y qué no.",
+      "note_en": "Proposes possible interference from another radar and explains what fits and what does not."
+    },
+    {
+      "name": "Universidad de Colorado, Scientific Study of Unidentified Flying Objects (1969), sección VI, capítulo 5, sobre el radar",
+      "name_en": "University of Colorado, Scientific Study of Unidentified Flying Objects (1969), Section VI, Chapter 5, on radar",
+      "url": "https://files.ncas.org/condon/text/s6chap05.htm",
+      "note": "Explica cómo las emisiones de otros radares crean señales falsas. Añade que el personal suele reconocerlas.",
+      "note_en": "Explains how transmissions from other radars create false signals. It adds that operators can usually recognize them."
+    },
+    {
+      "name": "Tim Printy, revisión de los casos de Blue Book, SUNlite 16-6 (2024)",
+      "name_en": "Tim Printy, review of the Blue Book cases, SUNlite 16-6 (2024)",
+      "url": "http://www.astronomyufo.com/UFO/SUNlite16_6.pdf",
+      "note": "Revisión escéptica: lo deja sin identificar.",
+      "note_en": "Skeptical review: leaves it unidentified."
+    }
+  ],
+  "classBasis": {
+    "es": "El investigador Brad Sparks propone una posible interferencia de otro radar: señales que se alejan casi en línea recta y que no cruzan la pantalla, las primeras solo en vueltas alternas. El estudio de Colorado describe ese tipo de señal falsa. La Fuerza Aérea escribió «Possibly due to weather conditions» (p. 1 del extracto); las dos ideas coinciden en que no había un objeto. En contra: las antenas vecinas no estaban enfrentadas (p. 5) y otra unidad avisó de la primera (p. 17).",
+    "en": "The researcher Brad Sparks proposes possible interference from another radar: signals moving away in nearly straight lines that never cross the screen, the first ones only on alternate turns. The Colorado study describes that kind of false signal. The Air Force wrote \"Possibly due to weather conditions\" (p. 1 of the extract); both ideas agree that there was no object. Against it: the neighboring antennas were not facing Kirksville (p. 5), and another unit reported the first one (p. 17).",
+    "source": "NICAP, directorio del caso con el análisis de Brad Sparks · Project Blue Book, microfilme de Maxwell, rollo 12 (pp. 1, 5 y 17 del extracto) · Universidad de Colorado (1969), sección VI, capítulo 5",
+    "source_en": "NICAP, case directory with Brad Sparks's analysis · Project Blue Book, Maxwell microfilm, roll 12 (pp. 1, 5 and 17 of the extract) · University of Colorado (1969), Section VI, Chapter 5",
+    "url": "http://www.nicap.org/520712kirksville_dir.htm"
+  },
+  "evidenceReviewed": "2026-12-26"
+}

@@ -2220,3 +2220,42 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | pauline-serpiente-marina-1875 | omisión | MEDIA: la versión del segundo oficial Landells (cuatro o cinco ballenas) y las dudas de Lee sobre la altura | no |
 | pauline-serpiente-marina-1875 | ausencia | BAJA: «pocos relatos tienen tantos firmantes» sin fuente; se quita | no |
 | pauline-serpiente-marina-1875 | lectura | El lector ciego no corrió (sin credencial en la nube, 25 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| kirksville-radar-1952 | omisión | ALTA: el operador del tercer objeto dijo que la otra unidad, «Reject», no lo seguía | no |
+| kirksville-radar-1952 | ausencia | MEDIA: «nadie vio nada» pasa a «no consta que nadie lo viera» | no |
+| kirksville-radar-1952 | cifra/hora | MEDIA: la velocidad en nudos es del informe, no de los operadores; una o dos señales el 23 de junio | no |
+| kirksville-radar-1952 | cifra/hora | BAJA: rumbos distintos del quinto objeto en el mensaje y en el informe | no |
+| kirksville-radar-1952 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| dillon-montana-1949 | cifra/hora | ALTA: el viento en Dillon era del sureste, no del suroeste (flecha del parte) | no |
+| dillon-montana-1949 | omisión | MEDIA: el mapa del informe sitúa el aeropuerto a unas cuatro millas | no |
+| dillon-montana-1949 | cifra/hora | BAJA: dos fechas para el aviso inicial, 6 y 7 de abril | no |
+| dillon-montana-1949 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| mckinney-texas-1956 | omisión | MEDIA: los vientos hacia McKinney son los de 30.000 a 50.000 pies; más arriba podían ir al revés | no |
+| mckinney-texas-1956 | omisión | MEDIA: el observador creía que el objeto estaba al menos a 100 millas de altura | no |
+| mckinney-texas-1956 | cifra/hora | MEDIA: la separación de 7 grados con Venus no cuadra con las posiciones que dio; puesta del Sol a las 18:49 | no |
+| mckinney-texas-1956 | atribución | MEDIA: el dibujo es una copia hecha por el observador | no |
+| mckinney-texas-1956 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| hawai-reentrada-1966 | ausencia | MEDIA: la función del Longview y la unidad del teniente coronel no tenían fuente; se añaden dos | no |
+| hawai-reentrada-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| gaylesville-alabama-1966 | omisión | ALTA: el viento de superficie en Rome a la hora del suceso soplaba al este-sureste, contra la hipótesis de globos que la ficha sugería | no |
+| gaylesville-alabama-1966 | atribución | MEDIA: el cielo sin nubes es lo que contó el testigo; Rome anota tres octavos | no |
+| gaylesville-alabama-1966 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| bunker-hill-base-1959 | cifra/hora | ALTA: la hora y la distancia de la nota a mano admiten dos lecturas (12:00 o 17:00; 20 o 70 millas) | no |
+| bunker-hill-base-1959 | léxico/voz | BAJA: «no tuvo dudas» y «se buscó a medias» iban más allá del expediente | no |
+| bunker-hill-base-1959 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| kellas-gato-negro-1984 | atribución | MEDIA: el «les daba la razón» de Shuker era sobre los avisos, no sobre los guardas | no |
+| kellas-gato-negro-1984 | omisión | MEDIA: Frank Turk coincidió con el museo en el gato montés negro | no |
+| kellas-gato-negro-1984 | atribución | MEDIA: se quita un manual consultado solo en fragmentos de búsqueda | no |
+| kellas-gato-negro-1984 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| kongamato-melland-1923 | atribución | MEDIA: la duda de los informantes abarca la piel y los dientes; Pitman se conoce por un blog | no |
+| kongamato-melland-1923 | omisión | MEDIA: Melland no aplicó al kongamato la objeción de las huellas; el avistamiento de Brown de 1956 | no |
+| kongamato-melland-1923 | cifra/hora | MEDIA: coordenadas del pantano de Jiundu | no |
+| kongamato-melland-1923 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| van-meter-visitante-1903 | atribución | ALTA: la carta de 1903 se conoce por lo que cita Smith, y decía «parece que» el diario la fabricó | no |
+| van-meter-visitante-1903 | omisión | MEDIA: el diario llamó a la central para preguntar por el supuesto autor | no |
+| van-meter-visitante-1903 | atribución | MEDIA: la razón de los autores del libro la da Smith, no el libro | no |
+| van-meter-visitante-1903 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| bear-lake-monstruo-1868 | omisión | ALTA: el diario descartó la ilusión óptica y creyó que los testigos vieron «algo notable» | no |
+| bear-lake-monstruo-1868 | atribución | ALTA: la confesión se conoce de segunda mano, por el biógrafo de Rich | no |
+| bear-lake-monstruo-1868 | clasificación | MEDIA: la carta no «hizo ver cosas»: había avistamientos contados antes | no |
+| bear-lake-monstruo-1868 | cifra/hora | MEDIA: la velocidad de locomotora era del primer animal; 35 yardas, no 35 metros | no |
+| bear-lake-monstruo-1868 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |

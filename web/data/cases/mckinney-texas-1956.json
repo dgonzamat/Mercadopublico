@@ -1,0 +1,124 @@
+{
+  "id": "mckinney-texas-1956",
+  "num": 855,
+  "name": "McKinney · un objeto plateado cerca de Venus durante seis horas",
+  "name_en": "McKinney · a silvery object near Venus for six hours",
+  "seoTitle": "McKinney 1956: el objeto junto a Venus visto con telescopio",
+  "seoTitle_en": "McKinney 1956: the object near Venus seen by telescope",
+  "seoDescription": "Un observador meteorológico y un astrónomo aficionado siguieron seis horas un objeto plateado en Texas en 1956. La explicación más probable es un globo.",
+  "seoDescription_en": "A weather observer and an amateur astronomer followed a silvery object for six hours in Texas in 1956. The likeliest explanation is a balloon.",
+  "year_start": 1956,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 33.2,
+    "lng": -96.62,
+    "place": "McKinney, Texas",
+    "place_en": "McKinney, Texas",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "globo",
+  "posterior": {
+    "mundano_natural": 0.87,
+    "humana_clasificada": 0.02,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.1
+  },
+  "probability": 11,
+  "summary": "La tarde del 4 de abril de 1956, el observador meteorológico de McKinney, en Texas, vio casi sobre su cabeza un objeto plateado que creyó un globo. Un astrónomo aficionado lo dibujó con su telescopio: dos cuerpos redondos unidos por una banda. Lo siguieron hasta las nueve de la noche, siempre cerca de Venus según el observador. La Fuerza Aérea lo dejó como no identificado sin investigarlo. Un revisor escéptico halló después que ese día se lanzó en Texas un gran globo de investigación.",
+  "summary_en": "On the afternoon of April 4, 1956, the weather observer in McKinney, Texas, saw a silvery object almost overhead and took it for a balloon. An amateur astronomer drew it through his telescope: two round bodies joined by a band. They followed it until nine at night, always near Venus according to the observer. The Air Force left it as unidentified without investigating. A skeptical reviewer later found that a large research balloon had been launched in Texas that day.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/mckinney-texas-1956-dibujo.jpg",
+      "type": "image",
+      "title": "El objeto, dibujado con un telescopio",
+      "title_en": "The object, drawn through a telescope",
+      "description": "Dibujo del astrónomo aficionado, copiado a mano por el observador meteorológico para su carta. El astrónomo miraba con un telescopio reflector de 6 pulgadas, entre 55 y 200 aumentos. Las palabras indican arriba, oeste y este. En esta copia están cubiertos los nombres y un domicilio; el original deja leer uno de los nombres.",
+      "description_en": "The amateur astronomer's drawing, redrawn by the weather observer for his letter. The astronomer used a 6-inch reflecting telescope at 55 to 200 power. The words mark top, west and east. This copy covers the names and a home address; the original leaves one of the names readable.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1956-04-6785497 (p. 7)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1956-04-6785497 (p. 7)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/mckinney-texas-1956-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente: tres tarjetas, una carta y un dibujo",
+      "title_en": "The file: three cards, a letter and a drawing",
+      "description": "Seis páginas. Tarjeta del 4 de abril (p. 1), carta del observador del 14 de mayo de 1956 (pp. 2 y 3), dibujo (p. 4) y las tarjetas de otros dos avisos que recoge la misma carta, los del 6 y el 13 de abril (pp. 5 y 6). Están cubiertos nombres y domicilios que el original tacha en unas copias y deja leer en otras.",
+      "description_en": "Six pages. Card for April 4 (p. 1), the observer's letter of May 14, 1956 (pp. 2 and 3), drawing (p. 4) and the cards for two other reports in the same letter, those of April 6 and 13 (pp. 5 and 6). Names and home addresses that the original blacks out in some copies and leaves readable in others are covered.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1956-04-6785497",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1956-04-6785497",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El miércoles 4 de abril de 1956, a las 15:15, el observador local del servicio meteorológico de Estados Unidos en McKinney, un capitán retirado del Ejército, miró al cielo porque le habían avisado. Casi sobre la ciudad, a unos diez grados del punto más alto y hacia el noroeste, brillaba un objeto plateado. Pensó en un globo meteorológico. Llamó a la oficina de Fort Worth y le dijeron que no había ninguno en la zona.\n\nAvisó entonces a un astrónomo aficionado de la ciudad, que apuntó al objeto un telescopio de 6 pulgadas. A las cuatro de la tarde vio dos cuerpos redondeados, uno junto al otro, con una banda en relieve entre ambos. Le pareció hecho de goma plateada y translúcida. No colgaba nada de él y no giraba. El observador lo miró solo con una mira de rifle de cuatro aumentos, y a él le brillaba al sol como plata.\n\nLos dos discreparon sobre el movimiento. El astrónomo creyó que iba hacia el oeste, a unas 100 millas por hora, contra el viento de altura. El observador vio también Venus, unos siete grados al sur del objeto, y escribió que los dos avanzaban juntos hacia el oeste sin cambiar de distancia. Dedujo que el objeto no se movía y que lo que giraba era la Tierra.\n\nIntentó además medir la altura desde dos puntos separados tres millas, con una brújula vieja. Le salieron unos 100.000 pies, 30 kilómetros, y un tamaño de más de 200 pies. Él mismo advirtió de que sus cuentas podían estar muy equivocadas.\n\nHacia las siete aparecieron nubes altas y el objeto seguía brillando por encima de ellas, ya con el Sol puesto. Según la carta, desapareció alrededor de las nueve, todavía cerca de Venus. A la mañana siguiente no estaba. El observador preguntó al servicio meteorológico y a dos bases aéreas cercanas, Carswell y Perrin, y escribió que ninguna sabía qué era.\n\nUn diario de Denton, a unos 50 kilómetros al oeste, publicó otra respuesta el 5 de abril. Según la revista escéptica SUNlite, que cita esa noticia, el oficial de guardia de Carswell dijo que un avión de transporte C-47 y un caza de Perrin habían identificado el objeto como un globo meteorológico.",
+  "whatHappened_en": "At 3:15 p.m. on Wednesday, April 4, 1956, the local observer for the U.S. Weather Bureau in McKinney, a retired Army captain, looked up at the sky after someone alerted him. Almost over the city, about ten degrees northwest of the highest point, a silvery object was shining. He thought of a weather balloon. He called the Fort Worth office and was told there were none in the area.\n\nHe then alerted an amateur astronomer in the city, who pointed a 6-inch telescope at the object. At four in the afternoon he saw two rounded bodies side by side, with a raised band between them. It looked to him as if it were made of translucent, silvery rubber. Nothing hung from it and it did not rotate. The observer watched it only through a four-power rifle scope, and to him it glistened in the sun like silver.\n\nThe two men disagreed about its motion. The astronomer thought it was heading west at about 100 miles per hour, against the high-altitude wind. The observer could also see Venus, about seven degrees south of the object, and wrote that the two moved west together without changing their distance. He concluded that the object was not moving and that what turned was the Earth.\n\nHe also tried to measure its height from two points three miles apart, with an old compass. He got about 100,000 feet, and a size of more than 200 feet. He himself warned that his figures might be far off.\n\nAt about seven some high clouds appeared, and the object was still shining above them after the Sun had set. According to the letter, it disappeared at about nine, still near Venus. The next morning it was gone. The observer asked the Weather Bureau and two nearby air bases, Carswell and Perrin, and wrote that none of them knew what it was.\n\nA newspaper in Denton, about 30 miles to the west, printed a different answer on April 5. According to the skeptical magazine SUNlite, which cites that story, the officer of the day at Carswell said that a C-47 transport plane and a fighter from Perrin had identified the object as a weather balloon.",
+  "whyMatters": "La Fuerza Aérea dejó el caso como no identificado, pero no consta en el expediente que lo investigara. El observador escribió por su cuenta el 14 de mayo, cuarenta días después. La tarjeta solo añade una conjetura: un reflejo del Sol en las nubes altas. No encaja: ese tipo de reflejo aparece a unos 22 grados del Sol, y el objeto estaba a más de 40.\n\nLa explicación con más apoyo la publicó en 2014 el investigador Tim Printy en SUNlite. Un catálogo de globos estratosféricos registra para ese mismo 4 de abril un lanzamiento desde la base Goodfellow, en San Angelo, a unos 400 kilómetros de McKinney. Era del proyecto Grab Bag, que recogía aire a gran altura en busca de restos de pruebas nucleares. Aquellos globos llevaban otro globo debajo, que se llenaba de aire, y el dibujo muestra dos cuerpos unidos. El viento soplaba hacia el este-noreste, en dirección a McKinney, hasta unos 15 kilómetros de altura; más arriba, en abril, podía soplar al revés, hacia el oeste.\n\nEl movimiento también es el de un globo. A 30 kilómetros de altura, pasar en menos de cuatro horas de casi encima a media altura sobre el oeste exige unos 8 kilómetros por hora. Es una deriva lenta, que de lejos se confunde con la de un planeta.\n\nVenus, en cambio, no pudo ser el objeto dibujado. Estaba en el cielo toda la tarde y brillaba lo bastante para verse de día, pero el observador los vio a los dos a la vez. En un telescopio, además, el planeta mostraba la forma de una media luna y era menos de la mitad de grande que el objeto.\n\nQuedan tres objeciones. Un globo de Grab Bag subía por la mañana y debía bajar el mismo día, con luz. La altura y el rumbo del lanzamiento de Goodfellow no se conocen. Y a las nueve de la noche ningún globo recibía ya luz solar: a 30 kilómetros de altura, el Sol se pone hacia las siete y cuarto. O el testigo recordó mal la hora, como supone Printy, o el globo llevaba luces, o lo último que siguió fue otra cosa. La tarjeta dice que el objeto desapareció al ponerse Venus, pero ese día Venus se puso a las diez y media.",
+  "whyMatters_en": "The Air Force left the case as unidentified, but nothing in the file shows that it was investigated. The observer wrote in on his own on May 14, forty days later. The card only adds a guess: a reflection of the Sun in high clouds. That does not fit: such reflections appear about 22 degrees from the Sun, and the object was more than 40 degrees away.\n\nThe best-supported explanation was published in 2014 by the researcher Tim Printy in SUNlite. A catalog of stratospheric balloons records a launch that same April 4 from Goodfellow Air Force Base in San Angelo, about 250 miles from McKinney. It belonged to Project Grab Bag, which collected air at great height to look for traces of nuclear tests. Those balloons carried a second one underneath that filled with air, and the drawing shows two joined bodies. Up to about 50,000 feet, the wind was blowing east-northeast, toward McKinney; higher up, in April, it could blow the other way, toward the west.\n\nThe motion is also that of a balloon. At 100,000 feet, going from nearly overhead to halfway down the western sky in under four hours takes about 5 miles per hour. That is a slow drift, easy to confuse from afar with that of a planet.\n\nVenus, on the other hand, could not have been the object in the drawing. It was in the sky all afternoon and bright enough to be seen by day, but the observer saw both at once. Through a telescope, moreover, the planet looked like a half moon and was less than half the size of the object.\n\nThree objections remain. A Grab Bag balloon went up in the morning and was meant to come down the same day, in daylight. The height and course of the Goodfellow launch are not known. And by nine at night no balloon was still in sunlight: at 100,000 feet, the Sun sets at about a quarter past seven. Either the witness misremembered the time, as Printy suggests, or the balloon carried lights, or the last thing he followed was something else. The card says the object disappeared as Venus set, but that day Venus set at half past ten.",
+  "evidence": [
+    "Carta del observador, 14 de mayo de 1956 (pp. 2 y 3 del extracto): objeto a las 15:15 «ten degrees northwest» del cenit, el punto más alto del cielo; visto hasta que oscureció y perdido hacia las 21:00. Observadores a 100 millas al oeste y 50 al norte le dijeron que lo veían sobre ellos, y por eso se inclinaba a creer que estaba al menos a 100 millas de altura. Eso no encaja con un globo a 30 km.",
+    "Astrónomo aficionado (p. 4 del extracto): dibujo fechado a las 16:00 con un reflector de 6 pulgadas, de 55 a 200 aumentos. El pie dice que el objeto mostró la misma cara de las 15:00 a las 21:00.",
+    "Medidas del observador: un minuto de arco de tamaño y tres grados de diferencia entre dos puntos separados tres millas. Esos datos no dan 100.000 pies sino unos 300.000, y a 100.000 pies un minuto de arco son unos 30 pies, no 200.",
+    "Posición de Venus, según un cálculo hecho para este caso con la fecha, la hora y el lugar: a las 15:15 estaba a 80 grados de altura; a las 19:00, a 42 grados sobre el oeste; a las 21:00, a 17; se puso a las 22:30. Medía 22 segundos de arco y el Sol se puso a las 18:49. El punto donde el observador situó el objeto a las 15:15 queda a unos 19 grados de Venus, no a siete: sus posiciones son aproximadas.",
+    "Catálogo StratoCat, 1956: lanzamiento de un equipo Grab Bag desde Goodfellow el 4 de abril, sin datos de duración ni de caída. No figura ese día otro lanzamiento en Estados Unidos.",
+    "Tarjeta de Blue Book (p. 1 del extracto): «UNIDENTIFIED» y «Unknown», con el comentario «Some association w/Venus. Possibly parhelia type due to high cirrus clouds», un parhelio u otro reflejo del Sol en nubes altas.",
+    "La misma carta recoge otros dos avisos (pp. 3, 5 y 6 del extracto): el 6 de abril, un objeto plateado «parecido a un globo» que bajó a un campo y volvió a subir, contado de segunda mano; y el 13 de abril, dos o tres luces que cruzaron el cielo en dos segundos, que la Fuerza Aérea atribuyó a un meteoro."
+  ],
+  "evidence_en": [
+    "The observer's letter, May 14, 1956 (pp. 2 and 3 of the extract): object at 3:15 p.m. \"ten degrees northwest\" of the zenith, the highest point of the sky; watched until dark and lost at about 9:00. Observers 100 miles west and 50 miles north told him it appeared overhead to them, so he was inclined to believe it was at least 100 miles high. That does not fit a balloon at 100,000 feet.",
+    "Amateur astronomer (p. 4 of the extract): drawing dated 4:00 p.m., made with a 6-inch reflector at 55 to 200 power. The caption says the object presented the same face from 3:00 to 9:00 p.m.",
+    "The observer's measurements: a size of one minute of arc and a difference of three degrees between two points three miles apart. Those figures do not give 100,000 feet but about 300,000, and at 100,000 feet one minute of arc is about 30 feet, not 200.",
+    "Position of Venus, by a calculation made for this case from the date, time and place: at 3:15 p.m. it was 80 degrees up; at 7:00, 42 degrees up in the west; at 9:00, 17 degrees; it set at 10:30. It measured 22 seconds of arc, and the Sun set at 6:49. The point where the observer placed the object at 3:15 is about 19 degrees from Venus, not seven: his positions are approximate.",
+    "StratoCat catalog, 1956: launch of a Grab Bag system from Goodfellow on April 4, with no data on duration or landing. No other launch in the United States is listed for that day.",
+    "Blue Book card (p. 1 of the extract): \"UNIDENTIFIED\" and \"Unknown,\" with the comment \"Some association w/Venus. Possibly parhelia type due to high cirrus clouds.\" A parhelion is a bright spot made by sunlight in high clouds.",
+    "The same letter passes on two other reports (pp. 3, 5 and 6 of the extract): on April 6, a silvery object resembling a balloon that came down in a field and went up again, told secondhand; and on April 13, two or three lights that crossed the sky in two seconds, which the Air Force put down to a meteor."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1956-04-6785497, McKinney (Texas), 4 de abril de 1956 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1956-04-6785497, McKinney, Texas, April 4, 1956 (U.S. National Archives)",
+      "note": "Doce páginas; seis son copias. No se enlaza el original porque deja leer nombres de testigos que él mismo tacha.",
+      "note_en": "Twelve pages; six are duplicates. The original is not linked because it leaves readable witnesses' names that it also blacks out."
+    },
+    {
+      "name": "Tim Printy, «The 701 club - Case 4050: April 4, 1956», SUNlite 6-3 (2014)",
+      "name_en": "Tim Printy, \"The 701 club - Case 4050: April 4, 1956,\" SUNlite 6-3 (2014)",
+      "url": "http://www.astronomyufo.com/UFO/SUNlite6_3.pdf",
+      "note": "Propone un globo de investigación, con sus dudas. Los vientos que da hacia el este-noreste son los de 30.000 a 50.000 pies; a 80.000 pies, dice, podían soplar en cualquiera de los dos sentidos. Cita la noticia del Denton Record-Chronicle del 5 de abril de 1956, «Saucer Report deflated», que aquí se conoce por él. Advierte de que la noticia sitúa el C-47 a 45.000 pies, muy por encima de lo que alcanzaba ese avión.",
+      "note_en": "Proposes a research balloon, with its doubts. The east-northeast winds it gives are for 30,000 to 50,000 feet; at 80,000 feet, it says, they could blow either way. It cites the Denton Record-Chronicle story of April 5, 1956, \"Saucer Report deflated,\" which is known here through him. He notes that the story puts the C-47 at 45,000 feet, far above what that plane could reach."
+    },
+    {
+      "name": "StratoCat, «Stratospheric balloons launched worldwide in 1956»",
+      "name_en": "StratoCat, \"Stratospheric balloons launched worldwide in 1956\"",
+      "url": "https://stratocat.com.ar/globos/1956e.htm",
+      "note": "Registra un lanzamiento de Grab Bag desde Goodfellow el 4 de abril, sin más datos.",
+      "note_en": "Lists a Grab Bag launch from Goodfellow on April 4, with no further data."
+    },
+    {
+      "name": "StratoCat, «GRAB BAG (Program)»",
+      "name_en": "StratoCat, \"GRAB BAG (Program)\"",
+      "url": "https://stratocat.com.ar/stratopedia/280.htm",
+      "note": "Describe el globo doble, el horario de los vuelos y la altura de unos 80.000 pies.",
+      "note_en": "Describes the double balloon, the flight schedule and the altitude of about 80,000 feet."
+    }
+  ],
+  "classBasis": {
+    "es": "Tim Printy concluye en SUNlite 6-3 que fue, muy probablemente, un globo de investigación («a probable research balloon»): el dibujo se parece a un globo doble, StratoCat registra un lanzamiento de Grab Bag en Texas ese día y, según la prensa de Denton que él cita, dos aviones lo identificaron como globo. En contra: no hay datos del vuelo; esos globos bajaban de día; a las 21:00, hora de la carta, ningún globo recibía ya luz del Sol; y el observador escribió que las dos bases no sabían qué era.",
+    "en": "Tim Printy concludes in SUNlite 6-3 that it was \"a probable research balloon\": the drawing resembles a double balloon, StratoCat lists a Grab Bag launch in Texas that day and, according to the Denton newspaper he cites, two aircraft identified it as a balloon. Against it: there are no data on the flight; those balloons came down by day; at 9:00 p.m., the time in the letter, no balloon was still in sunlight; and the observer wrote that the two bases did not know what it was.",
+    "source": "Tim Printy, SUNlite 6-3 (2014) · StratoCat, lanzamientos de 1956 · Project Blue Book, expediente 1956-04-6785497 (pp. 1 a 4 del extracto)",
+    "source_en": "Tim Printy, SUNlite 6-3 (2014) · StratoCat, 1956 launches · Project Blue Book, file 1956-04-6785497 (pp. 1 to 4 of the extract)",
+    "url": "http://www.astronomyufo.com/UFO/SUNlite6_3.pdf"
+  },
+  "evidenceReviewed": "2026-12-26"
+}
