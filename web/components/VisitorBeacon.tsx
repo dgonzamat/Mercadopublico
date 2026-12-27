@@ -323,10 +323,14 @@ function visitAlreadyCounted(): boolean {
  * La marca se quita de la barra para que no se propague al copiar la dirección.
  */
 const LANDING_REF_KEY = "uap-landing-ref";
+/** Ruta de entrada, guardada por la misma razón (migración 0014). */
+const LANDING_PATH_KEY = "uap-landing-path";
 function rememberLandingReferrer(): void {
   const clean = stripShareMark(window.location.href);
   if (clean) window.history.replaceState(window.history.state, "", clean);
   try {
+    if (sessionStorage.getItem(LANDING_PATH_KEY) === null)
+      sessionStorage.setItem(LANDING_PATH_KEY, window.location.pathname);
     if (sessionStorage.getItem(LANDING_REF_KEY) === null)
       sessionStorage.setItem(LANDING_REF_KEY, document.referrer || (clean ? SHARED_ORIGIN : ""));
   } catch {
@@ -339,6 +343,20 @@ function landingReferrer(): string {
   } catch {
     return document.referrer ?? "";
   }
+}
+function landingPath(): string {
+  try {
+    return sessionStorage.getItem(LANDING_PATH_KEY) ?? window.location.pathname;
+  } catch {
+    return window.location.pathname;
+  }
+}
+
+/** Celular o tableta frente a computador. El iPad se presenta como un Mac táctil. */
+function deviceKind(): "movil" | "pc" {
+  const { userAgent, maxTouchPoints } = navigator;
+  const touchMac = /Macintosh/.test(userAgent) && maxTouchPoints > 1;
+  return touchMac || /Mobi|Android|iPhone|iPad/i.test(userAgent) ? "movil" : "pc";
 }
 
 function markVisitCounted(): void {
@@ -464,7 +482,12 @@ export function VisitorBeacon() {
           flagDc();
           return;
         }
-        const { error } = await sb.rpc("increment_visit", { cc, ref: landingReferrer() });
+        const { error } = await sb.rpc("increment_visit", {
+          cc,
+          ref: landingReferrer(),
+          entry: landingPath(),
+          dev: deviceKind(),
+        });
         if (error) {
           // Reintento defensivo: si falló (p. ej. red intermitente), se
           // desmarca para que un reload lo reintente.
