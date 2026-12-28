@@ -1,0 +1,202 @@
+{
+  "id": "blemios-ewaipanoma-1595",
+  "num": 864,
+  "name": "Blemios · los hombres sin cabeza que Raleigh situó en el Caura",
+  "seoTitle": "Blemios: los hombres sin cabeza de Raleigh en Venezuela",
+  "name_en": "Blemmyes · the headless men Raleigh placed on the Caura River",
+  "seoTitle_en": "Blemmyes: Raleigh's headless men on the Orinoco",
+  "seoDescription": "Walter Raleigh trajo del Orinoco en 1595 la noticia de los ewaipanoma, hombres con la cara en el pecho. No vio a ninguno, y la figura ya estaba en Plinio.",
+  "seoDescription_en": "In 1595 Walter Raleigh brought back from the Orinoco news of the Ewaipanoma, men with faces in their chests. He never saw one, and headless men were already in Pliny.",
+  "year_start": 1595,
+  "country": "VE",
+  "country_name": "Venezuela",
+  "flag": "🇻🇪",
+  "location": {
+    "lat": 7.63,
+    "lng": -64.85,
+    "place": "Río Caura, afluente del Orinoco, Venezuela",
+    "place_en": "Caura River, a tributary of the Orinoco, Venezuela",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "posteriorCripto": {
+    "ordinaria": 0.95,
+    "fraude": 0.02,
+    "no_catalogada": 0,
+    "extraterrestre": 0,
+    "interdimensional": 0,
+    "indet": 0.03
+  },
+  "probability": 3,
+  "cryptidClass": "ordinaria",
+  "cryptid": "blemios",
+  "summary": "En 1595 el inglés Walter Raleigh remontó el Orinoco en busca de El Dorado y volvió con noticias de los ewaipanoma, un pueblo del río Caura que tendría los ojos en los hombros y la boca en el pecho. Se lo contó el hijo de un jefe indígena, y un español dijo haber visto a muchos. Raleigh lo creyó, pero escribió que él no vio a ninguno. Los blemios, hombres sin cabeza, ya figuraban en Plinio, quince siglos antes. En 1633 un geógrafo de Leiden recogió otra versión: eran personas con la cabeza muy hundida entre los hombros.",
+  "summary_en": "In 1595 the Englishman Walter Raleigh went up the Orinoco looking for El Dorado and came back with news of the Ewaipanoma, a people of the Caura River said to have eyes in their shoulders and mouths in their chests. The son of an Indigenous chief told him about them, and a Spaniard claimed to have seen many. Raleigh believed it, but wrote that he saw none himself. Headless men called Blemmyes were already in Pliny, fifteen centuries earlier. In 1633 a geographer from Leiden reported another version: they were people whose heads were sunk deep between their shoulders.",
+  "patterns": [],
+  "category": "cryptid",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/blemios-ewaipanoma-1595-grabado.jpg",
+      "type": "image",
+      "title": "Los ewaipanoma, dibujados sin haberlos visto, 1599",
+      "title_en": "The Ewaipanoma, drawn by someone who never saw them, 1599",
+      "description": "Lámina plegable del resumen en latín que el editor Levinus Hulsius publicó en Núremberg. Las figuras coinciden con el relato de Raleigh: cara en el pecho, melena entre los hombros y arcos grandes. Se parecen a las de los mapas de Hondius, algo anteriores. No es un retrato del natural.",
+      "description_en": "Fold-out plate from the Latin digest published in Nuremberg by Levinus Hulsius. The figures match Raleigh's account: face in the chest, long hair between the shoulders and large bows. They resemble those on Hondius' slightly earlier maps. It was not drawn from life.",
+      "source": "Levinus Hulsius, Brevis et admiranda descriptio regni Guianae (Núremberg, 1599), John Carter Brown Library, vía archive.org",
+      "source_en": "Levinus Hulsius, Brevis et admiranda descriptio regni Guianae (Nuremberg, 1599), John Carter Brown Library, via archive.org",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/brevisadmirandad00rale"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/blemios-ewaipanoma-1595-raleigh.jpg",
+      "type": "image",
+      "title": "La página de Raleigh sobre los ewaipanoma, 1596",
+      "title_en": "Raleigh's page on the Ewaipanoma, 1596",
+      "description": "Página 70 de la primera edición. Contiene la descripción, el relato del hijo de Topiawari y la frase en que Raleigh admite que no los vio: «for mine owne part I saw them not».",
+      "description_en": "Page 70 of the first edition. It holds the description, the account given by Topiawari's son and the sentence in which Raleigh admits he did not see them: \"for mine owne part I saw them not.\"",
+      "source": "Walter Raleigh, The Discoverie of Guiana (Londres, 1596), p. 70, vía archive.org",
+      "source_en": "Walter Raleigh, The Discoverie of Guiana (London, 1596), p. 70, via archive.org",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/discoverieoflarg00rale"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/blemios-ewaipanoma-1595-portada.jpg",
+      "type": "image",
+      "title": "La portada del librito de Núremberg, 1599",
+      "title_en": "Title page of the Nuremberg booklet, 1599",
+      "description": "Dos figuras sin cabeza y una amazona anuncian el libro. En la carta al lector, Hulsius reconoce que se podría dudar con razón de lo que cuenta, pero lo defiende con autores que cree dignos de fe.",
+      "description_en": "Two headless figures and an Amazon advertise the book. In his letter to the reader, Hulsius grants that one could rightly doubt what it tells, but defends it with authors he considers trustworthy.",
+      "source": "Levinus Hulsius, Brevis et admiranda descriptio regni Guianae (Núremberg, 1599), vía archive.org",
+      "source_en": "Levinus Hulsius, Brevis et admiranda descriptio regni Guianae (Nuremberg, 1599), via archive.org",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/brevisadmirandad00rale"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/blemios-ewaipanoma-1595-laet.jpg",
+      "type": "image",
+      "title": "Cabezas hundidas entre los hombros: Joannes de Laet, 1633",
+      "title_en": "Heads sunk between the shoulders: Joannes de Laet, 1633",
+      "description": "Las líneas sobre el río Caora (Caura) están cerca del final. Hablan de gente con la cabeza tan hundida entre los hombros que muchos creyeron que tenía los ojos en ellos y la boca en el pecho.",
+      "description_en": "The lines on the Caora (Caura) River are near the end. They speak of people whose heads were so sunk between their shoulders that many believed they had their eyes there and their mouths in their chests.",
+      "source": "Joannes de Laet, Novus orbis (Leiden, 1633), p. 655, vía archive.org",
+      "source_en": "Joannes de Laet, Novus orbis (Leiden, 1633), p. 655, via archive.org",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/novusorbisseudes00laet"
+    },
+    {
+      "role": "contexto",
+      "src": "/pursue/blemios-ewaipanoma-1595-nuremberg.jpg",
+      "type": "image",
+      "title": "Un hombre sin cabeza, un siglo antes de Raleigh",
+      "title_en": "A headless man, a century before Raleigh",
+      "description": "Grabado de la Crónica de Núremberg, de 1493. No representa a los ewaipanoma: muestra que la figura ya circulaba en los libros europeos.",
+      "description_en": "Woodcut from the Nuremberg Chronicle of 1493. It does not show the Ewaipanoma: it shows that the figure was already circulating in European books.",
+      "source": "Crónica de Núremberg (1493), vía Wikimedia Commons",
+      "source_en": "Nuremberg Chronicle (1493), via Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Strange_People_-_Headless_(XIIr).jpg"
+    }
+  ],
+  "whatHappened": "Walter Raleigh, cortesano y navegante inglés, salió de Inglaterra el 6 de febrero de 1595 para buscar un imperio rico en oro en la Guayana. El 22 de marzo llegó a la isla de Trinidad y después remontó el Orinoco en botes, por tierras que hoy son de Venezuela. Llegó hasta la desembocadura del Caroní, donde la crecida le cerró el paso.\n\nEn la zona vivía Topiawari, un jefe anciano de la provincia de Aromaia, enemigo de los españoles. Los dos acordaron una alianza. Al partir, Topiawari le entregó a su único hijo para que lo llevara a Inglaterra, y Raleigh dejó a dos de los suyos con él.\n\nAl año siguiente Raleigh publicó en Londres el relato del viaje. Al enumerar los ríos que caen al Orinoco más allá del Caroní llegó al «Caora», el actual Caura. Escribió que allí vivía una nación cuyas cabezas no asoman por encima de los hombros. Se llamaban ewaipanoma. Se decía que tenían los ojos en los hombros, la boca en medio del pecho y una larga melena que les crecía hacia atrás entre los hombros.\n\nSu informante principal fue el hijo de Topiawari. Según él, eran los hombres más fuertes del país y usaban arcos, flechas y mazas tres veces más grandes que los demás. Contó que un año antes de la llegada de los ingleses habían llevado a un prisionero ewaipanoma hasta el borde de Aromaia. Cuando Raleigh pareció dudar, le respondió que entre ellos no era ninguna maravilla.\n\nEl otro testimonio llegó por azar en Cumaná, en la costa del Caribe. Un español, hombre de muchos viajes, le preguntó si había visto a los ewaipanoma y aseguró que él había visto a muchos. Raleigh no quiso dar su nombre para no perjudicarlo. Dijo que tenía fama de hombre de palabra y que Peter Mucheron, comerciante de un barco flamenco que estaba allí, también lo oyó.\n\nRaleigh separó lo que creía de lo que había visto. Admitió que podía tomarse por «a meere fable» (una mera fábula), pero lo dio por cierto porque «todos los niños» de Aromaia y Canuri lo afirmaban. A la vez escribió que no oyó hablar de ellos hasta que ya se había ido, y que él mismo no los vio.\n\nEn 1596 su capitán Lawrence Keymis volvió a la región. Un jefe indígena que lo acompañaba por el Orinoco le habló también de los hombres sin cabeza, con bocas muy anchas en el pecho. Los caribes, le dijo, los llamaban «Chiparemai». Keymis tampoco los vio.",
+  "whatHappened_en": "Walter Raleigh, an English courtier and seafarer, left England on February 6, 1595, to look for an empire rich in gold in Guiana. He reached the island of Trinidad on March 22 and then went up the Orinoco in boats, through lands that are now part of Venezuela. He got as far as the mouth of the Caroní, where the rising water stopped him.\n\nIn that area lived Topiawari, an elderly chief of the province of Aromaia and an enemy of the Spaniards. The two agreed on an alliance. When Raleigh left, Topiawari gave him his only son to take to England, and Raleigh left two of his own people behind.\n\nThe next year Raleigh published his account of the voyage in London. Listing the rivers that flow into the Orinoco beyond the Caroní, he came to the \"Caora,\" today's Caura. A nation lived there, he wrote, whose heads do not appear above their shoulders. They were called Ewaipanoma. They were said to have eyes in their shoulders, mouths in the middle of their chests and long hair growing backward between their shoulders.\n\nHis main informant was Topiawari's son. He said they were the strongest men in the land and used bows, arrows and clubs three times as large as anyone else's. He added that a year before the English arrived, an Ewaipanoma prisoner had been brought to the edge of Aromaia. When Raleigh seemed to doubt it, he answered that it was no wonder among them.\n\nThe other testimony came by chance in Cumaná, on the Caribbean coast. A well-traveled Spaniard asked him whether he had seen the Ewaipanoma and assured him that he himself had seen many. Raleigh would not name him, to avoid doing him harm. He said that the man was known for keeping his word and that Peter Mucheron, a merchant from a Flemish ship trading there, had heard him too.\n\nRaleigh kept what he believed apart from what he had seen. He admitted that it might be thought \"a meere fable,\" but took it as true because \"every child\" in Aromaia and Canuri said so. He also wrote that he did not hear of them until he had already left, and that he did not see them himself.\n\nIn 1596 his captain Lawrence Keymis returned to the region. An Indigenous chief who was traveling with him on the Orinoco also spoke of the headless men, with very wide mouths in their chests. The Caribs, he said, called them \"Chiparemai.\" Keymis did not see them either.",
+  "whyMatters": "Los hombres sin cabeza eran una historia muy antigua cuando Raleigh la oyó. En el siglo V antes de Cristo, el griego Heródoto los puso en Libia, según decían los libios, y los contó entre los seres fabulosos. En el siglo I, el romano Plinio el Viejo escribió que de los «blemios», un pueblo de África, se decía que no tenían cabeza y llevaban la boca y los ojos en el pecho. En la Edad Media, el libro de viajes de John Mandeville los trasladó a unas islas de Asia.\n\nRaleigh conocía ese antecedente y lo usó como argumento: citó a Mandeville y sostuvo que otras noticias de aquel libro, tenidas por fábulas, habían resultado ciertas. Por eso es difícil saber cuánto oyó en el Orinoco y cuánto reconoció de sus lecturas. Además, Raleigh hablaba con los indígenas por medio de un intérprete.\n\nLa historia creció en las imprentas. Los ewaipanoma aparecieron primero en mapas del holandés Jodocus Hondius. En 1599 el editor Levinus Hulsius los puso en la portada de un librito en Núremberg y añadió una lámina con dos de ellos. Admitió que a muchos les parecerían una fábula, pero los defendió con citas de autores antiguos. La historiadora Surekha Davies ha estudiado un ejemplar de un mapa de Hondius en el que un lector del siglo XVII anotó que le parecía inventado, porque ningún holandés los había visto.\n\nLa explicación corriente llegó pronto. En 1633, el geógrafo Joannes de Laet, de Leiden, resumió el viaje de Raleigh y escribió que, según se contaba, los habitantes del Caura tenían la cabeza muy hundida entre los hombros. Por eso, añadió, muchos creyeron que tenían los ojos en los hombros y la boca en el pecho. De Laet no dijo quién lo contaba, así que su versión es razonable, pero no está comprobada.\n\nHacia 1800 el naturalista alemán Alexander von Humboldt oyó en el Orinoco un relato parecido. Los misioneros situaban en los bosques del Sipapo a los indios «rayas», con la boca en el ombligo, y un anciano le aseguró haberlos visto con sus propios ojos. Humboldt anotó que el nombre venía del pez, que tiene la boca en la cara inferior del cuerpo. Llamó a esos relatos fábulas absurdas.\n\nRobert Schomburgk, explorador de la Guayana que reeditó a Raleigh en 1848, lo defendió de la acusación de mentir: había repetido una creencia de los indígenas que seguía viva dos siglos y medio después. No se conoce ningún cuerpo, hueso ni dibujo hecho del natural. Shakespeare aprovechó la imagen en Otelo, donde el protagonista habla de hombres cuyas cabezas crecen bajo los hombros.",
+  "whyMatters_en": "Headless men were a very old story by the time Raleigh heard it. In the 5th century B.C. the Greek writer Herodotus placed them in Libya, on the word of the Libyans, and counted them among the fabulous creatures. In the 1st century the Roman author Pliny the Elder wrote that the Blemmyes, a people of Africa, were said to have no heads and to carry their mouths and eyes in their chests. In the Middle Ages, the travel book of John Mandeville moved them to some islands in Asia.\n\nRaleigh knew that precedent and used it as an argument: he cited Mandeville and held that other reports in that book, once taken for fables, had turned out to be true. That makes it hard to tell how much he heard on the Orinoco and how much he recognized from his reading. Raleigh also spoke with the Indigenous people through an interpreter.\n\nThe story grew in the print shops. The Ewaipanoma first appeared on maps by the Dutchman Jodocus Hondius. In 1599 the publisher Levinus Hulsius put them on the title page of a booklet in Nuremberg and added a plate showing two of them. He granted that many would think them a fable, but defended them with quotations from ancient authors. The historian Surekha Davies has studied a copy of a Hondius map on which a 17th-century reader noted that he thought it was made up, because no Dutchman had ever seen them.\n\nThe ordinary explanation came early. In 1633 the geographer Joannes de Laet, of Leiden, summarized Raleigh's voyage and wrote that the people of the Caura were said to have heads sunk deep between their shoulders. That, he added, was why many believed they had eyes in their shoulders and mouths in their chests. De Laet did not say who told it, so his version is reasonable but unproven.\n\nAround 1800 the German naturalist Alexander von Humboldt heard a similar tale on the Orinoco. Missionaries placed the \"Raya\" Indians, with their mouths at their navels, in the forests of the Sipapo, and an old man assured him he had seen them with his own eyes. Humboldt noted that the name came from the ray, a fish whose mouth is on the underside of its body. He called such stories absurd fables.\n\nRobert Schomburgk, an explorer of Guiana who republished Raleigh's book in 1848, defended him against the charge of lying: he had repeated a belief of the Indigenous people that was still alive two and a half centuries later. There is no known body, bone or drawing made from life. Shakespeare used the image in Othello, whose hero speaks of men whose heads grow beneath their shoulders.",
+  "evidence": [
+    "Raleigh, 1596 (pp. 69-71): sitúa a los ewaipanoma en el río «Caora» y describe ojos en los hombros, boca en medio del pecho y melena hacia atrás. Lo atribuye a lo que le contaron.",
+    "La misma obra (p. 70): «for mine owne part I saw them not, but I am resolued that so many people did not all combine, or forethinke to make the report» (por mi parte no los vi, pero estoy convencido de que tanta gente no se puso de acuerdo para inventar la noticia).",
+    "El hijo de Topiawari, según Raleigh: el prisionero lo capturó un hombre de los iwarawakeri, y los ewaipanoma habían matado en los últimos años a muchos cientos de personas del pueblo de su padre y de pueblos vecinos. La captura habría sido un año antes de la llegada de los ingleses.",
+    "El testigo de Cumaná, según Raleigh (p. 71): un español sin nombre que decía haber visto a muchos. Es el único testigo directo que cita el libro, y su relato solo se conoce por Raleigh.",
+    "Keymis, 1596 (cuadernillo C3): un jefe indígena le confirmó los hombres sin cabeza y dos nombres para ellos, «Chiparemai» y «Ewiapanomos». Al margen menciona a otra gente con cabeza de perro que vivía de día en el mar.",
+    "De Laet, 1633 (p. 655): «capitibus intra humeros ita depressis, ut multi crediderint illos oculos in humeris & os in pectore habere» (con la cabeza tan hundida entre los hombros que muchos creyeron que tenían los ojos en los hombros y la boca en el pecho).",
+    "Hulsius, 1599 (cap. VI): repite a Raleigh, a través del mapa de Hondius, y añade citas de Plinio, san Agustín e Isidoro de Sevilla sobre hombres sin cabeza en Asia y África."
+  ],
+  "evidence_en": [
+    "Raleigh, 1596 (pp. 69-71): places the Ewaipanoma on the \"Caora\" River and describes eyes in the shoulders, a mouth in the middle of the chest and hair growing backward. He attributes it to what he was told.",
+    "The same work (p. 70): \"for mine owne part I saw them not, but I am resolued that so many people did not all combine, or forethinke to make the report.\"",
+    "Topiawari's son, according to Raleigh: the prisoner was taken by a man of the Iwarawakeri, and in recent years the Ewaipanoma had killed many hundreds of his father's people and of neighboring nations. The capture was said to have come a year before the English arrived.",
+    "The witness in Cumaná, according to Raleigh (p. 71): an unnamed Spaniard who said he had seen many of them. He is the only eyewitness the book cites, and his account is known only through Raleigh.",
+    "Keymis, 1596 (signature C3): an Indigenous chief confirmed the headless men to him and gave two names for them, \"Chiparemai\" and \"Ewiapanomos.\" A marginal note mentions other people with heads like dogs who lived in the sea by day.",
+    "De Laet, 1633 (p. 655): \"capitibus intra humeros ita depressis, ut multi crediderint illos oculos in humeris & os in pectore habere\" (with their heads so sunk between their shoulders that many believed they had their eyes in their shoulders and their mouths in their chests).",
+    "Hulsius, 1599 (ch. VI): repeats Raleigh, by way of Hondius' map, and adds quotations from Pliny, Saint Augustine and Isidore of Seville on headless men in Asia and Africa."
+  ],
+  "sources": [
+    {
+      "name": "Walter Raleigh, The Discoverie of the Large, Rich, and Bewtiful Empyre of Guiana (Londres, 1596), pp. 69-71",
+      "name_en": "Walter Raleigh, The Discoverie of the Large, Rich, and Bewtiful Empyre of Guiana (London, 1596), pp. 69-71",
+      "url": "https://archive.org/details/discoverieoflarg00rale",
+      "note": "Primera edición. Fuente de todo el episodio.",
+      "note_en": "First edition. The source for the whole episode."
+    },
+    {
+      "name": "Walter Raleigh, The Discovery of Guiana (texto completo, Project Gutenberg)",
+      "name_en": "Walter Raleigh, The Discovery of Guiana (full text, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2272",
+      "note": "Ortografía modernizada. De aquí salen las fechas del viaje y el acuerdo con Topiawari.",
+      "note_en": "Modernized spelling. Source for the dates of the voyage and the agreement with Topiawari."
+    },
+    {
+      "name": "Lawrence Keymis, A Relation of the Second Voyage to Guiana (Londres, 1596)",
+      "name_en": "Lawrence Keymis, A Relation of the Second Voyage to Guiana (London, 1596)",
+      "url": "https://archive.org/details/relationofsecond00kemy"
+    },
+    {
+      "name": "Levinus Hulsius, Brevis et admiranda descriptio regni Guianae (Núremberg, 1599)",
+      "name_en": "Levinus Hulsius, Brevis et admiranda descriptio regni Guianae (Nuremberg, 1599)",
+      "url": "https://archive.org/details/brevisadmirandad00rale",
+      "note": "En latín. Resumen ilustrado del libro de Raleigh.",
+      "note_en": "In Latin. Illustrated digest of Raleigh's book."
+    },
+    {
+      "name": "Joannes de Laet, Novus orbis seu descriptionis Indiae Occidentalis libri XVIII (Leiden, 1633), p. 655",
+      "name_en": "Joannes de Laet, Novus orbis seu descriptionis Indiae Occidentalis libri XVIII (Leiden, 1633), p. 655",
+      "url": "https://archive.org/details/novusorbisseudes00laet",
+      "note": "En latín. Resume a Raleigh y habla de cabezas hundidas, no ausentes.",
+      "note_en": "In Latin. Summarizes Raleigh and speaks of sunken heads, not missing ones."
+    },
+    {
+      "name": "Robert H. Schomburgk (ed.), The Discovery of the Large, Rich, and Beautiful Empire of Guiana (Hakluyt Society, Londres, 1848), pp. 85-87",
+      "name_en": "Robert H. Schomburgk (ed.), The Discovery of the Large, Rich, and Beautiful Empire of Guiana (Hakluyt Society, London, 1848), pp. 85-87",
+      "url": "https://archive.org/details/discoverylarger00schogoog",
+      "note": "Identifica el «Caora» con el Caura y comenta el origen del relato.",
+      "note_en": "Identifies the \"Caora\" as the Caura and comments on the origin of the story."
+    },
+    {
+      "name": "Alexander von Humboldt, Personal Narrative of Travels to the Equinoctial Regions of America, vol. 2 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/7014",
+      "note": "Los indios «rayas» del Sipapo y el anciano de Carichana. Humboldt no cree necesario que la fábula viajara de los geógrafos antiguos a América: la imaginación, dice, produce figuras parecidas en todas partes.",
+      "note_en": "The \"Raya\" Indians of the Sipapo and the old man of Carichana. Humboldt sees no need for the fable to have traveled from the ancient geographers to America: imagination, he says, produces similar figures everywhere."
+    },
+    {
+      "name": "Plinio el Viejo, Historia natural, libro V, cap. 8 (trad. de Bostock y Riley, Project Gutenberg)",
+      "name_en": "Pliny the Elder, Natural History, Book V, ch. 8 (Bostock and Riley translation, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/57493",
+      "note": "Una nota de los traductores recoge otra explicación: los blemios se arrodillaban e inclinaban la cabeza sobre el pecho al combatir contra la caballería persa.",
+      "note_en": "A translators' note records another explanation: the Blemmyes knelt and bowed their heads to their chests when fighting Persian cavalry."
+    },
+    {
+      "name": "Heródoto, Historias, libro IV, 191 (trad. de Macaulay, Project Gutenberg)",
+      "name_en": "Herodotus, Histories, Book IV, 191 (Macaulay translation, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2707"
+    },
+    {
+      "name": "Surekha Davies, «Walter Ralegh's headless monsters and annotation as thinking» (6 de octubre de 2025)",
+      "name_en": "Surekha Davies, \"Walter Ralegh's headless monsters and annotation as thinking\" (October 6, 2025)",
+      "url": "https://buttondown.com/surekhadavies/archive/walter-raleghs-headless-monsters-and-annotation",
+      "note": "Historiadora de la ciencia. Estudia los mapas de Hondius, la portada de Hulsius y la nota del lector holandés.",
+      "note_en": "Historian of science. Studies Hondius' maps, Hulsius' title page and the Dutch reader's note."
+    }
+  ],
+  "classBasis": {
+    "es": "Joannes de Laet (1633) recoge que los ewaipanoma eran personas con la cabeza tan hundida entre los hombros que muchos creyeron que tenían la cara en el pecho. Humboldt trata los relatos parecidos del Orinoco como fábulas absurdas. En contra: De Laet trabaja a partir del libro de Raleigh y presenta esa versión como algo que se cuenta, sin decir quién. Raleigh citó a un español que aseguraba haber visto a muchos, pero no dio su nombre.",
+    "en": "Joannes de Laet (1633) reports that the Ewaipanoma were people whose heads were so sunk between their shoulders that many believed they had their faces in their chests. Humboldt treats similar tales from the Orinoco as absurd fables. Against it: De Laet works from Raleigh's book and gives this version as something people say, without naming anyone. Raleigh cited a Spaniard who claimed to have seen many, but did not name him.",
+    "source": "Joannes de Laet, Novus orbis (Leiden, 1633), p. 655",
+    "source_en": "Joannes de Laet, Novus orbis (Leiden, 1633), p. 655",
+    "url": "https://archive.org/details/novusorbisseudes00laet"
+  },
+  "evidenceReviewed": "2026-12-28"
+}

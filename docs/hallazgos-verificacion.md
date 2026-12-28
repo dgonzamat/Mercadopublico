@@ -2267,3 +2267,15 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | lehi-pat-roach-1973 | atribución | MEDIA: Eghigian solo aclara que no la acusa de mentir; el jefe de policía era de una localidad cercana | no |
 | lehi-pat-roach-1973 | ausencia | BAJA: Randle no entrevistó a los dos niños; no consta que nadie lo hiciera | no |
 | lehi-pat-roach-1973 | lectura | El lector ciego no corrió (sin credencial en la nube, 26 dic 2026); el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
+| blemios-ewaipanoma-1595 | atribución | MEDIA: De Laet da lo de las cabezas hundidas como algo que se cuenta («tradunt»), no como descripción propia | no |
+| blemios-ewaipanoma-1595 | omisión | MEDIA: la descripción para buscadores daba por hecho que la idea venía de Plinio; Humboldt no cree necesaria esa transmisión | no |
+| blemios-ewaipanoma-1595 | omisión | MEDIA: Hulsius duda del relato y a continuación lo defiende; y los mapas de Hondius son anteriores, no posteriores | no |
+| blemios-ewaipanoma-1595 | atribución | MEDIA: el parecido de la lámina de 1599 es con los mapas de Hondius, no solo con el texto de Raleigh | no |
+| blemios-ewaipanoma-1595 | omisión | MEDIA: «dijo solo que lo conocía Mucheron» omitía que Raleigh lo llama hombre muy honrado y que Mucheron también lo oyó | no |
+| blemios-ewaipanoma-1595 | cifra/hora | MEDIA: «ese mismo año» se leía como 1595; el viaje de Keymis es de 1596 y ya iban por el Orinoco | no |
+| blemios-ewaipanoma-1595 | ausencia | BAJA: «ningún inglés vio al prisionero» y «nadie presentó un cuerpo» no tenían fuente | no |
+| blemios-ewaipanoma-1595 | cifra/hora | BAJA: «muchos cientos» y también de pueblos vecinos | no |
+| blemios-ewaipanoma-1595 | léxico/voz | BAJA: referente ambiguo en «otras de sus noticias» | no |
+| blemios-ewaipanoma-1595 | atribución | BAJA: Raleigh no dice que el hijo de Topiawari le hablara por intérprete | no |
+| blemios-ewaipanoma-1595 | omisión | BAJA: a la versión en español le faltaba «entre los hombros» | no |
+| blemios-ewaipanoma-1595 | lectura | El lector ciego no corrió; el orquestador releyó la prosa en los dos idiomas, sin hallazgos de comprensión | no |
