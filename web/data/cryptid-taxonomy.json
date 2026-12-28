@@ -18,7 +18,8 @@
     { "id": "gigantes", "es": "Gigantes", "en": "Giants", "origin": "giants and giant hoaxes (Wikipedia: Cardiff Giant; Solid Muldoon; Lovelock Cave)" },
     { "id": "gente_pequena", "es": "Gente pequeña", "en": "Little people", "origin": "little people (Wikipedia: Little people (mythology), que incluye el jenglot en su lista)" },
     { "id": "sirenas", "es": "Sirenas y tritones", "en": "Merbeings", "origin": "merbeings (Hall, Coleman y Goudsward, Merbeings, 2023)" },
-    { "id": "criaturas_lenadores", "es": "Criaturas del folclore leñador", "en": "Fearsome critters", "origin": "fearsome critters (Tryon, Fearsome Critters, 1939; Cox, Fearsome Creatures of the Lumberwoods, 1910)" }
+    { "id": "criaturas_lenadores", "es": "Criaturas del folclore leñador", "en": "Fearsome critters", "origin": "fearsome critters (Tryon, Fearsome Critters, 1939; Cox, Fearsome Creatures of the Lumberwoods, 1910)" },
+    { "id": "razas_plinianas", "es": "Razas plinianas", "en": "Plinian races", "origin": "Plinian or monstrous races (Friedman, The Monstrous Races in Medieval Art and Thought, 1981): pueblos fabulosos descritos por Plinio, como los hombres sin cabeza" }
   ],
   "creatures": [
     { "id": "bigfoot", "group": "hominidos", "es": "Bigfoot", "en": "Bigfoot" },
@@ -99,6 +100,7 @@
     { "id": "gato-kellas", "group": "felinos", "es": "Gato de Kellas", "en": "Kellas cat" },
     { "id": "kongamato", "group": "pterosaurios_vivos", "es": "Kongamato", "en": "Kongamato" },
     { "id": "visitante-van-meter", "group": "humanoides_alados", "es": "Visitante de Van Meter", "en": "Van Meter Visitor" },
-    { "id": "monstruo-bear-lake", "group": "lacustres", "es": "Monstruo de Bear Lake", "en": "Bear Lake Monster" }
+    { "id": "monstruo-bear-lake", "group": "lacustres", "es": "Monstruo de Bear Lake", "en": "Bear Lake Monster" },
+    { "id": "blemios", "group": "razas_plinianas", "es": "Blemios (hombres sin cabeza)", "en": "Blemmyes (headless men)" }
   ]
 }
