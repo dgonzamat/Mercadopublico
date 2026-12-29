@@ -1,0 +1,120 @@
+{
+  "id": "guayas-puna-1952",
+  "num": 868,
+  "name": "Isla Puná · tres objetos plateados, vistos desde un buque",
+  "name_en": "Puná Island · three silvery objects seen from a ship",
+  "seoTitle": "Isla Puná 1952: tres objetos sobre la boca del Guayas",
+  "seoTitle_en": "Puná Island 1952: three objects over the Guayas River",
+  "seoDescription": "El 3 de agosto de 1952, un sargento de EE. UU. y un capitán vieron desde un buque tres objetos redondos e inmóviles frente a la isla Puná, en Ecuador.",
+  "seoDescription_en": "On August 3, 1952, a U.S. sergeant and a captain aboard a ship saw three round, motionless objects off Puná Island, Ecuador. No proposed cause is known.",
+  "year_start": 1952,
+  "country": "EC",
+  "country_name": "Ecuador",
+  "flag": "🇪🇨",
+  "location": {
+    "lat": -3.03,
+    "lng": -80.05,
+    "place": "Frente a la isla Puná, golfo de Guayaquil",
+    "place_en": "Off Puná Island, Gulf of Guayaquil",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.57,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.33
+  },
+  "probability": 37,
+  "summary": "A las tres de la tarde del 3 de agosto de 1952, un sargento de la Fuerza Aérea de Estados Unidos y un capitán estaban a bordo del buque Santa Luisa, fondeado frente a la isla Puná, en Ecuador. Vieron en lo alto tres objetos redondos y metálicos, quietos, que reflejaban el Sol. Según el sargento, a los pocos segundos uno bajó en picada y enseguida los perdió de vista a todos. La misión estadounidense en Ecuador consideró fiable al sargento y preparó un informe con un croquis cuatro días después. No se conoce ninguna evaluación del caso ni una causa propuesta.",
+  "summary_en": "At three in the afternoon on August 3, 1952, a U.S. Air Force sergeant and a captain were aboard the ship Santa Luisa, anchored off Puná Island, Ecuador. High overhead they saw three round, metallic objects, motionless and reflecting the Sun. According to the sergeant, within seconds one of them dived, and he soon lost sight of all three. The Air Force mission in Ecuador considered the sergeant reliable and prepared a report with a sketch four days later. There is no known evaluation of the case and no proposed cause.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/guayas-puna-1952-croquis.jpg",
+      "type": "image",
+      "title": "El croquis que acompañaba al informe",
+      "title_en": "The sketch sent with the report",
+      "description": "Arriba, el buque visto de lado con los tres objetos en lo alto. Abajo, el buque visto desde el aire, con la proa al sureste: los objetos quedan entre el oeste y el nor-noroeste. La portada del informe anuncia seis copias de este dibujo.",
+      "description_en": "Top, the ship seen from the side with the three objects high above. Bottom, the ship seen from the air, bow to the southeast: the objects lie between west and north-northwest. The report's cover sheet lists six copies of this drawing.",
+      "source": "Informe IR-60-52 de la misión de la Fuerza Aérea de EE. UU. en Ecuador, copia de Project 1947",
+      "source_en": "Report IR-60-52 of the U.S. Air Force Mission to Ecuador, copy from Project 1947",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/guayas-puna-1952-expediente.pdf",
+      "type": "pdf",
+      "title": "El mensaje, el informe y el croquis",
+      "title_en": "The message, the report and the sketch",
+      "description": "Cinco páginas. Mensaje del Mando Aéreo del Caribe del 8 de agosto de 1952 (pp. 1 y 2), informe del 7 de agosto con el relato del sargento (pp. 3 y 4) y croquis (p. 5). Los nombres de los dos testigos están tachados en el original.",
+      "description_en": "Five pages. Message from the Caribbean Air Command, August 8, 1952 (pp. 1 and 2), report of August 7 with the sergeant's account (pp. 3 and 4) and sketch (p. 5). The names of both witnesses are blacked out in the original.",
+      "source": "Fuerza Aérea de EE. UU., copia reunida por Project 1947",
+      "source_en": "U.S. Air Force, copy gathered by Project 1947",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El domingo 3 de agosto de 1952, el buque estadounidense Santa Luisa estaba fondeado en la boca del río Guayas, la entrada al puerto de Guayaquil. A bordo iban un sargento mayor de la Fuerza Aérea de Estados Unidos y un capitán, cuya institución no consta en los papeles. El sargento pertenecía a la misión que su país mantenía en Ecuador y estaba en Guayaquil en comisión de servicio.\n\nHacia las tres de la tarde, el capitán señaló al sargento tres objetos sobre el buque. Estaban al noroeste, muy altos, a unos 75 grados de elevación, cerca de la vertical. Eran redondos y planos, de color metálico, y reflejaban el Sol, que quedaba un poco más al oeste. No se movían.\n\nSegún el sargento, a los cinco segundos uno de ellos bajó en picada hacia el oeste y giró de vuelta al noroeste. Lo siguió con la mirada y perdió de vista a los otros dos. En otros cinco segundos, también ese desapareció. Cada uno se veía del tamaño de una cabeza de alfiler sostenida con el brazo extendido.\n\nNo podía saber a qué altura estaban, y lo dijo: el tamaño era desconocido porque la altura también lo era. Aun así, calculó que se encontraban a unos 16 kilómetros y que medían unos 15 metros.\n\nEl coronel H. K. Baisley, jefe de la misión, firmó el informe el 7 de agosto. Escribió que el sargento era de confianza y que lo observado merecía investigarse. Al día siguiente, el Mando Aéreo del Caribe, con sede en la Zona del Canal de Panamá, envió un mensaje a Washington, a la base Wright-Patterson, en Ohio, donde se estudiaban estos casos, y a la defensa aérea en Colorado.\n\nEl mensaje da otra versión de algunos detalles. Calcula la observación en un minuto, no en diez segundos. Dice que los tres se separaron: el primero hacia la izquierda, el último hacia la derecha y el del centro hacia el noroeste. Les calcula una velocidad de hasta unos 1.600 kilómetros por hora. No hubo ruido ni estela, el cielo estaba despejado y no se sabía de aviones en la zona.",
+  "whatHappened_en": "On Sunday, August 3, 1952, the U.S. ship Santa Luisa was at anchor in the mouth of the Guayas River, the approach to the port of Guayaquil. Aboard were a U.S. Air Force master sergeant and a captain, whose branch of service the papers do not give. The sergeant belonged to the mission his country kept in Ecuador and was on temporary duty in Guayaquil.\n\nAt about three in the afternoon, the captain pointed out to the sergeant three objects above the ship. They were to the northwest and very high, at an elevation of about 75 degrees, close to straight up. They were round and flat, metallic in color, and they reflected the Sun, which was a little farther to the west. They were not moving.\n\nAccording to the sergeant, after five seconds one of them dived toward the west and turned back to the northwest. He followed it with his eyes and lost sight of the other two. Within another five seconds that one was gone as well. Each looked about the size of a pinhead held at arm's length.\n\nHe could not know how high they were, and he said so: the size was unknown because the altitude was unknown. Even so, he estimated that they were ten miles away and 50 feet across.\n\nColonel H. K. Baisley, the chief of the mission, signed the report on August 7. He wrote that the sergeant was reliable and that what he had seen was worth investigating. The next day the Caribbean Air Command, based in the Panama Canal Zone, sent a message to Washington, to Wright-Patterson Air Force Base in Ohio, where such cases were studied, and to air defense headquarters in Colorado.\n\nThe message gives a different version of some details. It puts the sighting at one minute, not ten seconds. It says the three split up: the first to the left, the last to the right and the center one to the northwest. It estimates their speed at up to 1,000 miles per hour. There was no sound or trail, the sky was clear and no aircraft were known to be in the area.",
+  "whyMatters": "Agosto de 1952 fue un mes de avalancha para la Fuerza Aérea de Estados Unidos: los avistamientos sobre Washington, a finales de julio, habían llenado los periódicos. Este informe llegó de un lugar apartado, con un sargento y un capitán como testigos y papeles redactados en cinco días. Aun así, no se conoce ninguna respuesta.\n\nEn el índice oficial de casos de ese año, la isla Puná figura con la nota «CARD MISSING»: falta la tarjeta donde se escribía la conclusión. Una de las páginas del informe acabó dentro del expediente de Bellefontaine, un caso de Ohio. No es que se considerara inexplicable; no hay constancia de que alguien lo evaluara.\n\nLos propios datos piden cautela. A 75 grados de elevación y a 16 kilómetros de distancia, los objetos habrían estado a unos 15.500 metros de altura, y el informe dice entre 9.000 y 12.000. Un objeto de 15 metros a esa distancia se vería, además, menos de la mitad de grande que una cabeza de alfiler con el brazo extendido. Son cálculos hechos para este caso con las cifras del informe, y muestran que la distancia, el tamaño y la velocidad no se sostienen.\n\nLo que queda es más simple: tres puntos brillantes, casi encima, que parecían quietos y desaparecieron en diez segundos o en un minuto, según el documento. Unas aves grandes que planean al sol, unos globos o unos aviones lejanos pueden dar esa impresión, y nada permite elegir. El relato del picado y el giro encaja mal con un globo. El mensaje dice que no se conocía tráfico aéreo en la zona, pero no cuenta a quién se consultó.\n\nLos dos testigos miraban juntos y solo se conoce el relato de uno. El otro, el capitán que vio primero los objetos, no dejó una declaración conocida. Tampoco se sabe si alguien más en el buque levantó la vista.",
+  "whyMatters_en": "August 1952 was a month of overload for the U.S. Air Force: the sightings over Washington in late July had filled the newspapers. This report came from a remote spot, with a sergeant and a captain as witnesses and paperwork completed within five days. Even so, there is no known reply.\n\nIn that year's official index of cases, Puná Island is listed with the note \"CARD MISSING\": the card on which the conclusion was written is gone. One page of the report ended up inside the file on Bellefontaine, a case from Ohio. The sighting was not judged unexplainable; there is no record that anyone evaluated it.\n\nThe data themselves call for caution. At an elevation of 75 degrees and a distance of ten miles, the objects would have been about 51,000 feet up, and the report says 30,000 to 40,000. A 50-foot object at that distance would also look less than half the size of a pinhead at arm's length. These are calculations made for this case from the report's own figures, and they show that the distance, size and speed do not hold up.\n\nWhat remains is simpler: three bright dots, almost overhead, that seemed still and were gone in ten seconds or in a minute, depending on the document. Large birds soaring in the sun, balloons or distant aircraft can give that impression, and nothing allows a choice among them. The dive and the turn are a poor fit for a balloon. The message says no air traffic was known in the area, but it does not say who was asked.\n\nThe two witnesses were watching together, and only one account is known to survive. The other man, the captain who first noticed the objects, left no known statement. Nor is it known whether anyone else on the ship looked up.",
+  "evidence": [
+    "Informe IR-60-52, fechado el 7 de agosto de 1952 (p. 3 del extracto), sobre un suceso del 3 de agosto. Un recuadro escrito a mano pone «3 June 52», una fecha que contradice al resto de los papeles.",
+    "Relato del sargento (p. 4): «three round flat stationary objects overhead», tres objetos redondos, planos e inmóviles en lo alto. Añade que cada uno se vería como «a pin head held at arm's length».",
+    "Mensaje del 8 de agosto (pp. 1 y 2): formación en escalón a la izquierda, color plateado, «TIME OBSERVED: APPROXIMATELY ONE MINUTE», y dos testigos «UNUSUALLY RELIABLE», inusualmente fiables.",
+    "El mensaje sitúa el buque a 3 grados sur y 80 oeste, junto a la costa sur de la isla Puná, con visibilidad ilimitada y viento en superficie de unas 10 millas por hora hacia el sureste, el rumbo contrario al del último objeto. Añade, igual que el informe, que no se conocía ningún fenómeno meteorológico que explicara lo visto.",
+    "La casilla «Evaluation» del informe está vacía. También lo está la columna de evaluación del índice de 1952, aunque en la misma página otros casos sin tarjeta sí tienen una, como «Aircraft» (avión).",
+    "Según un cálculo hecho para este caso, el Sol estaba a las tres de la tarde al oeste-noroeste y a 47 grados de altura. Concuerda con el relato, que lo pone algo más al oeste que los objetos."
+  ],
+  "evidence_en": [
+    "Report IR-60-52, dated August 7, 1952 (p. 3 of the extract), on an event of August 3. A handwritten box reads \"3 June 52,\" a date that contradicts the rest of the papers.",
+    "The sergeant's account (p. 4): \"three round flat stationary objects overhead.\" He adds that each would appear \"about the size of a pin head held at arm's length.\"",
+    "Message of August 8 (pp. 1 and 2): left echelon formation, silvery color, \"TIME OBSERVED: APPROXIMATELY ONE MINUTE,\" and two witnesses described as \"UNUSUALLY RELIABLE.\"",
+    "The message places the ship at 3 degrees south and 80 west, just off the south shore of Puná Island, with unlimited visibility and a surface wind of about 10 miles per hour toward the southeast, opposite to the last object's course. Like the report, it adds that no known weather condition could explain the sighting.",
+    "The \"Evaluation\" box on the report is empty. So is the evaluation column in the 1952 index, although other cases with missing cards on the same page do have an entry, such as \"Aircraft.\"",
+    "By a calculation made for this case, at three in the afternoon the Sun was in the west-northwest, 47 degrees high. That agrees with the account, which puts it a little farther west than the objects."
+  ],
+  "sources": [
+    {
+      "name": "Project 1947, «UFO Reports, 1952»: mensaje, informe IR-60-52 y croquis de la isla Puná",
+      "name_en": "Project 1947, \"UFO Reports, 1952\": message, report IR-60-52 and sketch, Puná Island",
+      "url": "http://www.project1947.com/fig/1952a.htm",
+      "note": "Archivo privado de documentos oficiales. Reproduce las cinco páginas.",
+      "note_en": "Private archive of official documents. It reproduces all five pages."
+    },
+    {
+      "name": "Project Blue Book, expediente de Bellefontaine (Ohio), p. 14 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, Bellefontaine, Ohio file, p. 14 (U.S. National Archives)",
+      "url": "https://archive.org/details/xxxx-xx-6998302-BELLEFONTAINE-OHIO",
+      "note": "Contiene, mal archivada, la segunda página del informe de Ecuador.",
+      "note_en": "Contains the second page of the Ecuador report, misfiled."
+    },
+    {
+      "name": "Project Blue Book, índice de casos de 1952, p. 28 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, index of 1952 cases, p. 28 (U.S. National Archives)",
+      "url": "https://archive.org/details/ProjectBlueBookIndexes",
+      "note": "Lista «Puna Island, Ecuador (CARD MISSING)» el 3 de agosto.",
+      "note_en": "Lists \"Puna Island, Ecuador (CARD MISSING)\" on August 3."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna fuente propone una causa: la casilla de evaluación del informe está vacía y falta la tarjeta del caso. Las cifras de distancia, altura y tamaño no concuerdan entre sí, y lo que queda es una observación de un minuto o menos hecha por dos personas juntas. La falta de causa no prueba que no fuera ordinaria: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+    "en": "No source proposes a cause: the report's evaluation box is empty and the case card is missing. The figures for distance, height and size do not agree with one another, and what remains is a sighting of a minute or less by two people together. The lack of a cause does not prove it was not an ordinary one: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+    "source": "Informe IR-60-52 (pp. 3 y 4 del extracto) · índice de Project Blue Book de 1952, p. 28 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Report IR-60-52 (pp. 3 and 4 of the extract) · Project Blue Book 1952 index, p. 28 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+  },
+  "evidenceReviewed": "2026-12-29"
+}

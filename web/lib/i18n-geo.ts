@@ -71,6 +71,7 @@ const COUNTRY_EN: Record<string, string> = {
   Paraguay: "Paraguay",
   Perú: "Peru",
   Portugal: "Portugal",
+  "República Dominicana": "Dominican Republic",
   "Puerto Rico, EE.UU.": "Puerto Rico, U.S.",
   "Reino Unido": "United Kingdom",
   Rusia: "Russia",

@@ -517,6 +517,7 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "santo-domingo-los-rios-1978": "las únicas imágenes conocidas son las de Stendek 38 (1979) y las revistas que lo copiaron, con derechos; no se conoce foto, parte oficial ni prensa del suceso; archive.org seco; Commons y Openverse no respondieron por límite de consultas (29 dic 2026)",
   "lehi-pat-roach-1973": "los tres dibujos de Roach y las fotos de 1975 son de los libros y el blog de Randle, con derechos; el parte policial no se ha publicado; archive.org y la hemeroteca digital de Utah secos; Commons y Openverse no respondieron por límite de consultas (26 dic 2026)",
   "uruguay-luces-starlink-2026": "las fotos y videos de los vecinos son de prensa y redes, sin licencia libre; el resumen de la Fuerza Aérea solo se conoce por la prensa; Commons sin resultados (26 dic 2026)",
   "jenglot-2009": "las figuras del artículo son © Penerbit USM («For permission, please email»), sin licencia libre, y no muestran los jenglots enteros; las fotos de prensa y blogs no tienen licencia; Commons y Openverse sin resultados (22 dic 2026)",
