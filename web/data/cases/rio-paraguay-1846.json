@@ -1,0 +1,126 @@
+{
+  "id": "rio-paraguay-1846",
+  "num": 867,
+  "name": "Río Paraguay · un marino ve un globo de luz y su estela",
+  "name_en": "Paraguay River · an officer sees a globe of light and its trail",
+  "seoTitle": "Río Paraguay 1846: el globo luminoso de Augusto Leverger",
+  "seoTitle_en": "Paraguay River 1846: Augusto Leverger's luminous globe",
+  "seoDescription": "El 5 de julio de 1846, un oficial de la Armada de Brasil vio en el río Paraguay un globo de luz que dejó una faja brillante durante 25 minutos.",
+  "seoDescription_en": "On July 5, 1846, a Brazilian naval officer on the Paraguay River saw a globe of light that left a bright band in the sky for 25 minutes.",
+  "year_start": 1846,
+  "country": "PY",
+  "country_name": "Paraguay",
+  "flag": "🇵🇾",
+  "location": {
+    "lat": -27.22,
+    "lng": -58.54,
+    "place": "Río Paraguay, cerca de su unión con el Paraná",
+    "place_en": "Paraguay River, near its junction with the Paraná",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "posterior": {
+    "mundano_natural": 0.86,
+    "humana_clasificada": 0,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.13
+  },
+  "probability": 14,
+  "summary": "Al anochecer del 5 de julio de 1846, el capitán Augusto Leverger, de la Armada de Brasil, vio desde el río Paraguay un globo luminoso que cruzó el cielo en un instante. Dejó una faja de luz con tres cuerpos tan brillantes como la Luna llena, que se fueron aplastando y borrando durante 25 minutos. En Asunción, a unos 230 kilómetros, el representante de Brasil también lo vio, en otra dirección. Leverger comparó los dos rumbos y calculó que había ocurrido dentro de la atmósfera. La descripción encaja con la estela de un gran meteoro.",
+  "summary_en": "At nightfall on July 5, 1846, Commander Augusto Leverger of the Brazilian Navy saw from the Paraguay River a luminous globe that crossed the sky in an instant. It left a band of light holding three bodies as bright as a full Moon, which flattened and faded over 25 minutes. In Asunción, about 140 miles away, Brazil's envoy saw it too, in a different direction. Leverger compared the two bearings and worked out that it had taken place inside the atmosphere. The description fits the trail of a large meteor.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/rio-paraguay-1846-diario.jpg",
+      "type": "image",
+      "title": "El diario de Leverger, 5 de julio de 1846",
+      "title_en": "Leverger's journal, July 5, 1846",
+      "description": "Página 185 de la revista del instituto histórico de Brasil, que publicó el diario en 1862. La anotación de la noche empieza en «Observei esta noite», justo después de la de la tarde.",
+      "description_en": "Page 185 of the journal of Brazil's historical institute, which published the diary in 1862. The night entry begins at \"Observei esta noite,\" right after the afternoon one.",
+      "source": "Revista do Instituto Historico e Geographico Brazileiro, tomo 25 (1862), p. 185",
+      "source_en": "Revista do Instituto Historico e Geographico Brazileiro, vol. 25 (1862), p. 185",
+      "license": "Dominio público"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/rio-paraguay-1846-diario-2.jpg",
+      "type": "image",
+      "title": "El final de la anotación, con el cálculo de la distancia",
+      "title_en": "The end of the entry, with the distance calculation",
+      "description": "Página 186. Leverger explica en qué dirección lo vio el representante de Brasil en Asunción y concluye que ocurrió en la atmósfera, a 59 leguas de esa ciudad.",
+      "description_en": "Page 186. Leverger explains in which direction Brazil's envoy saw it from Asunción and concludes that it took place in the atmosphere, 59 leagues from that city.",
+      "source": "Revista do Instituto Historico e Geographico Brazileiro, tomo 25 (1862), p. 186",
+      "source_en": "Revista do Instituto Historico e Geographico Brazileiro, vol. 25 (1862), p. 186",
+      "license": "Dominio público"
+    }
+  ],
+  "whatHappened": "En junio de 1846, el capitán de fragata Augusto Leverger mandaba la pequeña fuerza naval de Brasil destacada en Asunción. El encargado de negocios brasileño, José Antônio Pimenta Bueno, le pidió que terminara de reconocer el río Paraguay hasta su unión con el Paraná. Salió el 29 de junio con dos cañoneras, la Dezoito de Julho y la Vinte e Três de Fevereiro, y llevó un diario de rumbos, distancias, temperaturas y latitudes.\n\nEl domingo 5 de julio ya volvía río arriba. A las 17:18 fondeó junto a una isla, a unas siete millas de la confluencia, para pasar allí la noche. El cielo estaba limpio y el aire en calma.\n\nA las 17:57 vio «un phenomeno como nunca antes vira», un fenómeno como nunca antes había visto. Un globo luminoso recorrió con rapidez instantánea un arco de unos 30 grados hacia el norte-noroeste, casi en vertical. Detrás quedó una faja de luz de cinco o seis grados de largo, unas diez veces el ancho de la Luna. Estaba baja, a unos ocho grados sobre el horizonte.\n\nDentro de la faja se distinguían tres cuerpos, uno encima de otro, mucho más vivos que ella. Igualaban o superaban el brillo de la Luna llena. El del medio era casi circular, el de abajo parecía un trozo de círculo con los bordes quebrados y el de arriba, un cuadrilátero irregular. Más arriba asomaba una línea muy débil en zigzag. Leverger apuntó las medidas a ojo, porque no quiso perder detalle por ir a buscar un instrumento.\n\nEl conjunto fue bajando despacio, como los astros al ponerse. Los tres cuerpos se aplastaron, se apagaron y acabaron pareciendo nubes pequeñas. La faja se inclinó hacia el norte hasta quedar casi horizontal. A los 25 minutos no quedaba nada, y la atmósfera seguía en calma.\n\nDe vuelta en Asunción, Leverger habló con el representante de Brasil y con otras personas que también lo habían visto. El diplomático recordaba la dirección, porque la había fijado con un muro: al oeste-noroeste, y no al norte-noroeste. Con esa diferencia de 45 grados y la posición de los dos lugares, Leverger calculó por trigonometría que el fenómeno había ocurrido en la atmósfera, a 59 leguas de Asunción, unos 328 kilómetros.",
+  "whatHappened_en": "In June 1846, Commander Augusto Leverger led the small Brazilian naval force stationed at Asunción. Brazil's chargé d'affaires, José Antônio Pimenta Bueno, asked him to finish surveying the Paraguay River down to its junction with the Paraná. He left on June 29 with two gunboats, the Dezoito de Julho and the Vinte e Três de Fevereiro, and kept a journal of courses, distances, temperatures and latitudes.\n\nBy Sunday, July 5, he was on his way back upriver. At 5:18 p.m. he stopped beside an island, about seven miles above the junction, to spend the night. The sky was clear and the air calm.\n\nAt 5:57 p.m. he saw \"a phenomenon such as I had never seen before.\" With instantaneous speed, a luminous globe traced an arc of about 30 degrees toward the north-northwest, almost vertical. Behind it was a band of light five or six degrees long, about ten times the width of the Moon. It was low, some eight degrees above the horizon.\n\nThree bodies stood out inside the band, one above another and much brighter than it. They matched or exceeded the brilliance of a full Moon. The middle one was almost circular, the lower one looked like a slice of a circle with broken edges, and the upper one was an irregular four-sided shape. Higher still was a very faint zigzag line. Leverger judged the measurements by eye, because he did not want to miss anything by going for an instrument.\n\nThe whole display sank slowly, like stars setting. The three bodies flattened, dimmed and ended up looking like small clouds. The band tilted toward the north until it was almost horizontal. After 25 minutes nothing was left, and the air was still calm.\n\nBack in Asunción, Leverger spoke with Brazil's envoy and with other people who had seen it too. The diplomat remembered the direction because he had fixed it against a wall: west-northwest, not north-northwest. From that 45-degree difference and the positions of the two places, Leverger worked out by trigonometry that the phenomenon had taken place in the atmosphere, 59 leagues, or about 204 miles, from Asunción.",
+  "whyMatters": "Leverger medía ríos y observaba el Sol para fijar latitudes. Anotó la hora, la dirección y los tamaños, y comparó lo suyo con lo que vio un segundo observador en otro lugar. Con los datos de los dos se puede reconstruir hoy qué ocurrió.\n\nSegún un cálculo hecho para este caso con los dos rumbos, el fenómeno estuvo a unos 330 kilómetros de Leverger y a unos 230 de Asunción. Leverger obtuvo más: sus 59 leguas son unos 328 kilómetros desde esa ciudad. Una faja vista a ocho grados de altura flotaba entonces a unos 55 kilómetros del suelo, o a unos 70 con la cifra de Leverger. No hay nubes corrientes tan arriba, y es una altura propia del polvo que deja un meteoro grande.\n\nLa hora encaja también. El Sol se había puesto hacía unos 40 minutos para quien estaba en el río, pero aún iluminaba lo que hubiera a 55 kilómetros de altura en esa dirección. En diciembre de 2018, la NASA describió algo parecido en el oeste de Estados Unidos: una bola de fuego al anochecer dejó una estela de polvo iluminada por el Sol, que los vientos altos retorcieron durante minutos. La faja que se inclina se parece a eso; la línea en zigzag, en cambio, conservó siempre la misma dirección.\n\nLa lectura tiene un punto débil. Con esos mismos datos, la luz del Sol habría dejado la estela a los pocos minutos, y Leverger la vio durante 25. Hay estelas de meteoros que brillan por sí mismas hasta una hora, aunque suelen ser tenues. Quizá la faja estaba más alta de lo que pareció, o se sumaron las dos cosas.\n\nEl relato se deformó al repetirse. En 1846 lo publicó la gaceta oficial del Imperio de Brasil, que lo presentó como «extraordinario phenomeno meteorologico». Autores posteriores leyeron las 5:57 como una hora de la madrugada, y otros llevaron el suceso a 1844 o a 1866, en plena guerra del Paraguay. Un historiador de Mato Grosso, Paulo Pitaluga Costa e Silva, rechazó en 2012 el meteoro porque un meteoro no hace curvas. Pero el diario pone la anotación después de la de las 17:18 y antes de la del lunes 6. Y la curva es el arco que recorrió en el cielo, no un giro.",
+  "whyMatters_en": "Leverger surveyed rivers and observed the Sun to fix latitudes. He noted the time, the direction and the sizes, and he compared notes with a second observer in another place. With data from both, what happened can be reconstructed today.\n\nBy a calculation made for this case from the two bearings, the phenomenon was about 205 miles from Leverger and about 140 from Asunción. Leverger's own figure was larger: his 59 leagues are about 204 miles from that city. A band seen eight degrees high was therefore floating some 34 miles above the ground, or about 43 using Leverger's figure. No ordinary clouds form that high, and it is a typical height for the dust left by a large meteor.\n\nThe time fits too. The Sun had set about 40 minutes earlier for anyone on the river, but it was still lighting whatever was 34 miles up in that direction. In December 2018, NASA described something similar over the western United States: a fireball at dusk left a trail of dust lit by the Sun, which high-altitude winds twisted for minutes. The tilting band resembles that; the zigzag line, however, kept the same direction throughout.\n\nThe reading has a weak point. On those same figures, sunlight would have left the trail within a few minutes, and Leverger watched it for 25. Some meteor trails glow by themselves for up to an hour, although they are usually faint. Perhaps the band was higher than it looked, or both things were at work.\n\nThe story was distorted as it was repeated. In 1846 it appeared in the official gazette of the Empire of Brazil, which presented it as an \"extraordinary meteorological phenomenon.\" Later authors read 5:57 as an early-morning hour, and others moved the event to 1844 or to 1866, in the middle of the Paraguayan War. In 2012 a historian from Mato Grosso, Paulo Pitaluga Costa e Silva, ruled out a meteor because meteors do not make curves. But the journal places the entry after the one for 5:18 p.m. and before Monday the 6th. And the curve is the arc it traced across the sky, not a turn.",
+  "evidence": [
+    "Diario de Leverger (p. 185): tras la anotación «Tarde, 5 h. 18 m.», escribe «Observei esta noite um phenomeno como nunca antes vira. A's 5 h 57 m estando o céo perfeitamente limpo, calma, Therm. 60°».",
+    "Medidas a ojo, según el diario: faja de 5 o 6 grados de largo; cuerpos de 20 a 25 minutos de arco, algo menos que la Luna; línea en zigzag de 3 minutos de ancho; todo a unos 8 grados sobre el horizonte.",
+    "El trayecto formaba con el horizonte ángulos de 75 y 105 grados, es decir, estaba a solo 15 de la vertical.",
+    "La distancia a Asunción varía según la copia: 59 leguas en la revista de 1862 y 50 en la gaceta de 1846, según la transcripción de Pitaluga. Leverger contaba tres millas por legua (p. 213 del mismo tomo): son unos 328 y 278 kilómetros.",
+    "Según un cálculo hecho para este caso, el Sol se puso hacia las 17:19 en hora solar del lugar y a las 17:57 estaba casi 9 grados bajo el horizonte, hacia el oeste-noroeste. La Luna, iluminada en un 87 %, estaba alta en el este.",
+    "El ancho de un rumbo dado como «norte-noroeste» admite varios grados de error: con esa holgura, la distancia a Leverger va de unos 260 a unos 460 kilómetros."
+  ],
+  "evidence_en": [
+    "Leverger's journal (p. 185): after the entry \"Tarde, 5 h. 18 m.\" (afternoon, 5:18), he writes \"Observei esta noite um phenomeno como nunca antes vira. A's 5 h 57 m estando o céo perfeitamente limpo, calma, Therm. 60°.\"",
+    "Measurements by eye, from the journal: a band 5 or 6 degrees long; bodies 20 to 25 arcminutes across, a little less than the Moon; a zigzag line 3 arcminutes wide; all of it about 8 degrees above the horizon.",
+    "The path made angles of 75 and 105 degrees with the horizon, only 15 degrees from vertical.",
+    "The distance from Asunción varies between copies: 59 leagues in the 1862 journal and 50 in the 1846 gazette, as transcribed by Pitaluga. Leverger counted three nautical miles to the league (p. 213 of the same volume), which gives about 204 and 173 miles.",
+    "By a calculation made for this case, the Sun set at about 5:19 p.m. local solar time and at 5:57 was almost 9 degrees below the horizon, toward the west-northwest. The Moon, 87 percent lit, was high in the east.",
+    "A bearing given as \"north-northwest\" allows for several degrees of error: with that margin, the distance from Leverger ranges from about 160 to about 285 miles."
+  ],
+  "sources": [
+    {
+      "name": "Augusto Leverger, diario del reconocimiento del río Paraguay, Revista do Instituto Historico e Geographico Brazileiro 25 (1862), pp. 177–186",
+      "name_en": "Augusto Leverger, journal of the survey of the Paraguay River, Revista do Instituto Historico e Geographico Brazileiro 25 (1862), pp. 177–186",
+      "url": "https://archive.org/details/instituto-historico-e-geografico-brasileiro-revista_1862_25_2-trimestre",
+      "note": "Fuente principal, en portugués. Incluye las páginas del 29 de junio y del 5 de julio de 1846.",
+      "note_en": "Main source, in Portuguese. Includes the pages for June 29 and July 5, 1846."
+    },
+    {
+      "name": "Paulo Pitaluga Costa e Silva, «Um fenômeno avistado e anotado por Augusto Leverger em 1846», Revista do Instituto Histórico e Geográfico de Mato Grosso 71 (2012), pp. 29–38",
+      "name_en": "Paulo Pitaluga Costa e Silva, \"Um fenômeno avistado e anotado por Augusto Leverger em 1846,\" Revista do Instituto Histórico e Geográfico de Mato Grosso 71 (2012), pp. 29–38",
+      "url": "https://revistaihgmt.com.br/index.php/revistaihgmt/article/view/423",
+      "note": "Transcribe la versión de la gaceta oficial del 26 de noviembre de 1846. Fecha el suceso en junio de 1844 y de madrugada, contra lo que dice el diario. También descarta el meteoro porque el brillo se comparó con el de la Luna y no con el del Sol.",
+      "note_en": "Transcribes the version in the official gazette of November 26, 1846. It dates the event to June 1844 and to early morning, contrary to the journal. It also rules out a meteor because the brightness was compared to the Moon's and not the Sun's."
+    },
+    {
+      "name": "NASA, Watch the Skies, «Fireball Leaves Persistent Train over Western Skies» (20 de diciembre de 2018)",
+      "name_en": "NASA, Watch the Skies, \"Fireball Leaves Persistent Train over Western Skies\" (December 20, 2018)",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2018/12/20/fireball-leaves-persistent-train-over-western-skies",
+      "note": "Suceso comparable; no trata del caso de 1846.",
+      "note_en": "A comparable event; it does not deal with the 1846 case."
+    },
+    {
+      "name": "L. E. Cordonnier y otros, «Not So Fast: A New Catalog of Meteor Persistent Trains» (2024)",
+      "name_en": "L. E. Cordonnier et al., \"Not So Fast: A New Catalog of Meteor Persistent Trains\" (2024)",
+      "url": "https://arxiv.org/abs/2407.18344",
+      "note": "Distingue las estelas que brillan por sí mismas, a veces hasta una hora, de las de polvo iluminadas por el Sol. No trata del caso de 1846.",
+      "note_en": "Distinguishes trails that glow by themselves, sometimes for up to an hour, from dust trails lit by the Sun. It does not deal with the 1846 case."
+    },
+    {
+      "name": "Ronald Maidana Torres, Ovnis en el Paraguay: Radiografía de un fenómeno desconocido (2016), pp. 38–43",
+      "name_en": "Ronald Maidana Torres, Ovnis en el Paraguay: Radiografía de un fenómeno desconocido (2016), pp. 38–43",
+      "note": "Recoge las versiones que lo situaban en 1866, durante la guerra, y las corrige. Duda de que fuera un bólido, porque ninguno dura 25 minutos.",
+      "note_en": "Collects the versions that placed it in 1866, during the war, and corrects them. Doubts that it was a fireball, because none lasts 25 minutes."
+    }
+  ],
+  "classBasis": {
+    "es": "La gaceta oficial de 1846 lo presentó como un fenómeno meteorológico extraordinario, y Leverger calculó que había ocurrido dentro de la atmósfera. La reconstrucción con sus datos apunta a la estela de un meteoro, aunque no se conoce una fuente que lo identifique así: Pitaluga lo rechaza y Maidana lo pone en duda por la duración. Los 25 minutos de duración quedan explicados solo en parte.",
+    "en": "The official gazette of 1846 presented it as an extraordinary meteorological phenomenon, and Leverger worked out that it had taken place inside the atmosphere. A reconstruction from his data points to a meteor trail, although no known source identifies it as such: Pitaluga rejects the idea and Maidana doubts it because of the duration. The 25-minute duration is only partly explained.",
+    "source": "Gazeta Official do Imperio do Brasil, 26 nov 1846, transcrita por Paulo Pitaluga Costa e Silva (2012), p. 33 · diario de Leverger, p. 186",
+    "source_en": "Gazeta Official do Imperio do Brasil, Nov 26, 1846, transcribed by Paulo Pitaluga Costa e Silva (2012), p. 33 · Leverger's journal, p. 186"
+  },
+  "evidenceReviewed": "2026-12-29"
+}

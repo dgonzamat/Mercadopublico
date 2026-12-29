@@ -329,4 +329,6 @@ CASOS_D = {
         "Decenas de vecinos dijeron ver algo enorme y silencioso al anochecer", "Dozens of residents said they saw something huge and silent at dusk"),
     "lehi-pat-roach-1973": (NOCHE, lambda: estrellas(332) + cerro(780, 520, 900, 170, LEJOS) + suelo(510) + casa(330, 560, 300, "#6b6a78") + rect(212, 440, 56, 50, AMBAR) + patrulla(870, 590, 270) + mujer(560, 590, 150, PAPEL) + persona(625, 592, 95, PAPEL) + persona(665, 592, 75, PAPEL),
         "Avisó a la policía de un intruso; dos años después habló de seres", "She reported an intruder; two years later she spoke of beings"),
+    "santo-domingo-los-rios-1978": (NOCHE, lambda: estrellas(333) + luz(770, 262, 26, AZULADA) + cerro(800, 520, 900, 230, LEJOS) + suelo(510) + casa(210, 560, 280, "#6b6a78") + persona(420, 592, 88, PAPEL) + mujer(465, 592, 100, PAPEL) + "".join(poli([(x, 420), (x + 38, 585), (x - 38, 585)], "#c9c5ba", 'opacity="0.85"') + luz(x, 505, 10, c) for x, c in ((690, AMBAR), (800, "#e07a5f"))) + auto(965, 590, 190, GRIS),
+        "Cinco testigos contaron un apagón y dos figuras con luces en la calle", "Five witnesses described a blackout and two figures with lights"),
 }

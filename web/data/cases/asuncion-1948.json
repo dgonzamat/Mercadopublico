@@ -1,0 +1,119 @@
+{
+  "id": "asuncion-1948",
+  "num": 866,
+  "name": "Asunción · un objeto con cola de colores cruza el cielo",
+  "name_en": "Asunción · an object with a colored tail crosses the sky",
+  "seoTitle": "Asunción 1948: «platos voladores» a las siete de la mañana",
+  "seoTitle_en": "Asunción 1948: \"flying saucers\" at seven in the morning",
+  "seoDescription": "El 20 de febrero de 1948, vecinos de tres lugares de Paraguay vieron cruzar un objeto con cola de colores. La Fuerza Aérea de EE. UU. lo creyó un meteoro.",
+  "seoDescription_en": "On February 20, 1948, people in three places in Paraguay saw an object with a colored tail cross the sky. The U.S. Air Force took it for a meteor.",
+  "year_start": 1948,
+  "country": "PY",
+  "country_name": "Paraguay",
+  "flag": "🇵🇾",
+  "location": {
+    "lat": -25.3,
+    "lng": -57.62,
+    "place": "Asunción, Areguá y Villa Hayes",
+    "place_en": "Asunción, Areguá and Villa Hayes",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "meteoro",
+  "posterior": {
+    "mundano_natural": 0.88,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.09
+  },
+  "probability": 10,
+  "summary": "Hacia las siete de la mañana del 20 de febrero de 1948, una vecina de Asunción vio cruzar un objeto ovalado, más grueso por delante, con una cola fina y una estela verde, amarilla y anaranjada. A la misma hora lo describieron un empleado de banco en Areguá y un ganadero cerca de Villa Hayes, siempre de oeste a este. El diario La Tribuna lo publicó como «platos voladores» y el agregado militar de Estados Unidos lo comunicó a Washington. El astrónomo J. Allen Hynek concluyó que fue un meteoro.",
+  "summary_en": "At about seven in the morning on February 20, 1948, a resident of Asunción saw an oval object cross the sky, thicker in front, with a thin tail and a green, yellow and orange wake. At the same hour a bank employee in Areguá and a rancher near Villa Hayes described it too, always moving from west to east. The newspaper La Tribuna reported it as \"flying saucers,\" and the U.S. military attaché passed it on to Washington. The astronomer J. Allen Hynek concluded that it was a meteor.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/asuncion-1948-informe.jpg",
+      "type": "image",
+      "title": "El informe del agregado militar, 26 de febrero de 1948",
+      "title_en": "The military attaché's report, February 26, 1948",
+      "description": "Resumen en inglés de los testimonios que publicó La Tribuna, con el comentario del mayor Samuel J. Skousen al final. La franja negra cubre en esta copia el nombre de la testigo de Asunción, que el propio archivo tacha en otra página.",
+      "description_en": "Summary in English of the statements published by La Tribuna, with Major Samuel J. Skousen's comment at the end. The black bar on this copy covers the name of the witness in Asunción, which the file itself blacks out on another page.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., incidente 119 (p. 2)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, incident 119 (p. 2)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/asuncion-1948-expediente.pdf",
+      "type": "pdf",
+      "title": "Cuatro páginas del expediente, con la evaluación de Hynek",
+      "title_en": "Four pages from the file, with Hynek's evaluation",
+      "description": "Informe del agregado militar (p. 1), extracto que circuló en Washington (p. 2), evaluación de J. Allen Hynek para el proyecto Grudge (p. 3) y ficha del caso (p. 4). El original tiene dieciséis páginas; las demás son formularios que repiten los testimonios y papeles de otro incidente, en Escandinavia.",
+      "description_en": "Military attaché's report (p. 1), digest circulated in Washington (p. 2), J. Allen Hynek's evaluation for Project Grudge (p. 3) and case card (p. 4). The original has sixteen pages; the others are forms repeating the statements and papers on another incident, in Scandinavia.",
+      "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., incidente 119 (pp. 2, 3, 9 y 1)",
+      "source_en": "Project Blue Book (USAF), U.S. National Archives, incident 119 (pp. 2, 3, 9 and 1)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El viernes 20 de febrero de 1948, hacia las siete de la mañana, una vecina del Barrio Obrero, en el sur de Asunción, oyó gritos de admiración de unos niños que jugaban en la calle. Miró hacia donde miraban ellos y vio un objeto ovalado que viajaba de oeste a este. Le pareció extraordinario y muy hermoso, según contó después al diario La Tribuna.\n\nEl objeto era más abultado por delante que por detrás. Terminaba en una cola muy fina, de más o menos un metro a simple vista. De la parte trasera se desprendía una estela de muchos colores: verde, amarillo y anaranjado. La mujer lo siguió con la mirada hasta que lo perdió de vista.\n\nA la misma hora, y según el informe «aproximadamente» en la misma fecha, un empleado del Banco del Paraguay estaba en Areguá, al este de la capital. También vio pasar un cuerpo ovalado de varios colores de oeste a este, y lo tomó por un meteoro. Muchas otras personas lo vieron allí y todas pensaron lo mismo. Más tarde, vecinos de un paraje cercano dijeron que habían visto caer una «estrella» en uno de los cerros, algo más al este.\n\nEl tercer testimonio llegó del Chaco, al otro lado del río Paraguay. Un ganadero estaba con sus peones en una estancia de la zona de Villa Hayes, al norte de Asunción. Vio cruzar un disco de color verde intenso, con un resplandor en los bordes. Calculó que volaba a unos 300 metros de altura, más despacio que un avión y también de oeste a este. Viajeros del interior contaron en Asunción que mucha gente del campo lo había visto y lo creía un fenómeno celeste.\n\nLa Tribuna reunió los relatos el 26 de febrero bajo el título «En torno a la aparición de los “platos voladores”». Concluyó que uno o más podían haber volado sobre Paraguay, sin darlo por probado. Ese mismo día, el agregado militar de Estados Unidos, el mayor Samuel J. Skousen, resumió el artículo en un informe para Washington. Le llamó la atención que coincidieran la fecha y la hora, y sugirió que pudo ser un meteoro pequeño, aunque aclaró que no era especialista.",
+  "whatHappened_en": "At about seven in the morning on Friday, February 20, 1948, a resident of Barrio Obrero, in the south of Asunción, heard shouts of wonder from some children playing in the street. She looked where they were looking and saw an oval object traveling from west to east. It struck her as extraordinary and very beautiful, as she later told the newspaper La Tribuna.\n\nThe object was bulkier in front than behind. It ended in a very thin tail, about three feet long to the naked eye. A wake of many colors streamed from the rear: green, yellow and orange. The woman followed it with her eyes until she lost sight of it.\n\nAt the same hour, and on \"approximately the same date\" according to the report, an employee of the Bank of Paraguay was in Areguá, east of the capital. He too saw an oval body of various colors pass from west to east, and he took it for a meteor. Many other people saw it there and all of them thought the same. Later, residents of a nearby spot said they had seen a \"star\" fall on one of the hills, somewhat farther east.\n\nThe third account came from the Chaco, across the Paraguay River. A rancher was with his laborers at a ranch near Villa Hayes, north of Asunción. He saw a disk of intense green cross the sky, with a glow around its edges. He judged that it was flying about 1,000 feet up, slower than an airplane and also from west to east. Travelers from the interior said in Asunción that many country people had seen it and believed it to be a celestial phenomenon.\n\nLa Tribuna gathered the accounts on February 26 under the headline \"On the Appearance of the 'Flying Saucers.'\" It concluded that one or more might have flown over Paraguay, without calling it proven. That same day the U.S. military attaché, Major Samuel J. Skousen, summarized the article in a report for Washington. He was struck by the matching date and time and suggested that it might have been a small meteor, although he noted that he was no specialist.",
+  "whyMatters": "El caso quedó en los archivos de la Fuerza Aérea de Estados Unidos, que lo registró como tres incidentes: el 119, el 119a y el 119b, uno por cada lugar.\n\nEl astrónomo J. Allen Hynek, asesor de la investigación, revisó los tres para el informe del proyecto Grudge. Reconoció que algunos relatos se contradecían, pero escribió que la mayoría apoyaba «a slow-moving meteor or fireball», un meteoro lento o bola de fuego. Lo puso en la lista de casos con alta probabilidad de ser astronómicos.\n\nHynek escribió que la velocidad y el color apoyaban esa idea. También descartó la altura que dio el ganadero: un objeto visto en una zona tan amplia no podía estar a solo 300 metros. Es un error frecuente: sin una referencia, nadie puede medir a simple vista lo lejos que está una luz en el cielo.\n\nLa forma también encaja. Una cabeza gruesa y una cola que se afina son rasgos habituales de un bólido, un meteoro muy brillante. El Sol ya había salido: estaba a unos 17 grados de altura, según un cálculo hecho para este caso. Un meteoro visible de día tiene que ser excepcional, y eso explica que llamara la atención de tanta gente.\n\nQuedan dos reservas. Nadie anotó cuánto duró, y ese dato distinguiría un meteoro, que cruza en segundos, de algo más lento. Además, todo descansa en lo que publicó un solo diario: no consta que el agregado militar ni la Fuerza Aérea hablaran con los testigos. El recorte que acompañaba al informe falta en la copia publicada; el investigador paraguayo Ronald Maidana lo localizó en el diario y transcribió una parte en 2016. A él no lo convence el meteoro, porque no se conoce un cráter ni figura en los catálogos. Pero la mayoría de los bólidos se deshacen en el aire sin dejar ninguno.",
+  "whyMatters_en": "The case went into the files of the U.S. Air Force, which logged it as three incidents, 119, 119a and 119b, one for each place.\n\nThe astronomer J. Allen Hynek, an adviser to the investigation, reviewed all three for the Project Grudge report. He acknowledged that some accounts contradicted each other, but wrote that most supported \"a slow-moving meteor or fireball.\" He put it on the list of cases with a high probability of being astronomical.\n\nHynek wrote that the speed and the color supported this idea. He also rejected the rancher's figure for the height: an object seen over so wide an area could not be only 1,000 feet away. It is a common mistake: without a reference point, nobody can judge by eye how far away a light in the sky is.\n\nThe shape fits as well. A thick head and a tapering tail are typical of a fireball, a very bright meteor. The Sun was already up, about 17 degrees above the horizon by a calculation made for this case. A meteor visible in daylight has to be exceptional, which explains why so many people noticed it.\n\nTwo reservations remain. Nobody noted how long it lasted, and that detail would separate a meteor, which crosses in seconds, from something slower. And everything rests on what one newspaper published: there is no sign in the file that the attaché or the Air Force spoke to the witnesses. The clipping sent with the report is missing from the published copy; the Paraguayan researcher Ronald Maidana found it in the newspaper and transcribed part of it in 2016. He is not convinced by the meteor, because no crater is known and it appears in no catalog. But most fireballs break up in the air and leave no crater at all.",
+  "evidence": [
+    "Informe del agregado militar, 26 de febrero de 1948: el testigo de Areguá, a diez millas al este de Asunción, «judged to be a meteor», juzgó que era un meteoro, y «all agreed that it was a meteor», todos coincidieron en ello. El extracto que circuló en Washington añade que otros entrevistados «thought it was a machine», lo tomaron por una máquina.",
+    "El mismo informe sitúa Villa Hayes a diez millas al norte-noreste de Asunción y anota para el objeto unos 1.000 pies de altura y una velocidad menor que la de un avión.",
+    "Comentario de Skousen: compara el suceso con un informe anterior, el R-189-47, sobre otro platillo, en el que ningún otro testigo se presentó. Ese informe no está en el expediente.",
+    "Evaluación de Hynek: que el objeto se viera en un área tan amplia implica que el observador que lo puso a 1.000 pies «was in error in his estimate», se equivocó en su cálculo. Sobre otras luces de esos días en Escandinavia, en el mismo expediente, escribió que las colas verdes no son propias de los meteoros típicos.",
+    "Los tres formularios marcan «N/S», no consta, en la duración, el tamaño y la manera de desaparecer.",
+    "La Tribuna, según la transcripción de Maidana, añade que la descripción de la testigo de Asunción coincidía con la de personas que decían haber visto un platillo en Buenos Aires. No da la fecha de esos avistamientos."
+  ],
+  "evidence_en": [
+    "Military attaché's report, February 26, 1948: the witness in Areguá, ten miles east of Asunción, saw an object \"which he judged to be a meteor,\" and \"all agreed that it was a meteor.\" The digest circulated in Washington adds that others interviewed \"thought it was a machine.\"",
+    "The same report places Villa Hayes ten miles north-northeast of Asunción and gives the object an altitude of about 1,000 feet and a speed lower than an airplane's.",
+    "Skousen's comment: he compares the event with an earlier report, R-189-47, about another saucer, for which no other witness came forward. That report is not in the file.",
+    "Hynek's evaluation: that the object was seen over so wide an area implies that the observer who put it at 1,000 feet \"was in error in his estimate.\" On other lights seen that week in Scandinavia, in the same file, he wrote that green tails are \"not characteristic of typical meteors.\"",
+    "All three forms are marked \"N/S,\" not stated, for duration, size and manner of disappearance.",
+    "La Tribuna, as transcribed by Maidana, adds that the Asunción witness's description matched that of people who said they had seen a saucer in Buenos Aires. It gives no date for those sightings."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, incidente 119, Asunción (Paraguay), 20 de febrero de 1948 (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, incident 119, Asunción, Paraguay, February 20, 1948 (U.S. National Archives)",
+      "note": "Dieciséis páginas. No se enlaza el original porque deja leer el nombre de una testigo que él mismo tacha en otra página.",
+      "note_en": "Sixteen pages. The original is not linked because it leaves readable the name of a witness that it blacks out on another page."
+    },
+    {
+      "name": "La Tribuna (Asunción), «En torno a la aparición de los “platos voladores”», 26 de febrero de 1948",
+      "name_en": "La Tribuna (Asunción), \"En torno a la aparición de los 'platos voladores,'\" February 26, 1948",
+      "note": "Transcrito en parte por Ronald Maidana.",
+      "note_en": "Transcribed in part by Ronald Maidana."
+    },
+    {
+      "name": "Ronald Maidana Torres, Ovnis en el Paraguay: Radiografía de un fenómeno desconocido (2016), pp. 48–51",
+      "name_en": "Ronald Maidana Torres, Ovnis en el Paraguay: Radiografía de un fenómeno desconocido (2016), pp. 48–51",
+      "note": "Localizó el artículo de La Tribuna y discute la hipótesis del meteoro.",
+      "note_en": "Located the La Tribuna article and disputes the meteor hypothesis."
+    },
+    {
+      "name": "Última Hora, «Fuerza Área de EEUU investigó avistamientos de ovnis en Paraguay» (4 de junio de 2016)",
+      "name_en": "Última Hora, \"Fuerza Área de EEUU investigó avistamientos de ovnis en Paraguay\" (June 4, 2016)",
+      "url": "https://www.ultimahora.com/fuerza-area-eeuu-investigo-avistamientos-ovnis-paraguay-n997022",
+      "note": "Resumen de prensa del libro de Maidana. Da 300 pies de altura; el informe de 1948 dice unos 1.000.",
+      "note_en": "Press summary of Maidana's book. It gives an altitude of 300 feet; the 1948 report says about 1,000."
+    }
+  ],
+  "classBasis": {
+    "es": "Lo propuso el agregado militar en su informe del 26 de febrero de 1948 y lo concluyó J. Allen Hynek para el proyecto Grudge: un meteoro lento o bola de fuego. Apoyan esa lectura la cola, la opinión de los testigos de Areguá y que tres lugares dieran la misma hora. En contra están la baja altura y la lentitud que calculó un ganadero, y que otros entrevistados creyeron ver una máquina. Nadie anotó la duración.",
+    "en": "The military attaché suggested it in his report of February 26, 1948, and J. Allen Hynek concluded it for Project Grudge: a slow meteor or fireball. The tail, the opinion of the witnesses in Areguá and the same time given in three places support that reading. Against it are the low height and slow speed a rancher estimated, and the fact that others interviewed took it for a machine. Nobody noted the duration.",
+    "source": "Project Blue Book, incidente 119 (pp. 1 y 3 del extracto)",
+    "source_en": "Project Blue Book, incident 119 (pp. 1 and 3 of the extract)"
+  },
+  "evidenceReviewed": "2026-12-29"
+}

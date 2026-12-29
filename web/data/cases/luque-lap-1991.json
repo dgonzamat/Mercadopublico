@@ -1,0 +1,108 @@
+{
+  "id": "luque-lap-1991",
+  "num": 865,
+  "name": "Luque · dos aviones, una torre y un radar siguen una luz",
+  "name_en": "Luque · two aircraft, a tower and a radar track a light",
+  "seoTitle": "Luque 1991: una luz sobre el aeropuerto de Asunción",
+  "seoTitle_en": "Luque 1991: a light over the Asunción airport",
+  "seoDescription": "El 8 de junio de 1991, dos aviones, la torre y el radar del aeropuerto de Asunción señalaron una luz. El informe oficial y lo que había en el cielo.",
+  "seoDescription_en": "On June 8, 1991, two aircraft, the tower and the radar at the Asunción airport reported a light. The official report, and what else was in the sky.",
+  "year_start": 1991,
+  "country": "PY",
+  "country_name": "Paraguay",
+  "flag": "🇵🇾",
+  "location": {
+    "lat": -25.24,
+    "lng": -57.52,
+    "place": "Aeropuerto Silvio Pettirossi, Luque, cerca de Asunción",
+    "place_en": "Silvio Pettirossi Airport, Luque, near Asunción",
+    "precision": "exact"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.68,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.24
+  },
+  "probability": 28,
+  "summary": "La noche del 8 de junio de 1991, un avión de Líneas Aéreas Paraguayas preguntó a Asunción por una luz que tenía delante. Media hora después, el piloto de una avioneta dijo que un objeto luminoso lo escoltaba por la derecha hasta el aeropuerto. El radar mostró una marca junto a la avioneta y un controlador vio la luz desde la torre. El informe oficial de esa noche anota que la marca se fue hacia el oeste-noroeste a una velocidad sorprendente. En esa misma dirección brillaba Venus, según un cálculo con las horas del informe.",
+  "summary_en": "On the night of June 8, 1991, a Líneas Aéreas Paraguayas airliner asked Asunción about a light ahead of it. Half an hour later, the pilot of a light plane said a glowing object was escorting him on his right all the way to the airport. Radar showed a mark beside the plane, and a controller saw the light from the tower. That night's official report says the mark left toward the west-northwest at a surprising speed. Venus was shining in that same direction, by a calculation from the report's times.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/luque-1991-informe.jpg",
+      "type": "image",
+      "title": "El informe oficial de esa noche",
+      "title_en": "That night's official report",
+      "description": "Parte de la Gerencia de Operaciones de la Dirección General de Aeronáutica Civil, del jefe de control de ruta y aproximación al director general, fechado el 8 de junio de 1991. Las horas están en tiempo universal: 22:45 y 23:12 son las 18:45 y las 19:12 de Paraguay. Es la reproducción que publicó Ronald Maidana en su libro de 2016. No muestra firma; la copia que Ramírez obtuvo del Ministerio de Defensa estaba firmada, según él, por Carlos Fireira C.",
+      "description_en": "Report from the Operations Department of Paraguay's civil aviation authority, sent by the head of route and approach control to the director general and dated June 8, 1991. Times are in Universal Time: 22:45 and 23:12 are 6:45 and 7:12 p.m. in Paraguay. This is the reproduction published by Ronald Maidana in his 2016 book. It shows no signature; the copy Ramírez obtained from the Defense Ministry was signed, he wrote, by Carlos Fireira C.",
+      "source": "Dirección General de Aeronáutica Civil (Paraguay), reproducido en Ronald Maidana, Ovnis en el Paraguay (2016), p. 231",
+      "source_en": "Dirección General de Aeronáutica Civil (Paraguay), reproduced in Ronald Maidana, Ovnis en el Paraguay (2016), p. 231",
+      "license": "Documento administrativo oficial de Paraguay"
+    }
+  ],
+  "whatHappened": "El sábado 8 de junio de 1991, al anochecer, un Boeing 707 de Líneas Aéreas Paraguayas (LAP) salió de Asunción hacia Miami. A las 18:45, a unos 280 kilómetros del aeropuerto, su tripulación avisó de un tráfico de frente, más alto y en sentido contrario. El control de Asunción no tenía ningún avión anotado en esa ruta. Preguntó a La Paz, en Bolivia, y allí tampoco sabían nada.\n\nCésar Escobar escuchaba la conversación por radio. Volaba hacia Asunción en un Cessna 210 con dos pasajeros alemanes, desde una granja cercana a Concepción, al norte. Según contó después al investigador Jorge Alfonso Ramírez, el piloto de LAP decía que la luz se movía a su izquierda, subía y bajaba, y que al final pasó por encima del avión.\n\nMinutos más tarde, Escobar vio a su derecha una luz fuerte, blanca azulada. Le pareció ovalada, aunque el brillo no le dejaba distinguir bien la forma. La tuvo cerca unos 25 minutos. Dijo que se acercaba y se alejaba, y que en los acercamientos la aguja de su radiocompás, el instrumento que apunta hacia una emisora, giraba sin sentido.\n\nA las 19:12, cuando el Cessna estaba a unos nueve kilómetros del aeropuerto, el radar mostró una marca a su lado. El operador preguntó a Escobar, que confirmó que un objeto «con luces de navegación» lo venía escoltando desde San Pedro, a unos 130 kilómetros. La marca quedó quieta sobre la cabecera de la pista hasta las 19:20. Entonces, según el informe oficial, se desplazó hacia el oeste-noroeste, con rumbo 300 grados, «a una velocidad sorprendente hasta desaparecer».\n\nEn la torre estaba el controlador Aníbal Gavigán. Avisado por el radar, hizo apagar las luces del campo y subió al techo con binoculares. Contó a Ramírez que vio una luz rojiza inmóvil durante cuatro o cinco minutos, y que después salió una línea amarilla hacia el oeste, en una fracción de segundo y sin ruido. El informe recoge su confirmación: un objeto luminoso que se alejaba hacia el oeste, mucho más rápido que cualquier avión conocido.",
+  "whatHappened_en": "At nightfall on Saturday, June 8, 1991, a Líneas Aéreas Paraguayas (LAP) Boeing 707 left Asunción for Miami. At 6:45 p.m., about 170 miles from the airport, its crew reported traffic ahead, higher up and coming the other way. Asunción control had no aircraft listed on that route. It asked La Paz, in Bolivia, where nobody knew of any either.\n\nCésar Escobar was listening to the exchange on the radio. He was flying to Asunción in a Cessna 210 with two German passengers, from a farm near Concepción, to the north. As he later told the investigator Jorge Alfonso Ramírez, the LAP pilot said the light moved to his left, climbed and dropped, and finally passed over the airliner.\n\nMinutes later, Escobar saw a strong bluish-white light on his right. It looked oval, although the glare kept him from making out its shape. It stayed near him for about 25 minutes. He said it came closer and moved away, and that when it was close the needle of his radio compass, the instrument that points to a transmitter, swung around aimlessly.\n\nAt 7:12 p.m., when the Cessna was about six miles from the airport, radar showed a mark beside it. The operator asked Escobar, who confirmed that an object \"with navigation lights\" had been escorting him since San Pedro, some 85 miles back. The mark stood still over the end of the runway until 7:20. Then, according to the official report, it moved off to the west-northwest, on a heading of 300 degrees, \"at a surprising speed until it disappeared.\"\n\nThe controller in the tower was Aníbal Gavigán. Alerted by radar, he had the airfield lights turned off and climbed to the roof with binoculars. He told Ramírez that he watched a motionless reddish light for four or five minutes, and that a yellow line then shot toward the west in a fraction of a second, without a sound. The report records his confirmation: a luminous object moving away to the west, much faster than any known aircraft.",
+  "whyMatters": "Un informe oficial fechado esa misma noche reúne a dos aviones, una torre y un radar. El documento fija las horas y los rumbos, y con ellos se puede comprobar qué más había en el cielo.\n\nHabía algo muy brillante. Según un cálculo hecho para este caso con las horas del informe, Venus estaba esa noche en el oeste-noroeste, casi en su mayor brillo, con Marte y Júpiter a pocos grados. Para el avión de LAP, que iba hacia el noroeste, quedaba casi de frente, algo a la izquierda y en lo alto. Para Escobar, que volaba hacia el sur, estaba a la derecha. Desde la torre, a las 19:20, se veía en el rumbo 302, y el informe dice que la marca se fue por el 300.\n\nUn planeta parece acompañar a quien se mueve, y no se deja alcanzar. Eso encaja con una luz que escolta a una avioneta durante 25 minutos. No explica todo: Venus no deja en el radar una marca quieta sobre la pista, no pasa por encima de un avión ni desaparece en una línea amarilla. Tampoco se sabe si los testigos veían el planeta además del objeto, y ni Ramírez en 1994 ni el investigador Ronald Maidana en 2016 mencionan Venus.\n\nEl radar es el dato más fuerte y también el menos claro. El informe habla de una «marcación sintética», no guarda la imagen de la pantalla y no dice qué señal la produjo. En una entrevista posterior, Gavigán explicó que ese radar no podía separar dos objetos tan próximos. LAP dijo que los registros del vuelo se habían destruido según sus normas.\n\nLos relatos cambiaron con los años. Escobar habló primero de unos 400 metros de distancia y en 2010 de unos cinco kilómetros al inicio; Gavigán le atribuyó después entre 20 y 30 metros. Escobar describió en 1991 una luz blanca azulada; según Gavigán, en privado le habló de un objeto giratorio de luces verdes y fucsias, sin blanco. En 1991, Gavigán dijo que la miró después del aterrizaje; dos décadas más tarde, que se fue cuando el avión aún estaba a tres kilómetros. Por eso pesa más el informe de esa noche que cualquier entrevista.",
+  "whyMatters_en": "An official report dated that same night brings together two aircraft, a control tower and a radar. The document pins down times and headings, which makes it possible to check what else was in the sky.\n\nThere was something very bright. By a calculation made for this case from the report's times, Venus was in the west-northwest that night, close to its greatest brilliance, with Mars and Jupiter a few degrees away. For the LAP airliner, heading northwest, it was almost dead ahead, slightly to the left and high up. For Escobar, flying south, it was on the right. From the tower at 7:20 p.m. it stood at a bearing of 302 degrees, and the report says the mark left on a heading of 300.\n\nA planet seems to keep pace with a moving observer and can never be caught. That fits a light that escorts a small plane for 25 minutes. It does not explain everything: Venus does not leave a mark standing over the runway on radar, does not pass over an airliner and does not vanish in a yellow line. Nor is it known whether the witnesses saw the planet as well as the object, and neither Ramírez in 1994 nor the researcher Ronald Maidana in 2016 mentions Venus.\n\nThe radar is the strongest piece of evidence and also the least clear. The report speaks of a \"synthetic mark,\" includes no image of the screen and does not say what signal produced it. In a later interview, Gavigán explained that the radar could not separate two objects so close together. LAP said the flight's records had been destroyed under its own rules.\n\nThe accounts changed over the years. Escobar first spoke of a distance of about 1,300 feet, and in 2010 of about three miles at the start; Gavigán later credited him with 65 to 100 feet. In 1991 Escobar described a bluish-white light; according to Gavigán, in private he spoke of a spinning object with green and fuchsia lights and no white. In 1991, Gavigán said he watched it after the landing; two decades later, that it left while the plane was still two miles out. That is why the report from that night carries more weight than any interview.",
+  "evidence": [
+    "Informe de la Gerencia de Operaciones, 8 de junio de 1991. Anotación de las 22:45 UTC (18:45 en Paraguay): el vuelo, escrito «LAP792», a 150 millas náuticas de Asunción, avisa de tráfico «a su frente con desplazamiento contrario a nivel superior». Ramírez escribe que el radar también mostró ese objeto; el informe no lo recoge.",
+    "Anotación de las 23:12 UTC (19:12): «Se detecta en el radar una marcación sintética» a 5 millas náuticas, junto al Cessna. Quedó «estática en la vertical de la cabecera de pista 20 hasta las 2320 UTC» y salió con rumbo 300 grados. Ese horario no cuadra con el artículo de 1994, que pone la llegada de Escobar a las 19:22 y a Gavigán mirando la luz después del aterrizaje.",
+    "El mismo informe describe lo que Escobar tenía a su derecha como «un objeto con luces de navegación», las luces que lleva cualquier avión.",
+    "El número del vuelo no coincide entre las fuentes: 792 en el informe, 702 en el artículo de Ramírez de 1994 y 202 en el libro de Maidana de 2016.",
+    "El copiloto de LAP, el coronel Ángel David Fariña, dijo a Ramírez que vio una luz rojiza y ovalada sobre Filadelfia, en el Chaco. Esa ciudad está a unos 410 kilómetros de Asunción, y el informe sitúa el avión a 278. El comandante no la vio aparecer, porque estaba en el baño.",
+    "El operador de radar José Chávez confirmó a Ramírez que tuvo el objeto en pantalla y que desapareció en una sola vuelta de la antena, de cinco segundos. Gavigán le contó que vio la luz junto a la avioneta en vuelo y después inmóvil sobre el campo, a 600 metros, distancia que según él confirmó el radar.",
+    "Según un cálculo hecho para este caso, Venus (magnitud −4,2) estaba a las 18:45 en el rumbo 307 y a 21 grados de altura vista desde el avión, y a las 19:20 en el 302 y a 13 grados vista desde la torre. Se puso hacia las 20:25."
+  ],
+  "evidence_en": [
+    "Operations Department report, June 8, 1991. Entry for 22:45 UTC (6:45 p.m. in Paraguay): the flight, written \"LAP792,\" 150 nautical miles from Asunción, reports traffic \"ahead of it, moving in the opposite direction at a higher level.\" Ramírez writes that radar showed that object too; the report does not mention it.",
+    "Entry for 23:12 UTC (7:12 p.m.): \"A synthetic mark is detected on radar\" at 5 nautical miles, beside the Cessna. It stayed \"static directly above the threshold of runway 20 until 2320 UTC\" and left on a heading of 300 degrees. That timing conflicts with the 1994 article, which has Escobar arriving at 7:22 p.m. and Gavigán watching the light after the landing.",
+    "The same report describes what Escobar had on his right as \"an object with navigation lights,\" the lights any aircraft carries.",
+    "The flight number differs between sources: 792 in the report, 702 in Ramírez's 1994 article and 202 in Maidana's 2016 book.",
+    "The LAP copilot, Colonel Ángel David Fariña, told Ramírez that he saw a reddish, oval light over Filadelfia, in the Chaco. That town is about 255 miles from Asunción, and the report places the airliner 173 miles away. The captain did not see it appear because he was in the restroom.",
+    "The radar operator José Chávez confirmed to Ramírez that he had the object on his screen and that it vanished within a single five-second turn of the antenna. Gavigán told him that he saw the light next to the plane in flight and then motionless over the field, 600 meters (about 2,000 feet) away, a distance he said the radar confirmed.",
+    "By a calculation made for this case, Venus (magnitude −4.2) stood at a bearing of 307 degrees and 21 degrees high as seen from the airliner at 6:45 p.m., and at 302 degrees and 13 degrees high as seen from the tower at 7:20. It set at about 8:25."
+  ],
+  "sources": [
+    {
+      "name": "Dirección General de Aeronáutica Civil de Paraguay, Gerencia de Operaciones, informe del 8 de junio de 1991",
+      "name_en": "Paraguay's Dirección General de Aeronáutica Civil, Operations Department, report of June 8, 1991",
+      "note": "Reproducido en el libro de Ronald Maidana, p. 231. El original no está publicado en línea por la institución.",
+      "note_en": "Reproduced in Ronald Maidana's book, p. 231. The agency has not published the original online."
+    },
+    {
+      "name": "Jorge Alfonso Ramírez, «UFO Intercepts Aircraft over Paraguay», MUFON UFO Journal 310 (febrero de 1994), pp. 8–10",
+      "name_en": "Jorge Alfonso Ramírez, \"UFO Intercepts Aircraft over Paraguay,\" MUFON UFO Journal 310 (February 1994), pp. 8–10",
+      "url": "https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1994_02.pdf",
+      "note": "Entrevistas de 1991 a Escobar, Gavigán y Fariña. Ramírez representaba en Paraguay a MUFON, una asociación privada de investigación de ovnis.",
+      "note_en": "Interviews from 1991 with Escobar, Gavigán and Fariña. Ramírez represented MUFON, a private UFO research group, in Paraguay."
+    },
+    {
+      "name": "Ronald Maidana Torres, Ovnis en el Paraguay: Radiografía de un fenómeno desconocido (2016), pp. 221–233",
+      "name_en": "Ronald Maidana Torres, Ovnis en el Paraguay: Radiografía de un fenómeno desconocido (2016), pp. 221–233",
+      "note": "Entrevista a Gavigán (escrito «Gabigan») unos veintiún años después, extracto de una entrevista a Escobar publicada en 2010 por el Diario Popular y facsímil del informe.",
+      "note_en": "Interview with Gavigán (spelled \"Gabigan\") some twenty-one years later, an excerpt from a 2010 interview with Escobar in the newspaper Diario Popular, and a facsimile of the report."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "Ni Ramírez ni Maidana, los investigadores del caso, proponen una causa ordinaria. La posición de Venus, según un cálculo con las horas del informe, encaja con la dirección en que miraron las dos tripulaciones y con el rumbo de salida de la marca, pero no explica el radar ni el paso sobre el avión de LAP. La causa ordinaria queda como probable y sin identificar, a la vista de la tasa base: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+    "en": "Neither Ramírez nor Maidana, the case's investigators, proposes an ordinary cause. The position of Venus, by a calculation from the report's times, matches the direction in which both crews were looking and the heading on which the mark left, but it does not explain the radar or the pass over the LAP airliner. An ordinary cause remains likely and unidentified, given the base rate: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+    "source": "Informe de la Gerencia de Operaciones, 8 de junio de 1991 · Ramírez, MUFON UFO Journal 310 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Operations Department report, June 8, 1991 · Ramírez, MUFON UFO Journal 310 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+  },
+  "evidenceReviewed": "2026-12-29"
+}
