@@ -1,0 +1,112 @@
+{
+ "id": "oregon-f15-2017",
+ "num": 901,
+ "name": "Oregón · pilotos ven un avión blanco que nadie identifica",
+ "name_en": "Oregon · airline pilots see a white plane no one can identify",
+ "seoTitle": "Oregón 2017: el avión blanco que los F-15 no hallaron",
+ "seoTitle_en": "Oregon 2017: the white plane F-15s went looking for",
+ "seoDescription": "En octubre de 2017, pilotos de línea siguieron a la vista un avión blanco sin transpondedor sobre Oregón. Despegaron cazas F-15 y no lo hallaron. Qué dicen las grabaciones.",
+ "seoDescription_en": "In October 2017, airline pilots kept sight of a white plane with no transponder over Oregon. F-15 fighters took off and did not find it. What the recordings say.",
+ "year_start": 2017,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 42.94,
+  "lng": -122.1,
+  "place": "Del norte de California al valle de Willamette, Oregón",
+  "place_en": "From Northern California to the Willamette Valley, Oregon",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.56,
+  "humana_clasificada": 0.2,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.19
+ },
+ "probability": 22,
+ "summary": "Una tarde de octubre de 2017, el radar de Oakland detectó a gran velocidad un avión sin transpondedor cerca del límite entre California y Oregón. Desapareció de la pantalla y, durante una media hora, varios pilotos de línea lo siguieron a la vista: grande, blanco, a unos 37.000 pies (11.300 metros). Despegaron cazas F-15 de Portland y no lo encontraron. El mando de defensa aérea confirmó el suceso, y las grabaciones oficiales muestran a los controladores desconcertados. No se conoce ninguna identificación.",
+ "summary_en": "One afternoon in October 2017, radar at the Oakland control center detected a fast plane with no transponder near the California-Oregon line. It dropped off the screen and, for about half an hour, several airline pilots kept it in sight: large, white, at about 37,000 feet. F-15 fighters took off from Portland and did not find it. The air defense command confirmed the incident, and official recordings show puzzled controllers. It has never been publicly identified.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "contexto",
+   "src": "/pursue/oregon-f15-2017-esquema.png",
+   "src_en": "/pursue/oregon-f15-2017-esquema-en.png",
+   "type": "image",
+   "title": "Ilustración · Un avión blanco a lo lejos y los cazas que lo buscan, 2017",
+   "title_en": "Illustration · A distant white plane and the fighters looking for it, 2017",
+   "description": "Siluetas esquemáticas; no reproducen el lugar ni los aviones reales.",
+   "description_en": "Schematic outlines; they do not reproduce the real place or aircraft.",
+   "source": "Dibujo de UAP Codex con los datos de esta ficha",
+   "source_en": "UAP Codex drawing, based on the data on this page"
+  }
+ ],
+ "whatHappened": "Los aviones de línea emiten una señal, la del transpondedor, que los identifica en las pantallas de los controladores. Una tarde de octubre de 2017, el centro de control de Oakland, en California, vio en su radar algo que no la emitía. Estaba cerca del límite con Oregón y, según el controlador, iba «muy rápido, a 37.000» pies (11.300 metros). Nadie contestó por radio.\n\nPrimero iba hacia el sur. Después hizo un giro brusco y tomó rumbo norte, según el relato posterior de ese centro. Se metió entre el tráfico comercial y desapareció del radar. El caso pasó al centro de Seattle, que dirige los vuelos sobre Oregón y tampoco logró verlo en pantalla.\n\nLos controladores pidieron ayuda a las tripulaciones que volaban hacia el norte. Varias dijeron verlo, y la descripción se repitió: un avión blanco, a unos 37.000 pies, demasiado lejos para distinguir el modelo. El sistema que avisa a los pilotos de otros aviones cercanos no lo mostraba. Así lo siguieron durante una media hora y cientos de kilómetros, hacia el valle de Willamette.\n\nLa defensa aérea ya lo buscaba también. De Portland despegaron cazas F-15, que aparecieron en el radar cuando subían hacia el sur. Para entonces el avión debía de estar al norte de la ciudad, según le pareció a la revista The War Zone. Los cazas no encontraron nada. Un controlador comentó por radio que aquello debía de ir en «una especie de modo furtivo».\n\nDespués, el responsable de turno en Seattle llamó a las tripulaciones. El piloto del vuelo 4712 de Southwest dijo que lo tuvo a la vista desde el norte de California hasta que empezó a bajar hacia Portland. «Era un avión blanco y era grande», contó, y probablemente más rápido que el suyo. Llevaba casi 30 años volando reactores y no había visto nada igual. El de United 612 también lo vio, demasiado lejos para distinguir el modelo. La tripulación de SkyWest 3478 dijo haberlo visto y aportó poco más. La de Alaska 525 no llegó a verlo.\n\nEl mismo responsable llamó por último a la oficina de calidad de la FAA, la agencia federal de aviación. «Vaya, qué raro», le respondieron. Le dijeron que lo clasificara como «potencialmente significativo» y que no había un procedimiento para algo así.",
+ "whatHappened_en": "Airliners give off a signal, from a device called a transponder, that identifies them on controllers' screens. One afternoon in October 2017, the Oakland control center in California saw something on its radar that gave off none. It was near the Oregon line and, in the controller's words, was moving \"very fast at 37,000\" feet. No one answered the radio.\n\nAt first it was heading south. Then it made an abrupt turn and went north, according to that center's later account. It merged with airline traffic and dropped off the radar. The matter passed to the Seattle center, which handles flights over Oregon and could not get it on screen either.\n\nControllers asked for help from crews flying north. Several said they could see it, and the description kept coming back the same: a white plane, at about 37,000 feet, too far away to make out the type. The system that warns pilots of other aircraft nearby did not show it. They followed it that way for about half an hour and hundreds of miles, toward the Willamette Valley.\n\nAir defense was already looking for it as well. F-15 fighters took off from Portland and appeared on radar as they climbed to the south. By then, it seemed to The War Zone magazine, the plane should have been north of the city. The fighters found nothing. One controller said over the radio that it must be in \"stealth mode or something.\"\n\nAfterward, the manager on duty in Seattle phoned the crews. The pilot of Southwest 4712 said he had kept it in sight from Northern California until he began his descent into Portland. \"This was a white airplane and it was big,\" he said, and it was probably faster than his own. He had been flying jets for nearly 30 years and had never seen anything like it. The pilot of United 612 had seen it too, from too far away to tell the type. The crew of SkyWest 3478 said they saw it and had little to add. The crew of Alaska 525 never saw it.\n\nThe manager's last call was to the quality assurance office of the FAA, the federal aviation agency. \"Wow, that's weird,\" an official there said. He was told to classify it as \"potentially significant\" and that there was no set procedure for such a thing.",
+ "whyMatters": "Lo que da peso a este caso son las voces. La revista The War Zone obtuvo de la FAA, con la ley de acceso a la información, horas de radio, llamadas telefónicas y datos de radar, y los publicó en febrero de 2018. Antes, el mando de defensa aérea NORAD ya le había confirmado que varias tripulaciones ayudaron a buscar un «avión blanco» y que los F-15 no lo hallaron.\n\nEl radar cuenta menos de lo que parece. Oakland captó el objeto al principio, justo antes de que los pilotos empezaran a verlo. Durante la media hora en que lo vieron, los controladores no lo tuvieron en pantalla. Que las dos cosas fueran la misma es lo más probable, por la altura, el lugar y el momento, pero nadie las observó a la vez.\n\nLa fecha también merece una aclaración. The War Zone sitúa todo hacia las 16:30 del 25 de octubre. Sin embargo, el archivo de radio que enlaza está rotulado con la hora universal, 0:30 del 25, que en Oregón eran las 17:30 del día 24. Las conversaciones empiezan unos 20 minutos después, hacia las 17:50. Las 16:30 del artículo parecen dadas en hora de invierno, que aún no regía. Según ese archivo, todo ocurrió al caer la tarde, pues el Sol se ponía allí pasadas las 18:00.\n\nEsa luz importa. En un foro de pilotos, alguien que dijo ser controlador escribió que las tripulaciones situadas al este no podían ver el avión por el Sol bajo. El mismo mensaje afirmaba que los cazas tardaron entre 25 y 30 minutos en despegar y que fueron en dirección contraria. The War Zone no pudo comprobar quién era.\n\nEn ese foro se habló de un contrabandista rumbo a Canadá y de un aparato militar secreto. La revista vio problemas en las dos ideas: un contrabandista no elegiría la luz del día y una ruta tan transitada, y volar un aparato secreto de día entre aviones de pasajeros sería una elección extraña y preocupante. Ninguna fuente aporta pruebas de una u otra.\n\nTodo lo que contaron los pilotos describe un avión: color, tamaño, altura y una velocidad algo mayor que la de un Boeing 737. El giro brusco y la gran velocidad inicial de los que habló Oakland suenan distintos, y se conocen por lo que dijeron sus controladores. Lo extraño del caso es que un avión grande cruzara así un espacio aéreo vigilado y que nadie haya dicho de quién era.",
+ "whyMatters_en": "The voices are what give this case weight. The War Zone magazine used the Freedom of Information Act to obtain hours of radio traffic, phone calls and radar data from the FAA, and published them in February 2018. Before that, the air defense command, NORAD, had confirmed to the magazine that several crews helped look for a \"white aircraft\" and that the F-15s did not find it.\n\nThe radar says less than it seems to. Oakland picked up the object at the start, just before the pilots began to see it. During the half hour when they had it in view, controllers did not have it on screen. The two were most likely the same thing, given the height, the place and the moment, but no one observed them at the same time.\n\nThe date also needs a clarification. The War Zone puts it all at about 4:30 p.m. on October 25. But the radio file it links to is labeled in universal time, 0:30 on the 25th, which in Oregon was 5:30 p.m. on the 24th. The exchanges begin about 20 minutes in, near 5:50 p.m. The 4:30 in the article appears to be in standard time, which was not yet in effect. By that file, it all happened around sunset, which came there just after 6 p.m.\n\nThat light matters. On a pilots' forum, someone who claimed to be a controller wrote that crews to the east could not see the plane because of the low sun. The same post said the fighters took 25 to 30 minutes to launch and went the wrong way. The War Zone could not verify who the writer was.\n\nPeople on that forum talked of a smuggler bound for Canada and of a secret military aircraft. The magazine saw problems with both ideas: a smuggler would hardly choose daylight and such a busy route, and flying a secret aircraft by day among airliners would be an odd and worrying choice. No source offers proof of either.\n\nEverything the pilots reported describes an airplane: its color, its size, its height and a speed somewhat greater than that of a Boeing 737. The abrupt turn and the high initial speed reported by Oakland sound different, and they are known from what its controllers said. What is strange about the case is that a large plane could cross watched airspace this way and that no one has said whose it was.",
+ "evidence": [
+  "Grabaciones de la FAA publicadas por The War Zone en 2018: el sector 31 de Oakland, que va de Sacramento hasta el límite con Oregón, fue el primero en detectarlo.",
+  "Las mismas grabaciones: el despegue de los F-15 se menciona hacia el minuto 27 del video que une audio y radar, y los cazas aparecen en pantalla en el 33:33, con el nombre de radio «Rock».",
+  "NORAD, a The War Zone (2017): los controladores pidieron a los pilotos ayuda para seguir y quizá identificar un «white aircraft», y los F-15 miraron alrededor sin hallarlo.",
+  "FAA, a The War Zone (2017): respondió que no tenía nada que añadir a la descripción que le envió la revista.",
+  "Piloto de Southwest 4712, por teléfono al responsable de turno: «if it was like a Lear type airframe I probably would not have seen it this clear». Se refería a un reactor privado pequeño.",
+  "Llamada entre los centros de Seattle y Oakland: los dos coincidieron en que había «definitely something out there».",
+  "Hubo desacuerdo sobre quién pidió los cazas. Una funcionaria de la FAA dijo que debía hacerlo la sede central, y el responsable de Seattle respondió que no sabía quién lo había pedido. En una llamada anterior, la cinta se queda muda dos veces cuando le preguntan si pedía ayuda militar; The War Zone no pudo saber si fue un corte de la FAA o una falla.",
+  "En una llamada, los controladores dijeron que la Fuerza Aérea quería una patrulla sobre Battle Ground, al norte de Portland. No está claro si fue antes o después de que los cazas salieran hacia el sur."
+ ],
+ "evidence_en": [
+  "FAA recordings published by The War Zone in 2018: Oakland's Sector 31, which runs from Sacramento to the Oregon line, was the first to detect it.",
+  "The same recordings: the F-15 launch is mentioned at about minute 27 of the video that combines audio and radar, and the fighters appear on screen at 33:33, with the call sign \"Rock.\"",
+  "NORAD, to The War Zone (2017): controllers asked pilots to help track and possibly identify a \"white aircraft,\" and the F-15s looked around without finding it.",
+  "FAA, to The War Zone (2017): it replied that it had nothing to add to the description the magazine had sent.",
+  "Pilot of Southwest 4712, by phone to the manager on duty: \"if it was like a Lear type airframe I probably would not have seen it this clear.\" He meant a small private jet.",
+  "Call between the Seattle and Oakland centers: both agreed there was \"definitely something out there.\"",
+  "There was disagreement over who asked for the fighters. An FAA official said the request had to come from headquarters, and the Seattle manager answered that he did not know who had made it. In an earlier call the tape goes silent twice when he is asked if he wanted military help; The War Zone could not tell whether the FAA had edited it or it was a glitch.",
+  "In one call, controllers said the Air Force wanted a patrol over Battle Ground, north of Portland. It is not clear whether that came before or after the fighters headed south."
+ ],
+ "sources": [
+  {
+   "name": "Tyler Rogoway, «Airliners And F-15s Involved In Bizarre Encounter With Mystery Aircraft Over Oregon», The War Zone (nov 2017)",
+   "name_en": "Tyler Rogoway, \"Airliners And F-15s Involved In Bizarre Encounter With Mystery Aircraft Over Oregon,\" The War Zone (Nov 2017)",
+   "url": "https://www.twz.com/16079/airliners-and-f-15s-involved-in-bizzare-encounter-with-mystery-aircraft-over-oregon",
+   "note": "Primera noticia: respuestas de NORAD y la FAA, mensajes del foro y enlaces a las grabaciones de radio del sector 14 de Seattle, archivadas con la hora universal. El supuesto controlador atribuía al avión unos 750 nudos (1.390 km/h) y un giro más brusco de lo que soporta uno comercial, dos datos sin confirmar.",
+   "note_en": "First story: replies from NORAD and the FAA, forum posts, and links to radio recordings of Seattle's Sector 14, filed under universal time. The self-described controller credited the plane with about 750 knots and a turn sharper than an airliner could take, both unconfirmed."
+  },
+  {
+   "name": "Tyler Rogoway, «You Need To Hear These FAA Tapes From That Oregon UFO Incident That Sent F-15s Scrambling», The War Zone (feb 2018)",
+   "name_en": "Tyler Rogoway, \"You Need To Hear These FAA Tapes From That Oregon UFO Incident That Sent F-15s Scrambling,\" The War Zone (Feb 2018)",
+   "url": "https://www.twz.com/18473/faa-recordings-deepen-mystery-surrounding-ufo-over-oregon-that-sent-f-15s-scrambling",
+   "note": "Grabaciones y datos de radar entregados por la FAA, con las entrevistas a los pilotos.",
+   "note_en": "Recordings and radar data released by the FAA, with the pilot interviews."
+  },
+  {
+   "name": "Doug Brown, «Report: Radar, Air Traffic Control, Fighter Jets Couldn't Track “Mystery Aircraft” Flying Over Oregon Last Month», Portland Mercury (16 nov 2017)",
+   "name_en": "Doug Brown, \"Report: Radar, Air Traffic Control, Fighter Jets Couldn't Track 'Mystery Aircraft' Flying Over Oregon Last Month,\" Portland Mercury (Nov 16, 2017)",
+   "url": "https://www.portlandmercury.com/?p=187258",
+   "note": "Resumen de la prensa local.",
+   "note_en": "Local press summary."
+  },
+  {
+   "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+   "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente lo identifica ni propone con pruebas una causa. The War Zone recoge las ideas del contrabandista y del avión militar secreto, y ve problemas en las dos. Los pilotos describieron un avión blanco y grande, a la altura y casi a la velocidad de los de línea, sin transpondedor. No hubo radar mientras lo veían. La tasa base apunta a causas corrientes: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales, aunque muchos otros siguen sin resolver. Un vuelo militar propio sigue siendo posible.",
+  "en": "No source identifies it or offers a cause with evidence. The War Zone reports the ideas of a smuggler and a secret military plane, and sees problems with both. The pilots described a large white airplane, at the height and close to the speed of airliners, with no transponder. There was no radar contact while they had it in sight. The base rate points to ordinary causes: AARO closed 174 cases in its 2024 report, all as ordinary objects, though many others remain unresolved. A U.S. military flight remains possible.",
+  "source": "The War Zone (nov 2017 y feb 2018) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+  "source_en": "The War Zone (Nov 2017 and Feb 2018) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

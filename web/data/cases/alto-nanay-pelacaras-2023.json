@@ -1,0 +1,149 @@
+{
+ "id": "alto-nanay-pelacaras-2023",
+ "num": 905,
+ "name": "Alto Nanay · una comunidad ikitu denuncia a los «pelacaras»",
+ "name_en": "Alto Nanay · an Ikitu community reports the \"face peelers\"",
+ "seoTitle": "Pelacaras en Alto Nanay, 2023: qué se denunció y qué se sabe",
+ "seoTitle_en": "Peru's \"face peelers,\" 2023: what was reported and what is known",
+ "seoDescription": "En 2023 los ikitu de Loreto denunciaron ataques de encapuchados que flotaban. La fiscalía apuntó a mineros ilegales, sin mostrar pruebas de cómo volaban.",
+ "seoDescription_en": "In 2023 the Ikitu of Loreto, Peru, reported attacks by hooded figures who floated. Prosecutors pointed to illegal miners but showed no proof of how they flew.",
+ "year_start": 2023,
+ "country": "PE",
+ "country_name": "Perú",
+ "flag": "🇵🇪",
+ "location": {
+  "lat": -3.705,
+  "lng": -73.779,
+  "place": "San Antonio de Pintuyacu, distrito de Alto Nanay, Loreto",
+  "place_en": "San Antonio de Pintuyacu, Alto Nanay district, Loreto",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "luces_tierra",
+ "objectDetail": "persona",
+ "posterior": {
+  "mundano_natural": 0.89,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.1
+ },
+ "probability": 11,
+ "summary": "A fines de julio de 2023, vecinos de San Antonio de Pintuyacu, una comunidad del pueblo ikitu en la Amazonía peruana, denunciaron que desde el día 11 los atacaban de noche encapuchados altos que flotaban y resistían los disparos. Una adolescente fue herida, según la comunidad. Su jefe los llamó extraterrestres; otros, «pelacaras», un temor antiguo en la selva. El 8 de agosto, un fiscal ambiental dijo que era muy probable que fueran mineros ilegales de oro. No se conoce una prueba publicada de que usaran equipos para volar.",
+ "summary_en": "In late July 2023, residents of San Antonio de Pintuyacu, an Ikitu community in the Peruvian Amazon, reported that since the 11th they had been attacked at night by tall hooded figures who floated and withstood gunfire. A teenage girl was hurt, the community said. Their leader called them extraterrestrials; others said \"pelacaras,\" or face peelers, an old fear in the rainforest. On August 8, an environmental prosecutor said it was highly likely they were illegal gold miners. No evidence has been published that they used equipment to fly.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "contexto",
+   "src": "/pursue/alto-nanay-pelacaras-2023-esquema.png",
+   "src_en": "/pursue/alto-nanay-pelacaras-2023-esquema-en.png",
+   "type": "image",
+   "title": "Ilustración · La ronda nocturna de la comunidad junto al río Pintuyacu",
+   "title_en": "Illustration · The community's night watch by the Pintuyacu River",
+   "description": "Siluetas esquemáticas hechas a partir de lo que describieron los vecinos.",
+   "description_en": "Schematic outlines based on what the residents described.",
+   "source": "Dibujo de UAP Codex con los datos de esta ficha",
+   "source_en": "UAP Codex drawing, based on the data on this page"
+  }
+ ],
+ "whatHappened": "San Antonio de Pintuyacu es una comunidad de unas 70 familias del pueblo ikitu, a unas diez horas en bote de la ciudad de Iquitos. Está junto al río Pintuyacu, en el distrito de Alto Nanay, donde desde hace años operan dragas que sacan oro sin permiso.\n\nA fines de julio de 2023, el apu, como se llama allí al jefe de la comunidad, denunció que desde el día 11 personas ajenas los atacaban de noche. No se identificaban y habían visto drones sobre su territorio. La comisaría, dijo, les pedía pruebas antes de ir. «Nadie nos cree», declaró al medio Inforegión. Los hombres hacían rondas cada noche, no hubo clases esa semana y la gente temía salir a buscar alimentos.\n\nEl 1 de agosto, la emisora nacional RPP difundió una descripción que dio la vuelta al mundo. Según el apu, medían unos dos metros y flotaban a un metro del suelo, con calzado redondo y una luz roja en el talón. Tenían la máscara larga y los ojos amarillentos. Contó que él mismo le había disparado dos veces a uno, que «no cae, sino que se eleva y desaparece». «Son extraterrestres estos señores», dijo.\n\nDenunció además que una adolescente había sufrido cortes en un ataque. Un profesor de la comunidad dijo haber presenciado el 29 de julio un intento de llevarse a una menor. Las notas no aclaran si se trata del mismo ataque. La adolescente herida fue atendida en el pueblo. La Dirección Regional de Salud respondió a RPP que no tenía registro de una atención médica por estos ataques.\n\nEn la primera semana de agosto llegaron policías y militares. La República informó que tomaron testimonios y levantaron un acta. Un vecino les dijo que había tenido a uno de frente: «Esconde su rostro. He visto todo el cuerpo flotando». La prefecta de Loreto, que representa al gobierno en la región, contó que el propio apu le había hablado de desconocidos con capuchas negras. Había pasado el caso a la policía y a la fiscalía, y dejó entrever que detrás estaba la minería ilegal.\n\nEl 8 de agosto, el fiscal ambiental Carlos Castro Quintanilla dijo a RPP que era altamente probable que los autores fueran mineros ilegales, brasileños y colombianos. A su juicio, buscaban sembrar miedo para que nadie saliera de casa y así trabajar sin testigos. Según la investigación de la fiscalía, usaban equipos de alta tecnología para atemorizar. El fin de semana anterior, la Marina se había enfrentado a tiros con mineros en otras dos localidades, Pucaurco y Alvarenga.",
+ "whatHappened_en": "San Antonio de Pintuyacu is a community of about 70 families of the Ikitu people, some ten hours by boat from the city of Iquitos. It lies on the Pintuyacu River, in the district of Alto Nanay, where dredges have been taking gold illegally for years.\n\nIn late July 2023 the apu, as a community leader is called there, reported that outsiders had been attacking them at night since the 11th. They did not identify themselves, and drones had been seen over community land. The police station, he said, wanted proof before going there. \"Nobody believes us,\" he told the news outlet Inforegión. The men stood watch every night, there was no school that week, and people were afraid to go out for food.\n\nOn August 1 the national radio network RPP aired a description that went around the world. According to the apu, they were about two meters (six and a half feet) tall and floated a meter off the ground, with round footwear and a red light at the heel. They had long masks and yellowish eyes. He said he had shot one of them twice himself, and that it \"doesn't fall, it rises and disappears.\" \"These gentlemen are extraterrestrials,\" he said.\n\nHe also reported that a teenage girl had been cut in an attack. A teacher in the community said that on July 29 he had witnessed an attempt to carry off a girl. The reports do not make clear whether this was the same attack. The injured girl was treated in the village. The regional health office told RPP it had no record of medical care for anyone hurt in these attacks.\n\nIn the first week of August, police and military personnel arrived. The newspaper La República reported that they took statements and drew up a written record. One resident told them he had come face to face with one: \"He hides his face. I have seen the whole body floating.\" The prefect of Loreto, who represents the national government in the region, said the apu himself had told her of strangers in black hoods. She had passed the case to the police and prosecutors, and she hinted that illegal mining was behind it.\n\nOn August 8 the environmental prosecutor Carlos Castro Quintanilla told RPP it was highly likely that those responsible were illegal miners from Brazil and Colombia. In his view, they wanted to spread fear so that no one would leave home and they could work without witnesses. According to the prosecutors' investigation, they used high-tech equipment to frighten people. The previous weekend the Navy had exchanged fire with miners in two other places, Pucaurco and Alvarenga.",
+ "whyMatters": "De aquí salió el titular de los «mineros con mochilas voladoras». Quien habló de «jetpacks» en la entrevista de RPP fue el profesor, que dijo haberlos encontrado en Google a partir de lo que contaban la joven y otros vecinos. El fiscal, en esa misma nota, solo menciona equipos de alta tecnología; otros medios le atribuyeron la frase a él o a la policía. No se conoce un equipo decomisado ni una imagen que lo muestre. El medio Futurism recordó que son aparatos muy ruidosos, caros y de alto consumo. Dos vecinos describieron, en cambio, una silueta que volaba en silencio, en un video que difundió el ufólogo brasileño Rony Vernet.\n\nHay que separar tres cosas. Lo denunciado es un acoso nocturno con una menor herida, contado por varias personas de la comunidad y recogido en un acta que no se ha publicado. Lo que afirmó la fiscalía es una probabilidad sobre los autores. Lo comprobado es menos: que la minería ilegal armada actúa en la zona. A mediados de agosto no había detenidos ni sospechosos con nombre, según la revista Vice.\n\nLa comunidad tampoco quedó conforme. En otro video difundido por Vernet, vecinos con carteles dicen que solo había llegado la policía a tomar testimonios y que ningún fiscal había ido, según los subtítulos que transcribe el foro Metabunk. El portal Actualidad Ambiental, en cambio, publicó que personal de la fiscalía sí había viajado.\n\nLa palabra «pelacaras» tiene historia propia. Un artículo de la revista Caretas la describe como una figura que reaparece en la selva en momentos de tensión: forasteros altos, con trajes que resisten las escopetas, que llegan de noche para quitar órganos o la piel del rostro. Es un relato que advierte de peligros reales. Los relatos corrían ese mes por otros lugares: en Padre Cocha, en el bajo Nanay, se difundió la captura de dos «pelacaras» con un niño, y no se constató que faltara ningún menor.\n\nEse miedo compartido puede haber dado forma a lo que se veía de noche, sin que por eso el peligro fuera imaginario. En enero de 2024, atacantes armados dispararon contra vigilantes de Seis Hermanos, otra comunidad del Pintuyacu, que revisaban los botes para frenar a los mineros. En julio de 2025, la fiscalía aún desmantelaba campamentos en Alto Nanay. Quién entró de noche en San Antonio sigue sin respuesta pública.",
+ "whyMatters_en": "This is where the headline about \"miners with jetpacks\" came from. In RPP's interview, the person who spoke of jetpacks was the teacher, who said he had found them on Google based on what the girl and other residents described. In that same report the prosecutor mentions only high-tech equipment; other outlets put the phrase in his mouth or in that of the police. No seized device is known, nor any image showing one. The news site Futurism noted that they are very loud, expensive, and burn a lot of fuel. Two residents, by contrast, described a figure flying in silence, in a video shared by the Brazilian ufologist Rony Vernet.\n\nThree things need to be kept apart. What was reported is harassment at night that left a girl hurt, told by several people in the community and set down in a record that has not been published. What the prosecutor stated is a likelihood about who did it. What has been established is less: that armed illegal miners operate in the area. By mid-August there had been no arrests and no named suspects, according to Vice magazine.\n\nThe community was not satisfied either. In another video shared by Vernet, residents holding signs say that only the police had come, to take statements, and that no prosecutor had been there, according to the subtitles transcribed on the forum Metabunk. The news site Actualidad Ambiental, on the other hand, reported that staff from the prosecutor's office did make the trip.\n\nThe word \"pelacaras\" has a history of its own. An article in the magazine Caretas describes a figure that returns to the rainforest in times of tension: tall outsiders, in suits that withstand shotguns, who come at night to take organs or the skin of the face. It is a story that warns of real dangers. Such stories were spreading elsewhere that month: in Padre Cocha, on the lower Nanay, word went around that two \"pelacaras\" had been caught with a child, and no child was found to be missing.\n\nThat shared fear may have shaped what people saw at night, which does not make the danger imaginary. In January 2024, armed attackers fired on volunteer guards from Seis Hermanos, another community on the Pintuyacu, who were checking boats to hold back the miners. In July 2025 prosecutors were still taking down camps in Alto Nanay. Who came into San Antonio at night still has no public answer.",
+ "evidence": [
+  "Inforegión, en El Búho (31 de julio de 2023): el apu denuncia ataques desde el 11 de julio, drones sobre el territorio y falta de respuesta de la comisaría de Santa María de Nanay. Aún no habla de extraterrestres.",
+  "RPP (1 de agosto de 2023): el apu describe figuras plateadas, como blindadas, y dos disparos sin efecto. A la prefecta le habló, en cambio, de capuchas negras. La emisora recoge otras versiones locales: «pelacaras», drones, narcotráfico o traficantes de terrenos.",
+  "La República (3 de agosto de 2023): policías y militares levantaron un «acta de constatación» tras oír a los vecinos. Según ese diario, los militares eran del Ejército; RPP dice que eran de la Marina.",
+  "Radio La Voz de la Selva (7 de agosto de 2023): la prefecta pidió fotos y testigos, y envió oficios a la policía y al Ministerio Público. Mencionó denuncias parecidas en San Regis, San Roque, Bagazán y Zungarococha.",
+  "Fiscalía ambiental de Loreto, por RPP (8 de agosto de 2023): «altamente probable» que fueran mineros. En lo que iba del año había destruido 110 dragas y 10 campamentos.",
+  "Actualidad Ambiental (5 de marzo de 2024): al menos tres ataques con armas de fuego en operativos en Alto Nanay en los meses anteriores, y unas cinco dragas en el Pintuyacu."
+ ],
+ "evidence_en": [
+  "Inforegión, in El Búho (July 31, 2023): the apu reports attacks since July 11, drones over community land, and no response from the Santa María de Nanay police station. He does not yet speak of extraterrestrials.",
+  "RPP (August 1, 2023): the apu describes silver figures that looked armored, and two shots that had no effect. To the prefect, however, he spoke of black hoods. The station reports other local versions: \"pelacaras,\" drones, drug trafficking, or land traffickers.",
+  "La República (August 3, 2023): police and military personnel drew up a record of findings after hearing the residents. That paper says the soldiers were Army; RPP says Navy.",
+  "Radio La Voz de la Selva (August 7, 2023): the prefect asked for photos and witnesses, and wrote to the police and the Public Ministry. She mentioned similar reports in San Regis, San Roque, Bagazán, and Zungarococha.",
+  "Loreto environmental prosecutor's office, via RPP (August 8, 2023): \"highly likely\" that they were miners. So far that year it had destroyed 110 dredges and 10 camps.",
+  "Actualidad Ambiental (March 5, 2024): at least three armed attacks during operations in Alto Nanay in the preceding months, and some five dredges on the Pintuyacu."
+ ],
+ "sources": [
+  {
+   "name": "Inforegión, «Extraños pretenden invadir territorio de comunidad nativa San Antonio» (El Búho, 31 jul 2023)",
+   "name_en": "Inforegión, \"Strangers seek to invade the territory of the San Antonio native community\" (El Búho, Jul 31, 2023, in Spanish)",
+   "url": "https://elbuho.pe/2023/07/loreto-extranos-pretenden-invadir-territorio-de-comunidad-nativa-san-antonio/"
+  },
+  {
+   "name": "RPP, «“¡Son extraterrestres!”: pobladores loretanos denuncian la presencia de seres extraños que los atacan de noche» (1 ago 2023)",
+   "name_en": "RPP, \"'They're extraterrestrials!': Loreto residents report strange beings attacking them at night\" (Aug 1, 2023, in Spanish)",
+   "note": "Se cita sin enlace para proteger a una menor.",
+   "note_en": "Cited without a link to protect a minor."
+  },
+  {
+   "name": "La República, «“Esconde su rostro”: ciudadanos hablaron con policías y militares sobre “seres extraños” en Loreto» (3 ago 2023)",
+   "name_en": "La República, \"'He hides his face': residents spoke to police and military about 'strange beings' in Loreto\" (Aug 3, 2023, in Spanish)",
+   "url": "https://larepublica.pe/sociedad/2023/08/03/loreto-ciudadanos-dan-testimonio-a-policias-y-militares-sobre-seres-extranos-extraterrestres-pelacara-lrnd-nvb-161415"
+  },
+  {
+   "name": "Radio La Voz de la Selva, «Operadores de minería ilegal estarían detrás de pelacaras» (7 ago 2023)",
+   "name_en": "Radio La Voz de la Selva, \"Illegal mining operators said to be behind the pelacaras\" (Aug 7, 2023, in Spanish)",
+   "url": "https://radiolavozdelaselva.org/2023/08/07/operadores-de-mineria-ilegal-estarian-detras-de-pelacaras/"
+  },
+  {
+   "name": "RPP, «Fiscalía cree probable que mineros ilegales estén detrás de aparición de “seres extraños” en Loreto» (8 ago 2023)",
+   "name_en": "RPP, \"Prosecutors think illegal miners are probably behind the 'strange beings' in Loreto\" (Aug 8, 2023, in Spanish)",
+   "note": "Entrevistas al fiscal y al profesor. Se cita sin enlace para proteger a una menor.",
+   "note_en": "Interviews with the prosecutor and the teacher. Cited without a link to protect a minor."
+  },
+  {
+   "name": "Actualidad Ambiental, «Fiscalía señaló que supuestos “extraterrestres” serían en realidad mineros ilegales» (9 ago 2023)",
+   "name_en": "Actualidad Ambiental, \"Prosecutors say supposed 'extraterrestrials' are actually illegal miners\" (Aug 9, 2023, in Spanish)",
+   "url": "https://www.actualidadambiental.pe/fiscalia-senalo-que-supuestos-extraterrestres-serian-en-realidad-mineros-ilegales/",
+   "note": "Resume lo que dijo el fiscal a RPP y los antecedentes de la minería en el Nanay.",
+   "note_en": "Summarizes what the prosecutor told RPP and the background of mining on the Nanay."
+  },
+  {
+   "name": "Caretas, «Loreto: “¿Soy pelacara o no?”» (14 ago 2023)",
+   "name_en": "Caretas, \"Loreto: 'Am I a pelacara or not?'\" (Aug 14, 2023, in Spanish)",
+   "url": "https://caretas.pe/nacional/soy-pelacara-o-no/",
+   "note": "Crónica de un fotógrafo extranjero que recorría la zona ese mes. Menciona un informe, que no identifica, sobre el dueño de una draga que transportaba drones de gran tamaño, y dice que eso podría explicar los objetos voladores.",
+   "note_en": "Account by a foreign photographer who was traveling in the area that month. It mentions a report, which it does not identify, about a dredge owner transporting very large drones, and says this could explain the flying objects."
+  },
+  {
+   "name": "Vice, «“Flying Aliens” Harassing Village in Peru Are Actually Illegal Miners With Jetpacks, Cops Say» (14 ago 2023)",
+   "name_en": "Vice, \"'Flying Aliens' Harassing Village in Peru Are Actually Illegal Miners With Jetpacks, Cops Say\" (Aug 14, 2023)",
+   "url": "https://www.vice.com/en/article/peru-aliens-illegal-miners-with-jetpacks/"
+  },
+  {
+   "name": "Futurism, «Cops Say “Aliens” Attacking Amazonian Village Are Men With Jetpacks» (agosto de 2023), en Yahoo News",
+   "name_en": "Futurism, \"Cops Say 'Aliens' Attacking Amazonian Village Are Men With Jetpacks\" (August 2023), on Yahoo News",
+   "url": "https://www.yahoo.com/news/cops-aliens-attacking-amazonian-village-185737613.html"
+  },
+  {
+   "name": "Metabunk, hilo sobre los ataques denunciados en Loreto (agosto de 2023), página 2",
+   "name_en": "Metabunk, thread on the attacks reported in Loreto (August 2023), page 2",
+   "note": "Foro de análisis escéptico; transcribe los subtítulos del video de los vecinos y resume el testimonio de la silueta silenciosa. Se cita sin enlace porque la página incluye fotos de cadáveres de otros casos.",
+   "note_en": "Skeptical analysis forum; transcribes the subtitles of the residents' video and summarizes the account of the silent figure. Cited without a link because the page includes photos of dead bodies from other cases."
+  },
+  {
+   "name": "Angela Rodriguez, «Atacan y amenazan de muerte a quienes se oponen a dragas de minería ilegal en el Alto Nanay» (Actualidad Ambiental, 5 mar 2024)",
+   "name_en": "Angela Rodriguez, \"Opponents of illegal mining dredges in Alto Nanay attacked and threatened with death\" (Actualidad Ambiental, Mar 5, 2024, in Spanish)",
+   "url": "https://www.actualidadambiental.pe/atacan-y-amenazan-de-muerte-a-quienes-se-oponen-a-dragas-de-mineria-ilegal-en-el-alto-nanay/"
+  },
+  {
+   "name": "Ministerio Público del Perú, «Fiscalía Ambiental consigue neutralizar principal campamento de minería ilegal en Alto Nanay» (16 jul 2025)",
+   "name_en": "Public Ministry of Peru, \"Environmental prosecutors neutralize main illegal mining camp in Alto Nanay\" (Jul 16, 2025, in Spanish)",
+   "url": "https://www.gob.pe/institucion/mpfn/noticias/1209670-loreto-fiscalia-ambiental-consigue-neutralizar-principal-campamento-de-mineria-ilegal-en-alto-nanay"
+  }
+ ],
+ "classBasis": {
+  "es": "El fiscal ambiental Carlos Castro Quintanilla dijo que era altamente probable que los atacantes fueran mineros ilegales que buscaban atemorizar a la comunidad: personas, no seres de otro mundo. En contra: no se publicaron pruebas, no hubo detenidos conocidos y queda sin explicar cómo flotaban, si es que lo hacían. Es una propuesta de la autoridad, no una identificación confirmada; el temor a los «pelacaras» pudo influir en lo que se vio.",
+  "en": "The environmental prosecutor Carlos Castro Quintanilla said it was highly likely that the attackers were illegal miners trying to frighten the community: people, not beings from another world. Against it: no evidence was published, no arrests are known, and how they floated, if they did, remains unexplained. It is a proposal by the authorities, not a confirmed identification; fear of the \"pelacaras\" may have influenced what was seen.",
+  "source": "Actualidad Ambiental, «Fiscalía señaló que supuestos “extraterrestres” serían en realidad mineros ilegales» (9 ago 2023)",
+  "source_en": "Actualidad Ambiental, \"Prosecutors say supposed 'extraterrestrials' are actually illegal miners\" (Aug 9, 2023)"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

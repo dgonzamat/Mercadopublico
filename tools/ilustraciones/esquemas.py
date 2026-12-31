@@ -522,7 +522,56 @@ def dover():
     return s
 
 
+def georgia():
+    m, base = 125, 430
+    s = par(W / 2, 48, "El Bigfoot de Georgia: lo anunciado y lo que dieron las pruebas", "The Georgia Bigfoot: the claim and what the tests showed", 26)
+    s += suelo(base, 60, 530) + persona(140, 1.7 * m, base, GRIS, False) + par(140, base + 28, "Persona de 1.70 m", "Person, 5 ft 7 in", 18)
+    s += f'<rect x="325" y="{base - 2.4 * m:.1f}" width="110" height="{2.4 * m:.1f}" fill="none" stroke="{TINTA}" stroke-width="3" stroke-dasharray="9 7"/>'
+    s += t(380, base - 2.4 * m / 2 - 8, "227 kg", 24, ROJO, "middle", 700) + t(380, base - 2.4 * m / 2 + 20, "500 lb", 20, GRIS)
+    s += cota(455, base, 455, base - 2.4 * m, "2.4 m", 14) + t(469, base - 1.2 * m + 34, "8 ft", 20, GRIS, "start") + par(380, base + 28, "Según el comunicado", "Per the press release", 18)
+    s += par(860, 118, "Tres muestras de ADN", "Three DNA samples", 22)
+    for x, a, es, en in ((655, "100 %", "Humano", "Human"), (860, "96 %", "Zarigüeya", "Opossum"), (1065, "—", "Sin resultado", "Inconclusive")):
+        s += f'<rect x="{x - 90}" y="170" width="180" height="215" rx="10" fill="{CLARO}"/>' + t(x, 265, a, 44, ROJO, "middle", 700) + par(x, 325, es, en, 22)
+    y = 590
+    s += linea(130, y, 1070, y, TINTA, 3)
+    for x, es, en, o1, o2 in ((170, "Julio de 2008", "July 2008", "Anuncio en YouTube", "YouTube claim"), (457, "15 de agosto", "August 15", "Ante la prensa", "Press conference"),
+                              (743, "17 de agosto", "August 17", "Un pie de goma", "A rubber foot"), (1030, "20 de agosto", "August 20", "Lo admiten en TV", "Admitted on TV")):
+        s += f'<circle cx="{x}" cy="{y}" r="10" fill="{ROJO}"/>' + par(x, y - 42, es, en, 18) + par(x, y + 40, o1, o2, 18)
+    return s
+
+
+def delhi():
+    m, base = 125, 380
+    s = par(W / 2, 48, "El hombre mono de Delhi: estaturas denunciadas y llamadas", "The Monkey Man of Delhi: reported heights and calls to police", 26)
+    s += suelo(base, 60, 1140) + persona(170, 1.7 * m, base, GRIS, False) + par(170, base + 28, "Persona de 1.70 m", "Person, 5 ft 7 in", 18)
+    for x, h, tx, es, en in ((440, 1.2, "1.2 m · 4 ft", "Lo más repetido", "Most often reported"), (700, 1.5, "1.5 m · 5 ft", "Un mono negro", "A black monkey"),
+                             (980, 2.1, "Más de 2.1 m · over 7 ft", "Con luces verdes por ojos", "With green lights for eyes")):
+        s += f'<rect x="{x - 40}" y="{base - h * m:.1f}" width="80" height="{h * m:.1f}" fill="{TINTA}"/>' + t(x, base - h * m - 12, tx, 21, ROJO, "middle", 700) + par(x, base + 28, es, en, 18)
+    x0, y, a = 150, 520, 900
+    f = a * 303 / 379
+    s += par(W / 2, y - 48, "379 llamadas a la policía, según su informe", "379 calls to police, according to their report", 20)
+    s += f'<rect x="{x0}" y="{y}" width="{f:.1f}" height="50" fill="{CLARO}" stroke="{TINTA}"/><rect x="{x0 + f:.1f}" y="{y}" width="{a - f:.1f}" height="50" fill="{ROJO}"/>'
+    s += t(x0 + f / 2, y + 33, "303 falsas · 303 bogus", 21, TINTA, "middle", 700) + t(x0 + f + (a - f) / 2, y + 33, "76 más · 76 more", 17, FONDO, "middle", 700)
+    return s + par(W / 2, y + 98, "Médicos forenses examinaron a 18 heridos; 14 tenían arañazos paralelos", "Forensic doctors examined 18 of the injured; 14 had parallel scratches", 18)
+
+
+def loveland():
+    m, base = 165, 390
+    s = par(W / 2, 48, "El animal de Loveland: medidas y final, según el año", "The Loveland animal: size and fate, by year", 26)
+    s += suelo(base, 60, 1140) + persona(150, 1.7 * m, base, GRIS, False) + par(150, base + 28, "Persona de 1.70 m", "Person, 5 ft 7 in", 18)
+    for x, h, tx, es, en in ((370, .91, "0.9 m · 3 ft", "Shockey, 1972", "Shockey, 1972, at most"), (590, 1.22, "1.2 m · 4 ft", "Mathews, 1972", "Mathews, 1972, at most"), (810, 1.22, "1.2 m · 4 ft", "Relato posterior", "Shockey, later account")):
+        s += f'<rect x="{x - 40}" y="{base - h * m:.1f}" width="80" height="{h * m:.1f}" fill="{TINTA}"/>' + t(x, base - h * m - 12, tx, 21, ROJO, "middle", 700) + par(x, base + 28, es, en, 18)
+    l = 1.07 * m
+    s += f'<rect x="{1035 - l / 2:.1f}" y="{base - 26}" width="{l:.1f}" height="26" fill="{ROJO}"/>' + t(1035, base - 38, "1.07 m · 3.5 ft", 21, ROJO, "middle", 700) + par(1035, base + 28, "Iguana, largo, 2016", "Length of the iguana, 2016", 18)
+    y = 590
+    s += par(W / 2, y - 90, "Qué pasó tras los disparos, según Mathews", "What happened after the shots, according to Mathews", 20) + linea(200, y, 1000, y, TINTA, 3)
+    for x, a, es, en in ((200, "1972", "Falló, al parecer", "Apparently missed"), (600, "2001", "Herido, escapó", "Hit, but got away"), (1000, "2016", "Muerto, en su auto", "Dead, in his car")):
+        s += f'<circle cx="{x}" cy="{y}" r="10" fill="{ROJO}"/>' + t(x, y - 20, a, 20, ROJO, "middle", 700) + par(x, y + 38, es, en, 18)
+    return s
+
+
 ESQUEMAS = {
+    "georgia-bigfoot-2008": georgia, "hombre-mono-delhi-2001": delhi, "loveland-frogman-1972": loveland,
     "enfield-monstruo-1973": enfield, "big-muddy-murphysboro-1973": bigmuddy, "dover-demon-1977": dover,
     "lake-worth-monstruo-1969": lakeworth,
     "hombre-lagarto-scape-ore-1988": lagarto,

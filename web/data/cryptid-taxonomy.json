@@ -113,6 +113,9 @@
     { "id": "moa", "group": "extintos_recientes", "es": "Moa", "en": "Moa" },
     { "id": "monstruo-enfield", "group": "extraterrestres", "es": "Monstruo de Enfield", "en": "Enfield Monster" },
     { "id": "monstruo-big-muddy", "group": "hominidos", "es": "Monstruo del Big Muddy", "en": "Big Muddy Monster" },
-    { "id": "demonio-dover", "group": "extraterrestres", "es": "Demonio de Dover", "en": "Dover Demon" }
+    { "id": "demonio-dover", "group": "extraterrestres", "es": "Demonio de Dover", "en": "Dover Demon" },
+    { "id": "hombre-mono-delhi", "group": "hominidos", "es": "Hombre mono de Delhi", "en": "Monkey Man of Delhi" },
+    { "id": "jackalope", "group": "criaturas_lenadores", "es": "Jackalope (conejo con cuernos)", "en": "Jackalope" },
+    { "id": "hombre-rana-loveland", "group": "humanoides_reptilianos", "es": "Hombre rana de Loveland", "en": "Loveland Frogman" }
   ]
 }

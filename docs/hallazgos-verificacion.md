@@ -2503,3 +2503,44 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | dover-demon-1977 | omisión | MEDIA: Webb veía grandes diferencias con el caso de Kentucky | no |
 | dover-demon-1977 | cifra/hora | BAJA: la altura calculada fue de 3,5 a 4 pies | no |
 | dover-demon-1977 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| eglin-2023 | omisión | MEDIA: faltaba el calor que el piloto creyó percibir y la lectura de los dos socios de la AARO | no |
+| eglin-2023 | atribución | MEDIA: el pedido que menciona el video no entregado era general, no del 26 de enero | no |
+| eglin-2023 | omisión | MEDIA: el fabricante dijo no haber perdido ningún globo | no |
+| eglin-2023 | atribución | MEDIA: West supuso en abril que las imágenes eran fotos de una pantalla | no |
+| eglin-2023 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| oregon-f15-2017 | cifra/hora | MEDIA: el archivo de radio está rotulado en hora universal; según él, el suceso fue al atardecer del día 24 | no |
+| oregon-f15-2017 | omisión | MEDIA: la cinta se queda muda dos veces cuando preguntan por ayuda militar | no |
+| oregon-f15-2017 | omisión | MEDIA: la gran velocidad inicial también sale de los controladores | no |
+| oregon-f15-2017 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| sts75-tether-1996 | cifra/hora | ALTA: el extracto alojado traía la p. 5 del informe y la rotura está en la p. 6; se rehízo | no |
+| sts75-tether-1996 | cifra/hora | MEDIA: la escena de los discos es posterior al punto más próximo | no |
+| sts75-tether-1996 | omisión | MEDIA: el argumento de Zimmerman sobre discos delante y detrás del cable | no |
+| sts75-tether-1996 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| stralsund-1665 | atribución | ALTA: el museo da tres explicaciones posibles, no una causa; el espejismo es la que desarrolla | no |
+| stralsund-1665 | omisión | MEDIA: el impreso ya cuenta temblores de «los días siguientes» pese a su fecha | no |
+| stralsund-1665 | atribución | MEDIA: la letra B del grabado es la llegada de las aves y la C, la masa | no |
+| stralsund-1665 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| san-jose-valderas-1967 | atribución | MEDIA: en 1993 Jordán Peña confesó Ummo, pero no habló de las fotos; su versión no confirma a Poher por separado | no |
+| san-jose-valderas-1967 | omisión | MEDIA: lo que contaron a Pueblo quienes llamaron | no |
+| san-jose-valderas-1967 | atribución | MEDIA: los reparos de la Guardia Civil se reparten entre los negativos 19 y 12 | no |
+| san-jose-valderas-1967 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| alto-nanay-pelacaras-2023 | clasificación | ALTA: el tier baja de A a B; los testigos no tienen documento de la época publicado | no |
+| alto-nanay-pelacaras-2023 | ausencia | ALTA: una nota y dos enlaces exponían a una menor; se cita sin enlace | no |
+| alto-nanay-pelacaras-2023 | atribución | MEDIA: quien habló de capuchas negras a la prefecta fue el apu | no |
+| alto-nanay-pelacaras-2023 | omisión | MEDIA: no está claro si los dos ataques a menores son el mismo | no |
+| alto-nanay-pelacaras-2023 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| hombre-mono-delhi-2001 | omisión | MEDIA: los veterinarios negaron que las marcas fueran de un animal | no |
+| hombre-mono-delhi-2001 | atribución | MEDIA: lo de las heridas autoinfligidas es de fuentes policiales citadas por la prensa | no |
+| hombre-mono-delhi-2001 | cifra/hora | MEDIA: la última llamada varía según la fuente (20 o 25 de mayo) | no |
+| hombre-mono-delhi-2001 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| jackalope-shope-1933 | omisión | MEDIA: una explicación de 1855 por liebres disecadas con cuernos de corzo | no |
+| jackalope-shope-1933 | ausencia | MEDIA: «no hay pruebas» de la relación pasó a «no se conocen» | no |
+| jackalope-shope-1933 | cifra/hora | MEDIA: Ralph Herrick dio también 1932 y otras fuentes llegan a 1940 | no |
+| jackalope-shope-1933 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| georgia-bigfoot-2008 | omisión | MEDIA: Kulls conducía el programa donde se anunció el hallazgo | no |
+| georgia-bigfoot-2008 | cifra/hora | MEDIA: el examen del hielo empezó al día siguiente de la presentación | no |
+| georgia-bigfoot-2008 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| loveland-frogman-1972 | omisión | MEDIA: Lotshaw añadió que una rana de tres pies no existe | no |
+| loveland-frogman-1972 | omisión | MEDIA: la iguana también tiene lengua bífida, aunque solo se nota de cerca | no |
+| loveland-frogman-1972 | atribución | MEDIA: la nota de 2001 atribuía mal lo que Mathews suponía sobre el final del animal | no |
+| loveland-frogman-1972 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
