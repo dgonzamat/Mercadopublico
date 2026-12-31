@@ -86,16 +86,17 @@
       "source_en": "SENASA (Argentina), translation by the Institute of Hispanic Ufology, via ufology.patrickgross.org"
     },
     {
-      "src": "/pursue/mutilaciones-ganado-2002-esquema.png",
-      "src_en": "/pursue/mutilaciones-ganado-2002-esquema-en.png",
+      "src": "/pursue/mutilaciones-ganado-2002-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Veterinarios revisaron animales muertos: los cortes eran de zorros y roedores",
-      "title_en": "Illustration · Vets examined the dead cattle: the cuts came from foxes and rodents",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · dos técnicos examinan una vaca muerta en el campo",
+      "title_en": "Recreation · two technicians examine a dead cow in the field",
+      "description": "La vaca es de una foto tomada en Botsuana en 2023, no de los casos argentinos; los técnicos no son retratos.",
+      "description_en": "The cow is from a photo taken in Botswana in 2023, not from the Argentine cases; the technicians are not portraits.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Unami Nthele, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Unami Nthele, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Dead_cow.jpg"
     }
   ],
   "classBasis": {
