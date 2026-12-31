@@ -17,9 +17,13 @@ cie=.12+.20*np.clip(y/H,0,1)**2+.05*fbm(h,w,300,2,2);r=np.random.default_rng(3)
 for _ in range(90):a,b=r.uniform(0,w),r.uniform(0,H-40);cie+=r.uniform(.2,.6)*np.exp(-((x-a)**2+(y-b)**2)/r.uniform(.6,1.5))
 B=np.where(y<H,cie,.16+(A-nd.gaussian_filter(A,25))*1.1);B=B+(1-B)*g*.5*(y<H);B=np.where(barca&(y>H+20),A*.45,B)
 rf=np.clip((fbm(h,w,30,7,9,3)-.42)*6,0,1);re=np.exp(-((x-X)/(34+np.clip(y-H,0,None)*.20))**2)*rf*np.clip((y-H)/6,0,1)*(~(barca&(y>H+20)));B=B+(1-B)*re*.8
-from objetos import pinta,elip,toro,rx
-def f(p):return np.minimum(np.minimum(elip(p,(1,.15,1)),elip(p,(.40,.34,.40),(0,.10,0))),toro(p*np.array([1,1.4,1]),.96,.035))
-def col(P):an=np.arctan2(P[...,0],-P[...,2]);R=np.hypot(P[...,0],P[...,2]);return np.where((abs(((an*5/np.pi)%1)-.5)<.24)&(R>.60)&(R<.80)&(P[...,1]<0),1.9,np.where((abs(P[...,1]-.27)<.05)&(abs(((an*6/np.pi)%1)-.5)<.3)&(R<.42),.35,1.))
-C_,K=pinta(f,330,1.08,rx(9),amb=.44,dif=.42,bri=.5,color=col)
-from objetos import pega;pega(B,np.clip(C_,0,1),K,X,Y)
+# arco delgado y brillante con un bulto arriba, como se ve en el video (forma general, sin calcar un fotograma)
+u=(x-X)/205.;yc=Y+62*u**2;gr=np.clip(15*(1-u**2),0,None)
+arco=np.where(abs(u)<1,np.clip((gr-abs(y-yc))/2.5+.5,0,1),0)
+bul=np.clip((1-np.hypot((x-X)/34.,(y-(Y-9))/20.))*9,0,1)*(y<Y+4)
+pan_=np.clip((1-(u/.93)**2-((y-(Y+62*u**2+16))/46.)**2)*3,0,1)*(y>yc+8)*(y<Y+64)
+B=B*(1-pan_*.62)
+br=.80+.25*np.clip(abs(u)*1.3,0,1)-.35*np.clip((y-yc)/14.,0,1)
+B=B*(1-arco)+arco*br
+B=B*(1-bul)+bul*np.where(np.hypot((x-X)/22.,(y-(Y-7))/12.)<1,.16,.95)
 junta('kumburgaz',np.clip(B,0,1))

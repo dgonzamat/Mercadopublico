@@ -2,6 +2,7 @@ import sys;sys.path.insert(0,'/tmp/ref/bl')
 from figura import *;from pan import *
 limpia();hdri('snowy_forest',.57,.9);sombra()
 O=(.75,9.5,3.7);torno([(0,.62),(.45,.60),(.8,.48),(1.05,.25),(1.5,.02),(1.52,-.06),(1.2,-.22),(.42,-.30),(.42,-.52),(.30,-.54),(0,-.5)],O,.22,True,.35)
+for a in(-150,-30,90):a=math.radians(a);torno([(0,.05),(.26,.04),(.28,-.05),(.25,-.16),(.15,-.25),(0,-.28)],(O[0]+.98*math.cos(a),O[1]+.98*math.sin(a),O[2]-.15),.30,True,.3)      # tres semiesferas bajo el borde
 b,r,P=pon('male_worksuit01',None,'young_caucasian_male',[(0,.05)],{**BR,'upperarm01.L':(-48,30,0),'upperarm01.R':(-48,-30,0),'lowerarm01.L':(-36,0,-26),'lowerarm01.R':(-36,0,26)},(O[0],O[1]-.2,.12),-8,dict(age=.5,weight=.1,muscle=.2))
 r.scale=(.53,)*3;bpy.context.view_layer.update();hd=r.matrix_world@r.pose.bones['head'].tail
 torno([(0,.17),(.02,.155),(.085,.03),(.10,0),(.092,0)],(hd.x,hd.y+.004,hd.z-.045),.12,True,.4)
