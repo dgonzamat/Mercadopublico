@@ -1,0 +1,135 @@
+{
+  "id": "huacalera-jujuy-1957",
+  "num": 885,
+  "name": "Huacalera · un cono luminoso cruza el cielo de Jujuy",
+  "name_en": "Huacalera · a glowing cone crosses the sky of northern Argentina",
+  "seoTitle": "Huacalera, Jujuy, 1957: el cono luminoso",
+  "seoTitle_en": "Huacalera, Argentina, 1957: the glowing cone",
+  "seoDescription": "El 10 de noviembre de 1957 se vio un cuerpo luminoso cónico en Huacalera, Jujuy. El Ejército argentino informó y Estados Unidos dudó entre un avión y un satélite.",
+  "seoDescription_en": "On November 10, 1957, a glowing cone was seen at Huacalera, Argentina. The Argentine Army reported it; the U.S. wavered between a jet and a satellite.",
+  "year_start": 1957,
+  "country": "AR",
+  "country_name": "Argentina",
+  "flag": "🇦🇷",
+  "location": {
+    "lat": -23.437,
+    "lng": -65.35,
+    "place": "Huacalera, Quebrada de Humahuaca, Jujuy, Argentina",
+    "place_en": "Huacalera, Quebrada de Humahuaca, Jujuy, Argentina",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "avion",
+  "posterior": {
+    "mundano_natural": 0.76,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.17
+  },
+  "probability": 20,
+  "summary": "La noche del 10 de noviembre de 1957, cerca de Huacalera, en la provincia argentina de Jujuy, se vio durante cinco minutos un cuerpo luminoso de forma cónica. Fue de norte a sur, giró al oeste y se perdió tras los cerros. Lo informó un destacamento de montaña del Ejército, y el aviso llegó a la Fuerza Aérea de Estados Unidos. Allí, unas notas a mano lo dan por un probable avión a reacción y la tarjeta final, por un posible satélite. Según los datos orbitales, no pudo ser ninguno de los Sputnik. No se conoce el nombre de ningún testigo.",
+  "summary_en": "On the night of November 10, 1957, a cone-shaped glowing body was seen for five minutes near Huacalera, in the Argentine province of Jujuy. It went from north to south, turned west and was lost behind the hills. An Army mountain detachment reported it, and word reached the U.S. Air Force. There, handwritten notes call it a probable jet, while the final card calls it a possible satellite. According to orbital data, it could not have been either Sputnik. No witness's name is known.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/huacalera-jujuy-1957-portada.jpg",
+      "type": "image",
+      "title": "La traducción del informe argentino",
+      "title_en": "The translation of the Argentine report",
+      "description": "La hoja que cuenta los tres avisos: Huacalera, Monte Caseros y Fisherton. En los márgenes, un analista estadounidense dibujó la trayectoria y escribió «Probably jet aircraft».",
+      "description_en": "The sheet covering all three reports: Huacalera, Monte Caseros and Fisherton. In the margins a U.S. analyst drew the path and wrote \"Probably jet aircraft.\"",
+      "source": "Project Blue Book (USAF), expediente 1957-11-6782580 (p. 3)",
+      "source_en": "Project Blue Book (USAF), file 1957-11-6782580 (p. 3)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/huacalera-jujuy-1957-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente completo",
+      "title_en": "The complete file",
+      "description": "Cuatro páginas: la tarjeta de la Fuerza Aérea (p. 1), el informe IR-121-58 del agregado aéreo en Buenos Aires, con las traducciones (pp. 2 y 3), y una hoja de control interno (p. 4).",
+      "description_en": "Four pages: the Air Force card (p. 1), report IR-121-58 from the air attaché in Buenos Aires, with the translations (pp. 2 and 3), and an internal routing sheet (p. 4).",
+      "source": "Project Blue Book (USAF), expediente 1957-11-6782580",
+      "source_en": "Project Blue Book (USAF), file 1957-11-6782580",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "Huacalera es un pueblo de la Quebrada de Humahuaca, el valle que sube hacia Bolivia por el norte de la provincia de Jujuy. El 10 de noviembre de 1957, hacia las 22:50, se vio en sus alrededores «a luminous body of conical shape», un cuerpo luminoso de forma cónica. Se movió de norte a sur y después hacia el oeste, y desapareció detrás de la cadena de cerros, más o menos a la altura de Tilcara, el pueblo que queda al sur.\n\nEstuvo a la vista cinco minutos y brillaba más que una estrella de primera magnitud, de las más vivas del cielo. El informe añade una frase que cambia el cuadro: antes se habían hecho en la misma región otras observaciones parecidas, con las mismas características.\n\nEso es todo lo que se conserva. Lo comunicó el segundo destacamento de montaña del Ejército argentino. El texto no dice quién lo vio, cuántas personas eran ni desde dónde miraban. Tampoco da la fecha del informe original.\n\nEl recorrido del papel fue largo. El Ministerio de Guerra citó la parte principal del informe en una carta al comandante en jefe de la Fuerza Aérea, del 29 de enero de 1958. La Fuerza Aérea argentina se lo facilitó a la embajada de Estados Unidos. El teniente coronel Charles H. Shaw, agregado aéreo adjunto, lo mandó traducido el 10 de abril, cinco meses después del suceso. El texto que se conoce es esa versión en inglés.\n\nShaw incluyó otros dos avisos, llegados por telegrama de torres de control de aeropuertos. El 6 de diciembre de 1957 lleva fecha el de Monte Caseros, en Corrientes, que informó de un objeto brillante sobre la vertical del pueblo, con rumbo aproximado al noreste, «assumed to be Sputnik», que suponían el Sputnik. El del 11 de diciembre es de Fisherton, el aeropuerto de Rosario, donde se midió con un teodolito la posición de un «cuerpo extraño» sin definir. Ninguno de los dos telegramas, tal como se tradujeron, da la hora.\n\nUn analista de la inteligencia técnica de la Fuerza Aérea estadounidense llenó de notas las dos hojas. Dibujó la trayectoria con su giro y dedujo: «This indicates maneuvering», esto indica una maniobra, y por tanto no era un Sputnik ni otro satélite. Los datos eran muy escasos, escribió, pero el brillo y las maniobras sugerían con fuerza un avión a reacción. De los otros dos casos dijo que faltaban datos para analizarlos.\n\nLa tarjeta que cerró el caso dice lo contrario: «Possible Satellite», posible satélite, porque el objeto «presenta las características» de la observación de uno. No explica el cambio.",
+  "whatHappened_en": "Huacalera is a village in the Quebrada de Humahuaca, the valley that climbs toward Bolivia through the north of Jujuy province. On November 10, 1957, at about 10:50 p.m., \"a luminous body of conical shape\" was seen in its vicinity. It moved from north to south and later toward the west, and disappeared behind the mountain range, roughly level with Tilcara, the town to the south.\n\nIt was visible for five minutes and shone more brightly than a first-magnitude star, one of the brighter stars in the sky. The report adds a sentence that changes the picture: similar observations, with the same characteristics, had been made earlier in the same region.\n\nThat is all that survives. It was reported by the Argentine Army's 2nd Mountain Detachment. The text does not say who saw it, how many people there were or where they were watching from. Nor does it give the date of the original report.\n\nThe paper traveled a long way. The Ministry of War quoted the main part of the report in a letter to the commander in chief of the Air Force, dated January 29, 1958. The Argentine Air Force passed it to the U.S. embassy. Lieutenant Colonel Charles H. Shaw, the assistant air attaché, forwarded a translation on April 10, five months after the event. The text known today is that English version.\n\nShaw included two other reports, telegrams from airport control towers. The one from Monte Caseros, in Corrientes province, is dated December 6, 1957. It reported a brilliant object straight overhead, on a roughly northeasterly course, \"assumed to be Sputnik.\" The one dated December 11 is from Fisherton, Rosario's airport, where a theodolite was used to measure the position of an \"undefined foreign body.\" Neither telegram, as translated, gives the time.\n\nAn analyst in U.S. Air Force technical intelligence covered the two sheets with notes. He drew the path with its turn and reasoned: \"This indicates maneuvering,\" and so it was neither a Sputnik nor any other satellite. The data were very meager, he wrote, but the brightness and the maneuvers strongly suggested a jet aircraft. Of the other two cases he said there was not enough data to analyze them.\n\nThe card that closed the case says the opposite: \"Possible Satellite,\" because the object \"presents characteristics of satellite observation.\" It does not explain the change.",
+  "whyMatters": "El suceso cayó en plena fiebre del Sputnik. La Unión Soviética había lanzado el primero el 4 de octubre y el segundo, con la perra Laika, el 3 de noviembre, una semana antes. El formulario del agregado llega a poner «USSR» en la casilla del país al que se refiere la información.\n\nLa idea del satélite se puede comprobar. El archivo del astrónomo Jonathan McDowell guarda datos de la órbita del Sputnik 2 de la víspera. Según un cálculo hecho para este caso con ellos, esa noche no estuvo sobre el horizonte de Huacalera entre las 20:40 y las 2:05. El resultado no cambia si se toma la hora GMT de la tarjeta, que equivale a una hora más tarde.\n\nDel Sputnik 1 y del cohete que lo llevó no hay datos tan cercanos a la fecha, pero basta la geometría. Volaban como mucho a unos 940 kilómetros. Tres horas después de la puesta del sol, a esa altura todo el norte del cielo de Huacalera estaba en la sombra de la Tierra. Solo habrían brillado en el sur y el oeste, y no muy altos, así que nadie los habría visto llegar desde el norte. Un satélite, además, no gira.\n\nEl avión explica mejor el giro, y es la única otra causa que propone el expediente. Pero las notas no dicen que se comprobara si volaba alguno esa noche. El analista escribió que Estados Unidos no podía investigar bien los casos extranjeros por falta de jurisdicción. Tampoco se explica la forma de cono.\n\nHay un detalle que las notas pasaron por alto. Venus era entonces el lucero de la tarde y estaba muy brillante. Según las tablas de la NASA y el relieve del valle, esa noche se puso tras los cerros del oeste-suroeste hacia las 22:35 o 22:40, vista desde el fondo de la quebrada. Lo mismo hacía cada noche casi a la misma hora, lo que cuadraría con las observaciones anteriores. No cuadra con un objeto que viene del norte y dura cinco minutos, y ninguna fuente lo propone.\n\nCon un relato de segunda mano y sin testigos con nombre, no se puede ir mucho más lejos. Queda por ver si el informe original del destacamento se conserva en los archivos militares argentinos.",
+  "whyMatters_en": "The event came at the height of Sputnik fever. The Soviet Union had launched the first one on October 4 and the second, carrying the dog Laika, on November 3, a week earlier. The attaché's form even puts \"USSR\" in the box for the country the information concerns.\n\nThe satellite idea can be checked. Astronomer Jonathan McDowell's archive holds data on Sputnik 2's orbit from the day before. By a calculation made for this case from them, that night it was never above Huacalera's horizon between 8:40 p.m. and 2:05 a.m. The result does not change if the GMT time on the card is used, which is equivalent to one hour later.\n\nFor Sputnik 1 and the rocket that carried it there are no data so close to the date, but geometry is enough. They flew no higher than about 940 kilometers (580 miles). Three hours after sunset, at that height the whole northern sky over Huacalera lay in the Earth's shadow. They would have shone only in the south and west, and not very high, so nobody could have seen them arrive from the north. Nor does a satellite turn.\n\nAn airplane accounts better for the turn, and it is the only other cause the file proposes. But the notes do not say that anyone checked whether one was flying that night. The analyst wrote that the United States could not properly investigate foreign cases for lack of jurisdiction. Nor is the cone shape explained.\n\nThere is one thing the notes missed. Venus was then the evening star and very bright. According to NASA tables and the relief of the valley, that night it set behind the hills to the west-southwest at about 10:35 or 10:40 p.m., as seen from the valley floor. It did the same every night at almost the same time, which would fit the earlier observations. It does not fit an object that comes from the north and lasts five minutes, and no source proposes it.\n\nWith a secondhand account and no named witnesses, it is not possible to go much further. Whether the detachment's original report survives in Argentine military archives remains to be seen.",
+  "evidence": [
+    "Informe IR-121-58 del agregado aéreo de Estados Unidos en Buenos Aires, 10 de abril de 1958 (pp. 2 y 3), firmado por el teniente coronel Charles H. Shaw y aprobado por el coronel Albert F. Fahy Jr. Fuente: Ejército y Fuerza Aérea argentinos.",
+    "Suceso de Huacalera (p. 3): «On 10 November 1957 at approximately 2250 hours»; de norte a sur «and later toward the west, disappearing behind the mountain range in the estimated vicinity of Tilcara»; cinco minutos; «preceded by others similar in the same region».",
+    "Telegrama de la torre de Monte Caseros, 6 de diciembre de 1957: objeto brillante en la vertical, rumbo aproximado de 50 grados, «assumed to be Sputnik».",
+    "Telegrama de la torre de Fisherton, 11 de diciembre de 1957: «undefined foreign body», posición con teodolito «by coordinates 65.7 degrees horizontal and zenith».",
+    "Notas a mano: «strongly suggest a jet aircraft» y «Prob. a/c» (p. 2); «Flight path (not astro or satellite)» (p. 3). Otra nota de la p. 3 pide consultar las tablas orbitales por si algún satélite pasaba por la zona; debajo se lee «Not Sputnik». Tarjeta (p. 1): «Possible Satellite».",
+    "Hora: la tarjeta anota las 02:50 GMT del día 11, con cuatro horas de diferencia. La base de datos de husos horarios (tz) da para la Argentina de 1957 tres horas, y entonces eran las 01:50 GMT. Los cálculos se hicieron con las dos.",
+    "Sputnik 2, con elementos orbitales del 9 de noviembre: último paso sobre el horizonte hacia las 23:40 GMT del 10, siguiente hacia las 05:05 GMT del 11.",
+    "Venus, según Horizons (NASA/JPL): magnitud -4,4; 9 grados de altura a las 22:30 y 5 a las 22:50, en el rumbo 243 a 245. Los cerros de ese lado se alzan unos 7 u 8 grados desde Huacalera, según el modelo de relieve SRTM. A la hora GMT de la tarjeta, Venus ya se había puesto."
+  ],
+  "evidence_en": [
+    "Report IR-121-58 from the U.S. air attaché in Buenos Aires, April 10, 1958 (pp. 2 and 3), signed by Lieutenant Colonel Charles H. Shaw and approved by Colonel Albert F. Fahy Jr. Source: Argentine Army and Air Force.",
+    "Huacalera event (p. 3): \"On 10 November 1957 at approximately 2250 hours\"; from north to south \"and later toward the west, disappearing behind the mountain range in the estimated vicinity of Tilcara\"; five minutes; \"preceded by others similar in the same region.\"",
+    "Telegram from the Monte Caseros tower, December 6, 1957: brilliant object straight overhead, course about 50 degrees, \"assumed to be Sputnik.\"",
+    "Telegram from the Fisherton tower, December 11, 1957: \"undefined foreign body,\" theodolite position \"by coordinates 65.7 degrees horizontal and zenith.\"",
+    "Handwritten notes: \"strongly suggest a jet aircraft\" and \"Prob. a/c\" (p. 2); \"Flight path (not astro or satellite)\" (p. 3). Another note on p. 3 asks for the orbital tables to be checked in case a satellite was in the area; below it is written \"Not Sputnik.\" Card (p. 1): \"Possible Satellite.\"",
+    "Time: the card gives 02:50 GMT on the 11th, a four-hour difference. The time zone database (tz) gives three hours for Argentina in 1957, which makes it 01:50 GMT. The calculations were run with both.",
+    "Sputnik 2, from orbital elements of November 9: last pass above the horizon at about 23:40 GMT on the 10th, the next at about 05:05 GMT on the 11th.",
+    "Venus, according to Horizons (NASA/JPL): magnitude -4.4; 9 degrees up at 10:30 p.m. and 5 at 10:50 p.m., on bearing 243 to 245. The hills on that side rise some 7 or 8 degrees as seen from Huacalera, according to the SRTM terrain model. At the GMT time on the card, Venus had already set."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1957-11-6782580, Argentina (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1957-11-6782580, Argentina (U.S. National Archives)",
+      "url": "https://archive.org/details/1957-11-6782580-Argentina",
+      "note": "Tarjeta, informe IR-121-58 y notas a mano.",
+      "note_en": "Card, report IR-121-58 and handwritten notes."
+    },
+    {
+      "name": "Jonathan McDowell, elementos orbitales históricos del Sputnik 2 (S00003)",
+      "name_en": "Jonathan McDowell, historical orbital elements of Sputnik 2 (S00003)",
+      "url": "https://planet4589.org/space/elements/00000/S00003",
+      "note": "Con los del 9 de noviembre de 1957 se calcularon sus pasos.",
+      "note_en": "Those of November 9, 1957 were used to calculate its passes."
+    },
+    {
+      "name": "Jonathan McDowell, elementos orbitales históricos del cohete del Sputnik 1 (S00001)",
+      "name_en": "Jonathan McDowell, historical orbital elements of the Sputnik 1 rocket (S00001)",
+      "url": "https://planet4589.org/space/elements/00000/S00001",
+      "note": "Altura máxima de su órbita en octubre de 1957: unos 940 kilómetros.",
+      "note_en": "Highest point of its orbit in October 1957: about 940 kilometers."
+    },
+    {
+      "name": "NASA/JPL, sistema Horizons",
+      "name_en": "NASA/JPL, Horizons system",
+      "url": "https://ssd.jpl.nasa.gov/horizons/",
+      "note": "Posición y brillo de Venus desde Huacalera.",
+      "note_en": "Position and brightness of Venus from Huacalera."
+    },
+    {
+      "name": "Base de datos de husos horarios (tz), archivo de América del Sur",
+      "name_en": "Time zone database (tz), South America file",
+      "url": "https://raw.githubusercontent.com/eggert/tz/main/southamerica",
+      "note": "Hora oficial argentina de 1946 a 1963: tres horas menos que GMT.",
+      "note_en": "Argentine official time from 1946 to 1963: three hours behind GMT."
+    }
+  ],
+  "classBasis": {
+    "es": "Un analista de la Fuerza Aérea de Estados Unidos anotó en el informe que el brillo y las maniobras «strongly suggest a jet aircraft» y cerró con «Prob. a/c», probable avión. La tarjeta prefirió «Possible Satellite», pero los datos orbitales lo desmienten: el Sputnik 2 no estaba sobre el horizonte, y el Sputnik 1 y su cohete no habrían brillado en el norte del cielo. En contra del avión: las notas no mencionan ningún vuelo de esa noche, y la forma de cono queda sin explicar.",
+    "en": "A U.S. Air Force analyst wrote on the report that the brightness and maneuvers \"strongly suggest a jet aircraft\" and closed with \"Prob. a/c,\" probable aircraft. The card preferred \"Possible Satellite,\" but orbital data contradict it: Sputnik 2 was not above the horizon, and Sputnik 1 and its rocket would not have shone in the northern sky. Against the airplane: the notes mention no flight that night, and the cone shape is left unexplained.",
+    "source": "Project Blue Book, expediente 1957-11-6782580 (notas a mano, pp. 2 y 3; tarjeta, p. 1)",
+    "source_en": "Project Blue Book, file 1957-11-6782580 (handwritten notes, pp. 2 and 3; card, p. 1)",
+    "url": "https://archive.org/details/1957-11-6782580-Argentina"
+  },
+  "evidenceReviewed": "2026-12-31"
+}

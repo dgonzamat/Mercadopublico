@@ -1,0 +1,140 @@
+{
+ "id": "albuquerque-sandia-1951",
+ "num": 882,
+ "name": "Albuquerque · un guardia y su esposa ven un ala silenciosa",
+ "name_en": "Albuquerque · a guard and his wife see a silent wing",
+ "seoTitle": "Albuquerque 1951: el ala con luces del guardia de Sandia",
+ "seoTitle_en": "Albuquerque 1951: the lighted wing seen by a Sandia guard",
+ "seoDescription": "El 25 de agosto de 1951, un guardia de Sandia y su esposa vieron pasar sin ruido un ala enorme con luces. Se la relacionó con las luces de Lubbock.",
+ "seoDescription_en": "On August 25, 1951, a Sandia guard and his wife saw a huge wing with lights pass without a sound. It was linked to the Lubbock Lights that same night.",
+ "year_start": 1951,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 35.08,
+  "lng": -106.59,
+  "place": "Este de Albuquerque, Nuevo México",
+  "place_en": "East side of Albuquerque, New Mexico",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.58,
+  "humana_clasificada": 0.1,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.03,
+  "indet": 0.26
+ },
+ "probability": 30,
+ "summary": "El 25 de agosto de 1951, a las 21:58, un guardia de la Sandia Corporation y su esposa vieron pasar casi por encima de su casa rodante, en Albuquerque, un ala enorme en forma de V. No hacía ruido y llevaba parejas de luces blancas en el borde trasero. La tuvieron a la vista medio minuto. El radar no la detectó y nadie más avisó. El caso se unió a las luces vistas esa misma noche en Lubbock, a 460 kilómetros, pero las horas de los informes no encajan como contó el jefe de la investigación. Quedó sin identificar.",
+ "summary_en": "On August 25, 1951, at 9:58 p.m., a Sandia Corporation guard and his wife saw a huge V-shaped wing pass almost over their trailer home in Albuquerque. It made no sound and carried pairs of white lights along its rear edge. They had it in view for half a minute. Radar did not detect it and no one else reported it. The case was linked to the lights seen that same night in Lubbock, about 290 miles away, but the times in the reports do not fit the account given by the head of the investigation. It was left unidentified.",
+ "patterns": [
+  "8f"
+ ],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/albuquerque-sandia-1951-portada.jpg",
+   "type": "image",
+   "title": "El dibujo de la testigo, noviembre de 1951",
+   "title_en": "The witness's drawing, November 1951",
+   "description": "Croquis hecho por la esposa del guardia, con ayuda de su marido, el 10 de noviembre de 1951, once semanas después. Marca doce franjas oscuras y doce parejas de luces en el borde trasero; la flecha señala el sur. El nombre está tachado.",
+   "description_en": "Sketch made by the guard's wife, with her husband's help, on November 10, 1951, eleven weeks later. It shows twelve dark stripes and twelve pairs of lights on the trailing edge; the arrow points south. The name is blacked out.",
+   "source": "Oficina de Investigaciones Especiales de la Fuerza Aérea, informe del 14 de noviembre de 1951, anexo 2 (Project Blue Book, Archivos Nacionales de EE. UU.)",
+   "source_en": "Air Force Office of Special Investigations, report of November 14, 1951, inclosure 2 (Project Blue Book, U.S. National Archives)",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/albuquerque-sandia-1951-expediente.pdf",
+   "type": "pdf",
+   "title": "Los papeles del caso: declaraciones, informes y croquis",
+   "title_en": "The case papers: statements, reports and sketch",
+   "description": "Quince páginas escogidas. Ficha (p. 1), primer informe (pp. 2 y 3), mensaje y datos de vuelos (pp. 4 y 5), declaraciones del guardia (p. 6) y de su esposa (p. 7), comprobaciones de aviones (pp. 8 a 11), segunda entrevista y croquis (pp. 12 a 14) y extracto final (p. 15). Nombres y domicilios van tapados.",
+   "description_en": "Fifteen selected pages. Card (p. 1), first report (pp. 2 and 3), message and flight data (pp. 4 and 5), statements by the guard (p. 6) and his wife (p. 7), aircraft checks (pp. 8 to 11), second interview and sketch (pp. 12 to 14) and final extract (p. 15). Names and addresses are covered.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU.",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  }
+ ],
+ "whatHappened": "La Sandia Corporation trabajaba en armas nucleares en una base militar de Albuquerque. Uno de sus guardias nocturnos tenía la acreditación «Q», la que daba acceso a secretos atómicos. La noche del 25 de agosto de 1951 esperaba con su esposa, delante de su casa rodante, a que pasaran a buscarlo para ir al trabajo.\n\nUn objeto apareció por el norte y pasó casi sobre ellos, rumbo al sur-sureste. Parecía un ala sola, abierta en V, sin fuselaje ni cola. El guardia la comparó con el ala volante de Northrop, un bombardero experimental, pero mucho mayor: al menos vez y media un B-36, el avión más grande de la Fuerza Aérea.\n\nEn el borde trasero llevaba luces blancas y suaves agrupadas de dos en dos, de seis a ocho parejas según el primer informe. Unas franjas oscuras cruzaban el ala de delante atrás. Por debajo, la superficie reflejaba las luces de Central Avenue, la carretera 66, y las de los autos. Los dos destacaron que no hacía ningún ruido.\n\nEl guardia calculó 300 millas por hora (480 km/h) y entre 800 y 1.000 pies de altura (240 a 300 metros). Su esposa dio 350 millas por hora, y los dos advirtieron que la altura era difícil de juzgar. Volaba recto y nivelado. Lo tuvieron a la vista cerca de medio minuto, hasta que se perdió en la oscuridad. Él miró entonces el reloj: eran las 21:58.\n\nA la mañana siguiente, el oficial de guardia de la base de Kirtland avisó a la oficina de investigaciones especiales de la Fuerza Aérea. Ese mismo día, 26 de agosto, marido y mujer firmaron declaraciones por separado. Coinciden en la forma, las luces y el silencio. Discrepan en un detalle: él dice que las franjas reflejaban mal la luz, y ella, que la reflejaban mejor que el resto.\n\nLos investigadores buscaron un avión. El radar de Kirtland no había detectado nada. Un bombardero B-25 había aterrizado a las 21:07 y no despegó hasta las 22:19, y ninguna de las cuatro aerolíneas consultadas tenía vuelos en la zona a esa hora. El FBI, la policía y los guardias de la base no habían recibido otros avisos. Ni el Mando Aéreo Estratégico tenía allí un B-36 ni Northrop un ala volante en el aire.",
+ "whatHappened_en": "The Sandia Corporation worked on nuclear weapons at a military base in Albuquerque. One of its night guards held a \"Q\" clearance, the kind that gave access to atomic secrets. On the night of August 25, 1951, he was standing with his wife in front of their trailer home, waiting for his ride to work.\n\nAn object appeared from the north and passed almost over them, heading south-southeast. It looked like a wing by itself, spread in a V, with no fuselage or tail. The guard compared it to Northrop's flying wing, an experimental bomber, but much bigger: at least one and a half times a B-36, the largest plane in the Air Force.\n\nAlong its rear edge it carried soft white lights grouped in twos, six to eight pairs according to the first report. Dark stripes crossed the wing from front to back. Its underside reflected the neon signs and car lights of Central Avenue, Route 66. Both stressed that it made no sound at all.\n\nThe guard estimated 300 miles per hour and a height of 800 to 1,000 feet. His wife said 350 miles per hour, and both warned that the height was hard to judge. It flew straight and level. They had it in view for about half a minute, until it faded into the dark. He then looked at his watch: it was 9:58 p.m.\n\nThe next morning the officer of the guard at Kirtland Air Force Base alerted the Air Force's Office of Special Investigations. That same day, August 26, husband and wife signed separate statements. They agree on the shape, the lights and the silence. They differ on one detail: he says the stripes reflected light poorly, and she says they reflected it better than the rest.\n\nInvestigators looked for an airplane. Kirtland's radar had detected nothing. A B-25 bomber had landed at 9:07 and did not take off until 10:19, and none of the four airlines consulted had flights in the area at that time. The FBI, the police and the base guards had received no other reports. The Strategic Air Command had no B-36 there, and Northrop had no flying wing in the air.",
+ "whyMatters": "El caso se hizo conocido por su relación con otro. Esa misma noche, cuatro profesores de Lubbock, en Texas, vieron pasar una formación de luces, y días después un estudiante las fotografió [[lubbock-lights-1951]]. El capitán Edward J. Ruppelt, que dirigía la investigación oficial, recibió los dos informes a la vez y quedó impresionado por el parecido.\n\nEn su libro de 1956 escribió que los profesores vieron sus luces a las 21:20, veinte minutos después de lo de Albuquerque. Llegó a preguntarse si un ala enorme había volado de una ciudad a la otra. Las horas de los documentos dicen lo contrario. El guardia vio el objeto a las 21:58, y Texas va una hora por delante de Nuevo México. Según un cálculo hecho para este caso con esos datos, lo de Albuquerque ocurrió más de hora y media después de la primera observación de los profesores. Además, el objeto iba hacia el sur-sureste, y Lubbock queda al este-sureste.\n\nEl 10 de noviembre, once semanas más tarde, mostraron al matrimonio las fotos de Lubbock. Dijeron que la disposición de las luces se parecía a lo que habían visto. Ruppelt lo cuenta con más fuerza: según él, contestaron de inmediato que era lo mismo. También admite que el número de luces no cuadraba. Las fotos muestran solo puntos luminosos, sin ala.\n\nHubo un relato más cercano al suyo. Ruppelt escribe que coincidió en un avión con un ganadero jubilado de Lubbock y que este le habló de su esposa: esa noche había visto «an airplane without a body», un avión sin cuerpo, con parejas de luces azuladas. Es un testimonio de segunda mano. Un resumen oficial de la época recoge un aviso parecido de Lubbock, con dudas sobre la fecha, de una mujer que creyó haber tenido una ilusión.\n\nEl libro difiere en otros detalles. Sitúa a la pareja sentada en el patio al anochecer, como ya hacían en parte los resúmenes oficiales de 1951, y habla de unos pocos segundos y de luces azuladas. Los papeles de aquella semana dicen que esperaban de pie el transporte, que fue medio minuto y que las luces eran blancas. A esa hora era ya noche cerrada.\n\nEl tamaño y la velocidad dependen de la altura, que nadie midió. Si el objeto volaba más bajo de lo que creyeron, era más pequeño y más lento. Las luces de la avenida reflejadas en él hacen pensar en algo bajo. Un grupo de aves iluminado desde el suelo, una de las explicaciones propuestas para Lubbock, no aparece en los papeles de este caso.\n\nEl mayor James E. Callaway, que firmó el informe de la defensa aérea, escribió que el aviso sería importante si no fuera porque solo lo respaldaban dos testigos. La oficina de investigaciones cerró el caso por no poder confirmarlo. Un extracto posterior lo resume así: «No conclusions - Investigation closed», sin conclusiones. En la ficha oficial figura como no identificado.",
+ "whyMatters_en": "The case became known through its link to another. That same night, four professors in Lubbock, Texas, saw a formation of lights go over, and days later a student photographed them [[lubbock-lights-1951]]. Captain Edward J. Ruppelt, who ran the official investigation, received the two reports together and was struck by the resemblance.\n\nIn his 1956 book he wrote that the professors saw their lights at 9:20 p.m., twenty minutes after the Albuquerque sighting. He even wondered whether a huge wing had flown from one city to the other. The times in the documents say otherwise. The guard saw the object at 9:58, and Texas is an hour ahead of New Mexico. By a calculation made for this case from those figures, the Albuquerque sighting came more than an hour and a half after the professors' first one. The object was also heading south-southeast, and Lubbock lies to the east-southeast.\n\nOn November 10, eleven weeks later, the couple were shown the Lubbock photographs. They said the arrangement of the lights resembled what they had seen. Ruppelt puts it more strongly: he says they answered at once that it was the same thing. He also admits that the number of lights did not match. The photographs show only points of light, with no wing.\n\nOne account came closer to theirs. Ruppelt writes that he sat on a plane next to a retired rancher from Lubbock, who said that on that night his wife had seen \"an airplane without a body,\" with pairs of bluish lights. It is a second-hand story. An official summary of the time records a similar report from Lubbock, uncertain as to the date, by a woman who thought she had seen an illusion.\n\nThe book differs on other details. It has the couple sitting in the back yard at dusk, as the official 1951 summaries partly did, and speaks of a few seconds and bluish lights. The papers written that week say they were standing outside waiting for his ride, that it lasted half a minute and that the lights were white. By that hour it was fully dark.\n\nThe size and the speed depend on the height, which no one measured. If the object flew lower than they believed, it was smaller and slower. The avenue's lights reflected on it suggest something low. A flock of birds lit from the ground was one of the explanations offered for Lubbock, but it does not appear in the papers on this one.\n\nMajor James E. Callaway, who signed the air defense report, wrote that the sighting might be significant were it not backed by only two witnesses. The investigations office closed the case because it could not be confirmed. A later extract sums it up: \"No conclusions - Investigation closed.\" The official card carries it as unidentified.",
+ "evidence": [
+  "Declaración del guardia, 26 de agosto de 1951 (p. 6 del extracto): «shaped like a spread V with the wings sloping back at an angle of about 15°»; luces «very different from motor or jet exhausts as seen at night».",
+  "Declaración de su esposa, misma fecha (p. 7): «No red or green lights were visible». Según ella, las luces dejaron de verse cuando el objeto avanzó más hacia el sur. Habla de al menos seis y quizá ocho luces por ala; su marido, de no menos de seis a cada lado (p. 6), y el croquis de noviembre muestra seis parejas por lado.",
+  "Las franjas: «These strips had poor reflection» (él, p. 6); «These stripes reflected the light whereas the areas between the lights did not reflect light well» (ella, p. 7).",
+  "Tiempo (p. 4): 64 °F (18 °C), viento del sur de 5 millas por hora, visibilidad de 5 millas y nubes a 17.000 pies. El objeto no fue detectado por el radar de tierra de Kirtland.",
+  "Vuelos (pp. 5 y 8): llegadas comerciales a las 20:28, 20:43, 21:07 y 23:14; el B-25 militar aterrizó a las 21:07 y salió a las 22:19. El Mando Aéreo Estratégico contestó «Negative» sobre los B-36 (pp. 9 y 10).",
+  "Segunda entrevista, 10 de noviembre de 1951 (p. 12): la formación de las fotos «appeared similar to the lights they had observed». El guardia dibujó el contorno del ala sobre una de ellas y su esposa hizo un croquis aparte (p. 14).",
+  "Rumbo: 160 a 170 grados en el primer informe (p. 2). El mismo papel dice que las luces se apagaron tras pasar al norte de la carretera 66 (p. 3), lo que no concuerda con un objeto que iba hacia el sur.",
+  "Lista de casos no identificados de Blue Book: número 955, Albuquerque, 25 de agosto de 1951."
+ ],
+ "evidence_en": [
+  "The guard's statement, August 26, 1951 (p. 6 of the extract): \"shaped like a spread V with the wings sloping back at an angle of about 15°\"; lights \"very different from motor or jet exhausts as seen at night.\"",
+  "His wife's statement, same date (p. 7): \"No red or green lights were visible.\" By her account, the lights could no longer be seen once the object had moved farther south. She speaks of at least six and possibly eight lights per wing; her husband, of no fewer than six on each side (p. 6); the November sketch shows six pairs per side.",
+  "The stripes: \"These strips had poor reflection\" (husband, p. 6); \"These stripes reflected the light whereas the areas between the lights did not reflect light well\" (wife, p. 7).",
+  "Weather (p. 4): 64 °F, south wind at 5 miles per hour, visibility of 5 miles and clouds at 17,000 feet. The object was not detected by Kirtland's ground radar.",
+  "Flights (pp. 5 and 8): airline arrivals at 8:28, 8:43, 9:07 and 11:14 p.m.; the military B-25 landed at 9:07 and left at 10:19. The Strategic Air Command answered \"Negative\" about B-36s (pp. 9 and 10).",
+  "Second interview, November 10, 1951 (p. 12): the formation in the photographs \"appeared similar to the lights they had observed.\" The guard drew the outline of the wing on one of them, and his wife made a separate sketch (p. 14).",
+  "Heading: 160 to 170 degrees in the first report (p. 2). The same paper says that the lights went out after the object passed north of Route 66 (p. 3), which does not fit something flying south.",
+  "Blue Book's list of unidentified cases: number 955, Albuquerque, August 25, 1951."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, papeles del caso de Albuquerque (Nuevo México), 25 de agosto de 1951 (Archivos Nacionales de EE. UU.)",
+   "name_en": "Project Blue Book, papers on the Albuquerque, New Mexico, case, August 25, 1951 (U.S. National Archives)",
+   "note": "Treinta y tres páginas: declaraciones, informes, mensajes y croquis. Se citan sin enlace porque el original deja leer datos personales de los testigos.",
+   "note_en": "Thirty-three pages: statements, reports, messages and sketch. Cited without a link because witnesses' personal details can be read in the original."
+  },
+  {
+   "name": "Project Grudge, Informe Especial n.º 1 (dic 1951), apartado sobre Albuquerque, transcrito en ufologie.patrickgross.org",
+   "name_en": "Project Grudge, Special Report No. 1 (Dec 1951), section on Albuquerque, transcribed at ufologie.patrickgross.org",
+   "url": "https://ufologie.patrickgross.org/bb/grudgesr01-13.htm",
+   "note": "Resumen oficial de la época. El cuadro de casos del mismo informe da para Lubbock las 21:10, hora local.",
+   "note_en": "Official summary of the time. The table of cases in the same report gives 9:10 p.m. local time for Lubbock."
+  },
+  {
+   "name": "Project Grudge, Informe de Situación n.º 2 (1951), apéndice II, transcrito en ufologie.patrickgross.org",
+   "name_en": "Project Grudge, Status Report No. 2 (1951), Appendix II, transcribed at ufologie.patrickgross.org",
+   "url": "https://ufologie.patrickgross.org/bb/grudgesr02-15.htm",
+   "note": "Recoge el aviso parecido de Lubbock, sin fecha segura.",
+   "note_en": "Records the similar report from Lubbock, with no firm date."
+  },
+  {
+   "name": "Edward J. Ruppelt, The Report on Unidentified Flying Objects (1956)",
+   "name_en": "Edward J. Ruppelt, The Report on Unidentified Flying Objects (1956)",
+   "url": "https://www.gutenberg.org/ebooks/17346",
+   "note": "Capítulo 8, sobre las luces de Lubbock: su versión del caso, la hora que calculó y el relato del ganadero. Dice que las luces volvieron a verse en Lubbock hacia una hora después y que seguían allí a las 23:20. También sitúa un avión comercial 50 millas al oeste de Albuquerque, que los papeles del caso no mencionan, y un B-25 al sur de la ciudad, que según ellos estaba en tierra.",
+   "note_en": "Chapter 8, on the Lubbock Lights: his version of the case, the timing he worked out and the rancher's story. He says the lights were seen again in Lubbock about an hour later and were still there at 11:20 p.m. He also places an airliner 50 miles west of Albuquerque, which the case papers do not mention, and a B-25 south of the city, which they have on the ground."
+  },
+  {
+   "name": "NICAP, lista de casos no identificados de Project Blue Book",
+   "name_en": "NICAP, list of Project Blue Book unidentified cases",
+   "url": "http://www.nicap.org/bluebook/bluelist.htm",
+   "note": "Recoge el caso con el número 955.",
+   "note_en": "Lists the case as number 955."
+  },
+  {
+   "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+   "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "La ficha oficial concluye que no se identificó (p. 1 del extracto) y ninguna fuente propone una causa concreta para este caso. Se descartaron los aviones registrados, los B-36 y las alas volantes de Northrop. Las aves solo se propusieron para Lubbock. Vieron el objeto dos personas juntas, de noche, durante medio minuto, y la altura es una estimación. La tasa base apunta a una causa corriente: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+  "en": "The official card concludes that it was not identified (p. 1 of the extract), and no source proposes a specific cause for this case. Recorded flights, B-36s and Northrop's flying wings were ruled out. Birds were proposed only for Lubbock. Two people saw the object together, at night, for half a minute, and the height is an estimate. The base rate points to an ordinary cause: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "Project Blue Book, papeles de Albuquerque (pp. 1 a 15 del extracto) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+  "source_en": "Project Blue Book, Albuquerque papers (pp. 1 to 15 of the extract) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

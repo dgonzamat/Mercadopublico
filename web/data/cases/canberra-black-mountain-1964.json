@@ -1,0 +1,132 @@
+{
+  "id": "canberra-black-mountain-1964",
+  "num": 884,
+  "name": "Canberra · una luz blanca parece chocar con otra rojiza",
+  "name_en": "Canberra · a white light seems to collide with a reddish one",
+  "seoTitle": "Canberra 1964: la luz de Black Mountain",
+  "seoTitle_en": "Canberra 1964: the light over Black Mountain",
+  "seoDescription": "El 3 de mayo de 1964, un vecino de Canberra vio dos luces que parecían chocar. A esa hora pasaba el Echo 2, un satélite globo de 41 metros.",
+  "seoDescription_en": "On May 3, 1964, a Canberra resident saw two lights that seemed to collide. At that hour Echo 2, a balloon satellite 135 feet across, was passing over.",
+  "year_start": 1964,
+  "country": "AU",
+  "country_name": "Australia",
+  "flag": "🇦🇺",
+  "location": {
+    "lat": -35.275,
+    "lng": 149.1,
+    "place": "Black Mountain, Canberra, Australia",
+    "place_en": "Black Mountain, Canberra, Australia",
+    "precision": "exact"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "satelite",
+  "posterior": {
+    "mundano_natural": 0.88,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.06
+  },
+  "probability": 9,
+  "summary": "Antes del amanecer del 3 de mayo de 1964, el vecino de un campamento de casas rodantes de Canberra vio cruzar el cielo una luz blanca que se tambaleaba y que pareció chocar con otra pequeña y rojiza. Asustado, acudió esa mañana a la embajada de Estados Unidos. El agregado científico y dos representantes de la NASA lo interrogaron sin dar con una explicación. La Fuerza Aérea apuntó a un satélite, quizá el Echo 2, y a una estrella. Según los datos orbitales de esos días, el Echo 2 pasaba casi sobre Canberra a esa hora.",
+  "summary_en": "Before dawn on May 3, 1964, a man living in a trailer camp in Canberra saw a wobbling white light cross the sky and seem to collide with a small reddish one. Shaken, he turned that morning to the U.S. embassy. The scientific attaché and two NASA representatives questioned him without reaching an explanation. The Air Force pointed to a satellite, perhaps Echo 2, and a star. According to orbital data from those days, Echo 2 was passing almost directly over Canberra at that hour.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/canberra-black-mountain-1964-portada.jpg",
+      "type": "image",
+      "title": "El relato del testigo, según la embajada",
+      "title_en": "The witness's account, as told by the embassy",
+      "description": "Segunda hoja del informe que la embajada envió a Washington: resume con sus palabras lo que contó el testigo, desde la luz «like a drunk» hasta el choque. El nombre está tapado.",
+      "description_en": "Second sheet of the report the embassy sent to Washington. It paraphrases what the witness said, from the light moving \"like a drunk\" to the collision. The name is covered.",
+      "source": "Project Blue Book (USAF), expediente 1964-05-8702963 (p. 3)",
+      "source_en": "Project Blue Book (USAF), file 1964-05-8702963 (p. 3)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/canberra-black-mountain-1964-expediente.pdf",
+      "type": "pdf",
+      "title": "La tarjeta y el informe de la embajada",
+      "title_en": "The card and the embassy's report",
+      "description": "La tarjeta de la Fuerza Aérea y las cuatro hojas del informe A-894, fechado el 14 de mayo de 1964, en su orden original (en el expediente, la cuarta va antes que la tercera). Se han tapado un nombre del testigo y otro de un diplomático que la censura original dejó a la vista. No se incluyen los recortes de revistas del final del expediente.",
+      "description_en": "The Air Force card and the four sheets of report A-894, dated May 14, 1964, in their original order (in the file the fourth comes before the third). One mention of the witness's name and one of a diplomat's, which the original censor left visible, have been covered. The magazine clippings at the end of the file are not included.",
+      "source": "Project Blue Book (USAF), expediente 1964-05-8702963 (pp. 1 a 5)",
+      "source_en": "Project Blue Book (USAF), file 1964-05-8702963 (pp. 1 to 5)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El domingo 3 de mayo de 1964, hacia las 6:05, un hombre miró por la ventana abierta de su casa rodante. Vivía en un campamento turístico en la ladera de Black Mountain, un cerro junto a Canberra. Todavía se veían estrellas, aunque empezaba a clarear por el este.\n\nLo que sigue es su relato, resumido por la embajada de Estados Unidos con palabras propias. Vio una luz que iba del oeste-suroeste al este-noreste. Pensó en un satélite, porque ya había visto varios, pero esta le pareció más lenta, más grande y mucho más brillante. Era casi tan llamativa como Venus, con el resplandor suave de una lámpara de vidrio esmerilado.\n\nNo le habría dado importancia de no ser por dos cosas: avanzaba tambaleándose, «like a drunk», como un borracho, y luego giró hacia el noroeste. Despertó a su mujer y a un amigo de la casa rodante de al lado, y salieron. Cuando llevaba unos tres minutos mirando, notó al oeste de la luz otra muy pequeña, entre rosada y anaranjada, que no se movía. Estaba seguro de que no era una estrella ni un avión.\n\nDe pronto, contó, la luz grande avanzó en línea recta y muy rápido, durante unos cuatro segundos, hasta chocar con la pequeña. Las dos parecieron rebotar, sin explosión ni cambio de brillo. La grande siguió después hacia el nor-noreste, más despacio y ya sin tambalearse, y a los treinta segundos se perdió tras una nube. La pequeña seguía en su sitio; chisporroteó y se apagó. El amigo vio la luz blanca, pero no la rojiza.\n\nEl hombre quería saber qué había visto. Probó primero en el observatorio de Mount Stromlo y hacia las 8:30 se lo contó a un diplomático de la embajada. Durante hora y media lo interrogaron el agregado científico, Paul Siple, y dos representantes de la NASA en Australia, Meredith Glenn y Hugh Fletcher. Repasaron globos, aviones, misiles y satélites extranjeros, y nada convenció a nadie. Le prometieron avisarle si hallaban una explicación.\n\nLa embajada hizo sus comprobaciones. El servicio meteorológico no había soltado globos a esa hora. El aeropuerto dijo que no hubo aviones sobre Canberra ni una hora antes ni una después. Los contactos de la NASA con el Ministerio de Suministros tampoco dieron con ningún objeto. El informe salió hacia Washington el 14 de mayo.\n\nLa Fuerza Aérea lo evaluó en su programa de ovnis, el Proyecto Blue Book. La tarjeta tomó la luz fija por una estrella y la otra por un avión o un satélite. Atribuyó el tambaleo a la atmósfera y el acelerón a una ilusión, al acercarse la luz a la estrella. No disponían de los horarios de los satélites. Alguien añadió a mano: «Not Echo I, possible Echo II in SW», no el Echo 1, posible Echo 2 en el suroeste.",
+  "whatHappened_en": "At about 6:05 a.m. on Sunday, May 3, 1964, a man looked out the open window of his trailer. He lived in a tourist camp on the side of Black Mountain, a hill next to Canberra. Stars were still visible, though the east was beginning to brighten.\n\nWhat follows is his account as paraphrased by the U.S. embassy. He saw a light moving from west-southwest to east-northeast. He thought of a satellite, because he had seen several before, but this one seemed slower, larger and much brighter. It was nearly as prominent as Venus, with the soft glow of a frosted glass lamp.\n\nHe would have paid it no special attention except for two things: it wobbled along \"like a drunk,\" and then it turned toward the northwest. He woke his wife and a friend in the trailer next door, and they went outside. After about three minutes of watching, he noticed another light west of the first, tiny, pinkish orange and motionless. He felt certain it was neither a star nor an airplane.\n\nSuddenly, he said, the big light moved in a straight line, very fast, for about four seconds, until it hit the small one. Both seemed to bounce, with no explosion or change in brightness. The big light then went off to the north-northeast, slower and no longer wobbling, and within half a minute was lost behind a bit of cloud. The small one was still in place; it sputtered and disappeared. The friend saw the white light but not the reddish one.\n\nThe man wanted to know what he had seen. He first tried Mount Stromlo Observatory, and at about 8:30 he told his story to a diplomat from the embassy. For an hour and a half he was questioned by the scientific attaché, Paul Siple, and two NASA representatives in Australia, Meredith Glenn and Hugh Fletcher. They went over balloons, aircraft, missiles and foreign satellites, and nothing satisfied anyone. He was told he would be informed if an explanation turned up.\n\nThe embassy made its own checks. The weather service had released no balloons at that hour. The airport said there had been no aircraft over Canberra for an hour before or after. NASA's contacts at the Ministry of Supply knew of no flying object either. The report left for Washington on May 14.\n\nThe Air Force assessed it in its UFO program, Project Blue Book. The card took the fixed light for a star and the other for an airplane or a satellite. It blamed the wobble on the atmosphere and the burst of speed on an illusion as the light neared the star. Satellite schedules were not available. Someone added by hand: \"Not Echo I, possible Echo II in SW.\"",
+  "whyMatters": "La nota a mano iba bien encaminada. El Echo 2 era un globo metalizado de 41 metros de diámetro que Estados Unidos había puesto en órbita en enero de aquel año. No llevaba luces: brillaba porque reflejaba el sol. El Echo 1, algo menor, seguía también en el espacio.\n\nEl archivo del astrónomo Jonathan McDowell conserva las medidas de la órbita del Echo 2, entre ellas unas tomadas dos días antes del suceso. Según un cálculo hecho para este caso con ellas, el satélite asomó por el sur de Canberra hacia las 5:58. A las 6:05 estaba a media altura y subía. Pasó casi por encima de la ciudad entre las 6:07 y las 6:08, iluminado por el sol, y se alejó hacia el nor-noreste. El Echo 1 no estaba a la vista.\n\nCoinciden la hora, el brillo, la lentitud y la dirección en que la luz se marchó. Como el Echo 2 iba a más de mil kilómetros de altura, tardaba un cuarto de hora largo en cruzar el cielo, bastante más que los satélites que volaban más bajo.\n\nNo coincide el comienzo. El Echo 2 llegaba del sur, no del oeste-suroeste, y no pudo girar ni acelerar. Un punto brillante seguido a simple vista en un cielo oscuro, sin nada fijo cerca, puede parecer que oscila; la Fuerza Aérea culpó del tambaleo a la atmósfera. Queda en la palabra de un solo testigo, contada por otros.\n\nLa luz rojiza es más difícil de fijar. La tarjeta la tomó por una estrella, sin decir cuál. Según el mismo cálculo, hacia las 6:10 el Echo 2 pasó a menos de dos grados de Enif, una estrella anaranjada, y siguió hacia el nor-noreste. Enif brillaba poco en un cielo que ya aclaraba. Eso encajaría con que el amigo no la viera y con que acabara por apagarse. Aun así, ninguna fuente la nombra y el informe no da la altura de la luz, de modo que queda como posibilidad.\n\nEl caso creció al contarse. En 1965, la revista de NICAP, una asociación estadounidense dedicada a los ovnis, escribió que Siple y los hombres de la NASA habían concluido que aquello no era ninguna nave terrestre conocida. El informe de la embajada dice algo más modesto: que no hubo una explicación inmediata que los convenciera. La revista habló de varios observadores y sugirió que un objeto cargaba combustible del otro.",
+  "whyMatters_en": "The handwritten note was on the right track. Echo 2 was a metal-coated balloon 135 feet across that the United States had put into orbit in January of that year. It carried no lights and shone by reflecting the sun. Echo 1, somewhat smaller, was also still in space.\n\nAstronomer Jonathan McDowell's archive preserves measurements of Echo 2's orbit, including some taken two days before the sighting. By a calculation made for this case from them, the satellite rose in the south of Canberra at about 5:58. At 6:05 it was halfway up the sky and climbing. It passed almost directly over the city between 6:07 and 6:08, lit by the sun, and moved off to the north-northeast. Echo 1 was not in view.\n\nThe time, the brightness, the slowness and the direction in which the light left all match. Because Echo 2 flew more than 600 miles up, it took more than a quarter of an hour to cross the sky, a good deal longer than satellites in lower orbits.\n\nThe beginning does not match. Echo 2 came from the south, not the west-southwest, and it could neither turn nor speed up. A bright point followed with the naked eye in a dark sky, with nothing fixed nearby, can seem to sway; the Air Force blamed the wobble on the atmosphere. It rests on the word of one witness, retold by others.\n\nThe reddish light is harder to pin down. The card took it for a star without saying which. By the same calculation, at about 6:10 Echo 2 passed within two degrees of Enif, an orange star, and went on toward the north-northeast. Enif was faint in a sky that was already brightening. That would fit the friend not seeing it and the light finally going out. Still, no source names it and the report does not say how high the light was, so it remains a possibility.\n\nThe case grew in the telling. In 1965 the magazine of NICAP, a U.S. organization devoted to UFOs, wrote that Siple and the NASA men had concluded these were not any known craft made on Earth. The embassy's report says something more modest: that no immediate explanation satisfied them. The magazine spoke of several observers and suggested that one object was refueling from the other.",
+  "evidence": [
+    "Informe A-894 de la embajada de Estados Unidos en Canberra, 14 de mayo de 1964: suceso a las 06:05 del domingo 3 de mayo; trayectoria del oeste-suroeste al este-noreste, giro al noroeste y salida hacia el nor-noreste. Según el informe, la mujer y el amigo presenciaron al menos una parte. Lo redactó Siple con otra persona de la embajada.",
+    "Condiciones según el testigo y Siple: estrellas visibles, luna menguante en lo alto, claridad al este; hacia las 6:30, cielo bastante despejado sobre Black Mountain y nubes parciales en el resto.",
+    "Comprobaciones de la embajada: ningún globo meteorológico a esa hora, ningún avión sobre Canberra una hora antes ni después, ningún objeto conocido por el Ministerio de Suministros.",
+    "Conclusión sobre el interrogatorio: «There was no immediate plausible explanation which satisfied» al testigo ni a quienes lo escuchaban.",
+    "Tarjeta de Blue Book: «Case evaluated as possible Satellite and Star»; en la casilla de conclusiones, junto a «Satellite», alguien añadió a mano «Echo II». La hora GMT que anota, las 16:05 del día 3, es errónea: las 6:05 de Canberra eran las 20:05 GMT del 2 de mayo.",
+    "Paso del Echo 2, calculado con los elementos orbitales del 30 de abril: rumbo 185 a las 20:01 GMT, con 13 grados de altura; 47 grados a las 20:05; máximo cercano a 80 entre las 20:07 y las 20:08; rumbo 12 a las 20:13, con 18 grados. Con elementos de mediados de abril y de mayo, la hora cambia en uno o dos minutos.",
+    "Enif, estrella anaranjada de magnitud 2,4: rumbo 18 y 43 grados de altura a las 20:10 GMT, con el Sol 7 grados bajo el horizonte. El Echo 2 pasó a entre 0,4 y 1,6 grados de ella, según los elementos usados. De Antares, la estrella rojiza más brillante de aquel cielo, nunca estuvo a menos de 58 grados."
+  ],
+  "evidence_en": [
+    "Report A-894 from the U.S. embassy in Canberra, May 14, 1964: event at 6:05 a.m. on Sunday, May 3; path from west-southwest to east-northeast, a turn to the northwest and departure to the north-northeast. According to the report, the wife and the friend witnessed at least part of it. Siple drafted it with another member of the embassy.",
+    "Conditions according to the witness and Siple: stars visible, waning moon overhead, light in the east; at about 6:30, a fairly clear sky over Black Mountain and partial cloud elsewhere.",
+    "The embassy's checks: no weather balloon at that hour, no aircraft over Canberra for an hour before or after, no object known to the Ministry of Supply.",
+    "Outcome of the questioning: \"There was no immediate plausible explanation which satisfied\" either the witness or his listeners.",
+    "Blue Book card: \"Case evaluated as possible Satellite and Star\"; in the conclusions box, next to \"Satellite,\" someone added \"Echo II\" by hand. The GMT time it gives, 16:05 on the 3rd, is wrong: 6:05 a.m. in Canberra was 20:05 GMT on May 2.",
+    "Echo 2 pass, calculated from the orbital elements of April 30: bearing 185 at 20:01 GMT, 13 degrees up; 47 degrees up at 20:05; a maximum close to 80 between 20:07 and 20:08; bearing 12 at 20:13, 18 degrees up. With elements from mid-April and mid-May the time shifts by one or two minutes.",
+    "Enif, an orange star of magnitude 2.4: bearing 18, 43 degrees up at 20:10 GMT, with the sun 7 degrees below the horizon. Echo 2 passed between 0.4 and 1.6 degrees from it, depending on the elements used. It never came within 58 degrees of Antares, the brightest reddish star in that sky."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1964-05-8702963, Canberra (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1964-05-8702963, Canberra (U.S. National Archives)",
+      "note": "Tarjeta, informe A-894 de la embajada y recortes de 1965, entre ellos el de «The UFO Investigator», la revista de NICAP.",
+      "note_en": "Card, embassy report A-894 and clippings from 1965, among them one from \"The UFO Investigator,\" NICAP's magazine."
+    },
+    {
+      "name": "Jonathan McDowell, elementos orbitales históricos del Echo 2 (S00740)",
+      "name_en": "Jonathan McDowell, historical orbital elements of Echo 2 (S00740)",
+      "url": "https://planet4589.org/space/elements/00700/S00740",
+      "note": "Con ellos se calculó la posición del satélite.",
+      "note_en": "Used to calculate the satellite's position."
+    },
+    {
+      "name": "Jonathan McDowell, elementos orbitales históricos del Echo 1 (S00049)",
+      "name_en": "Jonathan McDowell, historical orbital elements of Echo 1 (S00049)",
+      "url": "https://planet4589.org/space/elements/00000/S00049",
+      "note": "Muestran que el Echo 1 estaba bajo el horizonte de Canberra.",
+      "note_en": "They show that Echo 1 was below Canberra's horizon."
+    },
+    {
+      "name": "NASA, NSSDCA Master Catalog: Echo 2",
+      "name_en": "NASA, NSSDCA Master Catalog: Echo 2",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-004A",
+      "note": "Descripción del satélite: un globo de 41 metros, lanzado el 25 de enero de 1964.",
+      "note_en": "Description of the satellite: a balloon 41 meters across, launched January 25, 1964."
+    },
+    {
+      "name": "Donald Keyhoe, artículo en la revista «True» (1967), transcrito por Patrick Gross",
+      "name_en": "Donald Keyhoe, article in \"True\" magazine (1967), transcribed by Patrick Gross",
+      "url": "https://ufologie.patrickgross.org/htm/keyhoeddd.htm",
+      "note": "Repite la versión de NICAP, con las conclusiones que el informe no contiene.",
+      "note_en": "Repeats the NICAP version, with conclusions the report does not contain."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book evalúa el caso como «possible Satellite and Star», y una nota a mano nombra el satélite: «possible Echo II in SW». Los elementos orbitales de esos días lo respaldan: según un cálculo hecho para este caso, el Echo 2 pasó casi sobre Canberra a la hora del informe y se fue hacia el nor-noreste, como la luz blanca. En contra: llegó del sur y no del oeste-suroeste, y el giro y el acelerón que contó el testigo solo se explican como ilusión. La estrella no tiene nombre en ninguna fuente.",
+    "en": "The Blue Book card evaluates the case as \"possible Satellite and Star,\" and a handwritten note names the satellite: \"possible Echo II in SW.\" The orbital elements from those days support it: by a calculation made for this case, Echo 2 passed almost over Canberra at the time in the report and left toward the north-northeast, as the white light did. Against it: it came from the south and not the west-southwest, and the turn and burst of speed the witness described can only be explained as illusion. No source names the star.",
+    "source": "Project Blue Book, expediente 1964-05-8702963 (tarjeta, p. 1) · J. McDowell, elementos orbitales del Echo 2",
+    "source_en": "Project Blue Book, file 1964-05-8702963 (card, p. 1) · J. McDowell, orbital elements of Echo 2",
+    "url": "https://planet4589.org/space/elements/00700/S00740"
+  },
+  "evidenceReviewed": "2026-12-31"
+}

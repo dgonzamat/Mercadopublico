@@ -457,7 +457,24 @@ def lagarto():
     return s + par(1030, base + 40, "Estatura según Davis", "Height according to Davis", 19)
 
 
+def lakeworth():
+    m, base = 104, 335
+    s = par(W / 2, 48, "Las cifras del monstruo del lago Worth, a escala", "The Lake Worth Monster's figures, to scale", 26)
+    s += suelo(base, 60, 610) + persona(150, 1.7 * m, base, GRIS, False) + par(150, base + 26, "Persona de 1.70 m", "Person, 5 ft 7 in", 17)
+    s += linea(80, base - 2.13 * m, 600, base - 2.13 * m, ROJO, 3, 'stroke-dasharray="12 8"') + cota(430, base - 2.13 * m, 430, base, "2.1 m", 14, tam=24)
+    s += par(430, base + 26, "Estatura según Jack Harris", "Height according to Jack Harris", 17)
+    s += cota(850, 250, 850 + .457 * m, 250, "46 cm", -14, tam=24) + par(877, base - 46, "Arañazo en el auto de John Reichert", "Scratch on John Reichert's car", 17)
+    e, y, x0 = 6, 560, 190
+    s += f'<path d="M60 {y - 9.1 * e:.1f} L{x0} {y - 9.1 * e:.1f} L{x0 + 4} {y} L{W - 60} {y}" fill="none" stroke="{TINTA}" stroke-width="3"/>'
+    s += cota(x0 - 26, y - 9.1 * e, x0 - 26, y, "9 m", -12, GRIS, 20) + cota(x0, y - 9.1 * e - 26, x0 + 152.4 * e, y - 9.1 * e - 26, "152 m", -12, tam=26)
+    s += persona(x0 + 152.4 * e, 1.7 * e, y, TINTA, False)
+    s += par(x0 + 76 * e, y - 24, "Lo que voló la rueda según Harris", "How far the tire flew, according to Harris", 18)
+    return s + par(W / 2, y + 40, "Barranco de unos 9 m según Rick Pratt; él cuenta que la rueda bajó rodando y recorrió menos",
+                   "A cliff of about 30 ft, per Rick Pratt, who says the tire was rolled down and went less far", 17)
+
+
 ESQUEMAS = {
+    "lake-worth-monstruo-1969": lakeworth,
     "hombre-lagarto-scape-ore-1988": lagarto,
     "bluff-creek-huellas-1958": bluff58,
     "champ-mansi-1977": champ, "ness-dinsdale-1960": dinsdale,

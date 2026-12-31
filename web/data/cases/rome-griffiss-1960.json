@@ -1,0 +1,141 @@
+{
+  "id": "rome-griffiss-1960",
+  "num": 883,
+  "name": "Griffiss · la torre de control ve una luz con un abanico rojizo",
+  "name_en": "Griffiss · control tower sees a light trailing a reddish fan",
+  "seoTitle": "Griffiss 1960: la luz que vio la torre de control",
+  "seoTitle_en": "Griffiss 1960: the light seen from the control tower",
+  "seoDescription": "El 27 de febrero de 1960, militares de la base Griffiss, en Nueva York, vieron una luz con un abanico rojizo. Siete minutos antes, la NASA había lanzado un globo.",
+  "seoDescription_en": "On February 27, 1960, airmen at Griffiss Air Force Base, New York, saw a light with a reddish fan. Seven minutes earlier, NASA had launched a balloon.",
+  "year_start": 1960,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 43.234,
+    "lng": -75.407,
+    "place": "Base Griffiss, Rome, estado de Nueva York, Estados Unidos",
+    "place_en": "Griffiss Air Force Base, Rome, New York",
+    "precision": "exact"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "cohete_misil",
+  "posterior": {
+    "mundano_natural": 0.95,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.02
+  },
+  "probability": 3,
+  "summary": "Al anochecer del 27 de febrero de 1960, el personal de la torre de control de la base Griffiss, en el estado de Nueva York, vio al sur una luz tan brillante como la estrella Sirio, con un abanico anaranjado o rojo. La siguieron de tres a cuatro minutos. La Fuerza Aérea descartó un avión, un satélite y un globo meteorológico y dejó el caso sin identificar. La explicación había despegado siete minutos antes: un cohete de la NASA llevó al espacio, desde la costa de Virginia, un globo de 30 metros que se rasgó y soltó un polvo rojo.",
+  "summary_en": "At nightfall on February 27, 1960, control tower personnel at Griffiss Air Force Base in New York State saw a light in the south, as bright as the star Sirius, with an orange or red fan. They followed it for three to four minutes. The Air Force ruled out an airplane, a satellite and a weather balloon and left the case unidentified. The explanation had lifted off seven minutes earlier: a NASA rocket launched from the Virginia coast carried into space a 100-foot balloon that tore open and spilled red powder.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/rome-griffiss-1960-portada.jpg",
+      "type": "image",
+      "title": "La segunda descripción de los testigos",
+      "title_en": "The witnesses' second description",
+      "description": "La base responde el 18 de marzo a la Fuerza Aérea: un punto de luz como Sirio, con un abanico anaranjado o rojo debajo, que se movía hacia el sureste.",
+      "description_en": "The base answers the Air Force on March 18: a point of light like Sirius, with an orange or red fan beneath it, moving southeast.",
+      "source": "Project Blue Book (USAF), expediente 1960-02-6970327 (p. 2)",
+      "source_en": "Project Blue Book (USAF), file 1960-02-6970327 (p. 2)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/rome-griffiss-1960-expediente.pdf",
+      "type": "pdf",
+      "title": "Las siete páginas del caso",
+      "title_en": "The seven pages on the case",
+      "description": "La tarjeta, el mensaje de la noche del suceso, las dos preguntas de la Fuerza Aérea y las dos respuestas. El expediente reúne además recortes e informes de otros sucesos, que aquí se dejan fuera. Se ha ampliado la tachadura que cubre el nombre y la dirección del testigo civil.",
+      "description_en": "The card, the message sent on the night of the sighting, the Air Force's two queries and the two replies. The file also holds clippings and reports about other events, which are left out here. The mark covering the civilian witness's name and address has been enlarged.",
+      "source": "Project Blue Book (USAF), expediente 1960-02-6970327 (pp. 1, 2, 12, 23 y 49 a 51)",
+      "source_en": "Project Blue Book (USAF), file 1960-02-6970327 (pp. 1, 2, 12, 23 and 49 to 51)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "A las 18:27 del sábado 27 de febrero de 1960 ya era de noche en Rome, en el centro del estado de Nueva York. Había nubes a 4.000 pies (unos 1.200 metros), que tapaban seis décimas partes del cielo, y claros entre ellas. Desde la torre de control de la base aérea Griffiss vieron al sur una luz en movimiento que pasó por delante de Sirio, la estrella más brillante de la noche.\n\nEn la torre estaban, entre otros, el capitán James Huey, del Mando Aéreo Estratégico, dos operadores y un observador meteorológico. Tuvieron tiempo de medir la altura del objeto con un clinómetro, un instrumento que da el ángulo sobre el horizonte. También llamaron a la mesa de operaciones y consultaron al control de aproximación por radar. El expediente no recoge qué respondió ese control.\n\nAvisaron además por radio al capitán Robert H. Reu, el oficial a cargo del aeródromo, que estaba en la pista principal y vio la luz antes de que desapareciera. Otro militar, que no fue identificado, la vio desde las viviendas de la base. Un civil la observó desde el lago Delta, al norte de la ciudad. Según el mensaje enviado esa noche, su descripción coincidía con la de los dos capitanes, y los demás testigos estaban de acuerdo.\n\nAquel mensaje habla de un objeto redondo, del tamaño de una cabeza de alfiler grande a la distancia del brazo, con un abanico de luz detrás. Lo sitúa al principio a 20 grados de altura y en el rumbo 170, casi al sur, y al final a 19 grados, tras unas nubes. Se perdió de vista a los tres o cuatro minutos.\n\nUn oficial de la policía aérea sugirió un globo meteorológico con una fuga, que estuviera cayendo. La Fuerza Aérea preguntó a la estación meteorológica de Syracuse, la ciudad grande más próxima. Le contestaron que ese día no habían soltado ninguno por el mal tiempo.\n\nEl 11 de marzo, el mayor Robert J. Friend, jefe del Proyecto Blue Book, el programa de la Fuerza Aérea sobre ovnis, pidió a la base que confirmara el rumbo y la duración. La respuesta llegó una semana después. Todos describían un punto brillante como Sirio, con un abanico de luz anaranjada o roja debajo, que avanzaba hacia el sureste. A Huey le recordó un avión a reacción que se alejara con el posquemador encendido.\n\nLa tarjeta del caso repasó las posibilidades. El objeto iba demasiado lento para ser un avión o un satélite, se movía de través al viento y parecía demasiado lejano para un espejismo. Quedó como no identificado.",
+  "whatHappened_en": "At 6:27 p.m. on Saturday, February 27, 1960, it was already dark in Rome, in central New York State. There were clouds at 4,000 feet covering six-tenths of the sky, with clear gaps between them. From the control tower at Griffiss Air Force Base, people saw a moving light in the south that passed in front of Sirius, the brightest star of the night.\n\nAmong those in the tower were Captain James Huey, the Strategic Air Command's tower officer, two tower operators and a weather observer. They had time to measure the object's height with a clinometer, an instrument that gives the angle above the horizon. They also called the operations desk and checked with radar approach control. The file does not record what radar control answered.\n\nThey radioed Captain Robert H. Reu, the officer in charge of the airfield, who was out on the main runway and saw the light before it disappeared. Another serviceman, who was not identified, saw it from the base housing area. A civilian watched it from Lake Delta, north of the city. According to the message sent that night, the civilian's description matched that of the two captains, and the other witnesses agreed.\n\nThat message speaks of a round object, the size of a large pinhead at arm's length, with a fan of light behind it. It places the object at first 20 degrees up on bearing 170, almost due south, and at the end 19 degrees up, behind some clouds. It was lost from view after three or four minutes.\n\nAn air police officer suggested a leaking weather balloon on its way down. The Air Force asked the weather station in Syracuse, the nearest large city. The answer was that none had been released that day because of bad weather.\n\nOn March 11 Major Robert J. Friend, head of Project Blue Book, the Air Force's UFO program, asked the base to confirm the direction and the duration. The reply came a week later. Everyone described a point as bright as Sirius, with a fan of orange or red light beneath it, moving southeast. It reminded Huey of a jet flying away with its afterburner lit.\n\nThe case card went through the possibilities. The object was too slow to be an airplane or a satellite, moved across the wind and seemed too distant for a mirage. It was listed as unidentified.",
+  "whyMatters": "La NASA preparaba entonces el Echo 1, un globo metalizado de 30 metros que iba a funcionar como espejo de radio en órbita. Para ensayar cómo se inflaba, lanzó varios iguales en vuelos cortos desde la isla Wallops, en Virginia, a unos 600 kilómetros al sur de Griffiss. El tercero despegó el 27 de febrero de 1960 a las 18:20, según el catálogo de lanzamientos del astrónomo Jonathan McDowell. Era siete minutos antes de la hora que dio la base.\n\nLos vuelos se hacían poco después del anochecer a propósito. En tierra ya estaba oscuro, pero a esa altura el sol todavía iluminaba el globo. La historia oficial de Wallops, escrita por el ingeniero Joseph Shortal, cuenta que en ese tercer ensayo las dos mitades del envase rozaron el globo y lo rasgaron. Llevaba dentro un polvo rojo para que se notara cualquier rotura. Un oficial que miraba desde un avión, mar adentro, vio inflarse el globo y formarse algo detrás: «a reddish-orange comet», un cometa rojizo anaranjado.\n\nLa posición también encaja. Según un cálculo hecho para este caso con los datos de la NASA sobre altura y velocidad, unos tres minutos después del despegue el globo estaba, visto desde Griffiss, casi al sur y a entre 14 y 18 grados de altura. Siguió hacia el sureste, llegó a entre 21 y 25 grados y pasó un poco por debajo de Sirio. Siete minutos después del despegue bajaba por los 20 grados, muy cerca de los 19 que midió la torre al final.\n\nQueda un dato discordante. El primer mensaje anota el final en el rumbo 180, como si la luz hubiera ido hacia el oeste. La tarjeta puso «West» como dirección, aunque su propio resumen da el final en el rumbo 150. El mismo mensaje dice que avanzaba entre los rumbos 140 y 150, hacia el sureste, y la base lo confirmó en marzo. Brad Sparks, que catalogó los casos no resueltos de Blue Book, trata el 180 como una errata y ya había propuesto el ensayo del Echo como explicación probable.\n\nLa pista estaba entre los papeles de la propia Fuerza Aérea. En el mismo expediente se guardó una carta publicada en agosto de 1960 en una revista de platillos voladores. Quien la firma vio ese día, desde Groton, en Connecticut, un objeto de rojos, verdes y amarillos «at the same time the Wallops Island kite was sent aloft», a la misma hora en que se lanzaba la «cometa» de Wallops. La página lleva el rótulo «No case»: no se abrió un caso.\n\nCinco semanas más tarde, el 1 de abril, el cuarto ensayo se vio en toda la costa este y llenó de llamadas las centrales telefónicas. Los diarios publicaron la explicación en uno o dos días, según contó el astrónomo Donald Menzel. La de Griffiss no llegó a figurar en la tarjeta.",
+  "whyMatters_en": "NASA was then preparing Echo 1, a metal-coated balloon 100 feet across that was meant to serve as a radio mirror in orbit. To rehearse its inflation, the agency launched several identical ones on short flights from Wallops Island, Virginia, some 370 miles south of Griffiss. The third lifted off on February 27, 1960, at 6:20 p.m., according to astronomer Jonathan McDowell's launch catalog. That was seven minutes before the time given by the base.\n\nThe flights were deliberately made just after dusk. The ground was already dark, but at that height the sun still lit the balloon. The official history of Wallops, by engineer Joseph Shortal, says that on this third test the two halves of the container touched the balloon and tore it. It carried a red powder inside so that any rupture would show. An officer watching from an airplane out over the ocean saw the balloon inflate and something form behind it: \"a reddish-orange comet.\"\n\nThe position fits as well. By a calculation made for this case from NASA's figures for height and speed, about three minutes after liftoff the balloon was, as seen from Griffiss, almost due south and between 14 and 18 degrees up. It moved on toward the southeast, climbed to between 21 and 25 degrees and passed a little below Sirius. Seven minutes after liftoff it was coming down through 20 degrees, very close to the 19 the tower measured at the end.\n\nOne detail does not match. The first message puts the end of the sighting on bearing 180, as if the light had gone west. The card gave \"West\" as the course, although its own summary puts the end on bearing 150. The same message says it was tracking between bearings 140 and 150, toward the southeast, and the base confirmed this in March. Brad Sparks, who cataloged Blue Book's unsolved cases, treats the 180 as a typing error and had already proposed the Echo test as the probable explanation.\n\nThe clue was among the Air Force's own papers. The same file holds a letter published in August 1960 in a flying saucer magazine. That day, from Groton, Connecticut, its writer saw an object in reds, greens and yellows \"at the same time the Wallops Island kite was sent aloft.\" The page is headed \"No case\": no case was opened.\n\nFive weeks later, on April 1, the fourth test was seen along the whole East Coast and swamped telephone switchboards. Newspapers printed the explanation within a day or two, as astronomer Donald Menzel recounted. The explanation for Griffiss never made it onto the card.",
+  "evidence": [
+    "Mensaje de la base Griffiss, enviado a las 02:16 GMT del 28 de febrero de 1960 (pp. 12 y 23): luz vista a las 23:27 GMT del 27, de 3 a 4 minutos, con prismáticos y clinómetro; 20 grados de altura en el rumbo 170 y después 19 grados en el rumbo 180; «appeared to be tracking 140-150».",
+    "Testigos militares nombrados en ese mensaje: los capitanes James Huey y Robert H. Reu; el sargento Raymond H. Westgate y John D. Brasie, operadores de la torre, y Edward V. Engquist, observador meteorológico. Un civil y otro militar sin identificar completan la lista. El mismo mensaje cuenta en otro apartado siete militares, uno más de los que enumera.",
+    "Respuesta de la base del 18 de marzo (p. 2): dirección entre 140 y 150 grados, duración de 3 a 4 minutos y «a bright point of light about magnitude of Sirius with a fan shapped streamer of orange or red light beneath it».",
+    "Telegrama de la estación meteorológica de Syracuse, 4 de marzo (p. 50): «Due to inclement weather conditions February 27 1960 no balloon runs were made on that day». El primer mensaje (p. 23) anota sondeos previstos en Buffalo y Flint hacia las 18:00 GMT, más de cinco horas antes.",
+    "Tarjeta (p. 1): demasiado lento para un avión; demasiado lento y en la dirección equivocada para un satélite; viento perpendicular a la marcha, ningún globo soltado en la zona; «Case listed as unidentified».",
+    "Lanzamiento Shotput 3, isla Wallops: 23:20 GMT del 27 de febrero de 1960, altura máxima de 362 kilómetros (catálogo GCAT). Una cronología de la NASA da 225 millas, la misma cifra.",
+    "Joseph Shortal, «A New Dimension» (NASA, 1978), p. 693: el tinte rojo se vio unos dos segundos después de abrirse el envase, y desde un avión, cerca del punto de reentrada, «a reddish-orange comet appeared to form slightly behind it».",
+    "Cálculo de la posición: vuelo balístico desde Wallops con la altura y el ángulo que da Shortal para el inflado del primer ensayo (se supone a los 2 minutos y 15 segundos), la altura máxima del tercero y rumbos de lanzamiento de 90 a 110 grados. A las 23:27 GMT da un rumbo de 146 a 153 grados y de 18 a 22 grados de altura; Sirio estaba en el rumbo 151, a 25 grados."
+  ],
+  "evidence_en": [
+    "Message from Griffiss Air Force Base, sent at 02:16 GMT on February 28, 1960 (pp. 12 and 23): light seen at 23:27 GMT on the 27th, for 3 to 4 minutes, with field glasses and a clinometer; 20 degrees up on bearing 170, then 19 degrees up on bearing 180; \"appeared to be tracking 140-150.\"",
+    "Military witnesses named in that message: Captains James Huey and Robert H. Reu; Sergeant Raymond H. Westgate and John D. Brasie, tower operators; and Edward V. Engquist, weather observer. A civilian and one more serviceman, not identified, complete the list. Elsewhere the same message counts seven servicemen, one more than it lists.",
+    "Reply from the base, March 18 (p. 2): direction between 140 and 150 degrees, duration 3 to 4 minutes, and \"a bright point of light about magnitude of Sirius with a fan shapped streamer of orange or red light beneath it.\"",
+    "Telegram from the Syracuse weather station, March 4 (p. 50): \"Due to inclement weather conditions February 27 1960 no balloon runs were made on that day.\" The first message (p. 23) lists scheduled weather balloon releases at Buffalo and Flint at about 18:00 GMT, more than five hours earlier.",
+    "Card (p. 1): too slow for an airplane; too slow and moving in the wrong direction for a satellite; wind at right angles to the motion, no balloon released in the area; \"Case listed as unidentified.\"",
+    "Launch of Shotput 3, Wallops Island: 23:20 GMT on February 27, 1960, peak height 362 kilometers (GCAT catalog). A NASA chronology gives 225 miles, the same figure.",
+    "Joseph Shortal, \"A New Dimension\" (NASA, 1978), p. 693: the red dye was visible about two seconds after the container opened, and from an airplane near the reentry point \"a reddish-orange comet appeared to form slightly behind it.\"",
+    "Position calculation: ballistic flight from Wallops using the height and angle Shortal gives for inflation on the first test (assumed at 2 minutes 15 seconds), the peak height of the third, and launch bearings of 90 to 110 degrees. At 23:27 GMT it gives a bearing of 146 to 153 degrees and a height of 18 to 22 degrees; Sirius stood on bearing 151, 25 degrees up."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1960-02-6970327, Rome, Nueva York (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1960-02-6970327, Rome, New York (U.S. National Archives)",
+      "note": "Tarjeta, mensajes de la base y telegrama de Syracuse. Incluye papeles de otros sucesos, entre ellos los de Hollywood.",
+      "note_en": "Card, messages from the base and telegram from Syracuse. It includes papers on other events, among them Hollywood."
+    },
+    {
+      "name": "Joseph A. Shortal, «A New Dimension. Wallops Island Flight Test Range: The First Fifteen Years» (NASA RP-1028, 1978)",
+      "name_en": "Joseph A. Shortal, \"A New Dimension. Wallops Island Flight Test Range: The First Fifteen Years\" (NASA RP-1028, 1978)",
+      "url": "https://archive.org/details/NASA_NTRS_Archive_19790011995",
+      "note": "Capítulo 16: los cinco ensayos Shotput, el polvo rojo y el horario al anochecer.",
+      "note_en": "Chapter 16: the five Shotput tests, the red powder and the launches at dusk."
+    },
+    {
+      "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), lista de lanzamientos",
+      "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), launch list",
+      "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+      "note": "Hora y altura del Shotput 3 (1960-S41).",
+      "note_en": "Time and height of Shotput 3 (1960-S41)."
+    },
+    {
+      "name": "NASA, Aeronautics and Astronautics Chronology, 1960",
+      "name_en": "NASA, Aeronautics and Astronautics Chronology, 1960",
+      "url": "https://www.hq.nasa.gov/office/pao/History/Timeline/1960.html",
+      "note": "Entrada del 27 de febrero: tercer ensayo suborbital, 225 millas de altura.",
+      "note_en": "Entry for February 27: third suborbital test, 225 miles high."
+    },
+    {
+      "name": "Brad Sparks, Comprehensive Catalog of 1,700 Project Blue Book UFO Unknowns",
+      "name_en": "Brad Sparks, Comprehensive Catalog of 1,700 Project Blue Book UFO Unknowns",
+      "url": "https://www.nicap.org/bb/BB_Unknowns.pdf",
+      "note": "Caso 1439: propone como explicación probable el ensayo del Echo lanzado a las 18:20.",
+      "note_en": "Case 1439: gives the Echo test launched at 6:20 p.m. as the probable explanation."
+    },
+    {
+      "name": "Donald H. Menzel y Lyle G. Boyd, «The World of Flying Saucers» (1963)",
+      "name_en": "Donald H. Menzel and Lyle G. Boyd, \"The World of Flying Saucers\" (1963)",
+      "url": "https://www.gutenberg.org/ebooks/66639",
+      "note": "Relato del ensayo del 1 de abril de 1960, visto en toda la costa este.",
+      "note_en": "Account of the April 1, 1960 test, seen along the whole East Coast."
+    }
+  ],
+  "classBasis": {
+    "es": "El catálogo de Brad Sparks nombra la causa: «Probable IFO: NASA Echo balloon satellite non-orbital test launch from Wallops Island, Virginia, at 6:20 p.m.». La historia de Wallops publicada por la NASA confirma el lanzamiento de ese día y describe un globo rasgado con «a reddish-orange comet» detrás, como el abanico anaranjado o rojo que vieron en Griffiss. Un cálculo de la trayectoria lo sitúa en la misma parte del cielo a la misma hora. En contra, solo un rumbo final de 180 grados que el propio mensaje contradice.",
+    "en": "Brad Sparks's catalog names the cause: \"Probable IFO: NASA Echo balloon satellite non-orbital test launch from Wallops Island, Virginia, at 6:20 p.m.\" The history of Wallops published by NASA confirms the launch that day and describes a torn balloon with \"a reddish-orange comet\" behind it, like the orange or red fan seen at Griffiss. A calculation of the flight path puts it in the same part of the sky at the same time. Against it there is only a final bearing of 180 degrees, which the message itself contradicts.",
+    "source": "Brad Sparks, catálogo de casos no resueltos de Blue Book (caso 1439) · J. A. Shortal, NASA RP-1028, p. 693",
+    "source_en": "Brad Sparks, catalog of Blue Book unknowns (case 1439) · J. A. Shortal, NASA RP-1028, p. 693",
+    "url": "https://www.nicap.org/bb/BB_Unknowns.pdf"
+  },
+  "evidenceReviewed": "2026-12-31"
+}
