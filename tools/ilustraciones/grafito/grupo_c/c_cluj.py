@@ -1,6 +1,6 @@
 from clib import *;from pan import *
 limpia();hdri('lilienstein',.60,.62);sombra()
-torno([(0,1.35),(.9,1.27),(1.7,1.02),(2.4,.62),(3.1,.30),(3.6,.08),(3.68,0),(3.6,-.08),(3.0,-.30),(2.0,-.62),(1.0,-.80),(0,-.86)],(2.2,34,13.4),.40,True,.24).rotation_euler=(math.radians(24),math.radians(9),0)
+torno([(0,2.15),(.9,2.08),(1.8,1.80),(2.5,1.28),(2.85,.60),(2.95,.0),(2.85,-.32),(2.6,-.42),(2.45,-.30),(1.5,-.05),(0,.05)],(2.2,34,13.4),.30,True,.34).rotation_euler=(math.radians(-20),math.radians(-10),0)
 b,r,P=pon('male_casualsuit05','short02',CAS,[(1.0,.72),(0,.18)],{**ARRIBA,**CAMINA,'head':(-14,0,0),'neck01':(-8,0,0)},(-.75,6.4,0),166,dict(age=.68));fotografo(r,166)
 b,r,P=pon('female_casualsuit02','bob01','middleage_caucasian_female',[(1.0,.85),(0,.35)],{**ARRIBA},(1.1,6.9,0),192,dict(gender=0.,height=.42,age=.6),'shoes01');h=r.matrix_world@r.pose.bones['head'].head;alcanza(r,'R',h+Vector((.28,.42,.30)))
 # mochila y leña del picnic

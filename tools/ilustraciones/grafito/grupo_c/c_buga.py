@@ -7,15 +7,26 @@ def esfera(R=.24):
         m=bmesh.new();bmesh.ops.create_uvsphere(m,u_segments=128,v_segments=80,radius=R);me=bpy.data.meshes.new('e');m.to_mesh(me);o=bpy.data.objects.new('e',me);bpy.context.scene.collection.objects.link(o)
         for f in me.polygons:f.use_smooth=True
         me.materials.append(metal(.62,.22))
-        def aro(z,a0=0,a1=360,g=.006):
-            r=math.sqrt(R*R-z*z)*1.002;k=int(abs(a1-a0)/6)+2;tubo([(r*math.cos(math.radians(a)),r*math.sin(math.radians(a)),z,g,g) for a in np.linspace(a0,a1,k)],.03,n=6,sub=0)
-        aro(0);aro(.035);aro(-.035)
-        for lat in(28,52):
-            for k in range(8):aro(R*math.sin(math.radians(lat)),k*45+6,k*45+34,.005);aro(-R*math.sin(math.radians(lat)),k*45+6,k*45+34,.005)
-        for k in range(24):a=math.radians(15*k+5);c=math.radians(14);bpy.ops.mesh.primitive_cylinder_add(radius=.008,depth=.01,location=(R*math.cos(c)*math.cos(a),R*math.cos(c)*math.sin(a),R*math.sin(c)),rotation=(0,math.pi/2-c,a));bpy.context.object.data.materials.append(mat(.02))
-        for k in range(8):a=math.radians(45*k);tubo([(R*1.002*math.cos(t)*math.cos(a),R*1.002*math.cos(t)*math.sin(a),R*1.002*math.sin(t),.004,.004) for t in np.linspace(.62,1.25,8)],.03,n=6,sub=0)
+        def P(d,u,w,a,t):return (d*math.cos(a)+(u*math.cos(t)+w*math.sin(t))*math.sin(a))*R*1.002
+        def raya(ps,g=.004):tubo([(*p,g,g) for p in ps],.025,n=6,sub=0)
+        rd=math.radians
+        for d in((1,0,0),(-1,0,0),(0,1,0),(0,-1,0),(0,0,1),(0,0,-1)):      # medallones: aros, signos y rayos
+            d=Vector(d);u=d.orthogonal().normalized();w=d.cross(u)
+            for a,g in((33,.0055),(29.5,.0035),(17.5,.003),(5,.004),(2.5,.004)):raya([P(d,u,w,rd(a),2*math.pi*k/48) for k in range(49)],g)
+            for k in range(16):t=2*math.pi*k/16;L=13.5 if k%2 else 10.5;raya([P(d,u,w,rd(6.5),t),P(d,u,w,rd(L),t)],.003);raya([P(d,u,w,rd(L),t-.10),P(d,u,w,rd(L+1),t),P(d,u,w,rd(L),t+.10)],.003)
+            Q=random.Random(3)
+            for k in range(22):
+                t=2*math.pi*k/22;f=Q.random();raya([P(d,u,w,rd(20.5),t-.05),P(d,u,w,rd(26.5),t+(.05 if f<.5 else -.05))],.003)
+                if f<.7:raya([P(d,u,w,rd(23.5 if f<.35 else 26.5),t-.05),P(d,u,w,rd(23.5 if f<.35 else 26.5),t+.07)],.003)
+        for a in(-1,1):                                                      # triángulos de lados cóncavos con un círculo
+            for b in(-1,1):
+                for c in(-1,1):
+                    d=Vector((a,b,c)).normalized();V=[Vector((0,b,c)).normalized(),Vector((a,0,c)).normalized(),Vector((a,b,0)).normalized()];V=[(d*.42+v*.62).normalized() for v in V]
+                    for k in range(3):
+                        A,B=V[k],V[(k+1)%3];M=((A+B)/2*.72+d*.28).normalized();raya([((A*(1-t)**2+M*2*t*(1-t)+B*t*t).normalized())*R*1.002 for t in np.linspace(0,1,10)],.005)
+                    u=d.orthogonal().normalized();w=d.cross(u);raya([P(d,u,w,rd(4.5),2*math.pi*k/20) for k in range(21)],.0035)
     return n.o
-grupo(esfera(),(.22,3.35,2.02),(24,10,0),1.0)
+grupo(esfera(),(.22,3.35,2.00),(26,8,14),1.12)
 b,r,P=pon('male_casualsuit05','short02','middleage_caucasian_male',[(1.0,.68),(0,.18)],{**BR,'upperarm01.R':(-20,-28,0),'lowerarm01.R':(-62,0,10),'upperarm01.L':(-34,34,0),'lowerarm01.L':(-40,0,0),'upperleg01.L':(-12,6,0),'upperleg01.R':(10,-6,0),'lowerleg01.R':(10,0,0),'neck01':(-12,0,0),'head':(-16,0,0)},(-.95,4.5,0),40,dict(age=.72))
 h=mano(r);d=Vector((math.sin(math.radians(40)),-math.cos(math.radians(40)),0));p=Vector((h.x,h.y,0))+d*.75       # detector de metales
 hilo(h+Vector((0,0,.12))-d*.22,p+Vector((0,0,.05)),.014,.06);torno([(.0,.03),(.13,.03),(.15,.015),(.13,0),(0,0)],p+Vector((0,0,.03)),.08);caja(h+Vector((0,0,.05))+d*.08,(.10,.16,.09),.10,.4,.02)
