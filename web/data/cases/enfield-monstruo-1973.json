@@ -62,16 +62,15 @@
   ],
   "documents": [
     {
-      "role": "contexto",
+      "src": "/pursue/enfield-monstruo-1973-recreacion.webp",
       "type": "image",
-      "src": "/pursue/enfield-monstruo-1973-esquema.png",
-      "title": "Ilustración · las medidas que dio McDaniel, a escala",
-      "title_en": "Illustration · the measurements McDaniel gave, to scale",
-      "description": "Esquema hecho con las cifras publicadas en 1973: la estatura que calculó Henry McDaniel, entre 4,5 y 5 pies, y la distancia que cubrió el ser en tres saltos, 50 pies según Associated Press y 75 según la crónica del Reading Eagle. No es un registro del suceso.",
-      "description_en": "Diagram drawn from the figures published in 1973: the height Henry McDaniel estimated, 4.5 to 5 feet, and the distance the creature covered in three jumps, 50 feet according to the Associated Press and 75 according to the Reading Eagle story. It is not a record of the event.",
-      "source": "Medidas de Associated Press (27 de abril de 1973) y del Reading Eagle (22 de agosto de 1973)",
-      "source_en": "Measurements from the Associated Press (April 27, 1973) and the Reading Eagle (August 22, 1973)",
-      "license": "Ilustración de UAP Codex"
+      "role": "contexto",
+      "title": "Recreación · McDaniel apunta con pistola y linterna al ser de tres patas, entre los rosales",
+      "title_en": "Recreation · McDaniel aims a pistol and flashlight at the three-legged being between the rosebushes",
+      "description": "Dibujo a partir de lo que contó Henry McDaniel a la prensa en 1973; el aspecto de McDaniel, de la casa y del jardín es un supuesto. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on what Henry McDaniel told the press in 1973; the look of McDaniel, the house and the yard is an assumption. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [

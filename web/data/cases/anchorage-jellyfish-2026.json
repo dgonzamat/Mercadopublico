@@ -157,16 +157,15 @@
       "license": "© Sara Jane Osborn"
     },
     {
-      "src": "/pursue/anchorage-jellyfish-2026-esquema.png",
-      "src_en": "/pursue/anchorage-jellyfish-2026-esquema-en.png",
+      "src": "/pursue/anchorage-jellyfish-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Una turista filmó una forma oscura con brazos; quizá era un volantín",
-      "title_en": "Illustration · A visitor filmed a dark shape with arms; it may have been a kite",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la forma oscura con brazos colgantes junto al arcoíris, sobre la ladera",
+      "title_en": "Recreation · the dark shape with hanging arms beside the rainbow, above the hillside",
+      "description": "Dibujo a partir de lo que contó Sara Jane Osborn; no copia su video, y el objeto se muestra más cerca de lo que ella lo vio. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on what Sara Jane Osborn described; it does not copy her video, and the object is shown closer than she saw it. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "evidenceReviewed": "2026-11-12"
