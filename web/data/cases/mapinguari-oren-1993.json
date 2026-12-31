@@ -79,15 +79,17 @@
       "fallbackUrl": "https://archive.org/details/Goeldianazoolog19"
     },
     {
-      "role": "contexto",
-      "src": "/pursue/mapinguari-oren-1993-esquema.png",
+      "src": "/pursue/mapinguari-oren-1993-recreacion.webp",
       "type": "image",
-      "title": "Ilustración · el perezoso terrestre que proponía Oren, junto a una persona",
-      "title_en": "Illustration · the ground sloth Oren proposed, next to a person",
-      "description": "El animal se dibuja con los 1,8 metros que da el artículo de 1993, junto a una persona de 1,70 metros. La huella, ampliada, lleva las medidas de las que halló su equipo, unos 28 por 13 cm; la forma del cuerpo y la de la huella son esquemáticas. Dibujo hecho con código para este sitio; no es un registro del suceso.",
-      "description_en": "The animal is drawn at the 1.8 meters (5 ft 11 in) given in the 1993 article, next to a person 1.70 meters (5 ft 7 in) tall. The track, enlarged, has the measurements of those his team found, about 28 by 13 cm (11 by 5 inches); the shapes of the body and of the track are schematic. Drawn with code for this site; it is not a record of the event.",
-      "source": "Dibujo de UAP Codex con datos de: Oren, Goeldiana Zoologia 19 (1993), y Discover (septiembre de 1999)",
-      "source_en": "UAP Codex drawing, based on: Oren, Goeldiana Zoologia 19 (1993), and Discover (September 1999)"
+      "role": "contexto",
+      "title": "Recreación · El mapinguari de los relatos que recogió Oren",
+      "title_en": "Recreation · The mapinguari of the accounts Oren gathered",
+      "description": "Reúne rasgos de varios relatos: pelo largo y cara de mono. No muestra un encuentro concreto ni los pies vueltos hacia atrás, que quedan ocultos. El cuerpo parte de la foto de un orangután, que no vive en América, y el camino es de la Amazonia brasileña.",
+      "description_en": "It combines features from several accounts: long hair and a monkey’s face. It does not show a specific encounter, nor the backward-turned feet, which are hidden. The body is based on a photo of an orangutan, which does not live in the Americas, and the track is in the Brazilian Amazon.",
+      "source": "Dibujo de UAP Codex a partir de una mezcla de fotos de Salem Sina y Andrew Regan, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a mix of photos by Salem Sina and Andrew Regan, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Floresta_amazonica.JPG"
     }
   ],
   "sources": [
