@@ -86,16 +86,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/omdurman-2015-esquema.png",
-      "src_en": "/pursue/omdurman-2015-esquema-en.png",
+      "src": "/pursue/omdurman-2015-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · La defensa antiaérea de Sudán disparó de noche contra una luz",
-      "title_en": "Illustration · Sudan's air defenses fired at a light in the night",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la defensa antiaérea dispara contra la luz sobre Omdurmán",
+      "title_en": "Recreation · air defenses fire at the light over Omdurman",
+      "description": "La ciudad, los disparos y la posición de la luz son una suposición a partir de los relatos; las personas no son retratos.",
+      "description_en": "The city, the gunfire and the position of the light are assumptions based on the accounts; the people are not portraits.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

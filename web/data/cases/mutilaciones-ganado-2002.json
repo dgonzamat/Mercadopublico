@@ -91,12 +91,12 @@
       "role": "contexto",
       "title": "Recreación · dos técnicos examinan una vaca muerta en el campo",
       "title_en": "Recreation · two technicians examine a dead cow in the field",
-      "description": "La vaca es de una foto tomada en Botsuana en 2023, no de los casos argentinos; los técnicos no son retratos.",
-      "description_en": "The cow is from a photo taken in Botswana in 2023, not from the Argentine cases; the technicians are not portraits.",
-      "source": "Dibujo de UAP Codex a partir de una foto de Unami Nthele, Wikimedia Commons",
-      "source_en": "UAP Codex drawing based on a photo by Unami Nthele, Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Dead_cow.jpg"
+      "description": "La vaca sale de una foto tomada en Francia en 1940, no de los casos argentinos, y el campo, de una panorámica libre de Poly Haven (Dry Hay Field, CC0). Las personas no son retratos.",
+      "description_en": "The cow comes from a photo taken in France in 1940, not from the Argentine cases, and the field from a free Poly Haven panorama (Dry Hay Field, CC0). The people are not portraits.",
+      "source": "Dibujo de UAP Codex a partir de una foto de PhotosNormandie, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by PhotosNormandie, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:P003100_Deux_soldats_allemands_posent_devant_des_vaches_mortes_à_Saint-Simon,_mai_1940.jpg"
     }
   ],
   "classBasis": {
