@@ -2,7 +2,7 @@ import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path
 from figura import *
 limpia()
 # disfraz peludo tendido de espaldas dentro del congelador, medio cubierto por el hielo; asoma un pie de goma
-b,r=simio(n=20000)
+b,r=simio(n=20000,g=.24,piel=.42)
 pose(r,{'upperarm01.L':(4,48,0),'upperarm01.R':(-4,-48,0),'lowerarm01.L':(-22,30,0),'lowerarm01.R':(-46,-55,0),'upperleg01.L':(-8,4,0),'lowerleg01.L':(12,0,0),'upperleg01.R':(-30,0,0),'lowerleg01.R':(26,0,0),'spine03':(8,0,0),'neck01':(6,0,0),'head':(8,0,-36)})
 r.rotation_euler=(math.radians(-90),0,math.radians(90));r.location=(.98,0,.42)      # acostado, cabeza a la izquierda
 W,D,Hh=2.15,.86,.86;t=.07
@@ -15,4 +15,4 @@ for i in range(95):
     x=random.uniform(-1,1);y=random.choice((-1,1))*random.uniform(.16,.39);s=random.uniform(.03,.085)
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1,radius=s,location=(x,y,.53),rotation=[random.uniform(0,3) for _ in range(3)]);bpy.context.object.data.materials.append(hielo)
 s=caja((0,0,-.02),(9,9,.04),.30,.8);caja((0,2.1,1.5),(9,.1,3.4),.42,.9)
-luz((26,16,0),3.0,.32);camara((-1.0,-1.5,2.75),(-.04,-.04,.55),47);saca('georgia.png',1200,860,64,True)
+luz((14,10,0),3.4,.7);camara((-.75,-1.05,2.75),(-.10,-.02,.52),48);saca('georgia.png',1200,860,64,True)

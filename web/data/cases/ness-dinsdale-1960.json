@@ -94,15 +94,15 @@
       "fallbackUrl": "https://thebiggeststudy.blogspot.com/2011/04/peeking-at-ivans-situ-files.html"
     },
     {
-      "role": "contexto",
+      "src": "/pursue/ness-dinsdale-1960-recreacion.webp",
       "type": "image",
-      "src": "/pursue/ness-dinsdale-1960-esquema.png",
-      "title": "Ilustración · la velocidad del objeto y la del bote",
-      "title_en": "Illustration · the speed of the object and of the boat",
-      "description": "Gráfico hecho con código. Compara lo que midieron la RAF en 1966 y Dick Raynor en 2013 para el objeto y para el bote de comparación. La franja roja marca las 6,5 a 7 millas por hora que, según el informe, eran el tope probable de un bote de 14 pies. Solo la medida tomada mientras el objeto se alejaba la supera.",
-      "description_en": "Chart made with code. It compares what the RAF in 1966 and Dick Raynor in 2013 measured for the object and for the comparison boat. The red band marks the 6.5 to 7 miles per hour that, according to the report, was probably the limit for a 14-foot boat. Only the measurement taken while the object was moving away exceeds it.",
-      "source": "UAP Codex, a partir del informe 66/1 de JARIC y de Raynor (2013)",
-      "source_en": "UAP Codex, from JARIC report 66/1 and Raynor (2013)"
+      "role": "contexto",
+      "title": "Recreación · Dinsdale filma el punto oscuro y su estela desde la carretera de Foyers",
+      "title_en": "Recreation · Dinsdale films the dark spot and its wake from the Foyers road",
+      "description": "El relieve de las orillas es aproximado.",
+      "description_en": "The shape of the shores is approximate.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     },
     {
       "role": "documento",

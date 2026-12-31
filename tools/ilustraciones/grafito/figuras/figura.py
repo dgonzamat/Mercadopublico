@@ -34,6 +34,7 @@ def camara(ojo,mira,fov=30,orto=None):
     if orto:c.type='ORTHO';c.ortho_scale=orto
     bpy.context.scene.collection.objects.link(o);bpy.context.scene.camera=o
 def saca(f,w,h,muestras=48,fondo=False):
+    if os.environ.get('PRUEBA'):k=float(os.environ['PRUEBA']);w,h,muestras=int(w*k),int(h*k),int(10 if k<=.5 else 26);f=('p_' if k<=.5 else '')+f
     s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=muestras;s.cycles.use_denoising=True
     s.render.film_transparent=not fondo;s.render.resolution_x=w;s.render.resolution_y=h;s.view_settings.view_transform='Standard'
     s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGBA';s.render.filepath=f;bpy.ops.render.render(write_still=True)
@@ -158,6 +159,11 @@ def auto(loc=(0,0,0),rz=0,g=.35,tipo='sedan',epoca=1970,faros=0):
             l=bpy.data.lights.new('f','SPOT');l.energy=faros;l.spot_size=math.radians(46);l.spot_blend=.6;q=bpy.data.objects.new('f',l);q.location=(s*.62,-L/2-.12,.66);q.rotation_euler=(math.radians(-86),0,0);q.rotation_euler=Vector((0,-1,-.05)).to_track_quat('-Z','Y').to_euler();bpy.context.scene.collection.objects.link(q);O.append(q)
         O.append(caja((s*.66,L/2-.01,.70),(.26,.05,.14),.15,.2,.02))
     O.append(caja((0,-L/2-.03,.47),(W-.04,.12,.12),.7,.2,.04));O.append(caja((0,L/2+.03,.47),(W-.04,.12,.12),.7,.2,.04));O.append(caja((0,-L/2+.0,.66),(.86,.05,.15),.08,.3,.02))
+    for s in(-1,1):
+        for y in(-.98,.24,1.02):O.append(caja((s*(W/2+.002),y,.66),(.012,.022,.50),.02,.6))
+        for y in(.05,.88):O.append(caja((s*(W/2+.015),y,.83),(.03,.16,.03),.85,.2,.01))
+        O.append(caja((s*(W/2+.10),-.62,1.0),(.20,.09,.13),g,.3,.03));O.append(caja((s*(W/2+.006),0,.56),(.02,3.9,.03),.05,.4))
+    O.append(caja((0,-L/2-.10,.50),(.36,.02,.11),.95,.4,.005))
     for o in O:o.parent=raiz
     raiz.location=loc;raiz.rotation_euler=(0,0,math.radians(rz));bpy.context.view_layer.update();return raiz
 def arbol(loc,H=8,tipo='pino',sem=0,g=.07):
@@ -217,3 +223,29 @@ def casa(loc=(0,0,0),rz=0,d=(8,6,2.9),g=.7,techo=.15,luzv=0):
     for o in O:o.parent=e
     e.location=loc;e.rotation_euler=(0,0,math.radians(rz));return e
 def noche(luna=.25,cielo=.05,dir_=(50,0,40)):luz(dir_,luna,cielo)
+
+def _gira(r,h,q):
+    p=r.pose.bones[h];M=r.matrix_world@p.matrix;c=M.translation.copy();p.matrix=r.matrix_world.inverted()@(Matrix.Translation(c)@q.to_matrix().to_4x4()@Matrix.Translation(-c))@M;bpy.context.view_layer.update()
+def _cab(r,h,cola=False):p=r.pose.bones[h];return r.matrix_world@(p.tail if cola else p.head)
+def alcanza(r,S,T,polo=(0,0,-1),puno=0):
+    """Lleva la muñeca S ('L'/'R') al punto T del mundo, con el codo hacia polo; puno = grados de cierre de cada falange. Llamar tras colocar la figura."""
+    T=Vector(T);a,b,c=(_cab(r,h+S) for h in('upperarm01.','lowerarm01.','wrist.'));l1,l2=(b-a).length,(c-b).length;u=T-a;d=min(u.length,(l1+l2)*.995);u.normalize()
+    k=(l1*l1-l2*l2+d*d)/(2*d);h=math.sqrt(max(0,l1*l1-k*k));w=Vector(polo);w=(w-u*w.dot(u)).normalized();E=a+u*k+w*h
+    _gira(r,'upperarm01.'+S,(b-a).rotation_difference(E-a));b,c=_cab(r,'lowerarm01.'+S),_cab(r,'wrist.'+S);_gira(r,'lowerarm01.'+S,(c-b).rotation_difference(a+u*d-b))
+    if puno:cierra(r,S,puno)
+def cierra(r,S,g=55):
+    """Cierra los cuatro dedos hacia la palma."""
+    n=_cab(r,'finger2-1.'+S)-_cab(r,'finger5-1.'+S);w=_cab(r,'wrist.'+S);f=_cab(r,'finger3-1.'+S);t=_cab(r,'finger1-3.'+S,True)
+    ax=n.normalized();d=(f-w).normalized();pal=ax.cross(d);
+    if pal.dot(t-f)<0:pal=-pal
+    sg=1 if ax.cross(d).dot(pal)>0 else -1
+    for i in range(2,6):
+        for j in range(1,4):_gira(r,f'finger{i}-{j}.{S}',Matrix.Rotation(math.radians(g*sg),3,ax).to_quaternion())
+def mira(r,T,k=1.):
+    """Gira la cabeza hacia T."""
+    c=_cab(r,'head');e=(_cab(r,'eye.L',True)+_cab(r,'eye.R',True))/2-(_cab(r,'eye.L')+_cab(r,'eye.R'))/2;q=e.rotation_difference(Vector(T)-c)
+    from mathutils import Quaternion
+    _gira(r,'neck01',Quaternion().slerp(q,.4*k));e=(_cab(r,'eye.L',True)+_cab(r,'eye.R',True))/2-(_cab(r,'eye.L')+_cab(r,'eye.R'))/2;_gira(r,'head',Quaternion().slerp(e.rotation_difference(Vector(T)-c),.75*k))
+def fondo(y=80,g=.004,z=0,h=60,w=400):
+    """Plano oscuro tras un bosque: evita claros blancos entre los troncos."""
+    return caja((0,y,z+h/2),(w,.1,h),g,1)
