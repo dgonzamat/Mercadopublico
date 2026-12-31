@@ -30,6 +30,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { logProbeHits } from "./lib/probe-log.mjs";
+import { recreationFindings } from "./lib/recreation.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
@@ -538,6 +539,7 @@ for (const file of caseFiles) {
   // con DENY: el embed es deliberado). La garantía perdida la cubre la sonda
   // viva `check-dvids-embeds.mjs`, no el build (que es offline a propósito).
   validateDocEmbeds(w, c.documents);
+  for (const f of recreationFindings(c.id, c.documents)) err(w, `recreación: ${f}`);
   onlyKeys(w + ".location", c.location, "location");
   onlyKeys(w + ".primaryDocument", c.primaryDocument, "primaryDocument");
   onlyKeys(w + ".featuredDoc", c.featuredDoc, "featuredDoc");
