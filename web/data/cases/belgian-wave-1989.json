@@ -82,16 +82,17 @@
   },
   "documents": [
     {
-      "src": "/pursue/belgian-wave-1989-esquema.png",
-      "src_en": "/pursue/belgian-wave-1989-esquema-en.png",
+      "src": "/pursue/belgian-wave-1989-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el triángulo de los testigos y los dos F-16",
-      "title_en": "Illustration · the triangle the witnesses described and the two F-16s",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El triángulo oscuro que describieron los testigos, sobre una patrulla de la gendarmería",
+      "title_en": "Recreation · The dark triangle the witnesses described, above a gendarmerie patrol",
+      "description": "Dibujo según los relatos: una luz en cada vértice y una más en el centro. La furgoneta parte de una foto de 2016 de un vehículo conservado de la antigua gendarmería belga. El fondo parte de un panorama CC0 de Poly Haven de un terreno parecido, no del lugar.",
+      "description_en": "Drawn from the accounts: a light at each corner and one more in the center. The van comes from a 2016 photo of a preserved vehicle of the former Belgian gendarmerie. The background comes from a CC0 Poly Haven panorama of similar terrain, not of the place itself.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Mini1300, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Mini1300, Wikimedia Commons",
+      "license": "CC0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fête_nationale_belge_à_Bruxelles_le_21_juillet_2016_10_-_Véhicule_de_l'ancienne_gendarmerie_belge_-_VW_Combi.jpg"
     }
   ],
   "misidSubtype": "astronomico",

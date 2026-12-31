@@ -104,16 +104,17 @@
       "page": 3
     },
     {
-      "src": "/pursue/langley-drones-2023-esquema.png",
-      "src_en": "/pursue/langley-drones-2023-esquema-en.png",
+      "src": "/pursue/langley-drones-2023-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los drones sobre la base",
-      "title_en": "Illustration · the drones over the base",
-      "description": "Había desde pequeños cuadricópteros hasta aparatos de ala fija de unos 6 metros. La cantidad y el tamaño de los drones son esquemáticos.",
-      "description_en": "They ranged from small quadcopters to fixed-wing craft about 20 feet long. The number and size of the drones are schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Drones de distintos tamaños sobre los F-22 de la base Langley",
+      "title_en": "Recreation · Drones of different sizes over the F-22s at Langley",
+      "description": "La foto de base es de octubre de 2015 y muestra cazas F-22 en la misma base; los drones se agregaron según las descripciones publicadas, y su forma exacta no se conoce.",
+      "description_en": "The base photo is from October 2015 and shows F-22 fighters at the same base; the drones were added from the published descriptions, and their exact shape is not known.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Kayla Newman (Fuerza Aérea de EE. UU.), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Kayla Newman (Fuerza Aérea de EE. UU.), Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Langley_prepares_for_Hurricane_Joaquin_151001-F-KB808-460.jpg"
     },
     {
       "role": "documento",

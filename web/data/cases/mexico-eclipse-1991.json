@@ -77,16 +77,17 @@
   ],
   "documents": [
     {
-      "src": "/pursue/mexico-eclipse-1991-esquema.png",
-      "src_en": "/pursue/mexico-eclipse-1991-esquema-en.png",
+      "src": "/pursue/mexico-eclipse-1991-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el eclipse y el punto brillante sobre Ciudad de México",
-      "title_en": "Illustration · the eclipse and the bright dot over Mexico City",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Un videoaficionado graba el eclipse y el objeto brillante sobre Ciudad de México",
+      "title_en": "Recreation · An amateur films the eclipse and the bright object over Mexico City",
+      "description": "El objeto se dibujó como lo describieron: redondeado arriba y oscuro en la base, y más grande para que se vea. La ciudad viene de una foto del centro tomada en 2005. La altura del Sol y el lugar desde donde graba la persona son supuestos.",
+      "description_en": "The object is drawn as it was described, rounded on top and dark at the base, and larger so that it can be seen. The city comes from a photo of downtown taken in 2005. The height of the Sun and the place where the person is filming are assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Microbioxc, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Microbioxc, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Ciudad.de.México.Distrito.Federal.Centro.jpg"
     }
   ],
   "misidSubtype": "astronomico",

@@ -67,6 +67,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/colchane-chupacabras-2020-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Un ganadero encuentra dos crías muertas dentro del corral",
+      "title_en": "Recreation · A herder finds two dead young animals inside the pen",
+      "description": "El cerro del fondo está en Enquelga, en el mismo altiplano. Las llamas se dibujaron a partir de fotos de Ana Raquel S. Hernandes (CC BY-SA 2.0), Renato Tomaz (CC BY 2.0), Winniepix (CC BY 2.0) y Chris Hunkeler (CC BY-SA 2.0). La escena reúne lo que contaron los ganaderos; no es un ataque concreto.",
+      "description_en": "The hill in the background is in Enquelga, on the same high plateau. The llamas are drawn from photos by Ana Raquel S. Hernandes (CC BY-SA 2.0), Renato Tomaz (CC BY 2.0), Winniepix (CC BY 2.0) and Chris Hunkeler (CC BY-SA 2.0). The scene brings together what the herders described; it is not one particular attack.",
+      "source": "Dibujo de UAP Codex a partir de una foto de NinaGabriela, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by NinaGabriela, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Floreo_de_Llamas_en_Enquelga_2011.JPG"
+    },
+    {
       "role": "contexto",
       "src": "/pursue/colchane-chupacabras-2020-pueblo.jpg",
       "type": "image",

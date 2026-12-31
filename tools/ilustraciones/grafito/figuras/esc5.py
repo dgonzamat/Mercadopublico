@@ -93,6 +93,18 @@ def oveja(loc,rz,sem=1,g=.65):
         O.append(tubo([(-.58,sg*.07,.92,.02,.03),(-.57,sg*.16,.91,.012,.032),(-.58,sg*.21,.87,.003,.006)],.20,.7,10))
         for x in(-.33,.33):O.append(tubo([(x,sg*.11,.42,.045,.045),(x+.01,sg*.11,.22,.024,.024),(x,sg*.11,.02,.028,.028)],.18,.7,10))
     return grupo(O,loc,rz)
+def leonf():
+    limpia();O=Vector((1.6,4.9,.0))
+    b,r,P=pon('male_casualsuit03','short02',ASI,[(1.0,.75),(0,.14)],{**ALZA,'spine05':(4,0,0)},(-1.25,2.4,0),214,dict(age=.6,height=.4));arma(r,O)
+    h=_cab(r,'head',True);torno([(0,.09),(.08,.085),(.10,.05),(.105,.0),(.22,-.012),(.225,-.02)],h+Vector((0,0,-.02)),.55)
+    luz((55,0,-60),1.6,.25);camara((-1.25,-1.6,1.5),(-1.25,2.4,.95),30);saca('leonf.png',900,1200,56)
+def eclipsef():
+    limpia()
+    L=Vector((40,298,106));b,r,P=pon('male_casualsuit04','short04',ASI,[(1.0,.62),(0,.16)],ALZA,(.25,2.0,0),186,dict(age=.45,height=.4));e=(_cab(r,'eye.L')+_cab(r,'eye.R'))/2;mira(r,L)
+    e=(_cab(r,'eye.L')+_cab(r,'eye.R'))/2;v=(L-e).normalized();la=v.cross(Vector((0,0,1))).normalized();u=la.cross(v);c=e+v*.16+la*.03;Rr=Matrix((la,v,u)).transposed().to_euler();G=[math.degrees(k) for k in Rr]
+    caja(c+v*.05,(.10,.34,.15),.06,.35,.02,G);barra(c+v*.20,c+v*.34,.045,.10);caja(c-la*.075+u*.01,(.05,.20,.10),.12,.4,.015,G);barra(c+u*.09-v*.05,c+u*.09+v*.14,.018,.1)
+    alcanza(r,'R',c+la*.10-u*.06+v*.06,(la.x,la.y,-1),45);alcanza(r,'L',c-la*.07-u*.12+v*.18,(-la.x,-la.y,-1),35)
+    luz((50,0,20),.5,.12);camara((.25,-1.6,1.6),(.25,2.0,1.35),34);saca('eclipsef.png',1000,1000,56)
 def leon():
     limpia();s=suelo(50,240,((.25,5.),(.05,.4)),.22);hierba(s,.10,9000,.2,8);bosque(-24,24,17,34,40,(6,11),'copa',sem=15);fondo(40,.01,-4)
     for i in range(-6,7):barra((i*1.15,8.2+.10*math.sin(i*3),-.1),(i*1.15,8.2,1.35),.055,.35)

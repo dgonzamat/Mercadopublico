@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/kongamato-melland-1923-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Melland muestra un libro con el dibujo de un pterodáctilo",
+      "title_en": "Recreation · Melland shows a book with a drawing of a pterodactyl",
+      "description": "No se sabe qué libros enseñó ni cuántas personas había. La lámina del dibujo es de 1911 y no consta que fuera la suya; la ropa y los rostros son una suposición.",
+      "description_en": "Which books he showed and how many people were there is not known. The plate in the drawing dates from 1911, and there is no evidence it was the one he used; the clothing and faces are assumptions.",
+      "source": "Dibujo de UAP Codex a partir de una imagen de 1911 de autoría desconocida, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a 1911 plate by an unknown author, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Pterodactyl_clipart_1911_USF.jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/kongamato-melland-1923-mapa.jpg",

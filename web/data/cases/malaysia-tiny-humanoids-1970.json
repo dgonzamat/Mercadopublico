@@ -105,16 +105,15 @@
   "evidenceReviewed": "2026-11-01",
   "documents": [
     {
-      "src": "/pursue/malaysia-tiny-humanoids-1970-esquema.png",
-      "src_en": "/pursue/malaysia-tiny-humanoids-1970-esquema-en.png",
+      "src": "/pursue/malaysia-tiny-humanoids-1970-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Seis alumnos contaron que de un platillo diminuto bajaron hombrecitos",
-      "title_en": "Illustration · Six pupils said tiny men came out of a saucer the size of a plate",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Los seres diminutos, la antena en la rama y el platillo entre las plantas",
+      "title_en": "Recreation · The tiny beings, the antenna on the branch and the saucer among the plants",
+      "description": "Dibujo según el relato de los escolares: un platillo de unos centímetros y cinco seres, uno de ropa clara. No se dibuja a los niños. El fondo parte de un panorama CC0 de Poly Haven de un terreno parecido, no del lugar.",
+      "description_en": "Drawn from the schoolboys' account: a saucer some centimeters across and five beings, one in light clothing. The children are not drawn. The background comes from a CC0 Poly Haven panorama of similar terrain, not of the place itself.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

@@ -66,15 +66,17 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/leon-nicaragua-chupacabras-2000-esquema.png",
+      "src": "/pursue/leon-nicaragua-chupacabras-2000-recreacion.webp",
       "type": "image",
-      "title": "Ilustración · el perro que halló la UNAN y los rasgos que describieron las radios",
-      "title_en": "Illustration · the dog UNAN found and the features radio stations described",
-      "description": "En gris, un perro común, la conclusión de la universidad en septiembre de 2000. En rojo y con trazo discontinuo, la cresta y el cuerno pequeño que las radios de León atribuían al animal, según EFE. No tiene escala ni reproduce el esqueleto. Dibujo hecho con código para este sitio; no es un registro del suceso.",
-      "description_en": "In gray, a common dog, the university's conclusion in September 2000. In dashed red, the crest and small horn that León radio stations attributed to the animal, according to EFE. It is not to scale and does not reproduce the skeleton. Drawn with code for this site; it is not a record of the event.",
-      "source": "Dibujo de UAP Codex con datos de: EFE (29 de agosto de 2000) y BBC News (6 de septiembre de 2000)",
-      "source_en": "UAP Codex drawing, based on: EFE (August 29, 2000) and BBC News (September 6, 2000)"
+      "role": "contexto",
+      "title": "Recreación · Talavera dispara al animal que rondaba su corral, según contó",
+      "title_en": "Recreation · Talavera shoots at the animal prowling near his pen, by his account",
+      "description": "Se dibujó un perro porque eso concluyó la universidad sobre los restos. El corral viene de una foto de Uruguay de 1904 y el perro, de una hecha en Estados Unidos y publicada en 1887. La ropa y la postura son supuestas.",
+      "description_en": "A dog is drawn because that is what the university concluded about the remains. The pen comes from a 1904 photo of Uruguay and the dog from one taken in the United States and published in 1887. The clothes and the pose are assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Jesús Cubela y otra de Eadweard Muybridge, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Jesús Cubela y otra de Eadweard Muybridge, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:C34f337._Corral_con_ovejas.jpg"
     }
   ],
   "sources": [

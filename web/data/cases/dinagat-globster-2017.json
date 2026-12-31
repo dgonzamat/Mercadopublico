@@ -64,6 +64,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/dinagat-globster-2017-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Vecinos ante el cuerpo cubierto de mechones que dejó el mar",
+      "title_en": "Recreation · Residents beside the stringy mass the sea washed ashore",
+      "description": "La playa es la de Siargao, una isla vecina. La forma del cuerpo sigue las medidas y la descripción de las autoridades.",
+      "description_en": "The beach is on Siargao, a neighboring island. The shape of the body follows the measurements and description given by officials.",
+      "source": "Dibujo de UAP Codex a partir de una foto de ChaasPrime, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by ChaasPrime, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Siargao_44.jpg"
+    },
+    {
       "role": "prueba",
       "type": "link",
       "src": "https://www.nationalgeographic.com/science/article/blob-globster-whale-philippines",
