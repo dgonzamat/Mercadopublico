@@ -1,0 +1,140 @@
+{
+  "id": "thetis-mar-arabigo-1963",
+  "num": 875,
+  "name": "Buque Thetis · un disco luminoso baja hasta el horizonte del mar",
+  "name_en": "S/S Thetis · a glowing disc sinks to the horizon at sea",
+  "seoTitle": "Thetis 1963: el disco luminoso del mar Arábigo",
+  "seoTitle_en": "Thetis 1963: the glowing disc over the Arabian Sea",
+  "seoDescription": "El 15 de junio de 1963, tres hombres del buque Thetis vieron un disco luminoso en el mar Arábigo. Lo más probable es que fuera un cohete Agena en órbita.",
+  "seoDescription_en": "On June 15, 1963, three men aboard the S/S Thetis saw a glowing disc over the Arabian Sea. It was most likely an Agena rocket in orbit.",
+  "year_start": 1963,
+  "country": "IN",
+  "country_name": "India",
+  "flag": "🇮🇳",
+  "location": {
+    "lat": 14.45,
+    "lng": 69.95,
+    "place": "Mar Arábigo, a unos 400 km de la costa india más cercana",
+    "place_en": "Arabian Sea, about 250 miles from the nearest Indian coast",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "cohete_misil",
+  "posterior": {
+    "mundano_natural": 0.96,
+    "humana_clasificada": 0.01,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.02
+  },
+  "probability": 3,
+  "summary": "La noche del 15 de junio de 1963, tres hombres vieron desde el puente del buque Thetis, en el mar Arábigo, un disco luminoso casi del tamaño de la luna. Bajó hacia el norte durante tres o cuatro minutos, sin estela y sin borde claro. La Fuerza Aérea de Estados Unidos lo dejó sin identificar. En 2013, Tim Printy, que revisa casos antiguos, y Ted Molczan, que sigue satélites, hallaron la causa más probable: un cohete Agena lanzado 70 minutos antes en California, que habría soltado combustible en órbita.",
+  "summary_en": "On the night of June 15, 1963, three men on the bridge of the S/S Thetis, in the Arabian Sea, saw a glowing disc almost the size of the Moon. It sank toward the north for three or four minutes, with no trail and no clear edge. The U.S. Air Force left it unidentified. In 2013 Tim Printy, who reviews old cases, and Ted Molczan, a satellite tracker, found the most likely cause: an Agena rocket launched 70 minutes earlier in California, probably venting fuel in orbit.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "prueba",
+      "src": "/pursue/thetis-mar-arabigo-1963-croquis.jpg",
+      "type": "image",
+      "title": "El croquis del tercer oficial",
+      "title_en": "The third mate's sketch",
+      "description": "Arriba, la Osa Mayor con la estrella Dubhe; a la derecha, la polar. La línea que nace junto a Dubhe a las 15:39 GMT es el disco, que toca el horizonte a las 15:43. La otra línea es el satélite Echo, media hora más tarde.",
+      "description_en": "Top, the Big Dipper with the star Dubhe; right, Polaris. The line that starts beside Dubhe at 15:39 GMT is the disc, which reaches the horizon at 15:43. The other line is the Echo satellite, half an hour later.",
+      "source": "Project Blue Book (USAF), expediente 1963-06-8662515 (p. 8)",
+      "source_en": "Project Blue Book (USAF), file 1963-06-8662515 (p. 8)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/thetis-mar-arabigo-1963-expediente.pdf",
+      "type": "pdf",
+      "title": "La tarjeta, la carta y el croquis",
+      "title_en": "The card, the letter and the sketch",
+      "description": "Cuatro de las ocho páginas del expediente: tarjeta (p. 1), nota de la Marina a la NASA (p. 2), carta del tercer oficial (p. 3) y croquis (p. 4). El nombre y la dirección del oficial están tachados en el original; se han cubierto otra vez, igual que el nombre del capitán.",
+      "description_en": "Four of the file's eight pages: card (p. 1), Navy note to NASA (p. 2), the third mate's letter (p. 3) and sketch (p. 4). The mate's name and address are blacked out in the original; they have been covered again, as has the captain's name.",
+      "source": "Project Blue Book (USAF), expediente 1963-06-8662515",
+      "source_en": "Project Blue Book (USAF), file 1963-06-8662515",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "La noche del 15 de junio de 1963, el buque Thetis navegaba por el mar Arábigo, lejos de la costa india. Había pocas nubes sueltas y buena visibilidad. En el puente estaban tres hombres, entre ellos el tercer oficial, cuyo nombre aparece tachado en los documentos.\n\nA las 15:39 GMT, casi dos horas después de ponerse el sol, vieron un disco luminoso hacia el noroeste, a unos 30 grados sobre el horizonte. Estaba junto a Dubhe, una de las estrellas de la Osa Mayor. Bajó hacia el este, pasó cerca de la estrella polar por su izquierda y se perdió tras el horizonte casi debajo de ella. Lo tuvieron a la vista tres o cuatro minutos.\n\nNo parecía un punto, como una estrella. El tercer oficial escribió que era como «una luz brillante detrás de una nube, sin contorno claro», y en el croquis anotó que ocupaba en el cielo tanto como la luna, o un poco menos. No dejaba estela.\n\nAl principio lo tomaron por el Echo, un satélite estadounidense con forma de globo, visto a través de un velo de nube. Pero el disco cruzó una zona despejada y siguió igual. Además iba más rápido, «quizá la mitad más». La duda se resolvió sola: una media hora después pasó el Echo verdadero y desapareció casi en el mismo sitio.\n\nCuatro días más tarde, desde el puerto petrolero de Ras Tanura, en Arabia Saudita, el tercer oficial lo contó en una carta a la oficina hidrográfica de la Marina estadounidense. Dio la posición del barco, el tiempo, las horas y los rumbos, y dibujó los dos recorridos entre las estrellas. Aseguró que los tres estaban de acuerdo en los detalles.\n\nLa Marina reenvió la carta a la NASA como «posible observación de un satélite». La NASA la pasó en julio a otra oficina, y acabó en el Proyecto Blue Book, el programa de la Fuerza Aérea que reunía informes de ovnis. El expediente no contiene respuesta de la NASA ni análisis alguno. La tarjeta del caso solo dice «UNIDENTIFIED».",
+  "whatHappened_en": "On the night of June 15, 1963, the S/S Thetis was sailing the Arabian Sea, far from the Indian coast. There were a few scattered clouds, and visibility was good. Three men were on the bridge, among them the third mate, whose name is blacked out in the documents.\n\nAt 15:39 GMT, nearly two hours after sunset, they saw a glowing disc to the northwest, some 30 degrees above the horizon. It was next to Dubhe, one of the stars of the Big Dipper. It moved down and to the east, passed close to the left of Polaris and disappeared beyond the horizon almost directly below it. They had it in sight for three or four minutes.\n\nIt did not look like a point, as a star does. The third mate wrote that it had \"the appearance of a bright light behind a cloud with no clear outline,\" and on the sketch he noted that it covered about as much sky as the Moon, or slightly less. It left no trail.\n\nAt first they took it for Echo, a balloon-shaped U.S. satellite, seen through a wisp of cloud. But the disc crossed a clear patch of sky and looked just the same. It was also faster, \"perhaps half again as fast.\" The doubt settled itself: about half an hour later the real Echo went by and disappeared in nearly the same place.\n\nFour days later, from the oil port of Ras Tanura, Saudi Arabia, the third mate described it in a letter to the U.S. Navy's hydrographic office. He gave the ship's position, the weather, the times and the bearings, and drew both paths among the stars. He said all three men agreed on the details.\n\nThe Navy forwarded the letter to NASA as a \"possible satellite sighting.\" NASA passed it on in July, and it ended up with Project Blue Book, the Air Force program that collected UFO reports. The file contains no reply from NASA and no analysis. The case card says only \"UNIDENTIFIED.\"",
+  "whyMatters": "Los dos catálogos principales de casos sin resolver se equivocaron con la posición y pusieron el barco al norte de Venezuela. Ese error dificultaba dar con la causa. En 2013, el escéptico Tim Printy volvió a la carta original, situó el buque en el océano Índico y buscó lanzamientos recientes. Lo contó en su boletín, SUNlite.\n\nEncontró uno. A las 14:29 GMT de aquel día había despegado de Vandenberg, en California, un cohete Thor Agena D con varios satélites, entre ellos los de un programa secreto de espionaje llamado POPPY. La segunda etapa, el Agena, debía encender su motor otra vez hacia las 15:24 para redondear la órbita, y falló. Quince minutos después, los marinos vieron el disco.\n\nPrinty pidió ayuda a Ted Molczan, que sigue la pista de los satélites. Molczan le envió los datos de las órbitas y dijo que coincidían «maravillosamente» con la descripción y el croquis. También propuso por qué se veía un disco y no un punto: con el motor averiado sobraba combustible, y el cohete pudo expulsarlo. Una nube de gas al sol, a cientos de kilómetros de altura, se ve grande y difusa.\n\nEl paso se puede comprobar. Según un cálculo hecho para este caso con los elementos orbitales que conserva el astrónomo Jonathan McDowell, a las 15:39 el Agena estaba a 29 grados de altura y a unos 5 grados de Dubhe. Dos minutos más tarde pasó por la izquierda de la polar, y poco antes de las 15:44 se puso casi debajo de ella. Cruzaba el cielo algo más de una vez y media más rápido que el Echo, que también aparece en el cálculo a la hora que dio el oficial.\n\nLos datos de esa órbita se midieron unas once horas después, de modo que el cálculo puede errar en algunos segundos o grados. Aun así coinciden la hora, el rumbo, la altura, las estrellas y la velocidad. Lo que no está probado es la fuga de combustible: Molczan la presentó como una suposición, y no se conoce ninguna medida que la registre.\n\nEl caso muestra lo que vale una buena carta. Un marino anotó la hora exacta y dibujó las estrellas, y eso bastó para resolverlo cincuenta años después. No consta por qué no se resolvió en 1963. Printy sospecha del descuido y la falta de personal en Blue Book, y cree que el secreto del programa POPPY también pudo influir.",
+  "whyMatters_en": "The two main catalogs of unsolved cases got the position wrong and placed the ship north of Venezuela. That mistake made the cause harder to find. In 2013 the skeptic Tim Printy went back to the original letter, put the ship in the Indian Ocean and looked for recent launches. He told the story in his newsletter, SUNlite.\n\nHe found one. At 14:29 GMT that day a Thor Agena D rocket had lifted off from Vandenberg, California, carrying several satellites, some of them from a secret spy program called POPPY. The second stage, the Agena, was supposed to fire its engine again at about 15:24 to round out the orbit, and it failed. Fifteen minutes later the sailors saw the disc.\n\nPrinty asked for help from Ted Molczan, who tracks satellites. Molczan sent him the orbital data and said they matched the description and the sketch \"beautifully.\" He also suggested why it looked like a disc rather than a point: with the engine out, there was fuel left over, and the rocket may have vented it. A cloud of gas in sunlight, hundreds of miles up, looks large and hazy.\n\nThe pass can be checked. By a calculation made for this case from the orbital elements preserved by astronomer Jonathan McDowell, at 15:39 the Agena was 29 degrees up and about 5 degrees from Dubhe. Two minutes later it passed to the left of Polaris, and shortly before 15:44 it set almost directly below it. It was crossing the sky a little more than one and a half times as fast as Echo, which also turns up in the calculation at the time the mate gave.\n\nThe data for that orbit were measured about eleven hours later, so the calculation may be off by some seconds or degrees. Even so, the time, bearing, height, stars and speed all match. What is not proven is the fuel venting: Molczan offered it as speculation, and there is no known measurement that recorded it.\n\nThe case shows what a good letter is worth. A sailor wrote down the exact time and drew the stars, and that was enough to solve it fifty years later. Why it was not solved in 1963 is not on record. Printy suspects complacency and a shortage of staff at Blue Book, and thinks the secrecy around POPPY may also have played a part.",
+  "evidence": [
+    "Carta del tercer oficial, Ras Tanura, 19 de junio de 1963 (p. 3): «At 151539GMT a luminous disk was observed at an altitude of approximately 30 degrees bearing about 325 degrees true»; posición 14-27 N, 69-57 E; pocas nubes y viento del oeste-noroeste de 15 a 20 nudos.",
+    "Aspecto (p. 3 y croquis, p. 4): «no clear outline, and left no trail»; «Outside rims of the luminous area were about equal to area of moon or perhaps slightly smaller». El croquis anota el final a las 15:43 GMT y el paso del Echo entre las 16:10 y las 16:20.",
+    "Nota de la oficina oceanográfica de la Marina a la NASA, 8 de julio de 1963 (p. 2), con asunto «Possible satelite sighting»; reenviada el 11 de julio desde el centro Goddard.",
+    "Catálogo GCAT: Thor Agena D lanzado a las 14:29 GMT desde Vandenberg, anotado como «Restart failed». El Agena, de 6,3 metros de largo, quedó en una órbita de 174 por 813 kilómetros, medida el 29 de junio, y cayó a la atmósfera en agosto de 1963.",
+    "SUNlite 5-2 (2013), pp. 25 a 29: Printy da el caso por cerrado. Molczan sitúa el fallo del encendido hacia las 15:24 GMT y califica la fuga de suposición («I speculate»). El Agena D podía llevar un sistema para expulsar combustible, pero Molczan no sabía si este lo tenía.",
+    "Cálculo con los elementos orbitales del Agena del 16 de junio: rumbo 336 y 29 grados de altura a las 15:39; rumbo 355 y 14 grados a las 15:41, con la polar en 0 y 13,5; bajo el horizonte antes de las 15:44, en el rumbo 5. Iba a entre 660 y 770 kilómetros de altura y le daba el sol.",
+    "El mismo cálculo para el Echo 1: a 16 grados de altura hacia el noroeste a las 16:10 y poniéndose por el nordeste hacia las 16:20, las horas del croquis.",
+    "El tercer oficial es el único que escribe. No hay declaración propia de los otros dos hombres del puente."
+  ],
+  "evidence_en": [
+    "Third mate's letter, Ras Tanura, June 19, 1963 (p. 3): \"At 151539GMT a luminous disk was observed at an altitude of approximately 30 degrees bearing about 325 degrees true\"; position 14-27 N, 69-57 E; few clouds and a west-northwest wind of 15 to 20 knots.",
+    "Appearance (p. 3 and sketch, p. 4): \"no clear outline, and left no trail\"; \"Outside rims of the luminous area were about equal to area of moon or perhaps slightly smaller.\" The sketch marks the end at 15:43 GMT and Echo's pass between 16:10 and 16:20.",
+    "Note from the Naval Oceanographic Office to NASA, July 8, 1963 (p. 2), headed \"Possible satelite sighting\"; sent on from the Goddard center on July 11.",
+    "GCAT catalog: Thor Agena D launched at 14:29 GMT from Vandenberg, marked \"Restart failed.\" The Agena, 6.3 meters (21 feet) long, was left in an orbit of 174 by 813 kilometers (108 by 505 miles), as measured on June 29, and fell into the atmosphere in August 1963.",
+    "SUNlite 5-2 (2013), pp. 25 to 29: Printy considers the case closed. Molczan places the failed burn at about 15:24 GMT and labels the venting speculation (\"I speculate\"). The Agena D could carry a system for dumping propellant, but Molczan did not know whether this one had it.",
+    "Calculation from the Agena's orbital elements of June 16: bearing 336 and 29 degrees up at 15:39; bearing 355 and 14 degrees at 15:41, with Polaris at 0 and 13.5; below the horizon before 15:44, at bearing 5. It was between 410 and 480 miles up and in sunlight.",
+    "The same calculation for Echo 1: 16 degrees up in the northwest at 16:10 and setting in the northeast at about 16:20, the times on the sketch.",
+    "The third mate is the only one who writes. There is no separate statement from the other two men on the bridge."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1963-06-8662515, 14-27 N 69-57 E, océano Índico (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1963-06-8662515, 14-27 N 69-57 E, Indian Ocean (U.S. National Archives)",
+      "note": "Ocho páginas con copias repetidas de la carta y del croquis. Las cuatro útiles están arriba.",
+      "note_en": "Eight pages, with duplicate copies of the letter and the sketch. The four useful ones are above."
+    },
+    {
+      "name": "Tim Printy, «The 701 Club: Case #8388 - June 15, 1963», SUNlite 5-2 (marzo-abril de 2013), pp. 25-29",
+      "name_en": "Tim Printy, \"The 701 Club: Case #8388 - June 15, 1963,\" SUNlite 5-2 (March-April 2013), pp. 25-29",
+      "url": "http://www.astronomyufo.com/UFO/SUNlite.htm",
+      "note": "Propone el Agena y cita los correos de Ted Molczan.",
+      "note_en": "Proposes the Agena and quotes Ted Molczan's emails."
+    },
+    {
+      "name": "Jonathan McDowell, GCAT, registro de lanzamientos (1963-021)",
+      "name_en": "Jonathan McDowell, GCAT launch log (1963-021)",
+      "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+      "note": "Hora del despegue y fallo del segundo encendido.",
+      "note_en": "Liftoff time and failure of the second burn."
+    },
+    {
+      "name": "Jonathan McDowell, GCAT, catálogo auxiliar (A08433)",
+      "name_en": "Jonathan McDowell, GCAT auxiliary catalog (A08433)",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/auxcat.tsv",
+      "note": "Órbita, tamaño y caída del Agena.",
+      "note_en": "Orbit, size and decay date of the Agena."
+    },
+    {
+      "name": "Jonathan McDowell, elementos orbitales históricos del Agena D 2353 (S00593)",
+      "name_en": "Jonathan McDowell, historical orbital elements of Agena D 2353 (S00593)",
+      "url": "https://planet4589.org/space/elements/00500/S00593",
+      "note": "Con ellos se comprobó el paso.",
+      "note_en": "Used to check the pass."
+    },
+    {
+      "name": "Jonathan McDowell, elementos orbitales históricos del Echo 1 (S00049)",
+      "name_en": "Jonathan McDowell, historical orbital elements of Echo 1 (S00049)",
+      "url": "https://planet4589.org/space/elements/00000/S00049",
+      "note": "Con ellos se comprobó el segundo recorrido del croquis.",
+      "note_en": "Used to check the second path on the sketch."
+    }
+  ],
+  "classBasis": {
+    "es": "Tim Printy (SUNlite 5-2, 2013): «In my opinion, the UFO was the Agena stage venting fuel». Ted Molczan le confirmó que las órbitas del Agena y del Echo 1 «correlate with the description and sketch beautifully». Un cálculo hecho para este caso con los elementos orbitales da la misma hora, altura, estrellas y velocidad. Sin probar: la fuga de combustible que explicaría el aspecto de disco, que Molczan presenta como suposición.",
+    "en": "Tim Printy (SUNlite 5-2, 2013): \"In my opinion, the UFO was the Agena stage venting fuel.\" Ted Molczan confirmed to him that the orbits of the Agena and Echo 1 \"correlate with the description and sketch beautifully.\" A calculation made for this case from the orbital elements gives the same time, height, stars and speed. Not proven: the fuel venting that would explain the disc-like look, which Molczan offers as speculation.",
+    "source": "Tim Printy, SUNlite 5-2 (2013), pp. 25-29 · J. McDowell, elementos orbitales del Agena D 2353 y del Echo 1 · Project Blue Book, expediente 1963-06-8662515 (carta y croquis)",
+    "source_en": "Tim Printy, SUNlite 5-2 (2013), pp. 25-29 · J. McDowell, orbital elements of Agena D 2353 and Echo 1 · Project Blue Book, file 1963-06-8662515 (letter and sketch)",
+    "url": "http://www.astronomyufo.com/UFO/SUNlite.htm"
+  },
+  "evidenceReviewed": "2026-12-31"
+}

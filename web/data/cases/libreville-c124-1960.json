@@ -1,0 +1,121 @@
+{
+  "id": "libreville-c124-1960",
+  "num": 874,
+  "name": "Golfo de Guinea · una bola naranja estalla ante un avión militar",
+  "name_en": "Gulf of Guinea · an orange ball explodes ahead of a U.S. plane",
+  "seoTitle": "Golfo de Guinea 1960: la bola naranja que estalló",
+  "seoTitle_en": "Gulf of Guinea 1960: the orange ball that exploded",
+  "seoDescription": "El 22 de agosto de 1960, la tripulación de un C-124 vio estallar una bola naranja al noroeste de Libreville. La Fuerza Aérea concluyó que fue un bólido.",
+  "seoDescription_en": "On August 22, 1960, a C-124 crew saw an orange ball explode northwest of Libreville, off Africa. The Air Force concluded it was a bolide.",
+  "year_start": 1960,
+  "country": "GQ",
+  "country_name": "Guinea Ecuatorial",
+  "flag": "🇬🇶",
+  "location": {
+    "lat": 0.867,
+    "lng": 8.733,
+    "place": "Golfo de Guinea, a unos 63 km al oeste de la isla de Corisco",
+    "place_en": "Gulf of Guinea, about 40 miles west of Corisco Island",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "meteoro",
+  "posterior": {
+    "mundano_natural": 0.9,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.06
+  },
+  "probability": 7,
+  "summary": "Al anochecer del 22 de agosto de 1960, la tripulación de un avión de transporte estadounidense que volaba sobre el golfo de Guinea vio cruzar ante la cabina una bola naranja. A los cuatro segundos estalló con un gran destello y dejó una nube que tardó nueve minutos en deshacerse. El comandante aseguró que no era un meteoro, y el oficial que lo interrogó pensó en un misil francés desviado. La Fuerza Aérea concluyó que habían visto un bólido, un meteoro muy brillante que explota, y las distancias que dio la propia tripulación lo apoyan.",
+  "summary_en": "At dusk on August 22, 1960, the crew of a U.S. transport plane flying over the Gulf of Guinea saw an orange ball cross in front of the cockpit. After four seconds it exploded in a great flash and left a cloud that took nine minutes to break up. The aircraft commander insisted it was no meteor, and the officer who questioned him thought of a stray French missile. The Air Force concluded they had seen a bolide, a very bright meteor that explodes, and the crew's own distances support that.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/libreville-c124-1960-mensaje.jpg",
+      "type": "image",
+      "title": "El mensaje describe la explosión y la nube",
+      "title_en": "The message describes the explosion and the cloud",
+      "description": "Fragmento del informe enviado desde Marruecos al día siguiente. Cuenta el destello, la estela azul verdosa de dos segundos y la nube que duró nueve minutos.",
+      "description_en": "Excerpt from the report sent from Morocco the next day. It tells of the flash, the bluish-green trail that lasted two seconds and the cloud that lasted nine minutes.",
+      "source": "Project Blue Book (USAF), expediente 1960-08-7821660 (p. 4)",
+      "source_en": "Project Blue Book (USAF), file 1960-08-7821660 (p. 4)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/libreville-c124-1960-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente completo",
+      "title_en": "The complete file",
+      "description": "Ocho páginas: tarjeta (p. 1), mensaje de la base de Sidi Slimane (pp. 2 a 6) y hoja de análisis (pp. 7 y 8). Las tachaduras gruesas son del original y cubren sellos de secreto; se han tapado además los números de identificación militar de los dos observadores.",
+      "description_en": "Eight pages: card (p. 1), message from Sidi Slimane Air Base (pp. 2 to 6) and analysis sheet (pp. 7 and 8). The thick black marks are in the original and cover secrecy stamps; the service numbers of the two observers have also been covered.",
+      "source": "Project Blue Book (USAF), expediente 1960-08-7821660",
+      "source_en": "Project Blue Book (USAF), file 1960-08-7821660",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "En agosto de 1960, la Fuerza Aérea estadounidense mantenía un puente aéreo con el Congo, recién independizado y en plena crisis. Uno de los aviones era un C-124, un enorme carguero de cuatro motores. La tripulación, de una unidad de California, estaba destinada a esa misión en la base de Châteauroux, en Francia.\n\nEl 22 de agosto, el avión volaba hacia el noroeste sobre el golfo de Guinea, a 3.200 metros de altura y al noroeste de Libreville. Eran las 17:51 GMT y anochecía. Debajo había una capa cerrada de nubes; por encima apenas había unos cirros y la visibilidad no tenía límite.\n\nEl comandante vio de frente, casi sobre su cabeza, una bola naranja del tamaño aparente de una pelota de voleibol sostenida con el brazo extendido. No dejaba estela ni se oía nada en la cabina. La bola bajó en arco hacia el sur, a la izquierda del avión. A los cuatro segundos estalló.\n\nEl destello pareció unas tres veces más ancho que la bola. Quedó una estela azul verdosa que duró unos dos segundos y se convirtió en una nube gris blanquecina, alargada. El viento la fue deshaciendo durante nueve minutos. La tripulación midió cuánto tardaba en quedar atrás y calculó que estaba a 50 millas náuticas, unos 93 kilómetros. A simple vista, le dio al estallido una altura de 6.000 a 9.000 metros.\n\nA las 17:54, tres minutos después, avisaron por radio a una estación que el mensaje llama «Congo Airways», y a las 18:00 informaron de que la nube había desaparecido. Unas cuatro horas más tarde les llegó otra pregunta, en nombre de la base de Châteauroux: ¿había caído el objeto al agua?\n\nEl avión aterrizó por la mañana en Sidi Slimane, una base estadounidense en Marruecos, donde interrogaron a la tripulación. El informe nombra a dos observadores, el mayor Warren L. Carruthers y el primer teniente James J. Wood. El comandante, con 11.000 horas de vuelo, fue tajante: había visto meteoros y aquello no lo era. Le recordaba más bien al primer Sputnik, que también había visto. El oficial de inteligencia de la base añadió su propia hipótesis: un misil desviado del polígono francés del norte de África.",
+  "whatHappened_en": "In August 1960, the U.S. Air Force was running an airlift to the Congo, newly independent and in deep crisis. One of the planes was a C-124, a huge four-engine transport. Its crew, from a unit in California, was assigned to that mission at the base in Châteauroux, France.\n\nOn August 22 the plane was heading northwest over the Gulf of Guinea, at 10,500 feet and northwest of Libreville. It was 17:51 GMT, and dusk was falling. A solid deck of clouds lay below; above it there was only a little cirrus, and visibility was unlimited.\n\nThe aircraft commander saw, straight ahead and almost overhead, an orange ball that looked the size of a volleyball held at arm's length. It left no trail, and nothing was heard in the cockpit. The ball came down in an arc toward the south, to the left of the plane. After four seconds it exploded.\n\nThe flash looked about three times as wide as the ball. It left a bluish-green trail that lasted about two seconds and turned into a long whitish-gray cloud. The wind broke it up over nine minutes. The crew timed how long the cloud took to fall behind and worked out that it was 50 nautical miles away, about 58 miles. By eye, they put the explosion at 20,000 to 30,000 feet.\n\nAt 17:54, three minutes later, they radioed a station the message calls \"Congo Airways,\" and at 18:00 they reported that the cloud was gone. About four hours later another question reached them, on behalf of the base at Châteauroux: had the object hit the water?\n\nThe plane landed the next morning at Sidi Slimane, a U.S. base in Morocco, where the crew was questioned. The report names two observers, Major Warren L. Carruthers and First Lieutenant James J. Wood. The aircraft commander, with 11,000 flying hours, was emphatic: he had seen meteors, and this was not one. It was more like the first Sputnik, which he had also seen. The base's intelligence officer added a theory of his own: a missile gone astray from the French range in North Africa.",
+  "whyMatters": "La Fuerza Aérea respondió a las dos ideas. Según su hoja de análisis, el tamaño, la forma y la velocidad descartaban un misil, y ningún satélite estaba reentrando a esa hora. La descripción, en cambio, se parecía mucho a la de un meteoro visto con luz de día, que deja un rastro de humo invisible de noche. Su conclusión fue que los testigos «probablemente vieron un tipo de meteoro llamado bólido». En la tarjeta del caso, la casilla marcada es la de «fue astronómico», sin el «probablemente».\n\nLas cifras de la tripulación van en la misma dirección. El estallido se vio a 45 grados de altura y a unos 93 kilómetros. Según un cálculo hecho para este caso con esos dos datos, ocurrió a unos 95 kilómetros del suelo, no a 9. Un objeto a 9 kilómetros de altura y a 45 grados habría estado casi encima del avión, y su nube habría quedado atrás en un par de minutos.\n\nA esa distancia, el recorrido por el cielo equivale a unos 85 kilómetros en cuatro segundos, cerca de 20 kilómetros por segundo. Es una velocidad normal en un meteoro. La cifra es aproximada, porque depende de ángulos tomados a ojo, pero un fallo del doble no cambiaría la conclusión.\n\nUna nube así es poco común, pero tiene explicación. Según la Sociedad Americana de Meteoros, la estela de un bólido dura en raras ocasiones varios minutos, y los vientos de gran altura la deforman. En el suelo ya anochecía, pero a 95 kilómetros todavía daba el sol, según la posición del Sol a esa hora, así que la nube podía verse iluminada contra un cielo oscuro.\n\nLa hipótesis del misil tiene poco a favor. El polígono francés de Hammaguir, en el Sáhara argelino, queda a unos 3.500 kilómetros. El registro histórico de lanzamientos del astrónomo Jonathan McDowell no recoge ninguno francés entre el 21 y el 23 de agosto.\n\nLo que queda en pie es la seguridad de un piloto con mucha experiencia. Haber visto meteoros corrientes no prepara para un bólido que estalla, un suceso mucho más raro. Y la comparación con el Sputnik describe cómo lo recordaba, no lo que hacía: un satélite tarda minutos en cruzar el cielo y no explota.",
+  "whyMatters_en": "The Air Force answered both ideas. According to its analysis sheet, the size, shape and speed ruled out a missile, and no satellite was reentering at that hour. The description, on the other hand, was very similar to that of a meteor seen in daylight, which leaves a smoke trail that cannot be seen at night. It concluded that the witnesses \"probably saw a type of meteor called a bolide.\" On the case card, the box checked is \"Was Astronomical,\" with no \"probably.\"\n\nThe crew's own figures point the same way. The explosion was seen 45 degrees up and about 58 miles away. By a calculation made for this case from those two numbers, it happened about 60 miles above the ground, not 6. An object 6 miles high and 45 degrees up would have been almost on top of the plane, and its cloud would have fallen behind within a couple of minutes.\n\nAt that distance, its path across the sky works out to about 53 miles in four seconds, some 12 miles per second. That is a normal speed for a meteor. The figure is rough, because it depends on angles judged by eye, but being off by a factor of two would not change the conclusion.\n\nA cloud like that is uncommon, but it can be explained. According to the American Meteor Society, a fireball's trail lasts several minutes on rare occasions, and high-altitude winds pull it out of shape. Dusk was falling at ground level, but 60 miles up there was still sunlight, judging by the Sun's position at that hour, so the cloud could be seen lit up against a dark sky.\n\nThe missile theory has little going for it. The French range at Hammaguir, in the Algerian Sahara, is about 2,200 miles away. Astronomer Jonathan McDowell's historical launch log lists no French launch between August 21 and 23.\n\nWhat remains is the certainty of a very experienced pilot. Having seen ordinary meteors does not prepare anyone for a bolide that explodes, a much rarer event. And the comparison with Sputnik describes how he remembered it, not what it did: a satellite takes minutes to cross the sky and does not explode.",
+  "evidence": [
+    "Mensaje del grupo de apoyo 3906 de Sidi Slimane (Marruecos), 23 de agosto de 1960 (pp. 2 a 6): observación a las 17:51 GMT del 22 de agosto desde un C-124 a 10.500 pies, rumbo 299 y 210 nudos, en 0°52' N y 8°44' E. El interrogatorio terminó a las 14:00 GMT del 23.",
+    "Trayectoria (p. 5): «twelve o'clock position with 80 degrees elevation at first sighting» y «ten o'clock position with 45 degrees elevation» al final; cuatro segundos el objeto y nueve minutos la nube.",
+    "Explosión (p. 4): «Object exploded in a brilliant flash»; destello de al menos dos pies de diámetro con el brazo extendido, estela azul verdosa en un arco de unos 20 grados y nube de cinco pies por uno. El tamaño aparente no puede tomarse al pie de la letra: a la distancia del informe, la bola habría medido unos 40 kilómetros.",
+    "Distancia (p. 5): la tripulación la obtuvo cronometrando la nube mientras pasaba de las diez a las nueve en punto. Rehecho con la velocidad del avión y nueve minutos, el cálculo da unas 55 millas náuticas, cerca de las 50 del informe.",
+    "Comentario del oficial (p. 6): «this object was not a meteor sighting», según el comandante; «it is believed possible this sighting could have been a missile sighting that was off course». El informe no dice cuál de los dos observadores era el comandante.",
+    "Hoja de análisis (pp. 7 y 8): satélite, avión y globo, «ruled out»; «Prob meteor (bolide)»; fiabilidad de la fuente, «prob reliable».",
+    "El observador es el primer teniente James J. Wood y quien firma el informe es el capitán James F. Wood, oficial de inteligencia de Sidi Slimane. El mensaje los trata como personas distintas.",
+    "Posición del Sol a esa hora y en ese lugar: entre 5 y 6 grados bajo el horizonte. A 95 kilómetros de altura el Sol aún no se había puesto."
+  ],
+  "evidence_en": [
+    "Message from the 3906th support group at Sidi Slimane, Morocco, August 23, 1960 (pp. 2 to 6): sighting at 17:51 GMT on August 22 from a C-124 at 10,500 feet, heading 299, at 210 knots, at 0°52' N, 8°44' E. The questioning ended at 14:00 GMT on the 23rd.",
+    "Path (p. 5): \"twelve o'clock position with 80 degrees elevation at first sighting\" and \"ten o'clock position with 45 degrees elevation\" at the end; four seconds for the object and nine minutes for the cloud.",
+    "Explosion (p. 4): \"Object exploded in a brilliant flash\"; flash at least two feet across at arm's length, bluish-green trail in an arc of about 20 degrees and a cloud five feet by one. The apparent size cannot be taken literally: at the distance in the report, the ball would have been about 25 miles across.",
+    "Distance (p. 5): the crew got it by timing the cloud as it went from ten o'clock to nine o'clock. Redone with the plane's speed and nine minutes, the calculation gives about 55 nautical miles, close to the report's 50.",
+    "Officer's comment (p. 6): \"this object was not a meteor sighting,\" according to the aircraft commander; \"it is believed possible this sighting could have been a missile sighting that was off course.\" The report does not say which of the two observers was the commander.",
+    "Analysis sheet (pp. 7 and 8): satellite, aircraft and balloon, \"ruled out\"; \"Prob meteor (bolide)\"; reliability of the source, \"prob reliable.\"",
+    "The observer is First Lieutenant James J. Wood, and the report's author is Captain James F. Wood, intelligence officer at Sidi Slimane. The message treats them as different people.",
+    "Position of the Sun at that hour and place: between 5 and 6 degrees below the horizon. At 60 miles up the Sun had not yet set."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1960-08-7821660, al noroeste de Libreville (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1960-08-7821660, northwest of Libreville (U.S. National Archives)",
+      "url": "https://archive.org/details/1960-08-7821660-NNWofLebreville-Africa",
+      "note": "Tarjeta, mensaje de cinco páginas y hoja de análisis.",
+      "note_en": "Card, five-page message and analysis sheet."
+    },
+    {
+      "name": "American Meteor Society, «Fireball FAQ»",
+      "name_en": "American Meteor Society, \"Fireball FAQ\"",
+      "url": "https://www.amsmeteors.org/fireballs/faqf/",
+      "note": "Qué es un bólido y cuánto duran sus estelas.",
+      "note_en": "What a bolide is and how long its trails last."
+    },
+    {
+      "name": "Jonathan McDowell, GCAT, registro de lanzamientos",
+      "name_en": "Jonathan McDowell, GCAT launch log",
+      "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+      "note": "Consultado para los lanzamientos del 21 al 23 de agosto de 1960.",
+      "note_en": "Checked for launches from August 21 to 23, 1960."
+    }
+  ],
+  "classBasis": {
+    "es": "Hoja de análisis de la Fuerza Aérea: «The witnesses probably saw a type of meteor called a bolide enter the earths atmosphere and explode»; la tarjeta marca «Was Astronomical: Meteor». La distancia y el ángulo que dio la tripulación sitúan el estallido a unos 95 kilómetros de altura y dan una velocidad de meteoro, según un cálculo hecho para este caso. En contra: el comandante, con 11.000 horas de vuelo, negó que fuera un meteoro.",
+    "en": "Air Force analysis sheet: \"The witnesses probably saw a type of meteor called a bolide enter the earths atmosphere and explode\"; the card checks \"Was Astronomical: Meteor.\" The distance and angle the crew gave put the explosion about 60 miles up and yield a meteor's speed, by a calculation made for this case. Against it: the aircraft commander, with 11,000 flying hours, denied it was a meteor.",
+    "source": "Project Blue Book, expediente 1960-08-7821660 (tarjeta, p. 1; mensaje, pp. 4 a 6; hoja de análisis, p. 7)",
+    "source_en": "Project Blue Book, file 1960-08-7821660 (card, p. 1; message, pp. 4 to 6; analysis sheet, p. 7)",
+    "url": "https://archive.org/details/1960-08-7821660-NNWofLebreville-Africa"
+  },
+  "evidenceReviewed": "2026-12-31"
+}

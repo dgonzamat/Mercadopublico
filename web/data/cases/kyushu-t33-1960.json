@@ -1,0 +1,140 @@
+{
+  "id": "kyushu-t33-1960",
+  "num": 873,
+  "name": "Kyushu · dos oficiales ven moverse una luz entre las estrellas",
+  "name_en": "Kyushu · two officers in a jet watch a light among the stars",
+  "seoTitle": "Kyushu 1960: la luz que siguieron desde un T-33",
+  "seoTitle_en": "Kyushu 1960: the light two officers watched from a T-33",
+  "seoDescription": "El 29 de noviembre de 1960, dos oficiales vieron desde un T-33 una luz como una estrella cerca de Kyushu. A esa hora pasaba el satélite Echo 1.",
+  "seoDescription_en": "On November 29, 1960, two officers in a T-33 watched a starlike light near Kyushu, Japan. The Echo 1 satellite was passing at that hour.",
+  "year_start": 1960,
+  "country": "JP",
+  "country_name": "Japón",
+  "flag": "🇯🇵",
+  "location": {
+    "lat": 29.7,
+    "lng": 130.02,
+    "place": "Mar al suroeste de Yakushima, al sur de Kyushu, Japón",
+    "place_en": "Sea southwest of Yakushima, south of Kyushu, Japan",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "satelite",
+  "posterior": {
+    "mundano_natural": 0.84,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.09
+  },
+  "probability": 12,
+  "summary": "La noche del 29 de noviembre de 1960, dos oficiales de la Fuerza Aérea de Estados Unidos volaban en un T-33 al sur de Kyushu, en Japón. Durante diez minutos vieron una luz blanca, como la estrella polar, que se movía entre las demás hacia el este y se apagó de golpe. La Fuerza Aérea descartó un satélite tras una consulta y dejó el caso sin identificar. Sin embargo, según los datos orbitales de aquella semana, el satélite Echo 1 cruzaba ese mismo tramo de cielo y entró en la sombra de la Tierra casi a la misma hora.",
+  "summary_en": "On the night of November 29, 1960, two U.S. Air Force officers were flying a T-33 jet south of Kyushu, Japan. For ten minutes they watched a white light, much like the North Star, move eastward among the other stars and go out suddenly. The Air Force ruled out a satellite after making an inquiry and left the case unidentified. Yet orbital data from that week show the Echo 1 satellite crossing the same stretch of sky and entering the Earth's shadow at almost the same time.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/kyushu-t33-1960-tarjeta.jpg",
+      "type": "image",
+      "title": "La tarjeta del caso",
+      "title_en": "The case card",
+      "description": "La Fuerza Aérea escribe que la duración sugiere un satélite, que la consulta lo descarta y que quizá fuera un globo. Lo deja como no identificado.",
+      "description_en": "The Air Force writes that the duration suggests a satellite, that its inquiry rules one out and that it was possibly a balloon. It leaves the case unidentified.",
+      "source": "Project Blue Book (USAF), expediente 1960-11-8601538 (p. 1)",
+      "source_en": "Project Blue Book (USAF), file 1960-11-8601538 (p. 1)",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/kyushu-t33-1960-expediente.pdf",
+      "type": "pdf",
+      "title": "El expediente completo",
+      "title_en": "The complete file",
+      "description": "Seis páginas: la tarjeta (p. 1), el mensaje de la base de Kadena del 30 de noviembre (pp. 2 a 5) y la respuesta de la Fuerza Aérea (p. 6). Se ha tapado el número de identificación militar del oficial que redactó el mensaje.",
+      "description_en": "Six pages: the card (p. 1), the message sent from Kadena Air Base on November 30 (pp. 2 to 5) and the Air Force's reply (p. 6). The service number of the officer who wrote the message has been covered.",
+      "source": "Project Blue Book (USAF), expediente 1960-11-8601538",
+      "source_en": "Project Blue Book (USAF), file 1960-11-8601538",
+      "license": "Dominio público · obra del Gobierno de EE. UU."
+    }
+  ],
+  "whatHappened": "El 29 de noviembre de 1960, el teniente coronel Roy L. Bowlin Jr. y el mayor Frank B. Brown volaban en un T-33, un reactor de entrenamiento de dos plazas. Los dos pertenecían a la 313.ª División Aérea, con sede en la base estadounidense de Kadena, en Okinawa. Iban hacia el norte a unos 6.400 metros de altura, entre las islas de Amami Oshima y Yakushima. Era de noche. Bajo el avión había una capa cerrada de nubes; por encima, el cielo estaba despejado.\n\nA las 18:38 notaron que una luz blanca se movía sobre el fondo de estrellas. No tenía forma ni dejaba estela. La compararon en tamaño con la estrella polar, y en color con una estrella de brillo mediano o débil. Parecía seguir una trayectoria paralela a la del avión.\n\nEl mensaje que resume su relato la sitúa a unos 45 grados de altura y dice que se desplazó del norte al nordeste, del rumbo 350 al 30. Primero fue hacia el este y después siguió en línea recta. No hizo maniobras, aunque dio la impresión de frenar. A los diez minutos desapareció de golpe, todavía a unos 45 grados. A los dos les pareció algo en órbita, pero avisaron de que nunca habían visto pasar un satélite.\n\nBowlin preguntó a la Marina y a otras unidades de la zona si tenían aviones allí. Todas dijeron que no. El globo meteorológico de la estación más cercana se había soltado a las 20:02, casi hora y media después.\n\nAl día siguiente, el jefe de inteligencia operativa de la división, el capitán Johnny W. Shanks, envió el informe a Estados Unidos. Escribió que cualquier conclusión suya sería especulación y pidió una explicación, porque el 25 de octubre ya se había enviado un informe parecido.\n\nLa respuesta se preparó a mediados de diciembre. La Fuerza Aérea había consultado a Space Track, su servicio de seguimiento de satélites, «con resultados negativos», y no podía relacionar la luz con ningún objeto conocido. La tarjeta del caso añadió una posibilidad, un globo lanzado desde territorio comunista, y cerró con «no identificado».",
+  "whatHappened_en": "On November 29, 1960, Lieutenant Colonel Roy L. Bowlin Jr. and Major Frank B. Brown were flying in a T-33, a two-seat training jet. Both belonged to the 313th Air Division, based at Kadena, the U.S. air base on Okinawa. They were heading north at about 21,000 feet, between the islands of Amami Oshima and Yakushima. It was night. A solid deck of clouds lay below the plane; above it, the sky was clear.\n\nAt 6:38 p.m. they noticed a white light moving against the background of stars. It had no shape and left no trail. They compared its size to the North Star and its color to a star of middling or faint brightness. It seemed to follow a path parallel to their own.\n\nThe message summarizing their account puts it about 45 degrees up and says it moved from north to northeast, from bearing 350 to bearing 30. At first it went east, then it kept to a straight path. It did not maneuver, though it seemed to slow down. After ten minutes it vanished suddenly, still about 45 degrees up. To both men it looked like something in orbit, but they pointed out that they had never seen a satellite go by.\n\nBowlin asked the Navy and other units in the area whether they had aircraft there. All said no. The weather balloon from the nearest station had been released at 8:02 p.m., nearly an hour and a half later.\n\nThe next day the division's chief of operational intelligence, Captain Johnny W. Shanks, sent the report to the United States. He wrote that any conclusion of his would be speculation and asked for an explanation, because a similar report had already been sent in on October 25.\n\nThe reply was drafted in mid-December. The Air Force had checked with Space Track, its satellite tracking service, \"with negative results,\" and could not match the light to any known object. The case card added one possibility, a balloon launched from Communist territory, and closed with \"unidentified.\"",
+  "whyMatters": "La propia tarjeta empieza por el satélite: «Duration suggests artificial satellite», la duración sugiere un satélite artificial. La idea se abandonó solo por la consulta a Space Track. El expediente no dice qué satélites se revisaron ni con qué datos.\n\nAquel otoño había en órbita uno muy fácil de ver. El Echo 1 era un globo metalizado de 30 metros de diámetro que Estados Unidos había lanzado en agosto. El astrónomo Jonathan McDowell conserva en su archivo las medidas de su órbita, entre ellas las del 25 y el 30 de noviembre.\n\nSegún un cálculo hecho para este caso con esas medidas y la ruta del T-33, el Echo 1 estaba sobre el horizonte del noroeste a las 18:38 e iba hacia el este. Pasó por el rumbo 350 hacia las 18:42 y por el 30 hacia las 18:46. Alrededor de un minuto después, ya antes de las 18:48, entró en la sombra de la Tierra, donde un satélite se apaga en pocos segundos. Los oficiales dieron por terminada la observación a las 18:48. También se explica que pareciera frenar: desde las 18:42 se alejaba del avión y cruzaba el cielo cada vez más despacio.\n\nNo todo encaja. Según el cálculo, el Echo no pasó de 29 grados de altura y se apagó a unos 15, no a 45. A las 18:38 estaba bastante más al oeste de lo que dice el mensaje. Y solía ser tan brillante como las estrellas más vivas cuando pasaba por lo alto. Esa noche iba lejos, a más de 2.200 kilómetros, y se vería más débil, pero no se conserva una medida de su brillo.\n\nEl mensaje tampoco es del todo coherente. El avión llevaba rumbo 15, de modo que «las dos en punto», donde se sitúa la desaparición, sería el rumbo 75 y no el 30. Las alturas calculadas a ojo de noche suelen fallar más que los rumbos.\n\nMedio año después, otra estación estadounidense del sur de Japón informó de luces parecidas dos noches. El Echo 1 pasó también por allí, aunque la primera noche ni la hora ni el recorrido cuadran del todo ([[miyako-jima-1961]]). Queda por saber por qué Space Track dijo que no.",
+  "whyMatters_en": "The card itself starts with a satellite: \"Duration suggests artificial satellite.\" The idea was dropped solely because of the check with Space Track. The file does not say which satellites were reviewed or with what data.\n\nThat fall there was one in orbit that was very easy to see. Echo 1 was a metal-coated balloon 100 feet across that the United States had launched in August. Astronomer Jonathan McDowell's archive preserves the measurements of its orbit, including those of November 25 and 30.\n\nBy a calculation made for this case from those measurements and the T-33's route, Echo 1 was above the northwestern horizon at 6:38 p.m. and heading east. It passed bearing 350 at about 6:42 and bearing 30 at about 6:46. Around a minute later, just before 6:48, it entered the Earth's shadow, where a satellite goes dark within seconds. The officers ended their sighting at 6:48. It also explains why the light seemed to slow down: from 6:42 on, Echo was moving away from the plane and crossing the sky more and more slowly.\n\nNot everything fits. By the calculation, Echo never rose above 29 degrees and went dark at about 15, not 45. At 6:38 it was well to the west of where the message puts the light. And it was usually as bright as the brightest stars when it passed overhead. That night it was far off, more than 1,350 miles away, and would have looked dimmer, but no measurement of its brightness survives.\n\nThe message is not fully consistent either. The plane was on heading 15, so \"two o'clock,\" where it places the disappearance, would be bearing 75 and not 30. Heights judged by eye at night tend to be further off than bearings.\n\nHalf a year later another U.S. station in southern Japan reported similar lights on two nights. Echo 1 passed there too, although on the first night neither the time nor the path quite fits ([[miyako-jima-1961]]). Why Space Track said no remains an open question.",
+  "evidence": [
+    "Mensaje de la 313.ª División Aérea, Kadena, 30 de noviembre de 1960 (pp. 2 a 5): observación de las 09:38 a las 09:48 GMT del 29 de noviembre, de 18:38 a 18:48 en Japón, desde un T-33 a 21.000 pies, rumbo 15 y 320 nudos.",
+    "Posición (p. 3): al norte de Amami Oshima y del oeste al suroeste de Yakushima, entre catorce y cuatro minutos de vuelo al sur de un punto llamado «Tarpon».",
+    "Trayectoria (p. 3): «Appeared to be in an orbital path, although observers have never seen satellite tracks before». Rumbo de 350 a 30 grados; desaparición «at two o'clock position», a unos 45 grados de altura.",
+    "Tráfico y globos (p. 4): respuesta negativa de todas las unidades consultadas; globo meteorológico soltado a las 11:02 GMT.",
+    "Respuesta de la Fuerza Aérea (p. 6): la consulta con Space Track dio «negative results» y el caso figura como «unidentified». La firma de Robert J. Friend, entonces jefe del Proyecto Blue Book, lleva fecha del 16 de diciembre.",
+    "Paso del Echo 1, calculado con los elementos orbitales del 25 y del 30 de noviembre: rumbo 308 a 316 a las 09:38 GMT, con 21 a 25 grados de altura; máximo de 29 grados; entrada en sombra entre las 09:46:40 y las 09:47:40, hacia el rumbo 36 a 38 y a unos 15 grados de altura.",
+    "El mismo cálculo, repetido con los demás satélites del catálogo que tienen elementos orbitales de esas semanas, no da otro que permaneciera visible e iluminado al norte los diez minutos. No todos los objetos en órbita tienen elementos de esos días."
+  ],
+  "evidence_en": [
+    "Message from the 313th Air Division, Kadena, November 30, 1960 (pp. 2 to 5): sighting from 09:38 to 09:48 GMT on November 29, 6:38 to 6:48 p.m. in Japan, from a T-33 at 21,000 feet, heading 15, at 320 knots.",
+    "Position (p. 3): north of Amami Oshima and west to southwest of Yakushima, between fourteen and four minutes' flying time south of a point called \"Tarpon.\"",
+    "Path (p. 3): \"Appeared to be in an orbital path, although observers have never seen satellite tracks before.\" Bearing from 350 to 30 degrees; disappearance \"at two o'clock position,\" about 45 degrees up.",
+    "Traffic and balloons (p. 4): negative reply from every unit asked; weather balloon released at 11:02 GMT.",
+    "Air Force reply (p. 6): the check with Space Track gave \"negative results\" and the case is carried as \"unidentified.\" The signature of Robert J. Friend, then head of Project Blue Book, is dated December 16.",
+    "Echo 1 pass, calculated from the orbital elements of November 25 and 30: bearing 308 to 316 at 09:38 GMT, 21 to 25 degrees up; maximum of 29 degrees; shadow entry between 09:46:40 and 09:47:40, at about bearing 36 to 38 and some 15 degrees up.",
+    "The same calculation, repeated for the other cataloged satellites with orbital elements from those weeks, gives no other that stayed visible and sunlit in the north for the ten minutes. Not every object in orbit has elements from those days."
+  ],
+  "sources": [
+    {
+      "name": "Project Blue Book, expediente 1960-11-8601538, al sur de Kyushu (Archivos Nacionales de EE. UU.)",
+      "name_en": "Project Blue Book, file 1960-11-8601538, south of Kyushu (U.S. National Archives)",
+      "url": "https://archive.org/details/1960-11-8601538-SofKyushuIsland-Japan",
+      "note": "Tarjeta, mensaje y respuesta. El mensaje escribe «Blwlin» una vez y «Bowlin» otra.",
+      "note_en": "Card, message and reply. The message spells the name \"Blwlin\" once and \"Bowlin\" once."
+    },
+    {
+      "name": "Jonathan McDowell, elementos orbitales históricos del Echo 1 (S00049)",
+      "name_en": "Jonathan McDowell, historical orbital elements of Echo 1 (S00049)",
+      "url": "https://planet4589.org/space/elements/00000/S00049",
+      "note": "Con ellos se calculó la posición del satélite.",
+      "note_en": "Used to calculate the satellite's position."
+    },
+    {
+      "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+      "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "Lista de los objetos en órbita en noviembre de 1960.",
+      "note_en": "List of the objects in orbit in November 1960."
+    },
+    {
+      "name": "NASA, NSSDCA Master Catalog: Echo 1",
+      "name_en": "NASA, NSSDCA Master Catalog: Echo 1",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1960-009A",
+      "note": "Descripción del satélite: un globo de 30,48 metros, lanzado el 12 de agosto de 1960.",
+      "note_en": "Description of the satellite: a balloon 30.48 meters across, launched August 12, 1960."
+    },
+    {
+      "name": "Pat Dyer, «Echo I (1960-iota) sightings», cuaderno de observación",
+      "name_en": "Pat Dyer, \"Echo I (1960-iota) sightings,\" observing log",
+      "url": "https://www.qsl.net/pjdyer/echo-1.txt",
+      "note": "Un aficionado de Texas anotó en agosto de 1960 un brillo parecido al de Vega.",
+      "note_en": "In August 1960 an amateur in Texas recorded a brightness close to that of Vega."
+    },
+    {
+      "name": "Brad Sparks, Comprehensive Catalog of 1,700 Project Blue Book UFO Unknowns",
+      "name_en": "Brad Sparks, Comprehensive Catalog of 1,700 Project Blue Book UFO Unknowns",
+      "url": "https://www.nicap.org/bb/BB_Unknowns.pdf",
+      "note": "Incluye el caso con el número 1463 y no propone causa.",
+      "note_en": "Lists the case as number 1463 and proposes no cause."
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book nombra la causa y la descarta: «Duration suggests artificial satellite. However, check with Spacetrack rules out satellite». Los elementos orbitales de aquella semana contradicen ese descarte: según un cálculo hecho para este caso, el Echo 1 pasó por los rumbos del informe y entró en la sombra de la Tierra cerca de un minuto antes de que la luz se apagara. En contra: el satélite iba más bajo, a 29 grados como mucho y no a 45, y a las 18:38 estaba más al oeste. La tarjeta menciona también un posible globo, solo porque se sabía de lanzamientos al nordeste de Japón.",
+    "en": "The Blue Book card names the cause and rules it out: \"Duration suggests artificial satellite. However, check with Spacetrack rules out satellite.\" The orbital elements from that week contradict that dismissal: by a calculation made for this case, Echo 1 passed along the bearings in the report and entered the Earth's shadow about a minute before the light went out. Against it: the satellite was lower, at most 29 degrees up rather than 45, and at 6:38 p.m. it was farther west. The card also mentions a possible balloon, only because launches were known to take place northeast of Japan.",
+    "source": "Project Blue Book, expediente 1960-11-8601538 (tarjeta, p. 1; mensaje, pp. 2 a 5) · J. McDowell, elementos orbitales del Echo 1",
+    "source_en": "Project Blue Book, file 1960-11-8601538 (card, p. 1; message, pp. 2 to 5) · J. McDowell, orbital elements of Echo 1",
+    "url": "https://archive.org/details/1960-11-8601538-SofKyushuIsland-Japan"
+  },
+  "evidenceReviewed": "2026-12-31"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "hollywood-luz-roja-1960",
+ "num": 870,
+ "name": "Hollywood · una luz roja se detiene sobre Sunset Boulevard",
+ "name_en": "Hollywood · a red light hangs over Sunset Boulevard",
+ "seoTitle": "Hollywood 1960: la luz roja que se detuvo sobre Sunset",
+ "seoTitle_en": "Hollywood 1960: the red light that hung over Sunset",
+ "seoDescription": "Dos noches de febrero de 1960, una luz roja cruzó despacio Hollywood. La segunda hubo una explosión y un destello. La policía la anotó como globo.",
+ "seoDescription_en": "On two nights in February 1960 a red light crept over Hollywood. On the second came an explosion and a flash. Police logged it as a balloon.",
+ "year_start": 1960,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 34.098,
+  "lng": -118.3443,
+  "place": "Sunset Boulevard y La Brea Avenue, Hollywood, California",
+  "place_en": "Sunset Boulevard and La Brea Avenue, Hollywood, California",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.74,
+  "humana_clasificada": 0.04,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.03,
+  "indet": 0.17
+ },
+ "probability": 21,
+ "summary": "Las noches del 5 y el 6 de febrero de 1960, una luz roja, redonda y silenciosa avanzó muy despacio sobre Hollywood y se detuvo varios minutos sobre el cruce de Sunset y La Brea. La segunda noche hubo además una explosión, un destello azulado y una nube blanca. La vieron dos agentes de policía y muchos vecinos. La policía la anotó, de forma extraoficial, como globo meteorológico; la oficina del tiempo respondió después que los suyos no llevaban luz ni fueron hacia allí. La Fuerza Aérea dijo que nadie le avisó y no investigó. Un grupo civil descartó cualquier globo, pero sus propios datos de viento dejan abierta esa posibilidad.",
+ "summary_en": "On the nights of February 5 and 6, 1960, a round, silent red light crept over Hollywood and stopped for several minutes above the corner of Sunset and La Brea. On the second night there was also an explosion, a bluish flash and a white cloud. Two police officers and many residents saw it. Police logged it unofficially as a weather balloon; the Weather Bureau later answered that its balloons carried no lights and had not gone that way. The Air Force said no one had reported it and did not investigate. A civilian group ruled out any balloon, but its own wind data leave that possibility open.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/hollywood-luz-roja-1960-mapa.jpg",
+   "type": "image",
+   "title": "El recorrido de la luz la noche del 6 de febrero",
+   "title_en": "The light's path on the night of February 6",
+   "description": "Mapa del informe civil. Los triángulos son los testigos. La luz se detuvo en el punto 1, donde fue la explosión; reapareció en el 2, sobre Sunset y La Brea, y subió hacia el noreste hasta el 3. Los nombres están tapados en la copia de la Fuerza Aérea.",
+   "description_en": "Map from the civilian report. The triangles are witnesses. The light stopped at point 1, where the explosion took place; it reappeared at 2, over Sunset and La Brea, and climbed northeast to 3. The names are blacked out in the Air Force's copy.",
+   "source": "Subcomité de Los Ángeles de NICAP (1960), p. 15; copia en el archivo de Project Blue Book",
+   "source_en": "NICAP Los Angeles subcommittee (1960), p. 15; copy in the Project Blue Book files",
+   "license": "Publicado en 1960 sin aviso de derechos · dominio público en EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/hollywood-luz-roja-1960-expediente.pdf",
+   "type": "pdf",
+   "title": "El informe civil y la respuesta de la Fuerza Aérea",
+   "title_en": "The civilian report and the Air Force's reply",
+   "description": "Dieciséis páginas. Resumen (p. 2), testigos (pp. 3 a 8), consultas (p. 9), carta de la oficina del tiempo (p. 10), vientos (pp. 11 y 13), mapa (p. 12), cálculo de alturas (p. 14), conclusiones (p. 15) y carta de la Fuerza Aérea (p. 16). Los domicilios se taparon para esta copia. El informe está guardado dentro de un expediente de Rome (Nueva York), que trata de otro caso.",
+   "description_en": "Sixteen pages. Summary (p. 2), witnesses (pp. 3 to 8), inquiries (p. 9), letter from the Weather Bureau (p. 10), winds (pp. 11 and 13), map (p. 12), height calculations (p. 14), conclusions (p. 15) and Air Force letter (p. 16). Home addresses were covered for this copy. The report is filed inside a folder on Rome, New York, which is about a different case.",
+   "source": "Subcomité de Los Ángeles de NICAP, en el expediente 1960-02-6970327 de Project Blue Book (Archivos Nacionales de EE. UU.)",
+   "source_en": "NICAP Los Angeles subcommittee, in Project Blue Book file 1960-02-6970327 (U.S. National Archives)",
+   "license": "Publicado en 1960 sin aviso de derechos; cartas oficiales, obra del Gobierno de EE. UU. · dominio público"
+  }
+ ],
+ "whatHappened": "El viernes 5 de febrero de 1960, poco después de las once de la noche, Jerry Darr trabajaba en una gasolinera de Sunset Boulevard y La Brea Avenue, en Hollywood. Vio acercarse una luz roja, muy baja. Llamó a su compañero, y los dos la miraron detenerse al menos cinco minutos sobre el restaurante de enfrente. Después pasó por encima de ellos y siguió hacia el este. «We couldn't see what that light was attached to», no veían a qué iba sujeta, contó Darr. A una manzana giró al sureste y dejó de verse.\n\nLa noche siguiente volvió, casi a la misma hora. El cielo estaba despejado y la calle, llena. Cinco personas la miraban desde la entrada de un edificio de apartamentos, quieta hacia el sur. A las 23:30 sonó una explosión, un destello blanco azulado iluminó la zona y se formó una nube blanca. La luz roja se apagó y a los pocos segundos volvió a encenderse, algo más alta y un poco más al oeste.\n\nLos cinco no vieron lo mismo. Tres hablaron de algo pequeño que cayó en espiral. El escritor Harold Sherman vio en cambio un tubo de color aluminio que subía; June Di Maggio, actriz y cantante, vio desde otra calle un tubo que giraba. Dos notaron un olor extraño; una de ellas lo comparó con el azufre. El dueño de un telescopio la enfocó y solo distinguió una luz roja que parecía girar.\n\nLos agentes Ray Lopez y Daniel Jaffee, de la policía de Los Ángeles, estaban en el estacionamiento del restaurante. Notaron la sacudida de la explosión y vieron la luz justo encima. Los dos la compararon con una bengala, pero Lopez la veía de borde nítido y Jaffee dijo que no parpadeaba. Cuando empezó a moverse, contó Jaffee, iba tan despacio que solo se notaba apartando la vista y volviendo a mirar.\n\nLa luz subió hacia el noreste y se detuvo otra vez. Varios testigos dijeron que al final salió recta hacia arriba y desapareció en dos o tres segundos. El teniente R. S. Tucker, que la siguió desde la ventana de la comisaría de Hollywood, contó otro final al diario Los Angeles Examiner: pareció apagarse a las 0:15. Tras consultar al servicio meteorológico y a los aeropuertos, la anotó de forma extraoficial como un globo meteorológico.",
+ "whatHappened_en": "On Friday, February 5, 1960, shortly after eleven at night, Jerry Darr was working at a gas station at Sunset Boulevard and La Brea Avenue in Hollywood. He saw a red light coming toward him, very low. He called his co-worker, and the two watched it stop for at least five minutes over the restaurant across the street. Then it passed over them and went on east. \"We couldn't see what that light was attached to,\" Darr said. A block away it turned southeast and was gone.\n\nThe next night it came back at almost the same time. The sky was clear and the street was busy. Five people were watching it from the entrance of an apartment building, motionless to the south. At 11:30 there was an explosion, a bluish-white flash lit up the area and a white cloud formed. The red light went out and a few seconds later came back on, somewhat higher and a little farther west.\n\nThe five did not all see the same thing. Three spoke of something small that spiraled down. The writer Harold Sherman instead saw an aluminum-colored tube going up; June Di Maggio, an actress and singer on another street, saw a spinning tube. Two noticed a strange odor, which one of them likened to sulfur. A man with a telescope turned it on the light and could make out only a red glow that seemed to revolve.\n\nOfficers Ray Lopez and Daniel Jaffee of the Los Angeles police were standing in the restaurant's parking lot. They felt the jolt of the explosion and saw the light directly overhead. Both compared it to a flare, but Lopez saw a sharp outline and Jaffee said it did not flicker. When it began to move, Jaffee said, it was so slow that you could tell only by looking away and then back again.\n\nThe light climbed toward the northeast and stopped once more. Several witnesses said that it finally shot straight up and vanished in two or three seconds. Lieutenant R. S. Tucker, who followed it from the window of the Hollywood police station, gave the Los Angeles Examiner a different ending: it appeared to go out at 12:15 a.m. After checking with the weather service and the airports, he logged it unofficially as a weather balloon.",
+ "whyMatters": "Casi todo lo que se sabe viene de un informe del subcomité de Los Ángeles de NICAP, un grupo privado que investigaba ovnis. Sus miembros recorrieron la zona, hablaron con los testigos y escribieron a las autoridades durante cuatro meses. Los relatos de esa encuesta se recogieron semanas o meses después. Los diarios, en cambio, publicaron el caso desde el 7 de febrero.\n\nEl Examiner citó a un portavoz del servicio meteorológico: no creía que fuera un globo previsto, pero «could have been», podía serlo. En mayo, la oficina de Santa Mónica, que los lanzaba, respondió que los suyos no llevaban luces esas noches y que ninguno se queda quieto tanto tiempo. El globo del sábado se había alejado hacia el mar. Una base aérea y otra naval tampoco habían soltado ninguno, y las compañías eléctricas no registraron averías. Otro diario habló de un meteoro, porque esa noche se vio uno sobre Montana, pero un meteoro no dura casi una hora.\n\nEl informe concluyó que la cuestión del globo quedaba cerrada, porque la luz había ido contra el viento y se había quedado quieta en él. Sus propias tablas no sostienen del todo lo primero. El viernes el viento soplaba hacia el sureste, por donde se fue la luz, solo desde los 2.000 pies de altura, y los testigos la veían muy baja. El sábado, a 1.000 pies, soplaba hacia el noreste, el rumbo que tomó. A esas alturas eran vientos flojos, de unos 9 km/h, medidos dos horas antes en Santa Mónica.\n\nEl tamaño también encaja con algo pequeño. La mayoría vio la luz como un cuarto o un tercio de la Luna llena. Según un cálculo hecho con esa medida y con las alturas y distancias del informe, tendría entre 70 centímetros y metro y medio. Los 28.000 pies de la última parada dependen de un solo ángulo, medido con los testigos tiempo después.\n\nUn globo casero con una luz y un petardo sería una explicación posible, pero no se conoce ninguna fuente que la proponga ni nadie que se atribuyera la broma. Tiene además un problema: con ese viento, un globo suelto se habría desplazado más de un kilómetro durante los ocho minutos en que la luz pareció inmóvil. La subida final tampoco encaja, salvo que la luz se apagara, como contó Tucker.\n\nLa Fuerza Aérea respondió el 27 de mayo que nadie le había comunicado el caso y que por eso no lo investigó. En febrero de 1961, cuando un congresista preguntó, el borrador de respuesta decía que una primera búsqueda en los archivos no había hallado avisos de esas noches y prometía seguir mirando. No se conoce una conclusión oficial posterior.",
+ "whyMatters_en": "Almost everything known comes from a report by the Los Angeles subcommittee of NICAP, a private group that investigated UFOs. For four months its members canvassed the area, talked to witnesses and wrote to the authorities. The accounts in that survey were gathered weeks or months afterward. The newspapers, however, had the story from February 7.\n\nThe Examiner quoted a Weather Bureau spokesman: he did not believe it was a scheduled balloon, but it \"could have been.\" In May, the Santa Monica office, which launched them, answered that its balloons had carried no lights on those nights and that no free balloon stays still that long. Saturday's balloon had drifted out over the ocean. An Air Force base and a Navy station had not released any either, and the power companies had logged no breakdowns. Another paper spoke of a meteor, because one was seen over Montana that night, but a meteor does not last most of an hour.\n\nThe report concluded that the balloon question was settled, because the light had moved against the wind and stood still in it. Its own tables do not fully support the first point. On Friday the wind was blowing toward the southeast, the way the light left, only from 2,000 feet up, and witnesses saw the light very low. On Saturday, at 1,000 feet, it was blowing toward the northeast, the heading the light took. At those heights the winds were light, about 6 miles per hour, measured two hours earlier in Santa Monica.\n\nThe size also fits something small. Most people saw the light as a quarter or a third of the full Moon. By a calculation from that figure and the report's heights and distances, it would have been between two and five feet across. The 28,000 feet given for the last stop rests on a single angle, worked out with the witnesses long afterward.\n\nA homemade balloon with a light and a firecracker would be a possible explanation, but no known source proposes it and nobody is known to have claimed the prank. It also has a problem: in that wind, a loose balloon would have drifted more than half a mile during the eight minutes the light seemed motionless. Nor does the final climb fit, unless the light simply went out, as Tucker said.\n\nThe Air Force replied on May 27 that no one had reported the case to it and that it had therefore not investigated. In February 1961, when a congressman asked, the draft reply said a first search of the files had turned up no reports from those nights and promised to keep looking. No later official conclusion is known.",
+ "evidence": [
+  "Testigos con nombre que aceptaron figurar en el informe (pp. 1 y 3 a 8 del extracto), en distintos puntos de Hollywood: empleados de dos gasolineras, los agentes Lopez y Jaffee, dos trabajadores del restaurante Tiny Naylor's, vecinos de Hollywood Boulevard y de las calles al oeste. Otros, entre ellos un policía, pidieron el anonimato.",
+  "Explosión del 6 de febrero: E. W. Cass miraba su despertador cuando el destello iluminó el dormitorio, «exactly 11:30», las 23:30 en punto (p. 6). Lopez y Jaffee sintieron la sacudida (p. 7). Larry Moquin, camarero y antiguo artillero antiaéreo, oyó un sonido hueco y alineó la luz con un letrero para comprobar si se movía: siguió fija unos ocho minutos (p. 8). Un empleado de estacionamiento la vio como una gran brasa y le pareció que se le caían trozos (p. 6).",
+  "Prensa de esos días: Los Angeles Examiner del 7 de febrero (decenas de llamadas, luz vista de 23:30 a 0:15, casi sobre Hollywood y Vine, a más de un kilómetro al este de La Brea; el portavoz del tiempo dijo que los globos llevan una luz de baterías, duran cerca de una hora en el aire y que esa noche no había viento); Los Angeles Herald & Express del 8, que lo atribuye a un meteoro; Citizen-News del 10, que advierte que la duración no concuerda con el destello de Montana.",
+  "Carta de la oficina del tiempo de Santa Mónica, 19 de mayo de 1960 (p. 10): ningún globo llevaba luz el 5 ni el 6 de febrero, y «No free balloon will remain stationary», ninguno suelto permanece quieto.",
+  "Vientos en Santa Mónica (pp. 11 y 13). El 5 de febrero a las 21:00: del nor-noreste a 1.000 pies, 4 nudos; del noroeste a 2.000 pies, 5 nudos, y más fuerte a mayor altura. El 6 a las 21:01: del suroeste a 1.000 pies, 5 nudos; del nor-noreste a 2.000 y 3.000 pies. A 2.000 y 3.000 pies, el viento del sábado sí iba en contra del rumbo de la luz.",
+  "Alturas calculadas por el informe (p. 14): 560 pies antes de la explosión, 1.000 después y 28.000 en la última parada, esta con un ángulo de 75 grados. Con 65 grados, el mismo cálculo da unos 16.000 pies. Al tubo que vio Sherman le atribuye 70 pies de largo (21 metros), a partir de un tamaño que él estimó con una regla (pp. 11 y 15).",
+  "Consultas del subcomité (p. 9): la base aérea Edwards y la estación naval de China Lake no soltaron globos en esas horas; las empresas privadas consultadas no lo hacían desde meses antes; las dos compañías eléctricas no registraron explosiones de transformadores.",
+  "Fuerza Aérea: carta del comandante Lawrence J. Tacker, 27 de mayo de 1960 (p. 16), «not reported to the USAF»; la oficina de Los Ángeles respondió lo mismo el 2 de junio. Un recorte sobre los destellos del 7 de febrero, que menciona a un testigo de Hollywood, quedó archivado como «No Case (Information Only)»."
+ ],
+ "evidence_en": [
+  "Named witnesses who agreed to appear in the report (pp. 1 and 3 to 8 of the extract), at different points in Hollywood: employees of two gas stations, Officers Lopez and Jaffee, two workers at Tiny Naylor's restaurant, residents of Hollywood Boulevard and of streets to the west. Others, including a police officer, asked to remain anonymous.",
+  "Explosion of February 6: E. W. Cass was looking at his alarm clock when the flash lit up the bedroom, at \"exactly 11:30\" (p. 6). Lopez and Jaffee felt the concussion (p. 7). Larry Moquin, a waiter and former antiaircraft plotter, heard a hollow sound and lined the light up with a sign to check whether it moved: it stayed put for about eight minutes (p. 8). A parking lot attendant saw it as a \"big hot ember\" and thought pieces were falling from it (p. 6).",
+  "Newspapers of those days: the Los Angeles Examiner of February 7 (scores of calls, light seen from 11:30 p.m. to 12:15 a.m., almost over Hollywood and Vine, more than half a mile east of La Brea; the weather spokesman said balloons carry a battery-powered light, stay up for about an hour, and that there was no wind that night); the Los Angeles Herald & Express of February 8, which puts it down to a meteor; the Citizen-News of February 10, which notes that the duration does not match the Montana flash.",
+  "Letter from the Santa Monica weather office, May 19, 1960 (p. 10): no balloon carried a light on February 5 or 6, and \"No free balloon will remain stationary.\"",
+  "Winds at Santa Monica (pp. 11 and 13). February 5 at 9:00 p.m.: from the north-northeast at 1,000 feet, 4 knots; from the northwest at 2,000 feet, 5 knots, and stronger higher up. February 6 at 9:01 p.m.: from the southwest at 1,000 feet, 5 knots; from the north-northeast at 2,000 and 3,000 feet. At 2,000 and 3,000 feet, Saturday's wind did run against the light's heading.",
+  "Heights worked out in the report (p. 14): 560 feet before the explosion, 1,000 after it and 28,000 at the last stop, the latter from an angle of 75 degrees. At 65 degrees the same calculation gives about 16,000 feet. It makes the tube Sherman saw 70 feet long, from a size he estimated against a ruler (pp. 11 and 15).",
+  "The subcommittee's inquiries (p. 9): Edwards Air Force Base and the China Lake naval station released no balloons during those hours; the private organizations it contacted had released none for several months; the two power companies logged no transformer explosions.",
+  "Air Force: letter from Major Lawrence J. Tacker, May 27, 1960 (p. 16), \"not reported to the USAF\"; the Los Angeles office gave the same answer on June 2. A clipping about the flashes of February 7, which mentions a Hollywood witness, was filed as \"No Case (Information Only).\""
+ ],
+ "sources": [
+  {
+   "name": "Subcomité de Los Ángeles de NICAP, «Report on an Unidentified Flying Object over Hollywood, California» (1960), en el expediente 1960-02-6970327 de Project Blue Book, Archivos Nacionales de EE. UU.",
+   "name_en": "NICAP Los Angeles subcommittee, \"Report on an Unidentified Flying Object over Hollywood, California\" (1960), in Project Blue Book file 1960-02-6970327, U.S. National Archives",
+   "note": "Informe de unas 21 páginas con recortes de prensa y cartas. El expediente es de un caso de Rome (Nueva York) del 27 de febrero de 1960, ajeno a este. No se enlaza porque muestra domicilios.",
+   "note_en": "Report of about 21 pages with press clippings and letters. The file belongs to a case at Rome, New York, on February 27, 1960, unrelated to this one. It is not linked because it shows home addresses."
+  },
+  {
+   "name": "NICAP, The U.F.O. Investigator, vol. 1, n.º 10 (julio-agosto de 1960), p. 6, «Strange Hollywood Sighting Probed by Los Angeles Subcommittee»",
+   "name_en": "NICAP, The U.F.O. Investigator, vol. 1, no. 10 (July-August 1960), p. 6, \"Strange Hollywood Sighting Probed by Los Angeles Subcommittee\"",
+   "url": "https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/010%20JUL-AUG%201960.pdf",
+   "note": "Resumen del informe, con los agentes Lopez y Jaffee. Dice que no se halló respuesta convencional.",
+   "note_en": "Summary of the report, with Officers Lopez and Jaffee. It says no conventional answer was found."
+  },
+  {
+   "name": "«Mystery Light Hangs Over Hollywood», Los Angeles Examiner, 7 de febrero de 1960, p. 2",
+   "name_en": "\"Mystery Light Hangs Over Hollywood,\" Los Angeles Examiner, February 7, 1960, p. 2",
+   "note": "Recorte incluido en el informe. Policía y servicio meteorológico hablan de un globo.",
+   "note_en": "Clipping included in the report. The police and the Weather Bureau speak of a balloon."
+  },
+  {
+   "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+   "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "La única causa propuesta con alguna autoridad, un globo meteorológico (la policía y un portavoz, Examiner del 7 de febrero), la descartó la propia oficina del tiempo (p. 10 del extracto), y el meteoro no puede durar casi una hora. Un globo particular encaja con el rumbo del viento bajo del sábado y con el tamaño, pero ninguna fuente lo propone y la luz pareció quieta varios minutos. La causa ordinaria queda como probable y sin identificar: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+  "en": "The only cause proposed with some authority, a weather balloon (the police and a spokesman, Examiner of February 7), was ruled out by the weather office itself (p. 10 of the extract), and a meteor cannot last most of an hour. A private balloon fits the direction of Saturday's low-level wind and the size, but no source proposes it and the light seemed still for several minutes. An ordinary cause remains likely and unidentified: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "Informe del subcomité de Los Ángeles de NICAP (pp. 9 a 15 del extracto) · Los Angeles Examiner, 7 de febrero de 1960 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+  "source_en": "NICAP Los Angeles subcommittee report (pp. 9 to 15 of the extract) · Los Angeles Examiner, February 7, 1960 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

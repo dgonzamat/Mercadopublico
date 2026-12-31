@@ -19,7 +19,8 @@
     { "id": "gente_pequena", "es": "Gente pequeña", "en": "Little people", "origin": "little people (Wikipedia: Little people (mythology), que incluye el jenglot en su lista)" },
     { "id": "sirenas", "es": "Sirenas y tritones", "en": "Merbeings", "origin": "merbeings (Hall, Coleman y Goudsward, Merbeings, 2023)" },
     { "id": "criaturas_lenadores", "es": "Criaturas del folclore leñador", "en": "Fearsome critters", "origin": "fearsome critters (Tryon, Fearsome Critters, 1939; Cox, Fearsome Creatures of the Lumberwoods, 1910)" },
-    { "id": "razas_plinianas", "es": "Razas plinianas", "en": "Plinian races", "origin": "Plinian or monstrous races (Friedman, The Monstrous Races in Medieval Art and Thought, 1981): pueblos fabulosos descritos por Plinio, como los hombres sin cabeza" }
+    { "id": "razas_plinianas", "es": "Razas plinianas", "en": "Plinian races", "origin": "Plinian or monstrous races (Friedman, The Monstrous Races in Medieval Art and Thought, 1981): pueblos fabulosos descritos por Plinio, como los hombres sin cabeza" },
+    { "id": "humanoides_reptilianos", "es": "Humanoides reptilianos", "en": "Reptilian humanoids", "origin": "reptilian humanoids (Hill, Fortean Times 333, noviembre de 2015: «bipedal reptilian humanoid»; Wikipedia: List of reptilian humanoids)" }
   ],
   "creatures": [
     { "id": "bigfoot", "group": "hominidos", "es": "Bigfoot", "en": "Bigfoot" },
@@ -76,6 +77,7 @@
     { "id": "milodon", "group": "supervivientes_fosiles", "es": "Milodón de Última Esperanza", "en": "Última Esperanza ground sloth" },
     { "id": "serpiente-egede", "group": "serpientes_marinas", "es": "Serpiente marina de Egede", "en": "Egede's sea serpent" },
     { "id": "hydrarchos", "group": "serpientes_marinas", "es": "Hydrarchos", "en": "Hydrarchos" },
+    { "id": "tiburon-boquiancho", "group": "descubiertos", "es": "Tiburón boquiancho", "en": "Megamouth shark" },
     { "id": "gorila-montana", "group": "descubiertos", "es": "Gorila de montaña", "en": "Mountain gorilla" },
     { "id": "monstruo-tagua-tagua", "group": "lacustres", "es": "Monstruo de Tagua Tagua", "en": "Tagua Tagua monster" },
     { "id": "hodag", "group": "criaturas_lenadores", "es": "Hodag", "en": "Hodag" },
@@ -101,6 +103,8 @@
     { "id": "kongamato", "group": "pterosaurios_vivos", "es": "Kongamato", "en": "Kongamato" },
     { "id": "visitante-van-meter", "group": "humanoides_alados", "es": "Visitante de Van Meter", "en": "Van Meter Visitor" },
     { "id": "monstruo-bear-lake", "group": "lacustres", "es": "Monstruo de Bear Lake", "en": "Bear Lake Monster" },
-    { "id": "blemios", "group": "razas_plinianas", "es": "Blemios (hombres sin cabeza)", "en": "Blemmyes (headless men)" }
+    { "id": "blemios", "group": "razas_plinianas", "es": "Blemios (hombres sin cabeza)", "en": "Blemmyes (headless men)" },
+    { "id": "hombre-lagarto", "group": "humanoides_reptilianos", "es": "Hombre Lagarto de Scape Ore", "en": "Lizard Man of Scape Ore Swamp" },
+    { "id": "monstruo-fouke", "group": "hominidos", "es": "Monstruo de Fouke", "en": "Fouke Monster" }
   ]
 }
