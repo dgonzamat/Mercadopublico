@@ -119,16 +119,15 @@
       "description_en": "SUFOI retrospective on the two events, with the six negatives of 1970. It reconstructs the Air Force investigation day by day (schedules of the six T-33s, questioning of the pilots, statements by Helldén and Brøns-Hansen) and summarizes the Tactical Air Command report of November 6, 1970 and the 1972 reply. It is the only source located that gives those Air Force data. Copyrighted magazine: linked."
     },
     {
-      "src": "/pursue/haderslev-maarup-1970-esquema.png",
-      "src_en": "/pursue/haderslev-maarup-1970-esquema-en.png",
+      "src": "/pursue/haderslev-maarup-1970-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un policía danés contó que una luz envolvió y detuvo su auto",
-      "title_en": "Illustration · A Danish police officer said a light enveloped and stopped his car",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El cono de luz sobre el patrullero de Maarup",
+      "title_en": "Recreation · The cone of light over Maarup’s patrol car",
+      "description": "El paisaje es de otro lugar y el auto no reproduce el modelo exacto.",
+      "description_en": "The landscape is from another place and the car does not reproduce the exact model.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "posterior": {

@@ -90,15 +90,15 @@
       "source_en": "NOVA Online, WGBH/PBS"
     },
     {
-      "role": "contexto",
+      "src": "/pursue/ness-foto-cirujano-1934-recreacion.webp",
       "type": "image",
-      "src": "/pursue/ness-foto-cirujano-1934-esquema.png",
-      "title": "Ilustración · cuatro tamaños para el mismo cuello",
-      "title_en": "Illustration · four sizes for the same neck",
-      "description": "Dibujo a escala hecho con código; no reproduce la foto. Compara lo que asomaba del agua según cada fuente: tres pies en el relato de Wilson (1934), 0,7 m en el cálculo de Campbell (1984), 1,2 m en el de LeBlond y Collins (1987), con un margen de la mitad al doble, y unos 30 cm en el modelo que Christian Spurling dijo haber hecho.",
-      "description_en": "Scale drawing made with code; it does not reproduce the photo. It compares what stood above the water according to each source: three feet in Wilson's account (1934), 0.7 m (2.3 feet) in Campbell's calculation (1984), 1.2 m (4 feet) in LeBlond and Collins's (1987), with a margin of half to double, and about 1 foot in the model Christian Spurling said he had made.",
-      "source": "UAP Codex, a partir de Cryptozoology, vols. 6 y 7, y de Shuker (2021)",
-      "source_en": "UAP Codex, from Cryptozoology, vols. 6 and 7, and Shuker (2021)"
+      "role": "contexto",
+      "title": "Recreación · El submarino de juguete con un cuello encima, según el relato de Ian Wetherell",
+      "title_en": "Recreation · The toy submarine with a neck on top, according to Ian Wetherell's account",
+      "description": "No se conocen restos del modelo: su forma, la orilla y la segunda persona son una suposición.",
+      "description_en": "No remains of the model are known: its shape, the shore and the second person are assumptions.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     },
     {
       "role": "contexto",

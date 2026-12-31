@@ -1,18 +1,22 @@
 import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from figura import *
+from figura import _cab,_gira
+from esc4 import cielo,barra,np
 import random
 def allagash():
     limpia();mar(120,(0,40,0),.12,.05)
     s=suelo(120,120,((3.,14.),),.08,(0,95,-.6));bosque(-70,70,42,60,260,(9,15),sem=4)
     # canoa con cuatro hombres
     can=tubo([(-2.6,0,.34,.02,.02),(-2.4,0,.20,.10,.16),(-1.6,0,.12,.33,.20),(0,0,.10,.43,.22),(1.6,0,.12,.33,.20),(2.4,0,.20,.10,.16),(2.6,0,.34,.02,.02)],.5,.4)
-    for k,(x,rz,z) in enumerate(((-1.55,80,[(1.0,.6),(0,.1)]),(-.55,100,[(1.0,.25),(0,.1)]),(.5,84,[(1.0,.7),(0,.15)]),(1.5,96,[(1.0,.4),(0,.1)]))):
-        b,r,P=pon(('male_casualsuit03','male_casualsuit01')[k%2],('short02','short04','short01','short03')[k],CAS,z,{**SEN,**BR,'lowerarm01.L':(-50,0,-10),'lowerarm01.R':(-50,0,10),'neck01':(-8,0,(-1)**k*10),'head':(-12,0,(-1)**k*30)},(x,0,-.38),rz,dict(age=.45))
-        for q in (b,*P):pass
+    for k,(x,rz,z) in enumerate(((-1.55,80,[(.9,.85),(0,.25)]),(-.55,100,[(.9,.45),(0,.2)]),(.5,84,[(.9,.9),(0,.25)]),(1.5,96,[(.9,.55),(0,.2)]))):
+        b,r,P=pon(('male_casualsuit03','male_casualsuit01')[k%2],('short02','short04','short01','short03')[k],CAS,z,{**SEN,**BR,'lowerarm01.L':(-50,0,-10),'lowerarm01.R':(-50,0,10),'neck01':(-8,0,(-1)**k*10),'head':(-12,0,(-1)**k*30)},(x,0,-.62),rz,dict(age=.45))
+        a=(x-.05,-.46,.62) if k%2 else (x+.05,.46,.62)
+        if k in(0,3):p=Vector((x+.12,-.46,.66));alcanza(r,'R' if k==3 else 'L',p,(0,0,-1),50);alcanza(r,'L' if k==3 else 'R',p+Vector((-.10,.12,.46)),(0,0,-1),50);barra(p+Vector((-.12,.14,.55)),p+Vector((.10,-.12,-.42)),.018,.75);caja(p+Vector((.15,-.18,-.62)),(.16,.03,.44),.75,.5,.01,(14,12,0))
+        else:mira(r,(3.2,27,8.6))
     luzbrillante((3.2,27,8.6),2.6,9,(1.25,1,.8),16000)
-    bpy.ops.mesh.primitive_cone_add(vertices=64,radius1=3.2,radius2=.8,depth=22,location=(1.4,13.5,4.4));c=bpy.context.object;c.rotation_euler=(Vector((3.2,27,8.6))-Vector((0,0,.2))).to_track_quat('Z','Y').to_euler();m=mat(1);b=next(n for n in m.node_tree.nodes if n.type=='BSDF_PRINCIPLED');b.inputs['Alpha'].default_value=.16;b.inputs['Emission Color'].default_value=(1,1,1,1);b.inputs['Emission Strength'].default_value=.9;c.data.materials.append(m);c.visible_shadow=False
-    luzbrillante((-11,41,.8),.6,14,(1,1,1.4),500)
-    luz((40,0,150),.9,.10);camara((-2.4,-8.2,1.9),(.6,6,2.7),50);saca('allagash.png',1200,860,48,True)
+    cielo(lambda X,Y:.62*np.exp(-((X+.62*(1-Y)/2)/(.07+.10*(1-Y)/2))**2)*np.clip((1-Y)*3,0,1)*np.clip((Y+1)*5,0,1),(1.13,14,3.1),9,6.6,.9)
+    luzbrillante((-11,41,.6),.28,14,(1,1,1.6),500)
+    luz((52,0,-25),1.6,.13);camara((-2.4,-8.2,1.9),(.6,6,2.7),50);saca('allagash.png',1200,860,48,True)
 def nancy():
     limpia();s=suelo(40,220,((.06,3.),),.22);hierba(s,.10,26000,.24,10)
     casa((-4.6,7.5,0),0,(9,6,3.4),.75,.18);
@@ -28,20 +32,28 @@ def nancy():
     luz((42,0,-35),3,.55);camara((-.7,-4.0,1.45),(-.1,1.5,1.12),50);saca('nancy.png',1200,860,56,True)
 def bigmuddy():
     limpia();s=suelo(60,300,((.35,6.),(.08,.5)),.14);mancha(s,.06,.22,1.)
-    bosque(-26,26,9,34,120,(9,15),'seco',sem=9);bosque(-26,26,14,34,60,(9,15),'copa',sem=11)
-    auto((3.0,1.1,.02),204,.5,'sedan',1968,0)
-    b,r=simio(.13,22000,.42,.20,dict(height=.78))
-    pose(r,{**CAMINA,'spine03':(8,0,0),'upperarm01.L':(-34,24,0),'lowerarm01.L':(-40,0,-10),'upperarm01.R':(-16,-34,0),'head':(-8,0,0),'jaw':(18,0,0)});r.rotation_euler=(0,0,math.radians(32));r.location=(-1.6,5.2,0)
+    bosque(-26,26,9,34,120,(9,15),'seco',sem=9);bosque(-26,26,14,34,60,(9,15),'copa',sem=11);fondo(38,.01,-4)
+    auto((2.75,1.5,.02),204,.5,'sedan',1968,0)
+    b,r=simio(.16,7000,.16,.07,dict(height=.85,weight=1.,muscle=1.,proportions=.1))
+    mechones(b,.16)
+
+
+    pose(r,{'upperleg01.L':(-34,3,0),'lowerleg01.L':(30,0,0),'upperleg01.R':(12,-3,0),'lowerleg01.R':(38,0,0),'spine05':(12,0,0),'spine03':(12,0,0),'spine01':(8,0,0),'neck01':(14,0,0),'head':(-26,0,0)})
+    r.rotation_euler=(0,0,math.radians(48));r.location=(-1.1,3.7,0);bpy.context.view_layer.update()
+    c=r.matrix_world@Vector((0,-1,0))-r.matrix_world@Vector((0,0,0));H=_cab(r,'upperarm01.L');alcanza(r,'L',H-c*.22-Vector((0,0,.74)),(0,0,-1),45);H=_cab(r,'upperarm01.R');alcanza(r,'R',H+c*.40-Vector((0,0,.64)),(0,0,-1),45)
     for k,(x,y) in enumerate(((-1.4,7.0),(-1.9,6.3),(-1.2,4.5))):pass
     # faros del auto como única luz
     for x in(1.95,3.1):
-        l=bpy.data.lights.new('f','SPOT');l.energy=2600;l.spot_size=1.1;l.spot_blend=.7;q=bpy.data.objects.new('f',l);q.location=(x-.9,-3.0,.9);q.rotation_euler=(Vector((-1.6,5.2,1.2))-q.location).to_track_quat('-Z','Y').to_euler();bpy.context.scene.collection.objects.link(q)
-    luz((55,0,140),.5,.10);camara((1.0,-3.4,1.55),(-.1,4,1.35),58);saca('bigmuddy.png',1200,860,48,True)
+        l=bpy.data.lights.new('f','SPOT');l.energy=110;l.spot_size=1.1;l.spot_blend=.7;q=bpy.data.objects.new('f',l);q.location=(x-.9,-3.0,.9);q.rotation_euler=(Vector((-1.2,3.9,1.2))-q.location).to_track_quat('-Z','Y').to_euler();bpy.context.scene.collection.objects.link(q)
+    luz((48,0,52),1.5,.10);camara((1.0,-3.4,1.55),(-.35,4,1.1),36);saca('bigmuddy.png',1200,860,48,True)
 def nullarbor():
     limpia();s=suelo(400,200,((.4,20.),),.16,(0,150,-.25));caja((0,150,-.02),(7,340,.04),.05,.9);caja((0,150,.005),(.14,340,.01),.8)
     for i in range(500):
-        x=random.choice((-1,1))*random.uniform(4.4,45);y=random.uniform(-3,70);h=random.uniform(.15,.5);bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=h,location=(x,y,h*.3-.1));o=bpy.context.object;o.scale=(1.2,1,.8);ruido(o,h*.9,h*.35);o.data.materials.append(mat(random.uniform(.10,.25),1))
+        x=random.choice((-1,1))*random.uniform(4.4,45);y=random.uniform(-3,70);h=random.uniform(.15,.5);bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=4,radius=h,location=(x,y,h*.3-.1));o=bpy.context.object;o.scale=(1.2,1,.8);ruido(o,h*.8,h*.7);o.data.materials.append(mat(random.uniform(.10,.25),1))
     a=auto((-1.7,8,.34),0,.55,'sedan',1985,900);a.rotation_euler=(math.radians(3),0,0)
-    luzbrillante((-1.7,8.2,2.55),.62,14,(1,1,1.15),900);torno([(.62,.0),(.66,-.25),(.50,-.52),(.30,-.62)],(-1.7,8.2,2.45),.7)
+    torno([(.0,.62),(.18,.60),(.36,.50),(.50,.32),(.56,.08),(.54,-.14)],(-1.7,8.2,2.38),.9).data.materials[0]=luzbrillante((0,-50,0),.1,9).data.materials[0]
+    torno([(.60,-.02),(.64,-.03),(.62,-.16),(.52,-.34),(.32,-.48),(.16,-.54),(.14,-.62),(.30,-.68),(.34,-.72)],(-1.7,8.2,2.52),.35)
+    l=bpy.data.lights.new('p','POINT');l.energy=700;l.shadow_soft_size=.5;q=bpy.data.objects.new('p',l);q.location=(-1.7,8.2,3.3);bpy.context.scene.collection.objects.link(q)
+    cielo(lambda X,Y:.75*np.exp(-(np.hypot(X,Y)/.42)**2)*np.clip((1-np.hypot(X,Y))*4,0,1),(-2.43,9.6,2.95),4.4,4.4,.75)
     luz((60,0,160),.25,.055);camara((3.4,-1.6,1.55),(-1.1,8,1.45),42);saca('nullarbor.png',1200,860,48,True)
 globals()[sys.argv[1]]()

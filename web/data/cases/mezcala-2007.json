@@ -86,16 +86,17 @@
       "source_en": "La Crónica Vespertino (Chilpancingo), reproduced on ovnisyfenomenosparanormales.wordpress.com"
     },
     {
-      "src": "/pursue/mezcala-2007-esquema.png",
-      "src_en": "/pursue/mezcala-2007-esquema-en.png",
+      "src": "/pursue/mezcala-2007-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la luz sobre el cerro de Mezcala",
-      "title_en": "Illustration · the light over the hill in Mezcala",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · vecinos miran el ovoide que destella sobre el cerro",
+      "title_en": "Recreation · residents watch the ovoid flashing above the hill",
+      "description": "Mezcala y sus cerros, en una foto de 2012. No se sabe si el cerro de la foto es el Pie de Minas; las personas no son retratos.",
+      "description_en": "Mezcala and its hills, in a 2012 photo. It is not known whether the hill in the photo is Pie de Minas; the people are not portraits.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Federico Pizano, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Federico Pizano, Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Pueblo_de_Mezcala_-_panoramio.jpg"
     }
   ],
   "classBasis": {

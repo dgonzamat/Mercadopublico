@@ -9,6 +9,9 @@ if len(sys.argv)>3: # borra camión y autos: rellena con la franja vecina
 rng=np.random.default_rng(3)
 lo,hi=np.percentile(w0,(1,98));L=np.clip((w0-lo)/(hi-lo),0,1)
 base=nd.gaussian_filter(L,1.2);loc=nd.gaussian_filter(L,28);L=np.clip(base+.38*(base-loc),0,1)
+import os;so=float(os.environ.get('SOMBRA',.0))   # aclara sombras y conserva el detalle dentro de ellas
+if so:
+    B=nd.gaussian_filter(L,22);dt=L-B;L=np.clip(B+so*(1-B)**2+dt*(1+2.2*so*4*(1-B)**2),0,1)
 T=np.clip(1-L,0,1)**1.25
 yy,xx=np.mgrid[0:h,0:w].astype(float)
 def ruido(s,k):r=np.random.default_rng(k).standard_normal((h//s+3,w//s+3));return nd.zoom(r,s,order=3)[:h,:w]

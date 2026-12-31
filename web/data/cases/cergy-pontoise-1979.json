@@ -149,16 +149,15 @@
       "description_en": "Article from the regional newspaper Sud Ouest, the day after the event, in Patrick Gross's transcription. It reports what Prévost and N'Diaye told the gendarmerie and that investigators noted there was no fog that night."
     },
     {
-      "src": "/pursue/cergy-pontoise-1979-esquema.png",
-      "src_en": "/pursue/cergy-pontoise-1979-esquema-en.png",
+      "src": "/pursue/cergy-pontoise-1979-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos jóvenes dijeron que su amigo desapareció en una niebla con luces",
-      "title_en": "Illustration · Two young men said their friend vanished in a mist full of lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la esfera de niebla envuelve el auto de Fontaine",
+      "title_en": "Recreation · the sphere of fog surrounds Fontaine's car",
+      "description": "Según lo que Prévost y N'Diaye contaron esa mañana.",
+      "description_en": "Based on what Prévost and N'Diaye said that morning.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "classBasis": {

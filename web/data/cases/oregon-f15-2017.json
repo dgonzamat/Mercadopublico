@@ -36,16 +36,17 @@
  "category": "incident",
  "documents": [
   {
-   "role": "contexto",
-   "src": "/pursue/oregon-f15-2017-esquema.png",
-   "src_en": "/pursue/oregon-f15-2017-esquema-en.png",
+   "src": "/pursue/oregon-f15-2017-recreacion.webp",
    "type": "image",
-   "title": "Ilustración · Un avión blanco a lo lejos y los cazas que lo buscan, 2017",
-   "title_en": "Illustration · A distant white plane and the fighters looking for it, 2017",
-   "description": "Siluetas esquemáticas; no reproducen el lugar ni los aviones reales.",
-   "description_en": "Schematic outlines; they do not reproduce the real place or aircraft.",
-   "source": "Dibujo de UAP Codex con los datos de esta ficha",
-   "source_en": "UAP Codex drawing, based on the data on this page"
+   "role": "contexto",
+   "title": "Recreación · Un F-15 en Portland y, a lo lejos, el avión blanco que nadie identificó",
+   "title_en": "Recreation · An F-15 in Portland and, in the distance, the white aircraft nobody identified",
+   "description": "El F-15 es de la unidad de Portland, fotografiado en 2014. El avión blanco va junto a él para que se vean los dos: los cazas nunca lo encontraron y su modelo no se conoce.",
+   "description_en": "The F-15 belongs to the Portland unit and was photographed in 2014. The white aircraft is placed near it so that both can be seen: the fighters never found it, and its model is unknown.",
+   "source": "Dibujo de UAP Codex a partir de una foto de John Hughel (Guardia Nacional Aérea de Estados Unidos), Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by John Hughel (Guardia Nacional Aérea de Estados Unidos), Wikimedia Commons",
+   "license": "Dominio público",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Eagles_protect_the_Pacific_Northwest_140916-Z-CH590-083.jpg"
   }
  ],
  "whatHappened": "Los aviones de línea emiten una señal, la del transpondedor, que los identifica en las pantallas de los controladores. Una tarde de octubre de 2017, el centro de control de Oakland, en California, vio en su radar algo que no la emitía. Estaba cerca del límite con Oregón y, según el controlador, iba «muy rápido, a 37.000» pies (11.300 metros). Nadie contestó por radio.\n\nPrimero iba hacia el sur. Después hizo un giro brusco y tomó rumbo norte, según el relato posterior de ese centro. Se metió entre el tráfico comercial y desapareció del radar. El caso pasó al centro de Seattle, que dirige los vuelos sobre Oregón y tampoco logró verlo en pantalla.\n\nLos controladores pidieron ayuda a las tripulaciones que volaban hacia el norte. Varias dijeron verlo, y la descripción se repitió: un avión blanco, a unos 37.000 pies, demasiado lejos para distinguir el modelo. El sistema que avisa a los pilotos de otros aviones cercanos no lo mostraba. Así lo siguieron durante una media hora y cientos de kilómetros, hacia el valle de Willamette.\n\nLa defensa aérea ya lo buscaba también. De Portland despegaron cazas F-15, que aparecieron en el radar cuando subían hacia el sur. Para entonces el avión debía de estar al norte de la ciudad, según le pareció a la revista The War Zone. Los cazas no encontraron nada. Un controlador comentó por radio que aquello debía de ir en «una especie de modo furtivo».\n\nDespués, el responsable de turno en Seattle llamó a las tripulaciones. El piloto del vuelo 4712 de Southwest dijo que lo tuvo a la vista desde el norte de California hasta que empezó a bajar hacia Portland. «Era un avión blanco y era grande», contó, y probablemente más rápido que el suyo. Llevaba casi 30 años volando reactores y no había visto nada igual. El de United 612 también lo vio, demasiado lejos para distinguir el modelo. La tripulación de SkyWest 3478 dijo haberlo visto y aportó poco más. La de Alaska 525 no llegó a verlo.\n\nEl mismo responsable llamó por último a la oficina de calidad de la FAA, la agencia federal de aviación. «Vaya, qué raro», le respondieron. Le dijeron que lo clasificara como «potencialmente significativo» y que no había un procedimiento para algo así.",

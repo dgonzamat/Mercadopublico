@@ -50,16 +50,17 @@
   ],
   "documents": [
     {
-      "src": "/pursue/vilas-boas-1957-esquema.png",
-      "src_en": "/pursue/vilas-boas-1957-esquema-en.png",
+      "src": "/pursue/vilas-boas-1957-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el tractor y el objeto que describió el agricultor",
-      "title_en": "Illustration · the tractor and the object the farmer described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El objeto en forma de huevo baja sobre el campo que araba Vilas-Boas",
+      "title_en": "Recreation · The egg-shaped object comes down on the field Vilas-Boas was ploughing",
+      "description": "El campo es de otro lugar (panorama CC0 de Poly Haven) y no consta la marca del tractor. El objeto sigue la declaración de 1958.",
+      "description_en": "The field is from elsewhere (CC0 panorama from Poly Haven) and the make of the tractor is not recorded. The object follows his 1958 statement.",
+      "source": "Dibujo de UAP Codex a partir de una foto de tormentor4555, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by tormentor4555, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:1952_Fordson_Major._-_panoramio.jpg"
     }
   ],
   "sources": [

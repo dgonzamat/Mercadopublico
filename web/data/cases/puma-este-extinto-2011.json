@@ -69,6 +69,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/puma-este-extinto-2011-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el puma en la autopista de Milford, Connecticut, en junio de 2011",
+      "title_en": "Recreation · the cougar on the parkway in Milford, Connecticut, in June 2011",
+      "description": "La vía es la Wilbur Cross Parkway en Milford, fotografiada en 2026, no el punto exacto del atropello. El puma sale de una foto de NaturesFan1226 (CC BY 3.0, Wikimedia Commons).",
+      "description_en": "The road is the Wilbur Cross Parkway in Milford, photographed in 2026, not the exact spot of the collision. The cougar is based on a photo by NaturesFan1226 (CC BY 3.0, Wikimedia Commons).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Mr. Matté, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Mr. Matté, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Wilbur_Cross_Parkway_nb_in_Milford,_CT,_Nov._2026.jpg"
+    },
+    {
       "role": "documento",
       "src": "/pursue/puma-este-usfws-2011-extracto.pdf",
       "type": "pdf",

@@ -115,16 +115,17 @@
   ],
   "documents": [
     {
-      "src": "/pursue/campeche-2004-esquema.png",
-      "src_en": "/pursue/campeche-2004-esquema-en.png",
+      "src": "/pursue/campeche-2004-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los once puntos del video y las plataformas",
-      "title_en": "Illustration · the eleven dots in the video and the platforms",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el avión militar y los once puntos de calor",
+      "title_en": "Recreation · the military plane and the eleven heat sources",
+      "description": "Los puntos solo aparecieron en la cámara infrarroja; nadie a bordo los vio. El avión sale de una foto de 2006 de otro C-26 de la Fuerza Aérea Mexicana.",
+      "description_en": "The dots appeared only on the infrared camera; nobody on board saw them. The plane comes from a 2006 photo of another Mexican Air Force C-26.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Zahpo75, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Zahpo75, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:C-26_FAM_2.jpg"
     }
   ],
   "featuredDoc": {

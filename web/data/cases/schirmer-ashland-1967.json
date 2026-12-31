@@ -60,16 +60,17 @@
   ],
   "documents": [
     {
-      "src": "/pursue/schirmer-ashland-1967-esquema.png",
-      "src_en": "/pursue/schirmer-ashland-1967-esquema-en.png",
+      "src": "/pursue/schirmer-ashland-1967-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el patrullero y el objeto que describió Schirmer",
-      "title_en": "Illustration · the patrol car and the object Schirmer described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El patrullero de Schirmer ante el objeto ovalado suspendido sobre la ruta 6",
+      "title_en": "Recreation · Schirmer’s patrol car facing the oval object hovering over Highway 6",
+      "description": "La carretera es de otro lugar; el auto es un Plymouth policial de 1967, sin sus rótulos, y no consta que fuera el modelo de Ashland.",
+      "description_en": "The road is somewhere else; the car is a 1967 police Plymouth with its lettering removed, and there is no record that it was the model used in Ashland.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Greg Gjerdingen, Wikimedia Commons (auto); fondo de un panorama de Poly Haven (CC0)",
+      "source_en": "UAP Codex drawing based on a photo by Greg Gjerdingen, Wikimedia Commons (car); background from a Poly Haven panorama (CC0)",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:1967_Plymouth_Fury_I_Police_Cruiser_(7154770313).jpg"
     }
   ],
   "sources": [

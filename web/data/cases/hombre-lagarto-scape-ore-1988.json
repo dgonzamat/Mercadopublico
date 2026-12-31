@@ -64,16 +64,15 @@
   ],
   "documents": [
     {
-      "role": "contexto",
+      "src": "/pursue/hombre-lagarto-scape-ore-1988-recreacion.webp",
       "type": "image",
-      "src": "/pursue/hombre-lagarto-scape-ore-1988-esquema.png",
-      "title": "Ilustración · la huella de 1988 y la estatura que dio Davis, a escala",
-      "title_en": "Illustration · the 1988 track and the height Davis gave, to scale",
-      "description": "Esquema hecho con las medidas publicadas en 1988: huella de tres dedos de 14 por 7 pulgadas (36 por 18 cm) y ser de unos 7 pies (2,1 m). El contorno de la huella sigue el esquema que publicó The State el 15 de agosto de 1988. No es un registro del suceso.",
-      "description_en": "Diagram drawn from the measurements published in 1988: a three-toed track of 14 by 7 inches (36 by 18 cm) and a creature about 7 feet (2.1 m) tall. The outline of the track follows the diagram The State published on August 15, 1988. It is not a record of the event.",
-      "source": "Medidas de UPI (3 de agosto de 1988) y The State (2 de enero de 1989)",
-      "source_en": "Measurements from UPI (August 3, 1988) and The State (January 2, 1989)",
-      "license": "Ilustración de UAP Codex"
+      "role": "contexto",
+      "title": "Recreación · El ser de tres dedos junto al auto de Davis, según su relato",
+      "title_en": "Recreation · The three-fingered creature by Davis’s car, as he told it",
+      "description": "El paisaje es de otro lugar y el auto no reproduce el modelo exacto. Davis no aparece porque era menor.",
+      "description_en": "The landscape is from another place and the car does not reproduce the exact model. Davis is not shown because he was a minor.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [
