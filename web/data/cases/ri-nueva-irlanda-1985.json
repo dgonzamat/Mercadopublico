@@ -65,6 +65,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/ri-nueva-irlanda-1985-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Dos buceadores fotografían al animal mientras hurga en la arena del fondo",
+      "title_en": "Recreation · Two divers photograph the animal as it roots in the sandy bottom",
+      "description": "El dugongo se dibujó a partir de una foto tomada en Egipto.",
+      "description_en": "The dugong is drawn from a photo taken in Egypt.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Chris Chucholl, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Chris Chucholl, Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Dugong_dugon_in_Egypt_633804219.jpg"
+    },
+    {
       "role": "prueba",
       "type": "link",
       "src": "https://archive.org/download/The-ISC-Journal-Collection/Cryptozoology%2C%20Vol.%204%2C%201985.pdf#page=34",

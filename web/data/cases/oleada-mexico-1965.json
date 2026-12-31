@@ -67,7 +67,21 @@
   ],
   "documents": [
     {
+      "src": "/pursue/oleada-mexico-1965-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La multitud mira el cielo en torno al Ángel de la Independencia",
+      "title_en": "Recreation · The crowd watches the sky around the Angel of Independence",
+      "description": "La columna se dibujó a partir de una foto de 2026.",
+      "description_en": "The column is drawn from a 2026 photo.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Isra Rulowsinsky, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Isra Rulowsinsky, Wikimedia Commons",
+      "license": "CC0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Angel_de_la_Independencia_en_Av._Paseo_de_la_Reforma,_en_Ciudad_de_México,_2026-10-26_03.jpg"
+    },
+    {
       "role": "documento",
+      "lead": false,
       "src": "/pursue/oleada-mexico-1965-portada.jpg",
       "type": "image",
       "title": "El aerograma con «Platillos voladores en Mexicali»",

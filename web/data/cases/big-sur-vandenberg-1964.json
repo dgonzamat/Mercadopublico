@@ -109,16 +109,15 @@
       "fallbackUrl": "https://archive.org/details/pursue-uap-documents-2026"
     },
     {
-      "src": "/pursue/big-sur-vandenberg-1964-esquema.png",
-      "src_en": "/pursue/big-sur-vandenberg-1964-esquema-en.png",
+      "src": "/pursue/big-sur-vandenberg-1964-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un teniente contó que un disco lanzó haces contra la ojiva de un misil",
-      "title_en": "Illustration · A lieutenant said a disc fired beams at a missile warhead",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la proyección de la película que contó el teniente Jacobs",
+      "title_en": "Recreation · the screening of the film as Lieutenant Jacobs described it",
+      "description": "Según el relato de Jacobs. La película ya no existe; la sala es una suposición.",
+      "description_en": "Based on Jacobs's account. The film no longer exists; the room is an assumption.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "misidSubtype": "espacial",

@@ -62,6 +62,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/la-chimba-chupacabras-2008-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La propietaria encuentra muertos a sus animales",
+      "title_en": "Recreation · The owner finds her animals dead",
+      "description": "El fondo son los huertos de La Chimba en 2010. Los animales se dibujaron a partir de fotos de 4028mdk09 (CC BY-SA 3.0), Roberto Fiadone (CC BY-SA 3.0), Dingar (dominio público) y Volatus (CC BY 3.0).",
+      "description_en": "The background shows the La Chimba market gardens in 2010. The animals are drawn from photos by 4028mdk09 (CC BY-SA 3.0), Roberto Fiadone (CC BY-SA 3.0), Dingar (public domain) and Volatus (CC BY 3.0).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Municipalidad de Antofagasta, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Municipalidad de Antofagasta, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Antofagasta_-_Cultivos_La_Chimba_(5203548853).jpg"
+    },
+    {
       "role": "contexto",
       "src": "/pursue/la-chimba-chupacabras-2008-cultivos.jpg",
       "type": "image",

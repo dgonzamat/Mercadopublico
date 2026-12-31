@@ -66,7 +66,20 @@
   ],
   "documents": [
     {
-      "role": "documento",
+      "src": "/pursue/nandi-bear-1912-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Corbett se topa en el río Sirgoi con un animal que no reconoce",
+      "title_en": "Recreation · Corbett comes upon an animal he does not recognise on the Sirgoi River",
+      "description": "La figura del animal parte de una foto de una hiena parda, con el pelo, las orejas y la franja clara que describió Corbett, que no llegó a verle bien la cabeza.",
+      "description_en": "The animal is based on a photo of a brown hyena, with the coat, ears and pale stripe that Corbett described; he never saw its head clearly.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Bernard DUPONT, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Bernard DUPONT, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Brown_Hyena_(Hyaena_brunnea)_drinking_..._(50913755353).jpg"
+    },
+    {
+      "role": "contexto",
       "type": "image",
       "src": "/pursue/nandi-bear-1912-huella.jpg",
       "title": "La huella atribuida a la bestia en el ferrocarril de Magadi",

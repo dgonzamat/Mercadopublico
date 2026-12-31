@@ -64,12 +64,24 @@
   ],
   "documents": [
     {
-      "role": "documento",
-      "lead": true,
+      "src": "/pursue/jackalope-shope-1933-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Un conejo silvestre con las verrugas que describió Shope",
+      "title_en": "Recreation · A wild rabbit with the warts Shope described",
+      "description": "Un conejo de cola de algodón con verrugas negras en los muslos, el vientre, el cuello y los hombros. La jaula es de un laboratorio actual, no del Instituto Rockefeller.",
+      "description_en": "A cottontail rabbit with black warts on the thighs, belly, neck and shoulders. The cage is from a present-day laboratory, not the Rockefeller Institute.",
+      "source": "Dibujo de UAP Codex a partir de una mezcla de fotos de Otwarte Klatki y la revista Birds and Nature (1904), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a composite of photos by Otwarte Klatki and the magazine Birds and Nature (1904), Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Laboratory_Rabbits_(18)_(32346648357).jpg"
+    },
+    {
+      "role": "contexto",
       "src": "/pursue/jackalope-shope-1933-portada.jpg",
       "type": "image",
-      "title": "Dos conejos de museo con bultos parecidos a cuernos",
-      "title_en": "Two museum rabbits with horn-like growths",
+      "title": "Contexto · Dos conejos de museo con bultos parecidos a cuernos",
+      "title_en": "Context · Two museum rabbits with horn-like growths",
       "description": "Conejos de cola de algodón del museo de historia natural de la Universidad de Kansas. En el de la izquierda se detectó el virus; el de la derecha no se analizó para no dañarlo. No son los animales que estudió Shope.",
       "description_en": "Cottontail rabbits from the University of Kansas Natural History Museum. The virus was detected in the one on the left; the one on the right was not tested, to avoid damaging it. They are not the animals Shope studied.",
       "source": "Escudero Duch et al., PLoS ONE 10(7): e0132172 (2015), figura 2; reducida",

@@ -84,16 +84,17 @@
   "evidenceReviewed": "2026-09-29",
   "documents": [
     {
-      "src": "/pursue/fh227-pluna-1975-esquema.png",
-      "src_en": "/pursue/fh227-pluna-1975-esquema-en.png",
+      "src": "/pursue/fh227-pluna-1975-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · El piloto vio una luz que subió a su altura y acompañó al avión",
-      "title_en": "Illustration · The pilot saw a light climb to his altitude and keep pace with the plane",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El avión enciende la luz izquierda de aterrizaje ante la luz que lo acompaña",
+      "title_en": "Recreation · The aircraft turns on its left landing light towards the light keeping pace with it",
+      "description": "La foto de base es de otro avión del mismo modelo, tomada en 1975. No lleva los colores del avión uruguayo.",
+      "description_en": "The base photo shows another aircraft of the same model, taken in 1975. It does not carry the markings of the Uruguayan aircraft.",
+      "source": "Dibujo de UAP Codex a partir de una foto de RuthAS, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by RuthAS, Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fairchild_FH227B_Ozark_ORD_28.07.75_edited-3.jpg"
     }
   ]
 }

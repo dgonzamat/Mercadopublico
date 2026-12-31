@@ -2400,6 +2400,8 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "kerekere-congo-1965": "fotocopia casi ilegible",
     "solway-firth-spaceman-1964": "el único papel libre trata de otra película (Woomera), no de la foto",
     "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
+    "odense-kalundborg-1991": "noticia de Checoslovaquia sobre esa noche: no trata lo visto en Dinamarca",
+    "oleada-mexico-1965": "aerograma de Mexicali: no trata la concentración en Reforma",
   };
   const conDibujo = uapCases.filter((c) => (c.documents || []).some(isDrawing));
   const tapaReal = conDibujo.filter((c) =>

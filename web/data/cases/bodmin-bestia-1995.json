@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/bodmin-bestia-1995-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El cráneo de leopardo, tal como pudo verse en el río Fowey",
+      "title_en": "Recreation · The leopard skull as it may have looked in the River Fowey",
+      "description": "El tramo del río y la posición del cráneo son una suposición. El dibujo del cráneo sale de una foto de otro ejemplar, de JMK (CC BY-SA 3.0).",
+      "description_en": "The stretch of river and the position of the skull are assumptions. The skull is drawn from a photo of a different specimen, by JMK (CC BY-SA 3.0).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Nilfanion, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Nilfanion, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:River_Fowey_above_Golitha_Falls_(4001).jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/bodmin-bestia-1995-golitha.jpg",

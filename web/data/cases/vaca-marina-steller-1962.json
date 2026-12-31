@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/vaca-marina-steller-1962-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Los seis animales y el ballenero, cerca de la costa",
+      "title_en": "Recreation · The six animals and the whaler, close to shore",
+      "description": "Los animales oscuros nadan juntos y uno muestra la cola con flecos, como en el relato. La costa es el cabo Dezhniov, más al norte que el Navarin; el barco es un ballenero noruego y no el Buran, y los cuerpos parten de la foto de un manatí.",
+      "description_en": "The dark animals swim close together and one shows its fringed tail, as in the account. The coast is Cape Dezhnev, farther north than Cape Navarin; the ship is a Norwegian whale catcher, not the Buran, and the bodies are based on a photo of a manatee.",
+      "source": "Dibujo de UAP Codex a partir de una mezcla de fotos de Ansgar Walk, Abraham Jansen, Leonid Berger y Keith Ramos, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a composite of photos by Ansgar Walk, Abraham Jansen, Leonid Berger, and Keith Ramos, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Kap_Deschnjow_4_2014-08-17.jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/vaca-marina-steller-1962-waxel.jpg",

@@ -9,8 +9,9 @@ D=nd.gaussian_filter(Mc,14);z=(slice(int(.60*Mc.shape[0]),int(.76*Mc.shape[0])),
 som=lambda a,cx,cy,w,g:pon_(a,np.zeros_like(Mc),nd.gaussian_filter(mm,8)*.35,cx,cy,w,0,g)
 A=som(A,1010,735,150,-6);A=som(A,700,770,95,-6)
 # disco alcanzado, con humo; el rayo sale del caza guía
-def f(p):return np.minimum(elip(p,(1,.17,1)),np.minimum(elip(p,(.42,.36,.42),(0,.06,0)),toro(p*np.array([1,1.6,1]),.97,.03)))
-C,K=pinta(f,380,1.12,rx(-20)@rz(-13),amb=.26,dif=.46,bri=.5)
+def f(p):return np.minimum(elip(p,(1,.40,1)),toro(p*np.array([1,1.6,1]),.98,.03))
+def col(P):an=np.arctan2(P[...,0],-P[...,2]);return np.where((abs(P[...,1]-.13)<.055)&(abs(((an*9/np.pi)%1)-.5)<.17),.12,1.)      # portillas junto al borde, como en el croquis
+C,K=pinta(f,380,1.12,rx(-20)@rz(-13),amb=.26,dif=.46,bri=.5,color=col)
 X,Y=255,560
 r=np.random.default_rng(4);hu=np.zeros((H,W))
 for i in range(90):

@@ -64,16 +64,15 @@
   ],
   "documents": [
     {
-      "role": "contexto",
+      "src": "/pursue/dover-demon-1977-recreacion.webp",
       "type": "image",
-      "src": "/pursue/dover-demon-1977-esquema.png",
-      "title": "Ilustración · estatura, horas y color de los ojos según los testigos",
-      "title_en": "Illustration · height, times and eye color according to the witnesses",
-      "description": "Esquema hecho con los datos publicados: la estatura del ser según AP (1977) y el Boston Globe (2006), la de un búho nival según Joe Nickell, y la hora y el color de los ojos de cada encuentro. No es un registro del suceso.",
-      "description_en": "Diagram drawn from the published data: the creature's height according to the AP (1977) and the Boston Globe (2006), that of a snowy owl according to Joe Nickell, and the time and eye color of each encounter. It is not a record of the event.",
-      "source": "Datos de Associated Press (16 de mayo de 1977), el informe de Joseph Nyman (1978), el Boston Globe (2006) y Skeptical Inquirer (2023)",
-      "source_en": "Data from the Associated Press (May 16, 1977), Joseph Nyman's report (1978), the Boston Globe (2006) and Skeptical Inquirer (2023)",
-      "license": "Ilustración de UAP Codex"
+      "role": "contexto",
+      "title": "Recreación · el ser de cabeza enorme sobre el muro de piedra, a la luz de los faros",
+      "title_en": "Recreation · the large-headed being on the stone wall, caught in the headlights",
+      "description": "Dibujo a partir de la descripción de los testigos, que no aparecen en la escena; la postura a cuatro patas sigue el croquis que William Bartlett hizo en 1977, sin copiarlo. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on the description by the witnesses, who are not shown; the pose on all fours follows the sketch William Bartlett made in 1977, without copying it. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [

@@ -107,16 +107,17 @@
       "source": "CNN"
     },
     {
-      "src": "/pursue/f15e-jellyfish-drones-iran-2026-esquema.png",
-      "src_en": "/pursue/f15e-jellyfish-drones-iran-2026-esquema-en.png",
+      "src": "/pursue/f15e-jellyfish-drones-iran-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · El piloto habló de drones que se movían juntos, como una medusa",
-      "title_en": "Illustration · The pilot spoke of drones moving as one, like a jellyfish",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la formación de drones con forma de medusa que el piloto dijo haber visto",
+      "title_en": "Recreation · the jellyfish-shaped drone formation the pilot reported",
+      "description": "No hay video ni imagen publicados: el número y el modelo de los drones son un supuesto a partir de lo que cuatro fuentes contaron a CNN. La foto de base muestra otro F-15E, en Idaho en 2013.",
+      "description_en": "No video or image has been published: the number and model of the drones are assumed from what four sources told CNN. The base photo shows another F-15E, in Idaho in 2013.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Samuel Morse (Fuerza Aérea de EE. UU.), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Samuel Morse (Fuerza Aérea de EE. UU.), Wikimedia Commons",
+      "license": "Dominio público (Fuerza Aérea de EE. UU.)",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Jets_of_Mountain_Roundup_131016-F-NW635-151.jpg"
     }
   ],
   "evidenceReviewed": "2026-10-03"

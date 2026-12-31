@@ -146,16 +146,17 @@
       "source_en": "Israel Defense Forces, via JNS"
     },
     {
-      "src": "/pursue/galilea-frontera-libano-2026-esquema.png",
-      "src_en": "/pursue/galilea-frontera-libano-2026-esquema-en.png",
+      "src": "/pursue/galilea-frontera-libano-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un objeto cruzó desde el Líbano y activó las alertas; no se halló",
-      "title_en": "Illustration · An object crossed from Lebanon and set off the alerts; it was not found",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La mancha luminosa de la foto publicada, sobre la entrada de Arab el-Aramsha",
+      "title_en": "Recreation · The luminous blob from the published photo, above the entrance to Arab al-Aramsha",
+      "description": "La entrada de la aldea aparece como era en 2018. Las fuentes no dicen dónde se tomó la foto del objeto.",
+      "description_en": "The village entrance is shown as it was in 2018. The sources do not say where the photo of the object was taken.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Shlomo Roded (PikiWiki Israel), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Shlomo Roded (PikiWiki Israel), Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:104738_the_bedouin_village_of_arab_al_armasha_on_the_leba_PikiWiki_Israel.jpg"
     }
   ],
   "mundanoType": "misid",

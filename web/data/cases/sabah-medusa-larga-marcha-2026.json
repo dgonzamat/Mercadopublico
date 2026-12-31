@@ -143,16 +143,17 @@
   "evidenceReviewed": "2026-12-03",
   "documents": [
     {
-      "src": "/pursue/sabah-medusa-larga-marcha-2026-esquema.png",
-      "src_en": "/pursue/sabah-medusa-larga-marcha-2026-esquema-en.png",
+      "src": "/pursue/sabah-medusa-larga-marcha-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · La luz en forma de cono coincidió con un cohete chino",
-      "title_en": "Illustration · The cone of light matched the launch of a Chinese rocket",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La nube de luz del Larga Marcha 12 sobre Kota Kinabalu",
+      "title_en": "Recreation · The Long March 12’s cloud of light over Kota Kinabalu",
+      "description": "La costanera de Kota Kinabalu está fotografiada al comienzo de una noche de 2024; el suceso fue antes del amanecer.",
+      "description_en": "The Kota Kinabalu waterfront was photographed early one evening in 2024; the event took place before dawn.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Bahnfrend, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Bahnfrend, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Kota_Kinabalu_waterfront,_2024_(03).jpg"
     }
   ]
 }

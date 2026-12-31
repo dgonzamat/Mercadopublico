@@ -99,16 +99,17 @@
       "source_en": "BUFORA Journal, vol. 4, no. 2 (spring 1974), pp. 27-28; copy on archive.org"
     },
     {
-      "src": "/pursue/berwyn-mountain-1974-esquema.png",
-      "src_en": "/pursue/berwyn-mountain-1974-esquema-en.png",
+      "src": "/pursue/berwyn-mountain-1974-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Hubo un estruendo y una luz: un terremoto y un meteoro la misma noche",
-      "title_en": "Illustration · A boom and a light: an earthquake and a meteor on the same night",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · una enfermera sube a la montaña la noche del estruendo",
+      "title_en": "Recreation · a nurse drives up the mountain on the night of the bang",
+      "description": "Reúne en una escena las luces que contaron los vecinos y quienes subieron esa noche. El auto y el punto exacto de la montaña son una suposición.",
+      "description_en": "Brings together in one scene the lights reported by residents and by those who went up that night. The car and the exact spot on the mountain are an assumption.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Eric Jones, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Eric Jones, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:The_ancient_trans-Berwyn_track_from_Llandrillo_to_Llanarmon_Dyffryn_Ceiriog_-_geograph.org.uk_-_470491.jpg"
     }
   ],
   "classBasis": {

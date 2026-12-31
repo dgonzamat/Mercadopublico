@@ -157,16 +157,15 @@
   "evidenceReviewed": "2026-11-23",
   "documents": [
     {
-      "src": "/pursue/plesetsk-medusa-2026-esquema.png",
-      "src_en": "/pursue/plesetsk-medusa-2026-esquema-en.png",
+      "src": "/pursue/plesetsk-medusa-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · La forma de medusa coincidió con el lanzamiento de un cohete Soyuz",
-      "title_en": "Illustration · The jellyfish shape matched the launch of a Soyuz rocket",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Vecinos graban la «medusa» de luz del cohete al caer la noche",
+      "title_en": "Recreation · Local people film the rocket’s “jellyfish” of light at nightfall",
+      "description": "El campo es de otro lugar; las dos personas son figuras inventadas.",
+      "description_en": "The field is somewhere else; the two people are invented figures.",
+      "source": "Dibujo de UAP Codex; fondo de un panorama de Poly Haven (CC0)",
+      "source_en": "UAP Codex drawing; background from a Poly Haven panorama (CC0)"
     }
   ]
 }
