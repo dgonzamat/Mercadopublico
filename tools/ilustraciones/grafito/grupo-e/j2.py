@@ -100,13 +100,13 @@ def popo():
     B=F-nd.gaussian_filter(F,50);C=.13+.20*np.clip(Y/420,0,1)**1.6+.35*np.clip(nd.gaussian_filter(F,3)-.45,0,1)*np.clip(1-np.hypot((X-430)/330,(Y-230)/170),0,1)
     rng=np.random.default_rng(4);st=np.zeros((h,w))
     for a,b in zip(rng.integers(0,400,170),rng.integers(0,w,170)):st[a,b]+=6*rng.random()
-    bosque=np.clip((Y-430)/60,0,1);S=np.clip(nd.gaussian_filter(F,1.2)**1.1*.27+.05+.45*B*(Y<430),.03,.42);S=S+bosque*(.05+1.6*B*(Y>430));G=np.clip((C+np.clip(nd.gaussian_filter(st,.9),0,.8))*m+S*(1-m),0,1)
+    bosque=np.clip((Y-430)/60,0,1);kv=np.clip((480-Y)/80,0,1);S=np.clip(nd.gaussian_filter(F,1.2)**1.1*.20+.05+.32*B*kv,.03,.32);S=S+bosque*(.05+1.6*B*(1-kv));G=np.clip((C+np.clip(nd.gaussian_filter(st,.9),0,.8))*m+S*(1-m),0,1)
     k=(X>1060)&(Y<330)&(F<.12);G[k]=.05
     n=lambda a,b:nd.gaussian_filter(rng.standard_normal((h,w)),(b,a));N=n(16,9);N/=N.std();N2=n(6,4);N2/=N2.std()
     t=(X-600)/520;cy=205-150*np.clip(t,0,1)**.8;an=10+75*np.clip(t,0,1);pl=np.exp(-((Y-cy)/an)**2)*np.clip(t*9,0,1)*np.clip((1.05-t)/.3,0,1);G+=(1-G)*np.clip(pl*(.42+.16*N+.08*N2),0,.75)*m
     a=np.array([505,38.]);b=np.array([528,172.]);d=b-a;L=np.hypot(*d);u=((X-a[0])*d[0]+(Y-a[1])*d[1])/L/L;v=((X-a[0])*d[1]-(Y-a[1])*d[0])/L
-    f=nd.gaussian_filter(((np.abs(v)<13)&(u>0)&(u<1)).astype(float),1.1);lado=np.where(v>-2,1.,.42);halo(G,517,105,46,86,.42);G=G*(1-f)+f*nd.gaussian_filter(lado,1.2)
-    halo(G,560,214,60,16,.4);return G
+    f=nd.gaussian_filter(((np.abs(v)<13)&(u>0)&(u<1)).astype(float),1.1);lado=np.where(v>-3,1.,.30);halo(G,517,105,34,80,.10);G=G*(1-f)+f*nd.gaussian_filter(lado,1.2)
+    halo(G,560,214,60,14,.15);return G
 def medusa(G,x,y,L,ap,ang,fil=26,sem=2,f=.8,vel=0):
     """Estela en abanico con filamentos: vértice en (x,y), se abre hacia abajo-atrás."""
     h,w=G.shape;Y,X=np.mgrid[0:h,0:w].astype(float);a=np.deg2rad(ang);u=((X-x)*np.cos(a)+(Y-y)*np.sin(a))/L;v=(-(X-x)*np.sin(a)+(Y-y)*np.cos(a))/L
