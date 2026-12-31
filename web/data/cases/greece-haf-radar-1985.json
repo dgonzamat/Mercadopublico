@@ -83,16 +83,17 @@
   "evidenceReviewed": "2026-10-04",
   "documents": [
     {
-      "src": "/pursue/greece-haf-radar-1985-esquema.png",
-      "src_en": "/pursue/greece-haf-radar-1985-esquema-en.png",
+      "src": "/pursue/greece-haf-radar-1985-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Tres controladores griegos avisaron de un «cigarro de fuego»",
-      "title_en": "Illustration · Three Greek controllers reported a “cigar of fire”",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El «cigarro de fuego» sobre Naxos, según la lista de Vempos",
+      "title_en": "Recreation · The “cigar of fire” over Naxos, according to Vempos’s list",
+      "description": "El aeropuerto aparece como era en 2011. La entrada no dice desde dónde lo vio el controlador ni a qué hora.",
+      "description_en": "The airport is shown as it was in 2011. The entry does not say where the controller saw it from, or at what time.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Tilemahos Efthimiadis, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Tilemahos Efthimiadis, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Naxos,_Greece_airport_(JNX).jpg"
     }
   ]
 }

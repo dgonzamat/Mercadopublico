@@ -86,16 +86,15 @@
   "evidenceReviewed": "2026-10-03",
   "documents": [
     {
-      "src": "/pursue/communion-1985-esquema.png",
-      "src_en": "/pursue/communion-1985-esquema-en.png",
+      "src": "/pursue/communion-1985-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un escritor contó que unos seres lo sacaron de su cabaña de noche",
-      "title_en": "Illustration · A writer said that beings took him from his cabin at night",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · los seres que Strieber contó haber visto junto a su cama, en la cabaña",
+      "title_en": "Recreation · the beings Strieber said he saw beside his bed in the cabin",
+      "description": "Dibujo a partir del relato de Whitley Strieber en «Communion» (1987); no copia la portada del libro. La habitación es un supuesto.",
+      "description_en": "Drawing based on Whitley Strieber's account in “Communion” (1987); it does not copy the book's cover. The room is an assumption.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

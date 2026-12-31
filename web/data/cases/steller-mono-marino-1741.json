@@ -64,6 +64,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/steller-mono-marino-1741-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El animal se yergue junto al San Pedro",
+      "title_en": "Recreation · The animal rises beside the St. Peter",
+      "description": "Según el diario de Steller: cabeza de perro, orejas erguidas y bigotes largos, con un tercio del cuerpo fuera del agua; delante, el alga hueca que tomó con la boca. El fondo es otra zona de la costa sur de Alaska, y el cuerpo sale de fotos de un oso marino y de un dingo.",
+      "description_en": "Based on Steller's journal: a dog's head, erect ears and long whiskers, with a third of the body out of the water; in front, the hollow kelp it took in its mouth. The background is another part of Alaska's south coast, and the body is built from photos of a northern fur seal and a dingo.",
+      "source": "Dibujo de UAP Codex a partir de una mezcla de fotos de Leonid Berger, Warren Garst, Quartl y Jerry Kirkhart, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a composite of photos by Leonid Berger, Warren Garst, Quartl, and Jerry Kirkhart, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Alaska_2016_(353).jpg"
+    },
+    {
       "role": "prueba",
       "type": "pdf",
       "src": "/pursue/steller-mono-marino-1741-pallas.pdf",

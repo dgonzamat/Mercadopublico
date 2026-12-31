@@ -67,6 +67,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/loro-nocturno-1990-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El loro seco y aplastado, junto al pie de Boles",
+      "title_en": "Recreation · The dried, flattened parrot beside Boles’s foot",
+      "description": "El 17 de octubre de 1990, al norte de Boulia. La llanura está en la misma región, al oeste de Middleton, y el ave parte de un loro terrestre disecado, pariente del nocturno.",
+      "description_en": "On October 17, 1990, north of Boulia. The plain is in the same region, west of Middleton, and the bird is based on a mounted ground parrot, a relative of the night parrot.",
+      "source": "Dibujo de UAP Codex a partir de una mezcla de fotos de Lobster1, Geni, Ashley Pomeroy y M 93, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a composite of photos by Lobster1, Geni, Ashley Pomeroy, and M 93, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Australian_Outback_west_of_Middleton_-_panoramio_(30).jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/loro-nocturno-1990-lamina.jpg",

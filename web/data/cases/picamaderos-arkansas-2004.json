@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/picamaderos-arkansas-2004-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El carpintero vuela ante el kayak de Sparling",
+      "title_en": "Recreation · The woodpecker flies ahead of Sparling’s kayak",
+      "description": "El pantano es el Bayou DeView, el lugar del avistamiento, fotografiado en otoño y no en febrero. El ave parte de una foto de un picamaderos norteamericano, con el blanco del borde del ala que distingue al picomarfil.",
+      "description_en": "The swamp is Bayou DeView, where the sighting took place, photographed in autumn rather than February. The bird is based on a photo of a pileated woodpecker, with the white trailing edge that sets the ivory-bill apart.",
+      "source": "Dibujo de UAP Codex a partir de una mezcla de fotos de U.S. Fish and Wildlife Service, Luka Maglc y Pwieland, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a composite of photos by U.S. Fish and Wildlife Service, Luka Maglc and Pwieland, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Bayou_DeView_Arkansas_in_the_Cache_River_National_Wildlife_Refuge.jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/picamaderos-arkansas-2004-audubon.jpg",
