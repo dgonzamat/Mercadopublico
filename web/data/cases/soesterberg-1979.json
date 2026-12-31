@@ -81,16 +81,17 @@
       "source_en": "De Waarheid (Oct 31, 1980), via Delpher (National Library of the Netherlands)"
     },
     {
-      "src": "/pursue/soesterberg-1979-esquema.png",
-      "src_en": "/pursue/soesterberg-1979-esquema-en.png",
+      "src": "/pursue/soesterberg-1979-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Doce militares vieron un gran triángulo con luces sobre la pista",
-      "title_en": "Illustration · Twelve servicemen saw a large triangle with lights above the runway",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El triángulo de cuatro luces sobre la pista de Soesterberg",
+      "title_en": "Recreation · The four-light triangle over the Soesterberg runway",
+      "description": "La base es de una foto de 2021. El tamaño y la altura del objeto son una suposición.",
+      "description_en": "The base comes from a 2021 photo. The size and height of the object are assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de MPhernambucq, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by MPhernambucq, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Vliegbasis_Soesterberg_2.jpg"
     }
   ],
   "classBasis": {

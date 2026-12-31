@@ -122,16 +122,15 @@
       "source_en": "St. Clair County (Illinois), CENCOM, via Darryl Barker"
     },
     {
-      "src": "/pursue/st-clair-triangle-2000-esquema.png",
-      "src_en": "/pursue/st-clair-triangle-2000-esquema-en.png",
+      "src": "/pursue/st-clair-triangle-2000-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los tres patrulleros y el objeto con luces",
-      "title_en": "Illustration · the three patrol cars and the object with lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El policía de Millstadt fotografía el objeto con su Polaroid",
+      "title_en": "Recreation · The Millstadt officer photographs the object with his Polaroid",
+      "description": "El terreno es de otra zona, del mismo tipo. El modelo de la patrulla es una suposición.",
+      "description_en": "The setting is a similar place elsewhere. The patrol car model is assumed.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "classBasis": {
