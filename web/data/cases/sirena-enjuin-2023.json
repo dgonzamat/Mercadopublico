@@ -67,6 +67,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/sirena-enjuin-2023-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La figura de Enjuin en la camilla del tomógrafo",
+      "title_en": "Recreation · The Enjuin figure on the CT scanner table",
+      "description": "Una figura de unos 30 centímetros, con las manos alzadas junto a la cara y cola de pez, dibujada según las fotos del informe de la universidad. El tomógrafo es otro, de un laboratorio de Estados Unidos.",
+      "description_en": "A figure about 30 centimeters long, with its hands raised beside its face and a fish tail, drawn from the photos in the university's report. The scanner is a different one, from a laboratory in the United States.",
+      "source": "Dibujo de UAP Codex a partir de una foto de National Institute of Standards and Technology, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by National Institute of Standards and Technology, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Standard_Reference_Material_2088_(9777472552).jpg"
+    },
+    {
       "role": "prueba",
       "type": "link",
       "src": "https://www.kusa.ac.jp/images/ningyorepofinal.pdf",

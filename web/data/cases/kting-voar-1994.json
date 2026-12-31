@@ -62,12 +62,24 @@
   ],
   "documents": [
     {
-      "role": "documento",
-      "lead": true,
+      "src": "/pursue/kting-voar-1994-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Los cuernos en un puesto de Ciudad Ho Chi Minh",
+      "title_en": "Recreation · The horns at a stall in Ho Chi Minh City",
+      "description": "Negros, con anillos y retorcidos en la punta, como los que vio Peter. El puesto es de un mercado de la misma ciudad en una foto posterior; no se sabe en cuál los encontró.",
+      "description_en": "Black, ringed and twisted at the tip, like the ones Peter saw. The stall is from a market in the same city in a later photo; which one he found them in is not known.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Dinkum, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Dinkum, Wikimedia Commons",
+      "license": "CC0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Cannelle,_noix_de_muscade,_anis_au_marché_de_Ho_Chi_Minh.JPG"
+    },
+    {
+      "role": "contexto",
       "src": "/pursue/kting-voar-1994-portada.jpg",
       "type": "image",
-      "title": "El ling, un animal de la enciclopedia china San Cai Tu Hui, 1607",
-      "title_en": "The ling, an animal in the Chinese encyclopedia San Cai Tu Hui, 1607",
+      "title": "Contexto · El ling, un animal de la enciclopedia china San Cai Tu Hui, 1607",
+      "title_en": "Context · The ling, an animal in the Chinese encyclopedia San Cai Tu Hui, 1607",
       "description": "El dibujo que Macdonald y Yang relacionaron en 1997 con los cuernos del kting voar; otros autores ven una gacela o una cabra. El texto dice que duerme colgado de los árboles por los cuernos y que comer su carne protege de las serpientes. No es un retrato de los cuernos vendidos en los mercados.",
       "description_en": "The drawing that Macdonald and Yang linked in 1997 to the horns of the kting voar; other authors see a gazelle or a goat. The text says it sleeps hanging from trees by its horns and that eating its meat protects against snakes. It does not show the horns sold at the markets.",
       "source": "San Cai Tu Hui, sección de aves y bestias, juan 3; ejemplar de la Universidad de Pekín en archive.org",
