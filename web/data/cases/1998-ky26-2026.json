@@ -145,6 +145,19 @@
   "documents": [
     {
       "role": "documento",
+      "lead": true,
+      "src": "/pursue/1998-ky26-2026-hayabusa2-eso.jpg",
+      "type": "image",
+      "title": "Ilustración de ESO: la sonda Hayabusa2 toca 1998 KY26, prevista para 2031",
+      "title_en": "ESO illustration: the Hayabusa2 probe touches down on 1998 KY26, planned for 2031",
+      "description": "Impresión artística del Observatorio Europeo Austral (2025), recortada: compara el tamaño de la sonda japonesa con el del asteroide, de unos 11 metros. No es una foto; la forma sale del modelo de Santana-Ros y otros.",
+      "description_en": "Artist's impression by the European Southern Observatory (2025), cropped: it compares the size of the Japanese probe with that of the asteroid, about 11 meters. It is not a photograph; the shape comes from the model by Santana-Ros and colleagues.",
+      "source": "ESO/M. Kornmesser. Asteroid: T. Santana-Ros et al. Hayabusa2 model: SuperTKG (CC BY-SA)",
+      "license": "CC BY 4.0",
+      "fallbackUrl": "https://www.eso.org/public/images/eso2515a/"
+    },
+    {
+      "role": "documento",
       "src": "/pursue/1998-ky26-2026-aceleracion-modelo.jpg",
       "type": "image",
       "title": "El empuje de la luz sobre 1998 KY26 a lo largo de su órbita, según el modelo del JPL (2025)",

@@ -180,16 +180,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/faridpur-objeto-derribado-2026-esquema.png",
-      "src_en": "/pursue/faridpur-objeto-derribado-2026-esquema-en.png",
+      "src": "/pursue/faridpur-objeto-derribado-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · La Fuerza Aérea dijo haber derribado un objeto; no aclaró qué era",
-      "title_en": "Illustration · The Air Force said it shot down an object, but not what it was",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · los objetos de metal que cayeron en Sadarpur mientras pasaba un helicóptero",
+      "title_en": "Recreation · the metal objects that fell on Sadarpur as a helicopter passed",
+      "description": "Dibujo a partir de lo que contaron varios vecinos; la forma de los objetos y el modelo del helicóptero son un supuesto, y no está establecido que cayeran de él. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on what several residents said; the shape of the objects and the helicopter model are assumptions, and it is not established that they fell from it. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

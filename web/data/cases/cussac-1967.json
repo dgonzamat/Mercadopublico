@@ -89,16 +89,15 @@
   "evidenceReviewed": "2026-11-09",
   "documents": [
     {
-      "src": "/pursue/cussac-1967-esquema.png",
-      "src_en": "/pursue/cussac-1967-esquema-en.png",
+      "src": "/pursue/cussac-1967-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos niños contaron que cuatro figuras negras subieron a una esfera",
-      "title_en": "Illustration · Two children said four black figures climbed into a sphere",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · las cuatro figuras negras que suben a la esfera, según contaron dos niños",
+      "title_en": "Recreation · the four black figures boarding the sphere, as two children told it",
+      "description": "Dibujo a partir de lo que declararon los dos hermanos, que no aparecen en la escena. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on what the two siblings stated; they are not shown in the scene. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }
