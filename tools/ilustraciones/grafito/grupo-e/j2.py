@@ -94,7 +94,35 @@ def pucallpa():
         yy=2*(hz+60)-y;halo(G,x,min(yy,760),r*1.1,75,.42)
     capa(G,'pucallpa-o.png',som=.25);return G
 def popo():
-    G=foto('po3.jpg',cy=.2);return G
+    h,w=820,1200;F=foto('po3.jpg',cy=.75,cx=.1);Y,X=np.mgrid[0:h,0:w].astype(float)
+    from scipy.interpolate import interp1d
+    P=[(-1,460),(60,440),(200,395),(330,300),(430,250),(520,226),(590,212),(640,222),(700,262),(760,300),(900,370),(1010,425),(1201,440)];hz=np.interp(X,[p[0] for p in P],[p[1] for p in P]);m=np.clip((hz-Y)/5+.5,0,1)
+    B=F-nd.gaussian_filter(F,50);C=.13+.20*np.clip(Y/420,0,1)**1.6+.35*np.clip(nd.gaussian_filter(F,3)-.45,0,1)*np.clip(1-np.hypot((X-430)/330,(Y-230)/170),0,1)
+    rng=np.random.default_rng(4);st=np.zeros((h,w))
+    for a,b in zip(rng.integers(0,400,170),rng.integers(0,w,170)):st[a,b]+=6*rng.random()
+    bosque=np.clip((Y-430)/60,0,1);S=F**.8*.80+.04;S=S+bosque*(.05+1.6*B*(Y>430));G=np.clip((C+np.clip(nd.gaussian_filter(st,.9),0,.8))*m+S*(1-m),0,1)
+    k=(X>1060)&(Y<330)&(F<.12);G[k]=.05
+    a=np.array([690,20.]);b=np.array([598,205.]);d=b-a;L=np.hypot(*d);u=((X-a[0])*d[0]+(Y-a[1])*d[1])/L/L;v=np.abs((X-a[0])*d[1]-(Y-a[1])*d[0])/L
+    e=v/(9*np.sqrt(np.clip(1-(2*u-1)**4,1e-3,1)));f=np.exp(-e**4)*((u>0)&(u<1));G+=(1-G)*np.clip(.55*nd.gaussian_filter(f,14)+.35*nd.gaussian_filter(f,5)+nd.gaussian_filter(f,.9),0,1)
+    halo(G,596,212,70,26,.55);return G
+def medusa(G,x,y,L,ap,ang,fil=26,sem=2,f=.8,vel=0):
+    """Estela en abanico con filamentos: vértice en (x,y), se abre hacia abajo-atrás."""
+    h,w=G.shape;Y,X=np.mgrid[0:h,0:w].astype(float);a=np.deg2rad(ang);u=((X-x)*np.cos(a)+(Y-y)*np.sin(a))/L;v=(-(X-x)*np.sin(a)+(Y-y)*np.cos(a))/L
+    r=np.hypot(u,v);th=np.arctan2(v,u);q=th/np.deg2rad(ap);rng=np.random.default_rng(sem)
+    den=np.clip(1-np.abs(q)**4,0,1)*(u>0);t=np.linspace(-1,1,400);k=nd.gaussian_filter1d(rng.standard_normal(400),3.5);k=(k-k.min())/(k.max()-k.min());fl=np.interp(q,t,k)**1.8
+    borde=np.exp(-((np.abs(q)-.93)/.05)**2)*(u>0)
+    lon=np.exp(-(r/.62)**2)*(1-.55*np.exp(-((r-.18)/.09)**2));R=.42*(1-.10*np.clip(np.abs(q),0,1.2)**2);cu=1/(1+np.exp((r-R)/.028));ve=(.16+vel+.34*(r/R)**1.6)*cu+.24*np.exp(-((r-R)/.03)**2)+.30*np.exp(-(r/.10)**2);col=np.clip(fl-.35,0,1)*np.exp(-((r-R)/.20)**2)*(r>R)*.38;g=np.clip(1-np.abs(q)**6,0,1)*(u>0)*(ve*(.78+.30*fl)+col)
+    G+=(1-G)*np.clip(f*nd.gaussian_filter(g,2.2),0,1);halo(G,x,y,11,11,1.);halo(G,x,y,34,34,.55);return G
+def sabah():
+    h,w=820,1200;Y=np.mgrid[0:h,0:w][0].astype(float)
+    F=corte('kk1.jpg',0,85,800,632);G=np.zeros((h,w));k=F.shape[0];o=h-k+265;hz=o+22
+    G[:]=.13+.13*np.clip(Y/hz,0,1)**2;S=np.zeros((h,w));S[o:]=F[:h-o];c=np.clip((Y-(o+4))/10,0,1);G=G*(1-c)+np.clip(S**.75*.95+.05,0,1)*c
+    rng=np.random.default_rng(6);st=np.zeros((h,w))
+    for a,b in zip(rng.integers(0,o,150),rng.integers(0,w,150)):st[a,b]+=5*rng.random()
+    G+=np.clip(nd.gaussian_filter(st,.9),0,.8);g0=G.copy();medusa(G,820,85,660,34,161,sem=5,f=1.,vel=.26);kk=np.clip((o+18-Y)/22,0,1);G=G*kk+g0*(1-kk);return G
+def plesetsk():
+    h,w=820,1200;G=recorte('rural_evening_road',.20,54,1200,820,8);m=mcielo(G,.27,560);G=noche(G,m,540,.17,.44,1.25,.1,130)
+    g0=G.copy();medusa(G,520,95,700,42,52,sem=9,f=.95);G=G*m+g0*(1-m);capa(G,'plesetsk-o.png',som=.2);return G
 if __name__=='__main__':
     import sys
     for n in sys.argv[1:]:fin(globals()[n](),n)
