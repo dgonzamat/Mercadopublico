@@ -87,16 +87,17 @@
   },
   "documents": [
     {
-      "src": "/pursue/kovalyonok-salyut6-1981-esquema.png",
-      "src_en": "/pursue/kovalyonok-salyut6-1981-esquema-en.png",
+      "src": "/pursue/kovalyonok-salyut6-1981-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la ventanilla de la estación y el objeto que describió Kovalyonok",
-      "title_en": "Illustration · the station window and the object Kovalyonok described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el objeto translúcido se parte en dos «como una pesa» frente a la ventanilla",
+      "title_en": "Recreation · the translucent object splits in two “like a dumbbell” outside the porthole",
+      "description": "Sigue una de las versiones que dio el cosmonauta. La foto de base es de la NASA, tomada en 2004 sobre el sur de África y el Índico.",
+      "description_en": "It follows one of the versions the cosmonaut gave. The base photo is from NASA, taken in 2004 over southern Africa and the Indian Ocean.",
+      "source": "Dibujo de UAP Codex a partir de una foto de la NASA, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by NASA, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:ISS008-E-17752_-_View_of_Earth.jpg"
     }
   ],
   "misidSubtype": "espacial",
