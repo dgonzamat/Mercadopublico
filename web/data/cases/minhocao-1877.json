@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/minhocao-1877-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el animal que Amaral Varella vio en la orilla del río Caveiras, hacia 1869",
+      "title_en": "Recreation · the animal Amaral Varella saw on the bank of the Caveiras River, around 1869",
+      "description": "El lugar es el río das Pedras, en Painel, en el mismo altiplano, no la orilla del Caveiras. El cuerpo sale de un elefante marino fotografiado por Stefan Brending (CC BY-SA 3.0 DE) y el hocico, de un cerdo de GerardM (CC BY-SA 3.0), ambos en Wikimedia Commons.",
+      "description_en": "The setting is the Pedras River in Painel, on the same plateau, not the bank of the Caveiras. The body is based on an elephant seal photographed by Stefan Brending (CC BY-SA 3.0 DE) and the snout on a pig by GerardM (CC BY-SA 3.0), both on Wikimedia Commons.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Sortica, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Sortica, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Planalto_serrano.JPG"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/minhocao-1877-fritz-muller.jpg",

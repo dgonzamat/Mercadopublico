@@ -64,6 +64,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/cuero-chupacabras-2007-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el animal sin pelo que Phylis Canion halló muerto cerca de Cuero, en julio de 2007",
+      "title_en": "Recreation · the hairless animal Phylis Canion found dead near Cuero in July 2007",
+      "description": "La postura y la tierra salen de una foto de un perro dormido en Amasra, Turquía; la cabeza, de un perro sin pelo fotografiado por BluesyPete (CC BY-SA 3.0, Wikimedia Commons). La piel y las orejas siguen la descripción de la AP. No es una foto del animal de Canion.",
+      "description_en": "The pose and the ground come from a photo of a sleeping dog in Amasra, Turkey; the head, from a hairless dog photographed by BluesyPete (CC BY-SA 3.0, Wikimedia Commons). The skin and ears follow the AP’s description. This is not a photo of Canion’s animal.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Vikiçizer, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Vikiçizer, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Amasra_54.JPG"
+    },
+    {
       "role": "contexto",
       "src": "/pursue/cuero-chupacabras-2007-coyote-sarna.jpg",
       "type": "image",

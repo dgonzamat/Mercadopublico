@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/puerto-rico-chupacabras-1995-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el ser que Madelyne Tolentino dijo ver desde la ventana, en agosto de 1995",
+      "title_en": "Recreation · the being Madelyne Tolentino said she saw from the window in August 1995",
+      "description": "La ventana es de una casa de Loíza, el municipio vecino, dañada por el huracán María de 2017; no es la de Campo Rico. La figura sigue el dibujo que se difundió a partir de su relato y los tres dedos que describió en 1996.",
+      "description_en": "The window belongs to a house in Loíza, the neighboring municipality, damaged by Hurricane Maria in 2017; it is not the one in Campo Rico. The figure follows the widely circulated drawing based on her account and the three fingers she described in 1996.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Preston Keres (USDA), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Preston Keres (USDA), Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:20180317-OC-PJK-5331_TONED.jpg"
+    },
+    {
       "role": "contexto",
       "src": "/pursue/puerto-rico-chupacabras-1995-macaco-rhesus.jpg",
       "type": "image",
