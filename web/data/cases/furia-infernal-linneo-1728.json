@@ -1,0 +1,160 @@
+{
+  "id": "furia-infernal-linneo-1728",
+  "num": 928,
+  "name": "Furia infernal · el gusano que Linneo creyó que lo picó",
+  "name_en": "Fury worm · the creature Linnaeus believed had stung him",
+  "seoTitle": "Furia infernalis: el gusano imaginario de Linneo",
+  "seoTitle_en": "Furia infernalis: Linnaeus's imaginary worm",
+  "seoDescription": "Linneo dio nombre científico a un gusano que caía del aire y mataba en minutos. Creyó que lo había picado en 1728. Nunca hubo un ejemplar comprobado.",
+  "seoDescription_en": "Linnaeus gave a scientific name to a worm that fell from the air and killed within minutes. He believed it stung him in 1728. No specimen was ever verified.",
+  "year_start": 1728,
+  "country": "SE",
+  "country_name": "Suecia",
+  "flag": "🇸🇪",
+  "location": {
+    "lat": 55.72,
+    "lng": 13.32,
+    "place": "Fågelsång, cerca de Lund, Escania, Suecia",
+    "place_en": "Fågelsång, near Lund, Scania, Sweden",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "probability": 4,
+  "posteriorCripto": {
+    "ordinaria": 0.96,
+    "fraude": 0,
+    "no_catalogada": 0.01,
+    "extraterrestre": 0,
+    "interdimensional": 0,
+    "indet": 0.03
+  },
+  "cryptidClass": "ordinaria",
+  "cryptid": "furia-infernal",
+  "classBasis": {
+    "es": "Karl Rudolphi, fundador del estudio de los gusanos parásitos, la excluyó de su catálogo en 1808: ningún investigador de la naturaleza la había visto, y si existía sería quizá la larva de un insecto. En 1954, el entomólogo Felix Bryk atribuyó los casos a males distintos: una infección en Linneo, ántrax en Finlandia y Laponia. La historia clínica de Linneo, con hinchazón rápida y mucho pus, encaja con una herida o picadura infectada, aunque ya no puede comprobarse. En contra está Daniel Solander, que afirmó haber visto la enfermedad y tenido el gusano en sus manos; ese ejemplar se perdió.",
+    "en": "Karl Rudolphi, a founder of the study of parasitic worms, excluded it from his catalog in 1808: no investigator of nature had ever seen it, and if it existed it was perhaps an insect larva. In 1954 entomologist Felix Bryk attributed the cases to different ailments: an infection in Linnaeus, anthrax in Finland and Lapland. Linnaeus's medical history, with rapid swelling and a great deal of pus, fits an infected wound or sting, though this can no longer be verified. Against it stands Daniel Solander, who said he had seen the disease and held the worm in his hands; that specimen was lost.",
+    "source": "Felix Bryk, «Linnés fürchterliche Furia infernalis und Musca leprae», Entomologisk Tidskrift 75, 1954, pp. 95-103",
+    "source_en": "Felix Bryk, \"Linnés fürchterliche Furia infernalis und Musca leprae,\" Entomologisk Tidskrift 75, 1954, pp. 95-103",
+    "url": "https://archive.org/details/entomologisk-tidskrift-75-2-4-095-103"
+  },
+  "summary": "En 1728, el joven Carlos Linneo sintió una punzada en el brazo mientras recogía plantas cerca de Lund, en Suecia. La inflamación casi lo mató. Décadas después culpó a la «furia infernal», un gusano que, según se contaba en el norte, caía del aire y se clavaba en la carne. En 1758 lo incluyó en su clasificación de los animales sin haber visto más que un ejemplar seco e irreconocible. La Academia de Ciencias ofreció un premio por el gusano. No se conoce ningún ejemplar comprobado, y los casos se atribuyen hoy a infecciones, picaduras y ántrax.",
+  "summary_en": "In 1728 the young Carl Linnaeus felt a sting in his arm while collecting plants near Lund, Sweden. The inflammation nearly killed him. Decades later he blamed the \"fury worm,\" a creature that, people in the north said, fell from the air and drove itself into the flesh. In 1758 he included it in his classification of animals, though he had seen only one dried, unrecognizable specimen. The Academy of Sciences offered a reward for the worm. No verified specimen is known, and the cases are now put down to infections, insect stings and anthrax.",
+  "patterns": [],
+  "category": "cryptid",
+  "epistemicStatus": "documented",
+  "whatHappened": "En la primavera de 1728, Carlos Linneo, estudiante de unos 20 años, salió a buscar plantas en Fågelsång, cerca de Lund. Hacía calor y se había quitado parte de la ropa. Algo le punzó el brazo derecho. Creyó que era una abeja u otro insecto y siguió trabajando, según contó años después al naturalista Anders Retzius. El dolor creció hasta que tuvieron que llevarlo a la ciudad en un carro.\n\nLlegó con el brazo tan hinchado que hubo que cortarle la manga. Un cirujano de apellido Snell le abrió el brazo. La autobiografía de Linneo habla de un corte a todo lo largo; Retzius, de una cataplasma y una abertura por la que salió mucho pus. Se curó y pasó el verano con sus padres.\n\nLinneo unió después aquel episodio con una creencia del norte de Suecia y de Finlandia. Allí se llamaba «skått», disparo, a un dolor súbito que atacaba a personas y ganado y podía matar en horas. Se decía que lo causaba un gusanito que caía del aire. El párroco Jacob Erwast, de Kemi, le mandó uno que había caído en un plato durante una comida. Estaba tan seco que no se podía reconocer, según la tesis de 1752 que lo cuenta.\n\nSu discípulo Daniel Solander reunió casos con nombres y fechas mientras vivía en el norte, su tierra natal. El campesino finlandés Eric Loika sintió un dolor en el hombro el 30 de agosto de 1755, al cruzar un pantano, y murió esa noche. Una criada, Elisabeta, se recuperó cuando su patrón le sacó de la pierna, según Solander, gran parte del gusano. Solander describió un hilo pálido, no más largo que el ancho de una uña, con dos hileras de púas. Aseguró que lo había tenido en sus manos. Lo llamó Furia infernalis, por las Furias del infierno.\n\nLinneo adoptó el nombre en 1758, en la décima edición de su Systema naturae, la obra que fija el inicio de los nombres científicos de los animales. «La peor de todas», escribió: cae del cielo sobre los animales, penetra al instante y mata en un cuarto de hora. En la edición de 1767 añadió que él mismo la había sufrido en Lund en 1728. También admitió que solo la había visto seca y que nadie había explicado cómo llegaba al aire.\n\nEn privado tenía dudas. El 15 de febrero de 1760 pidió a la Academia de Ciencias un premio para quien consiguiera un gusano entero, conservado en alcohol. Dibujó en la carta lo que recordaba del ejemplar seco y contó que el de Solander se había perdido al romperse el frasco. En agosto escribió que probablemente se achacaba al «disparo» mucho que no lo era. La Academia prometió dinero ese año y una medalla de oro en 1775.",
+  "whatHappened_en": "In the spring of 1728 Carl Linnaeus, a student of about 20, went looking for plants at Fågelsång, near Lund. It was hot, and he had taken off some of his clothes. Something stung his right arm. He thought it was a bee or some other insect and went on working, as he told the naturalist Anders Retzius years later. The pain grew until he had to be taken to town in a cart.\n\nBy the time he arrived, his arm was so swollen that the sleeve had to be cut away. A surgeon named Snell opened the arm. Linnaeus's autobiography speaks of an incision along its whole length; Retzius, of a poultice and an opening that drained a great deal of pus. He recovered and spent the summer with his parents.\n\nLinnaeus later connected the episode with a belief from northern Sweden and Finland. People there gave the name \"skått,\" shot, to a sudden pain that struck people and livestock and could kill within hours. It was said to be caused by a tiny worm that fell from the air. Jacob Erwast, the pastor at Kemi, sent him one that had dropped onto a plate during a meal. It was so dry that it could not be recognized, according to the 1752 dissertation that tells the story.\n\nHis student Daniel Solander collected cases with names and dates while living in the north, where he was born. The Finnish farmer Eric Loika felt a pain in his shoulder on August 30, 1755, while crossing a bog, and died that night. A servant named Elisabeta recovered after her employer pulled much of the worm, by Solander's account, from her leg. Solander described a pale thread, no longer than the width of a fingernail, with two rows of barbs. He said he had held it in his hands. He called it Furia infernalis, after the Furies of the underworld.\n\nLinnaeus adopted the name in 1758, in the tenth edition of his Systema naturae, the work that marks the starting point for the scientific names of animals. \"The worst of all,\" he wrote: it falls from the sky onto animals, penetrates in an instant and kills within a quarter of an hour. In the 1767 edition he added that he himself had suffered from it at Lund in 1728. He also admitted that he had seen it only in dried form and that no one had explained how it got into the air.\n\nIn private he had doubts. On February 15, 1760, he asked the Academy of Sciences to offer a prize to anyone who could obtain a whole worm, preserved in alcohol. In the letter he drew what he remembered of the dried specimen and said Solander's had been lost when the bottle broke. In August he wrote that much was probably being blamed on the \"shot\" that was not the shot at all. The Academy promised money that year and a gold medal in 1775.",
+  "whyMatters": "Linneo creó un nombre científico a partir de un dolor real, un relato popular y una muestra que no podía identificarse. No fue un engaño: la gente enfermaba y moría de verdad. Lo que faltaba era el animal. Los intentos de conseguirlo no dieron un ejemplar comprobado, pese a que en algunas parroquias el mal se consideraba frecuente.\n\nLos especialistas fueron abandonando la idea. El naturalista alemán Johann Friedrich Blumenbach señaló en 1788 la contradicción: nadie la había visto con certeza y, sin embargo, se describía con todo detalle. Karl Rudolphi, fundador del estudio de los gusanos parásitos, la sacó de su catálogo en 1808. Dijo que Solander tampoco la había visto. Eso choca con lo que escribieron el propio Solander y Linneo, pero sin el ejemplar no hay forma de saber qué tuvo Solander en la mano.\n\nEn 1908, el médico Ernst Almquist propuso que la enfermedad era ántrax, una infección bacteriana que ataca al ganado y puede pasar a las personas. Eso explicaría las muertes de renos, ganado y personas. El entomólogo Felix Bryk aceptó la idea para Finlandia y Laponia, no para Linneo, que según él tuvo una infección generalizada. El zoólogo Karl Shuker prefiere una reacción grave a picaduras de insectos, porque el ántrax de la piel suele ser poco doloroso. Son diagnósticos a dos siglos de distancia y ninguno se puede confirmar.\n\nEl caso ayuda a entender otros animales descritos a partir de relatos. Linneo fue escéptico con la hidra de Hamburgo [[hidra-hamburgo-1735]] y con el cordero vegetal [[cordero-vegetal-sloane-1698]], y acertó. Aquí tenía testigos, una muestra y su propia experiencia, y se equivocó. La crítica que mejor resiste es la suya: hasta no conocer al gusano mismo, escribió en 1760, «construimos castillos en el aire».",
+  "whyMatters_en": "Linnaeus created a scientific name out of a real pain, a folk tale and a sample that could not be identified. It was not a hoax: people really did fall ill and die. What was missing was the animal. Attempts to obtain one produced no verified specimen, even though the illness was considered common in some parishes.\n\nSpecialists gradually abandoned the idea. The German naturalist Johann Friedrich Blumenbach pointed out the contradiction in 1788: no one had seen it for certain, yet it was described in full detail. Karl Rudolphi, a founder of the study of parasitic worms, dropped it from his catalog in 1808. He said that Solander had not seen it either. That conflicts with what Solander himself and Linnaeus wrote, but without the specimen there is no way to know what Solander had in his hand.\n\nIn 1908 the physician Ernst Almquist proposed that the disease was anthrax, a bacterial infection that strikes livestock and can pass to people. That would explain the deaths of reindeer, livestock and people. Entomologist Felix Bryk accepted the idea for Finland and Lapland but not for Linnaeus, who in his view had blood poisoning. Zoologist Karl Shuker prefers a severe reaction to insect bites, because anthrax of the skin is usually not very painful. These are diagnoses made two centuries later, and none can be confirmed.\n\nThe case helps explain other animals described from hearsay. Linnaeus was skeptical of the Hamburg hydra [[hidra-hamburgo-1735]] and the vegetable lamb [[cordero-vegetal-sloane-1698]], and he was right. Here he had witnesses, a sample and his own experience, and he was wrong. The criticism that holds up best is his own: until the worm itself was known, he wrote in 1760, \"we are building castles in the air.\"",
+  "evidence": [
+    "Systema naturae, 10.ª edición, 1758, p. 647: género 245, Furia, «filiforme, continuo, igual», con púas dobladas hacia atrás; cita el manuscrito de Solander y no menciona el episodio de Lund",
+    "Systema naturae, 12.ª edición, 1767, p. 1325: «quo & ipse Lundini 1728. laboravi. Animal non nisi rude siccatum vidi», lo sufrí yo mismo en Lund en 1728; al animal solo lo vi seco",
+    "Solander, Nova Acta de Upsala, 1773, pp. 44-58: casos con nombre de 1754 y 1755; «vermem meis tenuissem manibus», tuve el gusano en mis manos. La sociedad había aceptado el texto en febrero de 1757",
+    "Carta de Linneo del 15 de febrero de 1760: dibujo del ejemplar seco, petición del premio y pérdida del ejemplar de Solander",
+    "Gerhard Snellman, capellán de Tervola, en la parroquia de Kemi, atribuyó en 1759 a este mal la muerte de 36 caballos, 86 vacas y 508 ovejas en 1752, y reconoció que nunca había visto al causante",
+    "Rudolphi, 1808, pp. 171-172: «naturae scrutatoribus nunquam visam», nunca vista por los investigadores de la naturaleza; si existe, «insecti fortassis larva», quizá la larva de un insecto"
+  ],
+  "evidence_en": [
+    "Systema naturae, 10th edition, 1758, p. 647: genus 245, Furia, \"threadlike, continuous, even,\" with backward-bent barbs; it cites Solander's manuscript and does not mention the Lund episode",
+    "Systema naturae, 12th edition, 1767, p. 1325: \"quo & ipse Lundini 1728. laboravi. Animal non nisi rude siccatum vidi,\" I suffered from it myself at Lund in 1728; I have seen the animal only dried",
+    "Solander, Nova Acta of Uppsala, 1773, pp. 44-58: named cases from 1754 and 1755; \"vermem meis tenuissem manibus,\" I held the worm in my hands. The society had accepted the text in February 1757",
+    "Linnaeus's letter of February 15, 1760: drawing of the dried specimen, request for the prize and loss of Solander's specimen",
+    "Gerhard Snellman, chaplain of Tervola in the parish of Kemi, attributed to this illness in 1759 the deaths of 36 horses, 86 cows and 508 sheep in 1752, and acknowledged that he had never seen the cause",
+    "Rudolphi, 1808, pp. 171-172: \"naturae scrutatoribus nunquam visam,\" never seen by investigators of nature; if it exists, \"insecti fortassis larva,\" perhaps an insect larva"
+  ],
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/furia-infernal-linneo-1728-portada.jpg",
+      "type": "image",
+      "title": "El dibujo de Linneo del gusano seco, 1760",
+      "title_en": "Linnaeus's drawing of the dried worm, 1760",
+      "description": "Recorte de su carta del 15 de febrero de 1760, impresa en 1908 a partir de una copia. La frase completa dice que lo había visto seco y que entonces se parecía vagamente a esa figura. El entomólogo Felix Bryk opinó en 1954 que el dibujo parece un insecto con tres pares de patas.",
+      "description_en": "Detail from his letter of February 15, 1760, printed in 1908 from a copy. The full sentence says he had seen it dried and that it then looked vaguely like this figure. In 1954 entomologist Felix Bryk thought the drawing looked like an insect with three pairs of legs.",
+      "source": "Bref och skrifvelser af och till Carl von Linné, I:2, 1908, p. 231; recorte en escala de grises",
+      "source_en": "Bref och skrifvelser af och till Carl von Linné, I:2, 1908, p. 231; cropped, grayscale",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/brefochskrifvel121908upps"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/furia-infernal-linneo-1728-fuentes.pdf",
+      "type": "pdf",
+      "title": "Las páginas de Linneo y Solander sobre la furia, 1758-1773",
+      "title_en": "The pages by Linnaeus and Solander on the fury worm, 1758-1773",
+      "description": "Reúne la p. 647 del Systema naturae de 1758, la carta de Linneo de febrero de 1760, la p. 1325 de la edición de 1767 y el artículo completo de Solander. En latín y sueco.",
+      "description_en": "Brings together p. 647 of the 1758 Systema naturae, Linnaeus's letter of February 1760, p. 1325 of the 1767 edition and Solander's complete article. In Latin and Swedish.",
+      "source": "Missouri Botanical Garden, Wellcome Collection y Universidad de Upsala, vía Internet Archive; extracto en escala de grises",
+      "source_en": "Missouri Botanical Garden, Wellcome Collection and Uppsala University, via the Internet Archive; grayscale excerpt",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/b30418367"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Carl Linnaeus, «Systema naturae», 10.ª edición, tomo I, Estocolmo, 1758, p. 647",
+      "name_en": "Carl Linnaeus, \"Systema naturae,\" 10th edition, vol. I, Stockholm, 1758, p. 647",
+      "url": "https://archive.org/details/mobot31753000798865",
+      "note": "Primera publicación del nombre Furia infernalis.",
+      "note_en": "First publication of the name Furia infernalis."
+    },
+    {
+      "name": "Carl Linnaeus, «Systema naturae», 12.ª edición, tomo I, parte 2, Estocolmo, 1767, p. 1325",
+      "name_en": "Carl Linnaeus, \"Systema naturae,\" 12th edition, vol. I, part 2, Stockholm, 1767, p. 1325",
+      "url": "https://archive.org/details/b30535876_0006",
+      "note": "Añade su propio caso de 1728.",
+      "note_en": "Adds his own case of 1728."
+    },
+    {
+      "name": "Daniel C. Solander, «Furia infernalis, vermis, et ab eo concitari solitus morbus», Nova Acta Regiae Societatis Scientiarum Upsaliensis I, 1773, pp. 44-58",
+      "name_en": "Daniel C. Solander, \"Furia infernalis, vermis, et ab eo concitari solitus morbus,\" Nova Acta Regiae Societatis Scientiarum Upsaliensis I, 1773, pp. 44-58",
+      "url": "https://archive.org/details/b30418367",
+      "note": "Casos, remedios y descripción del gusano.",
+      "note_en": "Cases, remedies and description of the worm."
+    },
+    {
+      "name": "«Bref och skrifvelser af och till Carl von Linné», serie I, parte 2, Estocolmo, 1908, pp. 229-237",
+      "name_en": "\"Bref och skrifvelser af och till Carl von Linné,\" series I, part 2, Stockholm, 1908, pp. 229-237",
+      "url": "https://archive.org/details/brefochskrifvel121908upps",
+      "note": "Cartas del 12 y 15 de febrero y del 1 de agosto de 1760, con notas del editor sobre Snellman y los premios de la Academia.",
+      "note_en": "Letters of February 12 and 15 and August 1, 1760, with editor's notes on Snellman and the Academy's rewards."
+    },
+    {
+      "name": "Richard Pulteney, «A General View of the Writings of Linnaeus», 2.ª edición, Londres, 1805, p. 516",
+      "name_en": "Richard Pulteney, \"A General View of the Writings of Linnaeus,\" 2nd edition, London, 1805, p. 516",
+      "url": "https://archive.org/details/b28523179",
+      "note": "Traducción inglesa de la autobiografía de Linneo, con el episodio de Fågelsång.",
+      "note_en": "English translation of Linnaeus's autobiography, with the Fågelsång episode."
+    },
+    {
+      "name": "«Miracula insectorum», Amoenitates academicae III, 1756, p. 322",
+      "name_en": "\"Miracula insectorum,\" Amoenitates academicae III, 1756, p. 322",
+      "url": "https://archive.org/details/AmoenitatesAcademicaeSeuDissertationesVariaePhysicaeMedicaeBotanicae...VolumenTertium",
+      "note": "Tesis de 1752 dirigida por Linneo: el ejemplar del párroco Erwast y el remedio del queso fresco.",
+      "note_en": "Dissertation of 1752 supervised by Linnaeus: Pastor Erwast's specimen and the fresh cheese remedy."
+    },
+    {
+      "name": "Karl Asmund Rudolphi, «Entozoorum, sive vermium intestinalium, historia naturalis» I, Ámsterdam, 1808, pp. 171-172",
+      "name_en": "Karl Asmund Rudolphi, \"Entozoorum, sive vermium intestinalium, historia naturalis\" I, Amsterdam, 1808, pp. 171-172",
+      "url": "https://archive.org/details/entozoorumsiveve11808rudo",
+      "note": "Excluye a la furia de los gusanos.",
+      "note_en": "Excludes the fury from the worms."
+    },
+    {
+      "name": "Felix Bryk, «Linnés fürchterliche Furia infernalis und Musca leprae», Entomologisk Tidskrift 75, 1954, pp. 95-103",
+      "name_en": "Felix Bryk, \"Linnés fürchterliche Furia infernalis und Musca leprae,\" Entomologisk Tidskrift 75, 1954, pp. 95-103",
+      "url": "https://archive.org/details/entomologisk-tidskrift-75-2-4-095-103",
+      "note": "Recoge el relato de Retzius (1811), la crítica de Blumenbach (1788) y la propuesta de Almquist (1908). Añade que el naturalista Jean-Emmanuel Gilibert afirmó haber hallado una furia en la úlcera de un profesor.",
+      "note_en": "Includes Retzius's account (1811), Blumenbach's criticism (1788) and Almquist's proposal (1908). It adds that the naturalist Jean-Emmanuel Gilibert claimed to have found a fury worm in a professor's ulcer."
+    },
+    {
+      "name": "Karl Shuker, «Linnaeus's Hellish Fury Worm», ShukerNature, julio de 2016",
+      "name_en": "Karl Shuker, \"Linnaeus's Hellish Fury Worm,\" ShukerNature, July 2016",
+      "url": "https://karlshuker.blogspot.com/2016/07/",
+      "note": "Repaso de la leyenda y defensa de las picaduras de insectos como causa.",
+      "note_en": "Review of the legend and the case for insect bites as the cause."
+    }
+  ],
+  "evidenceReviewed": "2026-12-31"
+}

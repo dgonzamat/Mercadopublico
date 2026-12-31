@@ -487,6 +487,37 @@ Conteo hecho a mano a partir de los informes de los verificadores (17-18 nov 202
 **Predicciones del redactor antes del verificador** (guardadas antes del informe): acertó dónde estaba el riesgo en atribución (Magee frente a Basterfield), en la omisión de Cox y Beale y en la hora de las 21:15; falló en las tres frases de ausencia que marcó (el verificador las halló correctas: «la evaluación no responde», «nadie entrevistó al hombre de la vaca») y no vio tres hallazgos graves: las tres fechas del segundo suceso, el «descartó» y el recuento de testigos. Saber dónde está el riesgo no basta para hallar el error.
 
 **Auditoría de prosa de las seis (18 nov 2026, `/auditar-prosa`):** con el verificador en verde, cuatro lectores Opus sin fuentes y un editor no aprobaron ninguna: cuatro a reescribir (Puddy, Cergy, Adamski, Moody) y dos a retocar. Personas sin presentar en las seis y recuentos que no cuadran en cinco. El verificador no tenía por qué verlo: no son errores de hecho. Por eso el paso 5d de `/nuevo-caso` pone la prueba del lector antes de fusionar.
+| sts115-objeto-2006 | omisión | MEDIA: el informe final habla también de restos que se alejaban tras la prueba de mandos (p. 16) | no |
+| sts115-objeto-2006 | privacidad | ALTA: el PDF recortado conservaba ocultas las páginas quitadas, con teléfonos de personal; sustituido antes de publicar | no |
+| sts115-objeto-2006 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| aa2292-nuevo-mexico-2021 | cifra/hora | MEDIA: el avión más cercano estaba a 31 km en la llamada y a 15 un minuto después | no |
+| aa2292-nuevo-mexico-2021 | omisión | MEDIA: Mick West miró otros dos aviones además del Learjet | no |
+| aa2292-nuevo-mexico-2021 | privacidad | ALTA: los PDF de la FAA y el FBI conservaban ocultas las cartas con la dirección del solicitante; sustituidos antes de publicar | no |
+| aa2292-nuevo-mexico-2021 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| muddy-river-1639 | atribución | MEDIA: Savage habla de quienes contaron y oyeron el relato, no de los testigos (1825, pp. 290-291) | no |
+| muddy-river-1639 | omisión | MEDIA: Savage da crédito al relato | no |
+| muddy-river-1639 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| palermo-ricco-1880 | atribución | MEDIA: Riccò no nombra a Bonilla (L'Astronomie, 1887, p. 66) | no |
+| palermo-ricco-1880 | cifra/hora | MEDIA: el ejemplo del «ave de medio metro» contradecía la identificación como grullas | no |
+| palermo-ricco-1880 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| greenwich-haz-1882 | clasificación | ALTA: tier S a A: dos lecturas a ojo de espectroscopio, sin registro conservado (precedentes: ladakh-itbp-2012, nicosia-1965) | no |
+| greenwich-haz-1882 | omisión | ALTA: Flinders Petrie y otros lectores de Nature lo tenían por un meteoro (21 dic 1882, p. 173) | no |
+| greenwich-haz-1882 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gran-meteoro-1783 | atribución | MEDIA: casi todas las alturas que usó Blagden eran estimaciones a ojo (pp. 210-213) | no |
+| gran-meteoro-1783 | cifra/hora | MEDIA: la Luna roja en Bruselas fue contraste de color, no intensidad (p. 208) | no |
+| gran-meteoro-1783 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| moha-moha-1890 | omisión | ALTA: había dos niñas y un joven con la testigo (Saville-Kent, p. 326) | no |
+| moha-moha-1890 | omisión | MEDIA: hipótesis de 1891 del editor y «dangerous turtle», nombre que apoya la tortuga (France, 2017) | no |
+| moha-moha-1890 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| silver-lake-serpiente-1855 | atribución | MEDIA: solo dos de los cuatro jóvenes vieron el arco (Roberts, pp. 188-189) | no |
+| silver-lake-serpiente-1855 | omisión | MEDIA: faltaba en la clase lo que pesa contra los animales corrientes: cercanía y luz de día | no |
+| silver-lake-serpiente-1855 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| furia-infernal-linneo-1728 | atribución | ALTA: cita latina mal leída por el OCR, «maturae» por «naturae» (Rudolphi, p. 171) | no |
+| furia-infernal-linneo-1728 | omisión | MEDIA: Solander dice que se extrajo gran parte del gusano; Gilibert afirmó haber hallado otro | no |
+| furia-infernal-linneo-1728 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| megalonyx-jefferson-1797 | omisión | MEDIA: parte de los huesos los aportó un visitante de la cueva (Jefferson, p. 247) | no |
+| megalonyx-jefferson-1797 | atribución | MEDIA: «casi con seguridad» no lo dice la fuente sobre la cueva Haynes (Babcock, 2024) | no |
+| megalonyx-jefferson-1797 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 
 ## Revisión de las fichas 547–556 (19 nov 2026, decisión del dueño)
 

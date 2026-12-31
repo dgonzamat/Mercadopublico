@@ -1,0 +1,164 @@
+{
+  "id": "aa2292-nuevo-mexico-2021",
+  "num": 921,
+  "name": "Vuelo 2292 · un piloto ve pasar un cilindro sobre su avión",
+  "name_en": "Flight 2292 · an airline pilot sees a cylinder pass overhead",
+  "seoTitle": "Vuelo 2292: el cilindro de Nuevo México, 2021",
+  "seoTitle_en": "American 2292: the New Mexico cylinder, 2021",
+  "seoDescription": "En 2021 un piloto de American Airlines avisó de un objeto cilíndrico sobre su avión en Nuevo México. Qué muestran el audio y el radar de la FAA, y qué pudo ser.",
+  "seoDescription_en": "In 2021 an American Airlines pilot reported a cylindrical object over his plane in New Mexico. What the FAA audio and radar show, and what it may have been.",
+  "year_start": 2021,
+  "country": "US",
+  "country_name": "Estados Unidos",
+  "flag": "🇺🇸",
+  "location": {
+    "lat": 36.58,
+    "lng": -103.88,
+    "place": "Noreste de Nuevo México, cerca de Des Moines",
+    "place_en": "Northeastern New Mexico, near Des Moines",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "posterior": {
+    "mundano_natural": 0.7,
+    "humana_clasificada": 0.06,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.2
+  },
+  "probability": 23,
+  "summary": "El 21 de febrero de 2021, un piloto del vuelo 2292 de American Airlines avisó por radio de que algo acababa de pasar por encima de su avión, sobre el noreste de Nuevo México. Dijo que era un objeto largo y cilíndrico, parecido a un misil de crucero y muy rápido. El controlador no tenía nada en la pantalla. El FBI cerró el asunto por falta de competencia. La explicación propuesta es un jet privado que se cruzó más arriba, pero lo hizo ocho minutos antes de la llamada. El caso no está resuelto.",
+  "summary_en": "On February 21, 2021, a pilot on American Airlines Flight 2292 radioed that something had just gone over the top of the plane, above northeastern New Mexico. The pilot described a long, cylindrical object, much like a cruise missile and very fast. The controller had nothing on the screen. The FBI closed the matter for lack of jurisdiction. The explanation on offer is a private jet that crossed higher up, but it did so eight minutes before the call. The case is not resolved.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El vuelo 2292, un Airbus A320, iba de Cincinnati a Phoenix a 36.000 pies de altura, unos 11 kilómetros. Era domingo, poco después del mediodía en Nuevo México. El avión cruzaba una zona poco poblada del noreste del estado, bajo el control del centro de tránsito aéreo de Albuquerque.\n\nA las 12:18 y 31 segundos, según la grabación oficial, el piloto llamó al centro. «¿Tienen por casualidad algo por aquí arriba? Algo acaba de pasar justo por encima de nosotros», preguntó. «Odio decirlo, pero parecía un objeto largo y cilíndrico, casi como una especie de misil de crucero, que se movía muy rápido». El controlador contestó que por desgracia no tenía nada en ese momento. Unos 20 segundos después añadió que vería qué podía averiguar.\n\nLa conversación siguió con otros vuelos, que informaban de turbulencia ligera. En los siete minutos de audio que se publicaron del sector no se oyen más mensajes sobre el objeto. Tampoco se oye nada de ello en las grabaciones publicadas de la llegada a Phoenix, donde el Airbus aterrizó sin novedad.\n\nLo captó desde tierra Steve Douglass, aficionado a escuchar comunicaciones aéreas, que grababa varias frecuencias a la vez. Solo oyó al piloto, porque otra transmisión tapó la respuesta. Dos días después lo contó el medio especializado The War Zone. American Airlines dijo primero que no tenía indicios de que la llamada fuera suya. Tras hablar con la tripulación la confirmó, y remitió las preguntas al FBI. La Administración Federal de Aviación (FAA) declaró que sus controladores no habían visto ningún objeto en la zona.\n\nEl FBI de Albuquerque preguntó a las oficinas de tres sheriffs, y ninguna tenía avisos de objetos caídos. El 2 de marzo cerró el asunto porque no era de su competencia. El polígono de misiles de White Sands, a unos 640 kilómetros, dijo que ese domingo no había hecho pruebas.\n\nTambién se ocupó un oficial de la Fuerza Aérea destinado en la FAA, el teniente coronel Jeffrey Godzik. El 30 de marzo escribió que había terminado su investigación y que enviaría sus conclusiones. Los correos publicados no dicen cuáles fueron. La FAA anunció otros documentos que pertenecían al Departamento de Defensa y dejó en sus manos la decisión de entregarlos.",
+  "whatHappened_en": "Flight 2292, an Airbus A320, was on its way from Cincinnati to Phoenix at 36,000 feet. It was a Sunday, shortly after noon in New Mexico. The plane was crossing a thinly populated part of the state's northeast, under the control of the Albuquerque air traffic center.\n\nAt 12:18 and 31 seconds, by the official recording, the pilot called the center. \"Do you happen to have any targets up here? We just had something go right over the top of us,\" the pilot said. It \"looked like a long cylindrical object that almost looked like a cruise missile type of thing, moving really fast.\" The controller answered that, unfortunately, there was nothing to report right then. About 20 seconds later came a promise to see what could be found.\n\nThe talk moved on to other flights, which reported light turbulence. In the seven minutes of audio released from that sector, nothing more is heard about the object. Nor does it come up in the released recordings of the arrival in Phoenix, where the Airbus landed as normal.\n\nThe call was picked up on the ground by Steve Douglass, a longtime radio monitor who was recording several frequencies at once. He heard only the pilot, because another transmission covered the reply. Two days later the specialist outlet The War Zone broke the story. American Airlines first said it had no indication that the call was from its crew. After speaking with the crew it confirmed the call, and sent further questions to the FBI. The Federal Aviation Administration (FAA) stated that its controllers had not seen any object in the area.\n\nThe FBI in Albuquerque checked with three sheriff's offices, and none had reports of fallen objects. On March 2 it closed the matter as outside its jurisdiction. White Sands Missile Range, about 400 miles away, said it had not been testing that Sunday.\n\nAn Air Force officer assigned to the FAA, Lt. Col. Jeffrey Godzik, looked into it too. On March 30 he wrote that he had finished his investigation and would send his conclusions. The released emails do not say what they were. The FAA mentioned further records that belonged to the Department of Defense and left it to the department to decide on releasing them.",
+  "whyMatters": "El aviso es auténtico y tiene hora exacta. En diciembre de 2024 la FAA entregó al archivo The Black Vault el audio del centro y un video de la pantalla del radar. Ese video permite ver qué tenía delante el controlador desde 71 segundos antes de la llamada.\n\nEn la pantalla no aparece ningún avión rotulado que pase sobre el 2292. El más cercano iba algo más bajo, a su derecha: a unos 30 kilómetros en el momento de la llamada y a unos 15 un minuto después, según un cálculo hecho con la velocidad que muestra el propio video. Eso no cierra la cuestión. El video no cubre los minutos anteriores, y el piloto no precisó cuánto hacía que lo había visto ni a qué altura.\n\nEl investigador Mick West, conocido por buscar explicaciones corrientes a estos avistamientos, propuso un jet privado Learjet 60. Volaba a 41.000 pies, 5.000 por encima, a unos 500 nudos (más de 900 km/h), y con datos públicos de vuelo situó el cruce hacia las 12:10. A lo lejos, sostiene, un avión del que no se distinguen los detalles puede parecer un cilindro.\n\nLa objeción principal es el reloj. Pasaron unos ocho minutos entre ese cruce y la llamada, y el piloto dijo que algo «acababa» de pasar. The War Zone añadió que el jet cruzó por delante, a unas ocho millas, algo habitual para una tripulación. West calculó una distancia menor, de algo más de tres kilómetros. En el foro donde lo analizó, otros participantes tampoco veían claro que un piloto esperara tanto para preguntar.\n\nHay otro detalle en los papeles. El oficial Godzik pidió la repetición del radar entre las 11:40 y las 12:00, con el suceso a las 11:50. La llamada fue a las 12:18, así que ese intervalo no la incluía. Los documentos publicados no aclaran si la petición se corrigió después.\n\nTres años antes, los pilotos de dos aviones habían avisado al mismo centro de algo que les pasó por encima en Arizona, aunque uno de ellos vio una luz o un reflejo, no un cilindro. En octubre de 2017 varios pilotos siguieron con la vista un avión blanco sin identificar entre California y Oregón [[oregon-f15-2017]]. Aquí solo hay una llamada de radio, breve y espontánea, sin entrevista publicada a los pilotos.",
+  "whyMatters_en": "The report is genuine and has an exact time. In December 2024 the FAA gave The Black Vault, a document archive, the center's audio and a video of the radar screen. The video shows what the controller was looking at, starting 71 seconds before the call.\n\nNo labeled aircraft on the screen passes over Flight 2292. The nearest was slightly lower and off to its right: some 19 miles away at the time of the call and about 9 miles a minute later, by a calculation from the speed shown in the video itself. That does not settle the question. The video does not cover the minutes before, and the pilot did not say how long before it had been or how high the object was.\n\nInvestigator Mick West, known for seeking ordinary explanations for such sightings, suggested a private jet, a Learjet 60. It was flying at 41,000 feet, 5,000 feet higher, at about 500 knots (some 575 mph), and he used public flight data to put the crossing at about 12:10. From far off, he argues, a plane whose details cannot be made out can look like a cylinder.\n\nThe main objection is the clock. Some eight minutes went by between that crossing and the call, and the pilot said something had \"just\" gone over. The War Zone added that the jet crossed ahead of the airliner, about eight miles away, a common sight for a crew. West worked out a shorter distance, a little over two miles. On the forum where he analyzed it, other members also doubted that a pilot would wait that long to ask.\n\nThe paperwork holds one more detail. Godzik asked for the radar playback from 11:40 to 12:00, with the event at 11:50. The call came at 12:18, so that window did not include it. The released documents do not say whether the request was corrected later.\n\nThree years earlier, the pilots of two planes had told the same center that something passed over them in Arizona, though one of them saw a light or a reflection, not a cylinder. In October 2017 several pilots kept an unidentified white airplane in sight between California and Oregon [[oregon-f15-2017]]. Here there is only one radio call, short and spontaneous, with no published interview with the pilots.",
+  "evidence": [
+    "Audio del centro de Albuquerque, sector 71 (FAA, entrega de diciembre de 2024): el piloto pregunta por algo que pasó por encima y el controlador responde que no lo tiene",
+    "Video de la pantalla del radar, de las 19:17:20 a las 19:19:35 GMT: el vuelo 2292 va a 36.000 pies y 391 nudos; la llamada empieza a las 19:18:31 GMT, 12:18 en Nuevo México",
+    "Declaración de la FAA, 24 de febrero de 2021: un piloto dijo haber visto un objeto poco después del mediodía; los controladores no vieron ningún objeto en la zona en sus pantallas",
+    "Expediente del FBI, 23 de febrero a 2 de marzo de 2021: consulta a los sheriffs de Las Animas, Union y Colfax, sin avisos de objetos caídos; cierre por falta de competencia. Sitúa el suceso en el noroeste del estado en un párrafo y en el noreste en otro; el correcto es el noreste",
+    "Correos de la FAA, 25 de febrero a 30 de marzo de 2021: encargo al oficial de enlace de la Fuerza Aérea, petición del radar de 18:40 a 19:00 GMT, con la posición 36,58° N, 103,88° O, y aviso de que terminó su investigación",
+    "Datos públicos de vuelo analizados por Mick West: un Learjet 60 a 41.000 pies se cruza con el 2292 hacia las 19:10 GMT. Miró otros dos aviones: un Challenger 350 blanco, también a 41.000 pies, que pasó a 12 millas a la derecha hacia las 19:15, y uno a 35.000 pies hacia las 19:19, que le pareció que no encajaba porque iba por debajo"
+  ],
+  "evidence_en": [
+    "Audio from the Albuquerque center, sector 71 (FAA, December 2024 release): the pilot asks about something that went overhead and the controller answers that there is nothing",
+    "Video of the radar screen, from 19:17:20 to 19:19:35 GMT: Flight 2292 is at 36,000 feet and 391 knots; the call begins at 19:18:31 GMT, 12:18 p.m. in New Mexico",
+    "FAA statement, February 24, 2021: a pilot reported seeing an object shortly after noon; controllers did not see any object in the area on their radarscopes",
+    "FBI file, February 23 to March 2, 2021: inquiries to the Las Animas, Union and Colfax sheriff's offices, with no reports of fallen objects; closed for lack of jurisdiction. One paragraph places the event in the northwest of the state and another in the northeast; northeast is correct",
+    "FAA emails, February 25 to March 30, 2021: tasking of the Air Force liaison officer, request for radar from 18:40 to 19:00 GMT, with the position 36.58° N, 103.88° W, and notice that he had finished his investigation",
+    "Public flight data analyzed by Mick West: a Learjet 60 at 41,000 feet crosses Flight 2292 at about 19:10 GMT. He looked at two other planes: a white Challenger 350, also at 41,000 feet, which passed 12 miles to the right at about 19:15, and one at 35,000 feet at about 19:19, which he thought a poor fit because it was lower"
+  ],
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/aa2292-nuevo-mexico-2021-portada.jpg",
+      "type": "image",
+      "title": "El vuelo 2292 (AAL2292) en el radar durante la llamada",
+      "title_en": "Flight 2292 (AAL2292) on radar during the call",
+      "source": "FAA, video publicado por The Black Vault",
+      "source_en": "FAA, video released through The Black Vault",
+      "license": "Dominio público (gobierno de EE. UU.)",
+      "fallbackUrl": "https://www.theblackvault.com/documentarchive/american-airlines-flight-2292-ufo-encounter-february-21-2021/"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/aa2292-nuevo-mexico-2021-faa.pdf",
+      "type": "pdf",
+      "title": "Radar, carta de navegación y correos de la FAA, febrero y marzo de 2021",
+      "title_en": "FAA radar image, chart and emails, February and March 2021",
+      "description": "Cuatro de las siete páginas que la FAA entregó en julio de 2021: imagen del radar, carta aérea de la zona, correos con el oficial de la Fuerza Aérea y su petición del radar. Se han tapado teléfonos, correos electrónicos y una dirección de oficina.",
+      "description_en": "Four of the seven pages the FAA released in July 2021: radar image, air chart of the area, emails with the Air Force officer and his radar request. Phone numbers, email addresses and an office address have been covered.",
+      "source": "FAA, solicitud 2021-002114, vía The Black Vault",
+      "source_en": "FAA, request 2021-002114, via The Black Vault",
+      "license": "Dominio público (gobierno de EE. UU.)",
+      "fallbackUrl": "https://documents2.theblackvault.com/documents/faa/2021-002114.pdf"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/aa2292-nuevo-mexico-2021-fbi.pdf",
+      "type": "pdf",
+      "title": "Expediente del FBI sobre el vuelo 2292, marzo de 2021",
+      "title_en": "FBI file on Flight 2292, March 2021",
+      "description": "Las cuatro páginas entregadas en junio de 2021 al investigador William Puckett: resumen, consultas a los sheriffs y cierre. El resumen repite casi palabra por palabra la noticia de The War Zone.",
+      "description_en": "The four pages released in June 2021 to researcher William Puckett: summary, inquiries to the sheriffs and closure. The summary repeats The War Zone's story almost word for word.",
+      "source": "FBI, solicitud 1490770-000, vía The Black Vault",
+      "source_en": "FBI, request 1490770-000, via The Black Vault",
+      "license": "Dominio público (gobierno de EE. UU.)",
+      "fallbackUrl": "https://www.theblackvault.com/documentarchive/wp-content/uploads/2021/06/AA2292-WilliamPuckett.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "name": "FAA, audio y video de radar del vuelo 2292, solicitud 2021-002114, publicados por The Black Vault, 18 de diciembre de 2024",
+      "name_en": "FAA, audio and radar video of Flight 2292, request 2021-002114, published by The Black Vault, December 18, 2024",
+      "url": "https://www.theblackvault.com/documentarchive/american-airlines-flight-2292-ufo-encounter-february-21-2021/",
+      "note": "Página con todos los archivos. Hora de la llamada, respuesta del controlador y posición de los aviones.",
+      "note_en": "Page with all the files. Time of the call, controller's reply and position of the aircraft."
+    },
+    {
+      "name": "FAA, documentos de la solicitud 2021-002114, julio de 2021",
+      "name_en": "FAA, records from request 2021-002114, July 2021",
+      "url": "https://documents2.theblackvault.com/documents/faa/2021-002114.pdf",
+      "note": "Imagen del radar, carta aérea y correos.",
+      "note_en": "Radar image, chart and emails."
+    },
+    {
+      "name": "FBI, expediente sobre el vuelo 2292, entregado el 7 de junio de 2021",
+      "name_en": "FBI, file on Flight 2292, released June 7, 2021",
+      "url": "https://www.theblackvault.com/documentarchive/wp-content/uploads/2021/06/AA2292-WilliamPuckett.pdf",
+      "note": "Consultas a los sheriffs y cierre del asunto.",
+      "note_en": "Inquiries to the sheriffs and closure."
+    },
+    {
+      "name": "Tyler Rogoway, «Airliner Encountered Unidentified Fast-Moving Cylindrical Object Over New Mexico», The War Zone, febrero de 2021",
+      "name_en": "Tyler Rogoway, \"Airliner Encountered Unidentified Fast-Moving Cylindrical Object Over New Mexico,\" The War Zone, February 2021",
+      "url": "https://www.twz.com/39367/airbus-encountered-unidentified-fast-moving-cylindrical-object-over-new-mexico",
+      "note": "Primera noticia, con la grabación de Steve Douglass.",
+      "note_en": "First story, with Steve Douglass's recording."
+    },
+    {
+      "name": "Tyler Rogoway, «American Airlines Confirms Encounter With Unidentified Cylindrical Object Over New Mexico», The War Zone, febrero de 2021",
+      "name_en": "Tyler Rogoway, \"American Airlines Confirms Encounter With Unidentified Cylindrical Object Over New Mexico,\" The War Zone, February 2021",
+      "url": "https://www.twz.com/39416/american-airlines-confirms-pilot-report-of-bizarre-cylinder-shaped-object-over-new-mexico",
+      "note": "Las dos respuestas de la compañía.",
+      "note_en": "The airline's two replies."
+    },
+    {
+      "name": "Tyler Rogoway, «FAA Releases Statement On Airliner's Encounter With Unidentified Object Over New Mexico», The War Zone, 24 de febrero de 2021",
+      "name_en": "Tyler Rogoway, \"FAA Releases Statement On Airliner's Encounter With Unidentified Object Over New Mexico,\" The War Zone, February 24, 2021",
+      "url": "https://www.twz.com/39441/faa-releases-statement-on-airliners-encounter-with-unidentified-object-over-new-mexico",
+      "note": "Declaración de la FAA y objeciones a la explicación del Learjet.",
+      "note_en": "FAA statement and objections to the Learjet explanation."
+    },
+    {
+      "name": "Mick West y otros, «A \"cruise missile type of thing\" spotted by AA2292», Metabunk, desde febrero de 2021",
+      "name_en": "Mick West and others, \"A 'cruise missile type of thing' spotted by AA2292,\" Metabunk, from February 2021",
+      "url": "https://www.metabunk.org/threads/a-cruise-missile-type-of-thing-spotted-by-aa2292.11626/",
+      "note": "Learjet 60 como explicación, hora del cruce, distancias y dudas. Recoge la declaración de White Sands a Fox News.",
+      "note_en": "Learjet 60 as the explanation, time of the crossing, distances and doubts. Includes the White Sands statement to Fox News."
+    },
+    {
+      "name": "Tyler Rogoway, «Learjet And Airbus Had Strange Encounter With Mysterious Craft Over Arizona», The War Zone, 8 de marzo de 2018",
+      "name_en": "Tyler Rogoway, \"Learjet And Airbus Had Strange Encounter With Mysterious Craft Over Arizona,\" The War Zone, March 8, 2018",
+      "url": "https://www.twz.com/19095/listen-in-as-a-learjet-and-an-airbus-encounter-a-mystery-craft-high-over-arizona",
+      "note": "El caso parecido de febrero de 2018.",
+      "note_en": "The similar case of February 2018."
+    }
+  ],
+  "classBasis": {
+    "es": "Mick West (Metabunk, 2021) propone un jet privado Learjet 60 que se cruzó con el vuelo 2292 hacia las 12:10, 5.000 pies más arriba y a unos 500 nudos: de lejos, un avión puede parecer un cilindro. En contra, la grabación de la FAA fija la llamada a las 12:18 y el piloto dijo que el objeto acababa de pasar; The War Zone sitúa el jet por delante, a unas ocho millas, y descarta la idea. El piloto no dijo a qué hora lo vio, y el video del radar empieza 71 segundos antes de la llamada, así que no la refuta. No se conoce otra causa propuesta con datos.",
+    "en": "Mick West (Metabunk, 2021) proposes a private jet, a Learjet 60 that crossed Flight 2292 at about 12:10 p.m., 5,000 feet higher and at about 500 knots: from a distance, a plane can look like a cylinder. Against this, the FAA recording fixes the call at 12:18 and the pilot said the object had just gone by; The War Zone puts the jet ahead of the plane, about eight miles off, and rejects the idea. The pilot did not say when it was seen, and the radar video starts 71 seconds before the call, so it does not refute it. There is no other known cause proposed with data.",
+    "source": "Mick West y otros, «A \"cruise missile type of thing\" spotted by AA2292», Metabunk, desde febrero de 2021",
+    "source_en": "Mick West and others, \"A 'cruise missile type of thing' spotted by AA2292,\" Metabunk, from February 2021",
+    "url": "https://www.metabunk.org/threads/a-cruise-missile-type-of-thing-spotted-by-aa2292.11626/"
+  },
+  "evidenceReviewed": "2026-12-31"
+}

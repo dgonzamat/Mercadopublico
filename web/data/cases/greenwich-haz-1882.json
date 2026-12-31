@@ -1,0 +1,129 @@
+{
+ "id": "greenwich-haz-1882",
+ "num": 924,
+ "name": "Greenwich · un haz verdoso en forma de torpedo cruza el cielo",
+ "name_en": "Greenwich · a greenish, torpedo-shaped beam crosses the sky",
+ "seoTitle": "El haz de Greenwich de 1882: un «torpedo» de aurora",
+ "seoTitle_en": "The Greenwich beam of 1882: an auroral \"torpedo\"",
+ "seoDescription": "El 17 de noviembre de 1882 un haz de luz en forma de torpedo cruzó el cielo de Inglaterra en unos dos minutos. El espectroscopio mostró que era aurora boreal.",
+ "seoDescription_en": "On November 17, 1882, a torpedo-shaped beam of light crossed the English sky in about two minutes. The spectroscope showed it was part of an aurora.",
+ "year_start": 1882,
+ "country": "GB",
+ "country_name": "Reino Unido",
+ "flag": "🇬🇧",
+ "location": {
+  "lat": 51.4779,
+  "lng": -0.0015,
+  "place": "Real Observatorio de Greenwich, Londres, Inglaterra",
+  "place_en": "Royal Observatory, Greenwich, London, England",
+  "precision": "exact"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "natural",
+ "objectDetail": "atmosferico",
+ "posterior": {
+  "mundano_natural": 0.97,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.03
+ },
+ "probability": 3,
+ "summary": "Poco después de las seis de la tarde del 17 de noviembre de 1882, un haz de luz verdosa en forma de torpedo salió por el este, pasó junto a la Luna y se puso por el oeste en unos dos minutos. Lo vieron el astrónomo E. W. Maunder, en Greenwich, y observadores de Inglaterra, Holanda y Bélgica, durante una gran aurora boreal. Dos de ellos lo miraron con espectroscopio y hallaron la misma línea verde de la aurora. El especialista J. Rand Capron comparó 26 relatos y concluyó que era parte de ella. Sigue siendo una forma de aurora muy poco común.",
+ "summary_en": "Shortly after 6 p.m. on November 17, 1882, a beam of greenish light shaped like a torpedo rose in the east, passed close to the Moon and set in the west in about two minutes. It was seen by the astronomer E. W. Maunder, at Greenwich, and by observers in England, the Netherlands and Belgium, during a great aurora. Two of them examined it with a spectroscope and found the same green line as in the aurora. The specialist J. Rand Capron compared 26 accounts and concluded that it was part of the display. It remains a very unusual form of aurora.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "prueba",
+   "lead": true,
+   "src": "/pursue/greenwich-haz-1882-portada.jpg",
+   "type": "image",
+   "title": "El haz sobre la Luna, dibujado por Capron, que lo vio",
+   "title_en": "The beam above the Moon, drawn by Capron, who saw it",
+   "description": "Figura 6 de la lámina VII: el paso del haz de este a oeste visto desde el observatorio de Guildown, en Guildford.",
+   "description_en": "Figure 6 of Plate VII: the beam's passage from east to west as seen from Guildown Observatory, in Guildford.",
+   "source": "J. Rand Capron, Philosophical Magazine, mayo de 1883, lámina VII",
+   "source_en": "J. Rand Capron, Philosophical Magazine, May 1883, Plate VII",
+   "license": "Dominio público · impreso de 1883"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/greenwich-haz-1882-capron.pdf",
+   "type": "pdf",
+   "title": "El estudio de Capron con los 26 relatos (en inglés)",
+   "title_en": "Capron's study with the 26 accounts",
+   "description": "Páginas 318 a 338 y lámina VII. Incluye la tabla de observaciones, los espectros, el cálculo de la altura y la discusión de la hipótesis del polvo cósmico.",
+   "description_en": "Pages 318 to 338 and Plate VII. It includes the table of observations, the spectra, the height calculation and the discussion of the cosmic dust hypothesis.",
+   "source": "J. Rand Capron, «The Auroral Beam of November 17, 1882», Philosophical Magazine, serie 5, vol. 15, n.º 95",
+   "source_en": "J. Rand Capron, \"The Auroral Beam of November 17, 1882,\" Philosophical Magazine, series 5, vol. 15, no. 95",
+   "license": "Dominio público · impreso de 1883",
+   "fallbackUrl": "https://zenodo.org/records/1431163"
+  }
+ ],
+ "whatHappened": "El viernes 17 de noviembre de 1882, a las 10:15 de la mañana, las agujas magnéticas del Real Observatorio de Greenwich, en Londres, empezaron a moverse con violencia. Era una tormenta magnética. Las corrientes que circulaban por el suelo dejaron sin servicio buena parte de los telégrafos británicos. En el Sol había una mancha tan grande que se veía sin telescopio.\n\nEl astrónomo Edward Walter Maunder supuso que esa noche habría aurora boreal y subió a la azotea del observatorio. Acertó. Hacia las cinco y media, un resplandor rojizo cubría el noroeste y un rayo rosado con una veta verdosa llegó hasta lo alto del cielo.\n\nCuando el espectáculo parecía calmarse, contó en 1916, apareció de pronto hacia el este-noreste «un gran disco circular de luz verdosa», muy bajo, como si acabara de salir. Avanzó con un movimiento suave y constante. A medida que subía se fue alargando, hasta parecer una elipse muy estirada cuando pasó justo por encima de la Luna. Luego pareció encogerse y se perdió por el oeste.\n\nEl informe del observatorio, firmado tres días después por el astrónomo real, William Christie, da las horas: el haz apareció a las 6:04 y se fue a las 6:05 y 59 segundos. Medía unos 20 grados, el ancho de 40 lunas llenas. Maunder recordaba 30.\n\nUnos 43 kilómetros al suroeste, en Guildford, J. Rand Capron, autor de un libro sobre las auroras, observaba la aurora con un espectroscopio, el aparato que separa la luz en sus colores. Vio pasar el haz, que le pareció de un blanco plateado, y le apuntó el instrumento. La luz mostró la línea verde característica de las auroras. Otro observador, F. W. Cory, de Buckhurst Hill, obtuvo la misma línea en el haz y en la aurora.\n\nLa revista Nature publicó desde el 23 de noviembre numerosas cartas de testigos. Lo compararon con un huso, un torpedo, una lanzadera de telar y dos cometas unidos por la cola. Casi todos hablaron de una luz blanca, blanca verdosa o amarillenta. Algunos lo vieron pasar por encima de la Luna, otros por delante y otros por debajo, según dónde estaban. En Chatham, según otra carta que recogió Capron, William Munro notó que la Luna brillaba a través de él. Cerca de Guildford, dos trabajadores creyeron que llegaba el fin del mundo.\n\nCapron reunió 26 observaciones, varias de Holanda y Bélgica, donde el haz pasó más alto en el cielo y algunos distinguieron una franja oscura en su centro. Como cada observador lo había visto a distinta altura respecto de la Luna, el profesor Alexander Herschel pudo estimar que estaba a unos 214 kilómetros del suelo y que avanzaba a unos 16 kilómetros por segundo. El propio cálculo era aproximado: otros testigos habían propuesto entre 70 y 340 kilómetros.",
+ "whatHappened_en": "At 10:15 on the morning of Friday, November 17, 1882, the magnetic needles at the Royal Observatory, Greenwich, in London, began to swing violently. It was a magnetic storm. Currents running through the ground knocked out much of Britain's telegraph service. On the Sun there was a spot so large that it could be seen without a telescope.\n\nThe astronomer Edward Walter Maunder expected an aurora that night and went up to the observatory's flat roof. He was right. By about 5:30 a rosy glow covered the northwest, and a pink ray with a greenish vein in it shot up to the top of the sky.\n\nWhen the display seemed to be quieting down, he wrote in 1916, \"a great circular disc of greenish light suddenly appeared low down in the E.N.E., as though it had just risen.\" It moved smoothly and steadily. As it climbed it lengthened, until it looked like a very stretched ellipse as it passed just above the Moon. Then it seemed to shrink, and it was lost in the west.\n\nThe observatory's report, signed three days later by the Astronomer Royal, William Christie, gives the times: the beam appeared at 6:04 and was gone at 6:05 and 59 seconds. It was about 20 degrees long, the width of 40 full moons. Maunder remembered 30.\n\nAbout 27 miles to the southwest, in Guildford, J. Rand Capron, the author of a book on auroras, was watching the aurora with a spectroscope, the instrument that splits light into its colors. He saw the beam go by, a silvery white to his eye, and turned the instrument on it. The light showed the green line that is typical of auroras. Another observer, F. W. Cory of Buckhurst Hill, got the same line from the beam and from the aurora.\n\nFrom November 23 the journal Nature printed many letters from witnesses. They compared it to a spindle, a torpedo, a weaver's shuttle and two comets joined at the tail. Nearly all spoke of a white, greenish-white or yellowish light. Some saw it pass above the Moon, others across it and others below it, depending on where they stood. In Chatham, according to another letter that Capron collected, William Munro noticed the Moon shining through it. Near Guildford, two laborers thought the world was coming to an end.\n\nCapron gathered 26 observations, several from the Netherlands and Belgium, where the beam passed higher in the sky and some made out a dark streak at its center. Because each observer had seen it at a different height relative to the Moon, Professor Alexander Herschel was able to estimate that it was about 133 miles above the ground and moving at about 10 miles per second. The figure was a rough one: other witnesses had proposed anything from 44 to 212 miles.",
+ "whyMatters": "Es un caso raro en el que alguien apuntó un instrumento a un objeto extraño mientras pasaba. La línea verde es la firma de la aurora: hoy se sabe que la emite el oxígeno de la alta atmósfera. Un cuerpo sólido iluminado por el Sol habría mostrado otro espectro, y Capron buscó esa señal sin encontrarla.\n\nEl movimiento también encaja. El haz no siguió el camino de las estrellas, sino una línea de este a oeste magnético, la misma que siguen los arcos de aurora. Herschel propuso que era una zona brillante que corría a lo largo de un arco demasiado tenue para verse. Capron y otro testigo tuvieron la impresión de que seguía un camino ya trazado.\n\nHubo otras lecturas. Varios lectores de Nature lo tomaron por un meteoro. El profesor holandés H. J. H. Groneman aceptó que la luz era de aurora, pero la atribuyó a una nube de polvo de meteoros que entraba en la atmósfera. Capron respondió que los meteoros dan otro espectro y recogió la objeción de otro observador: vuelan en cualquier dirección. Maunder añadió que nada se parecía menos a un bólido que aquel avance tranquilo, sin cola ni frente incandescente. Le recordaba más bien a la luz de un reflector que barre una nube.\n\nEn 1953 el astrónomo estadounidense Donald Menzel lo llamó, con ironía, «el gran platillo de 1882» y le dedicó un capítulo. Concluyó que era alguna forma inusual de aurora, aunque admitió que quedaban «muchas lagunas e incertidumbres». La forma compacta, los bordes bastante nítidos y el recorrido de horizonte a horizonte no son los de una aurora común, y Maunder no volvió a ver nada igual.\n\nAquella tormenta le dejó otra huella. La coincidencia entre la gran mancha solar, las agujas y la aurora lo convenció de que el Sol perturba el magnetismo de la Tierra, algo que se tardó más de veinte años en explicar.",
+ "whyMatters_en": "This is a rare case in which someone turned an instrument on a strange object while it was passing. The green line is the signature of an aurora: it is now known to come from oxygen in the upper atmosphere. A solid body lit by the Sun would have shown a different spectrum, and Capron looked for that sign without finding it.\n\nThe motion fits too. The beam did not follow the path of the stars but a line running from magnetic east to west, the same one auroral arches follow. Herschel suggested that it was a bright patch racing along an arch too faint to be seen. Capron and another witness had the impression that it was following a path already laid out.\n\nThere were other views. Several readers of Nature took it for a meteor. The Dutch professor H. J. H. Groneman accepted that the light was auroral but attributed it to a cloud of meteor dust entering the atmosphere. Capron answered that meteors give a different spectrum and repeated an objection made by another observer: they fly in every direction. Maunder added that nothing could be less like a fireball than that steady advance, with no tail and no glowing front. It reminded him more of a searchlight sweeping along a cloud.\n\nIn 1953 the American astronomer Donald Menzel called it, tongue in cheek, \"the great saucer of 1882\" and gave it a chapter. He concluded that it was \"some unusual form of auroral activity,\" though he admitted that there were \"many gaps and uncertainties.\" The compact shape, the fairly sharp edges and the run from horizon to horizon are not those of a common aurora, and Maunder never saw anything like it again.\n\nThat storm marked him in another way. The coincidence of the great sunspot, the needles and the aurora convinced him that the Sun disturbs the Earth's magnetism, something that took more than twenty years to explain.",
+ "evidence": [
+  "Informe de William Christie, astrónomo real, fechado el 20 de noviembre de 1882: «a very brilliant streak of greenish light about 20° long» (una franja muy brillante de luz verdosa de unos 20° de largo) apareció al este-noreste a las 6:04, pasó «a little above the moon» (un poco por encima de la Luna) y desapareció al oeste a las 6:05:59 (Nature, 23 de noviembre de 1882, p. 83).",
+  "Carta de J. Rand Capron, fechada en Guildford el 18 de noviembre, al día siguiente: el haz «was also examined with the spectroscope, but only gave the green line» (también se examinó con el espectroscopio, pero solo dio la línea verde) (Nature, p. 84). En su artículo de 1883 añade un tenue fondo continuo blanco verdoso, sin las líneas oscuras de la luz solar reflejada (p. 324). En diciembre había admitido que ese fondo podía venir de la aurora o del reflejo de la Luna (Nature, 7 de diciembre de 1882, p. 139).",
+  "Segunda observación con espectroscopio: F. W. Cory, de Buckhurst Hill, escribió a la revista Knowledge que el examen «gave the same line for both», la misma línea en el haz y en la aurora (citado por Capron, p. 324).",
+  "Resumen de Capron: naturaleza «auroral»; hora, poco después de las 6; paso, unos 75 segundos de media; tamaño aparente, 27° por 3,5°; dirección, de este a oeste magnético (p. 326).",
+  "Altura: cálculos de unas 133 millas (214 km) según Herschel y Capron, 44 millas (71 km) según Stephen Saxby y 212 millas (341 km) en la primera estimación de H. D. Taylor (pp. 328-332). W. M. Flinders Petrie, que lo situaba a 170 millas o más, sostuvo que era un meteoro y no una aurora (Nature, 21 de diciembre de 1882, p. 173).",
+  "Tormenta magnética: comenzó a las 22:15 del 16 de noviembre en tiempo astronómico, es decir, a las 10:15 de la mañana del 17. Las corrientes en los telégrafos superaron los 52 miliamperios, cinco veces lo normal (Nature, pp. 82-83).",
+  "Maunder, 34 años después: la calidad de la luz y la coincidencia con la tormenta y la aurora «seem to establish its auroral origin» (parecen establecer su origen auroral), aunque «differed very widely in appearance from any other aurora that I have ever seen» (difería mucho de cualquier otra aurora que hubiera visto) (The Observatory, mayo de 1916, p. 214)."
+ ],
+ "evidence_en": [
+  "Report by William Christie, Astronomer Royal, dated November 20, 1882: \"a very brilliant streak of greenish light about 20° long\" appeared in the east-northeast at 6:04, passed \"a little above the moon\" and disappeared in the west at 6:05:59 (Nature, November 23, 1882, p. 83).",
+  "Letter from J. Rand Capron, dated Guildford, November 18, the next day: the beam \"was also examined with the spectroscope, but only gave the green line\" (Nature, p. 84). His 1883 article adds a faint greenish-white continuous background, without the dark lines of reflected sunlight (p. 324). In December he had allowed that this background might be auroral or come from moonlight (Nature, December 7, 1882, p. 139).",
+  "Second spectroscope observation: F. W. Cory, of Buckhurst Hill, wrote to the magazine Knowledge that the examination \"gave the same line for both,\" the beam and the aurora (quoted by Capron, p. 324).",
+  "Capron's summary: character, \"auroral\"; time, a little after 6 p.m.; passage, about 75 seconds on average; apparent size, 27° by 3.5°; direction, magnetic east to west (p. 326).",
+  "Height: calculations of about 133 miles (214 km) by Herschel and Capron, 44 miles (71 km) by Stephen Saxby and 212 miles (341 km) in H. D. Taylor's first estimate (pp. 328-332). W. M. Flinders Petrie, who put it at 170 miles or more, argued that it was a meteor and not an aurora (Nature, December 21, 1882, p. 173).",
+  "Magnetic storm: it began at 22h 15m on November 16 in astronomical time, meaning 10:15 a.m. on November 17. Currents in the telegraph lines exceeded 52 milliamperes, five times the normal level (Nature, pp. 82-83).",
+  "Maunder, 34 years later: the quality of the light and its occurrence during the storm and the aurora \"seem to establish its auroral origin,\" although it \"differed very widely in appearance from any other aurora that I have ever seen\" (The Observatory, May 1916, p. 214)."
+ ],
+ "sources": [
+  {
+   "name": "J. Rand Capron, «The Auroral Beam of November 17, 1882», Philosophical Magazine, serie 5, vol. 15, n.º 95, mayo de 1883, pp. 318-339",
+   "name_en": "J. Rand Capron, \"The Auroral Beam of November 17, 1882,\" Philosophical Magazine, series 5, vol. 15, no. 95, May 1883, pp. 318-339",
+   "url": "https://zenodo.org/records/1431163",
+   "note": "Fuente primaria: la tabla de 26 observaciones, los espectros, la altura y la lámina.",
+   "note_en": "Primary source: the table of 26 observations, the spectra, the height and the plate."
+  },
+  {
+   "name": "Nature, 23 de noviembre de 1882, vol. 27, pp. 82-87: informe del astrónomo real y cartas de testigos",
+   "name_en": "Nature, November 23, 1882, vol. 27, pp. 82-87: report by the Astronomer Royal and letters from witnesses",
+   "url": "https://archive.org/details/sim_nature-uk_1882-11-23_27_682",
+   "note": "Más cartas en los números del 30 de noviembre y del 7 y el 28 de diciembre.",
+   "note_en": "More letters in the issues of November 30 and December 7 and 28."
+  },
+  {
+   "name": "E. Walter Maunder, «A Strange Celestial Visitor», The Observatory, vol. 39, n.º 500, mayo de 1916, pp. 213-215",
+   "name_en": "E. Walter Maunder, \"A Strange Celestial Visitor,\" The Observatory, vol. 39, no. 500, May 1916, pp. 213-215",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1916Obs....39..213M"
+  },
+  {
+   "name": "H. J. H. Groneman, sobre el fenómeno del 17 de noviembre de 1882, Nature, 25 de enero de 1883, vol. 27, pp. 296-298",
+   "name_en": "H. J. H. Groneman, on the phenomenon of November 17, 1882, Nature, January 25, 1883, vol. 27, pp. 296-298",
+   "url": "https://archive.org/details/sim_nature-uk_1883-01-25_27_691",
+   "note": "Recoge las observaciones holandesas de Utrecht y Zonnemaire y propone polvo de meteoros con luz de aurora.",
+   "note_en": "Gives the Dutch observations from Utrecht and Zonnemaire and proposes meteor dust with auroral light."
+  },
+  {
+   "name": "Donald H. Menzel, Flying Saucers (Harvard University Press, 1953), capítulo 7, «The great saucer of 1882», pp. 83-93",
+   "name_en": "Donald H. Menzel, Flying Saucers (Harvard University Press, 1953), chapter 7, \"The great saucer of 1882,\" pp. 83-93",
+   "url": "https://www.metabunk.org/attachments/menzel-the-great-saucer-of-1882-1953-pdf.91559/"
+  }
+ ],
+ "classBasis": {
+  "es": "J. Rand Capron comparó 26 observaciones y clasificó el haz como «auroral». Dos espectroscopios dieron en él la línea verde de la aurora, sin señal de luz solar reflejada, y su trayecto siguió la dirección magnética este-oeste durante una gran tormenta. Maunder (1916) y Menzel (1953) llegaron a la misma conclusión. En contra, varios lectores de Nature lo creyeron un meteoro, y W. M. Flinders Petrie sostuvo que no podía ser una aurora. Groneman propuso una variante: polvo de meteoros con luz de aurora. La forma compacta, los bordes nítidos y el paso de horizonte a horizonte son muy poco comunes y no tienen una explicación detallada aceptada.",
+  "en": "J. Rand Capron compared 26 observations and classed the beam as \"auroral.\" Two spectroscopes showed the green auroral line in it, with no sign of reflected sunlight, and its path followed the magnetic east-west direction during a great storm. Maunder (1916) and Menzel (1953) reached the same conclusion. Against it, several readers of Nature took it for a meteor, and W. M. Flinders Petrie argued that it could not be an aurora. Groneman proposed a variant: meteor dust with auroral light. The compact shape, sharp edges and horizon-to-horizon passage are very unusual and have no accepted detailed explanation.",
+  "source": "J. Rand Capron, «The Auroral Beam of November 17, 1882», Philosophical Magazine, serie 5, vol. 15, n.º 95, mayo de 1883, pp. 318-339",
+  "source_en": "J. Rand Capron, \"The Auroral Beam of November 17, 1882,\" Philosophical Magazine, series 5, vol. 15, no. 95, May 1883, pp. 318-339",
+  "url": "https://zenodo.org/records/1431163"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

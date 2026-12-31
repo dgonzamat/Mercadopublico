@@ -1,0 +1,130 @@
+{
+ "id": "gran-meteoro-1783",
+ "num": 925,
+ "name": "Castillo de Windsor · una bola de fuego se parte en el cielo",
+ "name_en": "Windsor Castle · a ball of fire breaks up in the sky",
+ "seoTitle": "El gran meteoro de 1783, visto desde Windsor",
+ "seoTitle_en": "The great meteor of 1783, seen from Windsor Castle",
+ "seoDescription": "El 18 de agosto de 1783 un bólido cruzó Gran Bretaña de norte a sur y se partió en pedazos. Lo describieron testigos de la Royal Society y lo pintó Paul Sandby.",
+ "seoDescription_en": "On August 18, 1783, a fireball crossed Britain from north to south and broke into pieces. Fellows of the Royal Society described it and Paul Sandby painted it.",
+ "year_start": 1783,
+ "country": "GB",
+ "country_name": "Reino Unido",
+ "flag": "🇬🇧",
+ "location": {
+  "lat": 51.4845,
+  "lng": -0.6035,
+  "place": "Terraza del castillo de Windsor, Inglaterra",
+  "place_en": "Terrace of Windsor Castle, England",
+  "precision": "exact"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "meteoro",
+ "posterior": {
+  "mundano_natural": 0.98,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.02
+ },
+ "probability": 2,
+ "summary": "Hacia las nueve y cuarto de la noche del 18 de agosto de 1783, una bola de fuego cruzó Gran Bretaña desde Escocia hasta el canal de la Mancha. Desde la terraza del castillo de Windsor la vieron el físico Tiberius Cavallo y el artista Thomas Sandby, cuyo hermano Paul la pintó. Era un meteoro muy brillante, de los que hoy se llaman bólidos: se alargó, se partió en varios trozos con cola y se oyó un estruendo diez minutos después. La Royal Society publicó los relatos en 1784, y el médico Charles Blagden calculó una altura de más de 80 km.",
+ "summary_en": "At about a quarter past nine on the night of August 18, 1783, a ball of fire crossed Britain from Scotland to the English Channel. From the terrace of Windsor Castle it was seen by the physicist Tiberius Cavallo and the artist Thomas Sandby, whose brother Paul painted it. It was a very bright meteor, of the kind now called a fireball: it lengthened and broke into several pieces with tails, and a rumble was heard ten minutes later. The Royal Society published the accounts in 1784, and the physician Charles Blagden calculated a height of more than 50 miles.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/gran-meteoro-1783-portada.jpg",
+   "type": "image",
+   "title": "El meteoro en tres momentos, acuarela de Paul Sandby, 1783",
+   "title_en": "The meteor at three moments, watercolor by Paul Sandby, 1783",
+   "description": "De izquierda a derecha, la bola redonda, ovalada y con cola, y los testigos en la terraza del castillo de Windsor. No son tres objetos, sino el mismo en tres momentos.",
+   "description_en": "From left to right, the ball when round, oval and with a tail, and the witnesses on the terrace of Windsor Castle. These are not three objects but the same one at three moments.",
+   "source": "Yale Center for British Art, Paul Mellon Collection, B1993.30.115",
+   "source_en": "Yale Center for British Art, Paul Mellon Collection, B1993.30.115",
+   "license": "Dominio público",
+   "fallbackUrl": "https://collections.britishart.yale.edu/catalog/tms:4107"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/gran-meteoro-1783-relatos.pdf",
+   "type": "pdf",
+   "title": "Los relatos publicados por la Royal Society en 1784 (en inglés)",
+   "title_en": "The accounts published by the Royal Society in 1784",
+   "description": "Cartas de Cavallo, con su dibujo, Aubert, Cooper y Edgeworth (pp. 108-118) y partes del estudio de Charles Blagden sobre los meteoros de 1783 (pp. 201-205, 209-218 y 222-225).",
+   "description_en": "Letters by Cavallo, with his drawing, Aubert, Cooper and Edgeworth (pp. 108-118) and parts of Charles Blagden's study of the meteors of 1783 (pp. 201-205, 209-218 and 222-225).",
+   "source": "Philosophical Transactions of the Royal Society, vol. 74 (1784)",
+   "source_en": "Philosophical Transactions of the Royal Society, vol. 74 (1784)",
+   "license": "Dominio público · impreso de 1784",
+   "fallbackUrl": "https://archive.org/details/philosophicaltr741784roya"
+  }
+ ],
+ "whatHappened": "La noche del lunes 18 de agosto de 1783 era cálida y tranquila en el sur de Inglaterra. En la terraza del castillo de Windsor conversaban el físico Tiberius Cavallo, el médico James Lind, un doctor Lockman, el artista Thomas Sandby y algunas personas más. El cielo estaba despejado, salvo una bruma cerca del horizonte y una nube alargada al noroeste.\n\nPrimero vieron destellos hacia el norte, parecidos a una aurora boreal. Enseguida notaron que salían de un cuerpo luminoso redondeado, casi quieto, de un azul pálido. El reloj de Sandby marcaba las 9:17, aunque Cavallo escribió «unos 25 minutos» después de las nueve. La bola subió un poco, giró hacia el este y avanzó casi paralela al horizonte.\n\nPasó un momento detrás de la nube. Al salir, «su luz era prodigiosa», y todo el paisaje frente a la terraza quedó iluminado. La bola se había vuelto alargada. Le salió una cola y poco después se partió en varios cuerpos pequeños, cada uno con la suya, que siguieron de cerca al principal en la misma dirección. El conjunto desapareció hacia el sureste. Había durado medio minuto o algo menos.\n\nNadie del grupo oyó nada durante el paso, salvo una persona que creyó percibir un crujido de leña ardiendo. Unos diez minutos más tarde, cuando ya se retiraban, sonó un retumbo como de trueno lejano. Cavallo supuso que era la explosión. Con la velocidad del sonido calculó que el objeto había estado a unos 210 kilómetros de Windsor y a unos 90 de altura.\n\nOtros testigos lo vieron desde muy lejos. El astrónomo Alexander Aubert, que volvía a caballo a su observatorio cerca de Londres, anotó las 9:17. William Cooper, arcediano de York, viajaba hacia la costa del noreste, cerca de Hartlepool: la bola le pasó sobre la cabeza «con un zumbido», oyó dos explosiones y los caballos se encogieron de miedo. El inventor Richard Lovell Edgeworth la vio desde Irlanda, muy baja, apagarse y encenderse dos veces.\n\nEl astrónomo Nathaniel Pigott, que cabalgaba cerca de York, la siguió unos veinte segundos. A él no le pareció que la bola se dividiera: vio dispersarse unas chispas de la cola. También oyó un cañonazo muy lejano, nueve o diez minutos después.\n\nEl médico Charles Blagden, elegido al año siguiente secretario de la Royal Society, reunió estos informes con cartas y noticias de los diarios. En febrero de 1784 presentó el recorrido: del mar al norte de Escocia, sobre Perth, Yorkshire y Lincolnshire, hasta cruzar el estrecho de Dover. Se vio también en Bruselas, París y Borgoña. Eran al menos 1.600 kilómetros. La luz era tan azulada que en Bruselas, por contraste, la Luna pareció roja.",
+ "whatHappened_en": "The night of Monday, August 18, 1783, was warm and calm in southern England. On the terrace of Windsor Castle the physicist Tiberius Cavallo was talking with the physician James Lind, a Dr. Lockman, the artist Thomas Sandby and a few other people. The sky was clear except for a haze near the horizon and a long cloud to the northwest.\n\nFirst they saw flashes to the north, much like an aurora. They soon noticed that these came from a roundish glowing body, almost still, of a faint blue. Sandby's watch said 9:17, although Cavallo wrote \"about 25 minutes\" after nine. The ball rose a little, turned toward the east and moved almost parallel to the horizon.\n\nFor a moment it passed behind the cloud. When it came out, \"its light was prodigious,\" and the whole landscape in front of the terrace was lit up. The ball had become oblong. It grew a tail and soon afterward split into several small bodies, each with a tail of its own, that followed close behind the main one in the same direction. The whole group disappeared toward the southeast. It had lasted half a minute or a little less.\n\nNobody in the party heard anything as it passed, except one person who thought there was a crackling like burning wood. About ten minutes later, as they were leaving, there was a rumble like distant thunder. Cavallo supposed it was the explosion. Using the speed of sound, he calculated that the object had been about 130 miles from Windsor and more than 56 miles high.\n\nOther witnesses saw it from far away. The astronomer Alexander Aubert, riding back to his observatory near London, noted the time as 9:17. William Cooper, archdeacon of York, was traveling to the northeast coast, near Hartlepool: the ball passed over his head \"with a buzzing noise,\" he heard two explosions, and the horses shrank with fear. The inventor Richard Lovell Edgeworth saw it from Ireland, very low, go out and light up again twice.\n\nThe astronomer Nathaniel Pigott, on horseback near York, followed it for about 20 seconds. To him the ball did not seem to divide: he saw a few sparks scatter from the tail. He too heard a very distant cannon shot, nine or ten minutes later.\n\nThe physician Charles Blagden, elected secretary of the Royal Society the following year, combined these reports with letters and newspaper items. In February 1784 he presented the route: from the sea north of Scotland, over Perth, Yorkshire and Lincolnshire, to the Strait of Dover. It was also seen in Brussels, Paris and Burgundy. That made at least 1,000 miles. The light was so blue that in Brussels, by contrast, the Moon looked red.",
+ "whyMatters": "No hay misterio sobre lo que fue. El astrónomo Martin Beech, que revisó los relatos en 1989, lo describe como un bólido: un trozo de roca o metal que entra en la atmósfera a gran velocidad, se calienta, brilla y se rompe. El interés está en lo bien que quedó registrado y en lo mucho que costó entenderlo.\n\nBlagden aplicó un método que todavía se usa. Comparó a qué altura sobre el horizonte lo había visto cada persona, y calculó por triángulos la distancia. Casi todas las alturas eran estimaciones a ojo; solo dos se midieron con un instrumento, tomando de referencia un tejado y unos árboles. Obtuvo más de 80 kilómetros de altura y no menos de 32 kilómetros por segundo. Muchos testigos, en cambio, lo creían encima de ellos: Cooper le daba unos 55 metros.\n\nA partir de esos resultados, acertados en lo esencial, llegó a una conclusión equivocada. Descartó que fuera un cuerpo sólido, porque iba demasiado rápido para ser algo que cayera hacia la Tierra y porque cambiaba de forma. Propuso que era electricidad, pariente de la aurora. En su época casi ningún sabio aceptaba que cayeran piedras del cielo. El físico alemán Ernst Chladni defendió ese origen en 1794, y la caída de L'Aigle, en Francia, lo confirmó en 1803.\n\nEl caso muestra también cómo un solo fenómeno puede parecer varias cosas. Unos vieron una bola, otros un cometa, y Blagden recogió comparaciones con barriles, botellas, cometas de papel y renacuajos. Unos lo vieron partirse y otros no. La división en fragmentos que avanzan en fila recuerda la gran procesión de meteoros de 1913 [[meteor-procession-1913]].\n\nQueda un detalle sin cerrar. Varios testigos oyeron un silbido o un crujido mientras el objeto pasaba, cuando el sonido debía tardar minutos en llegar. Blagden lo creyó casi imposible, pero no quiso borrarlo y lo dejó para «futuros observadores». La Sociedad Americana de Meteoros dice que esos sonidos simultáneos siguen sin validarse ni explicarse. Es una duda sobre el ruido, no sobre el meteoro.",
+ "whyMatters_en": "There is no mystery about what it was. The astronomer Martin Beech, who reviewed the accounts in 1989, describes it as a fireball: a piece of rock or metal that enters the atmosphere at high speed, heats up, glows and breaks apart. The interest lies in how well it was recorded and how hard it was to understand.\n\nBlagden applied a method that is still in use. He compared how high above the horizon each person had seen it, and worked out the distance by triangles. Nearly all the heights were estimates by eye; only two were measured with an instrument, using a roof and some trees as markers. He got a height of more than 50 miles and a speed of no less than 20 miles per second. Many witnesses, by contrast, thought it was right above them: Cooper put it at about 60 yards.\n\nFrom those results, largely right, he drew a wrong conclusion. He ruled out a solid body, because it was moving too fast for something falling toward the Earth and because it kept changing shape. He proposed that it was electricity, a relative of the aurora. In his day hardly any scholar accepted that stones fell from the sky. The German physicist Ernst Chladni argued for that origin in 1794, and the fall at L'Aigle, in France, confirmed it in 1803.\n\nThe case also shows how a single phenomenon can look like several things. Some saw a ball, others a comet, and Blagden collected comparisons to barrels, bottles, paper kites and tadpoles. Some saw it break up and others did not. The split into fragments moving in a line recalls the great meteor procession of 1913 [[meteor-procession-1913]].\n\nOne detail remains open. Several witnesses heard a hiss or a crackle while the object was passing, when the sound should have taken minutes to arrive. Blagden thought it all but impossible, yet he would not strike it out and left it \"to be cleared up by future observers.\" The American Meteor Society says such simultaneous sounds have still not been validated or explained. The doubt is about the noise, not about the meteor.",
+ "evidence": [
+  "Tiberius Cavallo, leído en la Royal Society el 15 de enero de 1784: el cuerpo «parted into several small bodies, each having a tail» (se partió en varios cuerpos pequeños, cada uno con cola); duración, medio minuto o algo menos; altura aparente, unos 25° (Philosophical Transactions 74, pp. 108-111 y lámina IV).",
+  "Alexander Aubert, a caballo en el puente de Lewisham: hora, 9:17; giro de unos 136° en diez o doce segundos; soltó varios globos de luz, el último casi tan grande como el cuerpo que quedaba. No recordaba ningún ruido (pp. 112-115).",
+  "William Cooper, carta del 19 de agosto de 1783, al día siguiente: «two great explosions, each equal to the report of a canon carrying a nine-pound ball» (dos grandes explosiones, cada una como el disparo de un cañón de nueve libras) (pp. 116-117).",
+  "Nathaniel Pigott, cerca de York: hora, «about ten o'clock» (hacia las diez), más tarde que la de los demás; duración de casi veinte segundos, contados con la costumbre de un astrónomo; no vio dividirse la bola; altura calculada, unas 40 millas (64 km), menos que la de Blagden (pp. 457-459).",
+  "Altura según Charles Blagden: ocho comparaciones entre lugares distintos dan entre 54 y 60 millas (87 a 97 km), y concluye «more than 50 miles» (más de 80 km) (pp. 211-213).",
+  "Velocidad según Blagden: no menos de 20 millas por segundo (32 km/s), aunque admitió que los cálculos eran «too vague» (demasiado vagos). Tamaño de la bola: casi media milla de ancho (800 m), si se veía tan grande como la Luna; es el tamaño de la luz, no de la roca (pp. 216-218).",
+  "Recorrido trazado por Martin Beech en 1989: entró sobre el mar del Norte, siguió la costa este de Escocia e Inglaterra y se deshizo sobre Francia o, según algunos informes, sobre el norte de Italia. Atribuye a un efecto óptico el desvío que Blagden creyó ver (pp. 130-131)."
+ ],
+ "evidence_en": [
+  "Tiberius Cavallo, read to the Royal Society on January 15, 1784: the body \"parted into several small bodies, each having a tail\"; duration, half a minute or a little less; apparent height, about 25° (Philosophical Transactions 74, pp. 108-111 and Plate IV).",
+  "Alexander Aubert, on horseback at Lewisham bridge: time, 9:17; a sweep of about 136° in ten or twelve seconds; it left behind several globes of light, the last almost as large as the body that remained. He did not recall any noise (pp. 112-115).",
+  "William Cooper, letter of August 19, 1783, the next day: \"two great explosions, each equal to the report of a canon carrying a nine-pound ball\" (pp. 116-117).",
+  "Nathaniel Pigott, near York: time, \"about ten o'clock,\" later than the others gave; a duration of nearly 20 seconds, counted with an astronomer's practice; he did not see the ball divide; calculated height, about 40 miles (64 km), less than Blagden's (pp. 457-459).",
+  "Height according to Charles Blagden: eight comparisons between different places give between 54 and 60 miles (87 to 97 km), and he concludes \"more than 50 miles\" (over 80 km) (pp. 211-213).",
+  "Speed according to Blagden: no less than 20 miles per second (32 km/s), though he admitted that the calculations were \"too vague.\" Size of the ball: almost half a mile across (800 m), if it looked as large as the Moon; this is the size of the light, not of the rock (pp. 216-218).",
+  "Path traced by Martin Beech in 1989: it entered over the North Sea, followed the east coast of Scotland and England and broke up over France or, according to some reports, over northern Italy. He puts the change of course that Blagden thought he saw down to an optical effect (pp. 130-131)."
+ ],
+ "sources": [
+  {
+   "name": "Philosophical Transactions of the Royal Society, vol. 74 (1784): Cavallo, pp. 108-111; Aubert, pp. 112-115; Cooper, pp. 116-117; Edgeworth, p. 118; Pigott, pp. 457-459",
+   "url": "https://archive.org/details/philosophicaltr741784roya",
+   "note": "Fuente primaria: relatos firmados de testigos.",
+   "note_en": "Primary source: signed witness accounts."
+  },
+  {
+   "name": "Charles Blagden, «An Account of some late fiery Meteors; with Observations», Philosophical Transactions 74 (1784), pp. 201-232",
+   "name_en": "Charles Blagden, \"An Account of some late fiery Meteors; with Observations,\" Philosophical Transactions 74 (1784), pp. 201-232",
+   "url": "https://archive.org/details/philosophicaltr741784roya",
+   "note": "Reúne los informes, traza el recorrido y calcula altura, tamaño y velocidad.",
+   "note_en": "Gathers the reports, traces the path and calculates height, size and speed."
+  },
+  {
+   "name": "Martin Beech, «The Great Meteor of 18th August 1783», Journal of the British Astronomical Association 99(3), 1989, pp. 130-134",
+   "name_en": "Martin Beech, \"The Great Meteor of 18th August 1783,\" Journal of the British Astronomical Association 99(3), 1989, pp. 130-134",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1989JBAA...99..130B"
+  },
+  {
+   "name": "Paul Sandby, The Meteor of August 18, 1783, as seen from the East Angle of the North Terrace, Windsor Castle, acuarela, Yale Center for British Art, B1993.30.115",
+   "name_en": "Paul Sandby, The Meteor of August 18, 1783, as seen from the East Angle of the North Terrace, Windsor Castle, watercolor, Yale Center for British Art, B1993.30.115",
+   "url": "https://collections.britishart.yale.edu/catalog/tms:4107"
+  },
+  {
+   "name": "American Meteor Society, preguntas frecuentes sobre bólidos",
+   "name_en": "American Meteor Society, Fireball FAQs",
+   "url": "https://amsmeteors.org/fireballs/faqf/",
+   "note": "Sobre los estruendos que llegan con retraso y los sonidos simultáneos.",
+   "note_en": "On delayed booms and simultaneous sounds."
+  }
+ ],
+ "classBasis": {
+  "es": "Martin Beech (1989) lo identifica como un bólido que entró sobre el mar del Norte y cruzó Escocia e Inglaterra. Lo respaldan los relatos firmados que publicó la Royal Society en 1784: brillo que ilumina el paisaje, cola, rotura en fragmentos, estruendo unos diez minutos después y unas alturas que coinciden desde lugares muy separados. Blagden también lo llamó meteoro, pero creía que era un fenómeno eléctrico.",
+  "en": "Martin Beech (1989) identifies it as a fireball that entered over the North Sea and crossed Scotland and England. The signed accounts the Royal Society published in 1784 support this: brightness that lit up the landscape, a tail, a breakup into fragments, a boom about ten minutes later, and heights that agree from places far apart. Blagden also called it a meteor but believed it was an electrical phenomenon.",
+  "source": "Martin Beech, «The Great Meteor of 18th August 1783», Journal of the British Astronomical Association 99(3), 1989, pp. 130-134",
+  "source_en": "Martin Beech, \"The Great Meteor of 18th August 1783,\" Journal of the British Astronomical Association 99(3), 1989, pp. 130-134",
+  "url": "https://articles.adsabs.harvard.edu/pdf/1989JBAA...99..130B"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

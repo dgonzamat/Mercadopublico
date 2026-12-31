@@ -1,0 +1,127 @@
+{
+ "id": "palermo-ricco-1880",
+ "num": 923,
+ "name": "Palermo · un astrónomo ve cuerpos alados cruzar el Sol",
+ "name_en": "Palermo · an astronomer sees winged bodies cross the Sun",
+ "seoTitle": "Palermo 1880: los cuerpos alados de Riccò eran grullas",
+ "seoTitle_en": "Palermo 1880: Riccò's winged bodies were cranes",
+ "seoDescription": "El 30 de noviembre de 1880 el astrónomo Annibale Riccò vio cuerpos negros cruzar el Sol desde Palermo. Él mismo los identificó como grullas. Su artículo y su dibujo.",
+ "seoDescription_en": "On November 30, 1880, astronomer Annibale Riccò saw black bodies cross the Sun from Palermo. He identified them himself as cranes. His article and his drawing.",
+ "year_start": 1880,
+ "country": "IT",
+ "country_name": "Italia",
+ "flag": "🇮🇹",
+ "location": {
+  "lat": 38.1119,
+  "lng": 13.3533,
+  "place": "Observatorio Astronómico de Palermo, Sicilia, Italia",
+  "place_en": "Palermo Astronomical Observatory, Sicily, Italy",
+  "precision": "exact"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "animal",
+ "objectDetail": "ave",
+ "posterior": {
+  "mundano_natural": 0.97,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.03
+ },
+ "probability": 3,
+ "summary": "El 30 de noviembre de 1880, a las 8:30 de la mañana, el astrónomo Annibale Riccò observaba las manchas del Sol en Palermo cuando un grupo de cuerpos negros cruzó el disco durante seis o siete segundos. Pensó en meteoros, pero al fijarse vio que batían las alas. Dibujó la formación y consultó a zoólogos: eran grullas. Lo publicó en 1887 en la revista L'Astronomie porque su cálculo las ponía a 9.000 metros de altura. Charles Fort citó el caso en 1919 y dejó en duda que fueran aves.",
+ "summary_en": "On November 30, 1880, at 8:30 in the morning, astronomer Annibale Riccò was observing sunspots in Palermo when a group of black bodies crossed the Sun's disk for six or seven seconds. He thought of meteors, but on looking closely he saw them beating their wings. He drew the formation and consulted zoologists: they were cranes. He published it in 1887 in the magazine L'Astronomie because his calculation put them 30,000 feet up. Charles Fort cited the case in 1919 and cast doubt on whether they were birds.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "prueba",
+   "lead": true,
+   "src": "/pursue/palermo-ricco-1880-portada.jpg",
+   "type": "image",
+   "title": "El grupo de grullas ante el Sol, según el dibujo de Riccò",
+   "title_en": "The flock of cranes against the Sun, after Riccò's drawing",
+   "description": "Grabado de 1887: las marcas en V son las aves; las grandes, manchas solares.",
+   "description_en": "Engraving of 1887: the V-shaped marks are the birds; the large ones, sunspots.",
+   "source": "L'Astronomie, tomo VI (París, 1887), fig. 34, p. 67",
+   "source_en": "L'Astronomie, vol. VI (Paris, 1887), fig. 34, p. 67",
+   "license": "Dominio público · impreso de 1887"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/palermo-ricco-1880-articulo.pdf",
+   "type": "pdf",
+   "title": "El artículo de Riccò completo (en francés)",
+   "title_en": "Riccò's complete article (in French)",
+   "description": "Páginas 66 a 68 de L'Astronomie, donde el observador identifica las aves y calcula su altura. La página 67 lleva el grabado, y el artículo termina en la 68 con su firma.",
+   "description_en": "Pages 66 to 68 of L'Astronomie, where the observer identifies the birds and works out their height. Page 67 has the engraving, and the article ends on page 68 with his signature.",
+   "source": "L'Astronomie, tomo VI (París, febrero de 1887), pp. 66–68",
+   "source_en": "L'Astronomie, vol. VI (Paris, February 1887), pp. 66–68",
+   "license": "Dominio público · impreso de 1887"
+  }
+ ],
+ "whatHappened": "Annibale Riccò trabajaba en el observatorio de Palermo, en Sicilia, donde había empezado una serie regular de observaciones del Sol. La mañana del 30 de noviembre de 1880, a las 8:30, hacía su registro diario de las manchas solares. Usaba un anteojo de 9 centímetros de abertura que proyectaba la imagen: el disco del Sol habría medido entero 60 centímetros, aunque el aparato solo mostraba una parte.\n\nEntonces vio pasar despacio por el disco un grupo de pequeños cuerpos negros. Contó después que al principio quedó «muy asombrado» y que creyó tener la suerte de asistir al paso de un enjambre de meteoros. Miró con más atención y comprobó que aquellos cuerpos «tenían alas animadas de un movimiento poco rápido». La aparición duró seis o siete segundos. El grupo ya había avanzado sobre el Sol cuando lo descubrió.\n\nEn cuanto desapareció, Riccò lo dibujó en el mismo papel donde tenía las manchas, en su sitio respecto a ellas. El grabado que se publicó muestra casi cuarenta marcas en forma de V, colocadas en filas que se juntan en un extremo.\n\nLlevó el asunto a varios zoólogos. Por la forma del grupo, la dirección del vuelo y la época del año, le dijeron que eran grullas. También comparó su dibujo con los que había hecho su colega Zona de una bandada de grullas vista a simple vista. Quedó convencido: la observación, escribió, «no deja ninguna duda sobre la naturaleza de los objetos observados».\n\nLo extraño para él era otra cosa. En el Museo Zoológico de Palermo midió la envergadura de las grullas, que pasaba del metro, y tomó un metro para ir sobre seguro. Cada ave ocupaba en el dibujo un milímetro y medio como mucho. De ahí dedujo que estaban a 42 kilómetros de distancia y, como el Sol se hallaba a 12,5 grados sobre el horizonte, a 9.000 metros de altura. Puso un signo de exclamación detrás de la cifra.\n\nPor ese resultado pidió la opinión de los zoólogos antes de publicar. Lo juzgaron muy notable, aunque no imposible. El artículo salió en febrero de 1887, más de seis años después, en la revista francesa L'Astronomie, que se ocupaba entonces de los misteriosos «corpúsculos» que otros observadores veían ante el Sol.",
+ "whatHappened_en": "Annibale Riccò worked at the Palermo observatory, in Sicily, where he had begun a regular series of observations of the Sun. On the morning of November 30, 1880, at 8:30, he was making his daily record of sunspots. He was using a telescope with a 3.5-inch aperture that projected the image: the whole disk of the Sun would have measured two feet across, although the instrument showed only part of it.\n\nThen he saw a group of small black bodies pass slowly over the disk. He later wrote that at first he was \"very astonished\" and believed he had the good luck to be watching a swarm of meteors go by. He looked more carefully and found that the bodies \"had wings moving not very fast.\" The sight lasted six or seven seconds. The group was already well onto the Sun when he noticed it.\n\nAs soon as it was gone, Riccò sketched it on the same sheet where he had drawn the spots, in its place relative to them. The published engraving shows nearly forty V-shaped marks, set in lines that meet at one end.\n\nHe took the matter to several zoologists. From the shape of the group, the direction of flight and the time of year, they told him the bodies were cranes. He also compared his sketch with drawings his colleague Zona had made of a flock of cranes seen with the naked eye. He was convinced: the observation, he wrote, \"leaves no doubt as to the nature of the objects observed.\"\n\nWhat he found strange was something else. At the Zoological Museum in Palermo he measured the wingspan of cranes, which was over one meter (3.3 feet), and used one meter to be on the safe side. Each bird took up a millimeter and a half at most in the sketch. From that he worked out that they were 42 kilometers (26 miles) away and, since the Sun stood 12.5 degrees above the horizon, 9,000 meters (about 30,000 feet) up. He put an exclamation point after the figure.\n\nBecause of that result he asked the zoologists' opinion before publishing. They judged it very remarkable, though not impossible. The article came out in February 1887, more than six years later, in the French magazine L'Astronomie, which at the time was discussing the mysterious \"corpuscles\" other observers were seeing in front of the Sun.",
+ "whyMatters": "La explicación no llegó después ni la puso un escéptico: está en el título del artículo, «Paso de una bandada de grullas ante el disco solar». Riccò lo escribió para resolver una duda, no para plantearla. Advirtió que, con un anteojo menos potente o peor aire, no se habría visto el aleteo. Aun así, dijo, la lentitud bastaba para descartar los meteoros.\n\nEl caso se hizo famoso por el escritor estadounidense Charles Fort, coleccionista de hechos que creía desdeñados por la ciencia. En El libro de los condenados, de 1919, resumió el artículo con las grullas incluidas, pero no dijo que Riccò las daba por seguras ni que había visto moverse las alas. Comparó la formación con la de los aeroplanos y habló de «estos objetos, o seres, o grullas». Sostuvo además que ninguna ave de este mundo podría volar a más de cuatro millas, unos 6.400 metros, sin morir de frío.\n\nEn eso se equivocó. El 29 de noviembre de 1973 un buitre moteado chocó con un avión comercial a 37.000 pies, unos 11.300 metros, sobre Abiyán, en Costa de Marfil. El avión tuvo que apagar un motor y aterrizó sin más problemas. Del buitre quedaron veinte plumas, la mayoría incompletas.\n\nLos 9.000 metros de Riccò, en cambio, son dudosos. Un estudio de 2025 midió grullas en migración sobre el Báltico, casi siempre a unos cientos de metros. Todo su cálculo depende del tamaño de unas marcas de milímetro y medio, dibujadas justo después de una visión de seis o siete segundos. Él mismo reconoció que ese era el único dato inexacto, aunque no creía que el error cambiara la conclusión. No menciona a ningún otro observador que permitiera medir la distancia de otro modo.\n\nQue la altura fuera menor no afecta a la identificación. Si cada marca hubiera debido medir tres milímetros, y no uno y medio, el mismo cálculo daría la mitad de altura. La especie la fijaron los zoólogos por la formación, la dirección y la fecha; que eran aves lo vio el propio astrónomo.\n\nRiccò recordó al empezar que la revista había hablado varias veces de corpúsculos de origen dudoso ante el Sol. Entre esos relatos estaba el del mexicano José Bonilla, quien contó cientos de cuerpos en 1883 [[bonilla-zacatecas-1883]]. Riccò no lo nombró ni afirmó que aquellos fueran también aves. Su caso muestra algo más concreto: un astrónomo experto, con un buen instrumento, pudo tomar una bandada por meteoros hasta que vio las alas.",
+ "whyMatters_en": "The explanation did not come later, nor from a skeptic: it is in the article's title, \"Passage of a flock of cranes before the solar disk.\" Riccò wrote it to settle a question, not to raise one. He noted that with a weaker telescope or poorer air the wingbeats would not have been seen. Even then, he said, the slow movement was enough to rule out meteors.\n\nThe case became famous through the American writer Charles Fort, a collector of facts he believed science had brushed aside. In The Book of the Damned, published in 1919, he summarized the article, cranes included, but did not say that Riccò was certain of them or that he had seen the wings move. He compared the formation to that of airplanes and spoke of \"these objects or beings or cranes.\" He also held that no bird on this earth could fly higher than four miles without freezing to death.\n\nHe was wrong about that. On November 29, 1973, a Rüppell's griffon, a vulture, collided with a commercial aircraft at 37,000 feet over Abidjan, Ivory Coast. The plane had to shut down one engine and landed safely. What remained of the vulture was twenty feathers, most of them partial.\n\nRiccò's 30,000 feet, on the other hand, is doubtful. A 2025 study measured migrating cranes over the Baltic, mostly at a few hundred meters, or under 2,000 feet. His whole calculation rests on the size of marks a millimeter and a half across, drawn right after a sight that lasted six or seven seconds. He admitted himself that this was the one inexact figure, though he did not think the error would change the conclusion. He mentions no second observer who might have allowed the distance to be measured another way.\n\nA lower height would not affect the identification. If each mark should have measured three millimeters rather than one and a half, the same calculation would give half the height. The zoologists settled the species from the formation, the direction and the date; that they were birds, the astronomer saw for himself.\n\nRiccò began by recalling that the magazine had reported several times on corpuscles of doubtful origin in front of the Sun. One of those reports came from the Mexican astronomer José Bonilla, who counted hundreds of bodies in 1883 [[bonilla-zacatecas-1883]]. Riccò did not name him or claim that those were birds too. His case shows something more specific: an expert astronomer with a good instrument could take a flock for meteors until he saw the wings.",
+ "evidence": [
+  "Las alas: «je constatai qu'ils avaient des ailes animées d'un mouvement peu rapide» («comprobé que tenían alas animadas de un movimiento poco rápido»; L'Astronomie, 1887, p. 66).",
+  "La certeza del autor: «l'observation suivante ne laisse aucun doute sur la nature des objets observés» («la observación siguiente no deja ninguna duda sobre la naturaleza de los objetos observados»; p. 66).",
+  "Duración y dirección: seis o siete segundos, «dans la direction N.-N.-E. à S.-S-S.», una abreviatura impresa con error que indica del nornoreste hacia el sur (p. 66).",
+  "Dibujo: hecho al terminar el paso, en el mismo papel de las manchas solares. El tamaño máximo de cada imagen era de un milímetro y medio, 1/400 del diámetro del Sol (pp. 66 y 67, figura 34).",
+  "Cálculo de Riccò: un metro visto bajo un ángulo de 4,9 segundos de arco está a 42 km; con el Sol a 12° 30′ de altura, eso da 9.000 metros (p. 66).",
+  "Charles Fort sitúa la noticia en L'Astronomie, 1887, p. 66, describe dos filas paralelas largas y una corta, y dice que Riccò «pensó en grullas» (The Book of the Damned, 1919, p. 213).",
+  "Altura de las grullas: en el estudio de 2025 sobre el Báltico, las medianas fueron de 251 metros en la costa sueca y 129 en la danesa; los autores citan alturas de alrededor de 1.000 metros con ayuda de corrientes térmicas."
+ ],
+ "evidence_en": [
+  "The wings: \"je constatai qu'ils avaient des ailes animées d'un mouvement peu rapide\" (\"I found that they had wings moving not very fast\"; L'Astronomie, 1887, p. 66).",
+  "The author's certainty: \"l'observation suivante ne laisse aucun doute sur la nature des objets observés\" (\"the following observation leaves no doubt as to the nature of the objects observed\"; p. 66).",
+  "Duration and direction: six or seven seconds, \"dans la direction N.-N.-E. à S.-S-S.,\" a misprinted abbreviation that indicates from north-northeast toward the south (p. 66).",
+  "Sketch: made as soon as the passage ended, on the same sheet as the sunspots. The largest dimension of each image was a millimeter and a half, 1/400 of the Sun's diameter (pp. 66 and 67, figure 34).",
+  "Riccò's calculation: one meter seen under an angle of 4.9 arcseconds is 42 km away; with the Sun 12° 30′ high, that gives 9,000 meters (p. 66).",
+  "Charles Fort cites L'Astronomie, 1887, p. 66, describes two long parallel lines and a shorter one, and says Riccò \"thought of cranes\" (The Book of the Damned, 1919, p. 213).",
+  "Height of cranes: in the 2025 Baltic study, the medians were 251 meters (820 feet) at the Swedish coast and 129 meters (420 feet) at the Danish coast; the authors cite heights of around 1,000 meters with the help of thermals."
+ ],
+ "sources": [
+  {
+   "name": "Annibale Riccò, «Passage d'un essaim de grues devant le disque solaire», L'Astronomie, tomo VI (París, febrero de 1887), pp. 66–68",
+   "name_en": "Annibale Riccò, \"Passage d'un essaim de grues devant le disque solaire,\" L'Astronomie, vol. VI (Paris, February 1887), pp. 66–68",
+   "url": "https://archive.org/details/lastronomierevu00flamgoog",
+   "note": "Fuente primaria. Las citas en español están traducidas del francés para este caso.",
+   "note_en": "Primary source. The English quotations were translated from the French for this case."
+  },
+  {
+   "name": "Charles Fort, The Book of the Damned (Nueva York, 1919), p. 213",
+   "name_en": "Charles Fort, The Book of the Damned (New York, 1919), p. 213",
+   "url": "https://archive.org/details/cu31924012243048"
+  },
+  {
+   "name": "Roxie C. Laybourne, «Collision between a vulture and an aircraft at an altitude of 37,000 feet», The Wilson Bulletin, vol. 86 (1974), p. 461",
+   "name_en": "Roxie C. Laybourne, \"Collision between a vulture and an aircraft at an altitude of 37,000 feet,\" The Wilson Bulletin, vol. 86 (1974), p. 461",
+   "url": "https://archive.org/details/biostor-197665"
+  },
+  {
+   "name": "Henrik Skov y otros, «Flight Altitude of Common Cranes (Grus grus) Crossing the Arkona Basin (Baltic Sea)», Ecology and Evolution, vol. 15 (2025)",
+   "name_en": "Henrik Skov et al., \"Flight Altitude of Common Cranes (Grus grus) Crossing the Arkona Basin (Baltic Sea),\" Ecology and Evolution, vol. 15 (2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700719/"
+  },
+  {
+   "name": "«Riccò, Annibale», Dictionary of Scientific Biography, en Encyclopedia.com",
+   "name_en": "\"Riccò, Annibale,\" Dictionary of Scientific Biography, at Encyclopedia.com",
+   "url": "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/ricco-annibale",
+   "note": "Sus puestos en Palermo y Catania y su trabajo sobre el Sol.",
+   "note_en": "His posts in Palermo and Catania and his work on the Sun."
+  }
+ ],
+ "classBasis": {
+  "es": "El propio observador, Annibale Riccò, tituló su artículo «Paso de una bandada de grullas ante el disco solar» y escribió que no dejaba «ninguna duda» sobre lo que vio. Distinguió el aleteo, dibujó la formación en V y los zoólogos que consultó reconocieron grullas por la forma del grupo, la dirección y la época. En contra solo pesa su cálculo de 9.000 metros de altura, muy superior a la habitual en estas aves; depende del tamaño de unas marcas de milímetro y medio, el dato que él mismo consideró inexacto.",
+  "en": "The observer himself, Annibale Riccò, titled his article \"Passage of a flock of cranes before the solar disk\" and wrote that it left \"no doubt\" about what he saw. He made out the wingbeats, drew the V formation, and the zoologists he consulted recognized cranes from the shape of the group, the direction and the season. The only point against it is his figure of 9,000 meters (30,000 feet), far above the usual height for these birds; it depends on the size of marks a millimeter and a half across, the figure he himself considered inexact.",
+  "source": "Annibale Riccò, «Passage d'un essaim de grues devant le disque solaire», L'Astronomie, tomo VI (París, febrero de 1887), pp. 66–68",
+  "source_en": "Annibale Riccò, \"Passage d'un essaim de grues devant le disque solaire,\" L'Astronomie, vol. VI (Paris, February 1887), pp. 66–68",
+  "url": "https://archive.org/details/lastronomierevu00flamgoog"
+ },
+ "evidenceReviewed": "2026-12-31"
+}
