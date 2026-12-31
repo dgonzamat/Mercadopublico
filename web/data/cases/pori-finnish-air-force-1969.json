@@ -82,16 +82,17 @@
   "evidenceReviewed": "2026-10-03",
   "documents": [
     {
-      "src": "/pursue/pori-finnish-air-force-1969-esquema.png",
-      "src_en": "/pursue/pori-finnish-air-force-1969-esquema-en.png",
+      "src": "/pursue/pori-finnish-air-force-1969-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un piloto fue a ver siete objetos amarillentos, que se alejaron",
-      "title_en": "Illustration · A pilot went to look at seven yellowish objects, which sped away",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Siete objetos redondos sobre el campo de Pori y el Fouga que sube a mirarlos",
+      "title_en": "Recreation · Seven round objects over the Pori airfield and the Fouga climbing to look at them",
+      "description": "El aeropuerto es el de Pori, fotografiado en septiembre de 1969, cinco meses después del suceso; el Fouga es un avión que fue de la Fuerza Aérea finlandesa, fotografiado en 2014.",
+      "description_en": "The airport is Pori, photographed in September 1969, five months after the event; the Fouga is a former Finnish Air Force aircraft, photographed in 2014.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Sven Raita (Museo de Satakunta), Wikimedia Commons; avión, de una foto de MKFI (dominio público), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Sven Raita (Museo de Satakunta), Wikimedia Commons; aircraft, from a photo by MKFI (public domain), Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Porin_lentoaseman_uusi_terminaalirakennus_ja_lennonjohtotorni_1969_(SMK110284-2).jpg"
     }
   ]
 }
