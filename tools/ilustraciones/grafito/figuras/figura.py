@@ -77,6 +77,10 @@ def tablas(o,ancho=.12,largo=1.6,g=.35,sep=.012,rug=.4):
     m=mat(g,rug);nt=m.node_tree;b=next(n for n in nt.nodes if n.type=='BSDF_PRINCIPLED');t=nt.nodes.new('ShaderNodeTexBrick');c=nt.nodes.new('ShaderNodeTexCoord');nt.links.new(c.outputs['Object'],t.inputs['Vector'])
     t.inputs['Color1'].default_value=(g,)*3+(1,);t.inputs['Color2'].default_value=(g*.65,)*3+(1,);t.inputs['Mortar'].default_value=(.02,.02,.02,1);t.inputs['Scale'].default_value=1;t.inputs['Mortar Size'].default_value=sep/2;t.inputs['Brick Width'].default_value=largo;t.inputs['Row Height'].default_value=ancho
     nt.links.new(t.outputs['Color'],b.inputs['Base Color']);o.data.materials.clear();o.data.materials.append(m)
+def mechones(b,g=.10,clump=.85,desorden=.05):
+    """Pelaje en mechones con tono distinto en cada pelo: a grafito se lee como pelo y no como tela."""
+    p=b.particle_systems[0].settings;p.clump_factor=clump;p.clump_shape=-.2;p.roughness_1=.03;p.roughness_1_size=.3;p.roughness_2=desorden;p.root_radius=.6;p.tip_radius=.1
+    m=b.data.materials[p.material-1];nt=m.node_tree;q=next(x for x in nt.nodes if x.type=='BSDF_PRINCIPLED');h=nt.nodes.new('ShaderNodeHairInfo');c=nt.nodes.new('ShaderNodeValToRGB');c.color_ramp.elements[0].color=(g*.2,)*3+(1,);c.color_ramp.elements[1].color=(min(1,g*2.6),)*3+(1,);nt.links.new(h.outputs['Random'],c.inputs[0]);nt.links.new(c.outputs[0],q.inputs['Base Color'])
 def simio(largo=.08,n=14000,g=.11,piel=.22,macro=None):
     """Homínido peludo (Bigfoot y parecidos): cara, manos y pies sin pelo; arco de las cejas y hocico marcados."""
     b,r,P=humano((),None,{**dict(age=.6,weight=.8,muscle=.9,height=.75,proportions=.3),**(macro or{})});W=b.matrix_world;Wi=W.inverted()

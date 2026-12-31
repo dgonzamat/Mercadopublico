@@ -33,14 +33,19 @@ def nancy():
 def bigmuddy():
     limpia();s=suelo(60,300,((.35,6.),(.08,.5)),.14);mancha(s,.06,.22,1.)
     bosque(-26,26,9,34,120,(9,15),'seco',sem=9);bosque(-26,26,14,34,60,(9,15),'copa',sem=11);fondo(38,.01,-4)
-    auto((3.0,1.1,.02),204,.5,'sedan',1968,0)
-    b,r=simio(.13,26000,.10,.16,dict(height=.78))
-    pose(r,{**CAMINA,'spine03':(8,0,0),'upperarm01.L':(-34,24,0),'lowerarm01.L':(-40,0,-10),'upperarm01.R':(-16,-34,0),'head':(-8,0,0),'jaw':(18,0,0)});r.rotation_euler=(0,0,math.radians(32));r.location=(-1.2,3.9,0)
+    auto((2.75,1.5,.02),204,.5,'sedan',1968,0)
+    b,r=simio(.16,7000,.16,.07,dict(height=.85,weight=1.,muscle=1.,proportions=.1))
+    mechones(b,.16)
+
+
+    pose(r,{'upperleg01.L':(-34,3,0),'lowerleg01.L':(30,0,0),'upperleg01.R':(12,-3,0),'lowerleg01.R':(38,0,0),'spine05':(12,0,0),'spine03':(12,0,0),'spine01':(8,0,0),'neck01':(14,0,0),'head':(-26,0,0)})
+    r.rotation_euler=(0,0,math.radians(48));r.location=(-1.1,3.7,0);bpy.context.view_layer.update()
+    c=r.matrix_world@Vector((0,-1,0))-r.matrix_world@Vector((0,0,0));H=_cab(r,'upperarm01.L');alcanza(r,'L',H-c*.22-Vector((0,0,.74)),(0,0,-1),45);H=_cab(r,'upperarm01.R');alcanza(r,'R',H+c*.40-Vector((0,0,.64)),(0,0,-1),45)
     for k,(x,y) in enumerate(((-1.4,7.0),(-1.9,6.3),(-1.2,4.5))):pass
     # faros del auto como única luz
     for x in(1.95,3.1):
-        l=bpy.data.lights.new('f','SPOT');l.energy=150;l.spot_size=1.1;l.spot_blend=.7;q=bpy.data.objects.new('f',l);q.location=(x-.9,-3.0,.9);q.rotation_euler=(Vector((-1.2,3.9,1.2))-q.location).to_track_quat('-Z','Y').to_euler();bpy.context.scene.collection.objects.link(q)
-    luz((58,0,75),1.6,.06);camara((1.0,-3.4,1.55),(-.1,4,1.2),46);saca('bigmuddy.png',1200,860,48,True)
+        l=bpy.data.lights.new('f','SPOT');l.energy=110;l.spot_size=1.1;l.spot_blend=.7;q=bpy.data.objects.new('f',l);q.location=(x-.9,-3.0,.9);q.rotation_euler=(Vector((-1.2,3.9,1.2))-q.location).to_track_quat('-Z','Y').to_euler();bpy.context.scene.collection.objects.link(q)
+    luz((48,0,52),1.5,.10);camara((1.0,-3.4,1.55),(-.35,4,1.1),36);saca('bigmuddy.png',1200,860,48,True)
 def nullarbor():
     limpia();s=suelo(400,200,((.4,20.),),.16,(0,150,-.25));caja((0,150,-.02),(7,340,.04),.05,.9);caja((0,150,.005),(.14,340,.01),.8)
     for i in range(500):

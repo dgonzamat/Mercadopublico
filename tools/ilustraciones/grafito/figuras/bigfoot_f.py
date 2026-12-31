@@ -2,7 +2,7 @@ import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path
 from figura import *
 limpia()
 # disfraz peludo tendido de espaldas dentro del congelador, medio cubierto por el hielo; asoma un pie de goma
-b,r=simio(n=20000,g=.24,piel=.42)
+b,r=simio(.09,9000,.20,.42);mechones(b,.20)
 pose(r,{'upperarm01.L':(4,48,0),'upperarm01.R':(-4,-48,0),'lowerarm01.L':(-22,30,0),'lowerarm01.R':(-46,-55,0),'upperleg01.L':(-8,4,0),'lowerleg01.L':(12,0,0),'upperleg01.R':(-30,0,0),'lowerleg01.R':(26,0,0),'spine03':(8,0,0),'neck01':(6,0,0),'head':(8,0,-36)})
 r.rotation_euler=(math.radians(-90),0,math.radians(90));r.location=(.98,0,.42)      # acostado, cabeza a la izquierda
 W,D,Hh=2.15,.86,.86;t=.07

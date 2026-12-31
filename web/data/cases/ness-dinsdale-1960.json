@@ -68,6 +68,17 @@
   ],
   "documents": [
     {
+      "src": "/pursue/ness-dinsdale-1960-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Dinsdale filma el punto oscuro y su estela desde la carretera de Foyers",
+      "title_en": "Recreation · Dinsdale films the dark spot and its wake from the Foyers road",
+      "description": "El relieve de las orillas es aproximado.",
+      "description_en": "The shape of the shores is approximate.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/ness-dinsdale-1960-foyers.jpg",
@@ -92,17 +103,6 @@
       "source_en": "Joint Air Reconnaissance Intelligence Centre (RAF); scan from the blog The Big Study",
       "license": "Dominio público (Crown Copyright vencido; publicado en 1966)",
       "fallbackUrl": "https://thebiggeststudy.blogspot.com/2011/04/peeking-at-ivans-situ-files.html"
-    },
-    {
-      "src": "/pursue/ness-dinsdale-1960-recreacion.webp",
-      "type": "image",
-      "role": "contexto",
-      "title": "Recreación · Dinsdale filma el punto oscuro y su estela desde la carretera de Foyers",
-      "title_en": "Recreation · Dinsdale films the dark spot and its wake from the Foyers road",
-      "description": "El relieve de las orillas es aproximado.",
-      "description_en": "The shape of the shores is approximate.",
-      "source": "Dibujo de UAP Codex",
-      "source_en": "UAP Codex drawing"
     },
     {
       "role": "documento",
