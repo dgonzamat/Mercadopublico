@@ -75,16 +75,17 @@
   "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "src": "/pursue/west-freugh-1957-esquema.png",
-      "src_en": "/pursue/west-freugh-1957-esquema-en.png",
+      "src": "/pursue/west-freugh-1957-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Tres radares siguieron durante 36 minutos el mismo objeto",
-      "title_en": "Illustration · Three radars tracked the same object for 36 minutes",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Operadores ante la pantalla de radar que muestra un eco grande y casi quieto",
+      "title_en": "Recreation · Operators at the radar screen showing a large, almost stationary echo",
+      "description": "La consola es estadounidense, de 1947-1948, y no de las estaciones escocesas. No se conoce ninguna imagen de aquella pantalla.",
+      "description_en": "The console is American, from 1947–48, not from the Scottish stations. No image of that screen is known.",
+      "source": "Dibujo de UAP Codex a partir de una foto de National Park Service (HABS), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by National Park Service (HABS), Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:GPA-127_PLANNED_POSITION_INDICATOR_SCOPE,_CIRCA_1947-48,_BUILDING_408,_LOOKING_WEST._-_Mill_Valley_Air_Force_Station,_Operations_Building_and_Annex,_East_Ridgecrest_Boulevard,_HABS_CAL,21-MILVA.V,1Z-5.tif"
     }
   ]
 }

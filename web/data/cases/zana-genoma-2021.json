@@ -68,6 +68,17 @@
   ],
   "documents": [
     {
+      "src": "/pursue/zana-genoma-2021-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La expedición de 1975 excava en el cementerio familiar de Tkhina",
+      "title_en": "Recreation · The 1975 expedition digs in the family cemetery at Tkhina",
+      "description": "El bosque es de otro lugar (panorama CC0 de Poly Haven); el aspecto del cementerio y de las lápidas es una suposición.",
+      "description_en": "The woodland is somewhere else (CC0 panorama from Poly Haven); the look of the cemetery and headstones is assumed.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
+    },
+    {
       "role": "prueba",
       "type": "image",
       "src": "/pursue/zana-genoma-2021-pca.jpg",
