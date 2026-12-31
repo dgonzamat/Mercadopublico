@@ -517,6 +517,9 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "enfield-monstruo-1973": "la prensa de 1973 (AP, Reading Eagle) tiene derechos; no se conoce parte policial publicado; Commons sin resultados para «Enfield Monster»; Openverse no respondió por límite de consultas (31 dic 2026)",
+  "big-muddy-murphysboro-1973": "los partes y las fotos de las marcas son de la policía de Murphysboro, sin licencia declarada y con datos de particulares y menores; dibujos de testigos y prensa con derechos; Commons sin resultados; Openverse no respondió por límite de consultas (31 dic 2026)",
+  "dover-demon-1977": "los dibujos de los testigos y la prensa tienen derechos; Commons solo tiene una recreación de un usuario (2023), que no es del suceso; Openverse no respondió por límite de consultas (31 dic 2026)",
   "lake-worth-monstruo-1969": "la foto de Allen Plaster (1969) y las del Fort Worth Star-Telegram tienen derechos; archive.org sin prensa de 1969 sobre el caso; Commons sin resultados para «Greer Island» y «Fort Worth Nature Center», y con límite de consultas para «Lake Worth Monster»; Openverse no dio resultados válidos (31 dic 2026)",
   "hombre-lagarto-scape-ore-1988": "las fotos y dibujos de 1988 son de prensa (The State, USA Today, Sumter Item), con derechos; el expediente del sheriff no se conoce publicado; Commons sin resultados del caso (31 dic 2026)",
   "santo-domingo-los-rios-1978": "las únicas imágenes conocidas son las de Stendek 38 (1979) y las revistas que lo copiaron, con derechos; no se conoce foto, parte oficial ni prensa del suceso; archive.org seco; Commons y Openverse no respondieron por límite de consultas (29 dic 2026)",
@@ -2388,6 +2391,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "capilla-del-monte-1986": "fotos de otros años y de otros casos",
     "tulsa-foto-1965": "fotos de una lámpara hechas en laboratorio, no la del testigo",
     "kerekere-congo-1965": "fotocopia casi ilegible",
+    "solway-firth-spaceman-1964": "el único papel libre trata de otra película (Woomera), no de la foto",
     "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
   };
   const conDibujo = uapCases.filter((c) => (c.documents || []).some(esIlustracion));

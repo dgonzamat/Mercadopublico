@@ -331,4 +331,7 @@ CASOS_D = {
         "Avisó a la policía de un intruso; dos años después habló de seres", "She reported an intruder; two years later she spoke of beings"),
     "santo-domingo-los-rios-1978": (NOCHE, lambda: estrellas(333) + luz(770, 262, 26, AZULADA) + cerro(800, 520, 900, 230, LEJOS) + suelo(510) + casa(210, 560, 280, "#6b6a78") + persona(420, 592, 88, PAPEL) + mujer(465, 592, 100, PAPEL) + "".join(poli([(x, 420), (x + 38, 585), (x - 38, 585)], "#c9c5ba", 'opacity="0.85"') + luz(x, 505, 10, c) for x, c in ((690, AMBAR), (800, "#e07a5f"))) + auto(965, 590, 190, GRIS),
         "Cinco testigos contaron un apagón y dos figuras con luces en la calle", "Five witnesses described a blackout and two figures with lights"),
+    # Su único papel libre trata de otra película (Woomera), no de la foto.
+    "solway-firth-spaceman-1964": (DIA, lambda: nubes(((230, 100), (780, 140))) + cerro(300, 420, 900, 90, "#7d8f9a") + rect(0, 400, W, 60, "#5d8fa6") + rect(0, 450, W, 150, "#8a9a68") + poli([(560, 600), (640, 530), (820, 510), (1080, 480), (1080, 505), (840, 540), (700, 600)], "#5d8fa6") + auto(900, 470, 90, "#53606c") + persona(330, 590, 330, TINTA) + camara(385, 345, 96, PAPEL),
+        "Un bombero halló una figura blanca en la foto de su hija; quizá era su esposa", "A firefighter found a white figure in a photo of his daughter; it may be his wife"),
 }

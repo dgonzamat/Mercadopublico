@@ -109,6 +109,10 @@
     { "id": "tortuga-busco", "group": "lacustres", "es": "Bestia de Busco (Oscar)", "en": "Beast of Busco (Oscar)" },
     { "id": "vaca-marina-steller", "group": "extintos_recientes", "es": "Vaca marina de Steller", "en": "Steller's sea cow" },
     { "id": "loro-nocturno", "group": "lazaro", "es": "Loro nocturno", "en": "Night Parrot" },
-    { "id": "monstruo-lago-worth", "group": "hominidos", "es": "Monstruo del lago Worth (hombre cabra)", "en": "Lake Worth Monster (Goat-Man)" }
+    { "id": "monstruo-lago-worth", "group": "hominidos", "es": "Monstruo del lago Worth (hombre cabra)", "en": "Lake Worth Monster (Goat-Man)" },
+    { "id": "moa", "group": "extintos_recientes", "es": "Moa", "en": "Moa" },
+    { "id": "monstruo-enfield", "group": "extraterrestres", "es": "Monstruo de Enfield", "en": "Enfield Monster" },
+    { "id": "monstruo-big-muddy", "group": "hominidos", "es": "Monstruo del Big Muddy", "en": "Big Muddy Monster" },
+    { "id": "demonio-dover", "group": "extraterrestres", "es": "Demonio de Dover", "en": "Dover Demon" }
   ]
 }

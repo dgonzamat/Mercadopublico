@@ -178,6 +178,8 @@ Duodécima tanda (31 dic 2026), con ficha: Hollywood 1960 (870, archivado por er
 
 Decimotercera tanda (31 dic 2026), con ficha: Carson Sink 1952 (880), Stuttgart, Arkansas 1950 (881, `1950-03-9614373`), Albuquerque 1951 (882), Griffiss 1960 (883, ensayo Shotput 3 del globo Echo), Canberra 1964 (884) y Huacalera 1957 (885, `1957-11-6782580-Argentina`). Los expedientes de archive.org de Carson Sink, Albuquerque, Griffiss y Canberra dejan leer datos personales y no se enlazan. Vistos y en reserva: Mountain Home 1949 (`1949-07-6310669`), Tooma 1954, Venado Tuerto 1963 y Pinecastle/Ocala 1978.
 
+Decimocuarta tanda (31 dic 2026), con ficha: Edwards 1957 (890), Mountain Home 1949 (891), Eureka y Las Vegas 1962 (892), Solway Firth 1964 (893), Tombaugh en Las Cruces 1949 (894) y Pinecastle 1978 (895). Los expedientes de Edwards y Mountain Home dejan leer datos personales y no se enlazan. Venado Tuerto 1963 sale de la reserva porque ya tiene ficha (682, `monte-maiz-1963`). En reserva: Tooma 1954; Kera 1972 solo tiene fuentes débiles.
+
 El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 325 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Rapid City (1947), Shreveport (1947), Ellenton (1952, `9613233`), mar del Japón (1952, `6310666`), Hungnam (oct 1952, `6383829`), Marrakech (ago 1952, `8771743`) y Shemya (1949, `6792974`).
 
 ## Barrido diario del 22 dic 2026

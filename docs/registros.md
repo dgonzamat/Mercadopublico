@@ -251,6 +251,16 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 - **Stuttgart 1950**: el informe tacha el nombre del interrogado y la ficha no lo empareja con los de la prensa. El dibujo del Informe Especial n.º 14 circula atribuido a Adams, pero lo hicieron los autores (p. 91). El diario de Memphis imprime domicilios: se cita sin enlace.
 - **Carson Sink, Albuquerque, Griffiss y Canberra**: los originales de archive.org dejan leer datos personales; se aloja un extracto tapado y no se enlaza el original.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 28 (31 dic 2026)
+
+- **Solway Firth 1964**: la foto tiene derechos (Templeton) y en Wikipedia es de uso local, no libre; archive.org sin copia libre. Commons y Openverse limitaron la consulta. Abre con un dibujo; DEFE 24/1984/1 (licencia OGL) trata de la película de Woomera, no de la foto. DEFE 24/1983/1 no se halló en abierto.
+- **Enfield 1973**: la prensa de 1973 (AP, Reading Eagle) tiene derechos; no se conoce parte policial publicado; Commons sin resultados para «Enfield Monster»; Openverse no respondió. La crónica de Fate y el artículo de Wikipedia nombran a un menor: se citan sin enlace.
+- **Big Muddy 1973**: los partes y las fotos de las marcas son de la policía de Murphysboro, sin licencia declarada y con datos de particulares y menores: no se alojan ni se enlazan. Commons sin resultados; Openverse no respondió.
+- **Dover 1977**: los dibujos de los testigos y la prensa tienen derechos; Commons solo tiene una recreación de un usuario (2023), que no es del suceso.
+- **Moa de Craigieburn 1993**: la foto de Freaney tiene derechos y no se aloja; abre con una lámina de Rothschild (1907), de contexto. Papers Past bloqueó la consulta y no se evadió.
+- **Tombaugh 1949**: las cartas de 1956 a 1966 muestran domicilios y teléfonos: se citan sin enlace. El cuestionario de 1953 se aloja tapado.
+- **Edwards 1957 y Mountain Home 1949**: los originales de archive.org dejan leer datos personales; se aloja un extracto tapado. El piloto de Mountain Home pidió que no se publicara su nombre: no se enlazan los catálogos que lo dan.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
