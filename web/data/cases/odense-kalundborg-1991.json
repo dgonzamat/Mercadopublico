@@ -92,7 +92,21 @@
   },
   "documents": [
     {
+      "src": "/pursue/odense-kalundborg-1991-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La luz amarilla y su rastro de humo, vistos desde la costa de Kalundborg",
+      "title_en": "Recreation · The yellow light and its smoke trail, seen from the Kalundborg coast",
+      "description": "El testigo estaba en una playa a 10 km al sur de la ciudad; el dibujo muestra Kalundborg al fondo para situar el lugar.",
+      "description_en": "The witness was on a beach 10 km south of the town; the drawing shows Kalundborg in the background to place the scene.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Lcl, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Lcl, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Hærvigen_med_Vor_Frue_Kirke_i_baggrunden_-_Kalundborg.jpg"
+    },
+    {
       "role": "documento",
+      "lead": false,
       "src": "/pursue/odense-kalundborg-1991-portada.jpg",
       "type": "image",
       "title": "La noticia checoslovaca sobre esa misma noche",

@@ -68,6 +68,17 @@
   ],
   "documents": [
     {
+      "src": "/pursue/mokele-mbembe-agnagna-1983-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El animal del lago Tele, según el relato de Agnagna",
+      "title_en": "Recreation · The animal of Lake Tele, as Agnagna described it",
+      "description": "La figura del animal sigue su descripción: lomo ancho, cuello largo y cabeza pequeña. No hay foto que la confirme.",
+      "description_en": "The animal follows his description: a broad back, a long neck and a small head. No photo confirms it.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
+    },
+    {
       "role": "documento",
       "src": "https://archive.org/details/The-ISC-Journal-Collection",
       "type": "link",

@@ -69,6 +69,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/ness-policia-1938-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Peter Kent anuncia en Fort Augustus que volverá a cazar al monstruo",
+      "title_en": "Recreation · Peter Kent tells the Fort Augustus constable he will return to hunt the monster",
+      "description": "Que hablaran a la orilla del lago es una suposición. Los rostros son inventados.",
+      "description_en": "That they spoke on the lakeshore is an assumption. The faces are invented.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Giorgio Galeotti, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Giorgio Galeotti, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Loch_Ness_-_Fort_Augustus,_Scotland,_UK_-_May_13,_1989_01.jpg"
+    },
+    {
       "role": "documento",
       "type": "link",
       "src": "https://scottisharchivesforschools.org/naturalScotland/Nessie.asp",
