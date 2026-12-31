@@ -95,16 +95,15 @@
       "source_en": "La Gaceta (Tucumán), copy reproduced on Factor el Blog (Alejandro Agostinelli)"
     },
     {
-      "src": "/pursue/trancas-1963-esquema.png",
-      "src_en": "/pursue/trancas-1963-esquema-en.png",
+      "src": "/pursue/trancas-1963-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la finca de los Moreno y los objetos junto a las vías",
-      "title_en": "Illustration · the Moreno farm and the objects by the railway",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Las mujeres ven desde la galería el objeto sobre el portón",
+      "title_en": "Recreation · From the gallery, the women see the object above the gate",
+      "description": "La casa, el jardín y la forma de los objetos lejanos son una suposición.",
+      "description_en": "The house, the garden and the shape of the distant objects are assumed.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "misidSubtype": "luces_tierra",

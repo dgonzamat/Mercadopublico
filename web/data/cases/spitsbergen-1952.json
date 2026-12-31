@@ -81,16 +81,17 @@
   "evidenceReviewed": "2026-11-10",
   "documents": [
     {
-      "src": "/pursue/spitsbergen-1952-esquema.png",
-      "src_en": "/pursue/spitsbergen-1952-esquema-en.png",
+      "src": "/pursue/spitsbergen-1952-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un diario publicó que hallaron un platillo en el Ártico; no hay pruebas",
-      "title_en": "Illustration · A newspaper said a saucer was found in the Arctic; there is no proof",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El disco de 46 toberas en la nieve, según el diario de 1952",
+      "title_en": "Recreation · The disc with 46 jets in the snow, according to the 1952 newspaper",
+      "description": "La Fuerza Aérea noruega desmintió el hallazgo. Las montañas son del sur de Spitsbergen, no del lugar que cita el diario.",
+      "description_en": "The Norwegian Air Force denied the find. The mountains are in southern Spitsbergen, not at the place the newspaper names.",
+      "source": "Dibujo de UAP Codex a partir de una foto de David Stanley, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by David Stanley, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Sør-Spitsbergen_National_Park_(52491160744).jpg"
     }
   ]
 }
