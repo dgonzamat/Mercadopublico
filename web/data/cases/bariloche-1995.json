@@ -130,16 +130,17 @@
       "page": 21
     },
     {
-      "src": "/pursue/bariloche-1995-esquema.png",
-      "src_en": "/pursue/bariloche-1995-esquema-en.png",
+      "src": "/pursue/bariloche-1995-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · La tripulación avisó de un objeto a su derecha, en pleno apagón",
-      "title_en": "Illustration · The crew reported an object on their right, during a blackout",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El objeto luminoso a la derecha del Boeing 727, sobre Bariloche a oscuras",
+      "title_en": "Recreation · The luminous object to the right of the Boeing 727, over a blacked-out Bariloche",
+      "description": "Dibujo según el relato de la tripulación. El avión parte de una foto de otro Boeing 727-200, sin los colores de su aerolínea; el lago y la cordillera son figurados.",
+      "description_en": "Drawn from the crew's account. The aircraft comes from a photo of another Boeing 727-200, without its airline's colors; the lake and the mountains are imagined.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Iberia Airlines y Altair78, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Iberia Airlines y Altair78, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Iberia_Boeing_727-200_EC-DCC.jpg"
     }
   ]
 }
