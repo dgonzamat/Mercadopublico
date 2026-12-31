@@ -43,7 +43,7 @@ const err = (where, msg) => errors.push(`${where}: ${msg}`);
 // ningún render lo leía, y el validador daba verde. Una clave nueva se añade
 // aquí y en lib/types.ts a la vez, junto con quien la lee.
 const SUB_KEYS = {
-  location: ["lat", "lng", "place", "place_en", "precision"],
+  location: ["lat", "lng", "place", "place_en", "precision", "region"],
   documents: ["role", "lead", "src", "src_en", "type", "title", "title_en", "description", "description_en", "source", "source_en", "license", "fallbackUrl", "page"],
   sources: ["name", "name_en", "url", "note", "note_en"],
   primaryDocument: ["role", "lead", "url", "alt", "alt_en", "caption", "caption_en", "source", "source_en", "license", "href"],
@@ -499,6 +499,12 @@ for (const file of caseFiles) {
       err(w, "location (0,0) — coordenadas placeholder (null island); usar el ancla terrestre real");
     if (!["exact", "approx", "none"].includes(c.location.precision))
       err(w, `location.precision debe ser exact, approx o none (es ${JSON.stringify(c.location.precision)})`);
+    const reg = c.location.region;
+    if (reg !== undefined) {
+      if (c.location.precision !== "none") err(w, "location.region solo va con precision «none» (el lugar exacto no se conoce)");
+      if (!isStr(reg?.name) || !isStr(reg?.name_en)) err(w, "location.region necesita name y name_en");
+      if (!(isArr(reg?.areas) && reg.areas.length) && !isNum(reg?.km)) err(w, "location.region necesita areas (países o estados) o km (mar)");
+    }
     if (!isStr(c.location.place_en))
       err(w, "location.place_en obligatorio (string): el sitio es inglés-primario");
   }

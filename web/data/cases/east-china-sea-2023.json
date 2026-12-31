@@ -12,7 +12,8 @@
     "lng": 125.0,
     "place": "Mar de China Oriental (ubicación exacta no revelada)",
     "place_en": "East China Sea (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Mar de China Oriental", "name_en": "East China Sea", "km": 900}
   },
   "tier": "A",
   "probability": 34,

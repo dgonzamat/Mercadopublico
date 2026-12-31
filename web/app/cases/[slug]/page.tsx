@@ -528,6 +528,7 @@ export async function CaseDetailPage(
                     >
                       {linkCaseRefs(para, NAME_BY_SLUG_ES, CRYPTID_IDS)}
                     </p>
+                    {i === 0 && <RegionMap id={c.id} location={c.location} locale={locale} />}
                   </div>
                 ))}
               </div>
@@ -537,8 +538,8 @@ export async function CaseDetailPage(
               {locale === "en" && c.whatHappened_en && (
                 <div lang="en" data-lang="en" className="space-y-8">
                   {c.whatHappened_en.split("\n\n").map((para, i) => (
+                    <div key={i} className="space-y-8">
                     <p
-                      key={i}
                       className={
                         i === 0
                           ? "text-lg leading-relaxed text-text first-letter:float-left first-letter:mr-3 first-letter:mt-2 first-letter:font-display first-letter:text-7xl first-letter:font-medium first-letter:leading-[0.85] first-letter:text-accent md:text-xl md:first-letter:text-8xl"
@@ -547,13 +548,18 @@ export async function CaseDetailPage(
                     >
                       {linkCaseRefs(para, NAME_BY_SLUG_EN, CRYPTID_IDS)}
                     </p>
+                    {i === 0 && <RegionMap id={c.id} location={c.location} locale={locale} />}
+                    </div>
                   ))}
                 </div>
               )}
             </div>
           )}
 
-          <RegionMap id={c.id} location={c.location} locale={locale} />
+          {/* Sin relato en este idioma, el mapa no tiene primer párrafo al que seguir. */}
+          {!(locale === "es" ? c.whatHappened : c.whatHappened && c.whatHappened_en) && (
+            <RegionMap id={c.id} location={c.location} locale={locale} />
+          )}
 
           {c.whyMatters && (
             <div className="space-y-8">

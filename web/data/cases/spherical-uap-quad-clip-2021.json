@@ -16,7 +16,8 @@
     "lng": 54,
     "place": "Área del Comando Central de EE. UU. (ubicación no revelada)",
     "place_en": "U.S. Central Command area (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Área de CENTCOM", "name_en": "CENTCOM area", "areas": ["Iraq", "Iran", "Syria", "Jordan", "Saudi Arabia", "Kuwait", "Bahrain", "Qatar", "United Arab Emirates", "Oman", "Yemen", "Lebanon", "Egypt", "Afghanistan", "Pakistan", "Kazakhstan", "Kyrgyzstan", "Tajikistan", "Turkmenistan", "Uzbekistan"]}
   },
   "tier": "B",
   "epistemicStatus": "documented",

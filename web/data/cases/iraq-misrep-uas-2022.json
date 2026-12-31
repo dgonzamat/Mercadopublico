@@ -13,7 +13,8 @@
     "lng": 43.5,
     "place": "Irak (ubicación exacta no revelada)",
     "place_en": "Iraq (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Irak", "name_en": "Iraq", "areas": ["Iraq"]}
   },
   "tier": "S",
   "epistemicStatus": "documented",

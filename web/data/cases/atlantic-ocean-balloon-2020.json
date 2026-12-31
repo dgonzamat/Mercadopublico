@@ -16,7 +16,8 @@
     "lng": -65,
     "place": "Océano Atlántico (ubicación exacta no revelada)",
     "place_en": "Atlantic Ocean (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Océano Atlántico", "name_en": "Atlantic Ocean", "km": 4000}
   },
   "tier": "A",
   "epistemicStatus": "documented",

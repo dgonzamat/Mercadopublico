@@ -16,7 +16,8 @@
     "lng": -96,
     "place": "Rutas aéreas sobre EE. UU. y el Atlántico Norte",
     "place_en": "Air routes over the U.S. and the North Atlantic",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Estados Unidos", "name_en": "United States", "areas": ["United States of America"]}
   },
   "tier": "B",
   "epistemicStatus": "documented",

@@ -15,7 +15,8 @@
     "lng": 125,
     "place": "Región del Indo-Pacífico (ubicación no revelada)",
     "place_en": "Indo-Pacific region (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Indo-Pacífico", "name_en": "Indo-Pacific", "km": 5500}
   },
   "tier": "B",
   "epistemicStatus": "documented",

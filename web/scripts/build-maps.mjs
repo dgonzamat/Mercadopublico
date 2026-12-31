@@ -3,7 +3,8 @@
 // prebuild tras build-cases; escribe en public/maps/{es,en}/<id>.svg (gitignored).
 //
 // Respeta location.precision (16 nov 2026): «exact» dibuja el punto, «approx»
-// una zona sin punto, «none» no genera mapa. La sonda E61 de audit-consistency
+// una zona sin punto, «none» no genera mapa salvo que la ficha traiga
+// `location.region`: entonces muestra la región entera, sin punto. La sonda E61 de audit-consistency
 // vigila que la precisión case con lo que dice el lugar.
 //
 // Contornos y fronteras: Natural Earth 1:50m vía world-atlas (dominio público).
@@ -14,7 +15,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { createRequire } from "module";
-import { geoAzimuthalEqualArea, geoOrthographic, geoPath, geoCircle, geoDistance, geoGraticule10, geoBounds } from "d3-geo";
+import { geoAzimuthalEqualArea, geoOrthographic, geoPath, geoCircle, geoDistance, geoGraticule10, geoBounds, geoArea, geoCentroid } from "d3-geo";
 import { feature, mesh } from "topojson-client";
 
 const require = createRequire(import.meta.url);
@@ -34,6 +35,7 @@ const usTopo = require("us-atlas/states-10m.json");
 // ordenadas por importancia. Sitúan al lector sin pedir teselas a nadie.
 const CITIES = require("./data/ne-populated-places.json").rows;
 const MAX_CITIES = 6;
+const NOT_CONTIGUOUS = new Set(["Alaska", "Hawaii", "Puerto Rico", "Guam", "American Samoa", "United States Virgin Islands", "Commonwealth of the Northern Mariana Islands"]);
 const usStates = feature(usTopo, usTopo.objects.states).features;
 const usStateLines = mesh(usTopo, usTopo.objects.states, (a, b) => a !== b);
 const STATE_ES = { "New Mexico": "Nuevo México", "New York": "Nueva York", "New Jersey": "Nueva Jersey", "New Hampshire": "Nuevo Hampshire", "North Carolina": "Carolina del Norte", "South Carolina": "Carolina del Sur", "North Dakota": "Dakota del Norte", "South Dakota": "Dakota del Sur", Pennsylvania: "Pensilvania", Hawaii: "Hawái", Louisiana: "Luisiana", Mississippi: "Misisipi", Missouri: "Misuri", Oregon: "Oregón", "West Virginia": "Virginia Occidental", Michigan: "Míchigan", "District of Columbia": "Distrito de Columbia" };
@@ -53,7 +55,9 @@ const near = (bbox, lat, lng, padDeg) => {
 };
 
 const geoSrc = fs.readFileSync(path.join(ROOT, "lib/i18n-geo.ts"), "utf8");
-const EN_TO_ES = { "United States of America": "Estados Unidos", "Dem. Rep. Congo": "R. D. del Congo" };
+const EN_TO_ES = { "United States of America": "Estados Unidos", "Dem. Rep. Congo": "R. D. del Congo",
+  // Vecinos sin ficha propia, que no están en i18n-geo y salían en inglés (31 dic 2026).
+  Jordan: "Jordania", Azerbaijan: "Azerbaiyán", Belarus: "Bielorrusia", Cameroon: "Camerún", Croatia: "Croacia", Slovenia: "Eslovenia", Slovakia: "Eslovaquia", Czechia: "Chequia", Lithuania: "Lituania", Latvia: "Letonia", Turkmenistan: "Turkmenistán", Tajikistan: "Tayikistán", Kyrgyzstan: "Kirguistán", Qatar: "Catar", "S. Sudan": "Sudán del Sur", "W. Sahara": "Sahara Occidental", "Bosnia and Herz.": "Bosnia y Herz.", "Dominican Rep.": "Rep. Dominicana", "Central African Rep.": "Rep. Centroafricana", "Côte d'Ivoire": "Costa de Marfil", "Eq. Guinea": "Guinea Ecuatorial", Gabon: "Gabón", Botswana: "Botsuana", Cambodia: "Camboya", Macedonia: "Macedonia del Norte" };
 for (const m of geoSrc.matchAll(/^\s*(?:"([^"]+)"|([\p{L} .]+)):\s*"([^"]+)",/gmu)) EN_TO_ES[m[3]] ??= m[1] ?? m[2];
 if (Object.keys(EN_TO_ES).length < 50) {
   console.error("build-maps: el diccionario de países de lib/i18n-geo.ts rindió menos de 50 entradas");
@@ -252,14 +256,99 @@ ${label}
 `;
 }
 
+// Mapa de una región sin punto (31 dic 2026): la fuente no da el lugar exacto,
+// pero sí el estado, el país o el mar. Sombrea las áreas; un mar solo se encuadra
+// y se rotula. A más de 1.500 km de radio usa el contorno 1:110m, que pesa menos.
+const countries110 = feature(world110, world110.objects.countries).features;
+const borders110 = mesh(world110, world110.objects.countries, (a, b) => a !== b);
+const areaKm = (f) => geoArea(f) * R_EARTH * R_EARTH;
+function wideMap(c, locale) {
+  const { lat, lng, region } = c.location;
+  // Contiguos: Alaska y Hawái llevarían el encuadre de «Estados Unidos» al Pacífico.
+  const shapes = (region.areas ?? []).flatMap((name) => {
+    if (name === "United States of America") return usStates.filter((f) => !NOT_CONTIGUOUS.has(f.properties.name));
+    const f = usStates.find((s) => s.properties.name === name) ?? countries.find((s) => s.properties.name === name);
+    if (!f) throw new Error(`build-maps: ${c.id}: región desconocida «${name}»`);
+    if (f.geometry.type !== "MultiPolygon") return [f];
+    // Sin los territorios lejanos (la Guayana Francesa agrandaba el mapa de Francia).
+    const parts = f.geometry.coordinates.map((coordinates) => ({ type: "Feature", properties: f.properties, geometry: { type: "Polygon", coordinates } }));
+    const main = parts.reduce((a, b) => (areaKm(b) > areaKm(a) ? b : a));
+    return parts.filter((q) => geoDistance(geoCentroid(q), geoCentroid(main)) * R_EARTH < 1500);
+  });
+  const fc = { type: "FeatureCollection", features: shapes };
+  const center = shapes.length && !region.km ? geoCentroid(fc) : [lng, lat];
+  const proj = geoAzimuthalEqualArea().rotate([-center[0], -center[1]]);
+  if (region.km) proj.fitExtent([[0, 0], [W, H]], geoCircle().center(center).radius((region.km / R_EARTH) * (180 / Math.PI))());
+  else proj.fitExtent([[60, 45], [W - 110, H - 45]], fc);
+  const kmPx = R_EARTH / proj.scale();
+  // Un estado solo no dice dónde está: al menos 300 km de radio.
+  if (kmPx * (H / 2) < 300) proj.scale(proj.scale() * ((kmPx * (H / 2)) / 300)).translate([W / 2, H / 2]);
+  proj.clipExtent([[-2, -2], [W + 2, H + 2]]);
+  if (region.km) proj.clipAngle(89);
+  const p = geoPath(proj).digits(0);
+  const pxKm = proj.scale() / R_EARTH;
+  const big = H / 2 / pxKm > 1500;
+  const barKm = [2000, 1000, 500, 250, 200, 100, 50].find((k) => k * pxKm <= W * 0.18) ?? 50;
+  const barPx = barKm * pxKm;
+  const hit = (a, b) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+  const box = (name, x, y, size) => {
+    const w = name.length * size * 0.66 + (name.length - 1) * 1.2;
+    return { x0: x - w / 2 - 3, x1: x + w / 2 + 3, y0: y - size - 2, y1: y + 4 };
+  };
+  const taken = [{ x0: W - 96, x1: W, y0: 0, y1: 96 }, { x0: 0, x1: 16 + barPx + 30, y0: H - 40, y1: H }];
+  const title = locale === "es" ? region.name : region.name_en;
+  const [mx, my] = p.centroid(shapes.length ? fc : { type: "Point", coordinates: [lng, lat] });
+  taken.push(box(title, mx, my + 5, 15));
+  const texts = [];
+  const put = (f, name, size, min) => {
+    const vis = p.area(f);
+    if (vis < min || name === title) return;
+    const [x, y] = p.centroid(f);
+    const b = box(name, x, y, size);
+    if (b.x0 < 4 || b.x1 > W - 4 || b.y0 < 4 || b.y1 > H - 4 || taken.some((t) => hit(t, b))) return;
+    taken.push(b);
+    texts.push({ name, x, y, size });
+  };
+  const usa = usStates.some((f) => shapes.includes(f));
+  if (usa && !big) for (const f of usStates) put(f, locale === "es" ? STATE_ES[f.properties.name] ?? f.properties.name : f.properties.name, 9.5, 900);
+  for (const f of [...countries].sort((a, b) => geoArea(b) - geoArea(a))) {
+    const n = f.properties.name;
+    if (n === "United States of America" && usa) continue;
+    put(f, locale === "es" ? EN_TO_ES[n] ?? n : EN_NAME[n] ?? n, 10, 1100);
+  }
+  const g = geoOrthographic().rotate([-center[0], -center[1] * 0.6]).scale(38).translate([W - 50, 50]).clipAngle(90);
+  const gp = coarsePath(g);
+  const [gx, gy] = g(center);
+  const landD = p(big ? land110 : land), bordD = p(big ? borders110 : borders);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">
+<rect width="${W}" height="${H}" fill="${C.sea}"/>
+<path d="${compact(p(geoGraticule10()))}" fill="none" stroke="${C.border}" stroke-width="0.4" opacity="0.6"/>
+<path d="${compact(landD)}" fill="${C.panel}" stroke="${C.muted}" stroke-width="0.6"/>
+${shapes.length ? `<path d="${compact(shapes.map((f) => coarsePath(proj, 1)(f)).join(""))}" fill="${C.accent}" fill-opacity="0.16"/>` : ""}
+<path d="${compact(bordD)}" fill="none" stroke="${C.muted}" stroke-width="0.6" stroke-dasharray="3 2"/>
+${usa ? `<path d="${compact(p(usStateLines))}" fill="none" stroke="${C.muted}" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.8"/>` : ""}
+${texts.map((l) => `<text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="middle" ${FONT} font-size="${l.size}" letter-spacing="1.2" fill="${C.muted}">${esc(l.name.toUpperCase())}</text>`).join("")}
+<text x="${mx.toFixed(1)}" y="${(my + 5).toFixed(1)}" text-anchor="middle" ${FONT} font-size="15" font-weight="600" fill="${C.text}" stroke="${C.bg}" stroke-width="3" paint-order="stroke">${esc(title)}</text>
+<g transform="translate(16 ${H - 22})" ${FONT} font-size="11" fill="${C.text}">
+<rect width="${barPx.toFixed(1)}" height="4" fill="${C.text}"/>
+<rect x="${(barPx / 2).toFixed(1)}" width="${(barPx / 2).toFixed(1)}" height="4" fill="${C.bg}" stroke="${C.text}" stroke-width="0.8"/>
+<text y="-5">${barKm} km</text>
+</g>
+<circle cx="${W - 50}" cy="50" r="38" fill="${C.sea}" stroke="${C.muted}" stroke-width="0.8"/>
+<path d="${compact(gp(land110))}" fill="${C.panel}" stroke="${C.muted}" stroke-width="0.4"/>
+<circle cx="${gx.toFixed(1)}" cy="${gy.toFixed(1)}" r="${Math.min(30, Math.max(5, (H / 2 / pxKm / R_EARTH) * 38)).toFixed(1)}" fill="${C.accent}" fill-opacity="0.25" stroke="${C.accent}" stroke-width="1"/>
+</svg>
+`;
+}
+
 const outRoot = path.join(ROOT, "public/maps");
 fs.rmSync(outRoot, { recursive: true, force: true });
 let n = 0;
 for (const locale of ["es", "en"]) {
   fs.mkdirSync(path.join(outRoot, locale), { recursive: true });
   for (const c of cases) {
-    if (!c.location || c.location.precision === "none") continue;
-    fs.writeFileSync(path.join(outRoot, locale, `${c.id}.svg`), regionMap(c, locale));
+    if (!c.location || (c.location.precision === "none" && !c.location.region)) continue;
+    fs.writeFileSync(path.join(outRoot, locale, `${c.id}.svg`), (c.location.region ? wideMap : regionMap)(c, locale));
     n++;
   }
 }

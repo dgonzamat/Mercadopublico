@@ -29,8 +29,13 @@ export interface Location {
    *  el punto cae en el lugar, a la escala de un mapa regional; «approx»: una
    *  zona (un mar, una ruta, una región), y el mapa dibuja un área y no un punto;
    *  «none»: la fuente no revela el lugar o el suceso no fue en tierra (órbita,
-   *  la Luna), y la ficha no lleva mapa. */
+   *  la Luna). Sin `region`, la ficha no lleva mapa. */
   precision: "exact" | "approx" | "none";
+  /** Solo con precision «none»: la región que la fuente sí da (31 dic 2026). El
+   *  mapa la muestra entera, sin punto: sombrea `areas` (países o estados de
+   *  EE. UU., con el nombre inglés de Natural Earth) o, si es un mar, encuadra
+   *  `km` alrededor de lat/lng. */
+  region?: { name: string; name_en: string; areas?: string[]; km?: number };
 }
 
 export interface CaseSource {
