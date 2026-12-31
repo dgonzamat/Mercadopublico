@@ -2487,7 +2487,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     if ((NOT_DISCLOSED.test(text) || OFF_EARTH.test(text)) && l.precision !== "none") bad.push(`${c.id} (${l.precision}: «${l.place}»)`);
     else if (l.precision === "exact" && Number.isInteger(l.lat) && Number.isInteger(l.lng)) bad.push(`${c.id} (exact con coordenadas enteras ${l.lat}, ${l.lng})`);
   }
-  if (bad.length) record("ERROR", casesDir, 0, `E61 precisión del lugar incoherente en ${bad.length} ficha(s): ${bad.slice(0, 5).join(" · ")}${bad.length > 5 ? "…" : ""}. Un lugar no revelado o fuera de la Tierra va con precision «none» (sin mapa); un punto «exact» no puede ser de relleno.`);
+  if (bad.length) record("ERROR", casesDir, 0, `E61 precisión del lugar incoherente en ${bad.length} ficha(s): ${bad.slice(0, 5).join(" · ")}${bad.length > 5 ? "…" : ""}. Un lugar no revelado o fuera de la Tierra va con precision «none» (sin mapa, o con el de su region); un punto «exact» no puede ser de relleno.`);
 }
 
 // ─── 9zh. RULE E62: vocabulario de España en la prosa ES (ERROR) ──────────

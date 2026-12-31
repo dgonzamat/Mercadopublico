@@ -16,7 +16,8 @@
   "lng": -84.0,
   "place": "Montañas del norte de Georgia (punto exacto no revelado)",
   "place_en": "Mountains of northern Georgia (exact spot not disclosed)",
-  "precision": "none"
+  "precision": "none",
+  "region": {"name": "Georgia", "name_en": "Georgia", "areas": ["Georgia"]}
  },
  "tier": "B",
  "probability": 1,

@@ -15,7 +15,8 @@
     "lng": 53,
     "place": "Oriente Medio, sobre el agua (ubicación no revelada)",
     "place_en": "Middle East, over water (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Oriente Medio", "name_en": "Middle East", "km": 1300}
   },
   "tier": "B",
   "epistemicStatus": "documented",

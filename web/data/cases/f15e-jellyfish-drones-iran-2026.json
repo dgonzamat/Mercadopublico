@@ -14,7 +14,8 @@
     "lng": 53.7,
     "place": "Espacio aéreo de Irán (ubicación exacta no divulgada)",
     "place_en": "Iranian airspace (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Irán", "name_en": "Iran", "areas": ["Iran"]}
   },
   "tier": "B",
   "mundanoType": "sin_propuesta",

@@ -16,7 +16,8 @@
     "lng": -76,
     "place": "Costa este de Estados Unidos (ubicación exacta no revelada)",
     "place_en": "U.S. East Coast (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Costa este de EE. UU.", "name_en": "U.S. East Coast", "areas": ["Maine", "New Hampshire", "Massachusetts", "Rhode Island", "Connecticut", "New York", "New Jersey", "Delaware", "Maryland", "Virginia", "North Carolina", "South Carolina", "Georgia", "Florida"]}
   },
   "tier": "A",
   "epistemicStatus": "documented",

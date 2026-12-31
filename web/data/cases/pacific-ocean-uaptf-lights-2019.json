@@ -16,7 +16,8 @@
     "lng": -160,
     "place": "Océano Pacífico (ubicación exacta no revelada)",
     "place_en": "Pacific Ocean (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Océano Pacífico", "name_en": "Pacific Ocean", "km": 6000}
   },
   "tier": "A",
   "epistemicStatus": "documented",
