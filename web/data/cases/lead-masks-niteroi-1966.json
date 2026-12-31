@@ -88,16 +88,17 @@
   },
   "documents": [
     {
-      "src": "/pursue/lead-masks-niteroi-1966-esquema.png",
-      "src_en": "/pursue/lead-masks-niteroi-1966-esquema-en.png",
+      "src": "/pursue/lead-masks-niteroi-1966-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · las máscaras de plomo y la nota del Morro do Vintém",
-      "title_en": "Illustration · the lead masks and the note from Morro do Vintém",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Los dos técnicos en lo alto del Morro do Vintém, con las máscaras de plomo",
+      "title_en": "Recreation · The two technicians on top of Morro do Vintém, with the lead masks",
+      "description": "Los dibuja vivos, sentados en la colina, como los vio un muchacho hacia las cinco de la tarde. Que llevaran puestas las máscaras a esa hora es una suposición. La vista de la bahía desde Niterói es de una foto antigua, anterior al caso.",
+      "description_en": "It shows them alive, sitting on the hill, as a boy saw them around five in the afternoon. That they were wearing the masks at that hour is an assumption. The view of the bay from Niterói comes from an old photo that predates the case.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Marc Ferrez, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Marc Ferrez, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Entrada_da_Baía_de_Guanabara_vista_de_Niterói,_com_destaque_para_o_Morro_do_Pão_de_Açúcar.jpg"
     }
   ],
   "classBasis": {

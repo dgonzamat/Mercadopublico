@@ -64,16 +64,15 @@
   ],
   "documents": [
     {
-      "role": "contexto",
+      "src": "/pursue/loveland-frogman-1972-recreacion.webp",
       "type": "image",
-      "src": "/pursue/loveland-frogman-1972-esquema.png",
-      "title": "Ilustración · cómo cambiaron las medidas y el final del animal",
-      "title_en": "Illustration · how the animal's size and fate changed",
-      "description": "Esquema hecho con las cifras publicadas: la altura máxima que dieron Shockey y Mathews en The Cincinnati Post (1972), la del relato que circuló después y el largo de la iguana según WCPO (2016). Debajo, las tres versiones de Mathews sobre los disparos. No es un registro del suceso.",
-      "description_en": "Diagram drawn from the published figures: the maximum height Shockey and Mathews gave in The Cincinnati Post (1972), that of the account that circulated later and the length of the iguana according to WCPO (2016). Below, Mathews's three versions of the shooting. It is not a record of the event.",
-      "source": "Datos de The Cincinnati Post (27 de marzo de 1972), X-Project (2001), Skeptoid (2015) y WCPO (2016)",
-      "source_en": "Data from The Cincinnati Post (March 27, 1972), X-Project (2001), Skeptoid (2015) and WCPO (2016)",
-      "license": "Ilustración de UAP Codex"
+      "role": "contexto",
+      "title": "Recreación · El animal agazapado junto a la baranda, a la luz de los faros",
+      "title_en": "Recreation · The animal crouching by the guardrail, in the headlights",
+      "description": "Dibujo según lo que contó el policía: agazapado, con cara de rana y lengua bífida. El fondo parte de un panorama CC0 de Poly Haven de un terreno parecido, no del lugar.",
+      "description_en": "Drawn from the police officer's account: crouching, with a frog-like face and a forked tongue. The background comes from a CC0 Poly Haven panorama of similar terrain, not of the place itself.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [
