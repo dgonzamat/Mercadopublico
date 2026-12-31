@@ -51,16 +51,15 @@
   ],
   "documents": [
     {
-      "src": "/pursue/imjarvi-1970-esquema.png",
-      "src_en": "/pursue/imjarvi-1970-esquema-en.png",
+      "src": "/pursue/imjarvi-1970-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los dos esquiadores y la figura que describieron",
-      "title_en": "Illustration · the two skiers and the figure they described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · los dos esquiadores ante el objeto y la figura con la caja negra",
+      "title_en": "Recreation · the two skiers facing the object and the figure with the black box",
+      "description": "El bosque no es el de Imjärvi: sale de un panorama de Poly Haven (CC0), y tiene menos nieve de la que había.",
+      "description_en": "The forest is not Imjärvi: it comes from a Poly Haven panorama (CC0) and has less snow than there was.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [

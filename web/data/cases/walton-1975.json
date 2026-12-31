@@ -98,16 +98,17 @@
       "source_en": "Aerial Phenomena Research Organization (APRO), via archive.org"
     },
     {
-      "src": "/pursue/walton-1975-esquema.png",
-      "src_en": "/pursue/walton-1975-esquema-en.png",
+      "src": "/pursue/walton-1975-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la cuadrilla, el objeto y el haz de luz del relato",
-      "title_en": "Illustration · the crew, the object and the beam of light in the story",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El haz de luz alcanza a Walton mientras sus compañeros miran desde la camioneta",
+      "title_en": "Recreation · The beam of light hits Walton as his crewmates watch from the truck",
+      "description": "El bosque es otro pinar de Arizona, fotografiado en 1947, y la camioneta es un modelo parecido. La escena sigue el relato de los seis compañeros.",
+      "description_en": "The forest is another Arizona pine forest, photographed in 1947, and the truck is a similar model. The scene follows the six crewmates’ account.",
+      "source": "Dibujo de UAP Codex a partir de una foto de L. J. Prater (Servicio Forestal de EE. UU.), Wikimedia Commons, con el vehículo de otra de Ssadams7700 (CC BY-SA 4.0)",
+      "source_en": "UAP Codex drawing based on a photo by L. J. Prater (U.S. Forest Service), Wikimedia Commons, with the vehicle from another by Ssadams7700 (CC BY-SA 4.0)",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Road_in_the_Forest_(5554337348).jpg"
     }
   ],
   "evidenceReviewed": "2026-09-28",

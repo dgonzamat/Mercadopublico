@@ -93,16 +93,17 @@
       "license": "© @ignvcioum"
     },
     {
-      "src": "/pursue/norte-chile-cohete-2026-esquema.png",
-      "src_en": "/pursue/norte-chile-cohete-2026-esquema-en.png",
+      "src": "/pursue/norte-chile-cohete-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · En el norte de Chile filmaron un abanico de luz: lo atribuyen a un cohete",
-      "title_en": "Illustration · People in northern Chile filmed a fan of light, attributed to a rocket",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el abanico de luz sobre la costanera de Iquique",
+      "title_en": "Recreation · the fan of light over the Iquique waterfront",
+      "description": "La costanera es la de la playa Cavancha al anochecer, en una foto de 2013; el abanico sigue la descripción de los vecinos.",
+      "description_en": "The waterfront is Cavancha beach at dusk, in a 2013 photo; the fan follows the residents' description.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Paodurang, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Paodurang, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Anochecer_en_borde_costero_Iquique..jpg"
     }
   ],
   "sources": [

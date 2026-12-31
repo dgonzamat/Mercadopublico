@@ -85,16 +85,17 @@
       "source_en": "National Archives of Australia, B1497 · The Black Vault copy"
     },
     {
-      "src": "/pursue/valentich-1978-esquema.png",
-      "src_en": "/pursue/valentich-1978-esquema-en.png",
+      "src": "/pursue/valentich-1978-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la avioneta y las cuatro luces",
-      "title_en": "Illustration · the small plane and the four lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La avioneta de Valentich y el objeto alargado con luces que describió por radio",
+      "title_en": "Recreation · Valentich’s light aircraft and the elongated object with lights he described over the radio",
+      "description": "El avión es otro Cessna 182, no el VH-DSJ. No hay ninguna imagen del objeto: la forma sigue lo que Valentich dijo por radio.",
+      "description_en": "The aircraft is another Cessna 182, not VH-DSJ. There is no image of the object: its shape follows what Valentich said over the radio.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Aleksandr Markin, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Aleksandr Markin, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Cessna_182_RF-00975_in_flight_(4653848224).jpg"
     }
   ],
   "misidSubtype": "astronomico",

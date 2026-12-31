@@ -64,16 +64,17 @@
   ],
   "documents": [
     {
-      "role": "contexto",
+      "src": "/pursue/hombre-mono-delhi-2001-recreacion.webp",
       "type": "image",
-      "src": "/pursue/hombre-mono-delhi-2001-esquema.png",
-      "title": "Ilustración · las estaturas denunciadas y las llamadas a la policía",
-      "title_en": "Illustration · the reported heights and the calls to police",
-      "description": "Esquema hecho con los datos publicados: las estaturas que los testigos dieron a la prensa en mayo de 2001, junto a una persona de 1,70 m; las 379 llamadas que contó la policía, 303 de ellas falsas; y los 18 heridos que examinó la junta médica, 14 de ellos con arañazos paralelos. No es un registro del suceso.",
-      "description_en": "Diagram drawn from the published data: the heights witnesses gave the press in May 2001, beside a person 5 ft 7 in tall; the 379 calls counted by police, 303 of them bogus; and the 18 injured people examined by the medical board, 14 of them with parallel scratches. It is not a record of the event.",
-      "source": "Datos de AP y AFP (mayo de 2001), Rediff (20 de junio de 2001) y Verma y Srivastava (2003)",
-      "source_en": "Data from AP and AFP (May 2001), Rediff (June 20, 2001) and Verma and Srivastava (2003)",
-      "license": "Ilustración de UAP Codex"
+      "role": "contexto",
+      "title": "Recreación · un vecino que dormía en la azotea ve una silueta peluda tras el pretil",
+      "title_en": "Recreation · a resident sleeping on the roof sees a hairy figure behind the parapet",
+      "description": "Los testigos lo describieron de muchas formas; aquí se dibuja la del ser peludo. Las azoteas son de Majnu-ka-tilla, en el norte de Delhi, en 2008.",
+      "description_en": "Witnesses described it in many ways; this shows the hairy version. The rooftops are in Majnu-ka-tilla, North Delhi, in 2008.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Sasha India, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Sasha India, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Sasha_India,_View_from_rooftop_in_Majnu-ka-tilla.jpg"
     }
   ],
   "sources": [

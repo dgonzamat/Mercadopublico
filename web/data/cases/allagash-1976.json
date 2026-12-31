@@ -89,16 +89,15 @@
       "source_en": "The County (Presque Isle, Maine), Sep 21, 2016"
     },
     {
-      "src": "/pursue/allagash-1976-esquema.png",
-      "src_en": "/pursue/allagash-1976-esquema-en.png",
+      "src": "/pursue/allagash-1976-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la canoa y el haz de luz del relato",
-      "title_en": "Illustration · the canoe and the beam of light in the story",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La luz y el haz sobre la canoa de los cuatro amigos, según su relato",
+      "title_en": "Recreation · The light and its beam over the four friends' canoe, as they described it",
+      "description": "La forma de la orilla es una suposición.",
+      "description_en": "The shape of the shore is an assumption.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "classBasis": {

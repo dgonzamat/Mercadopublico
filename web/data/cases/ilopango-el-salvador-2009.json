@@ -86,16 +86,17 @@
   "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "src": "/pursue/ilopango-el-salvador-2009-esquema.png",
-      "src_en": "/pursue/ilopango-el-salvador-2009-esquema-en.png",
+      "src": "/pursue/ilopango-el-salvador-2009-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Una foto de los aviones mostró una mancha que nadie había visto",
-      "title_en": "Illustration · A photo of the planes showed a speck no one had noticed",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el militar fotografía la rampa sin ver la mancha sobre los cerros",
+      "title_en": "Recreation · the airman photographs the ramp without noticing the spot above the hills",
+      "description": "La mancha se dibuja más grande que en la foto original. La foto de base es del mismo aeropuerto, en 2024; los helicópteros salen de otra de la Fuerza Armada de El Salvador (CC BY 4.0).",
+      "description_en": "The spot is drawn larger than in the original photo. The base photo shows the same airport in 2024; the helicopters come from one by the Armed Forces of El Salvador (CC BY 4.0).",
+      "source": "Dibujo de UAP Codex a partir de una foto de PizzaKing13, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by PizzaKing13, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fairchild_C-123_Provider_(Ilopango).jpg"
     }
   ]
 }
