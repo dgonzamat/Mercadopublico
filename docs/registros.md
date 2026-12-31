@@ -242,6 +242,15 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 - **Hollywood 1960, Pope 1950 y Thetis 1963**: los originales de archive.org dejan leer nombres o direcciones mal tachados; se aloja un extracto y no se enlaza el original. El boletín SUNlite 5-2 nombra al tercer oficial del Thetis: se cita y se enlaza solo el índice de la revista.
 - **Órbitas de 1960–1963**: Jonathan McDowell conserva elementos orbitales de la época en `planet4589.org/space/elements/<centena>/S<nnnnn>`; con SGP4 dan el paso del Echo 1 y de las etapas Agena con error de segundos. Sirve para cualquier luz de Blue Book posterior a 1957.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 27 (31 dic 2026)
+
+- **Monstruo del lago Worth 1969**: la foto de Allen Plaster y las del Fort Worth Star-Telegram tienen derechos; archive.org sin prensa de 1969 sobre el caso; Commons sin resultados para «Greer Island» y «Fort Worth Nature Center», y con límite de consultas para «Lake Worth Monster»; Openverse no dio resultados válidos. El Portal to Texas History responde con un muro antibots y no se evadió. Abre con un dibujo hecho con código.
+- **Bestia de Busco 1949**: se aloja la nota de The Canyon News (2 jun 1949), sin renovación en el inventario de la Universidad de Pensilvania. Las fotos de prensa (Salem News, Dixon) no se usaron: agencia sin comprobar.
+- **Vaca marina de Steller 1962**: no hay imagen del suceso; el dibujo de Kondakov en *Priroda* sigue protegido, igual que el texto. La réplica de Heptner y el original ruso están en `archive.org/details/cryptozoology-research-paper-archive`.
+- **Loro nocturno 1990**: las fotos y radiografías del ejemplar son del Australian Museum, solo enlace. La lámina equivalente de Commons (rawpixel) se atribuye a Elizabeth Gould, muerta antes de describirse la especie: no usar ese crédito. La prosa no nombra la reserva ni el parque donde vive la especie.
+- **Stuttgart 1950**: el informe tacha el nombre del interrogado y la ficha no lo empareja con los de la prensa. El dibujo del Informe Especial n.º 14 circula atribuido a Adams, pero lo hicieron los autores (p. 91). El diario de Memphis imprime domicilios: se cita sin enlace.
+- **Carson Sink, Albuquerque, Griffiss y Canberra**: los originales de archive.org dejan leer datos personales; se aloja un extracto tapado y no se enlaza el original.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».

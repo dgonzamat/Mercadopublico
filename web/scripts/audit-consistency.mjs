@@ -517,6 +517,7 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "lake-worth-monstruo-1969": "la foto de Allen Plaster (1969) y las del Fort Worth Star-Telegram tienen derechos; archive.org sin prensa de 1969 sobre el caso; Commons sin resultados para «Greer Island» y «Fort Worth Nature Center», y con límite de consultas para «Lake Worth Monster»; Openverse no dio resultados válidos (31 dic 2026)",
   "hombre-lagarto-scape-ore-1988": "las fotos y dibujos de 1988 son de prensa (The State, USA Today, Sumter Item), con derechos; el expediente del sheriff no se conoce publicado; Commons sin resultados del caso (31 dic 2026)",
   "santo-domingo-los-rios-1978": "las únicas imágenes conocidas son las de Stendek 38 (1979) y las revistas que lo copiaron, con derechos; no se conoce foto, parte oficial ni prensa del suceso; archive.org seco; Commons y Openverse no respondieron por límite de consultas (29 dic 2026)",
   "lehi-pat-roach-1973": "los tres dibujos de Roach y las fotos de 1975 son de los libros y el blog de Randle, con derechos; el parte policial no se ha publicado; archive.org y la hemeroteca digital de Utah secos; Commons y Openverse no respondieron por límite de consultas (26 dic 2026)",

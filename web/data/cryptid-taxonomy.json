@@ -105,6 +105,10 @@
     { "id": "monstruo-bear-lake", "group": "lacustres", "es": "Monstruo de Bear Lake", "en": "Bear Lake Monster" },
     { "id": "blemios", "group": "razas_plinianas", "es": "Blemios (hombres sin cabeza)", "en": "Blemmyes (headless men)" },
     { "id": "hombre-lagarto", "group": "humanoides_reptilianos", "es": "Hombre Lagarto de Scape Ore", "en": "Lizard Man of Scape Ore Swamp" },
-    { "id": "monstruo-fouke", "group": "hominidos", "es": "Monstruo de Fouke", "en": "Fouke Monster" }
+    { "id": "monstruo-fouke", "group": "hominidos", "es": "Monstruo de Fouke", "en": "Fouke Monster" },
+    { "id": "tortuga-busco", "group": "lacustres", "es": "Bestia de Busco (Oscar)", "en": "Beast of Busco (Oscar)" },
+    { "id": "vaca-marina-steller", "group": "extintos_recientes", "es": "Vaca marina de Steller", "en": "Steller's sea cow" },
+    { "id": "loro-nocturno", "group": "lazaro", "es": "Loro nocturno", "en": "Night Parrot" },
+    { "id": "monstruo-lago-worth", "group": "hominidos", "es": "Monstruo del lago Worth (hombre cabra)", "en": "Lake Worth Monster (Goat-Man)" }
   ]
 }

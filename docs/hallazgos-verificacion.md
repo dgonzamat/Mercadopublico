@@ -2388,3 +2388,56 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | fouke-monstruo-1971 | atribución | BAJA: el alguacil registró la propiedad, no la casa | no |
 | fouke-monstruo-1971 | cifra | BAJA: la altura era la del ser agachado, de alrededor de un metro | no |
 | fouke-monstruo-1971 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| stuttgart-arkansas-1950 | atribución | ALTA: el rango del interrogado es militar y su nombre está tachado; la ficha lo emparejaba con uno de los pilotos. Se escribió «uno de los dos aviadores» | no |
+| stuttgart-arkansas-1950 | omisión | MEDIA: la Arkansas Gazette de 1955 dice que interrogaron a los dos; el expediente solo trae un interrogatorio | no |
+| stuttgart-arkansas-1950 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| carson-sink-1952 | omisión | MEDIA: Ruppelt añade que la suma de hipótesis resulta poco probable y deja abierta una nave desconocida | no |
+| carson-sink-1952 | cifra | BAJA: 400 a 800 yardas son 370 a 730 metros | no |
+| carson-sink-1952 | visual | BAJA: la primera página del extracto está casi borrada y el rótulo apenas se lee | no |
+| carson-sink-1952 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| albuquerque-sandia-1951 | omisión | MEDIA: Ruppelt cuenta otros pases de luces en Lubbock esa noche; se precisó «la primera observación» | no |
+| albuquerque-sandia-1951 | omisión | MEDIA: Ruppelt sitúa un avión comercial y un B-25 en el aire; los papeles no mencionan el primero y tienen el segundo en tierra. La nota propuesta decía que no figuraba ninguno: la corrigió el orquestador | no |
+| albuquerque-sandia-1951 | atribución | MEDIA: el patio y el anochecer ya estaban en los resúmenes oficiales de 1951, no solo en el libro | no |
+| albuquerque-sandia-1951 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| canberra-black-mountain-1964 | cálculo | ALTA: el Echo 2 pasó a unos 60 grados de Antares, la estrella propuesta; pasó cerca de Enif, y se escribió como posibilidad | no |
+| canberra-black-mountain-1964 | atribución | MEDIA: el tambaleo lo atribuyó la tarjeta a la atmósfera | no |
+| canberra-black-mountain-1964 | omisión | BAJA: la esposa y un amigo vieron parte del suceso; la anotación del Echo 2 es a mano | no |
+| canberra-black-mountain-1964 | léxico/voz | BAJA: vocabulario de España en una cita traducida | no |
+| canberra-black-mountain-1964 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| rome-griffiss-1960 | omisión | MEDIA: la tarjeta da el rumbo oeste y a la vez el final en 150 grados | no |
+| rome-griffiss-1960 | omisión | BAJA: la tarjeta añade que el objeto iba en la dirección equivocada para un satélite | no |
+| rome-griffiss-1960 | omisión | BAJA: el mensaje menciona globos meteorológicos en Buffalo y Flint | no |
+| rome-griffiss-1960 | cifra | BAJA: el mensaje cuenta siete observadores militares en un apartado y enumera seis en otro | no |
+| rome-griffiss-1960 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| huacalera-jujuy-1957 | omisión | MEDIA: el analista pedía revisar las tablas de satélites antes de descartar el Sputnik | no |
+| huacalera-jujuy-1957 | cifra | MEDIA: superar la primera magnitud no es superar a las estrellas más brillantes | no |
+| huacalera-jujuy-1957 | atribución | BAJA: el texto es un extracto de la carta que cita el informe, no el informe | no |
+| huacalera-jujuy-1957 | cifra/hora | BAJA: la hora GMT de la tarjeta equivale a una hora más tarde | no |
+| huacalera-jujuy-1957 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| vaca-marina-steller-1962 | cifra | MEDIA: Stejneger interrogó a los vecinos en 1882; 1884 es la publicación | no |
+| vaca-marina-steller-1962 | omisión | MEDIA: Heptner trata a los tres autores como testigos; el artículo solo habla de «varios observadores» | no |
+| vaca-marina-steller-1962 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| loro-nocturno-1990 | ausencia | MEDIA: el lugar ya no es secreto; la frase pasó al momento del anuncio | no |
+| loro-nocturno-1990 | privacidad | MEDIA: un detalle geográfico acercaba a la población viva; se quitó | no |
+| loro-nocturno-1990 | cifra | MEDIA: fueron unos veinte avisos, no veinte aficionados | no |
+| loro-nocturno-1990 | atribución | BAJA: las listas de aves amenazadas no eran oficiales ni de la época de Campbell | no |
+| loro-nocturno-1990 | cifra | BAJA: las hormigas se comieron buena parte de la carne, no toda | no |
+| loro-nocturno-1990 | omisión | MEDIA: la mala conducta de Young no quedó probada y él rechazó las conclusiones | no |
+| loro-nocturno-1990 | traducción | BAJA: es el estado de Australia Meridional, no el sur del país | no |
+| loro-nocturno-1990 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| busco-tortuga-1949 | atribución | ALTA: la conclusión de la tortuga común es de la autora de Smithsonian, no de Kingsbury | no |
+| busco-tortuga-1949 | omisión | MEDIA: hubo un ejemplar de tortuga caimán en Indiana en 1991, quizá una mascota suelta | no |
+| busco-tortuga-1949 | atribución | MEDIA: la nota de The Canyon News no lleva crédito de agencia | no |
+| busco-tortuga-1949 | cifra | MEDIA: la tortuga de Rigsby salió de un zoológico de Arkansas y no era marina | no |
+| busco-tortuga-1949 | licencia | BAJA: la falta de aviso de derechos se precisó en la nota del documento | no |
+| busco-tortuga-1949 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| lake-worth-monstruo-1969 | omisión | ALTA: faltaba que la policía halló a unos jóvenes con un disfraz, según Marrs, y que él dio versiones distintas | no |
+| lake-worth-monstruo-1969 | omisión | MEDIA: de aquel interrogatorio no salió nada oficial | no |
+| lake-worth-monstruo-1969 | atribución | MEDIA: el gato montés suelto lo contó otro naturalista, no Naumer | no |
+| lake-worth-monstruo-1969 | cifra | MEDIA: los relatos del otoño fueron más de dos | no |
+| lake-worth-monstruo-1969 | cifra | MEDIA: los ayudantes del sheriff corrieron por el grito, antes de la rueda | no |
+| lake-worth-monstruo-1969 | atribución | MEDIA: solo consta que Harris llegó tras oír la radio, no todos los testigos | no |
+| lake-worth-monstruo-1969 | traducción | BAJA: el resumen en inglés negaba toda prueba, y existe la foto | no |
+| lake-worth-monstruo-1969 | léxico/voz | BAJA: era un criadero de perros | no |
+| lake-worth-monstruo-1969 | cifra | BAJA: la distancia de la rueda es «más de 500 pies» | no |
+| lake-worth-monstruo-1969 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |

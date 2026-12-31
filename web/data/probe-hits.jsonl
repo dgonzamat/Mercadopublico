@@ -135,3 +135,8 @@
 {"date":"2026-12-31","probe":"audit-consistency","rule":"E63","where":"data/cases"}
 {"date":"2026-12-31","probe":"audit-consistency","rule":"E56","where":"data/cases"}
 {"date":"2026-12-31","probe":"audit-consistency","rule":"E54","where":"data/cases"}
+{"date":"2026-12-31","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}
+{"date":"2026-12-31","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/loro-nocturno-1990.json"}
+{"date":"2026-12-31","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/vaca-marina-steller-1962.json"}
+{"date":"2026-12-31","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/busco-tortuga-1949.json"}
+{"date":"2026-12-31","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/lake-worth-monstruo-1969.json"}
