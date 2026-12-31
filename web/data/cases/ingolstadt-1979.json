@@ -97,16 +97,15 @@
   "evidenceReviewed": "2026-11-13",
   "documents": [
     {
-      "src": "/pursue/ingolstadt-1979-esquema.png",
-      "src_en": "/pursue/ingolstadt-1979-esquema-en.png",
+      "src": "/pursue/ingolstadt-1979-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Policías de varias localidades vieron luces plateadas de cinco puntas",
-      "title_en": "Illustration · Police in several towns saw silvery five-pointed lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · los tres objetos de cinco puntas y el gran cubo publicitario",
+      "title_en": "Recreation · the three five-pointed objects and the giant advertising cube",
+      "description": "El campo no es el de Ingolstadt: sale de un panorama de Poly Haven (CC0). El cubo y los objetos siguen el relato que recogió MUFON-CES.",
+      "description_en": "The field is not in Ingolstadt: it comes from a Poly Haven panorama (CC0). The cube and the objects follow the account collected by MUFON-CES.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }
