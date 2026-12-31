@@ -78,16 +78,17 @@
   ],
   "documents": [
     {
-      "src": "/pursue/bower-chorley-crop-circles-1991-esquema.png",
-      "src_en": "/pursue/bower-chorley-crop-circles-1991-esquema-en.png",
+      "src": "/pursue/bower-chorley-crop-circles-1991-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los dos hombres con sus tablas en el cultivo",
-      "title_en": "Illustration · the two men with their planks in the field",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Bower y Chorley aplastan el trigo de noche con tablas y cuerdas",
+      "title_en": "Recreation · Bower and Chorley flatten the wheat at night with planks and ropes",
+      "description": "El campo es de Cheesefoot Head, fotografiado en 2009; no es un círculo concreto de los que hicieron.",
+      "description_en": "The field is at Cheesefoot Head, photographed in 2009; this is not a specific circle they made.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Shazz, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Shazz, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Field_at_Cheesefoot_Head_-_geograph.org.uk_-_1437412.jpg"
     }
   ],
   "classBasis": {

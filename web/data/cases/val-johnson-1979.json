@@ -100,16 +100,17 @@
   "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "src": "/pursue/val-johnson-1979-esquema.png",
-      "src_en": "/pursue/val-johnson-1979-esquema-en.png",
+      "src": "/pursue/val-johnson-1979-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Una luz se lanzó sobre el patrullero, que quedó con daños",
-      "title_en": "Illustration · A light rushed at the patrol car, which was left damaged",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El auto patrulla de Val Johnson con el parabrisas agrietado y las antenas dobladas",
+      "title_en": "Recreation · Val Johnson’s patrol car with its cracked windshield and bent antennas",
+      "description": "El vehículo es otro Ford LTD de un sheriff y la carretera es de otro lugar (panorama CC0 de Poly Haven). Los daños siguen lo que documentó el sheriff.",
+      "description_en": "The vehicle is another sheriff’s Ford LTD and the road is from elsewhere (CC0 panorama from Poly Haven). The damage follows what the sheriff documented.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Raymond Wambsgans, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Raymond Wambsgans, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Cuyahoga_County_Sheriff_Ford_LTD.jpg"
     }
   ]
 }

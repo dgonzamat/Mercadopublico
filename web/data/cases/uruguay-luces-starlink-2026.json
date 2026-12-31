@@ -135,16 +135,15 @@
   "evidenceReviewed": "2026-11-20",
   "documents": [
     {
-      "src": "/pursue/uruguay-luces-starlink-2026-esquema.png",
-      "src_en": "/pursue/uruguay-luces-starlink-2026-esquema-en.png",
+      "src": "/pursue/uruguay-luces-starlink-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Varias filas de luces vistas en Uruguay eran satélites Starlink",
-      "title_en": "Illustration · Several rows of lights seen in Uruguay were Starlink satellites",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La fila de luces sobre el mar en Punta del Este, que eran satélites Starlink",
+      "title_en": "Recreation · The line of lights over the sea at Punta del Este, which were Starlink satellites",
+      "source": "Dibujo de UAP Codex a partir de una foto de Rosina Peixoto, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Rosina Peixoto, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Dusk_11.JPG"
     }
   ]
 }
