@@ -64,15 +64,16 @@
   ],
   "documents": [
     {
-      "src": "/pursue/lake-worth-monstruo-1969-recreacion.webp",
-      "type": "image",
       "role": "contexto",
-      "title": "Recreación · La criatura del lago Worth agarra una rueda ante los curiosos",
-      "title_en": "Recreation · The Lake Worth creature grabs a tire in front of onlookers",
-      "description": "La escena sigue lo que contó Jack Harris de la segunda noche. El aspecto exacto de la criatura y la ropa de los testigos son supuestos.",
-      "description_en": "The scene follows what Jack Harris said about the second night. The exact look of the creature and the witnesses’ clothes are assumed.",
-      "source": "Dibujo de UAP Codex",
-      "source_en": "UAP Codex drawing"
+      "type": "image",
+      "src": "/pursue/lake-worth-monstruo-1969-esquema.png",
+      "title": "Ilustración · las medidas que se publicaron sobre el monstruo, a escala",
+      "title_en": "Illustration · the published measurements of the monster, to scale",
+      "description": "Esquema hecho con las cifras publicadas: la estatura que calculó Jack Harris, 7 pies (2,1 m); el arañazo de 18 pulgadas (46 cm) del auto de John Reichert; los más de 500 pies (152 m) que, según Harris, voló la rueda; y el barranco de unos 30 pies (9 m) por el que, según Rick Pratt, la echaron a rodar. No es un registro del suceso.",
+      "description_en": "Diagram drawn from the published figures: the height Jack Harris estimated, 7 feet (2.1 m); the 18-inch (46 cm) scratch on John Reichert's car; the more than 500 feet (152 m) that Harris said the tire flew; and the cliff of about 30 feet (9 m) it was rolled off, according to Rick Pratt. It is not a record of the event.",
+      "source": "Medidas del Fort Worth Star-Telegram (10 y 11 de julio de 1969) y de Texas Parks & Wildlife Magazine (octubre de 2003)",
+      "source_en": "Measurements from the Fort Worth Star-Telegram (July 10 and 11, 1969) and Texas Parks & Wildlife Magazine (October 2003)",
+      "license": "Ilustración de UAP Codex"
     }
   ],
   "sources": [

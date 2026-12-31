@@ -82,10 +82,12 @@
       "role": "contexto",
       "title": "Recreación · Un videoaficionado graba el eclipse y el objeto brillante sobre Ciudad de México",
       "title_en": "Recreation · An amateur films the eclipse and the bright object over Mexico City",
-      "description": "El objeto se dibujó como lo describieron: redondeado arriba y oscuro en la base. Su tamaño está exagerado para que se vea. La azotea y los edificios son supuestos.",
-      "description_en": "The object is drawn as it was described: rounded on top and dark at the base. Its size is exaggerated so that it can be seen. The rooftop and the buildings are assumed.",
-      "source": "Dibujo de UAP Codex",
-      "source_en": "UAP Codex drawing"
+      "description": "El objeto se dibujó como lo describieron: redondeado arriba y oscuro en la base, y más grande para que se vea. La ciudad viene de una foto del centro tomada en 2005. La altura del Sol y el lugar desde donde graba la persona son supuestos.",
+      "description_en": "The object is drawn as it was described, rounded on top and dark at the base, and larger so that it can be seen. The city comes from a photo of downtown taken in 2005. The height of the Sun and the place where the person is filming are assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Microbioxc, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Microbioxc, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Ciudad.de.México.Distrito.Federal.Centro.jpg"
     }
   ],
   "misidSubtype": "astronomico",
