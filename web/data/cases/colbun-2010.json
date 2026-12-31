@@ -74,16 +74,17 @@
       "source_en": "Meganoticias (copy on the Ufologia blog)"
     },
     {
-      "src": "/pursue/colbun-2010-esquema.png",
-      "src_en": "/pursue/colbun-2010-esquema-en.png",
+      "src": "/pursue/colbun-2010-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos equipos de televisión vieron una luz sobre un cerro durante 20 minutos",
-      "title_en": "Illustration · Two TV crews watched a light above a hill for 20 minutes",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la luz sobre el cerro, filmada desde la orilla",
+      "title_en": "Recreation · the light over the hill, filmed from the shore",
+      "description": "El lago Colbún sale de una foto de 2013, tomada de día.",
+      "description_en": "Lake Colbún comes from a 2013 photo taken in daylight.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Patoisc, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Patoisc, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Lago_Colbún_-_Region_del_Maule.JPG"
     }
   ],
   "sources": [
