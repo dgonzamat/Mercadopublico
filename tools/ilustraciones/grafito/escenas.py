@@ -11,6 +11,7 @@ import sys,numpy as np
 from objetos import *
 import os
 B=os.environ.get('BASES','bases')+'/'
+F=os.environ.get('FIGURAS','figuras')+'/'   # personas: figuras/*_f.py
 rng=np.random.default_rng(4)
 def cielo(G,um,tope,cierra=5):      # zona de cielo unida al borde superior, sin motas ni costuras
     lb,_=nd.label(nd.gaussian_filter(G,1.2)>um);m=lb==lb[2,G.shape[1]//2];m[tope:]=False;m=nd.binary_fill_holes(m);m=nd.binary_closing(np.pad(m,9,mode='edge'),iterations=cierra)[9:-9,9:-9] if cierra else m
@@ -27,8 +28,7 @@ def valensole():
         o=((P[...,0]/.085)**2+((P[...,1]-.665)/.085)**2<1)|((P[...,0]/.16)**2+((P[...,1]-.50)/.13)**2<1);return np.where((P[...,1]>.47)&(P[...,1]<.9),np.where(o&(P[...,2]<0),.46,.80),1.)
     C,A=pinta(s,450,1.2,rx(-7),amb=.40,color=col);sombra(G,X,Y+180,200,27,.55)
     y=np.mgrid[0:G.shape[0],0:G.shape[1]][0];pega(G,C,A,X,Y,np.clip((Y+172-y+18*np.sin(np.arange(G.shape[1])/7.)[None]+rng.normal(0,14,G.shape[1])[None])/22,0,1))
-    C,A=pinta(lambda p:persona(p,gordo=1.35),150,.6,ry(-38),amb=.22,dif=.42);sombra(G,1085,835,40,9,.5,6)
-    pega(G,C,A,1085,770,np.clip((822-y+rng.normal(0,8,G.shape[1])[None])/14,0,1));return G
+    figura(G,F+'v0.png',1070,850,150,tono=1.35,mascara=np.clip((826-y+rng.normal(0,8,G.shape[1])[None])/14,0,1));return G
 def oloron():
     G=base(B+'olo.jpg');G[95:215,120:1600]=nd.gaussian_filter(G[215:335,120:1600],(30,60))[::-1]*0+np.linspace(G[60:90,120:1600].mean(),G[222:240,120:1150].mean(),120)[:,None]
     G=G[20:-14,14:-14];G=np.concatenate([np.tile(nd.gaussian_filter1d(G[14:40].mean(0),80),(330,1)),G]);G[300:372]=nd.gaussian_filter(G[300:372],(16,4))
@@ -63,8 +63,7 @@ def tananarive():
     for i in range(20):
         t=r.uniform(0,1)**1.3;a,b=205-t*175,296-t*18+r.normal(0,3+9*t);G+=(1-G)*np.clip(1.25-np.hypot((x-a)/(13*(1.2-t)),(y-b-.1*(x-a))/3),0,1)
     C,A=pinta(lambda p:elip(p,(1,.36,1)),400,1.15,rx(-16)@rz(4),amb=.80,dif=.2,bri=.1,color=lambda P:np.where(np.hypot(P[...,0],P[...,2])>.93,.40,np.where(abs(np.hypot(P[...,0],P[...,2])-.62)<.018,.7,1.)));pega(G,C,A,LX,LY)
-    for a,b,n,g,br in((250,1330,120,-30,1),(330,1345,122,40,0),(420,1312,112,10,1),(545,1375,128,-60,0),(130,1290,108,20,0),(700,1398,132,-25,1)):
-        C,A=pinta(lambda p:persona(p,mira=45,brazo=br),n,.6,ry(g+180),amb=.16,dif=.3);pega(G,C,A,a,b)
+    for a,b,n,k in((250,1392,126,0),(330,1402,120,1),(420,1370,116,2),(545,1440,136,3),(150,1342,108,1),(700,1452,138,0)):figura(G,F+f't{k}.png',a,b,n,giro=a%4==0,tono=.62)
     return np.clip(G,0,1)
 def florencia():
     from PIL import ImageDraw
@@ -79,10 +78,7 @@ def florencia():
         C,A=pinta(lambda p,a=a:f(p@rz(-a)),n,1.1,amb=.30);pega(G,C,A,cx,cy)
     C,A=pinta(lambda p:elip(p,(.62,.86,.62)),260,1.05,rz(14),amb=.40);pega(G,C,A,1640,190)
     H=728                                            # altura de los ojos de quien mira
-    cam=lambda P:np.where(P[...,1]>.36,np.where(P[...,1]>.385,.3,.95),np.where(P[...,1]>.0,.42,np.where(P[...,1]>-.13,1.5,np.where(P[...,1]>-.27,.85,.5))))
-    cla=lambda P:np.where(P[...,1]>.36,np.where(P[...,1]>.385,.3,.95),np.where(P[...,1]>.0,1.7,np.where(P[...,1]>-.13,.5,np.where(P[...,1]>-.27,.85,.9))))
-    for a,pie,g,br,c in((300,905,-25,1,cam),(470,880,30,0,cla),(760,955,15,1,cla),(930,900,-60,0,cam),(1180,1010,-20,1,cam),(1330,915,50,0,cla),(1560,960,-35,0,cam),(1720,900,20,1,cla)):
-        n=(pie-H)*1.12;C,A=pinta(lambda p:persona(p,mira=48,brazo=br),int(n*1.2),.6,ry(g+(180 if a%4 else 0)),amb=.34,dif=.42,bri=.05,color=c);sombra(G,a+n*.16,pie,n*.24,n*.035,.5,4);pega(G,C,A,a,pie-n*.5)
+    for i,(a,pie,g) in enumerate(((300,905,0),(470,880,0),(760,955,1),(930,900,0),(1180,1010,0),(1330,915,1),(1560,960,1),(1720,900,0))):figura(G,F+f'j{(0,1,3,4,2,5,0,1)[i]}.png',a,pie,(pie-H)*1.12,giro=g)
     C,A=pinta(lambda p:elip(p,(1,1,1)),30,1.05,amb=.6);sombra(G,1040,1016,18,4,.5,3);pega(G,C,A,1036,1004)
     k=Image.new('L',(w,h),0);d=ImageDraw.Draw(k)      # «cabello de ángel»
     for _ in range(150):
@@ -113,9 +109,7 @@ def cennina():
         return np.where(door,.30,np.where(oj,.4,1.))
     X,Y=1090,540
     C,A=pinta(s,600,1.1,rx(-6)@rz(3),amb=.36,dif=.5,bri=.45,color=col);sombra(G,X,Y+272,125,20,.6);pega(G,C,A,X,Y)
-    traje=lambda P:np.where(P[...,1]>.325,.72,np.where(abs(P[...,1]+.0)<.022,.45,1.))
-    for a,pie,n,g,br in((800,905,300,-128,0),(610,960,325,-215,.45)):   # dos seres de un metro, de espaldas, con traje y casco
-        C,A=pinta(lambda p:persona(p,casco=1,gordo=1.28,brazo=br),n,.6,ry(g),amb=.28,dif=.42,bri=.18,color=traje);A=np.clip(A*1.02,0,1);sombra(G,a+8,pie,60,11,.55,7);pega(G,C,A,a,pie-n*.41)
+    for a,pie,n,k in((905,872,250,1),(700,925,285,0)):figura(G,F+f'c{k}.png',a,pie,n)     # dos seres de un metro, con traje gris y casco
     return G
 def emilcin():
     """Primero emilcin.py (deja emilcin-comp.png, que va en BASES). Carro (foto libre) ante el claro de Emilcin, con el objeto; el conductor y los dos seres son figuras propias."""
@@ -127,11 +121,8 @@ def emilcin():
     hom=mas([(972,338),(960,318),(985,280),(985,200),(1000,170),(998,110),(1030,95),(1068,108),(1080,145),(1130,165),(1160,215),(1160,342)])
     f=np.zeros_like(G);dy=170;f[:h-dy]=np.r_[E,np.repeat(E[-1:],max(0,h),0)][dy:h];lin=np.clip((735-y)/40,0,1)
     d_=460;rel=np.roll(G,190,1);G=G*(1-hom)+rel*hom;G=G*(1-lin*(1-cab))+f*lin*(1-cab)
-    cu=lambda P:np.where(P[...,1]>.43,.35,np.where(P[...,1]>.34,1.25,np.where(P[...,1]>-.02,.62,.4)))
-    def wol(p):return np.minimum(persona(p,sentado=1,gordo=1.25),np.minimum(elip(p,(.068,.035,.072),(0,.455,0)),elip(p,(.05,.012,.05),(0,.437,-.055))))
     sx,sy=q(1062,328)
-    for dx,n,k,c,g in((-330,300,lambda p:persona(p,sentado=1,gordo=.92),lambda P:np.where(P[...,1]>.345,.72,.95),-140),(-185,306,lambda p:persona(p,sentado=1,gordo=.92),lambda P:np.where(P[...,1]>.345,.72,.95),-160),(0,372,wol,cu,-150)):
-        C,A=pinta(k,int(n*1.2),.6,ry(g),amb=.30,dif=.42,bri=.12,color=c);ba=sy+(10 if dx else 0)-dx*.045;pega(G,C,A,sx+dx,ba-n*.03-n*.06,np.clip((ba+4-y)/5,0,1))
+    for dx,n,k in((-335,262,1),(-190,262,2),(0,312,0)):ba=sy+(10 if dx else 0)-dx*.045;figura(G,F+('wolski.png','s1.png','s2.png')[k],sx+dx,ba+n*.33,n,giro=1,suelo=0,tono=1.15 if k else 1.5,mascara=np.clip((ba+4-y)/5,0,1))
     return G[150:1320]
 if __name__=='__main__':
     for n in sys.argv[1:]:Image.fromarray((np.clip(globals()[n](),0,1)*255).astype('uint8')).save(f'{n}.png')
