@@ -22,7 +22,7 @@ echada('ll13',1.25,.15,.95,20,1.7,1);echada('ll0',.95,-1.8,2.1,-24,1.2,0)
 # ganadero con linterna, agachado
 b,r,P=persona('male_casualsuit02','short02','middleage_asian_male',[(.92,.22),(0,.07)],{**CUCLI,'neck01':(4,0,0),'head':(-4,0,0)},(1.55,1.75,-.44),-62,None,'shoes03','fedora01',.10)
 a=en(r,'wrist.L');tubo([(a.x-.02,a.y-.05,a.z,.022,.022),(a.x-.14,a.y-.09,a.z-.05,.022,.022),(a.x-.17,a.y-.10,a.z-.06,.034,.034)],.05,.3,sub=0)
-l=bpy.data.lights.new('f','SPOT');l.energy=170;l.spot_size=1.2;l.spot_blend=.6;l.shadow_soft_size=.03;q=bpy.data.objects.new('f',l);q.location=(a.x-.2,a.y-.11,a.z+.03);q.rotation_euler=(Vector((.25,1.0,.05))-q.location).to_track_quat('-Z','Y').to_euler();bpy.context.scene.collection.objects.link(q)
+l=bpy.data.lights.new('f','SPOT');l.energy=170;l.spot_size=1.2;l.use_shadow=False;l.spot_blend=.6;l.shadow_soft_size=.03;q=bpy.data.objects.new('f',l);q.location=(a.x-.2,a.y-.11,a.z+.03);q.rotation_euler=(Vector((.25,1.0,.05))-q.location).to_track_quat('-Z','Y').to_euler();bpy.context.scene.collection.objects.link(q)
 # farol del corral
 tubo([(-5.3,3.6,0,.05,.05),(-5.3,3.6,3.0,.04,.04)],.2,n=10,sub=0);l=bpy.data.lights.new('p','POINT');l.energy=260;l.shadow_soft_size=.1;q=bpy.data.objects.new('p',l);q.location=(-5.1,3.4,2.9);bpy.context.scene.collection.objects.link(q)
 luz((55,0,-35),.55,.14);camara((.1,-3.0,2.35),(.1,2.45,.72),52);w,h=fin('colchane',Q,.67)
