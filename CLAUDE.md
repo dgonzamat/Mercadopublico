@@ -341,6 +341,8 @@ Las líneas que terminan en ↪ tienen su relato completo (casos, cifras, diagn�
 
 - **No** dejar al azar el orden de `documents[]` con más de cuatro PDF: el visor muestra solo los cuatro primeros y esconde el resto (el informe de BAASS de Skinwalker quedó oculto, oct 2026). Lo que importa va primero; más de dos `prueba` pasan a `documento`. *(E53, ERROR)* ↪
 
+- **No** alojar un PDF recortado sin comprobar que las páginas quitadas no siguen dentro: el árbol de estructura y los enlaces las retienen aunque el visor no las muestre, y así iban la dirección de un solicitante y teléfonos (tanda 31, dic 2026). Cuenta los objetos `/Type /Page` con pikepdf: deben ser tantos como páginas; si sobran, anula `StructTreeRoot`, `Outlines` y `Annots` y guarda con `garbage=4`.
+
 - **No** enlazar una imagen de Commons por su original ni con más de 960 px: desde el contenedor el original y `?width=1280` dan 429, y `?width=960` o menos da 200 (nov 2026). Espacia las consultas, porque una ráfaga bloquea toda la sesión, y si la imagen es de un observatorio o agencia, bájala de su sitio. ↪
 
 - **No** poner imágenes generadas con IA en una ficha, ni como contexto (decisión del dueño, 13 nov 2026): en un sitio de evidencia se leerían como registro del suceso. Solo imágenes oficiales o institucionales con licencia que permita alojarlas; si no hay, el caso queda sin visual del suceso (la foto de contexto no cuenta). Lo ya agotado está en [`docs/registros.md`](docs/registros.md). ↪

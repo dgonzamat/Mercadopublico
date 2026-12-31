@@ -1,0 +1,158 @@
+{
+  "id": "sts115-objeto-2006",
+  "num": 920,
+  "name": "STS-115 · un objeto junto al Atlantis retrasa su aterrizaje",
+  "name_en": "STS-115 · an object near Atlantis delays the shuttle's landing",
+  "seoTitle": "STS-115: el objeto que retrasó al Atlantis, 2006",
+  "seoTitle_en": "STS-115 object: why Atlantis landed a day late, 2006",
+  "seoDescription": "En 2006 una cámara del Atlantis captó un objeto que flotaba a su lado y la NASA aplazó el aterrizaje. Qué se vio, qué revisó la tripulación y qué era lo más probable.",
+  "seoDescription_en": "In 2006 a camera on Atlantis caught an object floating alongside, and NASA put off the landing. What was seen, what the crew checked and what it most likely was.",
+  "year_start": 2006,
+  "country": "US",
+  "country_name": "Órbita Terrestre",
+  "flag": "🌍",
+  "location": {
+    "lat": 28.585,
+    "lng": -80.65,
+    "place": "Órbita terrestre (transbordador Atlantis, misión STS-115)",
+    "place_en": "Earth orbit (space shuttle Atlantis, mission STS-115)",
+    "precision": "none"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "posterior": {
+    "mundano_natural": 0.97,
+    "humana_clasificada": 0,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.02
+  },
+  "probability": 3,
+  "summary": "El 19 de septiembre de 2006, la víspera del regreso previsto del transbordador Atlantis, una de sus cámaras mostró un objeto pequeño y oscuro que flotaba entre la nave y la Tierra. La NASA aplazó un día el aterrizaje, también por el mal tiempo, y la tripulación revisó el escudo térmico. No había daños. En esos dos días se vieron otros cuatro objetos. Para la NASA eran restos de la propia nave: el primero, probablemente, una lámina de plástico que asomaba entre las losetas y que ya no estaba.",
+  "summary_en": "On September 19, 2006, the day before the space shuttle Atlantis was due home, one of its cameras showed a small dark object floating between the ship and Earth. NASA put the landing off by a day, partly because of bad weather, and the crew checked the heat shield. There was no damage. Four more objects were seen over those two days. NASA took them for bits of the shuttle itself. The first was probably a strip of plastic that had been sticking out between the tiles and was no longer there.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El Atlantis había despegado el 9 de septiembre de 2006 con seis tripulantes para reanudar la construcción de la Estación Espacial Internacional. Se separó de ella el día 17 y revisó su escudo térmico, una precaución habitual desde que el Columbia se destruyó en 2003 al volver con un ala dañada. El resultado fue bueno y la nave quedó autorizada para regresar.\n\nEn la madrugada del 19, los astronautas probaron los mandos de vuelo y los propulsores, como en cada misión antes de volver. Es una prueba brusca, que sacude toda la nave. Hacia las 2:45, hora de Florida, un controlador que usaba una cámara de la bodega para mirar la Tierra vio un objeto pequeño y oscuro recortado sobre el planeta. Se movía junto al Atlantis.\n\nWayne Hale, director del programa de transbordadores, lo explicó ese mismo día a la prensa. «Podría ser algo pequeño y cercano o algo más grande y un poco más lejos; es un pequeño misterio», dijo. La imagen tenía poca resolución y no permitía medirlo. Entre los candidatos citó hielo, un relleno de tela cerámica y una lámina de plástico que se había visto asomar entre las losetas. El aterrizaje del día 20 se pospuso. El pronóstico del tiempo en Florida también era malo.\n\nUnas horas después, el astronauta Daniel Burbank vio otro objeto y lo fotografió. El comandante, Brent Jett, informó por radio de que se alejaba a uno o dos pies por segundo, entre 30 y 60 centímetros. La NASA publicó la foto, que muestra algo blanco, translúcido y arrugado. En el pie advirtió que sus ingenieros no creían que fuera el mismo objeto del video. Hale dijo que podía ser una bolsa de plástico.\n\nEsa noche la tripulación empezó una revisión que no estaba prevista. Recorrió con las cámaras del brazo robótico las alas, el morro y la panza de la nave, y luego repitió parte del trabajo con una pértiga provista de sensores. Mientras tanto aparecieron tres objetos más. Jett los describió como dos anillos y un trozo de papel metálico. Al primero de los tres, a unos 30 metros, lo comparó con «una tela reflectante».\n\nEl examen no halló nada roto. Sí se notó una diferencia: la lámina de plástico naranja y un relleno que sobresalían de la panza en las revisiones anteriores ya no estaban. Hale anunció el día 20 que la nave podía volver. El Atlantis aterrizó en Florida el 21 de septiembre a las 6:21 de la mañana, un día más tarde de lo previsto.",
+  "whatHappened_en": "Atlantis had lifted off on September 9, 2006, with a crew of six to resume construction of the International Space Station. It undocked on September 17 and scanned its heat shield, a standard precaution since Columbia was destroyed in 2003 while returning with a damaged wing. The results were good and the ship was cleared to come home.\n\nIn the early hours of September 19, the astronauts tested the flight controls and thrusters, as every crew did before returning. It is a rough test that shakes the whole ship. At about 2:45 a.m. Florida time, a flight controller using a payload bay camera to look at Earth saw a small dark object against the planet. It was moving along with Atlantis.\n\nWayne Hale, the shuttle program manager, explained it to reporters the same day. \"It could be a little something up close or a bigger something a little farther away, it's a bit of a mystery,\" he said. The picture was too coarse to measure it. His candidates included ice, a ceramic cloth filler and a strip of plastic that had been seen sticking out between the tiles. The landing on September 20 was called off. The Florida weather forecast was poor as well.\n\nA few hours later, astronaut Daniel Burbank saw another object and photographed it. The commander, Brent Jett, radioed that it was moving away at one to two feet per second. NASA released the photo, which shows something white, translucent and crumpled. The caption warned that engineers did not believe it was the object in the video. Hale said it might be a plastic bag.\n\nThat night the crew began an inspection that had not been planned. They ran the robotic arm's cameras along the wings, the nose and the belly of the ship, then went over part of it again with a sensor boom. Three more objects turned up in the meantime. Jett described them as two rings and a piece of foil. He compared the first of the three, about 100 feet away, to \"a reflective cloth.\"\n\nThe survey found nothing broken. It did show one difference: the strip of orange plastic and a filler that had stuck out of the belly in earlier inspections were gone. On September 20 Hale announced that the ship could come home. Atlantis landed in Florida on September 21 at 6:21 a.m., a day later than planned.",
+  "whyMatters": "El Atlantis se retrasó por prudencia. Tres años y medio antes, un golpe en el ala había costado la vida a los siete tripulantes del Columbia, y un objeto desconocido al lado de la nave podía ser una pieza de su protección. Lo urgente era saber si faltaba algo importante, más que averiguar qué era aquello. La respuesta fue que no.\n\nLa lámina de plástico encaja con lo que se sabe. Era un separador usado al montar las losetas, que se había quedado puesto por descuido. Los ingenieros la habían medido con fotos al comienzo del vuelo: sobresalía unos cuatro centímetros. El objeto apareció poco después de la prueba que sacudió la nave, y en la revisión siguiente la lámina faltaba. Hale la llamó «una candidata probable» y aclaró que no lo sabían con certeza. La revista Flight International escribió después que la NASA no sabía si el objeto era la lámina o el relleno.\n\nEl informe final de la misión, de mayo de 2007, tampoco le pone nombre. Lo llama objeto o restos, dice que viajaba en paralelo a la nave y explica que las revisiones buscaban comprobar que no venía de ningún sistema vital. Cuenta además que el Departamento de Defensa ayudó a fotografiar el transbordador con sus telescopios de Maui, en Hawái.\n\nDos datos del vuelo se prestan a confusión. Los sensores de un ala registraron ocho sacudidas ese día, que al principio parecían golpes; la NASA comprobó que las había causado la propia prueba de mandos. Y tras el aterrizaje se halló en un radiador de la bodega un agujero de unos 2,5 milímetros, hecho por un micrometeorito o por basura espacial. No se sabe en qué momento del vuelo ocurrió.\n\nLos objetos sueltos junto a un transbordador eran corrientes. El jefe de vuelo Steve Stich explicó que solían aparecer el primer día, al abrir las compuertas de la bodega, y que era algo raro verlos tan tarde. Diez años antes, la tripulación del Columbia había atribuido a restos cercanos los discos del video del cable roto [[sts75-tether-1996]]. En el caso del Atlantis, un astronauta fotografió uno de los objetos con nitidez, y lo que se ve parece un plástico arrugado.",
+  "whyMatters_en": "Atlantis was held back out of caution. Three and a half years earlier, a blow to the wing had cost the lives of Columbia's seven crew members, and an unknown object beside the ship could have been a piece of its protection. The pressing question was whether anything important was missing, more than what the thing was. The answer was no.\n\nThe strip of plastic fits what is known. It was a spacer used when the tiles were installed, left in place by mistake. Engineers had measured it from photos early in the flight: it stuck out about an inch and a half. The object appeared soon after the test that shook the ship, and by the next inspection the strip was missing. Hale called it \"a likely candidate\" and made clear that they did not know for sure. The magazine Flight International later wrote that NASA did not know whether the object was the strip or the filler.\n\nThe final mission report, dated May 2007, does not name it either. It calls it an object or debris, says it was traveling parallel to the ship, and explains that the inspections were meant to verify that it had not come from any critical system. It adds that the Department of Defense helped photograph the shuttle with its telescopes on Maui, in Hawaii.\n\nTwo other facts from the flight invite confusion. Sensors in one wing recorded eight jolts that day, which at first looked like impacts; NASA found that the flight control test itself had caused them. And after landing, a hole about a tenth of an inch wide was found in a payload bay radiator, made by a micrometeoroid or by space junk. When in the flight it happened is not known.\n\nLoose objects around a shuttle were common. Flight director Steve Stich explained that they usually showed up on the first day, when the payload bay doors were opened, and that it was a little unusual to see them so late. Ten years earlier, Columbia's crew had put the discs in the broken-tether video down to debris nearby [[sts75-tether-1996]]. With Atlantis, an astronaut got a sharp photo of one of the objects, and it looks like crumpled plastic.",
+  "evidence": [
+    "Foto de la NASA S115-E-07201, tomada por Daniel Burbank el 19 de septiembre de 2006 hacia las 11 de la mañana, hora de Houston: algo blanco y translúcido sobre la Tierra. Según el pie, no se cree que sea el objeto del video",
+    "Informe de la misión STS-115 (NASA, mayo de 2007), página 11: el control de la misión observó un objeto que viajaba en paralelo a la nave; el regreso se aplazó 24 horas por esos restos y por el pronóstico del tiempo. La página 16 habla de restos que se alejaban de la nave después de la prueba de mandos",
+    "El mismo informe, páginas 53 y 60: revisión con el brazo robótico y con la pértiga, sin zonas preocupantes; nave autorizada para aterrizar",
+    "El mismo informe, página B-16: la lámina de plástico sobresalía de la compuerta izquierda del tanque externo; altura máxima de 1,6 pulgadas (4 cm) y longitud de 5,2 pulgadas (13 cm)",
+    "Horas: según Hale, el objeto se vio unos 15 minutos después de una prueba hecha a las 2:30 en Florida. El informe pone la prueba de mandos a las 5:12 GMT, la 1:12 en Florida, y después, sin hora, el encendido de los propulsores",
+    "Radio de la tripulación, según Space.com, CBS News y la prensa local: Jett describe el objeto fotografiado, que se aleja a uno o dos pies por segundo, y al día siguiente dos anillos y un trozo de papel metálico"
+  ],
+  "evidence_en": [
+    "NASA photo S115-E-07201, taken by Daniel Burbank on September 19, 2006, at about 11 a.m. Houston time: something white and translucent against Earth. According to the caption, it is not believed to be the object in the video",
+    "STS-115 mission report (NASA, May 2007), page 11: mission control observed an object traveling parallel to the ship; the return was delayed 24 hours because of that debris and the weather forecast. Page 16 speaks of debris drifting away from the ship after the flight control test",
+    "The same report, pages 53 and 60: inspection with the robotic arm and the boom, no areas of concern; ship cleared to land",
+    "The same report, page B-16: the plastic strip stuck out of the left external tank door; maximum height 1.6 inches (4 cm), length 5.2 inches (13 cm)",
+    "Times: according to Hale, the object was seen about 15 minutes after a test at 2:30 a.m. in Florida. The report puts the flight control test at 5:12 GMT, 1:12 a.m. in Florida, followed by the thruster firing, with no time given",
+    "Crew radio, as reported by Space.com, CBS News and the local press: Jett describes the photographed object moving away at one to two feet per second and, the next day, two rings and a piece of foil"
+  ],
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/sts115-objeto-2006-portada.jpg",
+      "type": "image",
+      "title": "El segundo objeto, fotografiado desde el Atlantis (detalle)",
+      "title_en": "The second object, photographed from Atlantis (detail)",
+      "source": "NASA, foto S115-E-07201",
+      "source_en": "NASA, photo S115-E-07201",
+      "license": "Dominio público (NASA)",
+      "fallbackUrl": "https://images.nasa.gov/details/s115e07201"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/sts115-objeto-2006-informe.pdf",
+      "type": "pdf",
+      "title": "Informe de la misión STS-115, mayo de 2007 (extracto)",
+      "title_en": "STS-115 mission report, May 2007 (excerpt)",
+      "description": "Portada y páginas 11, 53, 60 y B-16 del informe de la NASA: el objeto visto junto a la nave, la revisión extra, la autorización para aterrizar y las medidas de la lámina de plástico.",
+      "description_en": "Cover and pages 11, 53, 60 and B-16 of the NASA report: the object seen near the ship, the extra inspection, the clearance to land and the measurements of the plastic strip.",
+      "source": "NASA, Centro Espacial Johnson, JSC-63777",
+      "source_en": "NASA, Johnson Space Center, JSC-63777",
+      "license": "Dominio público (NASA)",
+      "fallbackUrl": "https://ibiblio.org/apollo/Shuttle/Reports/Mission%20Reports/STS-115%20Space%20Shuttle%20Mission%20Report.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "name": "NASA, STS-115 Space Shuttle Mission Report, JSC-63777, mayo de 2007",
+      "name_en": "NASA, STS-115 Space Shuttle Mission Report, JSC-63777, May 2007",
+      "url": "https://ibiblio.org/apollo/Shuttle/Reports/Mission%20Reports/STS-115%20Space%20Shuttle%20Mission%20Report.pdf",
+      "note": "Páginas 11, 16, 53, 60, 61 y B-16: objeto, telescopios de Maui, inspecciones, sensores del ala y lámina de plástico.",
+      "note_en": "Pages 11, 16, 53, 60, 61 and B-16: object, Maui telescopes, inspections, wing sensors and plastic strip."
+    },
+    {
+      "name": "NASA, foto S115-E-07201, «Unidentified small debris taken by STS-115 crewmember», 19 de septiembre de 2006",
+      "name_en": "NASA, photo S115-E-07201, \"Unidentified small debris taken by STS-115 crewmember,\" September 19, 2006",
+      "url": "https://images.nasa.gov/details/s115e07201",
+      "note": "Foto y pie originales.",
+      "note_en": "Original photo and caption."
+    },
+    {
+      "name": "Tariq Malik, «Atlantis Landing Delayed After Mystery Object Spotted», Space.com, 19 de septiembre de 2006",
+      "name_en": "Tariq Malik, \"Atlantis Landing Delayed After Mystery Object Spotted,\" Space.com, September 19, 2006",
+      "url": "https://www.space.com/2915-atlantis-landing-delayed-mystery-object-spotted.html",
+      "note": "Primera rueda de prensa de Hale y mensaje de radio de Jett.",
+      "note_en": "Hale's first news conference and Jett's radio message."
+    },
+    {
+      "name": "Tariq Malik, «Mystery Objects Prompts Third Heat Shield Inspection for Atlantis Crew», Space.com, 19 de septiembre de 2006",
+      "name_en": "Tariq Malik, \"Mystery Objects Prompts Third Heat Shield Inspection for Atlantis Crew,\" Space.com, September 19, 2006",
+      "url": "https://www.space.com/2906-mystery-objects-prompts-heat-shield-inspection-atlantis-crew.html",
+      "note": "Hora del avistamiento, lámina de plástico como «candidata probable» y bolsa de plástico.",
+      "note_en": "Time of the sighting, plastic strip as a \"likely candidate\" and plastic bag."
+    },
+    {
+      "name": "Tariq Malik, «Additional Inspections Show No Damage to Atlantis Orbiter, NASA Says», Space.com, 20 de septiembre de 2006",
+      "name_en": "Tariq Malik, \"Additional Inspections Show No Damage to Atlantis Orbiter, NASA Says,\" Space.com, September 20, 2006",
+      "url": "https://www.space.com/2913-additional-inspections-show-damage-atlantis-orbiter-nasa.html",
+      "note": "La lámina y el relleno ya no estaban.",
+      "note_en": "The strip and the filler were gone."
+    },
+    {
+      "name": "CBS News y AP, «Atlantis Cleared For Landing», 20 de septiembre de 2006",
+      "name_en": "CBS News and AP, \"Atlantis Cleared For Landing,\" September 20, 2006",
+      "url": "https://www.cbsnews.com/news/atlantis-cleared-for-landing/",
+      "note": "Los tres objetos del día 20, según Jett, y declaraciones de Stich.",
+      "note_en": "The three objects of September 20, according to Jett, and remarks by Stich."
+    },
+    {
+      "name": "«Astronauts find 3 more objects near shuttle, but NASA says another delay of landing unlikely», Picayune Item, septiembre de 2006",
+      "name_en": "\"Astronauts find 3 more objects near shuttle, but NASA says another delay of landing unlikely,\" Picayune Item, September 2006",
+      "url": "https://picayuneitem.com/2006/09/astronauts-find-3-more-objects-near-shuttle-but-nasa-says-another-delay-of-landing-unlikely/",
+      "note": "El video mostraba una forma oscura y rectangular, sin referencia de tamaño ni distancia. Descripción de los demás objetos.",
+      "note_en": "The video showed a dark rectangular shape, with no reference for size or distance. Description of the other objects."
+    },
+    {
+      "name": "«Safe return for Shuttle», Flight International, septiembre de 2006",
+      "name_en": "\"Safe return for Shuttle,\" Flight International, September 2006",
+      "url": "https://www.flightglobal.com/space/2006/09/safe-return-for-shuttle/",
+      "note": "La NASA no sabe si el objeto era la lámina o el relleno.",
+      "note_en": "NASA does not know whether the object was the shim or the spacer."
+    },
+    {
+      "name": "Tariq Malik, «NASA: Atlantis Shuttle's Radiator Struck by Object in September Flight», Space.com, octubre de 2006",
+      "name_en": "Tariq Malik, \"NASA: Atlantis Shuttle's Radiator Struck by Object in September Flight,\" Space.com, October 2006",
+      "url": "https://www.space.com/2983-nasa-atlantis-shuttle-radiator-struck-object-september-flight.html",
+      "note": "Agujero en el radiador, descubierto tras el aterrizaje.",
+      "note_en": "Hole in the radiator, found after landing."
+    }
+  ],
+  "classBasis": {
+    "es": "Wayne Hale, director del programa, el 19 de septiembre de 2006: una lámina de plástico olvidada entre las losetas era «una candidata probable» para el objeto del video, aunque «no lo sabemos con certeza»; el segundo parecía una bolsa de plástico. La inspección del día 20 confirmó que la lámina ya no estaba. A favor, el objeto apareció tras una prueba que sacudió la nave. En contra, el video no permitía medirlo y el informe final de la NASA no lo identifica: habla solo de un objeto o de restos. Todos los candidatos que citó la NASA eran piezas sueltas de la nave o hielo.",
+    "en": "Wayne Hale, program manager, on September 19, 2006: a strip of plastic left between the tiles was \"a likely candidate\" for the object in the video, although \"we don't know that for sure\"; the second one seemed to be a plastic bag. The September 20 inspection confirmed that the strip was gone. In favor, the object appeared after a test that shook the ship. Against, the video gave no way to measure it, and NASA's final report does not identify it: it speaks only of an object or debris. Every candidate NASA mentioned was a loose piece of the ship or ice.",
+    "source": "Tariq Malik, «Mystery Objects Prompts Third Heat Shield Inspection for Atlantis Crew», Space.com, 19 de septiembre de 2006",
+    "source_en": "Tariq Malik, \"Mystery Objects Prompts Third Heat Shield Inspection for Atlantis Crew,\" Space.com, September 19, 2006",
+    "url": "https://www.space.com/2906-mystery-objects-prompts-heat-shield-inspection-atlantis-crew.html"
+  },
+  "evidenceReviewed": "2026-12-31"
+}

@@ -1,0 +1,144 @@
+{
+ "id": "muddy-river-1639",
+ "num": 922,
+ "name": "Muddy River · una gran luz que corre de noche cerca de Boston",
+ "name_en": "Muddy River · a great light running at night near Boston",
+ "seoTitle": "Muddy River 1639: la gran luz del diario de Winthrop",
+ "seoTitle_en": "Muddy River 1639: the great light in Winthrop's journal",
+ "seoDescription": "John Winthrop anotó que tres hombres vieron una gran luz cerca de Boston hacia 1639. Qué dice su diario, qué se añadió después y la explicación del fuego fatuo.",
+ "seoDescription_en": "John Winthrop wrote that three men saw a great light near Boston around 1639. What his journal says, what was added later, and the will-o'-the-wisp explanation.",
+ "year_start": 1639,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 42.341,
+  "lng": -71.108,
+  "place": "Muddy River, cerca de Boston (hoy Brookline), Massachusetts",
+  "place_en": "Muddy River, near Boston (now Brookline), Massachusetts",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "natural",
+ "objectDetail": "atmosferico",
+ "posterior": {
+  "mundano_natural": 0.75,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.02,
+  "indet": 0.23
+ },
+ "probability": 25,
+ "summary": "John Winthrop, gobernador de la colonia de Massachusetts, anotó en su diario hacia marzo de 1639 que James Everell y otros dos hombres habían visto de noche una gran luz en Muddy River, junto a Boston. Quieta, llameaba; al correr, tomaba la figura de un cerdo. Duró dos o tres horas y su barcaza apareció de vuelta en el punto de partida, contra la marea. James Savage, que editó el diario en 1825, la tomó por un fuego fatuo, una luz de pantano, y atribuyó el retroceso de la barcaza al viento o a un remolino. El relato es de segunda mano y no permite comprobarlo.",
+ "summary_en": "John Winthrop, governor of the Massachusetts colony, wrote in his journal around March 1639 that James Everell and two other men had seen a great light at night at Muddy River, beside Boston. Standing still, it flamed; running, it took the shape of a swine. It lasted two or three hours, and their barge ended up back where it had started, against the tide. James Savage, who edited the journal in 1825, took it for a will-o'-the-wisp, a marsh light, and put the barge's drift down to wind or an eddy. The account is secondhand and cannot be tested.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/muddy-river-1639-portada.jpg",
+   "type": "image",
+   "title": "La entrada de Winthrop sobre la luz de Muddy River",
+   "title_en": "Winthrop's entry on the Muddy River light",
+   "description": "El párrafo completo del diario, en la edición de 1825.",
+   "description_en": "The complete paragraph from the journal, in the 1825 edition.",
+   "source": "The History of New England from 1630 to 1649, ed. James Savage, tomo I (Boston, 1825), p. 290",
+   "source_en": "The History of New England from 1630 to 1649, ed. James Savage, vol. I (Boston, 1825), p. 290",
+   "license": "Dominio público · impreso de 1825"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/muddy-river-1639-diario.pdf",
+   "type": "pdf",
+   "title": "El diario de Winthrop en tres ediciones (en inglés)",
+   "title_en": "Winthrop's journal in three editions",
+   "description": "Seis páginas con el relato de la luz y la explicación de su editor. Son la 172 de la primera edición (1790); las 289 a 291 de la de 1825, con la nota de Savage sobre el fuego fatuo; y las 155 y 156 del segundo tomo de la de 1908, con las luces de enero de 1644.",
+   "description_en": "Six pages with the account of the light and its editor's explanation. They are page 172 of the first edition (1790); pages 289 to 291 of the 1825 edition, with Savage's note on the ignis fatuus; and pages 155 and 156 of the second volume of the 1908 edition, with the lights of January 1644.",
+   "source": "Ediciones de Hartford (1790), Boston (Savage, 1825) y Nueva York (Hosmer, 1908)",
+   "source_en": "Editions of Hartford (1790), Boston (Savage, 1825) and New York (Hosmer, 1908)",
+   "license": "Dominio público · impresos de 1790, 1825 y 1908"
+  }
+ ],
+ "whatHappened": "Muddy River era en el siglo XVII un caserío y un curso de agua al oeste de Boston, en lo que hoy es Brookline. John Winthrop, gobernador de la colonia de Massachusetts, llevaba un diario en el que anotaba la vida pública y también los sucesos que le parecían señales. En una de sus páginas, después de la fundación de unas aldeas y de una disputa de tierras, dejó un párrafo sobre una luz.\n\n«En este año», escribió, un tal James Everell, «hombre sobrio y discreto», y otros dos vieron de noche una gran luz en Muddy River. Cuando estaba quieta, llameaba hacia arriba y medía unas tres yardas de lado, cerca de 2,7 metros. Cuando corría, se encogía hasta tomar «la figura de un cerdo». Iba «rápida como una flecha» hacia Charlton, es decir, Charlestown, al otro lado del río Charles, y así anduvo de un lado a otro durante dos o tres horas.\n\nLos tres hombres habían bajado cerca de una milla, unos 1,6 kilómetros, en su barcaza. Cuando todo terminó, se encontraron otra vez en el lugar del que habían salido, llevados contra la marea. Winthrop cierra el párrafo con una frase: otras personas dignas de crédito vieron después la misma luz, más o menos en el mismo sitio. No las nombra ni dice cuántas eran.\n\nEl gobernador no estuvo allí ni explica quién se lo contó. Tampoco da el día. El párrafo aparece bajo el encabezado «Mo. 1», que en su forma de contar los meses significa marzo, y antes de una entrada fechada el día 16. En la colonia el año nuevo empezaba el 25 de marzo, de modo que ese mes se llamaba todavía 1638 y para nosotros es 1639. La luz pudo verse entonces o en cualquier momento de los doce meses anteriores.\n\nEverell era un vecino conocido. Según el historiador James Savage, que preparó la edición de 1825, había ingresado con su esposa en la iglesia de Boston en julio de 1634. Durante muchos años fue un hombre de buena reputación y buenos bienes, y firmó su testamento en 1682. No se conoce ningún relato escrito por él.",
+ "whatHappened_en": "In the 17th century Muddy River was both a hamlet and a stream west of Boston, in what is now Brookline. John Winthrop, governor of the Massachusetts colony, kept a journal in which he noted public business and also events that struck him as signs. On one of its pages, after the founding of some villages and a quarrel over land, he left a paragraph about a light.\n\n\"In this year,\" he wrote, one James Everell, \"a sober, discreet man,\" and two others saw a great light in the night at Muddy River. When it stood still, it flamed up and was \"about three yards square,\" some nine feet on a side. When it ran, it shrank into \"the figure of a swine.\" It went \"as swift as an arrow\" toward Charlton, meaning Charlestown, across the Charles River, and so up and down for two or three hours.\n\nThe three men had come about a mile downstream in their lighter, a flat cargo boat. When it was over, they found themselves back at the place they had started from, carried against the tide. Winthrop ends the paragraph with one sentence: other credible people later saw the same light, at about the same place. He does not name them or say how many there were.\n\nThe governor was not there, and he does not explain who told him. Nor does he give the day. The paragraph falls under the heading \"Mo. 1,\" which in his way of numbering months means March, and before an entry dated the 16th. In the colony the new year began on March 25, so that month was still called 1638, and to us it is 1639. The light could have been seen then or at any time in the previous twelve months.\n\nEverell was a known resident. According to the historian James Savage, who prepared the 1825 edition, he had joined the Boston church with his wife in July 1634. For many years he was a man of good reputation and good estate, and he made his will in 1682. No account written by him is known.",
+ "whyMatters": "El diario suele citarse como el primer registro de un ovni en lo que hoy es Estados Unidos. Su primer comentarista fue mucho más prudente. Savage lo llamó en 1825 «este relato de un ignis fatuus», el fuego fatuo: una luz que, según muchos testimonios antiguos, aparecía de noche sobre los pantanos. Supuso que quienes contaron y oyeron el relato en aquella época imaginaron «alguna operación del diablo» u otro poder sobrenatural, y que el regreso de la barcaza les confirmó la idea.\n\nPara ese regreso ofreció dos causas corrientes. El viento pudo empujarlos una distancia tan corta durante dos o tres horas de asombro. Si no, pudo hacerlo el remolino que en los ríos de la zona corre en sentido contrario a la marea del canal. Son conjeturas razonables, pero nadie midió nada aquella noche.\n\nEl fuego fatuo tampoco lo cierra todo. Cuesta verlo en una luz de casi tres metros que corre como una flecha durante horas. Además, el fenómeno está mal explicado. El investigador Howell Edwards, de la Universidad de Bradford, concluyó en 2014 que las causas físicas, químicas y biológicas más razonables fallan en algún punto, y que ya no hay avistamientos que estudiar.\n\nLos detalles más misteriosos llegaron después. En su libro Wonders in the Sky, Jacques Vallée y Chris Aubeck ponen la luz «en el cielo sobre el río» y sugieren que los hombres pudieron no ser conscientes de parte de lo vivido, como en los relatos modernos de abducción. La página del canal History dio por improbable el fuego fatuo porque la luz cruzaba el cielo. Winthrop no menciona el cielo: escribe que la luz «corría». Tampoco habla de tiempo perdido: llena las dos o tres horas con las idas y venidas de la luz.\n\nLa fecha popular del 1 de marzo de 1639 parece otro malentendido, porque «Mo. 1» es el primer mes y no el primer día. Y el texto ya no se puede cotejar con la mano de su autor: ese cuaderno del diario se quemó en 1825, cuando lo tenía Savage. La edición de 1790 imprimió «Everett» donde Savage leyó «Everell».\n\nWinthrop volvió a escribir de luces en enero de 1644. Dos salieron del agua junto a Boston con forma humana, y una voz gritaba en la bahía. Esa vez relacionó los «prodigios» con el lugar donde poco antes había estallado la pólvora de un barco. Buscaba un sentido en lo que le contaban, y con esa mirada recogió también la luz de Muddy River.",
+ "whyMatters_en": "The journal is often cited as the first record of a UFO in what is now the United States. Its first commentator was far more cautious. In 1825 Savage called it \"this account of an ignis fatuus,\" or will-o'-the-wisp: a light that, by many old accounts, appeared over marshes at night. He supposed that those who told and heard the story in that age imagined \"some operation of the devil\" or another supernatural power, and that the barge's return confirmed the idea for them.\n\nFor that return he offered two ordinary causes. The wind could have pushed them so short a distance during two or three hours of astonishment. If not, it could have been the eddy that, in the area's rivers, runs contrary to the tide in the channel. These are reasonable guesses, but nobody measured anything that night.\n\nNor does a will-o'-the-wisp settle everything. It is a hard fit for a light nine feet across that ran like an arrow for hours. The phenomenon is also poorly explained. Howell Edwards, a researcher at the University of Bradford, concluded in 2014 that the most reasonable physical, chemical and biological causes all fall short in some respect, and that there are no longer any sightings to study.\n\nThe most mysterious details came later. In their book Wonders in the Sky, Jacques Vallée and Chris Aubeck put the light \"in the sky above the river\" and suggest that the men may have been unaware of part of their experience, as in modern abduction stories. The History channel's website called a will-o'-the-wisp unlikely because the light was shooting across the sky. Winthrop never mentions the sky: he writes that the light \"ran.\" Nor does he speak of missing time: he fills the two or three hours with the light's comings and goings.\n\nThe popular date of March 1, 1639, looks like another misreading, because \"Mo. 1\" is the first month, not the first day. And the text can no longer be checked against its author's hand: that notebook of the journal burned in 1825 while Savage had it. The 1790 edition printed \"Everett\" where Savage read \"Everell.\"\n\nWinthrop wrote about lights again in January 1644. Two rose from the water by Boston in the shape of a man, and a voice cried out in the bay. That time he linked the \"prodigies\" to the place where the gunpowder on a boat had exploded shortly before. He was looking for meaning in what people told him, and he recorded the Muddy River light in the same spirit.",
+ "evidence": [
+  "Entrada de Winthrop: «When it stood still, it flamed up, and was about three yards square; when it ran, it was contracted into the figure of a swine» («cuando estaba quieta, llameaba hacia arriba y medía unas tres yardas de lado; cuando corría, se contraía en la figura de un cerdo»; ed. Savage, 1825, tomo I, p. 290).",
+  "La barcaza: «they found themselves carried quite back against the tide to the place they came from» («se encontraron llevados del todo hacia atrás, contra la marea, al lugar de donde venían»; p. 290).",
+  "Otros testigos: «Divers other credible persons saw the same light, after, about the same place» («varias otras personas dignas de crédito vieron la misma luz, después, por el mismo lugar»; p. 290). No hay nombres.",
+  "Nota de Savage: da crédito al relato, que «puede creerse fácilmente» incluso con testigos menos respetables; propone el fuego fatuo para la luz, y el viento o un remolino para el retroceso de la barcaza (pp. 290 y 291).",
+  "Fecha: la entrada está bajo «Mo. 1» (marzo). La edición de 1790 pone 1639 al margen y la de 1825 pone 1638 en la cabecera, porque el año colonial cambiaba el 25 de marzo.",
+  "Variantes: la edición de 1790 (p. 172) dice «Everett» y «Charlestown»; las de 1825 y 1908, «Everell» y «Charlton».",
+  "Manuscrito: el editor James Hosmer explica en 1908 que el segundo cuaderno original se destruyó en un incendio en 1825, en manos de Savage, y que esa parte solo existe en copias (tomo I, pp. 17 y 18).",
+  "Enero de 1644: Winthrop cuenta que el día 2 dos barriles de pólvora volaron la pinaza del capitán Chaddock frente a Boston. El 18 y una semana después anota luces sobre el agua, y dice que estos «prodigios» guardaban relación con ese lugar (ed. Hosmer, tomo II, pp. 155 y 156)."
+ ],
+ "evidence_en": [
+  "Winthrop's entry: \"When it stood still, it flamed up, and was about three yards square; when it ran, it was contracted into the figure of a swine\" (Savage ed., 1825, vol. I, p. 290).",
+  "The barge: \"they found themselves carried quite back against the tide to the place they came from\" (p. 290).",
+  "Other witnesses: \"Divers other credible persons saw the same light, after, about the same place\" (p. 290). No names are given.",
+  "Savage's note: he accepts the account, which \"may easily be believed\" even on less respectable testimony; he proposes an ignis fatuus for the light, and the wind or an eddy for the barge's drift (pp. 290 and 291).",
+  "Date: the entry falls under \"Mo. 1\" (March). The 1790 edition has 1639 in the margin and the 1825 edition has 1638 in the page heading, because the colonial year changed on March 25.",
+  "Variants: the 1790 edition (p. 172) has \"Everett\" and \"Charlestown\"; those of 1825 and 1908 have \"Everell\" and \"Charlton.\"",
+  "Manuscript: the editor James Hosmer explained in 1908 that the second original notebook was destroyed by fire in 1825 while in Savage's hands, and that this part exists only in copies (vol. I, pp. 17 and 18).",
+  "January 1644: Winthrop says that on the 2nd two barrels of gunpowder blew up Captain Chaddock's pinnace off Boston. On the 18th and a week later he records lights over the water, and says these \"prodigies\" had some reference to that place (Hosmer ed., vol. II, pp. 155 and 156)."
+ ],
+ "sources": [
+  {
+   "name": "John Winthrop, The History of New England from 1630 to 1649, ed. James Savage, tomo I (Boston, 1825), pp. 289–291",
+   "name_en": "John Winthrop, The History of New England from 1630 to 1649, ed. James Savage, vol. I (Boston, 1825), pp. 289–291",
+   "url": "https://archive.org/details/historyofnewengl01wint",
+   "note": "El relato y la nota de Savage. Las citas en español están traducidas del inglés para este caso.",
+   "note_en": "The account and Savage's note."
+  },
+  {
+   "name": "John Winthrop, A Journal of the Transactions and Occurrences in the Settlement of Massachusetts (Hartford, 1790), p. 172",
+   "url": "https://archive.org/details/journaloftransac00wintrich",
+   "note": "Primera edición impresa del diario.",
+   "note_en": "First printed edition of the journal."
+  },
+  {
+   "name": "Winthrop's Journal, ed. James K. Hosmer, tomo I (Nueva York, 1908), pp. 17, 18 y 294",
+   "name_en": "Winthrop's Journal, ed. James K. Hosmer, vol. I (New York, 1908), pp. 17, 18 and 294",
+   "url": "https://archive.org/details/winthropsjournal00wint",
+   "note": "Cuenta la pérdida del segundo cuaderno e identifica Muddy River con Brookline.",
+   "note_en": "Tells of the loss of the second notebook and identifies Muddy River as Brookline."
+  },
+  {
+   "name": "Winthrop's Journal, ed. James K. Hosmer, tomo II (Nueva York, 1908), pp. 155 y 156",
+   "name_en": "Winthrop's Journal, ed. James K. Hosmer, vol. II (New York, 1908), pp. 155 and 156",
+   "url": "https://archive.org/details/winthropsjournal02wint",
+   "note": "Las luces y la voz de enero de 1644.",
+   "note_en": "The lights and the voice of January 1644."
+  },
+  {
+   "name": "Howell G. M. Edwards, «Will-o'-the-Wisp: an ancient mystery with extremophile origins?» (2014), resumen en la Universidad de Bradford",
+   "name_en": "Howell G. M. Edwards, \"Will-o'-the-Wisp: an ancient mystery with extremophile origins?\" (2014), abstract at the University of Bradford",
+   "url": "https://bradscholars.brad.ac.uk/entities/publication/51cc6a8f-f126-4976-9e55-ca71254f73e5"
+  },
+  {
+   "name": "Jacques Vallée y Chris Aubeck, Wonders in the Sky, caso de marzo de 1638",
+   "name_en": "Jacques Vallée and Chris Aubeck, Wonders in the Sky, case of March 1638",
+   "note": "Añade el cielo y la idea del tiempo perdido, que no están en el diario.",
+   "note_en": "Adds the sky and the idea of missing time, neither of which is in the journal."
+  },
+  {
+   "name": "Christopher Klein, «America's First UFO Sighting», History (2016)",
+   "name_en": "Christopher Klein, \"America's First UFO Sighting,\" History (2016)",
+   "url": "https://www.history.com/articles/americas-first-ufo-sighting",
+   "note": "Difunde la fecha del 1 de marzo de 1639 para la entrada del diario.",
+   "note_en": "Spreads the date of March 1, 1639, for the journal entry."
+  }
+ ],
+ "classBasis": {
+  "es": "James Savage, editor del diario en 1825, llamó al párrafo «este relato de un ignis fatuus» y explicó el retroceso de la barcaza por el viento o por el remolino que corre contra la marea del canal. A favor: una luz nocturna que llamea, va y viene junto a un río y se repite en el mismo sitio. En contra: su tamaño, su rapidez y sus dos o tres horas, y que el fuego fatuo sigue sin explicación física firme. Winthrop lo cuenta de segunda mano, sin fecha y con un solo testigo nombrado.",
+  "en": "James Savage, who edited the journal in 1825, called the paragraph \"this account of an ignis fatuus\" and explained the barge's drift by the wind or by the eddy that runs contrary to the tide in the channel. In favor: a night light that flames, comes and goes by a river and is seen again at the same place. Against: its size, its speed and its two or three hours, and the lack of a firm physical explanation for the will-o'-the-wisp itself. Winthrop tells it secondhand, with no date and only one named witness.",
+  "source": "John Winthrop, The History of New England from 1630 to 1649, ed. James Savage, tomo I (Boston, 1825), pp. 289–291",
+  "source_en": "John Winthrop, The History of New England from 1630 to 1649, ed. James Savage, vol. I (Boston, 1825), pp. 289–291",
+  "url": "https://archive.org/details/historyofnewengl01wint"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

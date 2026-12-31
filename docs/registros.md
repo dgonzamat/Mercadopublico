@@ -275,6 +275,12 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 - **Alto Nanay 2023, enlaces**: se citan sin enlace las páginas que exponen a una menor o muestran cadáveres de otros casos.
 - **STS-75**: el extracto del informe de la NASA lleva la portada y las pp. 6 y 12; la rotura está en la p. 6.
 
+### Registro (NO re-buscar) · fuentes de la tanda 31 (31 dic 2026)
+
+- **Palermo 1880**: el artículo de Riccò está en *L'Astronomie* VI (1887), pp. 66-68 (archive.org `lastronomierevu00flamgoog`). Sin resultados en *Il Naturalista Siciliano* IV-VI ni en el *Giornale di Scienze Naturali* XVII-XVIII; ADS pide verificación humana y no se consultó.
+- **Greenwich 1882**: la p. 318 del artículo de Capron se añadió al extracto desde la copia de Zenodo (registro 1431163).
+- **Moha-moha 1890**: las cartas de *Land and Water* (1891), Gould y Heuvelmans no se han visto en original; se citan por France (2017).
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
@@ -385,6 +391,8 @@ Sobre `belo-horizonte-1985`, con dos lectores Opus nuevos en cada versión y el 
 - **Pistas del segundo barrido sin fuente alcanzable (24 nov 2026)**: NewspaperSG (`eresources.nlb.gov.sg`, Straits Times de 1953 para Seria y Hong Kong) devuelve 202 vacío con curl y 403 de CloudFront con Chromium; ER Asmara 1950 (TNA FO 371/81093) sigue sin digitalizar; el SCMP de nov 1953 no tiene archivo abierto. Quedan como pistas para quien pueda consultar Kew o NewspaperSG desde fuera.
 
 ## Pistas descartadas
+
+- **Tombstone 1890, el «pájaro del trueno» (descartada 31 dic 2026: no cumple la regla de entrada)**: el *Tombstone Epitaph* del 26 abr 1890, p. 3 (loc.gov/resource/sn95060905/1890-04-26/ed-1/?sp=3) habla de dos rancheros sin nombre, y no se halló otro documento de la época.
 
 - **Maldivas, reentrada del Larga Marcha 5B Y2 (2021-035B), 9 may 2021 (descartada 23 nov 2026: no hay caso)**: el GCAT da caída a las 02:14 UTC en 72.5E 2.7N; la CMSE, 02:24 UTC en 72,47° E y 2,65° N, al oeste de Kudahuvadhoo (atolón Dhaalu), de día en Maldivas (07:14 locales). No se halló ningún testigo, video ni informe de observación desde Maldivas ni su mar: Raajje.mv y Maritime Executive solo recogen la patrulla del guardacostas de la MNDF; Newsfirst (Sri Lanka), solo la caída; Maldives Finest, una foto anónima de un objeto flotante que el propio medio no verifica. Las observaciones de esa noche son de Omán, Jordania, Arabia Saudí y Haifa (redes sociales, citadas por AP, NBC y Jerusalem Post); evaluadas el 23 nov 2026, dieron la ficha `haifa-larga-marcha-2021`. Sun.mv dio 403 y Edition.mv no tiene buscador accesible.
 
