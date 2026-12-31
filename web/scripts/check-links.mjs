@@ -26,6 +26,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { isRecreation } from "./lib/recreation.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
@@ -65,6 +66,8 @@ const addSources = (sources, origin) => {
   }
 };
 for (const c of cases) addSources(c.sources, `case:${c.id}`);
+// La foto de base de una recreación: el crédito que exige su licencia enlaza ahí.
+for (const c of cases) addSources((c.documents || []).filter(isRecreation).map((d) => d.fallbackUrl), `case:${c.id}`);
 for (const r of researchers) addSources(r.sources, `researcher:${r.id}`);
 
 const allUrls = [...urls.keys()].slice(0, LIMIT);

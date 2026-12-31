@@ -2,6 +2,11 @@ import type { DocEmbed, UAPCase, VisualRole } from "@/lib/types";
 
 const isContext = (d: { title?: string }) => /^(Contexto|Context)\b/.test(d.title ?? "");
 
+/** Recreación en grafito de UAP Codex (`<id>-recreacion.webp`, 31 dic 2026). */
+export const isRecreation = (d: { src: string }) => /-recreacion\.webp$/.test(d.src);
+/** Imagen hecha por UAP Codex, dibujo o recreación: no registra el suceso. */
+export const isDrawing = (d: { src: string }) => /-esquema\.png$/.test(d.src) || isRecreation(d);
+
 /** Papel de un elemento: el que declara el dato y, si falta (la sonda E53 lo
  *  impide en el corpus), el que se deduce del tipo. */
 export function visualRole(d: DocEmbed): VisualRole {
@@ -47,14 +52,14 @@ export function withLeadImage(v: ReturnType<typeof caseVisuals>) {
 /** Lo mismo para un caso UAP: lo real va antes que el dibujo (decisión del dueño,
  *  26 dic 2026). Abre el cuadro del video marcado con `lead: true`; si no, la imagen
  *  que registra el suceso; si no hay ninguna prueba, la de un documento del caso; y solo a falta de las dos, el dibujo hecho con
- *  código. No abre nunca una foto de contexto, ni un documento con
+ *  código o la recreación en grafito. No abre nunca una foto de contexto, ni un documento con
  *  `lead: false` (una carátula en blanco). */
 export function withCaseLeadImage(v: ReturnType<typeof caseVisuals>) {
   const image = (d: DocEmbed) => d.type === "image";
   const lead = v.paper.find((d) => image(d) && d.lead === true)
     ?? v.top.find(image)
     ?? (v.top.length ? undefined : v.paper.find((d) => image(d) && d.lead !== false))
-    ?? v.context.find((d) => /-esquema\.png$/.test(d.src));
+    ?? v.context.find(isDrawing);
   const rest = (list: DocEmbed[]) => list.filter((d) => d !== lead);
   return { lead, top: rest(v.top), paper: rest(v.paper), context: rest(v.context) };
 }

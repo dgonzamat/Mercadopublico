@@ -19,6 +19,8 @@ import fs from "fs";
 import path from "path";
 import { execSync } from "child_process";
 import { fileURLToPath } from "url";
+import { recreationFindings } from "./lib/recreation.mjs";
+import { missingMap } from "./lib/region-map.mjs";
 
 const WEB = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CASES = path.join(WEB, "data", "cases");
@@ -131,6 +133,10 @@ for (const id of targets) {
   const es = [c.summary, c.whatHappened, c.whyMatters, ...(c.evidence || [])].filter(Boolean).join("\n\n");
   const en = [c.summary_en, c.whatHappened_en, c.whyMatters_en, ...(c.evidence_en || [])].filter(Boolean).join("\n\n");
   const esN = strip(es), enN = strip(en);
+
+  // WARN: mapa y recreación (los mismos que rompen el build en E61 y validate-schema)
+  if (missingMap(c)) { out.push(["WARN", "mapa", "sin mapa: añade location.region con el estado, el país o el mar que dé la fuente"]); bump("mapa"); }
+  for (const f of recreationFindings(c.id, c.documents)) { out.push(["WARN", "recreación", f]); bump("recreación"); }
 
   // WARN: ausencia
   const aus = [...(esN.match(AUS_ES) || []), ...(enN.match(AUS_EN) || [])].map((s) => s.trim().replace(/\s+/g, " "));
