@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/kellas-gato-negro-1984-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · la pareja de gatos negros que vio Tomas Christie",
+      "title_en": "Recreation · the pair of black cats Tomas Christie saw",
+      "description": "El animal sale del gato de Kellas disecado de la Universidad de Aberdeen, hallado en 2002: no es el de Christie. El terreno es de una foto de Egor Plenkin en Rusia (CC BY 4.0, Wikimedia Commons), no la orilla del Lossie.",
+      "description_en": "The animal is based on the stuffed Kellas cat at the University of Aberdeen, found in 2002: it is not Christie’s. The ground comes from a photo by Egor Plenkin in Russia (CC BY 4.0, Wikimedia Commons), not the bank of the Lossie.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Sagaciousphil, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Sagaciousphil, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Kellas_cat.JPG"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/kellas-gato-negro-1984-aberdeen.jpg",
