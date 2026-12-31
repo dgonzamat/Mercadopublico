@@ -90,6 +90,18 @@
   "documents": [
     {
       "role": "documento",
+      "lead": true,
+      "src": "/pursue/marfa-lights-1883-portada.jpg",
+      "type": "image",
+      "title": "Puntos de luz en el horizonte desde el mirador de Marfa, 9 de mayo de 2009",
+      "title_en": "Points of light on the horizon from the Marfa viewing area, May 9, 2009",
+      "source": "Jon Hanson, Wikimedia Commons",
+      "source_en": "Jon Hanson, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:The_Marfa_Mystery_Lights_(3525821502).jpg"
+    },
+    {
+      "role": "documento",
       "src": "https://archive.org/details/sim_coronet_1957-07_42_3",
       "type": "link",
       "title": "Paul Moran, «The Mystery of the Texas Ghost Light» · Coronet, julio de 1957",
@@ -98,18 +110,6 @@
       "description_en": "Article by Paul Moran in Coronet magazine (vol. 42, no. 3, July 1957), one of the first nationally circulated accounts of the Marfa light. It describes a single light in the Chinati Mountains, visible from Highway 90 between Alpine and Marfa, which \"settlers first reported more than 70 years ago\"; it vanishes when sought by land or air, shifts a few degrees, sometimes looks double and sometimes outshines a headlight. It reviews the mica-vein, swamp-gas and mirage theories, objecting to the last that 70 years earlier the brightest light in the area was a kerosene lantern. It does not name Robert Reed Ellison.",
       "source": "Coronet 42(3), julio de 1957 (archive.org)",
       "source_en": "Coronet 42(3), July 1957 (archive.org)"
-    },
-    {
-      "src": "/pursue/marfa-lights-1883-esquema.png",
-      "src_en": "/pursue/marfa-lights-1883-esquema-en.png",
-      "type": "image",
-      "role": "contexto",
-      "title": "Ilustración · los faros de la carretera al sur de Marfa",
-      "title_en": "Illustration · the headlights on the road south of Marfa",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
     }
   ],
   "misidSubtype": "luces_tierra",

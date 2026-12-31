@@ -118,16 +118,15 @@
   "evidenceReviewed": "2026-12-26",
   "documents": [
     {
-      "src": "/pursue/lehi-pat-roach-1973-esquema.png",
-      "src_en": "/pursue/lehi-pat-roach-1973-esquema-en.png",
+      "src": "/pursue/lehi-pat-roach-1973-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Avisó a la policía de un intruso; dos años después habló de seres",
-      "title_en": "Illustration · She reported an intruder; two years later she spoke of beings",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Los dos seres junto al sofá, según el recuerdo de Pat Roach",
+      "title_en": "Recreation · The two beings by the sofa, as Pat Roach remembered them",
+      "description": "Dibujo según el relato, obtenido en buena parte bajo hipnosis. La sala es figurada y no se dibuja a los hijos.",
+      "description_en": "Drawn from the account, much of it obtained under hypnosis. The room is imagined and the children are not drawn.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }
