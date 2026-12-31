@@ -133,16 +133,15 @@
       "source_en": "Rigspolitiet · politi.dk (in Danish)"
     },
     {
-      "src": "/pursue/european-drone-incursions-2025-esquema.png",
-      "src_en": "/pursue/european-drone-incursions-2025-esquema-en.png",
+      "src": "/pursue/european-drone-incursions-2025-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los drones notificados sobre un aeropuerto",
-      "title_en": "Illustration · the drones reported over an airport",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · los «dos o tres drones grandes» que detuvieron el aeropuerto de Copenhague",
+      "title_en": "Recreation · the “two or three large drones” that halted Copenhagen Airport",
+      "description": "No se publicó ninguna imagen confirmada y la policía danesa no pudo establecer que hubiera drones: el modelo es un supuesto. El aeropuerto dibujado es genérico. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "No confirmed image was published and Danish police could not establish that there were drones: the model is an assumption. The airport shown is generic. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "classBasis": {

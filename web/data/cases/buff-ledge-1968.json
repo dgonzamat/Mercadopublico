@@ -85,16 +85,17 @@
   "evidenceReviewed": "2026-10-03",
   "documents": [
     {
-      "src": "/pursue/buff-ledge-1968-esquema.png",
-      "src_en": "/pursue/buff-ledge-1968-esquema-en.png",
+      "src": "/pursue/buff-ledge-1968-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos jóvenes contaron que una luz se acercó al muelle del campamento",
-      "title_en": "Illustration · Two young people said a light came up to the camp dock",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Tres luces sobre el lago Champlain, y una de ellas se acerca al muelle",
+      "title_en": "Recreation · Three lights over Lake Champlain, one of them approaching the dock",
+      "description": "La foto de base es del lago en Colchester, tomada de día décadas después; el muelle es una suposición.",
+      "description_en": "The base photo shows the lake at Colchester by day, decades later; the dock is assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Fancy-cats-are-happy-cats, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Fancy-cats-are-happy-cats, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Colch2.JPG"
     }
   ]
 }

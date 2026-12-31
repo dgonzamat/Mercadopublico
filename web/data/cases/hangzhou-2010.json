@@ -83,16 +83,17 @@
   },
   "documents": [
     {
-      "src": "/pursue/hangzhou-2010-esquema.png",
-      "src_en": "/pursue/hangzhou-2010-esquema-en.png",
+      "src": "/pursue/hangzhou-2010-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la luz sobre el aeropuerto de Hangzhou",
-      "title_en": "Illustration · the light over Hangzhou airport",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El objeto que emitía rayos de luz, con el aeropuerto de Xiaoshan al fondo",
+      "title_en": "Recreation · The object emitting rays of light, with Xiaoshan airport in the background",
+      "description": "Los rayos los describieron vecinos de Hangzhou, no el personal del aeropuerto. La torre aparece como era en 2017.",
+      "description_en": "The rays were described by Hangzhou residents, not by airport staff. The tower is shown as it was in 2017.",
+      "source": "Dibujo de UAP Codex a partir de una foto de MNXANL, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by MNXANL, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:201701_Control_Tower_of_HGH.jpg"
     }
   ],
   "misidSubtype": "aeronave",

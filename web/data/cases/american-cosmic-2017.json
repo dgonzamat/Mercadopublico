@@ -90,16 +90,15 @@
   "evidenceReviewed": "2026-11-09",
   "documents": [
     {
-      "src": "/pursue/american-cosmic-2017-esquema.png",
-      "src_en": "/pursue/american-cosmic-2017-esquema-en.png",
+      "src": "/pursue/american-cosmic-2017-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Una profesora y un científico fueron llevados a ciegas a un sitio secreto",
-      "title_en": "Illustration · A professor and a scientist were taken blindfolded to a secret site",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Pasulka, Nolan y su guía buscan restos entre latas oxidadas en Nuevo México",
+      "title_en": "Recreation · Pasulka, Nolan and their guide search for debris among rusted cans in New Mexico",
+      "description": "Dibujo a partir de lo que contó Diana Walsh Pasulka; las figuras no son retratos y el lugar exacto nunca se divulgó. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on what Diana Walsh Pasulka described; the figures are not portraits and the exact site was never disclosed. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

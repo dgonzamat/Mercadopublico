@@ -77,15 +77,15 @@
       "description_en": "The article by Bernardo Villa-Ramírez that identified the \"Casitas monster\" as a sei whale, in the scan published by the journal (nine pages, 129 to 137). It includes the map of the site, the photos of the remains floating, of the soft tissue on the beach, of the braincase and of \"the beak,\" all credited to Villa, and the skull measurements. The header dates it to 1969 and the journal's website lists the issue as 1971. The journal publishes no open license: the original is linked, with no copy on this site."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/tecolutla-monstruo-casitas-1969-esquema.png",
+      "src": "/pursue/tecolutla-monstruo-casitas-1969-recreacion.webp",
       "type": "image",
-      "title": "Ilustración · el cráneo de Casitas junto a una persona",
-      "title_en": "Illustration · the Casitas skull next to a person",
-      "description": "La región del hocico medía 3,20 metros de largo y el cráneo, 1,955 de ancho entre los arcos cigomáticos, según Villa-Ramírez. El contorno es esquemático y no copia sus fotos, que se pueden ver en el artículo enlazado. Dibujo hecho con código para este sitio; no es un registro del suceso.",
-      "description_en": "The rostrum measured 3.20 meters (10.5 feet) long and the skull 1.955 meters (6.4 feet) across the zygomatic arches, according to Villa-Ramírez. The outline is schematic and does not copy his photos, which can be seen in the linked article. Drawn with code for this site; it is not a record of the event.",
-      "source": "Dibujo de UAP Codex con datos de: Villa-Ramírez, Anales del Instituto de Biología, Serie Zoología 40 (1), pág. 136",
-      "source_en": "UAP Codex drawing, based on: Villa-Ramírez, Anales del Instituto de Biología, Serie Zoología 40 (1), p. 136"
+      "role": "contexto",
+      "title": "Recreación · El biólogo mide «el pico», el hocico de la ballena, en la cooperativa de Tecolutla",
+      "title_en": "Recreation · The biologist measures “the beak”, the whale's snout, at the Tecolutla cooperative",
+      "description": "La sala y las personas que miran son una suposición.",
+      "description_en": "The room and the onlookers are assumptions.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [

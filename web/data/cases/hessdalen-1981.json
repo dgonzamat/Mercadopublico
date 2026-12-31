@@ -87,16 +87,17 @@
       "source": "Project Hessdalen (old.hessdalen.org) · © Project Hessdalen"
     },
     {
-      "src": "/pursue/hessdalen-1981-esquema.png",
-      "src_en": "/pursue/hessdalen-1981-esquema-en.png",
+      "src": "/pursue/hessdalen-1981-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · las luces sobre el valle de Hessdalen",
-      "title_en": "Illustration · the lights over the Hessdalen valley",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Una luz sobre el valle de Hessdalen y dos observadores con cámara y binoculares",
+      "title_en": "Recreation · A light over the Hessdalen valley and two observers with a camera and binoculars",
+      "description": "La granja del valle aparece como era en 1953.",
+      "description_en": "The valley farm is shown as it was in 1953.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Billedbladet NÅ (Arkivverket), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Billedbladet NÅ (Arkivverket), Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Hessdalen_-_Fo30141603210085.jpg"
     }
   ],
   "classBasis": {

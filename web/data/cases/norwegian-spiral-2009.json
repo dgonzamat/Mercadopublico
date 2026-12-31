@@ -80,16 +80,15 @@
   "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "src": "/pursue/norwegian-spiral-2009-esquema.png",
-      "src_en": "/pursue/norwegian-spiral-2009-esquema-en.png",
+      "src": "/pursue/norwegian-spiral-2009-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Miles vieron una espiral en el cielo: era un misil ruso fallido",
-      "title_en": "Illustration · Thousands saw a spiral in the sky: it was a failed Russian missile",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La espiral y el haz de luz azul sobre el norte de Noruega",
+      "title_en": "Recreation · The spiral and the beam of blue light over northern Norway",
+      "description": "El pueblo y las montañas son una suposición.",
+      "description_en": "The village and the mountains are assumptions.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

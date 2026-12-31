@@ -100,16 +100,17 @@
       "source": "Dennis Kirstein, «Die Greifswaldlichter» (ufo-information.de, 2014), pp. 17-18"
     },
     {
-      "src": "/pursue/greifswald-1990-esquema.png",
-      "src_en": "/pursue/greifswald-1990-esquema-en.png",
+      "src": "/pursue/greifswald-1990-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la formación de luces sobre el Báltico",
-      "title_en": "Illustration · the formation of lights over the Baltic",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Las siete luces sobre la bahía, desde la playa de Lubmin",
+      "title_en": "Recreation · The seven lights over the bay, from Lubmin beach",
+      "description": "La playa aparece como era en 2011.",
+      "description_en": "The beach is shown as it was in 2011.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Assenmacher, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Assenmacher, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Lubmin_Strand_Augustabend_2011.jpg"
     }
   ],
   "evidenceReviewed": "2026-10-16"

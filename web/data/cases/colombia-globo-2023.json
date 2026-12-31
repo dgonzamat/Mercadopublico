@@ -155,16 +155,17 @@
   "evidenceReviewed": "2026-12-04",
   "documents": [
     {
-      "src": "/pursue/colombia-globo-2023-esquema.png",
-      "src_en": "/pursue/colombia-globo-2023-esquema-en.png",
+      "src": "/pursue/colombia-globo-2023-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Colombia siguió un objeto parecido a un globo hasta que salió del país",
-      "title_en": "Illustration · Colombia tracked a balloon-like object until it left the country",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el objeto parecido a un globo, a unos 16.800 metros sobre el norte de Colombia",
+      "title_en": "Recreation · the balloon-like object, about 16,800 meters above northern Colombia",
+      "description": "No se publicó ninguna imagen del objeto: la forma y la carga colgante son un supuesto a partir de los globos de gran altitud. La foto de base es de la Sierra Nevada de Santa Marta vista desde la Estación Espacial Internacional en 2015.",
+      "description_en": "No image of the object was published: its shape and hanging payload are assumed from high-altitude balloons. The base photo shows the Sierra Nevada de Santa Marta from the International Space Station in 2015.",
+      "source": "Dibujo de UAP Codex a partir de una foto de la NASA, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by la NASA, Wikimedia Commons",
+      "license": "Dominio público (NASA)",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:ISS-42_Colombia%E2%80%99s_Santa_Marta_massif.jpg"
     }
   ]
 }
