@@ -1,0 +1,144 @@
+{
+ "id": "solway-firth-spaceman-1964",
+ "num": 893,
+ "name": "Solway · una figura blanca aparece en la foto de una niña",
+ "name_en": "Solway · a white figure turns up in a photo of a little girl",
+ "seoTitle": "Solway 1964: la foto del «astronauta» detrás de la niña",
+ "seoTitle_en": "Solway 1964: the \"spaceman\" behind the girl in the photo",
+ "seoDescription": "En mayo de 1964 un bombero inglés fotografió a su hija y detrás salió una figura blanca. Lo más probable es que fuera su esposa, de espaldas.",
+ "seoDescription_en": "In May 1964 an English fireman photographed his daughter and a white figure turned up behind her. Most likely it was his wife, seen from the back.",
+ "year_start": 1964,
+ "country": "GB",
+ "country_name": "Reino Unido",
+ "flag": "🇬🇧",
+ "location": {
+  "lat": 54.935,
+  "lng": -3.08,
+  "place": "Burgh Marsh, estuario de Solway, Cumbria, Inglaterra",
+  "place_en": "Burgh Marsh, Solway Firth, Cumbria, England",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "luces_tierra",
+ "objectDetail": "persona",
+ "posterior": {
+  "mundano_natural": 0.94,
+  "humana_clasificada": 0.01,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.04
+ },
+ "probability": 5,
+ "summary": "En mayo de 1964, el bombero Jim Templeton fotografió a su hija en una marisma del noroeste de Inglaterra. Al revelar el rollo apareció detrás de la niña una figura blanca que parecía llevar casco. Él aseguró que allí no había nadie. Según contó, ni la policía ni Kodak vieron señales de trucaje, y la prensa habló de un «astronauta». El investigador David Clarke cree que era la esposa de Templeton, de espaldas y con el vestido blanqueado por el exceso de luz. La supuesta aparición de figuras iguales en una base de cohetes australiana no tiene respaldo en los documentos.",
+ "summary_en": "In May 1964, the fireman Jim Templeton photographed his daughter on a marsh in northwest England. When the roll was developed, a white figure that seemed to wear a helmet appeared behind the girl. He insisted no one had been there. By his account, neither the police nor Kodak saw any sign of tampering, and the press spoke of a \"spaceman.\" The researcher David Clarke believes it was Templeton's wife, seen from behind, her dress turned white by overexposure. The claim that identical figures appeared at an Australian rocket range finds no support in the documents.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "contexto",
+   "src": "/pursue/solway-firth-spaceman-1964-esquema.png",
+   "src_en": "/pursue/solway-firth-spaceman-1964-esquema-en.png",
+   "type": "image",
+   "title": "Ilustración · El padre toma fotos en la marisma de Burgh, 1964",
+   "title_en": "Illustration · The father taking photos on Burgh Marsh, 1964",
+   "description": "Siluetas esquemáticas; no reproducen la foto original, que tiene derechos de autor.",
+   "description_en": "Schematic outlines; they do not reproduce the original photo, which is under copyright.",
+   "source": "Dibujo de UAP Codex con los datos de esta ficha",
+   "source_en": "UAP Codex drawing, based on the data on this page"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/solway-firth-spaceman-1964-defe24-1984.pdf",
+   "type": "pdf",
+   "title": "El Ministerio de Defensa responde sobre la película de Woomera (mayo de 1996)",
+   "title_en": "The Ministry of Defence answers on the Woomera film (May 1996)",
+   "description": "Cuatro páginas: nota interna del 16 de mayo de 1996 (pp. 1 y 2) y carta del subsecretario Earl Howe al diputado John Fraser, del día 24 (pp. 3 y 4). Explican que el objeto de aquella película australiana se juzgó en 1964 un reflejo de la cámara; no mencionan la foto de la niña, a la que la leyenda la unió. Los nombres tapados ya lo estaban en la copia oficial.",
+   "description_en": "Four pages: internal note of May 16, 1996 (pp. 1 and 2) and a letter from the under-secretary, Earl Howe, to John Fraser MP, dated the 24th (pp. 3 and 4). They explain that the object in that Australian film was judged in 1964 to be a camera reflection; they do not mention the photo of the girl, which legend tied to it. The covered names were already covered in the official copy.",
+   "fallbackUrl": "https://archive.org/details/396194-defe-24-1984-1",
+   "source": "The National Archives (Reino Unido), DEFE 24/1984/1, vía archive.org",
+   "source_en": "The National Archives (UK), DEFE 24/1984/1, via archive.org",
+   "license": "Open Government Licence v3.0 (Crown copyright, Ministerio de Defensa)"
+  }
+ ],
+ "whatHappened": "Jim Templeton era bombero en Carlisle, en el noroeste de Inglaterra, y fotógrafo aficionado. Un fin de semana de mayo de 1964 fue con su esposa y su hija de cinco años a Burgh Marsh, una marisma con pasto junto al estuario de Solway, frente a Escocia. La niña estrenaba vestido y él le hizo varios retratos sentada en la hierba.\n\nNo hay acuerdo sobre el día. El propio David Clarke, el investigador que más ha estudiado el caso, escribió 24 de mayo, que fue domingo, en un artículo de 2012; otras fuentes dan el 23, sábado.\n\nSegún Templeton, aquel día solo había dos señoras mayores en un auto, lejos de ellos. Su esposa, decía, estaba detrás de él al disparar. Días después recogió las copias y en la tienda le comentaron que alguien había estropeado la mejor. En una de las fotos, detrás de la cabeza de la niña, se ve una figura vestida de blanco. Está inclinada, tiene un brazo doblado y una mancha oscura donde iría la cara, como la visera de un casco.\n\nLlevó la foto a la policía de Carlisle y a Kodak, el fabricante de la película. Los dos dijeron que la imagen no estaba manipulada, según contó, y Kodak ofreció un premio a quien demostrara un truco. El diario local, el Cumberland News, la publicó, y en pocos días dio la vuelta al mundo como el «astronauta de Solway».\n\nEse verano, siempre según Templeton, se presentaron en el cuartel de bomberos dos hombres de negro en un Jaguar. Dijeron venir «del Ministerio» y se llamaban entre ellos «nueve» y «once». Les enseñó el lugar. Cuando aclaró que él no había visto a nadie, se marcharon y lo dejaron allí. En septiembre la prensa lo contó. La policía de Carlisle respondió que no sabía nada de esos hombres, y el propio Templeton dijo entonces al Cumberland News: «It all looks like a leg-pull to me», a mí todo esto me parece una tomadura de pelo.\n\nLa otra mitad de la leyenda llegó desde Australia. Templeton contó que en la base de Woomera se había suspendido el lanzamiento de un cohete Blue Streak porque dos hombres grandes aparecieron en la zona de tiro, y que los técnicos los reconocieron luego en su foto. El cohete se probaba en Spadeadam, no lejos de Carlisle, y la coincidencia ayudó a unir las dos historias.",
+ "whatHappened_en": "Jim Templeton was a fireman in Carlisle, in northwest England, and a keen amateur photographer. One weekend in May 1964 he went with his wife and his five-year-old daughter to Burgh Marsh, grassy tidal land beside the Solway Firth, across from Scotland. The girl had a new dress, and he took several portraits of her sitting on the grass.\n\nThere is no agreement on the day. David Clarke himself, the researcher who has studied the case most closely, wrote May 24, a Sunday, in a 2012 article; other sources give the 23rd, a Saturday.\n\nAccording to Templeton, the only people around that day were two elderly women in a car, some way off. His wife, he said, was standing behind him when he took the picture. Days later he collected the prints, and at the shop they remarked that someone had spoiled the best one. In one of the photos, behind the girl's head, there is a figure dressed in white. It leans to one side, with an arm bent and a dark patch where the face would be, like the visor of a helmet.\n\nHe took the photo to the Carlisle police and to Kodak, the maker of the film. Both said the picture had not been tampered with, by his account, and Kodak offered a reward to anyone who could prove it was faked. The local paper, the Cumberland News, published it, and within days it had gone around the world as the \"Solway Spaceman.\"\n\nThat summer, again according to Templeton, two men in black turned up at the fire station in a Jaguar. They said they were \"from the Ministry\" and called each other \"nine\" and \"eleven.\" He showed them the spot. When he explained that he had not seen anyone himself, they drove off and left him there. In September the story reached the press. The Carlisle police replied that they knew nothing about the men, and Templeton himself told the Cumberland News at the time: \"It all looks like a leg-pull to me.\"\n\nThe other half of the legend came from Australia. Templeton said that at the Woomera range the launch of a Blue Streak rocket had been called off because two large men appeared in the firing area, and that the technicians later recognized them in his photo. The rocket was tested at Spadeadam, not far from Carlisle, and that coincidence helped to join the two stories.",
+ "whyMatters": "La explicación más sólida está en otra foto del mismo día. En ella hay una mujer junto a la niña, con un vestido claro; se cree que es la esposa de Templeton. Clarke dijo en 2014 a la BBC que, a su juicio, ella se cruzó por el fondo sin que su marido lo notara. Según él, el visor de aquella cámara mostraba solo cerca del 70 % de lo que registraba la película. De espaldas y con demasiada luz, el vestido azul claro saldría blanco, y el pelo oscuro haría de visera.\n\nOtros llegaron a lo mismo por la imagen: al oscurecerla y enderezar el horizonte, la figura se parece cada vez más a una persona corriente vista de espaldas. El parecer de Kodak no la contradice: una persona real no deja huella de trucaje en el negativo.\n\nNo es una prueba definitiva. Templeton sostuvo toda su vida que su esposa estaba detrás de él, y murió en 2011 sin cambiar de versión. Un examen de 1997 en la Universidad de Bradford opinó que la imagen era un montaje, sin explicar cómo se hizo. En su artículo de 2012, Clarke y Andy Roberts apuntaron la posibilidad de una broma, de Templeton o del laboratorio. Dos años después Clarke dijo a la BBC que Templeton le pareció sincero sobre la foto, aunque lo convenció menos el relato de los hombres de negro.\n\nLa parte australiana sí se puede comprobar, y no se sostiene. El ministro británico de Aviación, Julian Amery, estuvo en Woomera y rindió cuentas al Parlamento el 3 de junio de 1964. Los intentos fallidos se debieron al mal tiempo del 25 de mayo, a un componente electrónico el 28 y a una señal perdida el 2 de junio, a tres segundos del despegue. Esa explicación no menciona intrusos. El cohete voló el día 5.\n\nLo que sí apareció fue una mancha de luz en una película de Woomera. En 1996, un programa de la BBC volvió a hablar de un «spaceman» y de un rollo de película oculto. Un diputado preguntó, y el Ministerio de Defensa buscó en sus papeles. Encontró que ya en junio de 1964 había consultado a la productora Pathé, y que esta lo juzgó un reflejo dentro de la cámara. La película no era secreta.\n\nEl investigador australiano Keith Basterfield localizó en 2010 el noticiero, que muestra el lanzamiento del 5 de junio, y llegó a la misma conclusión. La carta ministerial habla de un lanzamiento suspendido, pero ese día el cohete despegó. Ninguna figura humana aparece descrita en esos papeles, salvo en el relato del programa. La foto, en cambio, sigue siendo lo que era: un retrato familiar con alguien al fondo.",
+ "whyMatters_en": "The strongest explanation lies in another photo from the same day. It shows a woman beside the girl, in a pale dress, who is believed to be Templeton's wife. In 2014 Clarke told the BBC that, in his view, she walked through the background without her husband noticing. He said that camera's viewfinder showed only about 70% of what the film recorded. Seen from behind and overexposed, the light blue dress would come out white, and her dark hair would pass for a visor.\n\nOthers reached the same point from the picture itself: when it is darkened and the horizon straightened, the figure looks more and more like an ordinary person seen from behind. Kodak's opinion does not contradict it either: a real person leaves no trace of trickery on a negative.\n\nIt is not final proof. Templeton maintained all his life that his wife was behind him, and he died in 2011 without changing his account. A 1997 examination at the University of Bradford held that the image was a composite, without explaining how it was made. In their 2012 article, Clarke and Andy Roberts raised the possibility of a practical joke, by Templeton or by the lab. Two years later Clarke told the BBC that he found Templeton truthful about the photo, but was less convinced by the men in black.\n\nThe Australian part can be checked, and it does not hold up. The British Minister of Aviation, Julian Amery, was at Woomera and reported to Parliament on June 3, 1964. The failed attempts were due to bad weather on May 25, an electronic component on the 28th, and a lost signal on June 2, three seconds from liftoff. His explanation mentions no intruders. The rocket flew on the 5th.\n\nWhat did turn up was a patch of light in a film from Woomera. In 1996, a BBC program spoke again of a \"spaceman\" and of a withheld reel. A member of Parliament asked about it, and the Ministry of Defence went through its papers. It found that back in June 1964 it had consulted the newsreel company Pathé, which judged the object to be a reflection inside the camera. The film was not secret.\n\nThe Australian researcher Keith Basterfield found the newsreel in 2010, showing the launch of June 5, and reached the same conclusion. The ministry's letter speaks of an aborted launch, but on that day the rocket did take off. No human figure is described in those papers, except in the program's account. The photo, meanwhile, remains what it was: a family portrait with someone in the background.",
+ "evidence": [
+  "Policía de Carlisle y Kodak: sin señales de manipulación, según el relato de Templeton que recogen Clarke y Roberts (2012) y la BBC (2014). No se conoce un informe escrito publicado de ninguno de los dos.",
+  "David Clarke a la BBC, 23 de mayo de 2014: «I think for some reason his wife walked into the shot and he didn't see her because with that particular make of camera you could only see 70% of what was in the shot through the viewfinder».",
+  "Roger Green, Universidad de Bradford, 1997, citado por Clarke y Roberts: «a composite made using some superimposition technique». Templeton contó a esos autores que semanas antes de la foto había fabricado un billete falso de cinco libras, por diversión y para mostrar su habilidad de fotógrafo.",
+  "El inspector jefe Stanley Armstrong, de la policía de Carlisle, sobre los dos visitantes: «I know nothing whatsoever about this meeting» (Cumberland News, 1964, citado por Clarke y Roberts). Templeton dijo entonces que no eran agentes; en 2001 aseguró a esos autores que los envió el gobierno.",
+  "Parlamento británico, 3 de junio de 1964: Amery explica los tres intentos fallidos del Blue Streak; el último se detuvo «within three seconds of launch» por una señal negativa del sistema de comprobación.",
+  "Nota del Ministerio de Defensa, 16 de mayo de 1996 (p. 1 del extracto): Pathé opinó que el objeto de la película era «an internal camera reflection». La carta del día 24 remite a los papeles de 1964, en el expediente AIR 2/17526.",
+  "El Ministerio de Defensa ofreció en 1964 analizar la foto; Templeton no quiso entregar el negativo ni la cámara, y no se conoce un expediente que muestre que el asunto siguió (Clarke y Roberts, 2012)."
+ ],
+ "evidence_en": [
+  "Carlisle police and Kodak: no sign of tampering, by Templeton's account as reported by Clarke and Roberts (2012) and the BBC (2014). No written report by either is known to have been published.",
+  "David Clarke to the BBC, May 23, 2014: \"I think for some reason his wife walked into the shot and he didn't see her because with that particular make of camera you could only see 70% of what was in the shot through the viewfinder.\"",
+  "Roger Green, University of Bradford, 1997, quoted by Clarke and Roberts: \"a composite made using some superimposition technique.\" Templeton told those authors that, weeks before the photo, he had made a fake five-pound note for fun and to show his skill as a photographer.",
+  "Detective Chief Inspector Stanley Armstrong of the Carlisle police, on the two visitors: \"I know nothing whatsoever about this meeting\" (Cumberland News, 1964, quoted by Clarke and Roberts). Templeton said then that they were not agents; in 2001 he told those authors that the government had sent them.",
+  "British Parliament, June 3, 1964: Amery explains the three failed Blue Streak attempts; the last stopped \"within three seconds of launch\" because of a negative signal in the checking system.",
+  "Ministry of Defence note, May 16, 1996 (p. 1 of the extract): Pathé held that the object in the film was \"an internal camera reflection.\" The ministry's letter of May 24 points to the 1964 papers, in file AIR 2/17526.",
+  "The Ministry of Defence offered in 1964 to analyze the photo; Templeton would not hand over the negative and camera, and no file is known that shows the matter went further (Clarke and Roberts, 2012)."
+ ],
+ "sources": [
+  {
+   "name": "David Clarke y Andy Roberts, «The Solway Spaceman photograph» (Fortean Times 286, abril de 2012)",
+   "name_en": "David Clarke and Andy Roberts, \"The Solway Spaceman photograph\" (Fortean Times 286, April 2012)",
+   "url": "https://drdavidclarke.co.uk/secret-files/the-solway-spaceman-photograph/",
+   "note": "Entrevistaron a Templeton en 2001 y citan la prensa local de 1964. Reproduce la foto.",
+   "note_en": "They interviewed Templeton in 2001 and quote the local press of 1964. Reproduces the photo."
+  },
+  {
+   "name": "Simon Armstrong, «The mystery of the Solway Spaceman» (BBC News, 23 may 2014)",
+   "name_en": "Simon Armstrong, \"The mystery of the Solway Spaceman\" (BBC News, May 23, 2014)",
+   "url": "https://www.bbc.co.uk/news/uk-england-cumbria-27391210",
+   "note": "Recoge la hipótesis de la esposa y muestra la otra foto del mismo día.",
+   "note_en": "Reports the wife hypothesis and shows the other photo from the same day."
+  },
+  {
+   "name": "Ministerio de Defensa británico, correspondencia sobre ovnis de 1996, DEFE 24/1984/1 (The National Archives), copia en archive.org",
+   "name_en": "British Ministry of Defence, UFO correspondence of 1996, DEFE 24/1984/1 (The National Archives), copy at archive.org",
+   "url": "https://archive.org/details/396194-defe-24-1984-1",
+   "note": "Páginas 4 a 12 del PDF. Clarke cita para el mismo asunto el expediente anterior, DEFE 24/1983/1.",
+   "note_en": "Pages 4 to 12 of the PDF. For the same matter Clarke cites the preceding file, DEFE 24/1983/1."
+  },
+  {
+   "name": "Cámara de los Comunes, «Blue Streak (Launching Project)», 3 de junio de 1964 (Hansard, vol. 695, cols. 1087-1090)",
+   "name_en": "House of Commons, \"Blue Streak (Launching Project),\" June 3, 1964 (Hansard, vol. 695, cols. 1087-1090)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1964/jun/03/blue-streak-launching-project"
+  },
+  {
+   "name": "Keith Basterfield, «1964 Woomera UFO movie solved - cold case» (11 dic 2010)",
+   "name_en": "Keith Basterfield, \"1964 Woomera UFO movie solved - cold case\" (Dec 11, 2010)",
+   "url": "https://ufos-scientificresearch.blogspot.com/2010/12/1964-woomera-ufo-movie-solved-cold-case.html",
+   "note": "Buscó en los archivos australianos, sin hallar un informe del suceso, e identificó la película de Pathé.",
+   "note_en": "Searched the Australian archives without finding a report of the event, and identified the Pathé film."
+  },
+  {
+   "name": "Agencia Espacial Europea, «Fifty years since first ELDO launch»",
+   "name_en": "European Space Agency, \"Fifty years since first ELDO launch\"",
+   "url": "https://www.esa.int/About_Us/ESA_history/Fifty_years_since_first_ELDO_launch",
+   "note": "Cronología del primer vuelo del Blue Streak, el 5 de junio de 1964.",
+   "note_en": "Chronology of the first Blue Streak flight, on June 5, 1964."
+  },
+  {
+   "name": "Wikipedia, «Solway Firth Spaceman» (fuente secundaria)",
+   "name_en": "Wikipedia, \"Solway Firth Spaceman\" (secondary source)",
+   "url": "https://en.wikipedia.org/wiki/Solway_Firth_Spaceman",
+   "note": "Da el 23 de mayo como fecha y resume la carta de Templeton al Daily Mail (2002). Cita además un artículo de Clarke y Roberts de septiembre de 2013, «Solway Spaceman Solved?», anterior a la entrevista de la BBC.",
+   "note_en": "Gives May 23 as the date and summarizes Templeton's letter to the Daily Mail (2002). It also cites an article by Clarke and Roberts from September 2013, \"Solway Spaceman Solved?\", which predates the BBC interview."
+  }
+ ],
+ "classBasis": {
+  "es": "David Clarke dijo a la BBC en 2014 que, a su juicio, la figura es la esposa de Templeton, de espaldas, con el vestido azul blanqueado por el exceso de luz; otra foto del día la muestra junto a la niña. En contra: Templeton aseguró que ella estaba detrás de él, y un examen de 1997 en Bradford opinó que era un montaje, sin demostrar cómo. Es una propuesta fuerte, no una identificación confirmada.",
+  "en": "David Clarke told the BBC in 2014 that, in his view, the figure is Templeton's wife, seen from behind, her blue dress whitened by overexposure; another photo from that day shows her beside the girl. Against it: Templeton insisted she was behind him, and a 1997 examination at Bradford held that it was a composite, without showing how. It is a strong proposal, not a confirmed identification.",
+  "source": "Simon Armstrong, «The mystery of the Solway Spaceman» (BBC News, 23 may 2014) · Clarke y Roberts, «The Solway Spaceman photograph» (2012)",
+  "source_en": "Simon Armstrong, \"The mystery of the Solway Spaceman\" (BBC News, May 23, 2014) · Clarke and Roberts, \"The Solway Spaceman photograph\" (2012)"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "eureka-las-vegas-1962",
+ "num": 892,
+ "name": "Eureka · una bola de fuego apaga el alumbrado de un pueblo",
+ "name_en": "Eureka · a fireball switches off the town's street lights",
+ "seoTitle": "Eureka 1962: la bola de fuego que cruzó el Oeste",
+ "seoTitle_en": "Eureka 1962: the fireball that crossed the American West",
+ "seoDescription": "El 18 de abril de 1962 una bola de fuego iluminó Utah y se vio de Kansas a California. La Fuerza Aérea concluyó que fue un bólido, un meteoro que estalla.",
+ "seoDescription_en": "On April 18, 1962, a fireball lit up Utah and was seen from Kansas to California. The Air Force concluded it was a bolide, a meteor that explodes in the air.",
+ "year_start": 1962,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 39.954,
+  "lng": -112.12,
+  "place": "Eureka, Utah, y el oeste de Estados Unidos",
+  "place_en": "Eureka, Utah, and the western United States",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "meteoro",
+ "posterior": {
+  "mundano_natural": 0.92,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.05
+ },
+ "probability": 6,
+ "summary": "La noche del 18 de abril de 1962, una bola de fuego iluminó el centro de Utah como si fuera de día. Las luces de la calle en Eureka, reguladas por sensores, se apagaron, y hubo explosiones. La vieron desde Kansas hasta California. Un primer informe militar dudó de que fuera un meteoro; el astrónomo J. Allen Hynek la investigó en mayo y concluyó que era un bólido, un meteoro que estalla. En Nevada, un radar siguió algo durante 32 minutos. La Fuerza Aérea trató esa detección como un caso aparte, sin datos suficientes, y de unir las dos nació el relato de una nave estrellada.",
+ "summary_en": "On the night of April 18, 1962, a fireball lit up central Utah like daylight. The street lights in Eureka, controlled by light sensors, went off, and explosions were heard. It was seen from Kansas to California. A first military report doubted that it was a meteor; the astronomer J. Allen Hynek investigated in May and concluded it was a bolide, a meteor that explodes. In Nevada, a radar followed something for 32 minutes. The Air Force treated that detection as a separate case with insufficient data, and joining the two gave rise to the story of a crashed craft.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/eureka-las-vegas-1962-portada.jpg",
+   "type": "image",
+   "title": "Informe de la base Hill sobre la bola de fuego, 24 de abril de 1962",
+   "title_en": "Hill Air Force Base report on the fireball, April 24, 1962",
+   "description": "Encabezado y resumen del informe de la base Hill, escrito seis días después. Va tapado el nombre de un rancho.",
+   "description_en": "Heading and summary of the Hill Air Force Base report, written six days later. The name of a ranch is covered.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU.",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/eureka-las-vegas-1962-expediente.pdf",
+   "type": "pdf",
+   "title": "Los papeles de Eureka y de Nellis",
+   "title_en": "The Eureka and Nellis papers",
+   "description": "Dieciséis páginas escogidas de los dos expedientes. De Eureka: ficha (p. 1), informe de la base Hill (pp. 2 a 8), notas telefónicas de aquella noche (pp. 9 y 10) y memorando de agosto (pp. 11 y 12). De Nellis: ficha (p. 13), mensaje del radar (pp. 14 y 15) y respuesta de septiembre (p. 16). Nombres de particulares y un número militar van tapados.",
+   "description_en": "Sixteen pages selected from the two files. From Eureka: card (p. 1), Hill Air Force Base report (pp. 2 to 8), telephone notes from that night (pp. 9 and 10) and August memo (pp. 11 and 12). From Nellis: card (p. 13), radar message (pp. 14 and 15) and September reply (p. 16). Private names and a military serial number are covered.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU.",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  }
+ ],
+ "whatHappened": "El 18 de abril de 1962, a las 20:19, un avión militar de transporte C-119 viraba de noche cerca de Levan, en el centro de Utah. Lo pilotaba el capitán Herman G. Shields, abogado y reservista. La cabina empezó a iluminarse desde arriba y pronto se vieron los cerros y sus colores en varios kilómetros a la redonda. Cuando volvió la oscuridad, Shields vio a su izquierda un objeto alargado, blanco por delante y amarillo por detrás, que caía casi en vertical. Lo tuvo a la vista dos segundos como mucho.\n\nEn tierra lo vieron pasar hacia el noroeste. En Nephi, siete vecinos hablaron de una bola de fuego que dejó una estela de humo gris. Entre tres y cinco minutos después oyeron una explosión fuerte y luego 20 o 30 más, como disparos de cañón antiaéreo. Cuatro pastores de Jericho contaron algo parecido. Un hombre de Lynndyl regaba su jardín con una linterna y dejó de necesitarla.\n\nEn Eureka, un pueblo minero, se apagaron las luces de la calle. Funcionaban con células fotoeléctricas, que tomaron el resplandor por la luz del día. El jefe de policía, Joseph Bernini, dijo a la agencia UPI que se encendieron enseguida y que no hubo otro corte de corriente. Un portavoz militar de Reno había dado otra versión: que el impacto dejó al pueblo sin electricidad.\n\nUn minero de Eureka dio el relato más extraño. Dijo que la bola frenó y volvió a acelerar tres o cuatro veces, con un sonido como de jadeo, antes de curvarse hacia el suelo y apagarse. Según él, todo duró dos o tres segundos.\n\nHubo avisos en una decena de estados. El general que mandaba la defensa aérea de Norteamérica, Laurence Kuter, volaba sobre Colorado y describió un «meteoro» rojo y verde con una larga cola. Desde Las Vegas y Reno se vio en el horizonte. Un fotógrafo del diario Las Vegas Sun lo comparó con una enorme «espada llameante». El diario situó el paso hacia las 19:20, hora de Nevada, que son las 20:20 de Utah.\n\nEn Nevada intervino además un radar. La estación meteorológica de la base Nellis dio un aviso, y el escuadrón que vigilaba el cielo de Las Vegas encontró un punto en la pantalla. Su mensaje anota las 19:35 y 32 minutos de seguimiento, sin aclarar si esa hora es la del comienzo o la del final. El destello de Utah había sido a las 19:19, hora de Nevada. En la pantalla, el punto cambiaba de velocidad, iba hacia el noreste y desapareció de golpe hacia el sur, a 10.800 pies (3.300 metros). La ficha no recoge ninguna observación a simple vista y la cámara que filmaba la pantalla estaba apagada.\n\nLos investigadores de la base Hill, en Utah, entrevistaron a los testigos entre la misma noche y el 24 de abril. Descartaron un avión y pusieron en duda el meteoro por la trayectoria plana y los sonidos. Terminaron sin explicación. Ese resultado y el número de avisos llevaron en mayo a Eureka al teniente coronel Robert Friend, jefe del Proyecto Blue Book, y a su asesor, el astrónomo J. Allen Hynek. Tras un día de trabajo concluyeron que era un bólido. Hynek ofreció 100 dólares por el meteorito. No se conoce que nadie lo encontrara.",
+ "whatHappened_en": "At 8:19 p.m. on April 18, 1962, a military C-119 transport was making a turn in the dark near Levan, in central Utah. Its pilot was Captain Herman G. Shields, a lawyer and reservist. The cockpit began to light up from above, and soon the hills and their colors could be seen for miles around. When darkness returned, Shields saw a long, thin object to his left, white in front and yellow behind, falling almost straight down. He had it in view for two seconds at most.\n\nPeople on the ground saw it pass toward the northwest. In Nephi, seven residents described a ball of fire that left a trail of gray smoke. Three to five minutes later they heard a loud explosion and then 20 or 30 more, like anti-aircraft fire. Four sheepmen at Jericho told a similar story. A man in Lynndyl was watering his garden by flashlight and found he no longer needed it.\n\nIn Eureka, a mining town, the street lights went off. They ran on photoelectric cells, which took the glare for daylight. The police chief, Joseph Bernini, told the UPI news agency that they came back on at once and that there was no other power failure. A military spokesman in Reno had given another version: that the impact had knocked out the town's power.\n\nA miner from Eureka gave the strangest account. He said the ball slowed and sped up again three or four times, with a gasping sound, before curving toward the ground and going dark. By his own estimate, it all lasted two or three seconds.\n\nReports came in from about ten states. The general in charge of North American air defense, Laurence Kuter, was flying over Colorado and described a red and green \"meteor\" with a long tail. From Las Vegas and Reno it was seen toward the horizon. A photographer for the Las Vegas Sun said it looked like a \"tremendous flaming sword.\" The paper put it at about 7:20 p.m. Nevada time, which is 8:20 in Utah.\n\nIn Nevada a radar also came into play. The weather station at Nellis Air Force Base raised an alert, and the squadron watching the skies around Las Vegas found a blip on its screen. Its message gives the time as 7:35 p.m. and a duration of 32 minutes, without saying whether that was the start or the end. The flash over Utah had come at 7:19 p.m. Nevada time. On the screen, the blip varied in speed, headed northeast and vanished instantly to the south, at 10,800 feet. The card records no visual sighting, and the camera that filmed the screen was off.\n\nInvestigators from Hill Air Force Base, in Utah, interviewed the witnesses between that same night and April 24. They ruled out an airplane and questioned the meteor theory because of the flat path and the sounds. They ended without an explanation. That outcome and the number of reports brought two men to Eureka in May: Lieutenant Colonel Robert Friend, head of Project Blue Book, and its adviser, the astronomer J. Allen Hynek. After a day's work they concluded that it was a bolide. Hynek offered $100 for the meteorite. No one is known to have found it.",
+ "whyMatters": "El caso circula como el de una nave que cruzó el país, aterrizó en Eureka, volvió a despegar y estalló en Nevada. El investigador Kevin Randle lo incluyó entre los ovnis estrellados. Los papeles de 1962 muestran de dónde sale cada pieza.\n\nEl destello de Utah y el de Nevada ocurrieron a la vez. La confusión viene de los relojes. Una ficha oficial está fechada el 19 de abril, según la hora de Greenwich, y la otra el 18, según la hora local. Además, Utah va una hora por delante de Nevada.\n\nLa dirección también encaja. Según un cálculo hecho para este caso con las coordenadas, Eureka está a unos 500 kilómetros al nor-noreste de Las Vegas. Desde allí, un estallido a 50 kilómetros de altura se vería a tres o cuatro grados sobre el horizonte. Es un objeto lejano y bajo, casi horizontal, como lo describió el diario. Eso explicaría también que un testigo de Reno la viera ir hacia el este, donde queda Utah.\n\nEl sonido apunta a lo mismo. Si en Nephi tardó de tres a cinco minutos en llegar, el estallido ocurrió a unos 55 a 90 kilómetros de los vecinos, y no sobre los tejados. Los testigos que creyeron verlo a 100 metros no tenían cómo medir la distancia. Hynek se inclinaba a pensar, en una carta de ese mayo, que el resplandor había cegado a quienes lo situaron junto a ellos.\n\nLos 32 minutos son solo del radar. Versiones posteriores los tomaron por la duración del viaje entero desde Nueva York y calcularon con ellos una velocidad demasiado lenta para un meteoro. Pero en Utah la bola duró segundos. Lo que vio el radar se comportó de otro modo durante media hora, y la Fuerza Aérea lo comparó con el rastro de un globo a gran altura o de un avión espía U-2. No tuvo datos para afirmarlo, así que esa detección sigue sin causa conocida.\n\nQueda un punto sin aclarar. Portavoces militares contaron al Las Vegas Sun que salieron cazas desde Phoenix tras las detecciones de radar. En septiembre, la oficina de información de la Fuerza Aérea contestó a un ciudadano que el fenómeno no fue interceptado, sin decir si los cazas habían despegado.\n\nUn sargento de Blue Book propuso esa noche otra causa: la caída de un satélite militar estadounidense lanzado en 1961. El catálogo del astrónomo Jonathan McDowell lo descarta, porque ese satélite había caído dos días antes. La bola de Kecksburg, en 1965, tuvo después un destino parecido, el de relato de nave estrellada [[kecksburg-1965]].",
+ "whyMatters_en": "The case circulates as that of a craft that crossed the country, landed at Eureka, took off again and blew up over Nevada. The researcher Kevin Randle listed it among crashed UFOs. The 1962 papers show where each piece comes from.\n\nThe flash over Utah and the one seen from Nevada happened at the same moment. The confusion comes from the clocks. One official card is dated April 19, by Greenwich time, and the other April 18, by local time. Utah is also an hour ahead of Nevada.\n\nThe direction fits as well. By a calculation made for this case from the coordinates, Eureka is about 310 miles north-northeast of Las Vegas. From there, a burst 30 miles up would appear three or four degrees above the horizon. That is something distant, low and almost horizontal, as the newspaper described it. That would also explain why a witness in Reno saw it heading east, where Utah lies.\n\nThe sound points the same way. If it took three to five minutes to reach Nephi, the burst was some 35 to 55 miles from the residents, not over the rooftops. Witnesses who thought it passed a few hundred feet away had no way to measure the distance. In a letter that May, Hynek leaned toward thinking that the glare had blinded those who placed it right beside them.\n\nThe 32 minutes belong only to the radar. Later versions took them for the length of the whole trip from New York and used them to work out a speed too slow for a meteor. In Utah, though, the ball lasted seconds. What the radar showed behaved differently for half an hour, and the Air Force compared it to the track of a high-altitude balloon or a U-2 spy plane. It lacked the data to say so for certain, so that detection still has no known cause.\n\nOne point remains unclear. Military spokesmen told the Las Vegas Sun that fighters had taken off from Phoenix after the radar detections. In September, the Air Force's information office answered a member of the public that the phenomenon had not been intercepted, without saying whether the fighters had taken off.\n\nA Blue Book sergeant suggested another cause that night: the fall of a U.S. military satellite launched in 1961. The catalog kept by the astronomer Jonathan McDowell rules it out, because that satellite had come down two days earlier. The Kecksburg fireball of 1965 later met a similar fate as a crashed-craft story [[kecksburg-1965]].",
+ "evidence": [
+  "Informe de la base Hill, 24 de abril de 1962 (pp. 2 a 8 del extracto): hora 03:19 GMT del 19 de abril (20:19 del 18 en Utah); «One violent explosion and 20-30 sharp explosions followed illumination».",
+  "Conclusión del mismo informe (p. 8): «no explanation has been developed for the brilliant illumination of the area, the object itself, or the explosions». El meteoro «is questioned» por la trayectoria plana que dieron tres testigos y por los sonidos.",
+  "Rumbos: noroeste según los vecinos de Nephi, Leamington, Jericho y Lynndyl; suroeste a noreste y casi vertical según el capitán Shields, que iba en un avión en pleno viraje (pp. 3 a 5).",
+  "Notas telefónicas de esa noche (pp. 9 y 10): el general Kuter vio el objeto a las 03:19 GMT; «No radar pick up reported as yet. Visual sightings only». El sargento Moody propuso la caída del satélite 1961 Lambda 1.",
+  "Memorando del 2 de agosto de 1962 (pp. 11 y 12): Friend y Hynek investigaron el 7 de mayo y «it was concluded that the object was a bolide». La prensa local sitúa la búsqueda en martes, que fue el día 8. La ficha marca «Was Astronomical», meteoro, y a la vez resume: «Obj came in over Cuba & apparently landed in rough terrain West of Eureka Utah». Es un origen oficial de la versión del aterrizaje.",
+  "Mensaje del escuadrón de radar 865 (pp. 14 y 15): 03:35 GMT, 32 minutos, sin aclarar si esa hora es la inicial o la final; primer rumbo de 60 grados y último de 105; «No other aircraft or blips in general vicinity». Un portavoz de Nellis unió esa misma noche los dos hechos y objetó el meteoro: «a meteor cannot be tracked on radar. And this object was» (Las Vegas Sun, 19 de abril).",
+  "Ficha de Nellis (p. 13): datos insuficientes; «Track characteristics indicate possible balloon as the source». La respuesta del 21 de septiembre (p. 16) dice que el rastro es propio de «a U-2 or a high balloon» y que el fenómeno «was not intercepted or fired upon».",
+  "Prensa del 19 de abril: el físico Robert Kadesch, de la Universidad de Utah, lo llamó bólido y calculó que estalló «50 to 60 miles in the atmosphere» o algo más abajo (Reno Evening Gazette). En Eureka, según la agencia UPI, el estruendo lejano se oyó inmediatamente después del destello, y no minutos más tarde como en Nephi."
+ ],
+ "evidence_en": [
+  "Hill Air Force Base report, April 24, 1962 (pp. 2 to 8 of the extract): time 0319 GMT on April 19 (8:19 p.m. on the 18th in Utah); \"One violent explosion and 20-30 sharp explosions followed illumination.\"",
+  "Conclusion of the same report (p. 8): \"no explanation has been developed for the brilliant illumination of the area, the object itself, or the explosions.\" The meteor theory \"is questioned\" because of the flat path given by three witnesses and the sounds.",
+  "Headings: northwest according to residents of Nephi, Leamington, Jericho and Lynndyl; southwest to northeast and almost vertical according to Captain Shields, whose plane was in mid-turn (pp. 3 to 5).",
+  "Telephone notes from that night (pp. 9 and 10): General Kuter saw the object at 0319 GMT; \"No radar pick up reported as yet. Visual sightings only.\" Sergeant Moody suggested the decay of the satellite 1961 Lambda 1.",
+  "Memo of August 2, 1962 (pp. 11 and 12): Friend and Hynek investigated on May 7 and \"it was concluded that the object was a bolide.\" The local press puts the search on a Tuesday, which was the 8th. The card is marked \"Was Astronomical,\" meteor, but also sums up: \"Obj came in over Cuba & apparently landed in rough terrain West of Eureka Utah.\" That is an official source of the landing version.",
+  "Message from the 865th Radar Squadron (pp. 14 and 15): 0335 GMT, 32 minutes, without saying whether that time is the start or the end; first bearing 60 degrees and last 105; \"No other aircraft or blips in general vicinity.\" That same night a Nellis spokesman joined the two events and objected to the meteor theory: \"a meteor cannot be tracked on radar. And this object was\" (Las Vegas Sun, April 19).",
+  "Nellis card (p. 13): insufficient data; \"Track characteristics indicate possible balloon as the source.\" The reply of September 21 (p. 16) says the track is characteristic of \"a U-2 or a high balloon\" and that the phenomenon \"was not intercepted or fired upon.\"",
+  "Press of April 19: the physicist Robert Kadesch of the University of Utah called it a bolide and estimated that it burst \"50 to 60 miles in the atmosphere\" or a little lower (Reno Evening Gazette). In Eureka, according to UPI, the distant rumbling was heard immediately after the flash, not minutes later as in Nephi."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expedientes de Eureka (Utah) y de la base Nellis (Nevada), 18 y 19 de abril de 1962 (Archivos Nacionales de EE. UU.)",
+   "name_en": "Project Blue Book, files on Eureka, Utah, and Nellis Air Force Base, Nevada, April 18 and 19, 1962 (U.S. National Archives)",
+   "note": "Setenta y ocho y ocho páginas. Se citan sin enlace porque los originales dejan leer nombres y datos personales de testigos.",
+   "note_en": "Seventy-eight and eight pages. Cited without a link because witnesses' names and personal details can be read in the originals."
+  },
+  {
+   "name": "Recortes de prensa del 19 de abril de 1962 (Las Vegas Sun, Deseret News, Reno Evening Gazette), reunidos en UAP Discovery Forum",
+   "name_en": "Press clippings of April 19, 1962 (Las Vegas Sun, Deseret News, Reno Evening Gazette), collected at UAP Discovery Forum",
+   "url": "https://uapdiscovery.discourse.group/t/april-18-1962-national-air-defense-alert/560",
+   "note": "El texto que acompaña a los recortes, de la cronología de George Eberhart, atribuye los 32 minutos al viaje desde Nueva York. También muestra la entrada de Brad Sparks, que cuenta el caso como no identificado.",
+   "note_en": "The text with the clippings, from George Eberhart's chronology, assigns the 32 minutes to the trip from New York. It also shows Brad Sparks's entry, which counts the case as unidentified."
+  },
+  {
+   "name": "Scott Holloway, artículo sobre la bola de fuego de Nevada, en el blog de Kevin Randle (4 feb 2013)",
+   "name_en": "Scott Holloway, article on the Nevada fireball, on Kevin Randle's blog (Feb 4, 2013)",
+   "url": "https://kevinrandle.blogspot.com/2013/02/the-nevada-fireball-april-18-1962.html",
+   "note": "Defiende una nave estrellada en Nevada, con testimonios recogidos décadas después. Esos relatos añaden que una camioneta se detuvo sola, un detalle ausente del informe de 1962.",
+   "note_en": "Argues for a craft that crashed in Nevada, using testimony gathered decades later. Those accounts add that a truck stalled, a detail absent from the 1962 report."
+  },
+  {
+   "name": "Donald H. Menzel y Lyle G. Boyd, The World of Flying Saucers (1963)",
+   "name_en": "Donald H. Menzel and Lyle G. Boyd, The World of Flying Saucers (1963)",
+   "url": "https://www.gutenberg.org/ebooks/66639",
+   "note": "Explica el apagón de Eureka por las células fotoeléctricas del alumbrado.",
+   "note_en": "Explains the Eureka lights going out by the photoelectric control of the street lamps."
+  },
+  {
+   "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+   "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+   "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+   "note": "El satélite 1961 Lambda 1 (Discoverer 23) reentró el 16 de abril de 1962.",
+   "note_en": "The satellite 1961 Lambda 1 (Discoverer 23) reentered on April 16, 1962."
+  }
+ ],
+ "classBasis": {
+  "es": "La ficha de Blue Book sobre Eureka marca «Was Astronomical», meteoro (p. 1 del extracto). El memorando del 2 de agosto de 1962 dice que Friend y Hynek concluyeron «that the object was a bolide» (p. 11). A favor: segundos de duración, visión simultánea desde varios estados, estallido y sonido con minutos de retraso. En contra: el informe de la base Hill dudó del meteoro y no se conoce ningún meteorito. La clase cubre la bola de fuego, no el punto que siguió el radar de Nevada, que quedó sin datos suficientes.",
+  "en": "Blue Book's card on Eureka is marked \"Was Astronomical,\" meteor (p. 1 of the extract). The memo of August 2, 1962, says Friend and Hynek concluded \"that the object was a bolide\" (p. 11). In favor: a duration of seconds, simultaneous sightings from several states, a burst, and sound arriving minutes later. Against: the Hill Air Force Base report doubted the meteor theory, and no meteorite is known. The class covers the fireball, not the blip followed by the Nevada radar, which was left with insufficient data.",
+  "source": "Project Blue Book, expedientes de Eureka y de la base Nellis (pp. 1, 8, 11 y 13 del extracto)",
+  "source_en": "Project Blue Book, files on Eureka and Nellis Air Force Base (pp. 1, 8, 11 and 13 of the extract)"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

@@ -2441,3 +2441,65 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | lake-worth-monstruo-1969 | léxico/voz | BAJA: era un criadero de perros | no |
 | lake-worth-monstruo-1969 | cifra | BAJA: la distancia de la rueda es «más de 500 pies» | no |
 | lake-worth-monstruo-1969 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| edwards-askania-1957 | omisión | MEDIA: los rumbos del globo anotados por la base no cuadran con los vientos del mismo informe; con los vientos, el globo pasó casi sobre los operadores | no |
+| edwards-askania-1957 | atribución | MEDIA: la llamada a la estación meteorológica la hizo la oficina de Gregory y la ficha oficial dice «globo confirmado» | no |
+| edwards-askania-1957 | omisión | MEDIA: faltaban el mapa sin firma y el segundo globo, grande, de ese día | no |
+| edwards-askania-1957 | omisión | BAJA: McDonald recoge que lo perdieron de vista a unas cinco millas; en 1957 escribieron 60 | no |
+| edwards-askania-1957 | licencia | MEDIA: quedaban edades y localidad legibles bajo los tachones del extracto; se ampliaron | no |
+| edwards-askania-1957 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| mountain-home-1949 | licencia | ALTA: una fuente enlazada daba el nombre del piloto, que pidió reserva; se cita sin enlace y se taparon oficio y aeródromo en el extracto | no |
+| mountain-home-1949 | cifra | MEDIA: color y grosor (2 a 5 pies) según los informes | no |
+| mountain-home-1949 | ausencia | MEDIA: «único testigo» se precisó con lo que dice McChord | no |
+| mountain-home-1949 | omisión | BAJA: la nota sobre las bujías no lleva fecha | no |
+| mountain-home-1949 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| eureka-las-vegas-1962 | cifra/hora | MEDIA: el mensaje del radar no aclara si las 19:35 son el inicio o el final | no |
+| eureka-las-vegas-1962 | omisión | MEDIA: el portavoz de Nellis dijo a la prensa que un meteoro no se sigue por radar y aquello sí | no |
+| eureka-las-vegas-1962 | omisión | MEDIA: la ficha oficial dice que el objeto llegó por Cuba y aterrizó cerca de Eureka | no |
+| eureka-las-vegas-1962 | omisión | BAJA: en Eureka el estruendo se oyó enseguida, no a los minutos | no |
+| eureka-las-vegas-1962 | atribución | BAJA: la «espada llameante» es del fotógrafo del Sun | no |
+| eureka-las-vegas-1962 | léxico/voz | BAJA: el título en español se leía como un apagón general | no |
+| eureka-las-vegas-1962 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| solway-firth-spaceman-1964 | atribución | MEDIA: el dictamen de la policía y de Kodak solo se conoce por Templeton | no |
+| solway-firth-spaceman-1964 | léxico/voz | MEDIA: la nota de 1996 trata de otra película; ya no abre la ficha y su texto lo dice | no |
+| solway-firth-spaceman-1964 | atribución | MEDIA: lo del 70 % del visor lo afirma Clarke | no |
+| solway-firth-spaceman-1964 | omisión | MEDIA: Templeton contó que semanas antes había hecho un billete falso por diversión | no |
+| solway-firth-spaceman-1964 | omisión | BAJA: en 1964 dijo que los visitantes no eran agentes; en 2001, que los envió el gobierno | no |
+| solway-firth-spaceman-1964 | cifra/hora | BAJA: el día de la semana del 24 de mayo sale del calendario, no de Clarke | no |
+| solway-firth-spaceman-1964 | atribución | BAJA: la BBC solo dice que se cree que la mujer de la otra foto es la esposa | no |
+| solway-firth-spaceman-1964 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| tombaugh-las-cruces-1949 | atribución | ALTA: la opinión de Tombaugh cambió entre 1957 y 1962, y el classBasis mezclaba las dos cartas | no |
+| tombaugh-las-cruces-1949 | atribución | MEDIA: el sondeo de El Paso se conoce por McDonald | no |
+| tombaugh-las-cruces-1949 | omisión | MEDIA: anotó que no había luces cerca | no |
+| tombaugh-las-cruces-1949 | ausencia | MEDIA: existieron notas de aquella noche, según Menzel; no se conocen | no |
+| tombaugh-las-cruces-1949 | omisión | MEDIA: la carta de Menzel recuerda que Tombaugh había llegado a su misma conclusión | no |
+| tombaugh-las-cruces-1949 | omisión | MEDIA: la copia del cuestionario procede de un foro que no da signatura | no |
+| tombaugh-las-cruces-1949 | omisión | MEDIA: los dibujos atribuidos a su esposa muestran un contorno continuo | no |
+| tombaugh-las-cruces-1949 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| pinecastle-ocala-1978 | cifra/hora | MEDIA: el nombre de Morgan salió en el diario el 18 de mayo, no a los dos días | no |
+| pinecastle-ocala-1978 | omisión | MEDIA: con las horas de Hendry, ni Venus ni Júpiter seguían a la vista a las 23:30 | no |
+| pinecastle-ocala-1978 | atribución | MEDIA: Hendry habló de un espejismo de la torre, no de un reflejo de radar | no |
+| pinecastle-ocala-1978 | cifra/hora | MEDIA: el equipo fijó el objeto cuando casi se detuvo | no |
+| pinecastle-ocala-1978 | omisión | MEDIA: el diario da al radar 15 o 20 minutos de uso y el mensaje, quizá una hora | no |
+| pinecastle-ocala-1978 | ausencia | BAJA: las tres líneas son un extracto del registro de guardia | no |
+| pinecastle-ocala-1978 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| moa-craigieburn-1993 | atribución | MEDIA: lo de los excrementos y las sendas lo dijo Dickison a la prensa | no |
+| moa-craigieburn-1993 | atribución | MEDIA: McKerrow lo llama bromista; es una opinión, no un recuerdo del suceso | no |
+| moa-craigieburn-1993 | léxico/voz | BAJA: la lámina de Rothschild es una reconstrucción | no |
+| moa-craigieburn-1993 | cifra/hora | BAJA: el boletín lleva fecha de 1992 y se imprimió después | no |
+| moa-craigieburn-1993 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| enfield-monstruo-1973 | atribución | MEDIA: el estudio dice «un animal», no «un animal corriente» | no |
+| enfield-monstruo-1973 | omisión | MEDIA: algunos vecinos decían que McDaniel tenía demasiada imaginación | no |
+| enfield-monstruo-1973 | omisión | MEDIA: Rainbow iba con otras tres personas y lo vieron mal, según Fate | no |
+| enfield-monstruo-1973 | licencia | MEDIA: el artículo de Wikipedia nombra a un menor; se cita sin enlace | no |
+| enfield-monstruo-1973 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| big-muddy-murphysboro-1973 | léxico/voz | MEDIA: el patrullero firma «Meyrl», no «Meryl» | no |
+| big-muddy-murphysboro-1973 | omisión | MEDIA: en 1976 la idea del oso fue del denunciante y un niño habló de pelaje negro | no |
+| big-muddy-murphysboro-1973 | omisión | MEDIA: en 1973 Nellis no supo explicar el miedo del perro; la idea del oso es de 2005 | no |
+| big-muddy-murphysboro-1973 | cifra/hora | BAJA: «un año después» es la publicación en Fate, no las entrevistas | no |
+| big-muddy-murphysboro-1973 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| dover-demon-1977 | omisión | ALTA: faltaba que padres y alumnos pensaron primero en una broma; un dato personal de un menor se dejó fuera a propósito | no |
+| dover-demon-1977 | atribución | ALTA: para Dunning, que lo inventaran es la única explicación sin puntos débiles | no |
+| dover-demon-1977 | atribución | MEDIA: solo el conductor conocía la historia antes; a su novia se la contó después | no |
+| dover-demon-1977 | omisión | MEDIA: Webb veía grandes diferencias con el caso de Kentucky | no |
+| dover-demon-1977 | cifra/hora | BAJA: la altura calculada fue de 3,5 a 4 pies | no |
+| dover-demon-1977 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |

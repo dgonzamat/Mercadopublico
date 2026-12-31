@@ -473,7 +473,57 @@ def lakeworth():
                    "A cliff of about 30 ft, per Rick Pratt, who says the tire was rolled down and went less far", 17)
 
 
+def enfield():
+    m, base = 120, 340
+    s = par(W / 2, 48, "Las cifras del monstruo de Enfield, a escala", "The Enfield Monster's figures, to scale", 26)
+    s += suelo(base, 60, 1140) + persona(190, 1.7 * m, base, GRIS, False) + par(190, base + 28, "Persona de 1.70 m", "Person, 5 ft 7 in", 18)
+    for x, h, tx, es, en in ((560, 1.37, "1.4 m · 4.5 ft", "Estatura mínima, según McDaniel", "Least height, per McDaniel"),
+                             (930, 1.52, "1.5 m · 5 ft", "Estatura máxima, según McDaniel", "Greatest height, per McDaniel")):
+        s += linea(x - 110, base - h * m, x + 110, base - h * m, ROJO, 3, 'stroke-dasharray="12 8"') + cota(x - 60, base - h * m, x - 60, base, tx, 14, tam=22)
+        s += par(x, base + 28, es, en, 18)
+    e, x0 = 26, 470
+    s += par(W / 2, 440, "Distancia que cubrió en tres saltos, según cada crónica", "Distance covered in three jumps, according to each story", 22)
+    for y, d, tx, es, en in ((495, 15.2, "15 m · 50 ft", "Associated Press, abril de 1973", "Associated Press, April 1973"),
+                             (580, 22.9, "23 m · 75 ft", "Reading Eagle, agosto de 1973", "Reading Eagle, August 1973")):
+        s += par(x0 - 20, y + 20, es, en, 19, ancla="end") + f'<rect x="{x0}" y="{y}" width="{d * e:.1f}" height="44" fill="{TINTA}"/>'
+        s += t(x0 + d * e - 14, y + 30, tx, 21, FONDO, "end", 700)
+    return s
+
+
+def bigmuddy():
+    m, base = 165, 530
+    s = par(W / 2, 48, "Las cifras de los partes policiales de 1973, a escala", "Figures from the 1973 police reports, to scale", 26)
+    s += suelo(base, 50, 640) + persona(125, 1.7 * m, base, GRIS, False) + par(125, base + 32, "Persona de 1.70 m", "Person, 5 ft 7 in", 17)
+    for x, h, tx, es, en in ((330, 2.13, "2.1 m · 7 ft", "25 de junio", "June 25"), (520, 2.44, "2.4 m · 8 ft", "26 de junio, máximo", "June 26, maximum")):
+        s += linea(x - 80, base - h * m, x + 80, base - h * m, ROJO, 3, 'stroke-dasharray="12 8"') + cota(x - 55, base - h * m, x - 55, base, tx, 12, tam=20)
+        s += par(x, base + 32, es, en, 17)
+    e = 9
+    x, y = 800, 270
+    s += f'<rect x="{x - 3.8 * e:.1f}" y="{y - 15.25 * e:.1f}" width="{7.6 * e:.1f}" height="{30.5 * e:.1f}" rx="{3.8 * e:.1f}" fill="{TINTA}"/>'
+    s += cota(x - 58, y - 15.25 * e, x - 58, y + 15.25 * e, "30 cm", -10, tam=20) + cota(x - 3.8 * e, y + 15.25 * e + 20, x + 3.8 * e, y + 15.25 * e + 20, "8 cm", 6, tam=20)
+    s += par(x, y + 15.25 * e + 76, "Marca más larga", "Longest mark", 17)
+    s += huella(1020, y + 2.2 * e, 26 * e, 9.6 * e, GRIS) + par(1020, y + 15.25 * e + 76, "Pie de 26 cm", "26 cm human foot", 17)
+    s += cota(790, 570, 790 + 1.83 * 165, 570, "1.8 m · 6 ft", -12, tam=20)
+    return s + par(790 + 1.83 * 82, 602, "Mayor separación entre marcas (otra escala)", "Widest gap between marks (different scale)", 17)
+
+
+def dover():
+    m, base = 190, 430
+    s = par(W / 2, 48, "El ser de Dover: estatura, horas y color de los ojos", "The Dover creature: height, times and eye color", 26)
+    s += suelo(base, 60, 1140) + persona(170, 1.7 * m, base, GRIS, False) + par(170, base + 28, "Persona de 1.70 m", "Person, 5 ft 7 in", 18)
+    for x, h, tx, es, en, c in ((440, 1.22, "1.2 m · 4 ft", "Según el Globe, 2006", "Per the Globe, 2006", TINTA), (700, 1.07, "1.1 m · 3.5 ft", "Según AP, 1977", "Per AP, 1977", TINTA),
+                                (980, .69, "0.7 m · 27 in", "Búho nival, como máximo", "Snowy owl, at most", ROJO)):
+        s += f'<rect x="{x - 45}" y="{base - h * m:.1f}" width="90" height="{h * m:.1f}" fill="{c}"/>' + t(x, base - h * m - 14, tx, 21, ROJO, "middle", 700) + par(x, base + 28, es, en, 18)
+    y = 590
+    s += linea(150, y, 1050, y, TINTA, 3)
+    for x, es, en, o1, o2 in ((200, "21 de abril, 22:30", "April 21, 10:30 p.m.", "Ojos naranjas", "Orange eyes"), (600, "22 de abril, 0:30", "April 22, 12:30 a.m.", "Dos manchas claras", "Two lighter spots"),
+                              (1000, "Medianoche del 22 al 23", "Midnight, April 22-23", "Ojos verdes", "Green eyes")):
+        s += f'<circle cx="{x}" cy="{y}" r="10" fill="{ROJO}"/>' + par(x, y - 42, es, en, 18) + par(x, y + 40, o1, o2, 18)
+    return s
+
+
 ESQUEMAS = {
+    "enfield-monstruo-1973": enfield, "big-muddy-murphysboro-1973": bigmuddy, "dover-demon-1977": dover,
     "lake-worth-monstruo-1969": lakeworth,
     "hombre-lagarto-scape-ore-1988": lagarto,
     "bluff-creek-huellas-1958": bluff58,
