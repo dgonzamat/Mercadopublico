@@ -103,16 +103,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/chulucanas-2001-esquema.png",
-      "src_en": "/pursue/chulucanas-2001-esquema-en.png",
+      "src": "/pursue/chulucanas-2001-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un video muestra luces naranjas y rojas sobre una procesión en Perú",
-      "title_en": "Illustration · A video shows orange and red lights over a religious procession in Peru",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · las luces sobre la procesión del Señor Cautivo",
+      "title_en": "Recreation · the lights over the Señor Cautivo procession",
+      "description": "La iglesia y la figura que forman las luces son una suposición.",
+      "description_en": "The church and the shape the lights form are an assumption.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }
