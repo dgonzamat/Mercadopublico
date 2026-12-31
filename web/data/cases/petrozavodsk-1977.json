@@ -79,16 +79,15 @@
   ],
   "documents": [
     {
-      "src": "/pursue/petrozavodsk-1977-esquema.png",
-      "src_en": "/pursue/petrozavodsk-1977-esquema-en.png",
+      "src": "/pursue/petrozavodsk-1977-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la «medusa» luminosa sobre Petrozavodsk",
-      "title_en": "Illustration · the glowing “jellyfish” over Petrozavodsk",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La «medusa» luminosa sobre la ciudad, vista desde el puerto",
+      "title_en": "Recreation · The luminous “jellyfish” over the city, seen from the port",
+      "description": "Los edificios y la vista son una suposición.",
+      "description_en": "The buildings and the view are assumptions.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     },
     {
       "role": "documento",

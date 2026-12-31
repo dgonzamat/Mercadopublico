@@ -113,16 +113,17 @@
       "source": "Clas Svahn, «Metallbiten från Väddö» (UFO-Sverige)"
     },
     {
-      "src": "/pursue/vaddo-1956-esquema.png",
-      "src_en": "/pursue/vaddo-1956-esquema-en.png",
+      "src": "/pursue/vaddo-1956-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos carpinteros contaron que un objeto se posó delante de su camioneta",
-      "title_en": "Illustration · Two carpenters said an object landed in front of their van",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El objeto luminoso detenido sobre el camino, frente a la camioneta de Ekberg y Sjöberg",
+      "title_en": "Recreation · The glowing object stopped over the road in front of Ekberg and Sjöberg’s pickup",
+      "description": "El camino es uno actual de Väddö y la camioneta es una Ford parecida de 1953.",
+      "description_en": "The road is a present-day one on Väddö and the pickup is a similar 1953 Ford.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Ulkl, Wikimedia Commons, con el vehículo de otra de sv1ambo (CC BY 2.0)",
+      "source_en": "UAP Codex drawing based on a photo by Ulkl, Wikimedia Commons, with the vehicle from another by sv1ambo (CC BY 2.0)",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Väddö2101Länsväg283.jpg"
     }
   ],
   "evidenceReviewed": "2026-11-13"

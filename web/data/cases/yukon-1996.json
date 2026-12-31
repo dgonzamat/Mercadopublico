@@ -107,16 +107,17 @@
   "evidenceReviewed": "2026-11-09",
   "documents": [
     {
-      "src": "/pursue/yukon-1996-esquema.png",
-      "src_en": "/pursue/yukon-1996-esquema-en.png",
+      "src": "/pursue/yukon-1996-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Veintidós testigos vieron pasar una enorme hilera de luces",
-      "title_en": "Illustration · Twenty-two witnesses watched a huge row of lights go by",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La hilera de luces sobre el lago Fox, junto a la carretera Klondike",
+      "title_en": "Recreation · The row of lights over Fox Lake, beside the Klondike Highway",
+      "description": "El lago es el real, fotografiado de día en el invierno de 2012. El número y la separación de las luces son una suposición: los testigos no coincidieron en ellos.",
+      "description_en": "The lake is the real one, photographed by day in winter 2012. The number and spacing of the lights are assumed: the witnesses did not agree on them.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Murray Foubister, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Murray Foubister, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:2012_Yukon_trip3.jpg"
     }
   ]
 }

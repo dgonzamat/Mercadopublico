@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/yeti-adn-2017-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Una osa parda del Himalaya con sus crías, la especie de una de las muestras",
+      "title_en": "Recreation · A Himalayan brown bear with her cubs, the animal behind one of the samples",
+      "description": "Es un animal vivo fotografiado cerca de Gangotri (India), no el de la muestra.",
+      "description_en": "This is a living animal photographed near Gangotri (India), not the one the sample came from.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Ruchir Patel, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Ruchir Patel, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Brown_Bear_With_Cubs.JPG"
+    },
+    {
       "role": "prueba",
       "src": "/pursue/yeti-adn-2017-mapa.jpg",
       "type": "image",

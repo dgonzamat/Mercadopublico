@@ -94,16 +94,17 @@
       "fallbackUrl": "https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf"
     },
     {
-      "src": "/pursue/virginia-coast-swarm-2025-esquema.png",
-      "src_en": "/pursue/virginia-coast-swarm-2025-esquema-en.png",
+      "src": "/pursue/virginia-coast-swarm-2025-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los buques, los objetos y los dos sistemas de superficie",
-      "title_en": "Illustration · the ships, the objects and the two surface systems",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Un grupo naval en el Atlántico, unos cien objetos en el aire y dos naves de superficie",
+      "title_en": "Recreation · A naval group in the Atlantic, about a hundred objects in the air and two surface craft",
+      "description": "El informe no describe la forma de los objetos ni dice qué buques eran: su aspecto es una suposición, y la foto de base es de 2003.",
+      "description_en": "The report does not describe the objects’ shape or say which ships were involved: their appearance is assumed, and the base photo is from 2003.",
+      "source": "Dibujo de UAP Codex a partir de una foto de U.S. Navy, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by U.S. Navy, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_031130-N-3653A-002_USS_George_Washington_(CVN_73)_Carrier_Strike_Group_formation_sails_in_the_Atlantic_Ocean.jpg"
     }
   ],
   "classBasis": {

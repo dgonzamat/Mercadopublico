@@ -95,16 +95,17 @@
   },
   "documents": [
     {
-      "src": "/pursue/vranov-dyji-1987-esquema.png",
-      "src_en": "/pursue/vranov-dyji-1987-esquema-en.png",
+      "src": "/pursue/vranov-dyji-1987-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · La tripulación no disparó al cilindro porque abajo había bañistas",
-      "title_en": "Illustration · The crew held fire on the cylinder because of the swimmers below",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El Mi-24 y el cilindro oscuro sin alas que describió su tripulación",
+      "title_en": "Recreation · The Mi-24 and the dark, wingless cylinder its crew described",
+      "description": "El helicóptero es otro Mi-24 checo, fotografiado en otro lugar. La distancia entre ambos es una suposición.",
+      "description_en": "The helicopter is another Czech Mi-24, photographed elsewhere. The distance between the two is assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Petr Kadlec, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Petr Kadlec, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Mi-24_CZ_7354_LKCV_1.jpg"
     }
   ]
 }

@@ -79,16 +79,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/cluj-barnea-1968-esquema.png",
-      "src_en": "/pursue/cluj-barnea-1968-esquema-en.png",
+      "src": "/pursue/cluj-barnea-1968-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Barnea y su compañera ante el bosque de Baciu",
-      "title_en": "Illustration · Barnea and his companion by the Baciu forest",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Barnea fotografía el objeto y Matea lo señala",
+      "title_en": "Recreation · Barnea photographs the object as Matea points",
+      "description": "Según el relato de Barnea; no reproduce sus fotos. El claro es de otro bosque.",
+      "description_en": "Based on Barnea's account; it does not reproduce his photos. The clearing is from another forest.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "misidSubtype": "aeronave",
