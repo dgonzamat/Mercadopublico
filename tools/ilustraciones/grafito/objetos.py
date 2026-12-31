@@ -41,3 +41,20 @@ def base(f,w=1920,cielo=0):
     return G
 def tapa(G,x0,y0,x1,y1):   # rellena con degradado entre los bordes izquierdo y derecho
     a,b=G[y0:y1,x0-14:x0-4].mean(1),G[y0:y1,x1+4:x1+14].mean(1);t=np.linspace(0,1,x1-x0);G[y0:y1,x0:x1]=nd.gaussian_filter1d(a,6)[:,None]*(1-t)+nd.gaussian_filter1d(b,6)[:,None]*t
+def suma(a,b,k=.06):h=np.clip(.5+.5*(b-a)/k,0,1);return b*(1-h)+a*h-k*h*(1-h)   # unión suave
+def persona(p,mira=0,brazo=0,casco=0,gordo=1.,sentado=0):
+    """Figura de pie de altura 1 (pies en y=-.5): cabeza que mira arriba (grados), brazo derecho levantado (0-1)."""
+    g=gordo;cd=.0
+    if sentado:rod=[(s*.055,-.19,-.17) for s in(-1,1)];pie=[(s*.055,-.40,-.18) for s in(-1,1)]
+    else:rod=[(s*.055,-.25,-.012) for s in(-1,1)];pie=[(s*.065,-.46,0) for s in(-1,1)]
+    q=suma(elip(p,(.095*g,.14,.062*g),(0,.17,0)),elip(p,(.078*g,.09,.06*g),(0,.0,0)),.07)
+    for s,r,t in zip((-1,1),rod,pie):
+        q=suma(q,np.minimum(caps(p,(s*.045,-.03,0),r,.043*g),caps(p,r,t,.034*g)),.03);q=np.minimum(q,elip(p,(.03,.022,.055),(t[0],t[1]-.018,t[2]-.03)))
+    m=np.radians(mira);c=(0,.41-.01*np.sin(m),.03*np.sin(m))
+    q=suma(q,caps(p,(0,.27,0),c,.027*g),.03);q=np.minimum(q,elip(p,(.052,.068,.060),c) if not casco else elip(p,(.075,.082,.078),c))
+    for s in(-1,1):
+        h=np.array((s*.088*g,.235,0.))
+        if s==1 and brazo:co=h+np.array((.06,.08*brazo,-.05));ma=co+np.array((.05,.13*brazo,-.05))
+        else:co=h+np.array((s*.03,-.13,.01));ma=co+np.array((-s*.005,-.13,-.04))
+        q=suma(q,np.minimum(caps(p,h,co,.028*g),caps(p,co,ma,.023*g)),.035)
+    return q
