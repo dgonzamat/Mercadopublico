@@ -70,6 +70,16 @@
   "documents": [
     {
       "role": "documento",
+      "type": "image",
+      "src": "/pursue/storsjon-proteccion-1986-portada.jpg",
+      "title": "La protección de 1986, resumida en la decisión del defensor del pueblo sueco (2005)",
+      "title_en": "The 1986 protection, summarized in the Swedish ombudsman's decision (2005)",
+      "source": "Riksdagens ombudsmän (JO), dnr 1636-2004",
+      "source_en": "Riksdagens ombudsmän (JO), ref. 1636-2004",
+      "license": "Documento oficial, sin derechos de autor (Suecia)"
+    },
+    {
+      "role": "documento",
       "type": "pdf",
       "src": "/pursue/storsjon-jo-1636-2004.pdf",
       "title": "Decisión del defensor del pueblo sueco sobre la protección del Storsjöodjuret (9 de noviembre de 2005)",
