@@ -2544,3 +2544,34 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | loveland-frogman-1972 | omisión | MEDIA: la iguana también tiene lengua bífida, aunque solo se nota de cerca | no |
 | loveland-frogman-1972 | atribución | MEDIA: la nota de 2001 atribuía mal lo que Mathews suponía sobre el final del animal | no |
 | loveland-frogman-1972 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| gemini11-proton3-1966 | atribución | ALTA: el resumen daba como lo más probable «otro satélite»; Oberg (1996) da 65 % al Proton 3 y 30 % a otro satélite | no |
+| gemini11-proton3-1966 | cifra/hora | ALTA: «6.000 km» sale de una fórmula de Maccabee que omite cos(lat); con sus propias posiciones son unos 5.200 (recalculado por el orquestador) | no |
+| gemini11-proton3-1966 | omisión | ALTA: en 1976 Oberg ya defendía el Proton 3; en 1996 volvió a esa idea, no cambió de opinión | no |
+| gemini11-proton3-1966 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| apollo16-objeto-1972 | cifra/hora | MEDIA: la caminata empezó unas 18 horas después de la escena, no «un día después» (Nakamura, tabla 2) | no |
+| apollo16-objeto-1972 | omisión | MEDIA: Oberg también creyó que era la Tierra y se retractó; Young apoyó la idea de una antena | no |
+| apollo16-objeto-1972 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mochila-propulsora-los-angeles-2020 | atribución | ALTA: el segundo aviso no fue de JetBlue; la empresa lo desmintió y el audio es de SkyWest (FAA 2021-000825, pp. 17-18) | no |
+| mochila-propulsora-los-angeles-2020 | omisión | MEDIA: hipótesis de Mayman (dron con maniquí inflable), versión del copiloto y aviso del 9 may 2021 | no |
+| mochila-propulsora-los-angeles-2020 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| colorado-nebraska-drones-2019 | omisión | ALTA: el sheriff de Washington no pudo confirmar que lo suyo fuera un dron (bum1.pdf, p. 13) | no |
+| colorado-nebraska-drones-2019 | atribución | MEDIA: el título afirmaba drones que nadie confirmó; pasó a «luces nocturnas» | no |
+| colorado-nebraska-drones-2019 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| hidra-hamburgo-1735 | atribución | MEDIA: Seba no dice que quedara convencido; lo afirma Natorp (Thesaurus I, p. 159) | no |
+| hidra-hamburgo-1735 | cifra/hora | BAJA: el diario no sitúa la bajada del precio antes de que Linneo hablara | no |
+| hidra-hamburgo-1735 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| cordero-vegetal-sloane-1698 | clasificación | MEDIA: reparto de 0,80/0,19 a 0,70/0,29 (Breyne creía que se fabricaban para sostener la leyenda); la clase no cambia | no |
+| cordero-vegetal-sloane-1698 | omisión | MEDIA: Lee (1887) los tenía por juguetes chinos | no |
+| cordero-vegetal-sloane-1698 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| robozero-1663 | atribución | MEDIA: la «reconstrucción» de 1988 la afirma el presidente de la comisión, no los expedicionarios | no |
+| robozero-1663 | ausencia | BAJA: «pasó casi dos siglos en el archivo» sin fuente | no |
+| robozero-1663 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| luz-colon-1492 | cifra/hora | MEDIA: «viento fuerte» no está en el Diario | no |
+| luz-colon-1492 | clasificación | MEDIA: la distancia descarta la antorcha en tierra; queda la canoa de Fox (1882), que pasa a la fuente de la clase | no |
+| luz-colon-1492 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bermudas-serpiente-marina-1860 | omisión | BAJA: Jones no pudo determinar la boca, muy dañada; «no tenía dientes» era de más | no |
+| bermudas-serpiente-marina-1860 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kting-voar-1994 | atribución | ALTA: los cuernos analizados por Hassanin y Thomas no eran los descritos en 1994 | no |
+| kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
+| kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
+| kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
