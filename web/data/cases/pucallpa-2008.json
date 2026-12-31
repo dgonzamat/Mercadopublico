@@ -89,16 +89,17 @@
   "evidenceReviewed": "2026-11-01",
   "documents": [
     {
-      "src": "/pursue/pucallpa-2008-esquema.png",
-      "src_en": "/pursue/pucallpa-2008-esquema-en.png",
+      "src": "/pursue/pucallpa-2008-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un caserío de la selva pidió ayuda a la Fuerza Aérea por unas luces",
-      "title_en": "Illustration · A jungle hamlet asked the Air Force for help over strange lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Un pescador solo en su canoa, con las luces sobre la orilla",
+      "title_en": "Recreation · A fisherman alone in his canoe, with the lights above the shore",
+      "description": "La laguna es Yarinacocha, vista desde el caserío San José en 2025; la carta no describe las luces ni dice cuántas eran.",
+      "description_en": "The lagoon is Yarinacocha, seen from the hamlet of San José in 2025; the letter does not describe the lights or say how many there were.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Johnattan Rupire, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Johnattan Rupire, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Laguna_Yarinacocha_en_el_caserío_San_José_(87136).jpg"
     }
   ]
 }
