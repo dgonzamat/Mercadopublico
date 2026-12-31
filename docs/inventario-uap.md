@@ -182,6 +182,8 @@ Decimocuarta tanda (31 dic 2026), con ficha: Edwards 1957 (890), Mountain Home 1
 
 Decimoquinta tanda (31 dic 2026), con ficha: Eglin 2023 (900), Oregón 2017 (901), STS-75 1996 (902), Stralsund 1665 (903), San José de Valderas 1967 (904) y Alto Nanay 2023 (905). En reserva, sin leer a fondo: vuelo AA2292 en Nuevo México 2021, Robozero 1663, hombre con mochila propulsora en Los Ángeles 2020, Learjet y vuelo comercial en Arizona 2018, drones de Nebraska y Colorado 2019, Muddy River 1639, la luz de Colón 1492, Stanford (Kentucky) 1976, Carl Higdon 1974, Kelly Cahill 1993, Phobos 2 1989, Morristown 2009 (fraude) y Tooma 1954.
 
+Decimosexta tanda (31 dic 2026), con ficha: Gemini 11 1966 (910), Apolo 16 1972 (911), Robozero 1663 (912), la luz de Colón 1492 (913), mochila propulsora de Los Ángeles 2020 (914) y drones de Colorado y Nebraska 2019 (915). En reserva, sin leer a fondo: el objeto que retrasó el aterrizaje del STS-115 (sep 2006, fotos de la NASA) y los que quedan de la lista anterior.
+
 El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 325 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Rapid City (1947), Shreveport (1947), Ellenton (1952, `9613233`), mar del Japón (1952, `6310666`), Hungnam (oct 1952, `6383829`), Marrakech (ago 1952, `8771743`) y Shemya (1949, `6792974`).
 
 ## Barrido diario del 22 dic 2026

@@ -1,0 +1,143 @@
+{
+ "id": "robozero-1663",
+ "num": 912,
+ "name": "Robozero · un gran fuego sobre el lago, visto desde la iglesia",
+ "name_en": "Robozero · a great fire over the lake, seen from the church",
+ "seoTitle": "Robozero 1663: el fuego sobre un lago de Rusia",
+ "seoTitle_en": "Robozero 1663: the fire over a Russian lake",
+ "seoDescription": "En agosto de 1663 un campesino contó que un gran fuego cruzó el lago Robozero, en Rusia, en plena misa. Qué dice la carta original y qué se añadió después.",
+ "seoDescription_en": "In August 1663 a peasant said a great fire crossed Lake Robozero, in Russia, during church. What the original letter says and what was added later.",
+ "year_start": 1663,
+ "country": "RU",
+ "country_name": "Rusia",
+ "flag": "🇷🇺",
+ "location": {
+  "lat": 59.835,
+  "lng": 37.414,
+  "place": "Lago Robozero (hoy Zarobozero), región de Vólogda, Rusia",
+  "place_en": "Lake Robozero (now Zarobozero), Vologda region, Russia",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "meteoro",
+ "posterior": {
+  "mundano_natural": 0.75,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.02,
+  "indet": 0.23
+ },
+ "probability": 25,
+ "summary": "El 15 de agosto de 1663, durante la misa, un estruendo en el cielo hizo salir a los fieles de una iglesia junto al lago Robozero, en el norte de Rusia. Un campesino, Levka Fiódorov, contó que un gran fuego llegó del norte con el cielo despejado, avanzó sobre el agua, desapareció y volvió dos veces. Un empleado del monasterio de San Cirilo de Beloozero lo escribió a sus superiores, tras preguntar a los sacerdotes del lugar. La carta se imprimió en 1842 bajo el título de «meteoros». El fuego habría durado una hora y media, demasiado para un meteoro corriente, y esa parte sigue sin explicación firme.",
+ "summary_en": "On August 15, 1663, during a church service, a roar in the sky brought worshipers out of a church by Lake Robozero, in northern Russia. A peasant, Levka Fyodorov, said that a great fire came from the north out of a clear sky, moved over the water, vanished and returned twice. An employee of the Kirillo-Belozersky Monastery wrote to his superiors about it after asking the local priests. The letter was printed in 1842 under the heading of \"meteors.\" The fire was said to last an hour and a half, too long for an ordinary meteor, and that part still has no firm explanation.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/robozero-1663-portada.jpg",
+   "type": "image",
+   "title": "La carta sobre el fuego de Robozero, impresa en 1842",
+   "title_en": "The letter about the Robozero fire, printed in 1842",
+   "description": "Columna de la página 331 con el relato de Levka Fiódorov: la misa, el estruendo y el fuego sobre el lago.",
+   "description_en": "Column from page 331 with Levka Fyodorov's account: the service, the roar and the fire over the lake.",
+   "source": "Акты исторические, tomo IV (San Petersburgo, 1842), n.º 170",
+   "source_en": "Акты исторические, vol. IV (St. Petersburg, 1842), no. 170",
+   "license": "Dominio público · impreso de 1842"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/robozero-1663-carta.pdf",
+   "type": "pdf",
+   "title": "Las dos cartas del monasterio, 1662 y 1663 (en ruso)",
+   "title_en": "The monastery's two letters, 1662 and 1663 (in Russian)",
+   "description": "Páginas 330 a 332 completas. La primera carta cuenta la caída de piedras en Nóvaya Yergá en noviembre de 1662. La segunda, que empieza al pie de la página 331, es la de Robozero.",
+   "description_en": "Complete pages 330 to 332. The first letter tells of stones falling at Novaya Yerga in November 1662. The second, which begins at the foot of page 331, is the one about Robozero.",
+   "source": "Акты исторические, tomo IV (San Petersburgo, 1842), n.º 170",
+   "source_en": "Акты исторические, vol. IV (St. Petersburg, 1842), no. 170",
+   "license": "Dominio público · impreso de 1842"
+  }
+ ],
+ "whatHappened": "El 15 de agosto de 1663 era sábado y fiesta de la Asunción. Rusia usaba el calendario juliano, así que en el actual fue el 25 de agosto. En la iglesia parroquial de Robozero, un distrito rural cercano al lago Blanco, se había reunido mucha gente de los alrededores. Entre ellos estaba Levka Fiódorov, un campesino de la aldea de Mys, que pertenecía a las tierras del monasterio de San Cirilo de Beloozero.\n\nFiódorov contó después lo que vio a Ivashko Rzhevski, empleado del monasterio. Cuando empezaban a cantar las oraciones, dijo, sonó en el cielo un gran estruendo y muchos salieron al atrio. Desde el norte, con el cielo claro y sin nubes, llegó sobre el lago «un gran fuego». Avanzó hacia el sur, a lo largo del agua. Se extendía «veinte sazhens y más» a cada lado, unos 40 metros. A los costados llevaba un humo azul, y otros 40 metros por delante iban dos rayos también de fuego.\n\nLa gente volvió a la iglesia a rezar entre lágrimas, y el fuego grande y los dos pequeños desaparecieron. Poco después salieron otra vez. El fuego reapareció sobre el lago, a medio kilómetro al suroeste del punto donde se había perdido, y se apagó. Al rato surgió por tercera vez, otro tanto más al oeste, «más terrible que el primero por su anchura», y se hundió hacia el oeste.\n\nSegún el relato, el fuego estuvo sobre el agua cerca de hora y media. Unos campesinos que iban en barca no pudieron acercarse, porque la llama los abrasaba. La luz llegó hasta el fondo, a unos ocho metros en el centro del lago, y todos vieron a los peces huir hacia la orilla. Por donde pasó el fuego, el agua quedó cubierta de algo parecido a la herrumbre, que el viento dispersó.\n\nRzhevski no se conformó con un solo testigo. Mandó preguntar a los sacerdotes del distrito de Robozero, que le respondieron por escrito que aquella señal se había visto allí ese día. Entonces informó al abad Nikita y a los monjes principales. Su carta lleva el mes de agosto y deja el día en blanco. No se conoce el texto de la respuesta de los sacerdotes.\n\nLa carta tardó casi dos siglos en imprimirse. En 1842 la Comisión Arqueográfica, el organismo que editaba los documentos antiguos de Rusia, la publicó en el tomo IV de sus Actas históricas. La nota de los editores dice que se trata de una copia de la época, escrita en dos hojas.",
+ "whatHappened_en": "August 15, 1663, was a Saturday and the feast of the Assumption. Russia used the Julian calendar, so in today's calendar it was August 25. Many people from the surrounding area had gathered in the parish church of Robozero, a rural district near Lake Beloye. Among them was Levka Fyodorov, a peasant from the village of Mys, on land that belonged to the Kirillo-Belozersky Monastery.\n\nFyodorov later told what he saw to Ivashko Rzhevsky, an employee of the monastery. As the prayers were beginning, he said, a great roar sounded in the sky and many people went out to the porch. From the north, out of a bright sky without clouds, \"a great fire\" came over the lake. It moved south along the water. It reached \"twenty sazhens and more\" on each side, about 140 feet. Blue smoke hung at its flanks, and another 140 feet ahead of it went two rays, also of fire.\n\nThe people went back into the church to pray in tears, and the great fire and the two small ones vanished. Soon afterward they came out again. The fire reappeared over the lake, about a third of a mile southwest of the spot where it had been lost, and went dark. A little later it rose a third time, the same distance farther west, \"more terrible than the first in its breadth,\" and sank toward the west.\n\nBy this account, the fire stood over the water for about an hour and a half. Some peasants in a boat could not get close, because the flame scorched them. The light reached the bottom, some 28 feet down in the middle of the lake, and everyone saw the fish flee toward the shore. Where the fire had passed, the water was covered with something like rust, which the wind scattered.\n\nRzhevsky was not satisfied with a single witness. He sent to ask the priests of the Robozero district, who answered in writing that such a sign had been seen there that day. He then reported to the abbot, Nikita, and the senior monks. His letter gives the month as August and leaves the day blank. The text of the priests' reply is not known.\n\nThe letter went unprinted for almost two centuries. In 1842 the Archaeographic Commission, the body that edited Russia's old documents, published it in volume IV of its Historical Acts. The editors' note says it is a copy from the period, written on two sheets.",
+ "whyMatters": "La carta es un documento auténtico y cercano a los hechos, de un empleado que preguntó a otras personas antes de informar. Pero recoge lo que contó un solo testigo con nombre. Todos los detalles, del tamaño a la duración, son de Fiódorov, y nadie midió nada.\n\nLos editores de 1842 la titularon «sobre los meteoros aparecidos en el distrito de Beloozero». En 1915 el astrónomo Daniil Sviatski la leyó como el estallido de un meteorito, con dos trozos que pasaron hacia el sur y otros que cayeron al oeste. Encajan el estruendo, la llegada desde un cielo sin nubes, el humo y los fuegos separados.\n\nNo encajan la hora y media, las tres apariciones ni el calor en la barca. Un meteoro cruza el cielo en segundos. El divulgador soviético Yuri Rostsius usó esos detalles para rechazar el meteorito. Además vio insuficiente el parecido con un rayo en bola, que habría sido gigantesco, mencionó la idea de una sonda extraterrestre sin poder sostenerla y dejó la pregunta abierta.\n\nLa carta que el mismo libro imprime justo antes ayuda a medir el problema. Recoge lo que escribió un sacerdote de la misma comarca nueve meses antes, cuando mandó al monasterio piedras caídas del cielo en Nóvaya Yergá. Allí también hay detalles extraordinarios: una figura humana de fuego en lo alto y llamas que rodaban detrás de la gente sin quemar a nadie. La señal, dice, «estuvo una media hora». Quienes describían un meteoro en aquel lugar y aquellos años podían atribuir media hora a lo que incluía también el humo, el ruido y el miedo. Eso acerca los dos relatos, aunque no demuestra que el de Robozero fuera un meteoro.\n\nBuena parte de la versión popular no está en la carta. El texto ruso habla de «fuego» y de «llama», nunca de una bola. La traducción inglesa que recogieron Jacques Vallée y Chris Aubeck en el libro Wonders in the Sky añade «una gran bola de fuego» y «al mediodía»; el original dice que el fuego iba «hacia el mediodía», es decir, hacia el sur. Un artículo soviético de 1988 aseguró que la carta estaba escrita en corteza de abedul, cuando la edición de 1842 habla de dos hojas.\n\nEse mismo artículo contó que una expedición de la comisión soviética de fenómenos anómalos midió el campo magnético del lago. El presidente de la comisión aseguró que así se reconstruyeron la forma, los colores y hasta la potencia del objeto, tres siglos después. No se conocen datos publicados que lo respalden. Un estallido sobre los Urales sí dejó en 2013 videos y fragmentos en el fondo de otro lago [[chelyabinsk-2013]]; en Robozero no se conoce ningún resto.",
+ "whyMatters_en": "The letter is a genuine document, written close to the events by an employee who asked other people before reporting. But it records what one named witness said. Every detail, from the size to the duration, is Fyodorov's, and nobody measured anything.\n\nThe editors of 1842 headed it \"on the meteors that appeared in the Belozersk district.\" In 1915 the astronomer Daniil Svyatsky read it as the bursting of a meteorite, with two pieces passing toward the south and others falling to the west. The roar, the arrival out of a cloudless sky, the smoke and the separate fires all fit.\n\nThe hour and a half, the three appearances and the heat felt in the boat do not. A meteor crosses the sky in seconds. The Soviet popular writer Yuri Rostsius used those details to reject the meteorite. He also found the likeness to ball lightning insufficient, since it would have been gigantic, mentioned the idea of an alien probe without being able to support it, and left the question open.\n\nThe letter printed just before it in the same book helps gauge the problem. It repeats what a priest from the same area wrote nine months earlier, when he sent the monastery stones that had fallen from the sky at Novaya Yerga. It too has extraordinary details: a human figure of fire high above, and flames that rolled after people without burning anyone. The sign, it says, \"stood for about half an hour.\" People describing a meteor in that place and time could give half an hour to something that also included the smoke, the noise and the fear. That brings the two accounts closer, though it does not prove that Robozero was a meteor.\n\nMuch of the popular version is not in the letter. The Russian text speaks of \"fire\" and \"flame,\" never of a ball. The English translation used by Jacques Vallée and Chris Aubeck in the book Wonders in the Sky adds \"a large ball of fire\" and \"at noon\"; the original says the fire moved \"toward midday,\" meaning toward the south. A Soviet article of 1988 claimed that the letter was written on birch bark, while the 1842 edition speaks of two sheets.\n\nThat same article said an expedition from the Soviet commission on anomalous phenomena had measured the lake's magnetic field. The commission's chairman claimed that this had revealed the object's shape, colors and even its power, three centuries later. No published data are known to support this. A burst over the Urals in 2013 did leave videos and fragments on the bed of another lake [[chelyabinsk-2013]]; no remains are known from Robozero.",
+ "evidence": [
+  "Carta de Ivashko Rzhevski al abad Nikita y a los monjes principales, agosto de 1663, día en blanco: «съ зимную сторону, отъ свѣтла небеси, не изъ облаку, вышелъ огнь великъ на Робозеро» («del lado del invierno, de un cielo claro, no de una nube, salió un gran fuego sobre Robozero»; p. 331).",
+  "Duración y tamaño del lago según la carta: «часа съ полтора» (cerca de hora y media); el lago medía dos verstas por una, unos dos kilómetros por uno, y cuatro sazhens de fondo en el centro (p. 331).",
+  "Comprobación: Rzhevski mandó preguntar a los sacerdotes de Robozero, que contestaron por carta «что таково знаменіе въ то число у нихъ было» («que tal señal hubo allí en esa fecha»; p. 332).",
+  "Nota de los editores de 1842: «Современный списокъ писанъ столбцемъ, на двухъ листкахъ», una copia de la época en dos hojas. El título del n.º 170 es «о метеорахъ, явившихся въ Бѣлозерскомъ уѣздѣ» (pp. 330 y 332).",
+  "Fecha: el 15 de agosto de 1663 del calendario juliano fue sábado, como dice la carta; equivale al 25 de agosto del actual.",
+  "Carta anterior del mismo n.º 170: el sacerdote Iván, de Nóvaya Yergá, envió piedras caídas del cielo. La señal «стояло съ полчаса» (estuvo una media hora). La edición imprime 22 de noviembre de 1662; Sviatski vio el manuscrito y lo corrigió a 29, el 9 de diciembre del calendario actual. Otra copia de la carta dice, al revés que esta, que el fuego sí alcanzó a personas y animales.",
+  "El laboratorio de meteoritos del Instituto Vernadski, en Moscú, señala en una página de 2002 que no se ha hallado ningún meteorito de las caídas que cuentan los textos rusos antiguos, incluida la de Nóvaya Yergá."
+ ],
+ "evidence_en": [
+  "Letter from Ivashko Rzhevsky to Abbot Nikita and the senior monks, August 1663, day left blank: \"съ зимную сторону, отъ свѣтла небеси, не изъ облаку, вышелъ огнь великъ на Робозеро\" (\"from the winter side, out of a bright sky, not from a cloud, a great fire came out over Robozero\"; p. 331).",
+  "Duration and size of the lake according to the letter: \"часа съ полтора\" (about an hour and a half); the lake measured two versts by one, about 1.3 miles by 0.7, and four sazhens deep in the middle (p. 331).",
+  "Checking: Rzhevsky sent to ask the priests of Robozero, who replied by letter \"что таково знаменіе въ то число у нихъ было\" (\"that such a sign had occurred there on that date\"; p. 332).",
+  "Note by the editors of 1842: \"Современный списокъ писанъ столбцемъ, на двухъ листкахъ,\" a copy from the period on two sheets. The heading of no. 170 is \"о метеорахъ, явившихся въ Бѣлозерскомъ уѣздѣ\" (pp. 330 and 332).",
+  "Date: August 15, 1663, in the Julian calendar was a Saturday, as the letter says; it corresponds to August 25 in today's calendar.",
+  "Earlier letter in the same no. 170: the priest Ivan of Novaya Yerga sent stones that had fallen from the sky. The sign \"стояло съ полчаса\" (stood for about half an hour). The edition prints November 22, 1662; Svyatsky saw the manuscript and corrected it to the 29th, December 9 in today's calendar. Another copy of the letter says, contrary to this one, that the fire did strike people and animals.",
+  "The meteorite laboratory of the Vernadsky Institute, in Moscow, notes on a 2002 web page that no meteorite has been found from the falls told in old Russian texts, including the one at Novaya Yerga."
+ ],
+ "sources": [
+  {
+   "name": "Акты исторические, собранные и изданные Археографическою коммиссиею, tomo IV (San Petersburgo, 1842), n.º 170, pp. 330–332",
+   "name_en": "Акты исторические, собранные и изданные Археографическою коммиссиею, vol. IV (St. Petersburg, 1842), no. 170, pp. 330–332",
+   "url": "https://archive.org/details/aktyistoricheskiesobrannyeiizdannyearhe41",
+   "note": "Fuente primaria. Las citas en español están traducidas del ruso para este caso.",
+   "note_en": "Primary source. The English quotations were translated from the Russian for this case."
+  },
+  {
+   "name": "Yuri Rostsius, «Робозерское диво» (El prodigio de Robozero), reproducido por Cherepovets-Kosmopoisk",
+   "name_en": "Yuri Rostsius, \"Робозерское диво\" (The Robozero Wonder), reproduced by Cherepovets-Kosmopoisk",
+   "url": "https://cherepovets-kp.ucoz.org/publ/21-1-0-184",
+   "note": "Cita la lectura de Sviatski (Fenómenos astronómicos en las crónicas rusas, 1915, p. 190) y la discute punto por punto.",
+   "note_en": "Quotes Svyatsky's reading (Astronomical Phenomena in the Russian Chronicles, 1915, p. 190) and disputes it point by point."
+  },
+  {
+   "name": "D. O. Sviatski, artículo sobre la caída de meteoritos del 29 de noviembre de 1662, revista Mirovedenie, t. XVIII, n.º 5",
+   "name_en": "D. O. Svyatsky, article on the meteorite fall of November 29, 1662, Mirovedenie, vol. XVIII, no. 5",
+   "url": "https://www.meteorites.ru/menu/encyclopaedia/erga2.html",
+   "note": "Compara las versiones de la carta de Nóvaya Yergá y corrige su fecha con el manuscrito.",
+   "note_en": "Compares the versions of the Novaya Yerga letter and corrects its date from the manuscript."
+  },
+  {
+   "name": "Laboratorio de meteorítica del Instituto Vernadski, sobre las caídas en textos rusos antiguos",
+   "name_en": "Laboratory of Meteoritics, Vernadsky Institute, on falls in old Russian texts",
+   "url": "https://meteorites.ru/menu/encyclopaedia-e/letop-e.html"
+  },
+  {
+   "name": "«Белые пятна» природы, sobre la expedición de los años ochenta (diario Защитник Родины, 3 de noviembre de 1988)",
+   "name_en": "«Белые пятна» природы, on the 1980s expedition (newspaper Защитник Родины, November 3, 1988)",
+   "url": "https://cherepovets-kp.ucoz.org/publ/21-1-0-185",
+   "note": "Entrevista con el presidente de la comisión de fenómenos anómalos, sin datos de las mediciones.",
+   "note_en": "Interview with the chairman of the commission on anomalous phenomena, with no measurement data."
+  },
+  {
+   "name": "Informe de Kosmopoisk sobre su visita al lago, julio de 2011",
+   "name_en": "Kosmopoisk report on its visit to the lake, July 2011",
+   "url": "https://cherepovets-kp.ucoz.org/news/2011-07-19-44",
+   "note": "Identifica Robozero con el actual Zarobozero y sitúa las ruinas de la iglesia en la orilla norte.",
+   "note_en": "Identifies Robozero with today's Zarobozero and places the church ruins on the north shore."
+  },
+  {
+   "name": "Jacques Vallée y Chris Aubeck, Wonders in the Sky, caso del 15 de agosto de 1663",
+   "name_en": "Jacques Vallée and Chris Aubeck, Wonders in the Sky, case of August 15, 1663",
+   "note": "Reproduce la traducción inglesa que habla de una bola y del mediodía.",
+   "note_en": "Reproduces the English translation that speaks of a ball and of noon."
+  }
+ ],
+ "classBasis": {
+  "es": "Los editores de 1842 titularon la carta «о метеорахъ» (sobre meteoros), y el astrónomo Sviatski la leyó en 1915 como el estallido de un meteorito. A favor: estruendo, cielo sin nubes, humo y fuegos separados, y una carta vecina que cuenta otra caída con piedras y también le da media hora. En contra: hora y media, tres apariciones y calor en una barca, según un solo testigo con nombre; Rostsius rechazó por ello el meteorito. No se conoce ningún resto.",
+  "en": "The editors of 1842 headed the letter \"о метеорахъ\" (on meteors), and the astronomer Svyatsky read it in 1915 as a bursting meteorite. In favor: a roar, a cloudless sky, smoke and separate fires, and a neighboring letter that tells of another fall, with stones, and also gives it half an hour. Against: an hour and a half, three appearances and heat felt in a boat, according to one named witness; Rostsius rejected the meteorite for those reasons. No remains are known.",
+  "source": "Акты исторические, tomo IV (San Petersburgo, 1842), n.º 170, pp. 330–332",
+  "source_en": "Акты исторические, vol. IV (St. Petersburg, 1842), no. 170, pp. 330–332"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

@@ -1,0 +1,163 @@
+{
+ "id": "luz-colon-1492",
+ "num": 913,
+ "name": "La luz de Colón · una llama la noche antes de ver tierra",
+ "name_en": "Columbus's light · a flame the night before landfall",
+ "seoTitle": "La luz que vio Colón la noche antes de América",
+ "seoTitle_en": "The light Columbus saw the night before landfall",
+ "seoDescription": "El 11 de octubre de 1492 Colón dijo ver una luz «como una candelilla de cera». Antorchas, gusanos luminosos o ilusión: qué dicen los documentos.",
+ "seoDescription_en": "On October 11, 1492, Columbus said he saw a light \"like a little wax candle.\" Torches, glowing worms or an illusion: what the documents say.",
+ "year_start": 1492,
+ "country": "BS",
+ "country_name": "Bahamas",
+ "flag": "🇧🇸",
+ "location": {
+  "lat": 24.1,
+  "lng": -73.8,
+  "place": "Océano Atlántico, al este de San Salvador, Bahamas",
+  "place_en": "Atlantic Ocean, east of San Salvador, Bahamas",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "luces_tierra",
+ "posterior": {
+  "mundano_natural": 0.82,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.17
+ },
+ "probability": 18,
+ "summary": "Hacia las diez de la noche del 11 de octubre de 1492, cuatro horas antes de avistar tierra, Cristóbal Colón dijo ver una luz desde la popa de su nave. Un criado del rey también la vio; un funcionario de la expedición, no. Era débil, «como una candelilla de cera que se alzaba y levantaba». Los reyes le dieron por ella el premio destinado al primero que viera tierra. Su hijo Hernando y Bartolomé de las Casas pensaron en antorchas de los isleños. Otros han propuesto gusanos marinos luminosos o una ilusión. Los barcos estaban aún a más de 60 kilómetros de la isla, y no se sabe qué fue.",
+ "summary_en": "At about ten at night on October 11, 1492, four hours before land was sighted, Christopher Columbus said he saw a light from the stern of his ship. A royal attendant saw it too; an official of the expedition did not. It was faint, \"like a little wax candle\" rising and falling. Because of it, the king and queen gave him the prize meant for the first person to see land. His son Ferdinand and Bartolomé de las Casas thought of islanders' torches. Others have proposed glowing sea worms or an illusion. The ships were still more than 40 miles from the island, and nobody knows what it was.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/luz-colon-1492-portada.jpg",
+   "type": "image",
+   "title": "La luz de Colón en la biografía escrita por su hijo, 1571",
+   "title_en": "Columbus's light in the biography by his son, 1571",
+   "description": "Reverso de la hoja 50, en italiano: la luz podía ser «vela o antorcha de pescadores o de caminantes».",
+   "description_en": "Back of leaf 50, in Italian: the light could be \"a candle or torch of fishermen or of travelers.\"",
+   "source": "Historie del S. D. Fernando Colombo (Venecia, 1571) · John Carter Brown Library",
+   "source_en": "Historie del S. D. Fernando Colombo (Venice, 1571) · John Carter Brown Library",
+   "license": "Dominio público · impreso de 1571"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/luz-colon-1492-fuentes.pdf",
+   "type": "pdf",
+   "title": "Los dos relatos de la luz: Hernando Colón y el Diario",
+   "title_en": "The two accounts of the light: Ferdinand Columbus and the Diario",
+   "description": "Seis páginas. De la biografía de 1571: portada y hoja 50 por ambas caras (pp. 1 a 3). De la primera edición del Diario, publicada por Martín Fernández de Navarrete en 1825: portada y páginas 19 y 20, con la jornada del 11 de octubre (pp. 4 a 6).",
+   "description_en": "Six pages. From the 1571 biography: title page and both sides of leaf 50 (pp. 1 to 3). From the first edition of the Diario, published by Martín Fernández de Navarrete in 1825: title page and pages 19 and 20, with the entry for October 11 (pp. 4 to 6).",
+   "source": "John Carter Brown Library y Universidad de Oxford, vía Internet Archive",
+   "source_en": "John Carter Brown Library and University of Oxford, via Internet Archive",
+   "license": "Dominio público · impresos de 1571 y 1825"
+  }
+ ],
+ "whatHappened": "El 11 de octubre de 1492, los tres barcos de Cristóbal Colón llevaban más de un mes sin ver tierra desde las islas Canarias. Aquel día hubo señales de que estaba cerca. Vieron un junco verde, una caña, una tablilla y un palo que parecía labrado con hierro. Al ponerse el sol, la flota tomó rumbo al oeste y avanzó deprisa toda la noche.\n\nA las diez, Colón estaba en el castillo de popa, la parte alta de la nave. Según el Diario del viaje, «vido lumbre, aunque fue cosa tan cerrada que no quiso afirmar que fuese tierra». Llamó a Pero Gutiérrez, criado de la casa del rey, le dijo que mirara, y Gutiérrez la vio. Avisó también a Rodrigo Sánchez de Segovia, el inspector que los reyes habían puesto en la expedición. Este no vio nada, «porque no estaba en lugar dó la pudiese ver».\n\nLa luz apareció una o dos veces más. «Era como una candelilla de cera que se alzaba y levantaba, lo cual a pocos pareciera ser indicio de tierra». Colón, en cambio, se convenció de que la tierra estaba al lado. Pidió buena vigilancia en la proa y ofreció un jubón de seda al primero que la viera. Se sumaba a los 10.000 maravedís de renta que habían prometido los reyes.\n\nA las dos de la madrugada, un marinero de la Pinta, la carabela que iba delante, vio la costa a dos leguas. El Diario lo llama Rodrigo de Triana. Un tripulante que declaró en 1515, Francisco García Vallejos, le dio el nombre de Juan Rodríguez Bermejo. Contó que la Luna había aclarado, que el marinero distinguió una mancha blanca de arena y que disparó un cañón al grito de «¡Tierra, tierra!». Por la mañana desembarcaron en Guanahaní, una isla de las Bahamas que la mayoría de los historiadores identifica con San Salvador.\n\nLa renta no fue para el marinero. Los reyes decidieron que Colón había visto antes la luz y que eso valía como ver la tierra. La cobró toda su vida de las carnicerías de Sevilla, según oyó contar a la nuera de Colón el fraile Bartolomé de las Casas.\n\nNo todos aceptaron su versión. El cronista Gonzalo Fernández de Oviedo escribió que fue un marinero de Lepe, a bordo de la nave de Colón, quien gritó primero «¡Lumbre! ¡Tierra!», y que el almirante respondió que hacía rato que la había visto. En los pleitos de la familia Colón con la Corona, el testigo Manuel de Valdovinos repitió en 1515 lo que había oído a Vicente Yáñez Pinzón, capitán de la Niña. Según él, Colón dijo ver tierra al ponerse el sol y ninguno de los que iban con él la vio.",
+ "whatHappened_en": "By October 11, 1492, Christopher Columbus's three ships had gone more than a month without seeing land since the Canary Islands. That day brought signs that it was near. They saw a green reed, a cane, a small board and a stick that seemed to have been worked with iron. At sunset the fleet turned west and sailed fast all night.\n\nAt ten o'clock Columbus was on the sterncastle, the raised deck at the back of the ship. According to the journal of the voyage, the Diario, he \"saw a light, though it was something so clouded that he would not affirm it was land.\" He called Pero Gutiérrez, an attendant of the king's household, told him to look, and Gutiérrez saw it. He also told Rodrigo Sánchez de Segovia, the inspector the king and queen had placed on the expedition. Sánchez saw nothing, \"because he was not in a place where he could see it.\"\n\nThe light appeared once or twice more. \"It was like a little wax candle that lifted and rose, which to few would have seemed a sign of land.\" Columbus, though, was convinced that land was close by. He asked for a good watch at the bow and offered a silk doublet to the first man to see it. That was on top of the yearly income of 10,000 maravedís the king and queen had promised.\n\nAt two in the morning a sailor on the Pinta, the caravel in the lead, saw the coast two leagues away. The Diario calls him Rodrigo de Triana. A crewman who testified in 1515, Francisco García Vallejos, gave his name as Juan Rodríguez Bermejo. He said that the Moon had brightened, that the sailor made out a white head of sand, and that he fired a cannon with the cry \"Land, land!\" In the morning they went ashore at Guanahaní, an island in the Bahamas that most historians identify as San Salvador.\n\nThe income did not go to the sailor. The king and queen ruled that Columbus had seen the light first and that this counted as seeing land. He collected it all his life from the butcher shops of Seville, as the friar Bartolomé de las Casas heard from Columbus's daughter-in-law.\n\nNot everyone accepted his version. The chronicler Gonzalo Fernández de Oviedo wrote that it was a sailor from Lepe, aboard Columbus's own ship, who first shouted \"Light! Land!\" and that the admiral answered he had seen it a while ago. In the Columbus family's lawsuits against the Crown, the witness Manuel de Valdovinos repeated in 1515 what he had heard from Vicente Yáñez Pinzón, captain of the Niña. By that account, Columbus claimed to see land at sunset and none of the men with him saw it.",
+ "whyMatters": "La luz figura en catálogos de ovnis como Wonders in the Sky, de Jacques Vallée y Chris Aubeck. El documento describe algo más modesto: un punto débil que subía y bajaba y que dos personas vieron unas pocas veces. Los relatos antiguos citados aquí no mencionan ningún objeto en el cielo.\n\nEl original del Diario se perdió. Lo que queda es el resumen que Las Casas copió de su mano años después, impreso por primera vez en 1825. Colón, además, tenía interés en el asunto: la luz le dio la renta y el honor de ser el primero.\n\nLa primera explicación viene de los propios cronistas. Hernando Colón, hijo del almirante, escribió que a bordo pensaron en una vela o antorcha de pescadores o caminantes, que la alzaban y bajaban o pasaban de una casa a otra. Las Casas, que vivió en las Antillas, lo atribuyó a los indios que salían de noche de sus casas con un tizón encendido.\n\nEl problema es la distancia. El Diario calcula doce millas por hora, así que a las diez faltaban unas doce leguas hasta el punto desde donde se vio la costa, y otras dos hasta ella. Son entre 65 y 80 kilómetros, según la milla que se use. El historiador Justin Winsor observó en 1891 que ninguna altura de aquella isla baja permitía ver tan lejos ni una luz fuerte. Queda la posibilidad de una canoa en alta mar, que el marino estadounidense Gustavus Fox planteó en 1882.\n\nEn 1935 el biólogo L. R. Crawshay propuso en la revista Nature otra fuente: unos gusanos marinos que brillan en la superficie cuando se reproducen. La idea sigue en la literatura científica. Un estudio de 2018 sobre el gusano de fuego de las Bermudas la da por plausible, pero el mismo artículo sitúa esos enjambres en las primeras noches tras la luna llena, cerca de una hora después del ocaso y durante 10 a 30 minutos. La luna llena había sido el 5 de octubre, seis noches antes, y a las diez hacía ya unas cuatro horas de la puesta del sol.\n\nEl marino e historiador Samuel Eliot Morison no veía misterio alguno. Para él fue una ilusión de la vigilancia tensa, conocida por cualquiera que haya buscado una costa de noche. El español Cesáreo Fernández Duro había escrito en 1892 algo parecido: Colón creyó de buena fe haber visto la luz de la isla, pero era imposible que la viera.\n\nNinguna de las tres ideas se puede probar. El mismo viaje dejó otra observación mucho más clara, la de un «maravilloso ramo de fuego» que cayó del cielo al mar el 15 de septiembre, lo que parece un meteoro. Una luz lejana, un premio de por medio y testigos que no coinciden bastan para que cinco siglos después se siga discutiendo.",
+ "whyMatters_en": "The light appears in UFO catalogs such as Wonders in the Sky, by Jacques Vallée and Chris Aubeck. The document describes something more modest: a faint point that rose and fell and that two people saw a few times. None of the early accounts cited here mentions an object in the sky.\n\nThe original Diario is lost. What survives is the summary Las Casas copied in his own hand years later, first printed in 1825. Columbus also had a stake in the matter: the light gave him the income and the honor of being first.\n\nThe first explanation comes from the chroniclers themselves. Ferdinand Columbus, the admiral's son, wrote that those on board thought of a candle or torch of fishermen or travelers, who raised and lowered it or carried it from one house to another. Las Casas, who lived in the Antilles, put it down to Indians who left their houses at night with a burning brand.\n\nThe problem is distance. The Diario gives a speed of twelve miles an hour, so at ten o'clock some twelve leagues remained to the point from which the coast was seen, and two more to the coast itself. That is 40 to 50 modern miles, depending on which old mile is used. The historian Justin Winsor noted in 1891 that no height on that low island would show even a strong light so far away. There remains the chance of a canoe on the open sea, which the American naval officer Gustavus Fox raised in 1882.\n\nIn 1935 the biologist L. R. Crawshay proposed another source in the journal Nature: sea worms that glow at the surface when they breed. The idea lives on in the scientific literature. A 2018 study of the Bermuda fireworm calls it plausible, but the same paper places those swarms on the first nights after the full moon, about an hour after sunset and for 10 to 30 minutes. The full moon had been on October 5, six nights earlier, and by ten o'clock some four hours had passed since sunset.\n\nThe sailor and historian Samuel Eliot Morison saw no mystery at all. To him it was an illusion born of tense watchfulness, familiar to anyone who has looked for a coast at night. The Spanish naval historian Cesáreo Fernández Duro had written something similar in 1892: Columbus believed in good faith that he had seen a light on the island, but he could not possibly have seen it.\n\nNone of the three ideas can be proved. The same voyage left another, much clearer observation, that of a \"marvelous branch of fire\" that fell from the sky into the sea on September 15, which sounds like a meteor. A distant light, a prize at stake and witnesses who disagree are enough to keep the argument going five centuries later.",
+ "evidence": [
+  "Diario, jornada del 11 de octubre, en la copia de Las Casas (edición de 1825, pp. 19 y 20): «se vido una vez ó dos, y era como una candelilla de cera que se alzaba y levantaba, lo cual á pocos pareciera ser indicio de tierra». De día habían tenido «mucha mar», más que en todo el viaje.",
+  "Testigos según el Diario: Colón y Pero Gutiérrez la vieron; Rodrigo Sánchez de Segovia, no. Hernando Colón explica que Sánchez no subió a tiempo al sitio desde donde se veía.",
+  "Hernando Colón, Historie (1571), hoja 50: vieron «vna luce in terra», que podía ser «candela, ò torchia di pescatori, ò di viandanti». Aparecía y desaparecía tan deprisa que pocos creyeron estar cerca de tierra.",
+  "Las Casas, Historia de las Indias: los indios salían de noche de sus casas y «toman un tizon en la mano, ó una poca de tea». Colón llamó a Gutiérrez «de secreto».",
+  "Oviedo, Historia general y natural de las Indias (tomo I, p. 24): «un marinero de los que yban en la capitana, natural de Lepe, dixo: lumbre!.. tierra!..». Pone la conversación de Colón con el criado del rey a las dos de la madrugada, no a las diez, y llama Escobedo a ese criado.",
+  "Declaración de Manuel de Valdovinos, 1515, de oídas: al ponerse el sol solo Colón dijo ver tierra, «e diz que les dixeron: La veys, no la veys?», «e que nunca ninguno de los que yvan con el la vido».",
+  "Luna: el astrónomo William Harkness calculó para Fox que la luna llena fue el 5 de octubre y que el día 11 salió a las once de la noche. A las diez, el mar seguía a oscuras.",
+  "Fecha: la noche del 11 de octubre de 1492, en el calendario juliano, equivale a la del 20 de octubre del actual."
+ ],
+ "evidence_en": [
+  "Diario, entry for October 11, in Las Casas's copy (1825 edition, pp. 19 and 20): \"se vido una vez ó dos, y era como una candelilla de cera que se alzaba y levantaba, lo cual á pocos pareciera ser indicio de tierra\" (it was seen once or twice, like a little wax candle that lifted and rose, which to few would have seemed a sign of land). By day they had met \"mucha mar\" (heavy seas), more than on the whole voyage.",
+  "Witnesses according to the Diario: Columbus and Pero Gutiérrez saw it; Rodrigo Sánchez de Segovia did not. Ferdinand Columbus explains that Sánchez did not climb in time to the spot from which it could be seen.",
+  "Ferdinand Columbus, Historie (1571), leaf 50: they saw \"vna luce in terra\" (a light on land), which could be \"candela, ò torchia di pescatori, ò di viandanti\" (a candle or torch of fishermen or of travelers). It vanished and returned so quickly that few believed they were near land.",
+  "Las Casas, Historia de las Indias: the Indians left their houses at night and \"toman un tizon en la mano, ó una poca de tea\" (take a brand in their hand, or a bit of resinous pine). Columbus called Gutiérrez \"de secreto\" (in secret).",
+  "Oviedo, Historia general y natural de las Indias (vol. I, p. 24): \"un marinero de los que yban en la capitana, natural de Lepe, dixo: lumbre!.. tierra!..\" (a sailor on the flagship, a native of Lepe, said: light! land!). He puts Columbus's conversation with the king's attendant at two in the morning, not ten at night, and calls that attendant Escobedo.",
+  "Testimony of Manuel de Valdovinos, 1515, from hearsay: at sunset only Columbus claimed to see land, the men were asked \"La veys, no la veys?\" (Do you see it, don't you see it?), and none of those with him ever saw it.",
+  "Moon: the astronomer William Harkness calculated for Fox that the full moon was on October 5 and that on the 11th it rose at eleven at night. At ten the sea was still dark.",
+  "Date: the night of October 11, 1492, in the Julian calendar corresponds to that of October 20 in today's calendar."
+ ],
+ "sources": [
+  {
+   "name": "Martín Fernández de Navarrete, Colección de los viages y descubrimientos, tomo I (Madrid, 1825), pp. 19–20: Diario de Colón en la copia de Las Casas",
+   "name_en": "Martín Fernández de Navarrete, Colección de los viages y descubrimientos, vol. I (Madrid, 1825), pp. 19–20: Columbus's Diario in Las Casas's copy",
+   "url": "https://archive.org/details/coleccindelosvi02navagoog"
+  },
+  {
+   "name": "Hernando Colón, Historie del S. D. Fernando Colombo (Venecia, 1571), hoja 50",
+   "name_en": "Ferdinand Columbus, Historie del S. D. Fernando Colombo (Venice, 1571), leaf 50",
+   "url": "https://archive.org/details/historiedelsdfer00coln",
+   "note": "Traducción italiana; no se conserva el original español.",
+   "note_en": "Italian translation; the Spanish original does not survive."
+  },
+  {
+   "name": "Bartolomé de las Casas, Historia de las Indias, libro I, tomo 1 (edición de 1875)",
+   "name_en": "Bartolomé de las Casas, Historia de las Indias, book I, vol. 1 (1875 edition)",
+   "url": "https://archive.org/details/historia-de-las-indias-vol.-1-de-5-bartolome-de-las-casas"
+  },
+  {
+   "name": "Gonzalo Fernández de Oviedo, Historia general y natural de las Indias, tomo I (Madrid, 1851), p. 24",
+   "name_en": "Gonzalo Fernández de Oviedo, Historia general y natural de las Indias, vol. I (Madrid, 1851), p. 24",
+   "url": "https://archive.org/details/generalynatural01fernrich"
+  },
+  {
+   "name": "Alice B. Gould, Nueva lista documentada de los tripulantes de Colón en 1492, entrada de Juan Rodríguez Bermejo",
+   "name_en": "Alice B. Gould, Nueva lista documentada de los tripulantes de Colón en 1492, entry on Juan Rodríguez Bermejo",
+   "url": "https://www.cristobal-colon.com/nueva-lista-documentada-continuacion/",
+   "note": "Transcribe las declaraciones de 1515 en los pleitos, con la signatura del Archivo de Indias.",
+   "note_en": "Transcribes the 1515 testimony from the lawsuits, with the Archive of the Indies reference."
+  },
+  {
+   "name": "L. R. Crawshay, «Possible Bearing of a Luminous Syllid on the Question of the Landfall of Columbus», Nature 136, 559 (5 oct 1935)",
+   "name_en": "L. R. Crawshay, \"Possible Bearing of a Luminous Syllid on the Question of the Landfall of Columbus,\" Nature 136, 559 (Oct 5, 1935)",
+   "url": "https://www.nature.com/articles/136559a0",
+   "note": "Consultado solo el comienzo, de acceso libre. Cita a R. T. Gould, que situó la luz unas 35 millas al este de la isla.",
+   "note_en": "Only the freely available opening was consulted. It quotes R. T. Gould, who placed the light some 35 miles east of the island."
+  },
+  {
+   "name": "Estudio sobre el gusano de fuego Odontosyllis enopla, PLOS ONE (2018)",
+   "name_en": "Study of the fireworm Odontosyllis enopla, PLOS ONE (2018)",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0200944"
+  },
+  {
+   "name": "Samuel Eliot Morison, «Christopher Columbus, Mariner», American Heritage (diciembre de 1955)",
+   "name_en": "Samuel Eliot Morison, \"Christopher Columbus, Mariner,\" American Heritage (December 1955)",
+   "url": "https://www.americanheritage.com/christopher-columbus-mariner"
+  },
+  {
+   "name": "Justin Winsor, Christopher Columbus (1891), pp. 10 y 208–210",
+   "name_en": "Justin Winsor, Christopher Columbus (1891), pp. 10 and 208–210",
+   "url": "https://archive.org/details/winsorchristopher00winsrich"
+  },
+  {
+   "name": "Gustavus V. Fox, An Attempt to Solve the Problem of the First Landing Place of Columbus in the New World (1882)",
+   "name_en": "Gustavus V. Fox, An Attempt to Solve the Problem of the First Landing Place of Columbus in the New World (1882)",
+   "url": "https://archive.org/details/attempttosolvepr00foxg"
+  },
+  {
+   "name": "Cesáreo Fernández Duro, Pinzón en el descubrimiento de las Indias (1892), p. 64",
+   "name_en": "Cesáreo Fernández Duro, Pinzón en el descubrimiento de las Indias (1892), p. 64",
+   "url": "https://archive.org/details/pinzbonenel00fernrich"
+  },
+  {
+   "name": "Jacques Vallée y Chris Aubeck, Wonders in the Sky, caso del 11 de octubre de 1492",
+   "name_en": "Jacques Vallée and Chris Aubeck, Wonders in the Sky, case of October 11, 1492"
+  }
+ ],
+ "classBasis": {
+  "es": "Hernando Colón escribe que a bordo pensaron en «candela, ò torchia» de pescadores o caminantes, y Las Casas, en indios con un tizón. Son las explicaciones más antiguas y encajan con una luz que subía y bajaba. En contra: los barcos estaban a unas 14 leguas de la isla, lo que descarta una antorcha en tierra. Queda la canoa en el mar que planteó Fox en 1882, aunque ese día hubo más oleaje que en todo el viaje. Hay dos alternativas publicadas, gusanos marinos luminosos (Crawshay, 1935) y una ilusión de la vigilancia (Morison), y ninguna se puede comprobar.",
+  "en": "Ferdinand Columbus writes that those on board thought of a \"candela, ò torchia\" of fishermen or travelers, and Las Casas of Indians with a burning brand. These are the oldest explanations and fit a light that rose and fell. Against: the ships were some 14 leagues from the island, which rules out a torch on land. That leaves the canoe at sea that Fox suggested in 1882, though that day brought the heaviest seas of the voyage. Two alternatives have been published, glowing sea worms (Crawshay, 1935) and an illusion born of watchfulness (Morison), and neither can be tested.",
+  "source": "Hernando Colón, Historie (1571), hoja 50, y Gustavus V. Fox, An Attempt to Solve the Problem of the First Landing Place of Columbus (1882), p. 45, nota",
+  "source_en": "Ferdinand Columbus, Historie (1571), leaf 50, and Gustavus V. Fox, An Attempt to Solve the Problem of the First Landing Place of Columbus (1882), p. 45, note"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

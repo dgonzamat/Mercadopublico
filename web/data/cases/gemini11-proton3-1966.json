@@ -1,0 +1,148 @@
+{
+  "id": "gemini11-proton3-1966",
+  "num": 910,
+  "name": "Gemini 11 · dos astronautas fotografían un objeto que gira",
+  "name_en": "Gemini 11 · two astronauts photograph a tumbling object",
+  "seoTitle": "Gemini 11: el objeto que fotografió Conrad en 1966",
+  "seoTitle_en": "Gemini 11: the object Conrad photographed in 1966",
+  "seoDescription": "En 1966, dos astronautas de la Gemini 11 fotografiaron un objeto que parecía girar. Para el NORAD era el satélite soviético Proton 3. ¿Lo era?",
+  "seoDescription_en": "In 1966 two Gemini 11 astronauts photographed an object that seemed to tumble. NORAD said it was the Soviet satellite Proton 3. Was it?",
+  "year_start": 1966,
+  "country": "US",
+  "country_name": "Estados Unidos / órbita terrestre baja",
+  "flag": "🌍",
+  "location": {
+    "lat": 28.5,
+    "lng": -80.6,
+    "place": "Órbita terrestre (nave Gemini 11), sobre el Atlántico Sur",
+    "place_en": "Earth orbit (Gemini 11 spacecraft), over the South Atlantic",
+    "precision": "none"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "satelite",
+  "posterior": {
+    "mundano_natural": 0.8,
+    "humana_clasificada": 0.06,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.09
+  },
+  "probability": 12,
+  "summary": "El 13 de septiembre de 1966, los astronautas Pete Conrad y Richard Gordon vieron desde la Gemini 11 un objeto que parecía girar sobre sí mismo, y lo fotografiaron. A Conrad le pareció bastante cercano. Al día siguiente, el control de la misión anunció que era el satélite soviético Proton 3, a más de 450 kilómetros. A esa distancia habría salido como un punto, y las fotos muestran una forma con varias partes. Los cálculos de órbita posteriores lo alejan todavía más. El historiador espacial James Oberg sostuvo que era un aparato fabricado por el hombre, aunque reconoció que no podía probar cuál.",
+  "summary_en": "On September 13, 1966, astronauts Pete Conrad and Richard Gordon saw an object from Gemini 11 that seemed to be tumbling, and photographed it. Conrad thought it was fairly close. The next day, Mission Control announced that it was the Soviet satellite Proton 3, more than 450 km (280 miles) away. At that range it should have been a dot, yet the photos show a shape with several parts. Later orbital calculations put Proton 3 even farther off. Space historian James Oberg held that it was a man-made craft, though he admitted he could not prove which one.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "La Gemini 11 despegó el 12 de septiembre de 1966 con Charles «Pete» Conrad al mando y Richard Gordon como piloto. Al día siguiente, en su decimoctava vuelta a la Tierra, cruzaba el Atlántico Sur hacia el sur de África, con el Sol a punto de ponerse y sin contacto por radio.\n\nCuando la nave entró en el alcance de la estación de Tananarive, en Madagascar, Conrad contó lo que acababan de ver. La transcripción de la NASA lo recoge así: un «objeto grande» a su izquierda, que giraba «más o menos una vuelta por segundo». «Lo tuvimos a la vista, yo diría que bastante cerca de nosotros», añadió. No podía calcular la distancia sin saber el tamaño. Podía ser, dijo, cualquier cosa, desde su equipo portátil de soporte vital «hasta otra cosa». Y habían tomado fotos. En la versión que difundió la NASA ese día, y que cita el Informe Condon, la frase empieza con «teníamos un compañero de ala», como si otra nave volara en formación con ellos.\n\nEran tres, hechas con una cámara Hasselblad de gran angular. En la primera el objeto apenas se distingue. En las otras dos, muy ampliadas, se ven varias manchas blancas unidas o casi unidas, que cambian de posición de una foto a la siguiente. El resplandor que ocupa la derecha de cada imagen es una antena iluminada por el Sol.\n\nEl día 14, el comentarista de la misión leyó un informe del NORAD, el mando que rastrea lo que hay en órbita: el objeto era el satélite Proton 3. Como estaba a más de 450 kilómetros, advertía, era improbable que las fotos mostraran más que un punto de luz.\n\nConrad aceptó la identificación, aunque la distancia no le cuadraba. En el interrogatorio técnico posterior al vuelo contó que le habían hablado de 289 millas, unos 465 kilómetros. «No creí que estuviera tan lejos», dijo. Describió algo largo y cilíndrico, parecido a la segunda etapa de un cohete Titan, y le pareció ver la tobera de un motor. Supuso que era el cohete que los soviéticos habían dejado arriba junto al satélite.\n\nGordon fue más prudente años después. Al periodista Lloyd Mallan, que publicó su artículo en 1969, le dijo que era una luz brillante, amarilla anaranjada, en la que no se distinguía ninguna forma. Creyeron que giraba porque destellaba. Había aparecido por la izquierda, había cruzado por delante y se había perdido de vista por debajo de la nave.\n\nEl astrónomo Franklin Roach estudió el caso para el Informe Condon, la investigación sobre ovnis que pagó la Fuerza Aérea de Estados Unidos y que se publicó a fines de los años sesenta. Vio en las fotos «bastante más detalle que un simple punto de luz». Aun así, dio por buena la distancia del NORAD. De ahí dedujo que las manchas eran piezas separadas entre sí por más de un kilómetro: el Proton 3, quizá su cohete y otros dos componentes. Pero el cohete había caído el 21 de agosto, según el catálogo del astrónomo Jonathan McDowell.",
+  "whatHappened_en": "Gemini 11 lifted off on September 12, 1966, with Charles \"Pete\" Conrad in command and Richard Gordon as pilot. The next day, on its 18th trip around the Earth, it was crossing the South Atlantic toward southern Africa, with the Sun about to set and no radio contact.\n\nOnce the craft came within range of the Tananarive station in Madagascar, Conrad reported what they had just seen. The NASA transcript records a \"large object\" off to his left, \"tumbling at about one revolution per second.\" \"We had him in sight - I'd say fairly close to us,\" he went on. He could not judge the distance without knowing the size. It could have been anything, he said, \"from our ELSS to something else.\" The ELSS was their portable life-support pack. And they had taken pictures. In the version NASA put out that day, which the Condon Report quotes, he opens with \"we had a wingman flying wing on us,\" as if another craft were in formation with them.\n\nThere were three, shot with a wide-angle Hasselblad camera. In the first, the object can barely be made out. In the other two, greatly enlarged, there are several white blobs, joined or nearly joined, that change position from one photo to the next. The glare on the right of each picture is an antenna lit by the Sun.\n\nOn September 14, the mission commentator read out a report from NORAD, the command that tracks what is in orbit: the object was the satellite Proton 3. Since it was more than 450 km (280 miles) away, he warned, the photos were unlikely to show more than a point of light.\n\nConrad accepted the identification, though the distance did not sit right with him. In the technical debriefing after the flight, he said he had been told 289 miles, about 465 km. \"I didn't think it was that far away,\" he said. He described something long and cylindrical, like the second stage of a Titan rocket, and thought he could see an engine bell. He assumed it was the booster the Soviets had left up there with the satellite.\n\nGordon was more cautious in later years. He told journalist Lloyd Mallan, whose article came out in 1969, that it was a brilliant yellow-orange light with no shape they could make out. They thought it was tumbling because it flashed. It had come from the left, crossed in front of them and dropped out of sight below.\n\nAstronomer Franklin Roach studied the case for the Condon Report, the UFO study paid for by the U.S. Air Force and published in the late 1960s. He found that the photos showed \"considerably more detail than just a point of light.\" Even so, he accepted NORAD's distance. From that he worked out that the blobs were pieces more than a kilometer apart: Proton 3, possibly its booster and two other components. But the booster had come down on August 21, according to the catalog kept by astronomer Jonathan McDowell.",
+  "whyMatters": "Las fotos y la versión oficial no encajan. El físico Bruce Maccabee, que trabajaba para la Marina y era consultor de un grupo de investigación de ovnis, lo señaló en 1975. Un satélite de pocos metros, a 450 kilómetros, habría dejado en la película una marca cientos de veces más pequeña que la que se ve. Si el objeto medía unos diez metros, estaba más o menos a un kilómetro.\n\nLa siguiente pregunta era si el NORAD se había equivocado de distancia. James Oberg, ingeniero e historiador espacial, consiguió datos de seguimiento del Proton 3 y los compartió con Maccabee y con otro investigador, Brad Sparks. Maccabee calculó que el satélite pasaba entonces cerca de las islas Malvinas, a más de 5.000 kilómetros de la cápsula. La propia Tierra lo habría tapado.\n\nEn 1976 Oberg había defendido en una revista que el Proton 3 iba adelantado y pasó cerca. Al cruzar los datos, no pudo acercar las dos naves a menos de cinco o seis minutos de vuelo, lo que equivale a miles de kilómetros. En 1978 escribió que el objeto había resultado ser otro distinto del Proton 3. En 1996 volvió a inclinarse por el Proton 3: aquel método nunca se había puesto a prueba y no bastaba para descartar nada. Le dio al Proton 3 un 65 % de posibilidades, y un 30 % a otro satélite. Dijo haber repetido los cálculos con programas modernos, con otro resultado, pero no lo mostró.\n\nOberg veía además un parecido. Los astronautas describieron unos cohetes adosados alrededor del cuerpo del objeto, y el Proton 3 resultó tener allí paneles solares en punta. Esa descripción tiene un límite: cuando Conrad la dio, ya había leído que se trataba del Proton 3.\n\nLos dos bandos coincidían en algo más de lo que parece. Según Oberg, Sparks le contó que había hallado otro satélite estadounidense que pasó cerca, pero que no iba a publicar cuál. Oberg y los propios astronautas pensaban en un aparato fabricado por el hombre: brillaba como metal al sol y giraba sin gobierno, sin maniobrar. Maccabee dejó el caso abierto. También se ha propuesto un trozo de hielo o de basura junto a la ventanilla, porque las fotos no miden la distancia.\n\nEs una situación distinta de la de James McDivitt en la Gemini 4 [[gemini4-mcdivitt-1965]], un año antes. Allí hubo descripción y no quedó una foto útil. Aquí las fotos existen, y lo que falta es el nombre del objeto.",
+  "whyMatters_en": "The photos and the official story do not fit together. Physicist Bruce Maccabee, who worked for the Navy and advised a UFO research group, pointed this out in 1975. A satellite a few meters long, 450 km away, would have left a mark on the film hundreds of times smaller than the one we see. If the object was about ten meters (33 ft) long, it was roughly a kilometer away.\n\nThe next question was whether NORAD had the distance wrong. James Oberg, an engineer and space historian, obtained tracking data for Proton 3 and shared it with Maccabee and another researcher, Brad Sparks. Maccabee worked out that the satellite was then near the Falkland Islands, more than 5,000 km (3,100 miles) from the capsule. The Earth itself would have hidden it.\n\nIn 1976 Oberg had argued in a magazine that Proton 3 was running ahead of schedule and passed close by. When he matched the data, he could not bring the two craft closer than five or six minutes of flight, which means thousands of kilometers. In 1978 he wrote that the object had turned out to be something other than Proton 3. By 1996 he was leaning toward Proton 3 again: the method had never been tested and was not enough to rule anything out. He gave Proton 3 a 65% chance, and another satellite 30%. He said he had redone the work with modern software and got a different answer, but he did not show it.\n\nOberg also saw a resemblance. The astronauts described booster stages attached around the object's waist, and Proton 3 turned out to have pointed solar panels there. That description has its limits: by the time Conrad gave it, he had already read that this was Proton 3.\n\nThe two sides agreed on more than it seems. According to Oberg, Sparks told him he had found another U.S. satellite that passed close by, but that he was not going to publish which one. Oberg and the astronauts themselves thought of something man-made: it shone like metal in the sun and tumbled freely, without maneuvering. Maccabee left the case open. Others have suggested a piece of ice or trash just outside the window, since the photos cannot measure distance.\n\nIt is a different situation from James McDivitt's sighting on Gemini 4 [[gemini4-mcdivitt-1965]], a year earlier. There, a description survived but no useful photo did. Here the photos exist, and what is missing is the object's name.",
+  "evidence": [
+    "Transcripción de la NASA (p. 106, 27 horas, 52 minutos y 31 segundos de vuelo): Conrad informa de un «objeto grande» que gira a una vuelta por segundo, bastante cerca, y de que tomaron fotos",
+    "Tres fotos catalogadas por la NASA: S66-54659, S66-54660 y S66-54661. El Informe Condon publicó ampliadas las dos últimas (láminas 17 y 18)",
+    "Hora: Conrad situó las fotos a las 27 horas y 43 minutos de vuelo, las 18:25 GMT del 13 de septiembre. La primera hoja de identificación decía 25 horas y 47 minutos, vuelta 16, y se corrigió. El 21 de septiembre, Conrad vio las fotos ampliadas y confirmó que ese era el objeto",
+    "Informe del NORAD leído el 14 de septiembre: el objeto era el Proton 3, a más de 450 kilómetros. Según Oberg, el capitán del NORAD Steve Pease dijo en 1975, en un congreso sobre ovnis, que las computadoras del mando mostraron después un paso cercano",
+    "Informe Condon: la tabla del Proton 3 daba por caído el 21 de agosto el cohete que lo acompañaba. El catálogo de Jonathan McDowell da la misma fecha y registra que el satélite reentró el 16 de septiembre",
+    "Medidas de Maccabee: las manchas ocupan 0,25 y 0,37 milímetros de película, con un objetivo de 38 milímetros",
+    "Según un cálculo hecho para este caso con los datos orbitales que publicó Maccabee, las dos naves estaban separadas por al menos unos 4.800 kilómetros entre las 18:24 y las 18:30 GMT, con la Tierra de por medio. Él dio 5.100 kilómetros medidos sobre un mapa plano y 6.150 por cálculo, pero las posiciones que publicó dan unos 5.200"
+  ],
+  "evidence_en": [
+    "NASA transcript (p. 106, 27 hours, 52 minutes and 31 seconds into the flight): Conrad reports a \"large object\" turning once per second, fairly close, and says they took pictures",
+    "Three photos cataloged by NASA: S66-54659, S66-54660 and S66-54661. The Condon Report published enlargements of the last two (plates 17 and 18)",
+    "Time: Conrad put the photos at 27 hours and 43 minutes into the flight, 18:25 GMT on September 13. The first identification sheet said 25 hours and 47 minutes, revolution 16, and was corrected. On September 21, Conrad looked at enlargements of the photos and confirmed that this was the object",
+    "NORAD report read out on September 14: the object was Proton 3, more than 450 km away. According to Oberg, NORAD Captain Steve Pease said at a UFO conference in 1975 that the command's computers later showed a close pass",
+    "Condon Report: its Proton 3 table listed the accompanying booster as having come down on August 21. Jonathan McDowell's catalog gives the same date and records that the satellite reentered on September 16",
+    "Maccabee's measurements: the blobs span 0.25 and 0.37 millimeters of film, shot with a 38-millimeter lens",
+    "By a calculation made for this case from the orbital data Maccabee published, the two craft were at least about 4,800 km apart between 18:24 and 18:30 GMT, with the Earth in between. He gave 5,100 km measured on a flat map and 6,150 by calculation, but the positions he published work out to about 5,200"
+  ],
+  "documents": [
+    {
+      "role": "prueba",
+      "lead": true,
+      "src": "/pursue/gemini11-proton3-1966-portada.jpg",
+      "type": "image",
+      "title": "El objeto, muy ampliado, en la foto S66-54661",
+      "title_en": "The object, greatly enlarged, in photo S66-54661",
+      "description": "Recorte ampliado siete veces de la tercera foto. En el cuadro completo el objeto es un punto cerca del centro.",
+      "description_en": "Crop of the third photo, enlarged seven times. In the full frame the object is a dot near the center.",
+      "source": "NASA, copia de The Black Vault",
+      "source_en": "NASA, copy from The Black Vault",
+      "license": "Dominio público (NASA)",
+      "fallbackUrl": "https://www.theblackvault.com/documentarchive/the-gemini-xi-ufo-audio-transcript-and-photos/"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/gemini11-proton3-1966-transcripcion.jpg",
+      "type": "image",
+      "title": "Conrad informa del objeto: transcripción de la misión, p. 106",
+      "title_en": "Conrad reports the object: mission transcript, p. 106",
+      "description": "Página de la transcripción de las comunicaciones con la Gemini 11, entonces confidencial. «C» es el comandante, Conrad, y «CC» el control en Houston.",
+      "description_en": "Page from the transcript of communications with Gemini 11, then confidential. \"C\" is the command pilot, Conrad, and \"CC\" is Houston.",
+      "source": "NASA, copia de The Black Vault",
+      "source_en": "NASA, copy from The Black Vault",
+      "license": "Dominio público (NASA)",
+      "fallbackUrl": "https://www.theblackvault.com/documentarchive/the-gemini-xi-ufo-audio-transcript-and-photos/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Black Vault, «The Gemini XI UFO – Audio Transcript and Photos», 12 de octubre de 2021",
+      "name_en": "The Black Vault, \"The Gemini XI UFO – Audio Transcript and Photos,\" October 12, 2021",
+      "url": "https://www.theblackvault.com/documentarchive/the-gemini-xi-ufo-audio-transcript-and-photos/",
+      "note": "Página 106 de la transcripción de la NASA y las tres fotos en alta resolución.",
+      "note_en": "Page 106 of the NASA transcript and the three photos in high resolution."
+    },
+    {
+      "name": "Franklin Roach, «Visual Observations Made by U.S. Astronauts», Informe Condon, sección III, capítulo 6",
+      "name_en": "Franklin Roach, \"Visual Observations Made by U.S. Astronauts,\" Condon Report, Section III, Chapter 6",
+      "url": "https://files.ncas.org/condon/text/s3chap06.htm",
+      "note": "Páginas 298 y 299: anuncio del NORAD, datos del Proton 3 y lectura de las fotos.",
+      "note_en": "Pages 298 and 299: the NORAD announcement, data on Proton 3 and the reading of the photos."
+    },
+    {
+      "name": "Bruce Maccabee, «The Gemini 11 UFO Sighting and Photographic Analysis», agosto de 2000",
+      "name_en": "Bruce Maccabee, \"The Gemini 11 UFO Sighting and Photographic Analysis,\" August 2000",
+      "url": "https://www.theblackvault.com/documentarchive/wp-content/uploads/2021/10/Gemini-11-UFO.pdf",
+      "note": "Reúne sus artículos de 1975 y 1977, los cálculos de órbita y las palabras de los astronautas en el interrogatorio técnico y ante Lloyd Mallan.",
+      "note_en": "Brings together his 1975 and 1977 papers, the orbital calculations, and the astronauts' words in the technical debriefing and to Lloyd Mallan."
+    },
+    {
+      "name": "James Oberg, mensaje sobre el objeto de la Gemini 11, 7 de abril de 1996",
+      "name_en": "James Oberg, message on the Gemini 11 object, April 7, 1996",
+      "url": "https://www.yarchive.net/space/politics/ufo_gemini11.html",
+      "note": "Mensaje en foros de internet: porcentajes, dudas sobre el método y lo que le dijo Sparks.",
+      "note_en": "Post to internet newsgroups: his odds, doubts about the method and what Sparks told him."
+    },
+    {
+      "name": "James Oberg, «Astronaut “UFO” Sightings», The Skeptical Inquirer, otoño de 1978",
+      "name_en": "James Oberg, \"Astronaut 'UFO' Sightings,\" The Skeptical Inquirer, Fall 1978",
+      "url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1978/10/22165459/p41.pdf",
+      "note": "Dice que el objeto no era el Proton 3, sino otro satélite.",
+      "note_en": "Says the object was not Proton 3 but some other satellite."
+    },
+    {
+      "name": "Jonathan McDowell, General Catalog of Artificial Space Objects",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "Fechas de reentrada del Proton 3 y de su cohete.",
+      "note_en": "Reentry dates of Proton 3 and its booster."
+    },
+    {
+      "name": "Metabunk, «Rotating object far from Gemini XI spacecraft?», noviembre de 2022",
+      "name_en": "Metabunk, \"Rotating object far from Gemini XI spacecraft?\" November 2022",
+      "url": "https://www.metabunk.org/threads/rotating-object-far-from-gemini-xi-spacecraft.12755/",
+      "note": "Foro donde se propone hielo o basura cerca de la nave.",
+      "note_en": "Forum thread that suggests ice or trash close to the craft."
+    }
+  ],
+  "classBasis": {
+    "es": "James Oberg (1996), tras hablar con los dos astronautas: un aparato fabricado por el hombre, por la órbita, la velocidad y el giro libre. Da un 65 % al Proton 3, la identificación del NORAD, y un 30 % a otro satélite. En contra del Proton 3, los cálculos de Bruce Maccabee lo sitúan a miles de kilómetros y tapado por la Tierra, y el propio Oberg escribió en 1978 que era otro objeto. En contra de un satélite sin identificar, Maccabee objeta que el NORAD habría debido detectarlo. La clase se apoya en que fuera un objeto artificial, sin decir cuál.",
+    "en": "James Oberg (1996), after talking with both astronauts: something man-made, given its orbit, speed and free tumbling. He gives Proton 3, NORAD's identification, 65%, and another satellite 30%. Against Proton 3, Bruce Maccabee's calculations put it thousands of kilometers away and hidden by the Earth, and Oberg himself wrote in 1978 that it was some other object. Against an unidentified satellite, Maccabee objects that NORAD should have spotted it. The class rests on the object being man-made, without saying which one.",
+    "source": "James Oberg, mensaje sobre el objeto de la Gemini 11, 7 de abril de 1996",
+    "source_en": "James Oberg, message on the Gemini 11 object, April 7, 1996",
+    "url": "https://www.yarchive.net/space/politics/ufo_gemini11.html"
+  },
+  "evidenceReviewed": "2026-12-31"
+}
