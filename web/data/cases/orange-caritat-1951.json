@@ -80,16 +80,17 @@
       "source_en": "GEIPAN (CNES), file “PV AERO (1951208633)” · © CNES"
     },
     {
-      "src": "/pursue/orange-caritat-1951-esquema.png",
-      "src_en": "/pursue/orange-caritat-1951-esquema-en.png",
+      "src": "/pursue/orange-caritat-1951-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos pilotos persiguieron un objeto plateado que subió y se alejó",
-      "title_en": "Illustration · Two pilots chased a silver object that climbed and drew away",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · dos Vampire persiguen el objeto plateado hacia el Pelvoux",
+      "title_en": "Recreation · two Vampires chase the silvery object toward the Pelvoux",
+      "description": "Los Alpes son de una foto aérea de 1931; los aviones y el objeto están modelados según el relato de los pilotos.",
+      "description_en": "The Alps are from a 1931 aerial photo; the aircraft and the object are modeled on the pilots' account.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Walter Mittelholzer, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Walter Mittelholzer, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Dent_du_Geant,_Mont_Pelvoux_v._N._O.-Inlandflüge-LBS_MH01-006472.tif"
     }
   ],
   "classBasis": {

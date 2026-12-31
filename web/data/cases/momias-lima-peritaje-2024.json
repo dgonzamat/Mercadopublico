@@ -69,15 +69,15 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/momias-lima-peritaje-2024-esquema.png",
+      "src": "/pursue/momias-lima-peritaje-2024-recreacion.webp",
       "type": "image",
-      "title": "Ilustración · los materiales de los muñecos, según el peritaje",
-      "title_en": "Illustration · what the dolls were made of, according to the forensic report",
-      "description": "Un cráneo de mamífero, huesos de ave, pegamento y placas de metal en el pecho y el abdomen, según los peritos. Los muñecos medían unos 60 cm; la posición de cada pieza es aproximada, y el dibujo no copia las radiografías. Dibujo hecho con código para este sitio; no es un registro del suceso.",
-      "description_en": "A mammal skull, bird bones, glue and metal plates in the chest and abdomen, according to the forensic experts. The dolls were about 60 cm (two feet) tall; the position of each part is approximate, and the drawing does not copy the X-rays. Drawn with code for this site; it is not a record of the event.",
-      "source": "Dibujo de UAP Codex con datos de: Andina (12 de enero de 2024) y Global News (15 de enero de 2024)",
-      "source_en": "UAP Codex drawing, based on: Andina (January 12, 2024) and Global News (January 15, 2024)"
+      "role": "contexto",
+      "title": "Recreación · dos especialistas examinan las figuras halladas en la caja",
+      "title_en": "Recreation · two specialists examine the figures found in the box",
+      "description": "El recinto es una panorámica libre de Poly Haven (Empty Warehouse 01, CC0), no el lugar del suceso. No calca las fotos del Ministerio de Cultura y las personas no son retratos.",
+      "description_en": "The building is a free Poly Haven panorama (Empty Warehouse 01, CC0), not the place of the event. It does not trace the Ministry of Culture's photos, and the people are not portraits.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [

@@ -101,16 +101,17 @@
       "source": "George P. Hansen, tricksterbook.com (1993)"
     },
     {
-      "src": "/pursue/napolitano-brooklyn-1989-esquema.png",
-      "src_en": "/pursue/napolitano-brooklyn-1989-esquema-en.png",
+      "src": "/pursue/napolitano-brooklyn-1989-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el edificio, el puente y el haz de luz del relato",
-      "title_en": "Illustration · the building, the bridge and the beam of light in the story",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el haz de luz ante el edificio, junto al Puente de Brooklyn",
+      "title_en": "Recreation · the beam of light at the building, by the Brooklyn Bridge",
+      "description": "El puente es de una foto nocturna de 2005. El edificio y la forma de la nave son una suposición a partir del relato.",
+      "description_en": "The bridge is from a 2005 night photo. The building and the shape of the craft are assumptions based on the account.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Andrew Choy, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Andrew Choy, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_at_Night.jpg"
     }
   ],
   "classBasis": {

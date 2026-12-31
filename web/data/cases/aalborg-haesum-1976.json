@@ -107,16 +107,15 @@
       "description_en": "The four official pages on the case in the Danish Tactical Air Command archive. The first two are the military questionnaire on the event, handwritten in Danish and marked \"OP-2\" for the FTK section that received it: time, angles, the light seen from the Aalborg wing operations office, and the three later lights (pp. 194-195 of the archive). The third is the FTK's letter to SUFOI of June 8, 1983, which puts the phenomenon down \"probably\" to a meteor and says the F-104s were not involved (p. 191). The fourth, dated September 8, 1983, declines to expand on that answer (p. 185). Most names are blacked out in the original; grayscale copy."
     },
     {
-      "src": "/pursue/aalborg-haesum-1976-esquema.png",
-      "src_en": "/pursue/aalborg-haesum-1976-esquema-en.png",
+      "src": "/pursue/aalborg-haesum-1976-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Una familia danesa vio subir una luz blanca y avisó a la base aérea",
-      "title_en": "Illustration · A Danish family saw a white light rise and called the air base",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la familia de Hæsum sigue las tres luces mientras el padre llama a la base",
+      "title_en": "Recreation · the Hæsum family follows the three lights while the father calls the base",
+      "description": "El paisaje es una panorámica libre de Poly Haven (Lythwood Field, CC0), no el lugar del suceso. La casa es una suposición y las personas no son retratos.",
+      "description_en": "The landscape is a free Poly Haven panorama (Lythwood Field, CC0), not the place of the event. The house is an assumption and the people are not portraits.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "evidenceReviewed": "2026-11-18"
