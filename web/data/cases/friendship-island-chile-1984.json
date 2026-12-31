@@ -96,16 +96,17 @@
   "evidenceReviewed": "2026-10-04",
   "documents": [
     {
-      "src": "/pursue/friendship-island-chile-1984-esquema.png",
-      "src_en": "/pursue/friendship-island-chile-1984-esquema-en.png",
+      "src": "/pursue/friendship-island-chile-1984-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la radio, el barco y la isla del relato",
-      "title_en": "Illustration · the radio, the boat and the island in the story",
-      "description": "Nunca hubo pruebas verificables de la comunidad ni de la embarcación. El paisaje es esquemático.",
-      "description_en": "There was never verifiable proof of the community or the boat. The landscape is schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Un radioaficionado y la embarcación blanca que se asoció a «Friendship»",
+      "title_en": "Recreation · A radio amateur and the white vessel linked to “Friendship”",
+      "description": "El dibujo reúne en una escena dos partes del relato. El paisaje es el fiordo Comau; ninguna versión fijó la ubicación de la isla.",
+      "description_en": "The drawing brings two parts of the story into one scene. The landscape is the Comau Fjord; no version ever fixed the island’s location.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Sam Beebe, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Sam Beebe, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fiordo_Comau.jpg"
     }
   ]
 }
