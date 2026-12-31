@@ -115,16 +115,17 @@
       "description_en": "Verbatim transcript, in Japanese and taken from the Diet minutes search system (kokkai.ndl.go.jp), of the four parliamentary statements on the Genkai incident. On April 8, 2026, in the Cabinet Committee of the House of Representatives, Representative Hasegawa asked about protecting nuclear plants against drones and mentioned the bill that widens the no-fly zone around them from 300 meters to one kilometer (statement 204); Minister Akama answered that Saga police were still investigating and that, although a drone could not be ruled out, the most likely explanation was an aircraft mistaken for a drone (205). On June 16, in the Cabinet Committee of the House of Councillors, Senator Tetsuya Kubota asked about the case (75), and the National Police Agency's representative, Ishikawa, described the aircraft-like light pattern, the aircraft flying and circling in the area, the training of guards to tell drones from aircraft at night, and that no similar incident had occurred since (76). Two pages."
     },
     {
-      "src": "/pursue/genkai-nuclear-2025-esquema.png",
-      "src_en": "/pursue/genkai-nuclear-2025-esquema-en.png",
+      "src": "/pursue/genkai-nuclear-2025-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · las tres luces sobre la central de Genkai",
-      "title_en": "Illustration · the three lights over the Genkai plant",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Los cuatro guardias y las tres luces sobre la central de Genkai",
+      "title_en": "Recreation · The four guards and the three lights over the Genkai plant",
+      "description": "La central aparece como era en 2007, vista desde un lugar distinto de la puerta principal.",
+      "description_en": "The plant is shown as it was in 2007, seen from a spot other than the main gate.",
+      "source": "Dibujo de UAP Codex a partir de una foto de KEI, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by KEI, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:GenkaiNuclearPowerPlant.JPG"
     }
   ],
   "classBasis": {

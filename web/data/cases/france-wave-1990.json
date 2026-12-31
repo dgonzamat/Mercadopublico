@@ -109,16 +109,17 @@
       "source": "GEIPAN · Centre national d'études spatiales (CNES)"
     },
     {
-      "src": "/pursue/france-wave-1990-esquema.png",
-      "src_en": "/pursue/france-wave-1990-esquema-en.png",
+      "src": "/pursue/france-wave-1990-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Francia vio pasar un «triángulo»: eran restos de un cohete al reentrar",
-      "title_en": "Illustration · France saw a “triangle” go by: it was a rocket stage reentering",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El triángulo de luces y la bola blanca, como los describieron muchos testigos",
+      "title_en": "Recreation · The triangle of lights and the white ball, as many witnesses described them",
+      "description": "El lugar es Gien, en Loiret, uno de los departamentos con más actas de gendarmería; el dibujo no recoge un testimonio concreto. La ciudad aparece como es hoy.",
+      "description_en": "The place is Gien, in Loiret, one of the departments with the most gendarmerie reports; the drawing does not follow any single account. The town is shown as it is today.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Daniel Jolivet, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Daniel Jolivet, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Gien_(Loiret)_(53168199811).jpg"
     }
   ],
   "misidSubtype": "espacial",
