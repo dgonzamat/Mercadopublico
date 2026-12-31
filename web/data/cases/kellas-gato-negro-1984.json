@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/kellas-gato-negro-1984-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · la pareja de gatos negros que vio Tomas Christie",
+      "title_en": "Recreation · the pair of black cats Tomas Christie saw",
+      "description": "La foto de base muestra un gato doméstico negro en Rusia, no un gato de Kellas ni la orilla del Lossie. Se añadieron el segundo animal y los pelos blancos que describe la ficha.",
+      "description_en": "The base photo shows a black domestic cat in Russia, not a Kellas cat or the bank of the Lossie. The second animal and the white hairs described in the case were added.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Egor Plenkin, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Egor Plenkin, Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Little_panther_(54448258801).jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/kellas-gato-negro-1984-aberdeen.jpg",
