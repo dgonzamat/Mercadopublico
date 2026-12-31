@@ -21,8 +21,8 @@ def lisboa():
     n=nubes(h,w,6,(220,90,40));G=G**1.2*.42*(1-cielo)+cielo*(.12+.16*np.clip(y/(h*.62),0,1)+.06*n)
     X,Y=560,330;t=np.clip((x-X)/-430.,0,1);cy=Y-250*t**.8;an=14+80*t+20*np.sin(t*17)*t;z=np.exp(-((y-cy)/an)**2)*(x<X)*np.clip(1-t,0,1)**.6;q=nubes(h,w,12,(60,26,12,6));q=(q-q.min())/(q.max()-q.min());z=np.clip(z*2.2*np.clip(q-.22,0,1)**.8*(.45+.55*t+.3),0,1);G=G+(1-G)*.66*z
     G=brillo(G,X,Y,26,1.,2.1);G=G+(1-G)*.10*np.exp(-(((x-X)/420)**2+((y-h*.68)/90)**2))*(1-cielo)
-    g=np.asarray(Image.open(H+'recortes/bmw.png').convert('RGBA'),float)/255;g=g[...,:3]@[.3,.59,.11];a=nd.binary_closing(g>.035,iterations=5);a=nd.binary_fill_holes(a);lb,n_=nd.label(a);a=lb==(1+np.argmax(nd.sum(a,lb,range(1,n_+1))));a=nd.gaussian_filter(a.astype(float),1.)
-    pon2(G,(np.clip(g*.62+.05,0,1),a),650,h*.80,300);guarda(G[60:],'lisboa')
+    G[728:868,814:1087]=.17+.03*nubes(h,w,9,(60,20))[728:868,814:1087]      # letrero en blanco
+    q,a=png('clio');t=np.linspace(0,1,q.shape[0])[:,None];G=brillo(G,590,h*.80+25,4,.5,2.);pon2(G,(np.clip(q*.55+.04,0,1),a),610,h*.785,300);guarda(G[60:],'lisboa')
 def berwyn():
     G=leeh(H+'fotos/ber2.jpg');h,w=G.shape;y,x=np.mgrid[0:h,0:w]
     c=np.interp(np.arange(w),[0,200,530,756,1139,1454,1600],[330,350,399,407,432,471,487])[None]
@@ -30,8 +30,9 @@ def berwyn():
     G=G**1.3*(.26*(1-.68*np.exp(-((y-c-60)/95)**2)))*(1-cielo)+cielo*(.10+.10*n)
     G=brillo(G,660,335,19,1.,2.9)
     for a,b,k in((470,450,7),(545,480,6),(800,455,7),(868,490,6),(925,462,5),(730,500,5)):G=brillo(G,a,b,k*.9,.95,3.4)
-    f=np.zeros_like(G);cv2.fillPoly(f,[np.int32([[985,800],[1035,800],[1010,640],[760,650]])],1.);G=G+(1-G)*.13*nd.gaussian_filter(f,18)
-    pon2(G,'auto_gales',1030,840,250,k=.42)
+    f=np.zeros_like(G);cv2.fillPoly(f,[np.int32([[1242,872],[1242,892],[1560,880],[1560,800]])],1.);G=G+(1-G)*.13*nd.gaussian_filter(f,18)
+    z=G[790:865,890:1040];G[790:865,890:1040]=np.minimum(z,np.median(z)*1.15);q,a=png('morris');pon2(G,(np.clip(q*.40,0,1),a),1090,865,330)
+    G=brillo(G,1238,866,5,1.,2.6);G=brillo(G,1192,870,5,1.,2.6)
     g=np.asarray(Image.open(H+'recortes/enf.png').convert('RGBA'),float)/255;pon2(G,(np.clip(g[...,:3]@[.3,.59,.11]*.62,0,1),g[...,3]),640,880,235)
     k=np.zeros_like(G);cv2.fillPoly(k,[np.int32([[550,868],[668,868],[684,1040],[532,1046]])],1.);k=nd.gaussian_filter(k,1.2);G=G*(1-k)+k*(.17+.05*np.cos((x-608)/11.)*np.clip((y-880)/150,0,1)+.05*np.clip((x-608)/70,-1,1));guarda(G[90:],'berwyn')
 if __name__=='__main__':
