@@ -1,0 +1,160 @@
+{
+ "id": "mochila-propulsora-los-angeles-2020",
+ "num": 914,
+ "name": "Los Ángeles · pilotos ven un «hombre con mochila propulsora»",
+ "name_en": "Los Angeles · airline pilots report a \"guy in a jetpack\"",
+ "seoTitle": "El hombre de la mochila propulsora de Los Ángeles, 2020",
+ "seoTitle_en": "The Los Angeles jetpack man, 2020: what the FBI files say",
+ "seoDescription": "Pilotos que aterrizaban en Los Ángeles avisaron de un hombre volando con una mochila propulsora. El FBI investigó y en 2021 apuntó a globos con forma humana.",
+ "seoDescription_en": "Pilots landing in Los Angeles in 2020 reported a man flying with a jetpack. The FBI investigated and in 2021 pointed to balloons as a working theory.",
+ "year_start": 2020,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 33.96,
+  "lng": -118.2,
+  "place": "Aproximación este al aeropuerto de Los Ángeles, California",
+  "place_en": "Eastern approach to Los Angeles International Airport, California",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.9,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.07
+ },
+ "probability": 8,
+ "summary": "El 30 de agosto de 2020, los pilotos de un avión de American Airlines que iba a aterrizar en Los Ángeles avisaron por radio de que habían pasado junto a «un tipo con una mochila propulsora», a unos 900 metros de altura. Por la misma frecuencia, un piloto de SkyWest dijo haberlo visto también. El radar no mostró nada. El FBI abrió un caso y, hasta 2021, reunió más avisos parecidos. Al capitán le enseñaron el video de un maniquí a control remoto y contestó que probablemente era eso. En noviembre de 2021 el FBI dijo que quizá eran globos: un helicóptero de la policía había filmado uno con forma humana.",
+ "summary_en": "On August 30, 2020, the pilots of an American Airlines plane about to land in Los Angeles radioed that they had just passed \"a guy in a jetpack\" at about 3,000 feet. On the same frequency, a SkyWest pilot said he had seen it too. Radar showed nothing. The FBI opened a case and gathered more reports like it through 2021. Agents showed the captain a video of a remote-controlled flying mannequin, and he answered that it was probably that. In November 2021 the FBI said the pilots might have seen balloons: a police helicopter had filmed one in human shape.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/mochila-propulsora-los-angeles-2020-portada.jpg",
+   "type": "image",
+   "title": "Apertura del caso del FBI, 2 de septiembre de 2020",
+   "title_en": "The FBI opens its case, September 2, 2020",
+   "description": "Resumen del primer aviso, escrito tres días después. El FBI entregó la página con los nombres tapados.",
+   "description_en": "Summary of the first report, written three days later. The FBI released the page with names covered.",
+   "source": "FBI, expediente 164B-LA-3313857, entrega 1502002-001",
+   "source_en": "FBI, file 164B-LA-3313857, release 1502002-001",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/mochila-propulsora-los-angeles-2020-expediente.pdf",
+   "type": "pdf",
+   "title": "El parte de la torre y las entrevistas del FBI",
+   "title_en": "The air traffic report and the FBI interviews",
+   "description": "Diecisiete páginas escogidas. Parte del control aéreo del 30 de agosto (pp. 1 a 3), apertura del caso (p. 4), entrevistas al capitán (pp. 5 a 8) y al copiloto de American (pp. 9 a 11), a los capitanes de China Airlines (pp. 12 y 13) y SkyWest (p. 14), a la instructora de vuelo que grabó un video (p. 15) y al capitán de Kalitta (pp. 16 y 17). Los nombres venían tapados.",
+   "description_en": "Seventeen selected pages. Air traffic report of August 30 (pp. 1 to 3), opening of the case (p. 4), interviews with the American captain (pp. 5 to 8) and first officer (pp. 9 to 11), the China Airlines captain (pp. 12 and 13), the SkyWest captain (p. 14), the flight instructor who shot a video (p. 15) and the Kalitta captain (pp. 16 and 17). Names were already covered.",
+   "source": "FAA (solicitud 2021-000825) y FBI (entrega 1502002-001), publicados por The Black Vault",
+   "source_en": "FAA (request 2021-000825) and FBI (release 1502002-001), published by The Black Vault",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://documents2.theblackvault.com/documents/fbifiles/1502002-001.pdf"
+  }
+ ],
+ "whatHappened": "El domingo 30 de agosto de 2020, a las 18:35, el vuelo 1997 de American Airlines bajaba hacia el aeropuerto de Los Ángeles. Venía de Filadelfia y estaba a unos 16 kilómetros de la pista y a 3.200 pies (975 metros). Un piloto avisó al control: acababan de pasar junto a «un tipo con una mochila propulsora». Lo situó a la izquierda, a unos 270 metros y a la misma altura. Un piloto de SkyWest dijo por radio que también acababa de verlo. El parte del control atribuyó ese segundo aviso al vuelo 23 de JetBlue, pero la empresa contestó que su tripulación no había visto nada.\n\nEl FBI habló con los dos pilotos de American el 1 y el 2 de septiembre. El capitán pensó primero en un globo, un dron o un paracaídas. Al acercarse exclamó: «Es un tipo». Lo tuvo a la vista unos diez segundos, de pie e inmóvil, con botas negras, traje o chaqueta naranja, casco blanco y mochila. El copiloto creyó verlo entre 30 segundos y un minuto. Describió un traje negro, un casco plateado y ninguna mochila a la vista. Ninguno notó hélices ni gases de escape.\n\nLos agentes les mandaron el video de un maniquí de tamaño real que vuela con hélices a control remoto. El capitán respondió que la postura era «una coincidencia exacta» y que no podía descartar las hélices. Añadió que la figura no había saludado ni movido la cabeza, y que probablemente era eso. El copiloto admitió la posibilidad, aunque lo suyo le había parecido más firme.\n\nLa autoridad de aviación, la FAA, revisó el radar y no halló rastro del objeto. También llamó a David Mayman, piloto de pruebas de la empresa local Jetpack Aviation. Mayman dijo que sus aparatos llevaban meses sin volar y que no creía que ningún operador pudiera subir a 3.000 pies y mantenerse allí.\n\nLa noticia dio la vuelta al mundo y llegaron más avisos. El 14 de octubre lo dio un avión de China Airlines, a unos 6.000 pies. Su capitán vio el objeto dos segundos y dijo al FBI que, pensándolo bien, no tenía forma ni tamaño de persona. Había hablado de mochila propulsora porque recordaba el caso de agosto. El 20 de octubre, un capitán de SkyWest vio a un hombre inmóvil sobre su avión, cerca del letrero de Hollywood, y aseguró que no era un globo. Su copiloto no lo vio.\n\nEl 6 de noviembre, un piloto de helicópteros de la policía de Los Ángeles escribió al FBI. La víspera, una de sus tripulaciones se había topado con un globo a unos 2.500 pies, al norte de Century City. La policía pensaba que podía ser lo que veían los aviones. Adjuntaba una foto y un video. «¡Misterio resuelto!», escribió alguien al reenviar el correo. El globo parecía ser Jack Skellington, el esqueleto de la película El extraño mundo de Jack.\n\nEl 16 de diciembre, una instructora de vuelo filmó una figura sobre el mar, cerca de Palos Verdes. Los agentes le enseñaron el video de la policía, y ella dijo que aquel globo volaba de forma idéntica a su objeto. Hubo otros dos avisos en 2021. El último de ellos fue el del capitán de un carguero de Kalitta Air, el 28 de julio: algo rojizo, de entre metro y medio y dos metros.\n\nEn noviembre de 2021, la cadena NBC Los Angeles publicó las imágenes del helicóptero. El FBI respondió que ninguno de los avisos se había verificado y que «una hipótesis de trabajo es que los pilotos podrían haber visto globos». La investigación seguía abierta. En junio de 2022 otro piloto dio un aviso parecido.",
+ "whatHappened_en": "At 6:35 p.m. on Sunday, August 30, 2020, American Airlines Flight 1997 was descending toward Los Angeles International Airport. It had come from Philadelphia and was about 10 miles from the runway, at 3,200 feet. One of the pilots told air traffic control that they had just passed \"a guy in a jetpack.\" He placed the figure to the left, about 300 yards away and at the same altitude. A SkyWest pilot said on the radio that he had just seen him too. The air traffic report credited that second sighting to JetBlue Flight 23, but the airline replied that its crew had seen nothing.\n\nThe FBI spoke with both American pilots on September 1 and 2. The captain first thought of a balloon, a drone or a parachute. As the plane got closer, he exclaimed, \"That's a dude.\" He had it in view for about ten seconds, upright and still, with black boots, an orange suit or jacket, a white helmet and a backpack. The first officer thought he saw it for 30 seconds to a minute. He described a black jumpsuit, a silver helmet and no visible backpack. Neither noticed propellers or exhaust.\n\nAgents sent them a video of a life-size mannequin that flies on propellers by remote control. The captain replied that the stance was \"an exact match\" and that he could not rule out the propellers. He added that the figure had not waved or turned its head, and that it was probably that. The first officer allowed that it was possible, though what he saw had seemed steadier.\n\nThe Federal Aviation Administration (FAA) reviewed the radar data and found no trace of the object. It also called David Mayman, test pilot at the local company Jetpack Aviation. Mayman said its machines had not flown for months and that he did not believe any operator could climb to 3,000 feet and stay there.\n\nThe story went around the world, and more reports came in. On October 14 it was a China Airlines plane, at about 6,000 feet. Its captain saw the object for two seconds and told the FBI that, on reflection, it did not have the shape or size of a human. He had called it a jetpack because he remembered the August case. On October 20 a SkyWest captain saw a motionless man above his plane, near the Hollywood sign, and was confident it was not a balloon. His first officer did not see it.\n\nOn November 6 a helicopter pilot with the Los Angeles police wrote to the FBI. The day before, one of the unit's crews had come across a balloon at about 2,500 feet, north of Century City. The police thought it could well be what the airliners were seeing. He attached a photo and a video. \"Mystery solved!!\" someone wrote when forwarding the email. The balloon appeared to be Jack Skellington, the skeleton from the film \"The Nightmare Before Christmas.\"\n\nOn December 16 a flight instructor filmed a figure over the sea near Palos Verdes. Agents showed her the police video, and she said that balloon flew in a way that looked identical to her object. Two more reports followed in 2021. The later one came from the captain of a Kalitta Air cargo plane on July 28: something reddish, five to seven feet tall.\n\nIn November 2021 the station NBC Los Angeles published the helicopter images. The FBI answered that none of the sightings had been verified and that \"one working theory is that pilots might have seen balloons.\" The investigation remained open. In June 2022 another pilot made a similar report.",
+ "whyMatters": "El caso muestra cómo una frase de radio fija lo que ven los demás. En octubre de 2020, un agente de la FAA resumió las entrevistas del FBI. Solo daba crédito al primer aviso. Los pilotos posteriores hablaban de una mochila propulsora por radio, pero ante los agentes ya no podían confirmar qué habían visto. Ese resumen es anterior al del capitán de SkyWest, que sí mantuvo su relato.\n\nEl globo explica bien lo que más extrañó: una persona quieta en el aire. El viento en el aeropuerto era de 24 km/h, y el avión volaba a 333. Según un cálculo con esos datos del parte y de la entrevista, algo arrastrado por ese viento se movería unas catorce veces más despacio que el avión. Desde la cabina parecería inmóvil. Un juguete inflable tampoco hace ruido y puede dejar poco o ningún eco en el radar. Esa misma tarde, otro avión avisó de un grupo de globos de fiesta a unos 5.600 pies, según el audio del control.\n\nHay objeciones. El globo filmado apareció más de dos meses después del primer aviso, así que prueba que esos objetos volaban por allí, y no qué pasó el 30 de agosto. Los colores coinciden solo a medias: era blanco y negro, como el traje oscuro que describió el copiloto, pero varios testigos hablaron de rojo o naranja. El capitán de Kalitta encontró parecidos el tamaño y la forma, pero dijo que el reflejo del sol no bastaba para explicar el color.\n\nEl maniquí con hélices es la otra explicación convencional, y la que aceptó el capitán del primer vuelo. No se conoce quién pudo manejarlo. Una persona con una mochila propulsora real es lo menos probable. Los de la empresa de Mayman llevaban combustible para unos diez minutos, y ningún despegue ni aterrizaje quedó confirmado. El 28 de diciembre un desconocido telefoneó a la escuela de la instructora y dijo ser el hombre de la mochila de agosto, pero el expediente publicado no recoge ninguna prueba.\n\nEl segundo aviso parecía la gran corroboración, pero pesa menos de lo que se dijo. El parte lo atribuyó a JetBlue, y JetBlue lo desmintió: sus pilotos recibieron la alerta, miraron y no vieron nada. Queda la voz de un piloto de SkyWest en la grabación del control. En las páginas entregadas no figura una entrevista con él.\n\nEl FBI negó los papeles durante casi cuatro años y publicó 130 páginas de 250 en octubre de 2025. Los avisos de drones de Nueva Jersey en 2024 siguieron un camino parecido, con muchos relatos y pocas pruebas físicas [[mystery-drones-east-coast-2024]].",
+ "whyMatters_en": "The case shows how one phrase on the radio shapes what others see. In October 2020 an FAA agent summed up the FBI interviews. He gave credence only to the first report. Later pilots spoke of a jetpack on the radio, but when agents asked, they could no longer confirm what they had seen. That summary predates the SkyWest captain, who did stand by his account.\n\nA balloon explains the strangest part well: a person standing still in midair. The wind at the airport was 13 knots, and the plane was flying at 180. By a calculation from those figures in the report and the interview, something carried by that wind would move about fourteen times slower than the plane. From the cockpit it would seem motionless. An inflatable toy also makes no noise and may return little or no radar echo. That same evening another plane reported a cluster of party balloons at about 5,600 feet, according to the air traffic audio.\n\nThere are objections. The balloon on film turned up more than two months after the first report, so it proves that such objects were flying there, not what happened on August 30. The colors match only in part: it was black and white, like the dark suit the first officer described, but several witnesses spoke of red or orange. The Kalitta captain found the size and shape similar but said glare from the sun could not account for the color.\n\nThe mannequin with propellers is the other conventional explanation, and the one the captain of the first flight accepted. It is not known who might have flown it. A person wearing a real jetpack is the least likely option. The ones made by Mayman's company carried fuel for about ten minutes, and no takeoff or landing was ever confirmed. On December 28 a stranger phoned the instructor's flight school and said he was the jetpack man from August, but the released file records no proof.\n\nThe second report looked like strong corroboration, but it carries less weight than was claimed. The air traffic report credited it to JetBlue, and JetBlue denied it: its pilots got the warning, looked and saw nothing. What remains is the voice of a SkyWest pilot on the air traffic recording. The released pages contain no interview with him.\n\nThe FBI withheld its papers for nearly four years and released 130 of 250 pages in October 2025. The New Jersey drone reports of 2024 followed a similar path, with many accounts and little physical evidence [[mystery-drones-east-coast-2024]].",
+ "evidence": [
+  "Parte del control aéreo SCT-M-2020/08/30-0003 (pp. 1 a 3 del extracto): a las 01:35:38 GMT del 31 de agosto, American 1997, a 3.200 pies, dijo «we just passed a guy in a Jet Pack»; a las 01:36:06 anota lo mismo de JetBlue 23, a 5.100 pies y unas 10 millas detrás. JetBlue lo desmintió el 2 de septiembre: su tripulación «never saw anything». Ese día, el portavoz de la FAA oyó en el audio que quien decía haberlo visto era SkyWest.",
+  "Entrevistas al capitán de American, 1 y 2 de septiembre (pp. 5 a 8): «The stance is an exact match». Sobre si era una persona o un maniquí: «well, it didn't wave» y «the head did not turn». Estaba seguro del naranja y del casco blanco. El copiloto creyó, en cambio, que la figura seguía al avión con la cabeza, y dijo que no vio mochila porque la tenía de frente (p. 10).",
+  "Radar: la revisión de la FAA del 3 de septiembre dice que no apareció «either as a tentative track, or established as a valid track». El 9 de septiembre, el examen de los datos sin filtrar halló un par de ecos sueltos en la zona y ningún rastro que se pudiera seguir.",
+  "Correo del agente de la FAA Michael Bumberger, 16 de octubre de 2020: «The only creditable report was the first sighting». Según él, los pilotos de China Airlines negaron al principio haber hablado de una mochila propulsora, hasta que el FBI les recordó la grabación. Es un resumen de segunda mano; la entrevista al capitán no recoge esa negativa.",
+  "Dos personas que estaban en un patio el 30 de agosto, entre las 17:30 y las 18:30, contaron al FBI el 8 de octubre que vieron un objeto negro. Lo tomaron por un globo y después por una persona vestida de negro. El FBI tapó el lugar.",
+  "Fecha del globo de la policía: el correo del 6 de noviembre dice «Yesterday one of our crews ran into this balloon», es decir, el 5 de noviembre. El informe de la entrevista a la instructora (p. 15) escribe 5 de diciembre, una fecha posterior al propio correo.",
+  "Otros avisos del expediente: el 5 de septiembre, tres ocupantes de una avioneta a 11.500 pies vieron algo parecido a una moto de agua o una motocicleta con una luz roja; el 20 de septiembre, un piloto creyó ver un ave donde su pasajero vio un cilindro con dos piernas; el 13 de diciembre, tras un aviso de mochila propulsora, otros dos hablaron de un cuadricóptero rojo. El 9 de mayo de 2021, un alumno de vuelo dijo que lo suyo era «exactly the same» en forma que la foto que le enseñó el FBI, pero en rojo y negro.",
+  "Declaración del FBI, 2 de noviembre de 2021: «none of which have been verified. One working theory is that pilots might have seen balloons» (ABC7)."
+ ],
+ "evidence_en": [
+  "Air traffic report SCT-M-2020/08/30-0003 (pp. 1 to 3 of the extract): at 01:35:38 GMT on August 31, American 1997, at 3,200 feet, said \"we just passed a guy in a Jet Pack\"; at 01:36:06 it logs the same from JetBlue 23, at 5,100 feet and about 10 miles behind. JetBlue denied it on September 2: its crew \"never saw anything.\" That day the FAA spokesman, listening to the audio, heard SkyWest say it had seen the jetpack.",
+  "Interviews with the American captain, September 1 and 2 (pp. 5 to 8): \"The stance is an exact match.\" On whether it was a person or a mannequin: \"well, it didn't wave\" and \"the head did not turn.\" He was sure of the orange top and the white helmet. The first officer, by contrast, thought the figure followed the plane with its head, and said he saw no backpack because it was facing him (p. 10).",
+  "Radar: the FAA review of September 3 says it did not show up \"either as a tentative track, or established as a valid track.\" On September 9 a look at the unfiltered data found a couple of isolated echoes in the area and no target that could be tracked.",
+  "Email from FAA agent Michael Bumberger, October 16, 2020: \"The only creditable report was the first sighting.\" He says the China Airlines pilots at first denied having mentioned a jetpack, until the FBI reminded them of the recording. This is a secondhand summary; the captain's interview does not record that denial.",
+  "Two people in a backyard on August 30, between 5:30 and 6:30 p.m., told the FBI on October 8 that they had seen a black object. They took it for a balloon and then for a person dressed in black. The FBI covered the location.",
+  "Date of the police balloon: the email of November 6 says \"Yesterday one of our crews ran into this balloon,\" meaning November 5. The report of the instructor's interview (p. 15) gives December 5, a date later than the email itself.",
+  "Other reports in the file: on September 5 three people in a small plane at 11,500 feet saw something like a jet ski or a motorcycle with a red light; on September 20 a pilot thought he saw a bird where his passenger saw a cylinder with two legs; on December 13, after one jetpack report, two others described a red quadcopter. On May 9, 2021, a student pilot said what he saw was \"exactly the same\" in shape as the photo the FBI showed him, but in red and black.",
+  "FBI statement, November 2, 2021: \"none of which have been verified. One working theory is that pilots might have seen balloons\" (ABC7)."
+ ],
+ "sources": [
+  {
+   "name": "FBI, expediente 164B-LA-3313857, primera entrega (octubre de 2025), en The Black Vault",
+   "name_en": "FBI, file 164B-LA-3313857, first release (October 2025), at The Black Vault",
+   "url": "https://documents2.theblackvault.com/documents/fbifiles/1502002-001.pdf",
+   "note": "148 páginas con las entrevistas a los pilotos, el correo de la policía y los avisos del público. La carta anuncia que faltan documentos de otra agencia.",
+   "note_en": "148 pages with the pilot interviews, the police email and tips from the public. The letter says documents from another agency are still pending."
+  },
+  {
+   "name": "FAA, documentos sobre el aviso del 30 de agosto de 2020, en The Black Vault",
+   "name_en": "FAA, records on the August 30, 2020, report, at The Black Vault",
+   "url": "https://www.theblackvault.com/documentarchive/jetpack-sighting-over-los-angeles-international-airport-lax-august-30-2020/",
+   "note": "El parte del control aéreo y los correos internos sobre el radar, el video del maniquí y la llamada a Jetpack Aviation.",
+   "note_en": "The air traffic report and internal emails on the radar, the mannequin video and the call to Jetpack Aviation."
+  },
+  {
+   "name": "FAA, documentos sobre el aviso del 14 de octubre de 2020 (solicitud 2021-001423)",
+   "name_en": "FAA, records on the October 14, 2020, report (request 2021-001423)",
+   "url": "https://documents2.theblackvault.com/documents/faa/2021-001423.pdf",
+   "note": "Incluye el resumen del agente Bumberger. El radar sin filtrar tampoco dio un rastro concluyente.",
+   "note_en": "Includes Agent Bumberger's summary. The unfiltered radar gave no conclusive track either."
+  },
+  {
+   "name": "The Black Vault, entregas del FBI (octubre y diciembre de 2025)",
+   "name_en": "The Black Vault, FBI releases (October and December 2025)",
+   "url": "https://www.theblackvault.com/documentarchive/fbi-releases-lax-jetpack-case-files-pilot-interview-contradicts-jetpack-description/",
+   "note": "La segunda entrega añadió el video de la figura sobre el mar. No se aloja aquí porque lo grabó una particular.",
+   "note_en": "The second release added the video of the figure over the sea. It is not hosted here because a private person shot it."
+  },
+  {
+   "name": "The War Zone, «Here's The FAA Report, Full ATC Audio From The 'Guy In A Jetpack' Incident Near LAX» (2020)",
+   "name_en": "The War Zone, \"Here's The FAA Report, Full ATC Audio From The 'Guy In A Jetpack' Incident Near LAX\" (2020)",
+   "url": "https://www.twz.com/36786/heres-the-faa-report-and-full-audio-from-the-mysterious-jetpack-guy-incident-near-lax",
+   "note": "Transcribe el audio del control, con el aviso de los globos de fiesta.",
+   "note_en": "Transcribes the air traffic audio, with the report of party balloons."
+  },
+  {
+   "name": "NBC Los Angeles, imágenes del helicóptero de la policía (1 nov 2021)",
+   "name_en": "NBC Los Angeles, police helicopter images (Nov 1, 2021)",
+   "url": "https://www.nbclosangeles.com/investigations/pictures-reveal-what-jet-pack-man-in-sky-near-lax-might-be-and-its-really-not-what-youd-expect/2742742/",
+   "note": "Cuenta tres avisos de aviones comerciales; el expediente del FBI recoge más.",
+   "note_en": "Counts three airliner reports; the FBI file contains more."
+  },
+  {
+   "name": "NBC News, sobre la hipótesis de los globos (1 nov 2021)",
+   "name_en": "NBC News, on the balloon theory (Nov 1, 2021)",
+   "url": "https://www.nbcnews.com/news/us-news/authorities-think-they-know-whats-behind-those-jetpack-sightings-over-n1282932",
+   "note": "Recoge el combustible para diez minutos que citó Mayman y su propia hipótesis: un dron a batería con un maniquí inflable. La investigación seguía abierta.",
+   "note_en": "Gives Mayman's figure of ten minutes of fuel and his own theory: a battery-powered drone carrying an inflatable mannequin. The inquiry remained open."
+  },
+  {
+   "name": "ABC7, declaración del FBI (3 nov 2021)",
+   "name_en": "ABC7, FBI statement (Nov 3, 2021)",
+   "url": "https://abc7.com/post/jetpack-los-angeles-fbi-investigation-lax/11190808/"
+  },
+  {
+   "name": "ABC7, aviso de junio de 2022 (24 jun 2022)",
+   "name_en": "ABC7, June 2022 report (Jun 24, 2022)",
+   "url": "https://abc7.com/lax-jetpack-pilot-drone/11991998"
+  }
+ ],
+ "classBasis": {
+  "es": "El FBI y la FAA dijeron en noviembre de 2021: «One working theory is that pilots might have seen balloons» (NBC Los Angeles). La policía filmó un globo con forma humana en noviembre de 2020, y la instructora que grabó la figura de diciembre dijo que volaba de forma idéntica (p. 15 del extracto). En contra: es una hipótesis, ningún aviso se verificó, el globo es posterior al primer caso y los colores solo coinciden en parte. Un capitán de SkyWest descartó un globo (p. 14). El capitán de American aceptó otra causa convencional, un maniquí a control remoto (pp. 7 y 8), y David Mayman propuso algo parecido: un dron con un maniquí inflable (NBC News).",
+  "en": "The FBI and the FAA said in November 2021: \"One working theory is that pilots might have seen balloons\" (NBC Los Angeles). Police filmed a human-shaped balloon in November 2020, and the instructor who shot the December figure said its flight looked identical (p. 15 of the extract). Against: it is a theory, no report was verified, the balloon postdates the first case and the colors match only in part. A SkyWest captain ruled out a balloon (p. 14). The American captain accepted another conventional cause, a remote-controlled mannequin (pp. 7 and 8), and David Mayman proposed something similar: a drone carrying an inflatable mannequin (NBC News).",
+  "source": "NBC Los Angeles, imágenes del helicóptero de la policía (1 nov 2021)",
+  "source_en": "NBC Los Angeles, police helicopter images (Nov 1, 2021)",
+  "url": "https://www.nbclosangeles.com/investigations/pictures-reveal-what-jet-pack-man-in-sky-near-lax-might-be-and-its-really-not-what-youd-expect/2742742/"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

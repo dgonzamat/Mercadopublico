@@ -1,0 +1,160 @@
+{
+ "id": "colorado-nebraska-drones-2019",
+ "num": 915,
+ "name": "Colorado y Nebraska · sheriffs ven luces nocturnas en formación",
+ "name_en": "Colorado and Nebraska · sheriffs see night lights in formation",
+ "seoTitle": "Drones misteriosos de Colorado y Nebraska, 2019-2020",
+ "seoTitle_en": "The Colorado and Nebraska mystery drones, 2019–2020",
+ "seoDescription": "Sheriffs y vecinos vieron grupos de grandes drones de noche en Colorado y Nebraska. El estado los buscó con un avión y halló aviones, astros y drones pequeños.",
+ "seoDescription_en": "Sheriffs and residents saw groups of large drones at night in Colorado and Nebraska. A state search found airplanes, planets, stars and small hobby drones.",
+ "year_start": 2019,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 40.58,
+  "lng": -102.3,
+  "place": "Noreste de Colorado y oeste de Nebraska",
+  "place_en": "Northeastern Colorado and western Nebraska",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "posterior": {
+  "mundano_natural": 0.8,
+  "humana_clasificada": 0.04,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.13
+ },
+ "probability": 14,
+ "summary": "Entre diciembre de 2019 y enero de 2020, vecinos, sheriffs y agentes del noreste de Colorado y el oeste de Nebraska vieron de noche grupos de luces que tomaron por drones de casi dos metros. Un avión del estado con cámara térmica los buscó y no halló ninguno. Colorado revisó 23 avisos de una semana: 13 eran planetas, estrellas o drones pequeños de aficionados, seis eran aviones comerciales o efectos de la atmósfera y cuatro quedaron sin identificar. La autoridad de aviación, la FAA, no logró saber qué se vio.",
+ "summary_en": "Between December 2019 and January 2020, residents, sheriffs and officers in northeastern Colorado and western Nebraska saw groups of lights at night that they took for drones about six feet across. A state plane with a thermal camera searched for them and found none. Colorado reviewed 23 reports from one week: 13 were planets, stars or small hobby drones, six were commercial aircraft or atmospheric effects, and four were not identified. The Federal Aviation Administration (FAA) never determined what people saw.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/colorado-nebraska-drones-2019-portada.jpg",
+   "type": "image",
+   "title": "Informe para el jefe de la FAA sobre los drones, enero de 2020",
+   "title_en": "Briefing for the head of the FAA on the drones, January 2020",
+   "description": "Primera página. Lleva fecha del 3 de enero, pero el texto cuenta ya la reunión del 6 y prepara una llamada del 7.",
+   "description_en": "First page. It is dated January 3, but the text already covers the meeting of January 6 and prepares a call on January 7.",
+   "source": "FAA, documentos obtenidos por Douglas D. Johnson",
+   "source_en": "FAA, records obtained by Douglas D. Johnson",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/colorado-nebraska-drones-2019-faa.pdf",
+   "type": "pdf",
+   "title": "Los papeles de la FAA sobre la búsqueda",
+   "title_en": "The FAA papers on the search",
+   "description": "Nueve páginas: informe para el jefe de la agencia (pp. 1 a 4), notas de la reunión de Brush (p. 5), resultado de la operación aérea del 6 de enero (p. 6), balance del 14 (p. 7) y resumen final del 16 (pp. 8 y 9). El informe barajaba vuelos de empresas para un oleoducto o para buscar fugas de gas (p. 2), y el FBI sugirió que podían ser aviones de ala fija (p. 3). La FAA tapó algunos nombres y aquí se cubre también un teléfono.",
+   "description_en": "Nine pages: briefing for the head of the agency (pp. 1 to 4), notes of the Brush meeting (p. 5), result of the air operation of January 6 (p. 6), update of January 14 (p. 7) and final summary of January 16 (pp. 8 and 9). The briefing considered company flights for a pipeline or to look for gas leaks (p. 2), and the FBI suggested they could be fixed-wing aircraft (p. 3). The FAA covered some names, and a telephone number is also covered here.",
+   "source": "FAA, documentos obtenidos por Douglas D. Johnson y publicados por The War Zone",
+   "source_en": "FAA, records obtained by Douglas D. Johnson and published by The War Zone",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://www.twz.com/wp-content/uploads/content-b/message-editor/1594222539222-Memo%20for%20FAA%20Adm%20Steve%20Dickson%20from%20ASH%201-3-20.pdf"
+  }
+ ],
+ "whatHappened": "El 23 de diciembre de 2019, el diario The Denver Post contó que grandes drones sobrevolaban de noche dos condados rurales del noreste de Colorado, Phillips y Yuma. El sheriff de Phillips, Thomas Elliott, habló de al menos 17. Aparecían hacia las siete, se iban hacia las diez y recorrían cuadrados de unas 25 millas. Les calculaba casi dos metros de envergadura y entre 60 y 90 metros de altura. Su segundo, William Myers, dijo haber visto él mismo dos grupos de ocho la noche del 20.\n\nEl mismo 20 de diciembre, un analista del estado había pedido ayuda a la FAA. Unos vecinos veían un dron junto a sus ventanas, y un agente de Phillips confirmó que uno de los aparatos tenía hélices rotatorias y luces como las de los drones que se venden en tiendas. Según el correo, un vecino persiguió otro en auto unos 60 kilómetros. Al analista le pareció exagerado.\n\nLas noticias se extendieron y los avisos también. El sheriff del condado de Washington y uno de sus agentes contaron a la FAA lo que habían visto, aunque el sheriff no pudo confirmar que fuera un dron. En el condado de Chase, Nebraska, un agente habló de entre 30 y 50 aparatos y de una «nave nodriza» que flotó durante horas. En Kansas, un policía con visor nocturno creyó distinguir cuatro rotores y un ala.\n\nEl informe más detallado es del 4 de enero de 2020, en el condado de Dawes, en el noroeste de Nebraska. Unos vecinos avisaron de unos diez drones. Un policía estatal dijo ver ocho luces que avanzaban, se detenían y giraban. Una tenía forma de avión pequeño, era gris a la luz de la luna y parecía medir casi dos metros. El agente que escribió el parte solo alcanzó a ver, con binoculares, dos o tres luces lejanas.\n\nEl 6 de enero, 77 personas se reunieron en Brush, Colorado. Había sheriffs de 18 condados, la FAA, el FBI e investigadores de la base nuclear F. E. Warren. La FAA contó que un hombre se había inventado el derribo de un dron con una foto de internet. También dijo que muchas fotos de «drones» mostraban aviones. Aquella noche, un avión estatal con cámara térmica voló 4,8 horas, apoyado por patrullas en tierra. No identificó ningún dron: la mayor parte de lo que se veía eran aviones de ala fija.\n\nEl 8 de enero, un helicóptero sanitario avisó de un dron muy cercano, y el estado reforzó la búsqueda. Días después lo separó del caso: había sido de día, era un solo aparato y el piloto no pudo precisar dónde.\n\nEl 13 de enero, el Departamento de Seguridad Pública de Colorado publicó su balance. De 90 avisos recibidos desde el 23 de noviembre, la policía confirmó a la vista 14 drones de aficionados. No halló delitos ni confirmó los grupos de drones grandes. En los 23 avisos de la última semana quedaron cuatro que los agentes vieron y no pudieron identificar. «No puedo decir de forma concluyente que hayamos resuelto el misterio», reconoció su director, Stan Hilkey. Los avisos cayeron en esos días y las búsquedas se suspendieron.",
+ "whatHappened_en": "On December 23, 2019, The Denver Post reported that large drones were flying at night over two rural counties in northeastern Colorado, Phillips and Yuma. The Phillips County sheriff, Thomas Elliott, spoke of at least 17. They appeared around seven, left around ten and flew in squares of about 25 miles. He put their wingspan at about six feet and their height at 200 to 300 feet. His undersheriff, William Myers, said he had seen two groups of eight himself on the night of the 20th.\n\nAlso on December 20, a state analyst had asked the FAA for help. Some residents kept seeing a drone outside their windows, and a Phillips County deputy confirmed that one of the craft had rotors and lights like those of drones sold in stores. According to the email, a resident chased another one by car for about 40 miles. The analyst found that far-fetched.\n\nAs the news spread, so did the reports. The sheriff of Washington County and one of his deputies told the FAA what they had seen, though the sheriff could not confirm it was a drone. In Chase County, Nebraska, a deputy spoke of 30 to 50 craft and a \"mothership\" that hovered for hours. In Kansas a trooper with night vision thought he could make out four rotors and a wing.\n\nThe most detailed report is from January 4, 2020, in Dawes County, in northwestern Nebraska. Residents reported about ten drones. A state trooper said he saw eight lights that moved, stopped and turned. One was shaped like a small plane, looked gray in the moonlight and seemed about six feet across. The deputy who wrote the report could make out only two or three distant lights through binoculars.\n\nOn January 6, 77 people met in Brush, Colorado. They included sheriffs from 18 counties, the FAA, the FBI and investigators from F. E. Warren, a nuclear missile base. The FAA said a man had made up the shooting down of a drone, using a photo from the internet. It also said many photos of \"drones\" showed airplanes. That night a state plane with a thermal camera flew for 4.8 hours, supported by patrols on the ground. It identified no drones: most of the activity observed was fixed-wing aircraft.\n\nOn January 8 a medical helicopter reported a drone very close by, and the state stepped up the search. Days later it separated that report from the case: it had happened in daylight, involved a single craft, and the pilot could not say exactly where.\n\nOn January 13 the Colorado Department of Public Safety published its findings. Out of 90 reports received since November 23, officers had visually confirmed 14 hobby drones. The department found no crimes and could not substantiate the groups of large drones. Among the 23 reports of the final week, four were seen by officers who could not identify them. \"I can't conclusively say we have solved the mystery,\" said its director, Stan Hilkey. Reports fell off around then, and the searches were suspended.",
+ "whyMatters": "El caso es un ensayo de lo que pasó en Nueva Jersey en 2024 [[mystery-drones-east-coast-2024]]. Empieza con unos pocos relatos de testigos serios, sigue la noticia y luego llegan decenas de avisos que mezclan todo lo que brilla en el cielo. Cuando el estado publicó su balance, ya no se podía separar el principio de lo demás.\n\nLa mayor parte tiene explicación. En febrero de 2020, The Denver Post consiguió la lista completa del estado, con 128 avisos hasta el 29 de enero. En ninguno se confirmaron drones grandes en grupo. Había aviones comerciales, drones pequeños, planetas, estrellas, el reflejo del sol y hasta las luces traseras de un auto. Un informe interno citado por la revista Vice menciona los satélites Starlink, que tras su lanzamiento cruzan el cielo en fila.\n\nDe noche es difícil calcular la distancia de una luz. La propia FAA anotó que a varios testigos les costaba juzgar la altura. El estado advirtió que por eso muchos aviones se toman por drones. El viento también cuenta: en Dawes soplaba a casi 50 km/h, con rachas de más de 60, y los testigos hablaban de vuelos ordenados durante horas.\n\nEso no cubre a todos. Myers, el agente de Phillips que vio las hélices y el policía de Dawes dieron detalles concretos y por separado, y no se conoce qué luces concretas vieron. Michael Yowell, capitán de la oficina del sheriff del condado de Lincoln, rechazó que fueran planetas o aviones. Pudo haber drones reales al principio, de una empresa o de aficionados, pero ningún operador se identificó. La FAA consultó a empresas, universidades y centros de prueba sin hallar al responsable.\n\nLa hipótesis militar se investigó porque los silos de misiles de la base Warren están en esa zona. La base negó que los drones fueran suyos, y la FAA preguntó también al Ejército y al Pentágono. Concluyó con «alta confianza» que no eran actividades militares encubiertas. Los correos de la base muestran la misma confusión que había fuera, muy lejos de las incursiones confirmadas sobre Langley en 2023 [[langley-drones-2023]].\n\nQueda por ver qué eran los cuatro avisos sin identificar. En 2021, la FAA repitió que no había recibido nada que permitiera saber qué vio la gente y, si eran drones, quién los manejaba.",
+ "whyMatters_en": "The case was a rehearsal for what happened in New Jersey in 2024 [[mystery-drones-east-coast-2024]]. It starts with a few accounts from serious witnesses, the news follows, and then dozens of reports arrive that mix together everything that shines in the sky. By the time the state published its findings, the beginning could no longer be separated from the rest.\n\nMost of it has an explanation. In February 2020 The Denver Post obtained the state's full list, with 128 reports through January 29. In none of them were large drones in groups confirmed. There were commercial planes, small drones, planets, stars, the reflection of the sun and even a car's tail lights. An internal report cited by the magazine Vice mentions Starlink satellites, which cross the sky in a line after launch.\n\nAt night it is hard to judge how far away a light is. The FAA itself noted that several witnesses had trouble estimating height. The state warned that this is why many airplanes are taken for drones. Wind matters too: in Dawes County it was blowing at 30 mph, with gusts above 40, while witnesses described orderly flight for hours.\n\nThat does not cover everyone. Myers, the Phillips deputy who saw the rotors and the Dawes trooper gave specific details independently, and it is not known which specific lights they saw. Michael Yowell, a captain in the Lincoln County sheriff's office, rejected the idea that they were planets or airplanes. There may have been real drones at the start, flown by a company or hobbyists, but no operator came forward with proof. The FAA asked companies, universities and test sites without finding who was responsible.\n\nThe military theory was investigated because the missile silos of Warren Air Force Base are in that area. The base denied the drones were its own, and the FAA also asked the Army and the Pentagon. It concluded with \"high confidence\" that these were not covert military activities. The base's emails show the same confusion as outside, a long way from the confirmed incursions over Langley in 2023 [[langley-drones-2023]].\n\nIt remains to be seen what lay behind the four unidentified reports. In 2021 the FAA repeated that it had received nothing that would show what people saw and, if they were drones, who was flying them.",
+ "evidence": [
+  "The Denver Post, 23 de diciembre de 2019: Myers vio ocho aparatos junto al límite del condado de Yuma, uno quieto toda la noche sobre Paoli y ocho más sobre Haxtun; luces blancas intermitentes, además de rojas, azules y verdes. La oficina del sheriff había recibido nueve llamadas.",
+  "Informe para el jefe de la FAA (pp. 1 a 4 del extracto): entre 2 y 16 drones, de unos seis pies, a 200 o 300 pies, de 18:00 a 22:00 y durante dos o tres horas. Y también: «there is still no positive confirmation that these observables are UAS» [drones]. El sheriff de Washington había dicho a la FAA el 30 de diciembre que no podía confirmar que lo suyo fuera un dron: no oyó motor y solo distinguió una luz blanca brillante.",
+  "Parte DC20-0016 del sheriff de Dawes, 4 de enero de 2020, 20:26: el policía estatal comparó el objeto con un dron militar «Predator» o un avión pequeño, a cerca de una milla de altura; el parte anota viento de 30 mph con rachas de más de 40 y una mina de uranio cercana.",
+  "Operación del 6 de enero (p. 6): un avión PC-12 con sensor infrarrojo y siete unidades en tierra. «A majority of the activity observed was fixed wing aircraft. No drones were identified».",
+  "Balance del 13 de enero: el estado anunció el día 9 que el incidente del helicóptero fue «the evening of Wednesday, Jan. 8»; el 13 escribió que ocurrió «during daylight hours». No explica el cambio.",
+  "Resumen de la FAA del 16 de enero (pp. 8 y 9): los avisos empezaron el 17 de diciembre, aunque el estado los cuenta desde el 23 de noviembre; «there is high confidence these are not covert military activities». Un video de supuestos drones en Illinois resultó ser tráfico que se acercaba al aeropuerto O'Hare.",
+  "Base F. E. Warren: un correo del 16 de enero concluye que lo visto desde la base coincide con satélites; tapa el nombre, pero cita un lanzamiento de 60 el 6 de enero, que The War Zone identifica como Starlink.",
+  "Pistas falsas: las «papas espaciales» que recogieron agentes de Nebraska eran bolsas de gel agrícola SOILPAM para rellenar surcos de riego. Una foto de luces en formación que circuló dentro de la FAA salía de una exhibición de drones ajena al caso (The War Zone)."
+ ],
+ "evidence_en": [
+  "The Denver Post, December 23, 2019: Myers saw eight craft near the Yuma County line, one that hung over Paoli all night and eight more over Haxtun; strobing white lights along with red, blue and green ones. The sheriff's office had received nine calls.",
+  "Briefing for the head of the FAA (pp. 1 to 4 of the extract): between 2 and 16 drones, about six feet across, at 200 to 300 feet, from 6 to 10 p.m. and for two or three hours. It adds: \"there is still no positive confirmation that these observables are UAS\" [drones]. The Washington County sheriff had told the FAA on December 30 that he could not confirm his was a drone: he heard no motor and could make out only a bright white light.",
+  "Dawes County sheriff's report DC20-0016, January 4, 2020, 8:26 p.m.: the state trooper compared the object to a \"predator type drone\" or a small plane, about a mile up; the report notes wind of 30 mph with gusts above 40 and a uranium mine nearby.",
+  "Operation of January 6 (p. 6): a PC-12 plane with an infrared sensor and seven ground units. \"A majority of the activity observed was fixed wing aircraft. No drones were identified.\"",
+  "Findings of January 13: on the 9th the state had said the helicopter incident took place \"the evening of Wednesday, Jan. 8\"; on the 13th it wrote that it occurred \"during daylight hours.\" It does not explain the change.",
+  "FAA summary of January 16 (pp. 8 and 9): the reports began on December 17, although the state counts them from November 23; \"there is high confidence these are not covert military activities.\" A video of supposed drones in Illinois turned out to show traffic approaching O'Hare airport.",
+  "F. E. Warren base: an email of January 16 concludes that what was seen from the base is consistent with satellites; the name is covered, but it cites a launch of 60 on January 6, which The War Zone identifies as Starlink.",
+  "False leads: the \"space potatoes\" collected by Nebraska deputies were bags of SOILPAM farm gel used to fill irrigation ruts. A photo of lights in formation that circulated inside the FAA came from a drone show unrelated to the case (The War Zone)."
+ ],
+ "sources": [
+  {
+   "name": "Departamento de Seguridad Pública de Colorado, balances del 6 al 13 de enero de 2020",
+   "name_en": "Colorado Department of Public Safety, updates of January 6 to 13, 2020",
+   "url": "https://publicsafety.colorado.gov/press-release/updates-on-investigations-into-suspicious-drone-activity-in-ne-colorado",
+   "note": "Fuente de las cifras de avisos y de la frase de Hilkey. Enlaza unas preguntas frecuentes sobre cómo distinguir de noche un dron de un avión.",
+   "note_en": "Source of the report counts and the Hilkey quote. Links to an FAQ on telling a drone from an airplane at night."
+  },
+  {
+   "name": "The War Zone, documentos de la FAA obtenidos por Douglas D. Johnson (julio de 2020)",
+   "name_en": "The War Zone, FAA records obtained by Douglas D. Johnson (July 2020)",
+   "url": "https://www.twz.com/34662/faa-documents-offer-unprecedented-look-into-colorado-drone-mystery",
+   "note": "Johnson investiga para la Scientific Coalition for UAP Studies. El artículo da más peso que el estado a los relatos de los agentes.",
+   "note_en": "Johnson does research for the Scientific Coalition for UAP Studies. The article gives the officers' accounts more weight than the state did."
+  },
+  {
+   "name": "FAA, correos del agente Michael Bumberger, segunda entrega",
+   "name_en": "FAA, emails of Agent Michael Bumberger, second release",
+   "url": "https://www.twz.com/wp-content/uploads/content-b/message-editor/1594221402114-Bumberger%20Second%20Release%202_Redacted%20Reduced.pdf",
+   "note": "269 páginas. Contiene el parte del condado de Dawes, el relato del policía de Kansas y el resultado de la operación aérea.",
+   "note_en": "269 pages. Contains the Dawes County report, the Kansas trooper's account and the result of the air operation."
+  },
+  {
+   "name": "FAA, correos del agente Michael Bumberger, primera entrega",
+   "name_en": "FAA, emails of Agent Michael Bumberger, first release",
+   "url": "https://www.twz.com/wp-content/uploads/content-b/message-editor/1594220824556-%5BFAA%20Bumberger%5D1-2020-006226%20First%20Release_Redacted.pdf",
+   "note": "Abre con el correo del analista del estado del 20 de diciembre de 2019.",
+   "note_en": "Opens with the state analyst's email of December 20, 2019."
+  },
+  {
+   "name": "The War Zone, correos de la base F. E. Warren (febrero de 2020)",
+   "name_en": "The War Zone, F. E. Warren base emails (February 2020)",
+   "url": "https://www.twz.com/32310/internal-air-force-emails-show-confusion-and-concern-over-colorados-mystery-drones"
+  },
+  {
+   "name": "The Denver Post, primera noticia (23 dic 2019), en AviationPros",
+   "name_en": "The Denver Post, first story (Dec 23, 2019), at AviationPros",
+   "url": "https://www.aviationpros.com/aircraft/unmanned/news/21119239/mysterious-drones-flying-nighttime-patterns-over-northeast-colorado-leave-local-law-enforcement-stumped"
+  },
+  {
+   "name": "The Denver Post, la investigación por dentro (6 feb 2020), en Officer.com",
+   "name_en": "The Denver Post, inside the investigation (Feb 6, 2020), at Officer.com",
+   "url": "https://officer.com/command-hq/technology/security-surveillance/uav-uas/news/21124580/behind-the-scenes-of-colorados-mystery-drone-investigation",
+   "note": "Los 128 avisos, la frase de Yowell y las pistas falsas. Un vecino de Durango se atribuyó los drones y los sheriffs lo descartaron.",
+   "note_en": "The 128 reports, the Yowell quote and the false leads. A Durango man claimed the drones and the sheriffs dismissed him."
+  },
+  {
+   "name": "Vice, informe interno del estado sobre los satélites Starlink (2020)",
+   "name_en": "Vice, internal state report on Starlink satellites (2020)",
+   "url": "https://www.vice.com/en/article/those-colorado-mystery-drones-may-actually-have-been-spacex-satellites/"
+  },
+  {
+   "name": "The War Zone, la foto de luces en formación (2020)",
+   "name_en": "The War Zone, the photo of lights in formation (2020)",
+   "url": "https://www.twz.com/33863/does-this-image-show-the-infamous-colorado-mystery-drones"
+  },
+  {
+   "name": "KUNC, qué se sabía un año después (25 jul 2021)",
+   "name_en": "KUNC, what was known a year later (Jul 25, 2021)",
+   "url": "https://www.kunc.org/news/2021-07-25/documents-indicate-how-little-officials-knew-about-mysterious-drones-last-year"
+  }
+ ],
+ "classBasis": {
+  "es": "Seguridad Pública de Colorado (13 ene 2020): de 23 avisos de una semana, 13 fueron «planets, stars or small hobbyist drones» y seis, «atmospheric conditions or identified commercial aircraft». La operación aérea del día 6 halló sobre todo aviones de ala fija (p. 6 del extracto). En contra: cuatro avisos quedaron sin identificar, el estado no dio el misterio por resuelto y varios agentes describieron aparatos con forma o hélices en fechas anteriores a esa semana. La clase cubre el conjunto de la oleada, que mezcla aviones, drones pequeños y astros, y no cada relato.",
+  "en": "Colorado Public Safety (Jan 13, 2020): of 23 reports in one week, 13 were \"planets, stars or small hobbyist drones\" and six were \"atmospheric conditions or identified commercial aircraft.\" The air operation of the 6th found mostly fixed-wing aircraft (p. 6 of the extract). Against: four reports were not identified, the state did not call the mystery solved, and several officers described craft with a shape or rotors on dates before that week. The class covers the wave as a whole, a mix of airplanes, small drones, planets and stars, and not every account.",
+  "source": "Departamento de Seguridad Pública de Colorado, balances del 6 al 13 de enero de 2020",
+  "source_en": "Colorado Department of Public Safety, updates of January 6 to 13, 2020",
+  "url": "https://publicsafety.colorado.gov/press-release/updates-on-investigations-into-suspicious-drone-activity-in-ne-colorado"
+ },
+ "evidenceReviewed": "2026-12-31"
+}
