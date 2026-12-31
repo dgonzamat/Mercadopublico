@@ -58,6 +58,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/takahe-1948-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El grupo de Orbell con los dos takahēs atrapados con una red",
+      "title_en": "Recreation · Orbell’s party with the two takahē caught in a net",
+      "description": "Las montañas son las Murchison, vistas desde el otro lado del lago Te Anau; las aves se atraparon dentro de ellas. Los takahēs se dibujaron a partir de fotos de JJ Harrison (CC BY-SA 4.0) y Ashleigh Thompson (CC BY 2.0).",
+      "description_en": "The mountains are the Murchison Mountains, seen from across Lake Te Anau; the birds were caught within them. The takahē are drawn from photos by JJ Harrison (CC BY-SA 4.0) and Ashleigh Thompson (CC BY 2.0).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Tim Burgess, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Tim Burgess, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Te_Anau_and_Murchison_Mountains.jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/takahe-1948-hembra-1949.jpg",
