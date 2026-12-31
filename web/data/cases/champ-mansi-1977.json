@@ -66,6 +66,17 @@
   ],
   "documents": [
     {
+      "src": "/pursue/champ-mansi-1977-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Sandra Mansi se arrodilla y toma su única foto",
+      "title_en": "Recreation · Sandra Mansi kneels and takes her only photo",
+      "description": "Según su relato; no reproduce la foto que ella tomó. El agua es de otro lago.",
+      "description_en": "Based on her account; it does not reproduce the photo she took. The water is from another lake.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/champ-mansi-1977-st-albans-bay.jpg",
@@ -77,17 +88,6 @@
       "source_en": "Tichnor Brothers Collection, Boston Public Library, via Wikimedia Commons",
       "license": "CC BY 2.0 (Boston Public Library; sin restricciones conocidas)",
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:St._Albans_Bay,_Vt._on_Lake_Champlain_from_Hathaway_Point,_Vt._(2381103081).jpg"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/champ-mansi-1977-esquema.png",
-      "title": "Ilustración · seis tamaños para el mismo objeto",
-      "title_en": "Illustration · six sizes for the same object",
-      "description": "Gráfico a escala hecho con código; no reproduce la foto. Compara el ancho del objeto a la altura del agua según cada fuente: el máximo y el mínimo de LeBlond (1982), lo que calculaba Anthony Mansi, lo que la pareja contó según Radford, y los resultados de Radford (2003) y Raynor (2015).",
-      "description_en": "Scale chart made with code; it does not reproduce the photo. It compares the width of the object at the waterline according to each source: LeBlond's maximum and minimum (1982), Anthony Mansi's estimate, what the couple said according to Radford, and the results of Radford (2003) and Raynor (2015).",
-      "source": "UAP Codex, a partir de Cryptozoology, vol. 1, Skeptical Inquirer (2003) y The Skeptic (2023)",
-      "source_en": "UAP Codex, from Cryptozoology, vol. 1, Skeptical Inquirer (2003) and The Skeptic (2023)"
     },
     {
       "role": "documento",

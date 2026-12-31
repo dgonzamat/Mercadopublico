@@ -78,15 +78,15 @@
       "description_en": "Extract of three of the eleven pages of the record of California's oarfish published by two ichthyologists at the Natural History Museum of Los Angeles County: the introduction, which explains why only Regalecus russelii has been found in the northeastern Pacific (page 169); records 12 to 16, with the 2013 Toyon Bay fish, its measurements, its dissection and the distribution of its tissues, the Oceanside fish, a 2014 Santa Rosa Island fish and the two Catalina fish of June 2015 (page 173); and the chart of strandings by year with the summary (page 177). The full article is on archive.org."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/catalina-pez-remo-2013-esquema.png",
+      "src": "/pursue/catalina-pez-remo-2013-recreacion.webp",
       "type": "image",
-      "title": "Ilustración · el pez remo de Toyon Bay junto a una persona",
-      "title_en": "Illustration · the Toyon Bay oarfish next to a person",
-      "description": "El pez se dibuja con los 5,27 metros que registraron Feeney y Lea, junto a una persona de 1,70 metros a la misma escala. Solo el largo sale de la medición: el grosor, la cresta y las aletas son esquemáticos. Dibujo hecho con código para este sitio; no es un registro del suceso.",
-      "description_en": "The fish is drawn at the 5.27 meters (17.3 feet) recorded by Feeney and Lea, next to a person 1.70 meters (5 ft 7 in) tall at the same scale. Only the length comes from the measurement: the thickness, crest and fins are schematic. Drawn with code for this site; it is not a record of the event.",
-      "source": "Dibujo de UAP Codex con datos de: Feeney y Lea (2018), registro 12",
-      "source_en": "UAP Codex drawing, based on: Feeney and Lea (2018), record 12"
+      "role": "contexto",
+      "title": "Recreación · los instructores suben el pez remo a la playa",
+      "title_en": "Recreation · the instructors carry the oarfish up the beach",
+      "description": "Fueron al menos 15 personas, según NPR; aquí se ve a una parte. La playa es otra.",
+      "description_en": "At least 15 people took part, according to NPR; only some are shown. The beach is a different one.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [
