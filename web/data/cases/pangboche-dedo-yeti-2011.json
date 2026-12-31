@@ -64,6 +64,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/pangboche-dedo-yeti-2011-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La reliquia envuelta, ante un monje y el visitante extranjero",
+      "title_en": "Recreation · The wrapped relic, before a monk and the foreign visitor",
+      "description": "El interior es el de otro monasterio de Nepal, en Pisang. Los rostros son inventados.",
+      "description_en": "The interior is that of another Nepalese monastery, in Pisang. The faces are invented.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Sergey Ashmarin, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Sergey Ashmarin, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Pisang_Monastery_interior_-_Annapurna_Circuit,_Nepal_-_panoramio.jpg"
+    },
+    {
       "role": "prueba",
       "type": "link",
       "src": "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-16316397",

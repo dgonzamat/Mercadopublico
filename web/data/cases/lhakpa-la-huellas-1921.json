@@ -66,6 +66,17 @@
   ],
   "documents": [
     {
+      "src": "/pursue/lhakpa-la-huellas-1921-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La marca parecida a un pie humano, entre rastros de liebre y de zorro",
+      "title_en": "Recreation · The mark like a human foot, among hare and fox tracks",
+      "description": "No se conoce una foto de la huella: su forma sigue la descripción del relato.",
+      "description_en": "No photo of the footprint is known: its shape follows the written description.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/lhakpa-la-huellas-1921-everest-desde-el-collado.jpg",

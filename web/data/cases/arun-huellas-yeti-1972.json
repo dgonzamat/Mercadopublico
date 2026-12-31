@@ -64,6 +64,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/arun-huellas-yeti-1972-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Las huellas que pasaban entre las dos tiendas",
+      "title_en": "Recreation · The footprints that ran between the two tents",
+      "description": "La montaña es el Makalu, que se veía desde la cresta. La forma de las tiendas es una suposición.",
+      "description_en": "The mountain is Makalu, which was visible from the ridge. The shape of the tents is an assumption.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Ben Tubby, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Ben Tubby, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Makalu.jpg"
+    },
+    {
       "role": "documento",
       "src": "https://doi.org/10.1017/s0030605300011108",
       "type": "link",

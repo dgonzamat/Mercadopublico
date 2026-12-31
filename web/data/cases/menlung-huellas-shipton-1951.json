@@ -68,6 +68,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/menlung-huellas-shipton-1951-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La fila de huellas en el glaciar, con el piolet como escala",
+      "title_en": "Recreation · The line of footprints on the glacier, with the ice axe for scale",
+      "description": "La montaña es el Melungtse en una foto actual; la distancia a la que se ve es una suposición.",
+      "description_en": "The mountain is Melungtse in a modern photo; how far away it stands is an assumption.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Saroj Pandey, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Saroj Pandey, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Mount_Melungtse_is_the_highest_mountain_of_the_Rolwaling_Himal.jpg"
+    },
+    {
       "role": "prueba",
       "src": "https://www.alpinejournal.org.uk/Contents/Contents_2001_files/AJ%202001%20141-151%20Gillman%20Yeti.pdf#page=13",
       "type": "link",

@@ -61,6 +61,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/gorila-montana-1902-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Los grandes simios trepan por la ladera del Sabinyo",
+      "title_en": "Recreation · The large apes climbing the slope of Mount Sabinyo",
+      "description": "La ladera es la del Sabinyo en una foto actual. Los gorilas se dibujaron a partir de fotos de Uganda, de Thomas Fuhrmann (CC BY-SA 4.0) y Fiver Löcker (CC BY-SA 2.0).",
+      "description_en": "The slope is Mount Sabinyo in a modern photo. The gorillas are drawn from photos taken in Uganda by Thomas Fuhrmann (CC BY-SA 4.0) and Fiver Löcker (CC BY-SA 2.0).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Fanny Schertzer, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Fanny Schertzer, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Mount_Sabynyio_-_forest_04.JPG"
+    },
+    {
       "role": "prueba",
       "type": "pdf",
       "src": "/pursue/gorila-montana-1902-fuentes.pdf",
