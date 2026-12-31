@@ -128,16 +128,17 @@
   "evidenceReviewed": "2026-12-18",
   "documents": [
     {
-      "src": "/pursue/delta-dl500-oklahoma-2026-esquema.png",
-      "src_en": "/pursue/delta-dl500-oklahoma-2026-esquema-en.png",
+      "src": "/pursue/delta-dl500-oklahoma-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · La tripulación avisó de luces que parecían girar, muy por encima",
-      "title_en": "Illustration · The crew reported lights that seemed to circle, far above them",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · las luces que parecían girar delante del avión, desde la cabina",
+      "title_en": "Recreation · the lights that seemed to circle ahead of the plane, seen from the cockpit",
+      "description": "No hay imagen de las luces: su número y su dibujo son un supuesto a partir de lo que dijo el piloto por radio. La foto de base es la cabina de otro Airbus A350, en 2014.",
+      "description_en": "There is no image of the lights: their number and layout are assumed from what the pilot said by radio. The base photo shows the cockpit of another Airbus A350, in 2014.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Joao Carlos Medau, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Joao Carlos Medau, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A-350_XWB_F-WWYB_cockpit_view.jpg"
     }
   ]
 }

@@ -107,16 +107,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/ellsworth-woods-1977-esquema.png",
-      "src_en": "/pursue/ellsworth-woods-1977-esquema-en.png",
+      "src": "/pursue/ellsworth-woods-1977-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el silo y el objeto que describió el guardia",
-      "title_en": "Illustration · the silo and the object the guard described",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el objeto enorme y los seres frente a los dos guardias, según Woods",
+      "title_en": "Recreation · the huge object and the beings facing the two guards, as Woods told it",
+      "description": "Dibujo a partir del relato que Mario Woods hizo décadas después; el aspecto de los seres es en parte un supuesto. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on the account Mario Woods gave decades later; the look of the beings is partly an assumption. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "evidenceReviewed": "2026-10-03"
