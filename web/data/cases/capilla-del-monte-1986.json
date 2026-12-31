@@ -124,16 +124,17 @@
       "description_en": "Extract from the 2015 and 2016 annual reports of CEFAe, the Argentine Air Force commission that studies aerial phenomena, with the photos from Capilla del Monte and Cerro Uritorco that it analyzed, all attributed to ordinary causes. In the 2015 report, the small object Mariana Rodríguez found in a photo of Cerro Uritorco taken on January 10, 2015 was \"compatible with a bird crossing in front of the camera.\" The 2016 report, which received 40 cases from across the country and resolved all of them with known causes (16 biological, 15 optical, 4 objects thrown or held by someone, 2 astronomical, 2 aeronautical and 1 satellite); this extract reproduces four from the area: Gabriel Simchuk's photo of February 23, 2014, a small oval over the hills that turned out to be a drop of liquid on the lens; the photo taken on October 11, 2008 from the balcony of the \"Las Gemelas\" café, whose \"flying wing\" shape it attributed to two dirt particles on the lens, lit by the flash and joined to the trails their displacement had left, when none of those present had seen anything outside; Lucía Quiroga's of January 20, 2013, an insect passing in front of the camera; and Mercedes Guerrero's on Cerro Uritorco, on July 22, 2016, in which two different objects poked in from the same edge of the frame in successive photos, one of them very similar to a selfie stick, and which the commission concluded were manufactured articles attached to something or held by someone. Neither report examines the 1986 mark or sighting."
     },
     {
-      "src": "/pursue/capilla-del-monte-1986-esquema.png",
-      "src_en": "/pursue/capilla-del-monte-1986-esquema-en.png",
+      "src": "/pursue/capilla-del-monte-1986-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Vecinos dijeron ver posarse una nave; la marca pudo dejarla un rayo",
-      "title_en": "Illustration · Locals said a craft landed; lightning may have left the mark",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · vecinos ven la nave con ventanas junto al cerro",
+      "title_en": "Recreation · residents watch the craft with windows by the hill",
+      "description": "El paisaje sale de una foto de 2007 del cerro Uritorco, vecino del Pajarillo.",
+      "description_en": "The landscape comes from a 2007 photo of Cerro Uritorco, next to El Pajarillo.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Santiago.coffey, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Santiago.coffey, Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:CerroUritorco.jpg"
     }
   ],
   "objectDetail": "atmosferico",
