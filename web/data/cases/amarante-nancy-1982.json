@@ -85,16 +85,15 @@
       "source": "GEIPAN (CNES) · © CNES"
     },
     {
-      "src": "/pursue/amarante-nancy-1982-esquema.png",
-      "src_en": "/pursue/amarante-nancy-1982-esquema-en.png",
+      "src": "/pursue/amarante-nancy-1982-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un biólogo contó que un objeto flotó veinte minutos en su jardín",
-      "title_en": "Illustration · A biologist said an object hovered in his garden for twenty minutes",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El objeto a un metro del césped, según el testigo",
+      "title_en": "Recreation · The object one metre above the lawn, as the witness described it",
+      "description": "La casa y el jardín son una suposición.",
+      "description_en": "The house and garden are assumptions.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "classBasis": {
