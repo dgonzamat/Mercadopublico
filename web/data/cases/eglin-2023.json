@@ -1,0 +1,141 @@
+{
+ "id": "eglin-2023",
+ "num": 900,
+ "name": "Eglin · un piloto militar fotografía un objeto sobre el golfo",
+ "name_en": "Eglin · a military pilot photographs an object over the Gulf",
+ "seoTitle": "Eglin 2023: el objeto que fotografió un piloto militar",
+ "seoTitle_en": "Eglin 2023: the object photographed by a military pilot",
+ "seoDescription": "El 26 de enero de 2023 un piloto de la Fuerza Aérea detectó cuatro objetos cerca de la base Eglin y fotografió uno. Qué concluyó el Pentágono y qué objetan los críticos.",
+ "seoDescription_en": "On January 26, 2023, an Air Force pilot detected four objects near Eglin Air Force Base and photographed one. What the Pentagon concluded and what critics object to.",
+ "year_start": 2023,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 29.9,
+  "lng": -86.5,
+  "place": "Zona de entrenamiento de Eglin, golfo de México, frente a Florida",
+  "place_en": "Eglin training range, Gulf of Mexico, off Florida",
+  "precision": "approx"
+ },
+ "tier": "S",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.85,
+  "humana_clasificada": 0.02,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.09
+ },
+ "probability": 11,
+ "summary": "El 26 de enero de 2023, un piloto militar detectó con su radar cuatro objetos sobre la zona de entrenamiento de la base Eglin, frente a Florida. Se acercó a uno, a 16.000 pies (4.900 metros), y lo captó en dos imágenes. Lo comparó con una nave Apolo, de unos 12 pies (3,7 metros) de diámetro y casi inmóvil. El Pentágono publicó en 2024 que muy probablemente era un globo, quizá uno de iluminación, con confianza moderada. De los otros tres no pudo analizar nada. Algunos críticos no creen que la imagen se parezca a ese globo.",
+ "summary_en": "On January 26, 2023, a military pilot's radar detected four objects over the training range of Eglin Air Force Base, off Florida. The pilot closed in on one, at 16,000 feet, and captured it in two images. The pilot compared it to an Apollo spacecraft, about 12 feet across and almost motionless. In 2024 the Pentagon published its finding that it was very likely a balloon, perhaps a lighting balloon, with moderate confidence. It could not analyze the other three. Some critics do not think the image looks like that balloon.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "prueba",
+   "lead": true,
+   "src": "/pursue/eglin-2023-portada.jpg",
+   "type": "image",
+   "title": "El objeto en infrarrojo (A) y en luz visible (B)",
+   "title_en": "The object in infrared (A) and visible light (B)",
+   "description": "Las dos imágenes que obtuvo el piloto el 26 de enero de 2023, tal como las publicó la oficina del Pentágono.",
+   "description_en": "The two images the pilot obtained on January 26, 2023, as published by the Pentagon office.",
+   "source": "Oficina de Resolución de Anomalías en Todos los Dominios (AARO), figura 1 del informe",
+   "source_en": "All-domain Anomaly Resolution Office (AARO), figure 1 of the report",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/eglin-2023-informe-aaro.pdf",
+   "type": "pdf",
+   "title": "Informe final de la AARO sobre el caso",
+   "title_en": "AARO's final report on the case",
+   "description": "Siete páginas con fecha del 14 de octubre de 2023, publicadas el 24 de abril de 2024. Resumen y conclusiones (pp. 1 a 4), imágenes del objeto junto a un globo de iluminación (p. 5), dibujo del piloto (p. 6) y reconstrucción de lo que veía (p. 7).",
+   "description_en": "Seven pages dated October 14, 2023, and published on April 24, 2024. Summary and findings (pp. 1 to 4), images of the object next to a lighting balloon (p. 5), the pilot's drawing (p. 6) and a reconstruction of the pilot's view (p. 7).",
+   "fallbackUrl": "https://documents2.theblackvault.com/documents/osd/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+   "source": "AARO, Departamento de Defensa de EE. UU., vía The Black Vault",
+   "source_en": "AARO, U.S. Department of Defense, via The Black Vault",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  }
+ ],
+ "whatHappened": "El 26 de enero de 2023, un piloto militar de Estados Unidos volaba en la zona de entrenamiento de la base aérea Eglin, sobre el golfo de México, frente a Florida. El radar de su avión mostró cuatro objetos entre 16.000 y 18.000 pies de altura (4.900 a 5.500 metros), que parecían volar en formación. El avión no se ha identificado oficialmente.\n\nEl piloto se dirigió hacia uno, a 16.000 pies, el único que llegó a ver. Lo describió gris, con la superficie dividida en paneles y una zona anaranjada en el centro. La mitad inferior era redondeada y la superior, un cono romo, como la nave Apolo. Bajo el objeto notó «aire borroso», sin humo, según anotó en un dibujo. Más tarde calculó unos 12 pies (3,7 metros) de diámetro y dijo que se movía muy despacio o estaba quieto.\n\nCuando estaba a menos de 4.000 pies (1.200 metros), el radar dejó de funcionar y no volvió en el resto del ejercicio. El piloto contó que después el objeto bajó hasta meterse en las nubes. Obtuvo dos imágenes fijas, una en infrarrojo y otra en luz visible. No hay video del avión porque, según el informe oficial, el equipo de grabación ya no servía antes de despegar.\n\nEn tierra, los técnicos hallaron que había saltado un interruptor eléctrico. El mismo interruptor de ese avión había saltado tres veces en los meses anteriores, aunque no lograron establecer la causa de esta falla.\n\nEl caso se hizo público en julio de 2023, durante una audiencia del Congreso. Matt Gaetz, representante de Florida, contó que había viajado a la base con otros dos legisladores. Al principio no les dejaron ver las imágenes ni los datos del radar, dijo, pero al final hablaron con quien tomó la foto. Gaetz habló de cuatro aparatos «en una clara formación de diamante» y de una especie de esfera que no podía atribuir a ninguna capacidad humana.\n\nEn marzo de 2024, la Fuerza Aérea entregó al investigador Abbas Dharamsey un resumen desclasificado y el dibujo del piloto. El 24 de abril siguiente se publicó el informe de la AARO, la oficina del Pentágono que estudia estos casos, fechado en octubre de 2023. Su conclusión fue que el objeto era, muy probablemente, un globo.",
+ "whatHappened_en": "On January 26, 2023, a U.S. military pilot was flying in the training range of Eglin Air Force Base, over the Gulf of Mexico off Florida. The plane's radar showed four objects between 16,000 and 18,000 feet that seemed to be flying in formation. The type of plane has not been officially identified.\n\nThe pilot headed for one of them, at 16,000 feet, the only one of the four that was ever seen. It was gray, the pilot said, with a paneled surface and an orange-red area at the center. The bottom half was rounded and the top half was a blunt cone, like the Apollo spacecraft. Below it the pilot noticed \"blurry air\" and no smoke, according to a note on a drawing. Later the pilot put it at about 12 feet across and said it was moving very slowly or not at all.\n\nWithin 4,000 feet of the object, the radar stopped working and stayed off for the rest of the exercise. The pilot said the object then went down into the clouds. The pilot obtained two still images, one in infrared and one in visible light. There is no video from the plane because, according to the official report, the recording equipment was already broken before takeoff.\n\nOn the ground, technicians found that a circuit breaker had tripped. The same breaker on that plane had tripped three times in the previous months, although they could not establish the cause of this failure.\n\nThe case became public in July 2023, at a hearing in Congress. Matt Gaetz, a representative from Florida, said he had traveled to the base with two other lawmakers. At first they were not allowed to see the images or the radar data, he said, but in the end they spoke with the person who took the picture. Gaetz described four craft \"in a clear diamond formation\" and a kind of orb that he could not attach to any human capability.\n\nIn March 2024 the Air Force gave researcher Abbas Dharamsey a declassified summary and the pilot's drawing. On April 24 came the report by AARO, the Pentagon office that studies these cases, dated October 2023. It concluded that the object was very likely a balloon.",
+ "whyMatters": "El Pentágono publicó aquí las imágenes junto con el razonamiento que lo llevó a cerrar el caso. Eso permite ver hasta dónde llega la explicación.\n\nLa AARO comparó la imagen infrarroja con un globo de iluminación, de los que se usan en obras y rodajes. Algunos modelos tienen media esfera negra y media blanca, con costuras que pueden pasar por paneles. Probó uno y reprodujo parte de lo que contó el piloto. El rumbo y la poca velocidad encajaban con el viento a esa altura, y el Sol habría iluminado la mitad de abajo. Dos equipos que revisaron el caso por separado, uno de inteligencia y otro científico, vieron con confianza alta un objeto corriente, muy probablemente un globo.\n\nLa AARO se quedó en una confianza moderada, por los pocos datos. Tampoco asegura que fuera un globo de iluminación: admite también uno meteorológico o uno metalizado. No dice de dónde salió ni quién lo perdió.\n\nLa imagen es lo que más se discute. El investigador escéptico Mick West escribió que el objeto parece «una esfera blanca con un sombrero» irregular, poco compatible con el globo de iluminación. Marik von Rennenkampff, exanalista del Departamento de Estado, llamó a un fabricante de Florida, que le respondió que sus globos no se sueltan sin más. Las dos objeciones apuntan al modelo concreto; no descartan otro tipo de globo.\n\nLos otros tres objetos quedan sin explicar, porque solo los vio el radar. El resumen de la Fuerza Aérea dice que dos estaban a 17.000 y 18.000 pies y que el cuarto se perdió sin que se anotara su altura. No registra velocidades. El portal The Debrief preguntó qué probabilidad hay de que se soltaran cuatro globos de ese tipo y quedaran en formación.\n\nTambién hay un punto sin aclarar sobre los registros. La AARO afirma que no se pudo grabar video, pero la Fuerza Aérea respondió a Dharamsey que hay un video que corresponde a su pedido y que no lo entrega por razones de seguridad nacional. La carta no dice de qué fecha es ni qué muestra. Gaetz, por su parte, habló de una falla de la cámara infrarroja que el informe no menciona.\n\nLos globos son una respuesta frecuente en estos casos. Según un informe oficial de enero de 2023, de 366 avisos nuevos, 163 se describieron como globos o algo parecido.",
+ "whyMatters_en": "Here the Pentagon published the images together with the reasoning that led it to close the case. That makes it possible to see how far the explanation goes.\n\nAARO compared the infrared image with a lighting balloon, the kind used at construction sites and on movie sets. Some models have one black half and one white half, with seams that could pass for panels. The office tested one and reproduced part of what the pilot described. The object's direction and low speed matched the wind at that height, and the sun would have lit the lower half. Two teams that reviewed the case separately, one from intelligence and one scientific, had high confidence that it was an ordinary object, very likely a balloon.\n\nAARO itself stopped at moderate confidence because of the limited data. Nor does it say for certain that this was a lighting balloon: a weather balloon or a Mylar one is also on its list. It does not say where the balloon came from or who lost it.\n\nThe image is the most disputed part. The skeptical investigator Mick West wrote that the object \"looks like a white sphere wearing a hat,\" an irregular one that is not really consistent with the lighting balloon. Marik von Rennenkampff, a former State Department analyst, called a manufacturer in Florida, which told him its balloons \"do not come untethered randomly.\" Both objections are aimed at that particular model; they do not rule out another kind of balloon.\n\nThe other three objects remain unexplained, because only the radar saw them. The Air Force summary says two were at 17,000 and 18,000 feet and that the fourth was lost before its altitude was noted. It records no speeds. The news site The Debrief asked how likely it was that four such balloons had escaped and stayed in formation.\n\nOne point about the records is also unclear. AARO says no video could be recorded, but the Air Force told Dharamsey that there is a video matching his request and that it is being withheld on national security grounds. The letter does not say when it was taken or what it shows. Gaetz, for his part, spoke of a malfunction in the infrared camera that the report does not mention.\n\nBalloons are a frequent answer in these cases. According to an official report from January 2023, of 366 new reports, 163 were described as balloons or something similar.",
+ "evidence": [
+  "Informe de la AARO, 14 de octubre de 2023 (p. 1): sensores «Electro-optical, infrared, visual identification, and radar»; estado «Resolved; very likely a lighter-than-air object, such as a large commercial lighting balloon»; confianza moderada.",
+  "El mismo informe (p. 2): el piloto creyó ver un motor vertical pegado al costado, casi tan alto como el objeto. No lo había dicho en su primer informe y no aparece en las imágenes. También creyó percibir calor en el «aire borroso» de abajo; la AARO lo cree un posible error de percepción, una cuerda colgante o un efecto del movimiento (p. 3).",
+  "El mismo informe (p. 2): los técnicos no hallaron la causa de que saltara el interruptor. La AARO cree que la falla del radar probablemente no tuvo que ver con el objeto, por los tres antecedentes.",
+  "El mismo informe (p. 4): el socio científico cotejó el avistamiento con los registros de radares militares y comerciales de la zona, y ve la imagen compatible con un globo metalizado iluminado desde abajo por luz reflejada. El color anaranjado pudo venir, según él, de los puntos de amarre rojos de muchos globos grandes; según el socio de inteligencia, del reflejo del Sol.",
+  "Resumen desclasificado de la Fuerza Aérea, entregado el 4 de marzo de 2024: «no airspeeds were noted for any of the UAP in this report».",
+  "Carta de la oficina de investigaciones de la Fuerza Aérea, 4 de marzo de 2024: responde a un pedido general de «UAP/UFO photos/videos from Eglin AFB», sin mencionar el 26 de enero. No entrega el video, por la excepción (b)(1), que protege material secreto de defensa o política exterior.",
+  "The War Zone, marzo de 2024: se ha dicho que el avión era un caza F-22, pero el medio no pudo confirmarlo. En abril supuso que las imágenes publicadas eran fotos de la pantalla de la cabina, o cuadros de un video de ella, tomados con un teléfono."
+ ],
+ "evidence_en": [
+  "AARO report, October 14, 2023 (p. 1): sensors \"Electro-optical, infrared, visual identification, and radar\"; status \"Resolved; very likely a lighter-than-air object, such as a large commercial lighting balloon\"; moderate confidence.",
+  "The same report (p. 2): the pilot thought there was a vertical engine attached to the side, nearly as tall as the object. This was not in the pilot's first report and does not appear in the images. The pilot also took the \"blurry air\" below for heat; AARO suggests a visual misperception, a hanging tether or motion blur (p. 3).",
+  "The same report (p. 2): technicians did not find out why the breaker tripped. AARO believes the radar failure was likely unrelated to the object, given the three earlier trips.",
+  "The same report (p. 4): the scientific partner checked the sighting against military and commercial radar tracks in the area, and finds the image consistent with a Mylar balloon lit from below by reflected light. It says the orange-red color could come from the red tether points found on many large balloons; the intelligence partner says it could be sun glint.",
+  "Declassified Air Force summary, released on March 4, 2024: \"no airspeeds were noted for any of the UAP in this report.\"",
+  "Letter from the Air Force's investigations office, March 4, 2024: it answers a general request for \"UAP/UFO photos/videos from Eglin AFB\" and does not mention January 26. The video is withheld under exemption (b)(1), which protects classified defense or foreign policy material.",
+  "The War Zone, March 2024: the plane has been said to be an F-22 fighter, but the outlet could not confirm it. In April it surmised that the published images were photos of a cockpit display, or frames from a video of it, taken with a phone."
+ ],
+ "sources": [
+  {
+   "name": "AARO, Departamento de Defensa de EE. UU., Case: “Eglin UAP” · Case Resolution (14 oct 2023)",
+   "name_en": "AARO, U.S. Department of Defense, Case: \"Eglin UAP\" · Case Resolution (Oct 14, 2023)",
+   "url": "https://documents2.theblackvault.com/documents/osd/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+   "note": "Informe final, con las dos imágenes, el dibujo del piloto y la explicación del globo.",
+   "note_en": "Final report, with the two images, the pilot's drawing and the balloon explanation."
+  },
+  {
+   "name": "Fuerza Aérea de EE. UU., respuestas 2023-05793-F y 2023-05761-F a Abbas Dharamsey (4 mar 2024)",
+   "name_en": "U.S. Air Force, responses 2023-05793-F and 2023-05761-F to Abbas Dharamsey (Mar 4, 2024)",
+   "url": "https://documents2.theblackvault.com/documents/usaf/EglinUAP.pdf",
+   "note": "Dibujo del piloto (p. 3), carta que rehúsa entregar el video (p. 1) y resumen desclasificado (p. 23). Los informes de inteligencia están casi del todo tachados.",
+   "note_en": "Pilot's drawing (p. 3), letter withholding the video (p. 1) and declassified summary (p. 23). The intelligence reports are almost entirely redacted."
+  },
+  {
+   "name": "John Greenewald, «AARO Releases Final Report on “Eglin UAP” Incident», The Black Vault (24 abr 2024)",
+   "name_en": "John Greenewald, \"AARO Releases Final Report on 'Eglin UAP' Incident,\" The Black Vault (Apr 24, 2024)",
+   "url": "https://www.theblackvault.com/documentarchive/aaro-releases-final-report-on-eglin-uap-incident/",
+   "note": "Fecha de publicación del informe.",
+   "note_en": "Publication date of the report."
+  },
+  {
+   "name": "Howard Altman, «Eglin AFB Pilot Likely Saw A Lighting Balloon, Not A UFO Pentagon Concludes», The War Zone (abr 2024)",
+   "name_en": "Howard Altman, \"Eglin AFB Pilot Likely Saw A Lighting Balloon, Not A UFO Pentagon Concludes,\" The War Zone (Apr 2024)",
+   "url": "https://www.twz.com/air/eglin-afb-pilot-likely-saw-a-lighting-balloon-not-a-ufo-pentagon-concludes",
+   "note": "Reproduce las palabras de Gaetz en la audiencia y las cifras oficiales de enero de 2023.",
+   "note_en": "Quotes Gaetz at the hearing and gives the official figures of January 2023."
+  },
+  {
+   "name": "Joseph Trevithick, «Air Force Pilot's Bizarre Encounter With Capsule-Like Craft Off Florida Declassified», The War Zone (mar 2024)",
+   "name_en": "Joseph Trevithick, \"Air Force Pilot's Bizarre Encounter With Capsule-Like Craft Off Florida Declassified,\" The War Zone (Mar 2024)",
+   "url": "https://www.twz.com/air/air-force-pilots-bizarre-encounter-with-capsule-like-craft-off-florida-declassified",
+   "note": "Visita de los legisladores a la base y dudas sobre el tipo de avión.",
+   "note_en": "The lawmakers' visit to the base and doubts about the type of plane."
+  },
+  {
+   "name": "Micah Hanks, «AARO Has Only “Moderate Confidence” in Findings From Its Latest UAP Investigation. It's Easy to See Why», The Debrief (abr 2024)",
+   "name_en": "Micah Hanks, \"AARO Has Only 'Moderate Confidence' in Findings From Its Latest UAP Investigation. It's Easy to See Why,\" The Debrief (Apr 2024)",
+   "url": "https://thedebrief.org/the-intelligence-brief/aaro-has-only-moderate-confidence-in-findings-from-its-latest-uap-investigation-its-easy-to-see-why",
+   "note": "Objeciones de Mick West, de Marik von Rennenkampff y del propio autor. Recoge que el fabricante dijo no haber perdido ningún globo.",
+   "note_en": "Objections by Mick West, Marik von Rennenkampff and the author himself. It reports that the manufacturer said it had not lost any balloons."
+  }
+ ],
+ "classBasis": {
+  "es": "La AARO concluyó que era un objeto más ligero que el aire: un globo de gran tamaño, meteorológico, metalizado o de iluminación. Lo apoya en las imágenes, el viento, la posición del Sol y una prueba con un globo real. Sus dos socios, por separado, concluyeron que muy probablemente era un globo. En contra: la AARO solo tiene confianza moderada, Mick West no ve en la imagen infrarroja el globo de iluminación, y no se sabe de dónde salió. La clase cubre el objeto fotografiado, no los otros tres, que solo vio el radar.",
+  "en": "AARO concluded that it was a lighter-than-air object: a large balloon, a weather balloon, a Mylar balloon or a lighting balloon. It relies on the images, the wind, the sun's position and a test with a real balloon. Its two partners, working separately, concluded that it was very likely a balloon. Against it: AARO has only moderate confidence, Mick West does not see the lighting balloon in the infrared image, and no origin is known. The class covers the photographed object, not the other three, which only the radar saw.",
+  "source": "AARO, Case: “Eglin UAP” · Case Resolution (14 oct 2023), pp. 2 a 4",
+  "source_en": "AARO, Case: \"Eglin UAP\" · Case Resolution (Oct 14, 2023), pp. 2 to 4",
+  "url": "https://documents2.theblackvault.com/documents/osd/Case_Resolution_of_Eglin_UAP_2_508_.pdf"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

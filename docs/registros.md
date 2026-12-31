@@ -261,6 +261,18 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 - **Tombaugh 1949**: las cartas de 1956 a 1966 muestran domicilios y teléfonos: se citan sin enlace. El cuestionario de 1953 se aloja tapado.
 - **Edwards 1957 y Mountain Home 1949**: los originales de archive.org dejan leer datos personales; se aloja un extracto tapado. El piloto de Mountain Home pidió que no se publicara su nombre: no se enlazan los catálogos que lo dan.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 29 (31 dic 2026)
+
+- **Oregón 2017**: las grabaciones y el radar de la FAA solo se hallaron en los videos de The War Zone, con derechos; archive.org sin resultados; Commons solo mostró fotos genéricas del 142.º Ala, que no son del suceso; Commons y Openverse no respondieron por límite de consultas (31 dic 2026).
+- **San José de Valderas 1967**: las fotos salieron en la prensa y en el libro de Ribera y Farriols, con derechos; la copia de Commons figura como dominio público solo por «autor anónimo (1967)», motivo insuficiente; archive.org solo tiene Magonia 47, con derechos; Openverse no respondió por límite de consultas (31 dic 2026).
+- **Alto Nanay 2023**: las fotos y videos son de RPP, Infonoti y vecinos, con derechos y con menores a la vista; el acta policial no se conoce publicada; Commons y Openverse no respondieron por límite de consultas (31 dic 2026).
+- **Hombre mono de Delhi 2001**: los retratos policiales y las fotos de 2001 son de prensa india y agencias, con derechos; archive.org seco; Commons y Openverse no respondieron por límite de consultas (31 dic 2026).
+- **Georgia 2008**: las fotos son de prensa y de los promotores, con derechos; archive.org solo tiene audio de radio; el archivo de Commons DeadBigfoot.jpg ya no existe; Openverse no respondió por límite de consultas (31 dic 2026).
+- **Loveland 1972**: el recorte de The Cincinnati Post (1972) y el dibujo de los policías tienen derechos; Commons solo tiene una impresión artística, que no es del suceso; Openverse no respondió por límite de consultas (31 dic 2026).
+- **Pendiente de reintento**: en toda la tanda, lo que quedó sin respuesta por límite de consultas (Commons, Openverse) no está agotado.
+- **Alto Nanay 2023, enlaces**: se citan sin enlace las páginas que exponen a una menor o muestran cadáveres de otros casos.
+- **STS-75**: el extracto del informe de la NASA lleva la portada y las pp. 6 y 12; la rotura está en la p. 6.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».

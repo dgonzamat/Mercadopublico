@@ -334,4 +334,19 @@ CASOS_D = {
     # Su único papel libre trata de otra película (Woomera), no de la foto.
     "solway-firth-spaceman-1964": (DIA, lambda: nubes(((230, 100), (780, 140))) + cerro(300, 420, 900, 90, "#7d8f9a") + rect(0, 400, W, 60, "#5d8fa6") + rect(0, 450, W, 150, "#8a9a68") + poli([(560, 600), (640, 530), (820, 510), (1080, 480), (1080, 505), (840, 540), (700, 600)], "#5d8fa6") + auto(900, 470, 90, "#53606c") + persona(330, 590, 330, TINTA) + camara(385, 345, 96, PAPEL),
         "Un bombero halló una figura blanca en la foto de su hija; quizá era su esposa", "A firefighter found a white figure in a photo of his daughter; it may be his wife"),
+    "oregon-f15-2017": ("#6b7f95", lambda: rect(0, 330, W, 225, "#d9a37c", 'opacity="0.6"') + pico(880, 560, 700, 190, "#4d5a68", True) + cerro(260, 560, 900, 110, "#3b4753") + avion(800, 130, 230, "#ffffff") + avion(230, 220, 330, "#35465a") + caza(560, 400, 170, OSCURO, True) + caza(720, 450, 170, OSCURO, True) + rect(0, 555, W, 45, OSCURO),
+        "Varios pilotos vieron un avión blanco; los cazas no lo encontraron", "Several pilots saw a white plane; the fighters could not find it"),
+    "san-jose-valderas-1967": (ALBA, lambda: nubes(((900, 90),), "#f3dcc2") + rect(0, 490, W, 110, "#8d7a55")
+        + rect(130, 350, 330, 150, "#6f5038") + "".join(rect(x, 290, 60, 210, "#6f5038") + "".join(rect(x + k * 24, 274, 13, 18, "#6f5038") for k in range(3)) for x in (100, 265, 430))
+        + "".join(rect(x, 390, 24, 44, "#e9c9a8") for x in (185, 225, 350, 390))
+        + disco(690, 190, 330, "#53606c")
+        + elipse(690, 212, 95, 22, "#c9c5ba") + curva("M664 200 Q676 212 664 224", TINTA, 5) + curva("M716 200 Q704 212 716 224", TINTA, 5) + linea(671, 212, 709, 212, TINTA, 4) + linea(690, 202, 690, 222, TINTA, 4)
+        + persona(890, 580, 220, TINTA) + camara(862, 400, 56, "#5b6b78"),
+        "Un fotógrafo que nadie conoció envió al diario el platillo de Ummo", "An unknown photographer sent the paper pictures of the Ummo saucer"),
+    "alto-nanay-pelacaras-2023": (NOCHE, lambda: estrellas(905) + "".join(elipse(x, 400, 95, 120 + (x * 7) % 50, "#16202b") for x in range(20, 1100, 110)) + rect(0, 400, W, 80, "#16202b") + palmera(600, 480, 300, "#16202b") + palmera(985, 480, 260, "#16202b") + mar(470)
+        + f'<path d="M0 490 H560 C640 505 660 560 700 600 H0 Z" fill="{CERCA}"/>'
+        + "".join(rect(x, 440, 10, 80, "#6f5038") for x in (70, 150, 230)) + casa(150, 450, 190, "#5b6b78")
+        + "".join(persona(x, 585, 150, "#8fa0b0") + linea(x + 24, 505, x + 70, 490, PAPEL, 8) for x in (330, 430)) + haz(505, 488, 850, 330, 120, AMBAR)
+        + persona(860, 400, 200, "#0c1218") + elipse(860, 222, 24, 44, "#0c1218") + luces(((851, 214), (869, 214)), 4, AMBAR) + luces(((848, 406), (872, 406)), 7, ROJO),
+        "La comunidad ikitu contó que encapuchados flotaban de noche", "The Ikitu community said hooded figures floated at night"),
 }

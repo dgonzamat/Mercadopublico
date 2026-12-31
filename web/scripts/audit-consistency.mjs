@@ -517,6 +517,12 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "oregon-f15-2017": "las grabaciones y el radar de la FAA solo se hallaron en los videos de The War Zone, con derechos; archive.org sin resultados; Commons solo mostró fotos genéricas del 142.º Ala, que no son del suceso; Commons y Openverse no respondieron por límite de consultas (31 dic 2026)",
+  "san-jose-valderas-1967": "las fotos salieron en la prensa y en el libro de Ribera y Farriols, con derechos; la copia de Commons figura como dominio público solo por «autor anónimo (1967)», motivo insuficiente; archive.org solo tiene Magonia 47, con derechos; Openverse no respondió por límite de consultas (31 dic 2026)",
+  "alto-nanay-pelacaras-2023": "las fotos y videos son de RPP, Infonoti y vecinos, con derechos y con menores a la vista; el acta policial no se conoce publicada; Commons y Openverse no respondieron por límite de consultas (31 dic 2026)",
+  "hombre-mono-delhi-2001": "los retratos policiales y las fotos de 2001 son de prensa india y agencias, con derechos; archive.org seco; Commons y Openverse no respondieron por límite de consultas (31 dic 2026)",
+  "georgia-bigfoot-2008": "las fotos son de prensa y de los promotores, con derechos; archive.org solo tiene audio de radio; el archivo de Commons DeadBigfoot.jpg ya no existe; Openverse no respondió por límite de consultas (31 dic 2026)",
+  "loveland-frogman-1972": "el recorte de The Cincinnati Post (1972) y el dibujo de los policías tienen derechos; Commons solo tiene una impresión artística, que no es del suceso; Openverse no respondió por límite de consultas (31 dic 2026)",
   "enfield-monstruo-1973": "la prensa de 1973 (AP, Reading Eagle) tiene derechos; no se conoce parte policial publicado; Commons sin resultados para «Enfield Monster»; Openverse no respondió por límite de consultas (31 dic 2026)",
   "big-muddy-murphysboro-1973": "los partes y las fotos de las marcas son de la policía de Murphysboro, sin licencia declarada y con datos de particulares y menores; dibujos de testigos y prensa con derechos; Commons sin resultados; Openverse no respondió por límite de consultas (31 dic 2026)",
   "dover-demon-1977": "los dibujos de los testigos y la prensa tienen derechos; Commons solo tiene una recreación de un usuario (2023), que no es del suceso; Openverse no respondió por límite de consultas (31 dic 2026)",
