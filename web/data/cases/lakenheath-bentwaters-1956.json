@@ -105,16 +105,17 @@
       "fallbackUrl": "https://archive.org/details/1956-08-7069309-Bentwaters-Lakenheath-England"
     },
     {
-      "src": "/pursue/lakenheath-bentwaters-1956-esquema.png",
-      "src_en": "/pursue/lakenheath-bentwaters-1956-esquema-en.png",
+      "src": "/pursue/lakenheath-bentwaters-1956-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la pantalla del radar y el caza de la RAF",
-      "title_en": "Illustration · the radar screen and the RAF fighter",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el caza Venom con la luz detrás, de noche",
+      "title_en": "Recreation · the Venom fighter with the light behind it, at night",
+      "description": "El avión dibujado es un Venom monoplaza; el del caso era la versión de caza nocturno. El piloto vio una luz blanca y la perdió; después siguió la señal por radar.",
+      "description_en": "The aircraft drawn is a single-seat Venom; the one in the case was the night-fighter version. The pilot saw a white light and lost it; he then tracked the signal on radar.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Tony Hisgett, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Tony Hisgett, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Venom_3_(4703782203).jpg"
     }
   ],
   "evidenceReviewed": "2026-09-28",

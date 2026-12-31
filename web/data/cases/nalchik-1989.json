@@ -111,16 +111,15 @@
       "description_en": "Faxed English translation of a report on the trajectory and shape of the object that flew over Nalchik on February 13, 1989, within a 70-page PDF that the Las Vegas station KLAS-TV published in January 2026. It fills p. 34 and two lines of p. 35, where the fax breaks off; it carries the subject \"UFO-mat-9,\" does not name the body that wrote it and has no date or signature, and the three drawings it cites are not in the PDF. According to KLAS-TV, the original is held by U.S. intelligence."
     },
     {
-      "src": "/pursue/nalchik-1989-esquema.png",
-      "src_en": "/pursue/nalchik-1989-esquema-en.png",
+      "src": "/pursue/nalchik-1989-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la luz roja y las seis verdes sobre Nálchik",
-      "title_en": "Illustration · the red light and the six green ones over Nalchik",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el objeto alargado, con ventanas y focos, sobre Nálchik",
+      "title_en": "Recreation · the elongated object, with windows and searchlights, over Nalchik",
+      "description": "Según el informe traducido del ruso. La calle y los edificios son una suposición.",
+      "description_en": "Based on the report translated from Russian. The street and the buildings are an assumption.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "evidenceReviewed": "2026-12-01"
