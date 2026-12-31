@@ -13,7 +13,8 @@
     "lng": 42,
     "place": "Oriente Medio (ubicación exacta no revelada)",
     "place_en": "Middle East (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Oriente Medio", "name_en": "Middle East", "areas": ["Iraq", "Iran", "Syria", "Jordan", "Saudi Arabia", "Kuwait", "Bahrain", "Qatar", "United Arab Emirates", "Oman", "Yemen", "Israel", "Palestine", "Lebanon", "Turkey", "Egypt"]}
   },
   "tier": "S",
   "mundanoType": "sin_propuesta",

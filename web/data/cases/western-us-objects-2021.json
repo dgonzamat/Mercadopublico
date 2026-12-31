@@ -14,7 +14,8 @@
     "lng": -116,
     "place": "Campo de tiro militar, oeste de EE. UU. (ubicación no revelada)",
     "place_en": "Military range, western U.S. (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Oeste de EE. UU.", "name_en": "Western U.S.", "areas": ["Washington", "Oregon", "California", "Nevada", "Idaho", "Montana", "Wyoming", "Utah", "Colorado", "Arizona", "New Mexico"]}
   },
   "tier": "A",
   "epistemicStatus": "documented",

@@ -14,7 +14,8 @@
     "lng": -75,
     "place": "Campo de entrenamiento de la Marina de EE. UU. (lugar no revelado)",
     "place_en": "U.S. Navy training range (location not disclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Estados Unidos", "name_en": "United States", "areas": ["United States of America"]}
   },
   "tier": "A",
   "epistemicStatus": "documented",

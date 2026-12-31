@@ -15,7 +15,8 @@
     "lng": -90,
     "place": "Golfo de América (ubicación exacta no revelada)",
     "place_en": "Gulf of America (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Golfo de América", "name_en": "Gulf of America", "km": 1000}
   },
   "tier": "A",
   "epistemicStatus": "documented",

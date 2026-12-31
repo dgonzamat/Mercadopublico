@@ -14,7 +14,8 @@
     "lng": -106.0,
     "place": "Nuevo México · ubicación no divulgada",
     "place_en": "New Mexico · undisclosed location",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Nuevo México", "name_en": "New Mexico", "areas": ["New Mexico"]}
   },
   "tier": "B",
   "mundanoType": "fraude",

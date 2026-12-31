@@ -12,7 +12,8 @@
     "lng": 5.9,
     "place": "Sureste de Francia (ubicación reservada)",
     "place_en": "South-eastern France (location withheld)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Francia", "name_en": "France", "areas": ["France"]}
   },
   "tier": "B",
   "category": "incident",

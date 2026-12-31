@@ -14,7 +14,8 @@
     "lng": -121.0,
     "place": "Zona horaria del Pacífico, EE. UU. (lugar exacto no revelado)",
     "place_en": "Pacific Time Zone, U.S. (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Zona horaria del Pacífico", "name_en": "Pacific Time Zone", "areas": ["Washington", "Oregon", "California", "Nevada"]}
   },
   "tier": "B",
   "epistemicStatus": "documented",

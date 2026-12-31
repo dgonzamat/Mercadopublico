@@ -17,7 +17,8 @@
     "lng": 69.2,
     "place": "Espacio aéreo de Afganistán (ubicación exacta no revelada)",
     "place_en": "Afghan airspace (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Afganistán", "name_en": "Afghanistan", "areas": ["Afghanistan"]}
   },
   "tier": "B",
   "epistemicStatus": "documented",

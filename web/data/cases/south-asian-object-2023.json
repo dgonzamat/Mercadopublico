@@ -14,7 +14,8 @@
     "lng": 75,
     "place": "Asia del Sur (ubicación exacta no revelada)",
     "place_en": "South Asia (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Asia del Sur", "name_en": "South Asia", "areas": ["India", "Pakistan", "Bangladesh", "Nepal", "Bhutan", "Sri Lanka"]}
   },
   "tier": "A",
   "epistemicStatus": "documented",

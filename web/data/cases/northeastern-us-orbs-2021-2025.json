@@ -16,7 +16,8 @@
     "lng": -72.3,
     "place": "Zona rural del noreste de EE. UU. (ubicación no revelada)",
     "place_en": "Rural northeastern U.S. (exact location undisclosed)",
-    "precision": "none"
+    "precision": "none",
+    "region": {"name": "Noreste de EE. UU.", "name_en": "Northeastern U.S.", "areas": ["Maine", "New Hampshire", "Vermont", "Massachusetts", "Rhode Island", "Connecticut", "New York", "New Jersey", "Pennsylvania"]}
   },
   "tier": "A",
   "probability": 54,
