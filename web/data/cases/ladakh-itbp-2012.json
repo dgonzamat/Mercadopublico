@@ -122,16 +122,17 @@
       "source_en": "Lok Sabha, Parliament of India (Digital Library, elibrary.sansad.in)"
     },
     {
-      "src": "/pursue/ladakh-itbp-2012-esquema.png",
-      "src_en": "/pursue/ladakh-itbp-2012-esquema-en.png",
+      "src": "/pursue/ladakh-itbp-2012-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Guardias fronterizos anotaron más de cien avisos de esferas de luz",
-      "title_en": "Illustration · Border guards logged more than a hundred sightings of glowing spheres",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · guardias fronterizos siguen con un teodolito la luz sobre el Pangong Tso",
+      "title_en": "Recreation · border guards track the light over Pangong Tso with a theodolite",
+      "description": "La luz se dibuja más grande de lo que se ve un planeta. La foto de base es de 2014.",
+      "description_en": "The light is drawn larger than a planet looks. The base photo was taken in 2014.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Maitra, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Maitra, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Pangong_Tso,_Ladakh,_India.tif"
     }
   ],
   "evidenceReviewed": "2026-11-12",

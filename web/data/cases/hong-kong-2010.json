@@ -71,16 +71,17 @@
       "description_en": "The Observatory's page with the text of the statement and its two figures: the photo from the Cheung Chau weather camera on September 8 at 21:00:09, in which someone saw a UFO, and the one from the next night at 21:00:07, with the same bright spot in the same place. The Observatory attributes it to a nearby lamp reflected in the glass that protects the camera. The page also includes the Google Street View link to the street lamp at the entrance of the Tai Lam Tunnel."
     },
     {
-      "src": "/pursue/hong-kong-2010-esquema.png",
-      "src_en": "/pursue/hong-kong-2010-esquema-en.png",
+      "src": "/pursue/hong-kong-2010-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Hubo ocho avisos en noche de tormenta; tres señalaban un farol",
-      "title_en": "Illustration · Eight reports came in on a stormy night; three pointed to a street lamp",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la noche de los rayos en el túnel de Tai Lam, con el farol que se tomó por un ovni",
+      "title_en": "Recreation · the night of the lightning record at Tai Lam Tunnel, with the street lamp taken for a UFO",
+      "description": "El Observatorio no dijo cuál de los faroles era; se eligió el más alto de la foto de base, que es de 2007.",
+      "description_en": "The Observatory did not say which lamp it was; this shows the tallest one in the base photo, taken in 2007.",
+      "source": "Dibujo de UAP Codex a partir de una foto de WiNG, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by WiNG, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Tal_Lam_Tunnel_2007.jpg"
     }
   ],
   "sources": [

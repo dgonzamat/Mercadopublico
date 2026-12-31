@@ -122,16 +122,17 @@
       "source_en": "arXiv (Main Astronomical Observatory, National Academy of Sciences of Ukraine)"
     },
     {
-      "src": "/pursue/kyiv-mao-observations-2022-esquema.png",
-      "src_en": "/pursue/kyiv-mao-observations-2022-esquema-en.png",
+      "src": "/pursue/kyiv-mao-observations-2022-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Astrónomos de Kyiv grabaron manchas y puntos rápidos de día",
-      "title_en": "Illustration · Kyiv astronomers recorded fast dark spots and points by day",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · manchas oscuras sobre el observatorio de Holosiiv, con una cámara apuntando al cielo",
+      "title_en": "Recreation · dark spots over the Holosiiv observatory, with a camera pointed at the sky",
+      "description": "Las manchas se ven más grandes que en las grabaciones, y la cámara de los astrónomos no consta junto a esta cúpula.",
+      "description_en": "The spots are larger than in the recordings, and nothing places the astronomers’ camera next to this dome.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Natall Temekh, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Natall Temekh, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D1%81%D0%B5%D1%80%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%B2_%D0%93%D0%BE%D0%BB%D0%BE%D1%81%D1%96%D1%94%D0%B2%D0%BE.jpg"
     }
   ]
 }

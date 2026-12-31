@@ -115,16 +115,15 @@
       "page": 18
     },
     {
-      "src": "/pursue/kerekere-congo-1965-esquema.png",
-      "src_en": "/pursue/kerekere-congo-1965-esquema-en.png",
+      "src": "/pursue/kerekere-congo-1965-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Según un informe, un objeto explotó y dejó un trozo de metal",
-      "title_en": "Illustration · According to a report, an object exploded and left a piece of metal",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el fragmento de 41 gramos con seis aletas en T, junto a una regla",
+      "title_en": "Recreation · the 41-gram fragment with six T-shaped fins, next to a ruler",
+      "description": "Forma y medidas según el informe de 1965; la copia que se conserva no deja ver bien sus fotos.",
+      "description_en": "Shape and size follow the 1965 report; its photos are barely legible in the surviving copy.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "evidenceReviewed": "2026-09-27",
