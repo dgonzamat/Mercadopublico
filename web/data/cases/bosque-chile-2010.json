@@ -91,16 +91,17 @@
   "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "src": "/pursue/bosque-chile-2010-esquema.png",
-      "src_en": "/pursue/bosque-chile-2010-esquema-en.png",
+      "src": "/pursue/bosque-chile-2010-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · El objeto solo se vio después, al pasar despacio la grabación",
-      "title_en": "Illustration · The object was only noticed later, playing the footage slowly",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La exhibición aérea en El Bosque y el objeto que solo apareció después en el video",
+      "title_en": "Recreation · The air show at El Bosque and the object that only turned up later on video",
+      "description": "Nadie notó el objeto en el momento. Aquí se ve más grande que en las grabaciones, y la foto de base es de otra ocasión.",
+      "description_en": "Nobody noticed the object at the time. It is shown larger than in the recordings, and the base photo is from another occasion.",
+      "source": "Dibujo de UAP Codex a partir de una foto de TRTPUWU, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by TRTPUWU, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Aviones_de_FACH_Halcones.jpg"
     }
   ]
 }
