@@ -88,16 +88,17 @@
       "source": "Patrick Gross, «The attic» (ufology.patrickgross.org)"
     },
     {
-      "src": "/pursue/oloron-gaillac-1952-esquema.png",
-      "src_en": "/pursue/oloron-gaillac-1952-esquema-en.png",
+      "src": "/pursue/oloron-gaillac-1952-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Vecinos vieron un cilindro y esferas rojas mientras caían filamentos",
-      "title_en": "Illustration · Townspeople saw a cylinder and red spheres while threads fell",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El cilindro y las esferas con anillo sobre Oloron, según los vecinos",
+      "title_en": "Recreation · The cylinder and ringed spheres over Oloron, as residents described them",
+      "description": "La vista de la ciudad sale de una postal de 1905.",
+      "description_en": "The view of the town comes from a 1905 postcard.",
+      "source": "Dibujo de UAP Codex a partir de una postal de 1905 (Bibliothèque patrimoniale de Pau), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a 1905 postcard (Bibliothèque patrimoniale de Pau), Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Oloron-Sainte-Marie_-_Vue_g%C3%A9n%C3%A9rale_du_Quartier_Sainte-Marie_-_btv1b10583627s.jpg"
     }
   ],
   "classBasis": {

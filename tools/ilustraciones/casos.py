@@ -14,7 +14,6 @@ from PIL import Image, ImageFont
 
 from escenas_b import CASOS_B
 from escenas_c import CASOS_C
-from escenas_cripto import CASOS_CRIPTO
 from escenas_d import CASOS_D
 from esquemas import RAIZ, SALIDA
 from piezas import (AMBAR, BRUMA, CERCA, CLARO, GRIS, LEJOS, NOCHE, PAPEL, ROJO, TINTA, VERDE, antena, avion, buque, casa, caza, cerro,
@@ -169,7 +168,7 @@ CASOS = {
                      "Two red lights seemed to follow the plane, which diverted to Valencia"),
 }
 
-CASOS.update(CASOS_B | CASOS_C | CASOS_D | CASOS_CRIPTO)
+CASOS.update(CASOS_B | CASOS_C | CASOS_D)
 
 
 def renglones(texto, ancho, tam, maximo):
