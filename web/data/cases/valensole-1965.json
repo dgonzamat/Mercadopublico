@@ -116,16 +116,17 @@
       "source": "GEIPAN · Centre national d'études spatiales (CNES)"
     },
     {
-      "src": "/pursue/valensole-1965-esquema.png",
-      "src_en": "/pursue/valensole-1965-esquema-en.png",
+      "src": "/pursue/valensole-1965-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un agricultor contó que halló un objeto posado en su campo de lavanda",
-      "title_en": "Illustration · A farmer said he found an object resting in his lavender field",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El objeto y sus dos ocupantes en el campo de lavanda, según Masse",
+      "title_en": "Recreation · The object and its two occupants in the lavender field, as Masse described them",
+      "description": "El campo es del llano de Valensole, fotografiado en 2005.",
+      "description_en": "The field is on the Valensole plateau, photographed in 2005.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Jddmano, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Jddmano, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Plateau_de_valensole1.JPG"
     }
   ],
   "misidSubtype": "aeronave",
