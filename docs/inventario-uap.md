@@ -174,6 +174,8 @@ Décima tanda (25 dic 2026), con ficha: Davis-Monthan 1952 (843, `1952-05-631411
 
 Undécima tanda (26 dic 2026), con ficha: Kirksville 1952 (853, `1952-07-7274433`), Dillon 1949 (854), McKinney 1956 (855), Hawái 1966 (856, `1966-06-8281866`), Gaylesville 1966 (857) y Bunker Hill 1959 (858); los expedientes sin identificador dejan leer datos personales y no se enlazan. Vistos y en reserva: Griffiss 1960 (`1960-02-6970327`, prueba del globo Echo), Pope 1950 (`1950-10-9617368`), Oak Ridge dic 1951 (`1951-12-6308828`), Cochise 1955 (`6965163`, `6967459`), Kyushu 1960 (`8601538`), océano Índico 1963 (`8662515`, posible etapa Agena), RC-121D 1961 (`8676162`), Colorado Springs 1952 (`8580661`) y Centerville 1952 (`6311056`).
 
+Duodécima tanda (31 dic 2026), con ficha: Hollywood 1960 (870, archivado por error dentro del expediente de Griffiss), Oak Ridge K-25 (871, `1951-12-6308828`), Pope y Fort Bragg (872), Kyushu (873, `1960-11-8601538`), golfo de Guinea (874, `1960-08-7821660`) y Thetis (875). Los expedientes de archive.org de Hollywood, Pope y Thetis dejan leer datos personales y no se enlazan. Vistos y sin usar: Cochise 1955 (los dos son solo la tarjeta), Centerville y Colorado Springs 1952 y Pebble Beach. Sigue en reserva Griffiss 1960.
+
 El inventario de ovnis no está agotado: al cruzar la lista de desconocidos de Blue Book de Don Berliner con los expedientes de archive.org quedan unos 325 sin ficha (cruce automático, sin revisar a mano). Candidatos sin leer a fondo: Rapid City (1947), Shreveport (1947), Ellenton (1952, `9613233`), mar del Japón (1952, `6310666`), Hungnam (oct 1952, `6383829`), Marrakech (ago 1952, `8771743`) y Shemya (1949, `6792974`).
 
 ## Barrido diario del 22 dic 2026
@@ -224,7 +226,7 @@ Salen de cruzar los 87 países con los 10.764 identificadores de `collection:pro
 
 | Lugar y fecha | País | Expediente | Qué dice la tarjeta | Situación |
 |---|---|---|---|---|
-| Frente a Gabón, 22 ago 1960, 17:51 GMT | GA | `1960-08-7821660-NNWofLebreville-Africa` · **sí** | Tripulación de un C-124 ve estallar una bola naranja; nube durante 9 minutos; «Meteor», probable bólido | En reserva: calcular si la costa más cercana es Gabón o Santo Tomé y Príncipe |
+| Frente a Gabón, 22 ago 1960, 17:51 GMT | GA | `1960-08-7821660-NNWofLebreville-Africa` · **sí** | Tripulación de un C-124 ve estallar una bola naranja; nube durante 9 minutos; «Meteor», probable bólido | Con ficha: 874 `libreville-c124-1960` (la costa más cercana es la de Guinea Ecuatorial) |
 | Antigua, sep 1966 | AG | `1966-09-8291088-Antigua` · **sí** | Estelas que caen al mar; «Astro (METEOR)», con la nota a mano «but insuff info» | En reserva: muy poca información |
 | África Ecuatorial Francesa, 19 jul 1954 | por fijar | `1954-07-8715011-Fr-Eq-Africa` · **parcial** | «Insufficient data»; remite al informe de la CIA 00-W-30904 | En reserva: abrir el informe de la CIA para saber el país |
 

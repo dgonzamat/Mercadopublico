@@ -1,0 +1,126 @@
+{
+ "id": "oak-ridge-k25-1951",
+ "num": 871,
+ "name": "Oak Ridge K-25 · un guardia ve subir y bajar un cuadrado",
+ "name_en": "Oak Ridge K-25 · guard sees a square rise and fall",
+ "seoTitle": "Oak Ridge 1951: el objeto cuadrado sobre la planta K-25",
+ "seoTitle_en": "Oak Ridge 1951: the square object by the K-25 plant",
+ "seoDescription": "El 7 de diciembre de 1951, un guardia de la planta de uranio K-25 vio un cuadrado blanco grisáceo subir a las nubes y bajar. Quedó sin identificar.",
+ "seoDescription_en": "On December 7, 1951, a guard at the K-25 uranium plant saw a grayish-white square rise into the clouds and come down. It was never identified.",
+ "year_start": 1951,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 35.932,
+  "lng": -84.405,
+  "place": "Planta K-25, Oak Ridge, Tennessee",
+  "place_en": "K-25 plant, Oak Ridge, Tennessee",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.62,
+  "humana_clasificada": 0.05,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.28
+ },
+ "probability": 31,
+ "summary": "El 7 de diciembre de 1951, a las 8:15 de la mañana, un guardia de la planta de uranio K-25, en Oak Ridge (Tennessee), vio desde su torre un objeto cuadrado, blanco grisáceo, parecido a un trozo de lona. Durante dos minutos subió hasta las nubes y bajó hacia una cresta de colinas varias veces, sin ruido. Sus jefes creyeron que hablaba de algo en tierra y mandaron patrullas; los cazas no fueron avisados hasta casi dos horas después y no hallaron nada. El informe militar sugirió que el guardia vio algo, pero calculó mal el recorrido y la velocidad. La Fuerza Aérea lo dejó sin identificar.",
+ "summary_en": "On December 7, 1951, at 8:15 a.m., a guard at the K-25 uranium plant in Oak Ridge, Tennessee, saw from his tower a square, grayish-white object that looked like a piece of canvas. For two minutes it rose to the clouds and came back down toward a ridge several times, without a sound. His superiors thought he meant something on the ground and sent patrols; the fighters were not alerted until almost two hours later and found nothing. The military report suggested that the guard had seen something but misjudged how far and how fast it moved. The Air Force left it unidentified.",
+ "patterns": [
+  "8f"
+ ],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/oak-ridge-k25-1951-informe.jpg",
+   "type": "image",
+   "title": "El resumen del informe y su conclusión",
+   "title_en": "The report summary and its conclusion",
+   "description": "Portada del informe del 24 de diciembre de 1951. Calcula que el objeto tendría que haber recorrido unos 14.000 pies por minuto y sugiere que el guardia vio algo, pero se equivocó en el recorrido y la velocidad.",
+   "description_en": "Cover page of the report of December 24, 1951. It works out that the object would have had to cover some 14,000 feet per minute and suggests that the guard saw something but was wrong about how far and how fast it moved.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., expediente 1951-12-6308828 (p. 2)",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, file 1951-12-6308828 (p. 2)",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/oak-ridge-k25-1951-expediente.pdf",
+   "type": "pdf",
+   "fallbackUrl": "https://archive.org/details/1951-12-6308828-OakRidge-Tenn",
+   "title": "El expediente completo: ficha, informe y extracto",
+   "title_en": "The full file: card, report and extract",
+   "description": "Cinco páginas. Ficha con la conclusión «Unidentified» (p. 1), informe de la 30.ª División Aérea (pp. 2 a 4) y extracto de un informe de situación posterior (p. 5). El nombre, la edad y el domicilio del guardia están tachados en el original.",
+   "description_en": "Five pages. Card with the conclusion \"Unidentified\" (p. 1), report by the 30th Air Division (pp. 2 to 4) and extract from a later status report (p. 5). The guard's name, age and address are blacked out in the original.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  }
+ ],
+ "whatHappened": "K-25 era una de las grandes plantas de Oak Ridge, en Tennessee, donde se enriquecía uranio para el programa nuclear de Estados Unidos. La rodeaban torres de vigilancia. El viernes 7 de diciembre de 1951, un guardia de la empresa que la operaba llevaba 45 minutos de turno en la torre 14, al oeste de la planta.\n\nA las 8:15 vio algo hacia el nor-noroeste, a cosa de una milla (1,6 km), sobre una cresta de colinas bajas. Era cuadrado, de unos seis metros de lado, entre blanco y gris. Parecía liso, pero no brillaba. No tenía marcas ni salientes, y al guardia le recordó un trozo cuadrado de lona. Siempre mostraba la misma cara.\n\nCuando lo descubrió estaba a unos 90 metros por encima de la cresta y subía recto. Llegó a la base de las nubes, a 6.000 pies (1.800 metros), y volvió a bajar. Subió de nuevo, esta vez inclinado hacia la izquierda, y entró en las nubes. Salió, descendió otra vez casi hasta la cresta, trazó un círculo ascendente y se perdió en las nubes. Todo duró unos dos minutos.\n\nNo oyó ruido ni vio humo. Dijo que la velocidad era constante, como la de un avión corriente, y que el objeto se movía tanto a favor del viento como en contra. Soplaba del suroeste, a unos 30 km/h. Había nubes sueltas y muy buena visibilidad.\n\nEl guardia avisó, pero no explicó que el objeto estaba en el aire. El servicio de seguridad pensó en personas en tierra y envió patrullas, que no hallaron nada. A las 10:00 volvieron a llamarlo y se aclaró la confusión. A las 10:02 se avisó al radar militar, que desvió hacia allí dos cazas F-47 que ya patrullaban. Habían pasado casi dos horas. Los pilotos no encontraron nada.",
+ "whatHappened_en": "K-25 was one of the great plants at Oak Ridge, Tennessee, where uranium was enriched for the U.S. nuclear program. Watchtowers stood around it. On Friday, December 7, 1951, a guard employed by the company that ran the plant was 45 minutes into his shift in Tower 14, on the west side.\n\nAt 8:15 he saw something to the north-northwest, about a mile away, above a ridge of low hills. It was square, about 20 feet on a side, between white and gray. It looked smooth but not shiny. It had no markings or protrusions, and it reminded the guard of a square piece of canvas. It always kept the same face toward him.\n\nWhen he first noticed it, it was about 300 feet above the ridge and rising straight up. It reached the base of the clouds, at 6,000 feet, and came back down. It went up again, this time slanting to the left, and entered the clouds. It came out, dropped almost to the ridge once more, made a rising circle and was lost in the clouds. The whole thing lasted about two minutes.\n\nHe heard no sound and saw no smoke. He said its speed was constant, like that of an ordinary aircraft, and that it moved both with the wind and against it. The wind was from the southwest at just under 20 miles per hour. There were scattered clouds and very good visibility.\n\nThe guard reported it but did not say that the object was in the air. The security office assumed people on the ground and sent patrols, which found nothing. At 10:00 it called him back and the confusion was cleared up. At 10:02 the military radar station was notified, and it sent over two F-47 fighters already on patrol. Almost two hours had passed. The pilots found nothing.",
+ "whyMatters": "El suceso ocurrió junto a una instalación nuclear que ya había tenido una racha de avisos un año antes, con señales de radar y guardias que vieron objetos en octubre de 1950 [[oak-ridge-1950]]. Esta vez hubo un solo testigo y ningún instrumento lo registró. El informe se firmó el 24 de diciembre, más de dos semanas después.\n\nEl informe lo preparó el capitán Robert K. Hall y lo aprobó el teniente coronel Bruce K. Baumgardner, director de inteligencia de la defensa aérea del este del país. Hace la cuenta: tres subidas y dos bajadas hasta las nubes en dos minutos exigían unos 14.000 pies por minuto, cerca de 260 km/h en vertical, y el guardia había hablado de una subida lenta en el último tramo. Sugiere que el hombre vio algo, pero se equivocó en cuánto y a qué velocidad se movió. No propone qué era.\n\nEl guardia contaba con el aprecio de sus superiores, según el informe, y decía no tener problemas de vista. El mismo documento anota sin embargo una agudeza de 20/70, claramente inferior a la normal. A una milla, un cuadrado de seis metros se ve, según un cálculo con esas cifras, algo menor que la mitad de la Luna llena. A esa distancia, el tamaño y la altura son estimaciones a ojo.\n\nLos papeles tampoco concuerdan en la hora. El informe da las 8:15 de la mañana, hora del Este; la ficha añade una hora de Greenwich que equivale a las 9:15. La diferencia cambia poco: entre las 7:59 y las 10:04 las nubes, la visibilidad y el viento apenas variaron.\n\nLa comparación con una lona y el viento hacen pensar en algo ligero arrastrado por el aire, pero ningún documento lo propone y no se conoce que nadie buscara un objeto así. El guardia, además, lo vio ir contra el viento y repetir el recorrido.\n\nUn resumen posterior de la Fuerza Aérea dice que ni el radar ni los cazas pudieron dar con el objeto. Es cierto, pero sin las horas engaña: nadie los avisó hasta que había desaparecido. La ficha del caso lo dejó como no identificado, sin comentario, y así figura en la lista oficial.",
+ "whyMatters_en": "The sighting took place next to a nuclear facility that had already seen a run of reports a year earlier, with radar signals and guards seeing objects in October 1950 [[oak-ridge-1950]]. This time there was a single witness, and no instrument recorded it. The report was signed on December 24, more than two weeks later.\n\nThe report was prepared by Captain Robert K. Hall and approved by Lieutenant Colonel Bruce K. Baumgardner, director of intelligence for air defense in the eastern United States. It does the math: three climbs and two descents to and from the clouds in two minutes required about 14,000 feet per minute, roughly 160 miles per hour straight up and down, and the guard had described part of the last climb as slow. It suggests that the man saw something but was wrong about how far and how fast it moved. It does not say what it might have been.\n\nThe guard was well regarded by his superiors, according to the report, and said he had no eye trouble. Yet the same document notes eyesight of 20/70, clearly below normal. A 20-foot square a mile away looks, by a calculation from those figures, a little less than half as wide as the full Moon. At that distance, size and height are guesses by eye.\n\nThe papers do not agree on the time either. The report gives 8:15 a.m. Eastern; the card adds a Greenwich time equal to 9:15. The difference matters little: between 7:59 and 10:04 the clouds, the visibility and the wind hardly changed.\n\nThe comparison with canvas and the wind suggest something light carried by the air, but no document proposes it, and there is no known search for such an object. The guard also saw it go against the wind and repeat its path.\n\nA later Air Force summary says neither radar nor fighters could make contact with the object. That is true, but misleading without the times: no one alerted them until it was gone. The case card left it as unidentified, with no comment, and that is how it stands on the official list.",
+ "evidence": [
+  "Descripción del guardia (p. 3 del extracto): cuadrado de unos veinte pies, «Resembled a square piece of canvas», parecido a un trozo cuadrado de lona; siempre de frente al observador; velocidad constante, sin ruido ni humo.",
+  "Recorrido (p. 4): visto primero a 300 pies sobre la cresta, subida recta hasta las nubes, bajada, subida a 45 grados hacia la izquierda, nueva bajada, círculo y última subida a unos 20 grados.",
+  "Conclusión del informe (p. 2): «Suggest the observer saw something as stated in the report, but was in error as to the amount and speed of travel». La cresta más alta posible, 3.000 pies, aún daría 10.000 pies por minuto.",
+  "Valoración del informe (p. 2): «F-5». En la escala de los servicios de inteligencia, la letra F indica una fuente cuya fiabilidad no puede juzgarse y el 5, información improbable.",
+  "Tiempo (pp. 3 y 4): entre las 7:59 y las 10:04, nubes entre 6.000 y 6.500 pies, visibilidad de 30 millas y viento del suroeste de 16 a 20 millas por hora.",
+  "Los documentos no coinciden en el número de recorridos: tres subidas y dos bajadas en el informe, «rose and descended three times» en el resumen posterior (p. 5). El informe y la ficha hablan además de cuatro periodos de observación de 30 a 40 segundos (pp. 1 y 2).",
+  "Lista de casos no identificados de Blue Book: número 1021, «December 7, 1951, Oak Ridge, Tennessee»."
+ ],
+ "evidence_en": [
+  "The guard's description (p. 3 of the extract): a square of about twenty feet, \"Resembled a square piece of canvas\"; always broadside to the observer; constant speed, no sound or smoke.",
+  "Path (p. 4): first seen 300 feet above the ridge, straight climb to the clouds, descent, climb at 45 degrees to the left, another descent, a circle and a final climb at about 20 degrees.",
+  "The report's conclusion (p. 2): \"Suggest the observer saw something as stated in the report, but was in error as to the amount and speed of travel.\" Even the highest possible ridge, 3,000 feet, would give 10,000 feet per minute.",
+  "Rating of the report (p. 2): \"F-5.\" On the scale used by intelligence services, the letter F marks a source whose reliability cannot be judged, and 5, improbable information.",
+  "Weather (pp. 3 and 4): between 7:59 and 10:04 a.m., clouds between 6,000 and 6,500 feet, visibility of 30 miles and a southwest wind of 16 to 20 miles per hour.",
+  "The documents disagree on the number of trips: three climbs and two descents in the report, \"rose and descended three times\" in the later summary (p. 5). The report and the card also speak of four observation periods of 30 to 40 seconds (pp. 1 and 2).",
+  "Blue Book's list of unidentified cases: number 1021, \"December 7, 1951, Oak Ridge, Tennessee.\""
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente 1951-12-6308828, Oak Ridge (Tennessee), 7 de diciembre de 1951 (Archivos Nacionales de EE. UU.)",
+   "name_en": "Project Blue Book, file 1951-12-6308828, Oak Ridge, Tennessee, December 7, 1951 (U.S. National Archives)",
+   "url": "https://archive.org/details/1951-12-6308828-OakRidge-Tenn",
+   "note": "Cinco páginas: ficha, informe IR-64-51E y extracto del informe de situación n.º 3.",
+   "note_en": "Five pages: card, report IR-64-51E and extract from Status Report No. 3."
+  },
+  {
+   "name": "NICAP, lista de casos no identificados de Project Blue Book",
+   "name_en": "NICAP, list of Project Blue Book unidentified cases",
+   "url": "http://www.nicap.org/bluebook/bluelist.htm",
+   "note": "Recoge el caso con el número 1021.",
+   "note_en": "Lists the case as number 1021."
+  },
+  {
+   "name": "Wikipedia, «Admiralty code»",
+   "name_en": "Wikipedia, \"Admiralty code\"",
+   "url": "https://en.wikipedia.org/wiki/Admiralty_code",
+   "note": "Significado de las letras y los números con que se valora la información de inteligencia.",
+   "note_en": "Meaning of the letters and numbers used to rate intelligence information."
+  },
+  {
+   "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+   "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente propone una causa: la ficha concluye «Unidentified» (p. 1 del extracto) y el informe solo dice que el testigo vio algo y se equivocó en la velocidad (p. 2). Fue un solo observador, durante dos minutos y a una milla. La falta de causa no prueba que no fuera ordinaria: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+  "en": "No source proposes a cause: the card concludes \"Unidentified\" (p. 1 of the extract), and the report says only that the witness saw something and was wrong about the speed (p. 2). There was one observer, for two minutes, from a mile away. The lack of a cause does not prove it was not an ordinary one: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "Project Blue Book, expediente 1951-12-6308828 (pp. 1 a 4 del extracto) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+  "source_en": "Project Blue Book, file 1951-12-6308828 (pp. 1 to 4 of the extract) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+ },
+ "evidenceReviewed": "2026-12-31"
+}

@@ -125,6 +125,7 @@ const COUNTRY_EN: Record<string, string> = {
   "Bahamas": "Bahamas",
   "Yugoslavia (Serbia)": "Yugoslavia (Serbia)",
   "Ghana": "Ghana",
+  "Guinea Ecuatorial": "Equatorial Guinea",
   "Nepal": "Nepal",
   "Pakistán": "Pakistan",
   "República Democrática del Congo": "Democratic Republic of the Congo",

@@ -437,7 +437,28 @@ def dinsdale():
     return s
 
 
+def huella3(x, y, largo, ancho, color=TINTA):
+    """Huella de tres dedos sueltos, almohadilla ancha y talón separado, como el esquema de The State (15 ago 1988)."""
+    def o(dx, dy, rx, ry, giro=0):
+        cx, cy = x + dx * ancho, y + dy * largo
+        return f'<ellipse cx="{cx:.1f}" cy="{cy:.1f}" rx="{rx * ancho:.1f}" ry="{ry * largo:.1f}" fill="{color}" transform="rotate({giro} {cx:.1f} {cy:.1f})"/>'
+    return o(-.33, -.31, .13, .13, -8) + o(0, -.37, .13, .13) + o(.33, -.31, .13, .13, 8) + o(0, -.02, .5, .165) + o(0, .36, .3, .14)
+
+
+def lagarto():
+    e, base, m = 10, 530, 175
+    s = par(W / 2, 66, "Las cifras del Hombre Lagarto, a escala", "The Lizard Man's figures, to scale", 27)
+    s += huella3(230, base - 17.8 * e, 35.6 * e, 17.8 * e) + cota(110, base - 35.6 * e, 110, base, "36 cm", 14 - 26, tam=24)
+    s += cota(230 - 8.9 * e, base - 35.6 * e - 14, 230 + 8.9 * e, base - 35.6 * e - 14, "18 cm", -8, tam=22)
+    s += par(200, base + 40, "Huella de tres dedos", "Three-toed track", 19) + t(200, base + 88, "Según The State, 1988 · After The State", 16, GRIS)
+    s += huella(480, base - 13 * e, 26 * e, 9.6 * e, GRIS) + par(480, base + 40, "Pie humano de 26 cm", "26 cm human foot", 19)
+    s += suelo(base, 640, W - 40) + persona(750, 1.7 * m, base, GRIS, False) + par(750, base + 40, "Persona de 1.70 m", "Person, 5 ft 7 in", 19)
+    s += linea(660, base - 2.13 * m, W - 40, base - 2.13 * m, ROJO, 3, 'stroke-dasharray="12 8"') + cota(1030, base - 2.13 * m, 1030, base, "2.1 m", 14, tam=26)
+    return s + par(1030, base + 40, "Estatura según Davis", "Height according to Davis", 19)
+
+
 ESQUEMAS = {
+    "hombre-lagarto-scape-ore-1988": lagarto,
     "bluff-creek-huellas-1958": bluff58,
     "champ-mansi-1977": champ, "ness-dinsdale-1960": dinsdale,
     "arteaga-hombre-pajaro-2021": arteaga, "bluff-creek-patterson-gimlin-1967": bluff, "catalina-pez-remo-2013": catalina,

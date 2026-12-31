@@ -2330,3 +2330,61 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | santo-domingo-los-rios-1978 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
 | asuncion-1948 | clasificación | MEDIA: el verificador halló alto el reparto a la causa ordinaria (0,94 → 0,88 e indet 0,09); contrastado y aplicado | no |
 | rio-paraguay-1846 | clasificación | MEDIA: el verificador halló alto el reparto a la causa ordinaria (0,93 → 0,86 e indet 0,13); contrastado y aplicado | no |
+| hollywood-luz-roja-1960 | cifra | ALTA: el viento del viernes que coincide con el rumbo de la luz solo aparece desde 2.000 pies, y la luz se veía muy baja; se corrigieron la prosa y dos evidencias | no |
+| hollywood-luz-roja-1960 | cifra | MEDIA: el informe usa dos argumentos (fue contra el viento y se quedó quieta en él); la ficha solo rebatía el primero sin decirlo | no |
+| hollywood-luz-roja-1960 | omisión | MEDIA: el Examiner recoge que los globos llevan luz de baterías y duran cerca de una hora | no |
+| hollywood-luz-roja-1960 | omisión | MEDIA: el cálculo de NICAP atribuye 70 pies al tubo de Sherman a partir de un tamaño estimado contra una regla | no |
+| hollywood-luz-roja-1960 | omisión | MEDIA: un testigo vio una «gran brasa» de la que parecían caer pedazos | no |
+| hollywood-luz-roja-1960 | omisión | MEDIA: las empresas privadas consultadas no soltaban globos desde meses antes | no |
+| hollywood-luz-roja-1960 | atribución | BAJA: el registro como globo de la policía fue extraoficial | no |
+| hollywood-luz-roja-1960 | cifra | BAJA: el rango de tamaño calculado no salía de las distancias del informe | no |
+| hollywood-luz-roja-1960 | cifra | BAJA: solo el viento bajo del sábado encaja con el rumbo | no |
+| hollywood-luz-roja-1960 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| oak-ridge-k25-1951 | atribución | MEDIA: el informe sugiere que el guardia vio algo y se equivocó en recorrido y velocidad, no que no viera nada | no |
+| oak-ridge-k25-1951 | omisión | BAJA: el informe habla además de cuatro periodos de observación | no |
+| oak-ridge-k25-1951 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| pope-fort-bragg-1950 | fecha | MEDIA: el día de la carta está corregido a mano y puede ser 16 o 18 | no |
+| pope-fort-bragg-1950 | atribución | BAJA: la ficha da Chapel Hill como lugar supuesto | no |
+| pope-fort-bragg-1950 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| kyushu-t33-1960 | cifra | MEDIA: la hora y la altura a las que el Echo 1 entra en sombra (unos 15 grados, entre 09:46:40 y 09:47:40 GMT) | no |
+| kyushu-t33-1960 | omisión | MEDIA: en Miyako-jima la primera noche no cuadra con el Echo, según nuestra propia ficha | no |
+| kyushu-t33-1960 | omisión | BAJA: la tarjeta menciona el globo solo porque se conocían lanzamientos al nordeste de Japón | no |
+| kyushu-t33-1960 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| libreville-c124-1960 | atribución | MEDIA: la duración de la estela no estaba en la fuente citada; se apoyó en la Sociedad Americana de Meteoros | no |
+| libreville-c124-1960 | omisión | MEDIA: el tamaño de una pelota de voleibol daría unos 40 km a la distancia del informe y no puede tomarse al pie de la letra | no |
+| libreville-c124-1960 | omisión | BAJA: había cirros por encima del avión | no |
+| libreville-c124-1960 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| thetis-mar-arabigo-1963 | atribución | MEDIA: por qué no se resolvió en 1963 es una sospecha de Printy, no un hecho | no |
+| thetis-mar-arabigo-1963 | fuente | MEDIA: el Agena está en el catálogo auxiliar del GCAT, no en el principal | no |
+| thetis-mar-arabigo-1963 | omisión | BAJA: Molczan no sabía si este Agena llevaba el sistema para expulsar combustible | no |
+| thetis-mar-arabigo-1963 | atribución | BAJA: el efecto del error de posición se afirmaba con más fuerza que en la fuente | no |
+| thetis-mar-arabigo-1963 | atribución | BAJA: la carta no dice que los marinos conocieran bien el Echo | no |
+| thetis-mar-arabigo-1963 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| tilacino-naarding-1982 | omisión | MEDIA: Naarding volvió semanas a la zona sin ver rastro | no |
+| tilacino-naarding-1982 | atribución | MEDIA: el artículo es de Mooney en la revista del Museo Australiano, no una publicación del Servicio | no |
+| tilacino-naarding-1982 | omisión | MEDIA: no se registró ningún rastro con un paso comparable al del tilacino | no |
+| tilacino-naarding-1982 | omisión | MEDIA: Archer sostuvo que una población viva se encontraría sin cesar en los bordes de la zona ovejera | no |
+| tilacino-naarding-1982 | ausencia | BAJA: afirmación absoluta sobre qué pudo ver Naarding | no |
+| tilacino-naarding-1982 | ausencia | BAJA: hubo pelo y huellas dudosas; se escribió que ninguna lo confirma | no |
+| tilacino-naarding-1982 | traducción | BAJA: «vital conclusion» es importante, no vital | no |
+| tilacino-naarding-1982 | léxico/voz | BAJA: el título lo llamaba de otro modo que la prosa; es biólogo | no |
+| tilacino-naarding-1982 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| tiburon-boquiancho-1976 | omisión | ALTA: el tiburón de 1966 frente a Los Ángeles ya estaba identificado como dormilón en la misma página citada | no |
+| tiburon-boquiancho-1976 | ausencia | MEDIA: hay un testimonio de oídas sobre capturas anteriores; se escribió «ningún relato confirmado» | no |
+| tiburon-boquiancho-1976 | atribución | BAJA: que nadara hondo ayuda a entender por qué pasó inadvertido; ninguna fuente lo da por causa | no |
+| tiburon-boquiancho-1976 | cifra | BAJA: las profundidades del tiburón cigarro valen para el oeste de Oahu | no |
+| tiburon-boquiancho-1976 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| hombre-lagarto-scape-ore-1988 | visual | MEDIA: la huella dibujada no seguía el esquema que publicó The State; se rehízo | no |
+| hombre-lagarto-scape-ore-1988 | fuente | MEDIA: el artículo del coronel es del Charlotte Observer del 3 de septiembre | no |
+| hombre-lagarto-scape-ore-1988 | omisión | MEDIA: Davis pensó primero en alguien disfrazado, y años después habló de barro | no |
+| hombre-lagarto-scape-ore-1988 | omisión | BAJA: Holloman lo vio el otoño anterior y Truesdale se inclinaba a creer al coronel | no |
+| hombre-lagarto-scape-ore-1988 | cifra | BAJA: fueron las presentaciones públicas las que lo obligaron a dejar el empleo | no |
+| hombre-lagarto-scape-ore-1988 | cifra | BAJA: «hasta» 65 km/h | no |
+| hombre-lagarto-scape-ore-1988 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |
+| fouke-monstruo-1971 | omisión | MEDIA: los investigadores no hallaron sangre, según la Gazette de 2001 | no |
+| fouke-monstruo-1971 | omisión | MEDIA: Greer tenía por fiables a los testigos y creía que habían visto algo | no |
+| fouke-monstruo-1971 | atribución | MEDIA: la figura de la carretera la describió el matrimonio; la acompañante vio solo una sombra | no |
+| fouke-monstruo-1971 | visual | BAJA: la imagen es la nota recortada, no la portada entera | no |
+| fouke-monstruo-1971 | atribución | BAJA: el alguacil registró la propiedad, no la casa | no |
+| fouke-monstruo-1971 | cifra | BAJA: la altura era la del ser agachado, de alrededor de un metro | no |
+| fouke-monstruo-1971 | lectura | El lector ciego no corrió (no disponible en la nube); el orquestador releyó la prosa en los dos idiomas tras los parches | no |

@@ -235,6 +235,13 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 
 **Visto y no usado**: Byelokoroviche (el testimonio de Knapp cuenta el misterio sin la explicación, e inclinaba la ficha); Ladakh (la respuesta de 2012 es ilegible en un celular); Kuwait (el PDF alojado es una transcripción nuestra); Hong Kong (la tabla de 2014–2018 no incluye 2010); el expediente FOIA enlazado en Langley (`FOIA-2026-000270`) es de la NRC y trata de drones sobre centrales nucleares; la tarjeta de Selfridge de abril de 1958 es de otro avistamiento. **Seco**: Shirleys Bay, Carp y Yukon 1996 en el texto OCR de las 29 partes de `CanadaUFO`; el cable de Argel de 1975 en `aad.archives.gov` (403). Commons solo respondió a Hessdalen (fotos del valle), Min Min y Petrozavodsk (nada); el resto dio 429.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 26 (31 dic 2026)
+
+- **Hombre Lagarto 1988**: las fotos, el esquema de la huella y los dibujos son de prensa (The State, USA Today, Sumter Item), con derechos; el expediente del sheriff no se conoce publicado y Commons no da resultados del caso. Abre con un dibujo hecho con código.
+- **Tilacino de Naarding 1982**: las imágenes de *Australian Natural History* 21(5) y 21(6) (1984) tienen derechos, y no se conoce foto del avistamiento.
+- **Hollywood 1960, Pope 1950 y Thetis 1963**: los originales de archive.org dejan leer nombres o direcciones mal tachados; se aloja un extracto y no se enlaza el original. El boletín SUNlite 5-2 nombra al tercer oficial del Thetis: se cita y se enlaza solo el índice de la revista.
+- **Órbitas de 1960–1963**: Jonathan McDowell conserva elementos orbitales de la época en `planet4589.org/space/elements/<centena>/S<nnnnn>`; con SGP4 dan el paso del Echo 1 y de las etapas Agena con error de segundos. Sirve para cualquier luz de Blue Book posterior a 1957.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
