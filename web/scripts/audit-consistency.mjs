@@ -1722,9 +1722,9 @@ if (fs.existsSync(regionsPath)) {
 // Los dos destinos de los documentos primarios tienen techo duro y nadie los
 // vigilaba:
 //
-//   · `public/` viaja al sitio publicado, y GitHub Pages rechaza un sitio de
-//     más de 1 GB. El fallo llega en el deploy, no en el build, así que la
-//     primera señal sería el sitio caído.
+//   · `public/` viaja al sitio publicado, y GitHub Pages documenta un máximo de
+//     1 GB. El nuestro ya lo pasa contando las páginas y se sigue publicando
+//     (dic 2026), así que aquí solo se avisa.
 //   · el bucket Supabase `pursue` vive en el plan free: 1 GB de almacenamiento
 //     y 50 MB por objeto. Al llenarse, la subida falla y el documento se queda
 //     sin alojar — pero ningún gate lo notaría hasta intentarlo.
@@ -1732,7 +1732,7 @@ if (fs.existsSync(regionsPath)) {
 // Los dos son directorios de solo-crecer: los assets son el corpus, no se
 // borran. Por eso el umbral de aviso está en el 75% y no en el 95%: a esa
 // altura todavía hay margen para decidir (extracto en vez de documento
-// completo, o texto en vez de escaneo); en el 95% ya no.
+// completo, o texto en vez de escaneo); el ERROR del 95% queda solo para el bucket.
 //
 // El bucket no se puede medir desde aquí —el build no alcanza supabase.co por
 // la allowlist, que es la razón de que exista el manifiesto— así que E38 lee
@@ -1776,9 +1776,9 @@ if (fs.existsSync(regionsPath)) {
         ? ` — por encima de los 50 MB del bucket, así que ese no tiene escapatoria: no se puede mover.`
         : `.`) +
       ` Y esto es un SUELO: el sitio construido suma además el HTML y los chunks.`;
-    if (bytes >= BUDGET_CAP * ERROR_AT)
-      record("ERROR", "public", 0, `E38 presupuesto: public/ ocupa ${detail} Al ${pct(bytes)} el siguiente asset tumba el deploy, y el fallo llega en Pages, no aquí.`);
-    else if (bytes >= BUDGET_CAP * WARN_AT)
+    // Solo avisa: el tope propio del 95 % (950 MB) frenaba la publicación de fichas y
+    // el dueño lo quitó el 31 dic 2026. El gigabyte es de GitHub, no nuestro.
+    if (bytes >= BUDGET_CAP * WARN_AT)
       record("WARN", "public", 0, `E38 presupuesto: public/ ocupa ${detail} Es un directorio de solo-crecer: antes de sumar otro documento entero, considera un extracto de las páginas que la ficha cita.`);
   }
 
