@@ -99,16 +99,17 @@
       "source_en": "Cynthia Hind, UFO Afrinews no. 3 (1990), via archive.org"
     },
     {
-      "src": "/pursue/kalahari-1989-esquema.png",
-      "src_en": "/pursue/kalahari-1989-esquema-en.png",
+      "src": "/pursue/kalahari-1989-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · los dos cazas y el disco del relato",
-      "title_en": "Illustration · the two fighters and the disc in the story",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el derribo que contaban los documentos falsos",
+      "title_en": "Recreation · the shootdown told in the forged documents",
+      "description": "El episodio solo consta en papeles que resultaron falsos. Dunas del Kalahari en Namibia; el Mirage F1 sale de una foto de Gaius le Roux, Wikimedia Commons (CC BY-SA 4.0).",
+      "description_en": "The episode appears only in papers that proved to be forged. Kalahari dunes in Namibia; the Mirage F1 comes from a photo by Gaius le Roux, Wikimedia Commons (CC BY-SA 4.0).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Olga Ernst y Hp.Baumeler, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Olga Ernst y Hp.Baumeler, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Sand_dune_in_the_Kalahari_Desert_(Namibia).jpg"
     }
   ],
   "classBasis": {

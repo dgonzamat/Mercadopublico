@@ -141,16 +141,17 @@
       "fallbackUrl": "https://www.nrc.gov/docs/ML2117/ML21179A021.pdf"
     },
     {
-      "src": "/pursue/hudson-valley-1983-esquema.png",
-      "src_en": "/pursue/hudson-valley-1983-esquema-en.png",
+      "src": "/pursue/hudson-valley-1983-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el bumerán de luces sobre el valle",
-      "title_en": "Illustration · the boomerang of lights over the valley",
-      "description": "Los vecinos hablaban de una V o un bumerán con luces de colores. La cantidad de luces y sus colores son esquemáticos.",
-      "description_en": "Residents spoke of a V or boomerang with colored lights. The number of lights and their colors are schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · conductores detenidos en la Taconic Parkway bajo el «bumerán»",
+      "title_en": "Recreation · drivers stopped on the Taconic Parkway beneath the “boomerang”",
+      "description": "La foto de base es de 2009, en la misma carretera.",
+      "description_en": "The base photo was taken in 2009 on the same road.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Phillip Capper, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Phillip Capper, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Taconic_State_Parkway_north_of_Bear_Mountain_Parkway_exit,_Yorktown,_NY.jpg"
     }
   ],
   "misidSubtype": "aeronave",
