@@ -87,15 +87,15 @@ def tecolutla():
     me=bpy.data.meshes.new('p');nx,ny=150,56;vs=[];rr=random.Random(3);corte=[rr.uniform(-.10,.10) for _ in range(ny+1)]
     for i in range(nx+1):
         for k in range(ny+1):
-            t=i/nx;v=k/ny*2-1;w=.035+.56*(1-t)**.85*(1-.16*math.sin(t*3.1));a=abs(v)
-            z=.20+.16*math.sin(t*2.6)+(.17*(1-t)**.7+.045)*(1-a**2.4)+.13*(1-t*.6)*math.exp(-((a-.20)/.10)**2)-.20*(1-t*.55)*math.exp(-(v/.10)**2)
+            t=i/nx;v=k/ny*2-1;w=.035+.78*(1-t)**.92;a=abs(v)
+            z=.20+.16*math.sin(t*2.6)+(.17*(1-t)**.7+.045)*(1-a**2.4)+.17*(1-t*.6)*math.exp(-((a-.17)/.07)**2)-.17*(1-t*.55)*math.exp(-(v/.07)**2)-.05*math.exp(-((a-.30)/.05)**2)
             vs.append((-1.6+3.2*t+corte[k]*(1-t)**14,v*w,z))
     me.from_pydata(vs,[],[(i*(ny+1)+k,(i+1)*(ny+1)+k,(i+1)*(ny+1)+k+1,i*(ny+1)+k+1) for i in range(nx) for k in range(ny)]);q=bpy.data.objects.new('p',me);bpy.context.scene.collection.objects.link(q);me.materials.append(mat(.6))
     for f in me.polygons:f.use_smooth=True
-    m=q.modifiers.new('s','SOLIDIFY');m.thickness=-.09;ruido(q,.05,.16);ruido(q,.018,.025);mancha(q,.42,.72,3);q.location.z=.12
-    for x in(-1.0,.6):caja((x,0,.13),(.16,1.2,.26),.18)
-    b,r,P=pon('male_casualsuit03','short02',CAS,[(1.0,.9),(0,.12)],CUCLI,(-2.15,-.75,-.30),120,dict(age=.65));alcanza(r,'R',(-1.62,-.52,.40),(0,0,-1),40);alcanza(r,'L',(-1.72,-.20,.62),(-1,0,-.5),30);mira(r,(-1.3,-.4,.4))
-    barra((-1.62,-.62,.42),(1.62,-.22,.42),.014,.98)
+    m=q.modifiers.new('s','SOLIDIFY');m.thickness=-.09;ruido(q,.05,.16);ruido(q,.018,.025);mancha(q,.16,.50,4);q.location.z=.12
+    for x in(-1.0,.6):caja((x,0,.13),(.16,1.5 if x<0 else .8,.26),.18)
+    b,r,P=pon('male_casualsuit03','short02',CAS,[(1.0,.9),(0,.12)],CUCLI,(-2.2,-1.0,-.30),120,dict(age=.65));alcanza(r,'R',(-1.66,-.98,.40),(0,0,-1),40);alcanza(r,'L',(-1.70,-.50,.62),(-1,0,-.5),30);mira(r,(-1.3,-.4,.4))
+    barra((-1.64,-.98,.40),(1.62,-.30,.40),.014,.98)
     b,r,P=pon('male_casualsuit01','short04','young_asian_male',[(1.0,.4),(0,.2)],CUCLI,(2.15,-.25,-.30),-90,dict(age=.35));alcanza(r,'R',(1.68,-.22,.42),(0,-.4,-1),40);mira(r,(1.4,-.2,.4))
     for x,y,rz,g,p in((-1.7,1.7,-22,.25,'short01'),(-.5,2.1,-5,.55,'short03'),(.6,2.2,10,.15,'short02'),(1.9,1.9,28,.6,'short04')):pon(('male_casualsuit03','male_casualsuit01')[int(x)%2],p,ASI,[(1.0,g),(0,.12)],{**MIRA,'upperarm01.L':(-6,36,0)},(x,y,0),rz,dict(age=.5+x*.05,height=.4))
     luz((40,0,-40),1.6,.7);camara((.45,-4.0,3.25),(.0,.25,.50),58);saca('tecolutla.png',1200,860,56,True)

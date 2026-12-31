@@ -51,9 +51,10 @@ def nullarbor():
     for i in range(500):
         x=random.choice((-1,1))*random.uniform(4.4,45);y=random.uniform(-3,70);h=random.uniform(.15,.5);bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=4,radius=h,location=(x,y,h*.3-.1));o=bpy.context.object;o.scale=(1.2,1,.8);ruido(o,h*.8,h*.7);o.data.materials.append(mat(random.uniform(.10,.25),1))
     a=auto((-1.7,8,.34),0,.55,'sedan',1985,900);a.rotation_euler=(math.radians(3),0,0)
-    torno([(.0,.62),(.18,.60),(.36,.50),(.50,.32),(.56,.08),(.54,-.14)],(-1.7,8.2,2.38),.9).data.materials[0]=luzbrillante((0,-50,0),.1,9).data.materials[0]
-    torno([(.60,-.02),(.64,-.03),(.62,-.16),(.52,-.34),(.32,-.48),(.16,-.54),(.14,-.62),(.30,-.68),(.34,-.72)],(-1.7,8.2,2.52),.35)
+    m=luzbrillante((0,-50,0),.1,9).data.materials[0]
+    torno([(.0,.98),(.12,.94),(.27,.80),(.38,.58),(.42,.30),(.40,.02),(.34,-.18)],(-1.7,8.2,2.62),.9).data.materials[0]=m
+    torno([(.36,-.16),(.35,-.22),(.27,-.42),(.16,-.60),(.10,-.72),(.11,-.80),(.17,-.86)],(-1.7,8.2,2.62),.42);q=[n for n in bpy.context.scene.objects if n.type=='MESH'][-1].data.materials[0];b=next(n for n in q.node_tree.nodes if n.type=='BSDF_PRINCIPLED');b.inputs['Emission Color'].default_value=(1,1,1,1);b.inputs['Emission Strength'].default_value=.32
     l=bpy.data.lights.new('p','POINT');l.energy=700;l.shadow_soft_size=.5;q=bpy.data.objects.new('p',l);q.location=(-1.7,8.2,3.3);bpy.context.scene.collection.objects.link(q)
-    cielo(lambda X,Y:.75*np.exp(-(np.hypot(X,Y)/.42)**2)*np.clip((1-np.hypot(X,Y))*4,0,1),(-2.43,9.6,2.95),4.4,4.4,.75)
+    cielo(lambda X,Y:.30*np.exp(-(np.hypot(X,Y)/.45)**2)*np.clip((1-np.hypot(X,Y))*4,0,1),(-2.43,9.6,3.2),4.4,5.0,.75)
     luz((60,0,160),.25,.055);camara((3.4,-1.6,1.55),(-1.1,8,1.45),42);saca('nullarbor.png',1200,860,48,True)
 globals()[sys.argv[1]]()
