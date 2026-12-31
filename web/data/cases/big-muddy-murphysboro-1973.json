@@ -64,16 +64,15 @@
   ],
   "documents": [
     {
-      "role": "contexto",
+      "src": "/pursue/big-muddy-murphysboro-1973-recreacion.webp",
       "type": "image",
-      "src": "/pursue/big-muddy-murphysboro-1973-esquema.png",
-      "title": "Ilustración · las medidas de los partes policiales, a escala",
-      "title_en": "Illustration · the measurements in the police reports, to scale",
-      "description": "Esquema hecho con las cifras de los partes 73-2547 y 73-2566: la estatura que dieron los testigos del 25 y del 26 de junio, el tamaño de la marca más larga hallada en el barro y la mayor separación entre marcas. La forma de la marca es genérica: el parte solo da largo y ancho. No es un registro del suceso.",
-      "description_en": "Diagram drawn from the figures in reports 73-2547 and 73-2566: the heights given by the witnesses of June 25 and 26, the size of the longest mark found in the mud and the widest gap between marks. The shape of the mark is generic: the report gives only length and width. It is not a record of the event.",
-      "source": "Medidas de los partes 73-2547 y 73-2566 de la policía de Murphysboro (junio de 1973)",
-      "source_en": "Measurements from Murphysboro police reports 73-2547 and 73-2566 (June 1973)",
-      "license": "Ilustración de UAP Codex"
+      "role": "contexto",
+      "title": "Recreación · El ser de pelo claro y embarrado que avanza hacia el auto, según Randy Needham",
+      "title_en": "Recreation · The creature with pale, muddy hair moving toward the car, as Randy Needham described it",
+      "description": "La escena está más iluminada de lo que estaría esa noche. El auto es una suposición.",
+      "description_en": "The scene is brighter than it would have been that night. The car is an assumption.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "sources": [
