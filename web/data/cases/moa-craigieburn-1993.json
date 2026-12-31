@@ -44,6 +44,19 @@
  "epistemicStatus": "documented",
  "documents": [
   {
+   "src": "/pursue/moa-craigieburn-1993-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · Freaney y sus dos acompañantes ante el ave, junto al río Harper",
+   "title_en": "Recreation · Freaney and his two companions facing the bird, by the Harper River",
+   "description": "El lugar es el río Harper, fotografiado en 2019. El ave se dibujó según el relato, a partir de una foto de un emú de JJ Harrison (CC BY-SA 4.0, Wikimedia Commons); las figuras no son retratos.",
+   "description_en": "The setting is the Harper River, photographed in 2019. The bird was drawn from the account, using a photo of an emu by JJ Harrison (CC BY-SA 4.0, Wikimedia Commons); the figures are not portraits.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Podzemnik, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Podzemnik, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Harper_River,_Craigieburn_Forest_Park,_New_Zealand_08.jpg"
+  },
+  {
    "role": "contexto",
    "src": "/pursue/moa-craigieburn-1993-lamina.jpg",
    "type": "image",

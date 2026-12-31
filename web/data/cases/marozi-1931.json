@@ -64,6 +64,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/marozi-1931-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · los dos leones con manchas de los montes Aberdare",
+      "title_en": "Recreation · the two spotted lions of the Aberdare Mountains",
+      "description": "El lugar es el páramo de los Aberdare, no la granja de Trent. Los leones salen de dos fotos de Derek Keats en Sudáfrica (CC BY 2.0, Wikimedia Commons); las manchas siguen la piel que se conserva. No se conoce ninguna foto de los animales vivos.",
+      "description_en": "The setting is the Aberdare moorland, not Trent’s farm. The lions are based on two photos by Derek Keats in South Africa (CC BY 2.0, Wikimedia Commons); the spots follow the surviving skin. No photo of the living animals is known.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Nina R, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Nina R, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Aberdare_National_Park,_Kenya_(30747173493).jpg"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/marozi-1931-leona-berlin.jpg",
