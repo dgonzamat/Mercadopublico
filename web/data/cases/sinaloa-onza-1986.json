@@ -86,15 +86,17 @@
       "description_en": "The eight-page paper in which five geneticists from the U.S. National Cancer Institute and the National Fish and Wildlife Forensics Laboratory in Ashland, Oregon, published the analysis of the 1986 specimen's mitochondrial DNA and proteins, with a photograph of the animal, the table of shared fragments, the ND5 gene alignment and the albumin gel. It is on pages 42 to 49 of the volume, a PDF of about 12 MB. The rights belong to the International Society of Cryptozoology; the archive.org copy is linked."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/sinaloa-onza-1986-esquema.png",
+      "src": "/pursue/sinaloa-onza-1986-recreacion.webp",
       "type": "image",
-      "title": "Ilustración · el felino de San Ignacio, con sus medidas",
-      "title_en": "Illustration · the San Ignacio cat, with its measurements",
-      "description": "El largo total, 186 cm, y el de la cola, 73, son los de la disección de febrero de 1986. La altura y la forma del cuerpo son esquemáticas. En 1996 el ADN lo identificó como un puma. Dibujo hecho con código para este sitio; no es un registro del suceso.",
-      "description_en": "The total length, 186 cm (73 inches), and the tail length, 73 cm (29 inches), come from the February 1986 dissection. The height and shape of the body are schematic. In 1996, DNA identified it as a puma. Drawn with code for this site; it is not a record of the event.",
-      "source": "Dibujo de UAP Codex con datos de: The ISC Newsletter 5 (1), 1986, y Dratch y otros, Cryptozoology 12 (1996)",
-      "source_en": "UAP Codex drawing, based on: The ISC Newsletter 5 (1), 1986, and Dratch et al., Cryptozoology 12 (1996)"
+      "role": "contexto",
+      "title": "Recreación · El ranchero apunta de noche al felino que el ADN identificó como puma",
+      "title_en": "Recreation · The rancher aims at night at the cat that DNA identified as a puma",
+      "description": "El animal sale de una foto de un puma de California. La linterna y la postura del ranchero son una suposición.",
+      "description_en": "The animal is based on a photo of a California puma. The flashlight and the rancher’s stance are assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de National Park Service, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by National Park Service, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_Roaming_at_Night_(11425629925).jpg"
     }
   ],
   "sources": [

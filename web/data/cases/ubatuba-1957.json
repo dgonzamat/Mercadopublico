@@ -80,16 +80,17 @@
       "source": "Scientific Study of Unidentified Flying Objects (1969) · NCAS"
     },
     {
-      "src": "/pursue/ubatuba-1957-esquema.png",
-      "src_en": "/pursue/ubatuba-1957-esquema-en.png",
+      "src": "/pursue/ubatuba-1957-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Una carta anónima habló de un disco que explotó sobre la playa",
-      "title_en": "Illustration · An anonymous letter told of a disc that exploded over the beach",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El disco que estalla frente a Ubatuba, según la carta anónima",
+      "title_en": "Recreation · The disc exploding off Ubatuba, according to the anonymous letter",
+      "description": "La bahía es la de la playa de Lázaro, en el mismo municipio. La canoa y la forma del disco son una suposición.",
+      "description_en": "The bay is at Lázaro beach, in the same municipality. The canoe and the shape of the disc are assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Carla404, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Carla404, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Lazaro_ubatuba_landscape.jpg"
     }
   ],
   "classBasis": {

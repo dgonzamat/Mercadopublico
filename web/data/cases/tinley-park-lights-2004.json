@@ -101,16 +101,17 @@
       "source_en": "Daily Southtown Economist (Chicago), reproduced by UFO Newsclipping Service (archive.org)"
     },
     {
-      "src": "/pursue/tinley-park-lights-2004-esquema.png",
-      "src_en": "/pursue/tinley-park-lights-2004-esquema-en.png",
+      "src": "/pursue/tinley-park-lights-2004-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Más de cien personas vieron tres luces rojizas en silencio",
-      "title_en": "Illustration · More than a hundred people saw three silent reddish lights",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Tres luces en triángulo sobre la estación de Tinley Park",
+      "title_en": "Recreation · Three lights in a triangle over the Tinley Park station",
+      "description": "La estación es de una foto de 2010; los testigos miraban desde muchos puntos del pueblo.",
+      "description_en": "The station comes from a 2010 photo; witnesses watched from many places in town.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Matt North, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Matt North, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Tinley_Park_Metra.jpg"
     }
   ],
   "misidSubtype": "aeronave",
