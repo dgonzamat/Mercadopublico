@@ -106,16 +106,17 @@
   "evidenceReviewed": "2026-10-03",
   "documents": [
     {
-      "src": "/pursue/pampa-soledad-1974-esquema.png",
-      "src_en": "/pursue/pampa-soledad-1974-esquema-en.png",
+      "src": "/pursue/pampa-soledad-1974-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Cinco artistas contaron que unas luces siguieron su auto por el desierto",
-      "title_en": "Illustration · Five performers said lights followed their car across the desert",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La figura de luz ante uno de los artistas, junto al Volvo detenido",
+      "title_en": "Recreation · The figure of light in front of one of the artists, beside the stopped Volvo",
+      "description": "El desierto es de otro lugar; el auto es un Volvo 144 y no consta el modelo en que viajaban.",
+      "description_en": "The desert is somewhere else; the car is a Volvo 144, and the model they were travelling in is not recorded.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Herranderssvensson, Wikimedia Commons (auto); fondo de un panorama de Poly Haven (CC0)",
+      "source_en": "UAP Codex drawing based on a photo by Herranderssvensson, Wikimedia Commons (car); background from a Poly Haven panorama (CC0)",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Volvo_144_white.jpg"
     }
   ]
 }

@@ -72,16 +72,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/rs33-magenta-1933-esquema.png",
-      "src_en": "/pursue/rs33-magenta-1933-esquema-en.png",
+      "src": "/pursue/rs33-magenta-1933-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la nave que mencionan los papeles",
-      "title_en": "Illustration · the craft the papers mention",
-      "description": "Los documentos proceden de una única fuente anónima y ningún archivo independiente los ha confirmado. La forma de la nave es esquemática.",
-      "description_en": "The documents come from a single anonymous source, and no independent archive has confirmed them. The shape of the craft is schematic.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El aparato que, según los papeles de «Mister X», se guardó en un hangar de Vergiate",
+      "title_en": "Recreation · The craft that, according to the “Mister X” papers, was kept in a hangar in Vergiate",
+      "description": "Ningún documento oficial de la época recoge el suceso; el hangar es de otro lugar y la forma del aparato es una suposición.",
+      "description_en": "No official document of the time records the event; the hangar is somewhere else and the shape of the craft is an assumption.",
+      "source": "Dibujo de UAP Codex; fondo de un panorama de Poly Haven (CC0)",
+      "source_en": "UAP Codex drawing; background from a Poly Haven panorama (CC0)"
     }
   ],
   "classBasis": {
