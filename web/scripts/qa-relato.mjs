@@ -23,6 +23,8 @@ import http from "http";
 import path from "path";
 import { createRequire } from "module";
 import { execSync } from "child_process";
+import { hasMap } from "./lib/region-map.mjs";
+import { isRecreation } from "./lib/recreation.mjs";
 
 // Playwright no es dependencia del repo: está instalado de forma global en el
 // entorno, así que se busca primero aquí y después en la raíz global de npm.
@@ -79,6 +81,24 @@ const cryptidIds = all.filter((c) => c.category === "cryptid").map((c) => c.id);
 const browser = await chromium.launch();
 const page = await (await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: H }, isMobile: true })).newPage();
 const rows = [];
+// Mapa y recreación en pantalla (31 dic 2026): el mapa va pegado al primer párrafo y
+// se ve; la recreación carga. Que estén en el HTML ya lo comprueba test-fichas.
+const visuales = [];
+const byId = new Map(all.map((c) => [c.id, c]));
+async function revisaVisuales(id) {
+  const c = byId.get(id);
+  const v = await page.evaluate(() => {
+    const box = (e) => e.getBoundingClientRect();
+    const loaded = (e) => e.complete && e.naturalWidth > 0 && box(e).height > 0;
+    const map = document.querySelector('img[src*="/maps/"]');
+    const cap = [...document.querySelectorAll("article p")].find((p) => p.className.includes("first-letter:float-left"));
+    const rec = document.querySelector('article img[src*="-recreacion."]');
+    return { map: map && { ok: loaded(map), gap: cap ? box(map.closest("figure")).top - box(cap).bottom : 0 }, rec: rec && loaded(rec) };
+  });
+  if (hasMap(c) && !v.map?.ok) visuales.push(`${id}  el mapa no se ve`);
+  else if (v.map && (v.map.gap < 0 || v.map.gap > 100)) visuales.push(`${id}  el mapa queda a ${Math.round(v.map.gap)} px del primer párrafo`);
+  if ((c.documents || []).some(isRecreation) && !v.rec) visuales.push(`${id}  la recreación no se ve`);
+}
 for (const id of ids) {
   await page.goto(`http://127.0.0.1:${port}/es/cases/${id}/`, { waitUntil: "load" });
   // El primer contenido del caso es el registro del suceso (bloque 4, si lo
@@ -94,6 +114,7 @@ for (const id of ids) {
     const gap = header && first ? [...document.querySelectorAll("article > *")].filter((e) => vis(e) && top(e) >= top(header) + header.getBoundingClientRect().height - 1 && top(e) < top(first) - 1 && !e.contains(first)).length : 0;
     return { y: first ? top(first) : null, gap };
   });
+  await revisaVisuales(id);
   rows.push({ id, screens: m.y == null ? null : +(m.y / H).toFixed(2), gap: m.gap });
 }
 // En un críptido, la primera imagen empieza dentro de la primera pantalla
@@ -105,6 +126,7 @@ for (const id of cryptidIds) {
     const img = document.querySelector("article header img");
     return img ? img.getBoundingClientRect().top + window.scrollY : null;
   });
+  await revisaVisuales(id);
   if (y == null || y > H) sinImagenArriba.push(`${id}  ${y == null ? "sin imagen en la cabecera" : (y / H).toFixed(2)}`);
 }
 await browser.close();
@@ -115,6 +137,11 @@ const over = rows.filter((r) => r.screens == null || r.screens > MAX || r.gap > 
 console.log(`qa-relato: ${rows.length} fichas · pantallas hasta el caso: mediana ${ok[ok.length >> 1]}, p90 ${ok[Math.floor(ok.length * 0.9)]}, máx ${ok.at(-1)}`);
 if (arg("--json")) fs.writeFileSync(arg("--json"), JSON.stringify(rows, null, 1));
 console.log(`  críptidos: ${cryptidIds.length - sinImagenArriba.length} de ${cryptidIds.length} con la imagen en la primera pantalla.`);
+console.log(`  mapas y recreaciones: ${visuales.length ? `${visuales.length} fallo(s)` : "todos a la vista"}.`);
+if (visuales.length) {
+  visuales.slice(0, 20).forEach((r) => console.log(`    ${r}`));
+  process.exitCode = 1;
+}
 if (sinImagenArriba.length) {
   sinImagenArriba.forEach((r) => console.log(`    ${r}`));
   process.exitCode = 1;

@@ -76,6 +76,8 @@ import { caseRefNounFindings } from "./lib/case-ref-noun.mjs";
 import { longParagraphs, MAX_PARAGRAPH } from "./lib/long-paragraphs.mjs";
 import { noteFindings } from "./lib/note-hygiene.mjs";
 import { flagMatches } from "./lib/flag.mjs";
+import { isDrawing, isRecreation, MAX_RECREATION_KB } from "./lib/recreation.mjs";
+import { hasMap, missingMap, SIN_MAPA } from "./lib/region-map.mjs";
 import { logProbeHits, ruleOf } from "./lib/probe-log.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -499,11 +501,10 @@ if (shortBodies.length > 0) {
 // sección del visor en CLAUDE.md); el conteo deja el progreso medible y
 // prioriza Tier S→A→B, mismo patrón que E13.
 
-// Una ilustración hecha con código (`<id>-esquema.*`, solo críptidos, 23 dic
-// 2026) no cuenta: no es material del caso y no debe esconder el hueco.
-const esIlustracion = (d) => /-esquema\.(png|jpe?g)$/i.test(d.src || "");
+// Un dibujo de UAP Codex (`<id>-esquema.*` o la recreación `<id>-recreacion.webp`;
+// `isDrawing`, scripts/lib/recreation.mjs) no cuenta: no es material del caso y no debe esconder el hueco.
 const hasVisualAsset = (c) =>
-  (Array.isArray(c.documents) && c.documents.some((d) => d.type !== "link" && !esIlustracion(d))) ||
+  (Array.isArray(c.documents) && c.documents.some((d) => d.type !== "link" && !isDrawing(d))) ||
   (c.primaryDocument && (c.primaryDocument.url || c.primaryDocument.href)) ||
   (c.featuredDoc && c.featuredDoc.url);
 
@@ -2400,21 +2401,30 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "solway-firth-spaceman-1964": "el único papel libre trata de otra película (Woomera), no de la foto",
     "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
   };
-  const conDibujo = uapCases.filter((c) => (c.documents || []).some(esIlustracion));
+  const conDibujo = uapCases.filter((c) => (c.documents || []).some(isDrawing));
   const tapaReal = conDibujo.filter((c) =>
-    !DIBUJO_CON_DOCUMENTO[c.id] && (c.primaryDocument || c.documents.some((d) => (d.type === "image" && !esIlustracion(d)) || d.type === "pdf")));
-  if (tapaReal.length) record("ERROR", "data/cases", 0, `E53 dibujo en lugar de material real: ${tapaReal.length} ficha(s) — ${tapaReal.slice(0, 5).map((c) => c.id).join(", ")}${tapaReal.length > 5 ? "…" : ""}. Quita el \`-esquema.png\` y abre con la imagen real o con una página del documento (\`<id>-portada.jpg\`, role documento).`);
-  const sobran = Object.keys(DIBUJO_CON_DOCUMENTO).filter((id) => !conDibujo.some((c) => c.id === id && (c.primaryDocument || c.documents.some((d) => d.type === "pdf" || (d.type === "image" && !esIlustracion(d))))));
+    !DIBUJO_CON_DOCUMENTO[c.id] && (c.primaryDocument || c.documents.some((d) => (d.type === "image" && !isDrawing(d)) || d.type === "pdf")));
+  if (tapaReal.length) record("ERROR", "data/cases", 0, `E53 dibujo en lugar de material real: ${tapaReal.length} ficha(s) — ${tapaReal.slice(0, 5).map((c) => c.id).join(", ")}${tapaReal.length > 5 ? "…" : ""}. Quita el dibujo o la recreación y abre con la imagen real o con una página del documento (\`<id>-portada.jpg\`, role documento).`);
+  const sobran = Object.keys(DIBUJO_CON_DOCUMENTO).filter((id) => !conDibujo.some((c) => c.id === id && (c.primaryDocument || c.documents.some((d) => d.type === "pdf" || (d.type === "image" && !isDrawing(d))))));
   // Ninguna ficha UAP sin imagen al abrir (26 dic 2026, decisión del dueño): un
   // video o un PDF solos no cuentan; se saca un cuadro (`lead: true`), una página
   // o, a falta de material, un dibujo. Misma regla que withCaseLeadImage.
   const abre = (c) => {
     const items = [...(c.documents || []), ...(c.primaryDocument ? [{ ...c.primaryDocument, type: "image" }] : [])];
     const hayPrueba = [...items, c.featuredDoc].some((d) => d?.role === "prueba");
-    return items.some((d) => d.type === "image" && (d.role === "prueba" || (d.role === "documento" && (d.lead === true || (!hayPrueba && d.lead !== false))) || /-esquema\.png$/.test(d.src || "")));
+    return items.some((d) => d.type === "image" && (d.role === "prueba" || (d.role === "documento" && (d.lead === true || (!hayPrueba && d.lead !== false))) || isDrawing(d)));
   };
   const sinInicial = uapCases.filter((c) => !abre(c)).map((c) => c.id);
-  if (sinInicial.length) record("ERROR", "data/cases", 0, `E53 sin imagen inicial: ${sinInicial.length} ficha(s) — ${sinInicial.slice(0, 5).join(", ")}${sinInicial.length > 5 ? "…" : ""}. Un cuadro de su video (\`role: documento\`, \`lead: true\`), una página del documento o un dibujo (tools/ilustraciones).`);
+  if (sinInicial.length) record("ERROR", "data/cases", 0, `E53 sin imagen inicial: ${sinInicial.length} ficha(s) — ${sinInicial.slice(0, 5).join(", ")}${sinInicial.length > 5 ? "…" : ""}. Un cuadro de su video (\`role: documento\`, \`lead: true\`), una página del documento, una recreación o un dibujo (tools/ilustraciones).`);
+  // Recreación en grafito (31 dic 2026): sus campos los valida validate-schema; aquí,
+  // que el fichero exista y pese poco, porque public/ roza el tope de Pages (E38).
+  const recMal = cases.flatMap((c) => (c.documents || []).filter(isRecreation).flatMap((d) => {
+    const f = path.join(root, "public", d.src);
+    if (!fs.existsSync(f)) return [`${c.id} (no existe ${d.src})`];
+    const kb = fs.statSync(f).size / 1024;
+    return kb > MAX_RECREATION_KB ? [`${c.id} (${Math.round(kb)} KB)`] : [];
+  }));
+  if (recMal.length) record("ERROR", "public/pursue", 0, `E53 recreación sin fichero o de más de ${MAX_RECREATION_KB} KB: ${recMal.length} — ${recMal.slice(0, 5).join(", ")}${recMal.length > 5 ? "…" : ""}.`);
   // Fotos genéricas (decisión del dueño, 26 dic 2026: «las imágenes deben ser del
   // suceso, no genéricas»): ni el buque, ni el monumento, ni el retrato, ni la
   // causa probable. Una imagen `contexto` solo se admite si es del propio suceso.
@@ -2430,10 +2440,10 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "mainbrace-1952": "las maniobras del suceso, en esas fechas",
   };
   const genericas = uapCases.filter((c) => !CONTEXTO_DEL_SUCESO[c.id] && (c.primaryDocument?.role === "contexto" || c.featuredDoc?.role === "contexto"
-    || (c.documents || []).some((d) => d.type === "image" && d.role === "contexto" && !esIlustracion(d))));
+    || (c.documents || []).some((d) => d.type === "image" && d.role === "contexto" && !isDrawing(d))));
   if (genericas.length) record("ERROR", "data/cases", 0, `E53 foto genérica: ${genericas.length} ficha(s) — ${genericas.slice(0, 5).map((c) => c.id).join(", ")}${genericas.length > 5 ? "…" : ""}. Las imágenes deben ser del suceso: quítala, o añádela a CONTEXTO_DEL_SUCESO con su porqué si lo es.`);
   if (sobran.length) record("WARN", "scripts/audit-consistency.mjs", 0, `E53 DIBUJO_CON_DOCUMENTO: ${sobran.join(", ")} ya no necesita excepción; sácala de la lista.`);
-  if (!/export function withCaseLeadImage[\s\S]*?v\.paper\.find\([\s\S]*?-esquema/.test(fs.readFileSync(path.join(root, "lib", "caseVisuals.ts"), "utf8"))) record("ERROR", "lib/caseVisuals.ts", 0, "E53 imagen inicial: withCaseLeadImage ya no busca la imagen real antes que el dibujo.");
+  if (!/export function withCaseLeadImage[\s\S]*?v\.paper\.find\([\s\S]*?isDrawing/.test(fs.readFileSync(path.join(root, "lib", "caseVisuals.ts"), "utf8"))) record("ERROR", "lib/caseVisuals.ts", 0, "E53 imagen inicial: withCaseLeadImage ya no busca la imagen real antes que el dibujo.");
   if (sinPapel.length) record("ERROR", "data/cases", 0, `E53 elemento visual sin papel: ${sinPapel.length} sin \`role\` válido (prueba | documento | contexto): ${sinPapel.slice(0, 5).join(", ")}${sinPapel.length > 5 ? "…" : ""}.`);
 }
 
@@ -2488,6 +2498,12 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     else if (l.precision === "exact" && Number.isInteger(l.lat) && Number.isInteger(l.lng)) bad.push(`${c.id} (exact con coordenadas enteras ${l.lat}, ${l.lng})`);
   }
   if (bad.length) record("ERROR", casesDir, 0, `E61 precisión del lugar incoherente en ${bad.length} ficha(s): ${bad.slice(0, 5).join(" · ")}${bad.length > 5 ? "…" : ""}. Un lugar no revelado o fuera de la Tierra va con precision «none» (sin mapa, o con el de su region); un punto «exact» no puede ser de relleno.`);
+  // Toda ficha lleva mapa (31 dic 2026, decisión del dueño): sin lugar exacto, el de la
+  // región. Que la página lo muestre tras el primer párrafo lo comprueba test-fichas.
+  const sinMapa = cases.filter(missingMap).map((c) => c.id);
+  if (sinMapa.length) record("ERROR", casesDir, 0, `E61 ficha sin mapa: ${sinMapa.length} — ${sinMapa.slice(0, 5).join(", ")}${sinMapa.length > 5 ? "…" : ""}. Añade \`location.region\` con el estado, el país o el mar que dé la fuente.`);
+  const sobra = Object.keys(SIN_MAPA).filter((id) => { const c = cases.find((x) => x.id === id); return !c || hasMap(c); });
+  if (sobra.length) record("WARN", "scripts/lib/region-map.mjs", 0, `E61 SIN_MAPA: ${sobra.join(", ")} ya tiene mapa o no existe; sácala de la lista.`);
 }
 
 // ─── 9zh. RULE E62: vocabulario de España en la prosa ES (ERROR) ──────────

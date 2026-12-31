@@ -6,7 +6,7 @@ import { licenseLabel } from "@/lib/license";
 import { imageDims } from "@/lib/seoData";
 import type { DocEmbed } from "@/lib/types";
 import { splitLead } from "@/lib/splitLead";
-import { visualRole } from "@/lib/caseVisuals";
+import { isDrawing, isRecreation, visualRole } from "@/lib/caseVisuals";
 
 /**
  * Visor de documentos primarios, compartido por la ficha de caso y el perfil de
@@ -205,7 +205,9 @@ function DocCredit({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
 export function LeadImage({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" }) {
   const title = locale === "es" ? doc.title : doc.title_en ?? doc.title;
   const src = locale === "en" ? doc.src_en ?? doc.src : doc.src;
-  const context = visualRole(doc) === "contexto" && !isContextDoc(doc) && !/-esquema\.png$/.test(doc.src);
+  const context = visualRole(doc) === "contexto" && !isContextDoc(doc) && !isDrawing(doc);
+  // Una recreación se lee como una foto si no lo dice: el rótulo va siempre a la vista.
+  const recreation = isRecreation(doc);
   const credit = [sourceLabel(doc, locale), licenseLabel(doc.license, locale)].filter(Boolean).join(" · ");
   // Solo se imprime el crédito que la licencia obliga a dar; el resto queda en el enlace.
   const mustCredit = !!doc.license && !/^(Dominio público|Publicado por el Departamento|Public domain|Documento oficial|Acto oficial|CC0)/.test(doc.license);
@@ -218,8 +220,11 @@ export function LeadImage({ doc, locale }: { doc: DocEmbed; locale: "es" | "en" 
       {!doc.src_en && (
         <figcaption className="text-xs leading-snug text-muted">
           {context && (locale === "es" ? "Contexto · " : "Context · ")}
-          {title}
-          {mustCredit && ` · ${credit}`}
+          {recreation ? (locale === "es" ? "Recreación, no es una foto del suceso" : "Recreation, not a photo of the event") : title}
+          {mustCredit && " · "}
+          {mustCredit && (recreation && doc.fallbackUrl ? (
+            <a href={doc.fallbackUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{credit}</a>
+          ) : credit)}
         </figcaption>
       )}
     </figure>
