@@ -80,16 +80,15 @@
       "license": "© de sus autores"
     },
     {
-      "src": "/pursue/port-st-john-esfera-2026-esquema.png",
-      "src_en": "/pursue/port-st-john-esfera-2026-esquema-en.png",
+      "src": "/pursue/port-st-john-esfera-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Desde un auto grabaron una esfera brillante; quizá era un globo atado",
-      "title_en": "Illustration · People in a car filmed a shiny sphere; it may have been a tethered balloon",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La esfera cromada, el hombre de la caña, el agente y el remolque con la torre",
+      "title_en": "Recreation · The chrome sphere, the man with the rod, the officer and the trailer with the tower",
+      "description": "La carretera es de otro lugar; el dibujo reúne en una escena lo que los videos muestran en tomas separadas.",
+      "description_en": "The road is somewhere else; the drawing brings together in one scene what the videos show in separate shots.",
+      "source": "Dibujo de UAP Codex; fondo de un panorama de Poly Haven (CC0)",
+      "source_en": "UAP Codex drawing; background from a Poly Haven panorama (CC0)"
     }
   ],
   "sources": [

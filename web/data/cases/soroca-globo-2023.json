@@ -131,16 +131,17 @@
   },
   "documents": [
     {
-      "src": "/pursue/soroca-globo-2023-esquema.png",
-      "src_en": "/pursue/soroca-globo-2023-esquema-en.png",
+      "src": "/pursue/soroca-globo-2023-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Moldavia cerró su espacio aéreo por un objeto parecido a un globo",
-      "title_en": "Illustration · Moldova closed its airspace over an object that looked like a balloon",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Un objeto como un globo meteorológico en el cielo de Soroca",
+      "title_en": "Recreation · An object like a weather balloon in the sky over Soroca",
+      "description": "La fortaleza sitúa la escena en la ciudad; no consta que el objeto pasara sobre ella. Se dibuja en verano, y el suceso fue en febrero con mal tiempo.",
+      "description_en": "The fortress places the scene in the city; there is no record of the object passing over it. It is drawn in summer, while the event took place in February in bad weather.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Photobank MD, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Photobank MD, Wikimedia Commons",
+      "license": "CC0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Сорокская_крепость_Cetatea_Soroca_Soroca_Fortress_(44738809521).jpg"
     }
   ]
 }

@@ -100,16 +100,17 @@
       "source_en": "Anadolu Ajansı, via Memurlar.net (Feb 5, 2008), in Turkish"
     },
     {
-      "src": "/pursue/kumburgaz-2007-esquema.png",
-      "src_en": "/pursue/kumburgaz-2007-esquema-en.png",
+      "src": "/pursue/kumburgaz-2007-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el vigilante y la luz sobre el mar",
-      "title_en": "Illustration · the watchman and the light over the sea",
-      "description": "El observatorio turco que examinó las cintas de 2007 no pudo determinar a qué distancia estaban los objetos ni su tamaño. Dibujo sin escala.",
-      "description_en": "The Turkish observatory that examined the 2007 tapes could not determine how far away the objects were or how large. Not to scale.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el vigilante filma el objeto sobre el mar de Mármara",
+      "title_en": "Recreation · the night watchman films the object over the Sea of Marmara",
+      "description": "El arco brillante sigue la forma general de las tomas más ampliadas del video; a simple vista eran luces. La foto de base es de 2020, en la costa de Estambul.",
+      "description_en": "The bright arc follows the general shape seen in the most magnified shots of the video; to the naked eye they were lights. The base photo was taken in 2020 on the Istanbul coast.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Alaa Jehto, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Alaa Jehto, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Sunset_Istanbul.jpg"
     }
   ],
   "evidenceReviewed": "2026-10-02"

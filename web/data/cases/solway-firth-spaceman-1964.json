@@ -38,16 +38,17 @@
  "category": "incident",
  "documents": [
   {
-   "role": "contexto",
-   "src": "/pursue/solway-firth-spaceman-1964-esquema.png",
-   "src_en": "/pursue/solway-firth-spaceman-1964-esquema-en.png",
+   "src": "/pursue/solway-firth-spaceman-1964-recreacion.webp",
    "type": "image",
-   "title": "Ilustración · El padre toma fotos en la marisma de Burgh, 1964",
-   "title_en": "Illustration · The father taking photos on Burgh Marsh, 1964",
-   "description": "Siluetas esquemáticas; no reproducen la foto original, que tiene derechos de autor.",
-   "description_en": "Schematic outlines; they do not reproduce the original photo, which is under copyright.",
-   "source": "Dibujo de UAP Codex con los datos de esta ficha",
-   "source_en": "UAP Codex drawing, based on the data on this page"
+   "role": "contexto",
+   "title": "Recreación · Templeton fotografía sin ver la figura blanca del fondo",
+   "title_en": "Recreation · Templeton takes the photo without seeing the white figure behind",
+   "description": "La hija, que era la fotografiada, no se dibuja. La posición de los dos en la marisma es una suposición.",
+   "description_en": "His daughter, the subject of the photo, is not drawn. Where the two stood on the marsh is assumed.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Oliver Dixon, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Oliver Dixon, Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Burgh_Marsh_and_the_Solway_Firth_-_geograph.org.uk_-_4805422.jpg"
   },
   {
    "role": "documento",

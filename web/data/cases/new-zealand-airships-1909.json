@@ -184,16 +184,15 @@
   "evidenceReviewed": "2026-11-13",
   "documents": [
     {
-      "src": "/pursue/new-zealand-airships-1909-esquema.png",
-      "src_en": "/pursue/new-zealand-airships-1909-esquema-en.png",
+      "src": "/pursue/new-zealand-airships-1909-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Escolares de Kelso dijeron ver pasar una nave con mástil y hélice",
-      "title_en": "Illustration · Schoolchildren in Kelso said they saw a craft with a mast and propeller",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La señora Russell ve pasar la nave sobre la escuela de Kelso",
+      "title_en": "Recreation · Mrs Russell watches the craft pass over the Kelso school",
+      "description": "La nave sigue los dibujos y relatos de los escolares: alas, mástil, caja debajo y hélice en la popa. Ellos también dijeron verla, pero no aparecen. El edificio y la ropa son supuestos.",
+      "description_en": "The craft follows the schoolchildren’s drawings and accounts: wings, a mast, a box underneath and a propeller at the stern. They also said they saw it, but are not shown. The building and the clothes are assumed.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

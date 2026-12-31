@@ -88,16 +88,15 @@
       "source_en": "Gulf Breeze Sentinel and Daily News (Fort Walton Beach), reproduced by UFO Newsclipping Service (archive.org)"
     },
     {
-      "src": "/pursue/gulf-breeze-1987-esquema.png",
-      "src_en": "/pursue/gulf-breeze-1987-esquema-en.png",
+      "src": "/pursue/gulf-breeze-1987-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la maqueta hallada en el ático",
-      "title_en": "Illustration · the model found in the attic",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La maqueta de platos de espuma, hallada bajo el aislante del ático",
+      "title_en": "Recreation · The foam-plate model, found under the attic insulation",
+      "description": "La maqueta sigue la descripción publicada; el ático es una suposición.",
+      "description_en": "The model follows the published description; the attic is an assumption.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "classBasis": {

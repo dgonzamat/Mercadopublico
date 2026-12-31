@@ -69,16 +69,17 @@
       "source": "El Tiempo (Colombia)"
     },
     {
-      "src": "/pursue/bogota-t33-1964-esquema.png",
-      "src_en": "/pursue/bogota-t33-1964-esquema-en.png",
+      "src": "/pursue/bogota-t33-1964-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un controlador contó que un objeto amarillo estuvo sobre la torre de Bogotá",
-      "title_en": "Illustration · A controller said a yellow object hung above the Bogotá tower",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La rueda luminosa sobre la torre y el T-33 que sale tras ella",
+      "title_en": "Recreation · The glowing wheel over the tower and the T-33 going after it",
+      "description": "La torre es de una foto de 2016. El avión sale de una foto de otro T-33, de Balon Greyjoy (Wikimedia Commons, CC0).",
+      "description_en": "The tower comes from a 2016 photo. The aircraft is based on a photo of another T-33 by Balon Greyjoy (Wikimedia Commons, CC0).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Felipe Restrepo Acosta, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Felipe Restrepo Acosta, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Bogotá_antiguo_aeropuerto_Eldorado_torre_de_control.jpg"
     }
   ],
   "classBasis": {

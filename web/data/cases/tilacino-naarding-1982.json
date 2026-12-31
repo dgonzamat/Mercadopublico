@@ -66,6 +66,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/tilacino-naarding-1982-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el tilacino bajo el foco de Naarding, a las 2:00 y con lluvia",
+      "title_en": "Recreation · the thylacine in Naarding’s spotlight, at 2 a.m. in the rain",
+      "description": "El bosque es del Tarkine, en el noroeste de Tasmania, no el cruce exacto cerca de Togari. El animal sale de una restauración de Tim Bertelink (CC BY-SA 4.0, Wikimedia Commons).",
+      "description_en": "The forest is in the Tarkine, northwest Tasmania, not the exact junction near Togari. The animal is based on a restoration by Tim Bertelink (CC BY-SA 4.0, Wikimedia Commons).",
+      "source": "Dibujo de UAP Codex a partir de una foto de Bill (Barfguts), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Bill (Barfguts), Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Extremely_mossy_tarkine.JPG"
+    },
+    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/tilacino-hobart-1936.jpg",

@@ -94,16 +94,17 @@
       "fallbackUrl": "https://documents.theblackvault.com/documents/Stephenville/FAAStephenville.pdf"
     },
     {
-      "src": "/pursue/stephenville-2008-esquema.png",
-      "src_en": "/pursue/stephenville-2008-esquema-en.png",
+      "src": "/pursue/stephenville-2008-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Decenas de vecinos dijeron ver algo enorme y silencioso al anochecer",
-      "title_en": "Illustration · Dozens of residents said they saw something huge and silent at dusk",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Las luces y los cazas que los vecinos dijeron ver al anochecer",
+      "title_en": "Recreation · The lights and fighter jets residents said they saw at dusk",
+      "description": "El campo es del mismo condado, en una foto de 2014.",
+      "description_en": "The field is in the same county, from a 2014 photo.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Carol M. Highsmith, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Carol M. Highsmith, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Donkeys_in_a_field_in_Erath_County,_Texas_LCCN2015630779.tif"
     }
   ],
   "misidSubtype": "aeronave",

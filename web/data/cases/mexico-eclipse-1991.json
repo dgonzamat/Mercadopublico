@@ -77,16 +77,15 @@
   ],
   "documents": [
     {
-      "src": "/pursue/mexico-eclipse-1991-esquema.png",
-      "src_en": "/pursue/mexico-eclipse-1991-esquema-en.png",
+      "src": "/pursue/mexico-eclipse-1991-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · el eclipse y el punto brillante sobre Ciudad de México",
-      "title_en": "Illustration · the eclipse and the bright dot over Mexico City",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Un videoaficionado graba el eclipse y el objeto brillante sobre Ciudad de México",
+      "title_en": "Recreation · An amateur films the eclipse and the bright object over Mexico City",
+      "description": "El objeto se dibujó como lo describieron: redondeado arriba y oscuro en la base. Su tamaño está exagerado para que se vea. La azotea y los edificios son supuestos.",
+      "description_en": "The object is drawn as it was described: rounded on top and dark at the base. Its size is exaggerated so that it can be seen. The rooftop and the buildings are assumed.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "misidSubtype": "astronomico",

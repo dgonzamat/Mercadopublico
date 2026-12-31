@@ -107,16 +107,15 @@
   "evidenceReviewed": "2026-11-10",
   "documents": [
     {
-      "src": "/pursue/delphos-ring-1971-esquema.png",
-      "src_en": "/pursue/delphos-ring-1971-esquema-en.png",
+      "src": "/pursue/delphos-ring-1971-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un joven dijo ver un hongo luminoso; en el suelo quedó un anillo",
-      "title_en": "Illustration · A teenager told of a glowing mushroom shape; a ring was left on the ground",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el objeto con forma de hongo y luces, entre las ovejas de la granja",
+      "title_en": "Recreation · the mushroom-shaped object with lights, among the farm's sheep",
+      "description": "Dibujo a partir de lo que contó Ronald Johnson, de 16 años, que no aparece en la escena. El paisaje es un panorama de dominio libre de otro lugar.",
+      "description_en": "Drawing based on what Ronald Johnson, 16, described; he is not shown in the scene. The landscape is a public-domain panorama of another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

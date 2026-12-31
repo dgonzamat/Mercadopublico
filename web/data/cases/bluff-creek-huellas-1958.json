@@ -66,15 +66,15 @@
   ],
   "documents": [
     {
-      "role": "contexto",
+      "src": "/pursue/bluff-creek-huellas-1958-recreacion.webp",
       "type": "image",
-      "src": "/pursue/bluff-creek-huellas-1958-esquema.png",
-      "title": "Ilustración · el tamaño de la huella frente a un pie humano",
-      "title_en": "Illustration · the size of the footprint next to a human foot",
-      "description": "Dibujo a escala hecho con código; no reproduce la forma real del molde. Usa las medidas que dio la agencia AP en 1958, 16 por 7 pulgadas (40,6 por 17,8 centímetros), junto a un pie de 26 centímetros.",
-      "description_en": "Scale drawing made with code; it does not reproduce the actual shape of the cast. It uses the measurements the AP gave in 1958, 16 by 7 inches, next to a human foot 26 cm (10 inches) long.",
-      "source": "UAP Codex, a partir de Associated Press, 6 de octubre de 1958",
-      "source_en": "UAP Codex, from the Associated Press, October 6, 1958"
+      "role": "contexto",
+      "title": "Recreación · Las huellas junto a la máquina de Jerry Crew en el camino en obras",
+      "title_en": "Recreation · The footprints beside Jerry Crew’s machine on the road under construction",
+      "description": "El terreno es de otra zona, del mismo tipo. El modelo de la máquina y la forma exacta del molde de yeso son una suposición.",
+      "description_en": "The setting is a similar place elsewhere. The machine model and the exact shape of the plaster cast are assumed.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     },
     {
       "role": "documento",

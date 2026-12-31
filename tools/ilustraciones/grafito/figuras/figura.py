@@ -1,7 +1,7 @@
 """Figura humana con anatomía, ropa y postura (MPFB y ropa CC0 de MakeHuman) -> PNG con transparencia. Uso: ver escenas."""
 import bpy,sys,os,math,addon_utils
 from mathutils import Vector,Euler,Matrix
-AS=os.environ.get('ASSETS','assets')+'/'
+AS=os.environ.get('ASSETS','/tmp/ref/mh/as')+'/'
 bpy.ops.preferences.addon_enable(module='bl_ext.user_default.mpfb')
 from bl_ext.user_default.mpfb.services.humanservice import HumanService as H
 from bl_ext.user_default.mpfb.services.targetservice import TargetService as T

@@ -66,16 +66,15 @@
   ],
   "documents": [
     {
-      "src": "/pursue/buga-esfera-2025-esquema.png",
-      "src_en": "/pursue/buga-esfera-2025-esquema-en.png",
+      "src": "/pursue/buga-esfera-2025-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la esfera y el buscador de monedas",
-      "title_en": "Illustration · the sphere and the coin hunter",
-      "description": "Académicos colombianos ven en la esfera un artefacto terrestre o un montaje publicitario. Dibujo sin escala.",
-      "description_en": "Colombian academics see the sphere as an earthly artifact or a publicity stunt. Not to scale.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Arias busca monedas y ve pasar la esfera",
+      "title_en": "Recreation · Arias is looking for coins when the sphere goes by",
+      "description": "Según el relato que publicó El País de Cali. El campo es de otro lugar.",
+      "description_en": "Based on the account published by El País de Cali. The field is from another place.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     },
     {
       "role": "documento",

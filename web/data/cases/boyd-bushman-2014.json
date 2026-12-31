@@ -86,16 +86,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/boyd-bushman-2014-esquema.png",
-      "src_en": "/pursue/boyd-bushman-2014-esquema-en.png",
+      "src": "/pursue/boyd-bushman-2014-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · la foto del supuesto extraterrestre",
-      "title_en": "Illustration · the photo of the supposed alien",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · Bushman muestra a la cámara la foto de un muñeco extraterrestre",
+      "title_en": "Recreation · Bushman shows the camera a photo of an alien doll",
+      "description": "La habitación es de otro lugar (panorama CC0 de Poly Haven). El muñeco es un dibujo propio, no la foto que mostró.",
+      "description_en": "The room is somewhere else (CC0 panorama from Poly Haven). The doll is our own drawing, not the photo he showed.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ],
   "classBasis": {

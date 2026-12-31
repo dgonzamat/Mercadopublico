@@ -67,15 +67,17 @@
   ],
   "documents": [
     {
-      "role": "contexto",
-      "src": "/pursue/ubate-chupacabras-2015-esquema.png",
+      "src": "/pursue/ubate-chupacabras-2015-recreacion.webp",
       "type": "image",
-      "title": "Ilustración · cronología de las muertes de animales",
-      "title_en": "Illustration · timeline of the animal deaths",
-      "description": "Seis fechas entre el primer ataque, en Fúquene, y las dos ovejas muertas en Chocontá el 17 de noviembre de 2016. Las muertes siguieron sin una necropsia publicada que se conozca, y la CAR y un veterinario del Fondo Nacional del Ganado no coincidieron en la causa. Dibujo hecho con código para este sitio; no es un registro del suceso.",
-      "description_en": "Six dates between the first attack, in Fúquene, and the two sheep found dead in Chocontá on November 17, 2016. No published necropsy is known, and the CAR, the regional environmental agency, and a veterinarian from the National Livestock Fund disagreed on the cause. Drawn with code for this site; it is not a record of the event.",
-      "source": "Dibujo de UAP Codex con datos de: CONtexto Ganadero (junio de 2016 a enero de 2017)",
-      "source_en": "UAP Codex drawing, based on: CONtexto Ganadero (June 2016 to January 2017)"
+      "role": "contexto",
+      "title": "Recreación · Una jauría entre las ovejas, la explicación de la autoridad ambiental",
+      "title_en": "Recreation · A dog pack among the sheep, the environmental authority’s explanation",
+      "description": "En el poste, una de las cámaras que se instalaron para averiguar la causa; no captaron ninguna imagen concluyente. El cerro es el de la laguna de Fúquene, municipio del primer ataque.",
+      "description_en": "On the post, one of the cameras set up to find the cause; they captured no conclusive image. The hill is at Lake Fúquene, in the municipality of the first attack.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Parishen, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Parishen, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fuquene.jpg"
     }
   ],
   "sources": [

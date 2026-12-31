@@ -118,16 +118,17 @@
       "source": "Victorian Flying Saucer Research Society · Internet Archive"
     },
     {
-      "src": "/pursue/westall-1966-esquema.png",
-      "src_en": "/pursue/westall-1966-esquema-en.png",
+      "src": "/pursue/westall-1966-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Alumnos y un profesor vieron un objeto bajar tras los pinos",
-      "title_en": "Illustration · Pupils and a teacher saw an object come down behind the pines",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · El objeto plateado sobre los pinos y cinco avionetas a su alrededor",
+      "title_en": "Recreation · The silvery object above the pines with five light aircraft around it",
+      "description": "La foto de base es de un Cessna; el parque es de otro lugar (panorama CC0 de Poly Haven). La escena reúne lo que contaron varios testigos.",
+      "description_en": "The base photo is of a Cessna; the park is somewhere else (CC0 panorama from Poly Haven). The scene combines what several witnesses described.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Ron Clausen, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Ron Clausen, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:1979_Cessna_TR182_Turbo_Skylane_RG_over_Auburn,_WA.jpg"
     }
   ],
   "misidSubtype": "aeronave",

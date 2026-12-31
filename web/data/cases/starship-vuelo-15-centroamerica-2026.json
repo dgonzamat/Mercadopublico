@@ -81,16 +81,17 @@
       "license": "© Secretaría de Prensa de la Presidencia de El Salvador"
     },
     {
-      "src": "/pursue/starship-vuelo-15-centroamerica-2026-esquema.png",
-      "src_en": "/pursue/starship-vuelo-15-centroamerica-2026-esquema-en.png",
+      "src": "/pursue/starship-vuelo-15-centroamerica-2026-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Desde varios países filmaron una luz con cono: era la nave Starship",
-      "title_en": "Illustration · People in several countries filmed a light with a cone: it was Starship",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · La nube en forma de cono, filmada desde Tegucigalpa",
+      "title_en": "Recreation · The cone-shaped cloud, filmed from Tegucigalpa",
+      "description": "La ciudad es de una foto de 2022.",
+      "description_en": "The city comes from a 2022 photo.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Luis Alfredo Romero, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Luis Alfredo Romero, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Tegucigalpa_Skyline_2020s.jpg"
     }
   ],
   "sources": [

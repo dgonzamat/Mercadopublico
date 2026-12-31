@@ -76,16 +76,17 @@
   "evidenceReviewed": "2026-10-02",
   "documents": [
     {
-      "src": "/pursue/ireland-iaa-2018-esquema.png",
-      "src_en": "/pursue/ireland-iaa-2018-esquema-en.png",
+      "src": "/pursue/ireland-iaa-2018-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos tripulaciones avisaron de luces muy rápidas junto a Irlanda",
-      "title_en": "Illustration · Two crews reported very fast lights near Ireland",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · dos luces brillantes a las 11, vistas desde la cabina",
+      "title_en": "Recreation · two bright lights at 11 o’clock, seen from the cockpit",
+      "description": "La foto de base es la cabina de un Airbus A320; el piloto que describió las dos luces volaba un Boeing 747.",
+      "description_en": "The base photo shows an Airbus A320 cockpit; the pilot who described the two lights was flying a Boeing 747.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Fyodor Borisov, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Fyodor Borisov, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:A320-cockpit-night.jpg"
     }
   ]
 }

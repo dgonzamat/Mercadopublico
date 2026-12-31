@@ -107,16 +107,15 @@
   },
   "documents": [
     {
-      "src": "/pursue/bianchi-magallanes-2012-esquema.png",
-      "src_en": "/pursue/bianchi-magallanes-2012-esquema-en.png",
+      "src": "/pursue/bianchi-magallanes-2012-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Un senador contó que una luz giratoria le apagó el auto",
-      "title_en": "Illustration · A senator said a spinning light shut down his car",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · la luz circular ante el auto apagado, entre Natales y Punta Arenas",
+      "title_en": "Recreation · the circular light before the stalled car, between Natales and Punta Arenas",
+      "description": "El paisaje es una panorámica libre de Poly Haven (Nowhere Road, CC0), no el lugar del suceso. El modelo del auto y la forma exacta de la luz son una suposición.",
+      "description_en": "The landscape is a free Poly Haven panorama (Nowhere Road, CC0), not the place of the event. The car model and the exact shape of the light are assumptions.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
     }
   ]
 }

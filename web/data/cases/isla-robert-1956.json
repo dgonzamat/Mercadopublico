@@ -143,16 +143,17 @@
       "source_en": "UFO Chile (1967), via archive.org (Archives for the Unexplained)"
     },
     {
-      "src": "/pursue/isla-robert-1956-esquema.png",
-      "src_en": "/pursue/isla-robert-1956-esquema-en.png",
+      "src": "/pursue/isla-robert-1956-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Cuatro chilenos en la Antártica contaron que vieron dos cilindros",
-      "title_en": "Illustration · Four Chileans in Antarctica said they saw two upright cylinders",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · los cuatro hombres del refugio ante los dos «cilindros» verticales",
+      "title_en": "Recreation · the four men of the hut facing the two vertical “cylinders”",
+      "description": "La foto de base es de la isla Robert, en 2014; el refugio se dibuja de forma aproximada.",
+      "description_en": "The base photo was taken on Robert Island in 2014; the hut is an approximation.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Diego Tirira, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Diego Tirira, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:AQ_Isla_Robert_1401_(2)_(17198401576).jpg"
     }
   ],
   "evidenceReviewed": "2026-10-19",

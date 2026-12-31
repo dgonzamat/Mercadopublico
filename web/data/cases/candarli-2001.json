@@ -80,16 +80,17 @@
       "source": "ABC News"
     },
     {
-      "src": "/pursue/candarli-2001-esquema.png",
-      "src_en": "/pursue/candarli-2001-esquema-en.png",
+      "src": "/pursue/candarli-2001-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Ilustración · Dos pilotos turcos dijeron que un objeto brillante rodeó su avión",
-      "title_en": "Illustration · Two Turkish pilots said a bright object circled their plane",
-      "description": "Siluetas esquemáticas; no reproducen el lugar ni los objetos reales.",
-      "description_en": "Schematic outlines; they do not reproduce the real place or objects.",
-      "source": "Dibujo de UAP Codex con los datos de esta ficha",
-      "source_en": "UAP Codex drawing, based on the data on this page"
+      "title": "Recreación · el objeto entre cono y disco junto al T-37",
+      "title_en": "Recreation · the object, between a cone and a disc, beside the T-37",
+      "description": "El avión sale de una foto de un T-37 de la Fuerza Aérea de EE. UU., el mismo modelo que volaban los pilotos turcos. El mar y la costa están dibujados.",
+      "description_en": "The plane comes from a photo of a US Air Force T-37, the same model the Turkish pilots flew. The sea and the coast are drawn.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Lance Cheung, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Lance Cheung, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:An_aerial_close_up_view_of_a_US_Air_Force_T-37_Tweet_aircraft_from_the_71st_Flying_Training_Wing,_8th_Flying_Training_Squadron_%22Eightballers%22_Vance_Air_Force_Base,_Oklahoma._The_T-3_-_DPLA_-_ed93b9889df147ed6f773ee78611e45e.jpeg"
     }
   ],
   "misidSubtype": "aeronave",
