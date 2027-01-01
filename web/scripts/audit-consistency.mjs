@@ -553,6 +553,8 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "singapur-bennet-1956": "la foto salió en la prensa de Singapur y no se ha hallado; las revistas de 1956 solo la describen (1 ene 2027)",
   "petite-ile-reunion-1975": "los dibujos y mapas son de Lumières dans la nuit, con derechos; el GEIPAN no respondió (1 ene 2027)",
   "sarramea-1957": "las revistas que lo cuentan tienen derechos y no se conocen fotos de las huellas (1 ene 2027)",
+  "norte-de-china-1982": "los dibujos de los testigos están en revistas y libros chinos con derechos (docs/registros.md, 1 ene 2027)",
+  "mongolia-delta-2010": "la foto de prensa tiene derechos y las de la Fuerza Aérea de EE. UU. no abren desde la nube (docs/registros.md, 1 ene 2027)",
   "conyers-san-cristobal-2023": "la policía no publicó fotos del objeto ni de lo recogido (1 ene 2027)",
   "santa-lucia-la-cosa-1994": "las fotos del gusano son de Walt Stearns, con derechos (1 ene 2027)",
   "mauren-ufo-2017": "la imagen es del Volksblatt, con derechos sin aclarar (1 ene 2027)",

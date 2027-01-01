@@ -1,0 +1,139 @@
+{
+ "id": "omsk-1989",
+ "num": 1047,
+ "name": "Omsk · cientos ven una esfera con cuatro haces de luz",
+ "name_en": "Omsk · hundreds see a sphere casting four beams of light",
+ "seoTitle": "Omsk 1989: la esfera de los cuatro haces que el radar no vio",
+ "seoTitle_en": "Omsk 1989: the sphere with four beams that radar missed",
+ "seoDescription": "El 17 de octubre de 1989, vecinos, periodistas, pilotos y un mayor vieron sobre Omsk una esfera con haces. A esa hora subía un cohete desde Plesetsk.",
+ "seoDescription_en": "On October 17, 1989, residents, reporters, pilots and a military major saw a sphere with beams over Omsk. A rocket was climbing from Plesetsk at that hour.",
+ "year_start": 1989,
+ "country": "RU",
+ "country_name": "Unión Soviética",
+ "flag": "🇷🇺",
+ "location": {
+  "lat": 54.98,
+  "lng": 73.37,
+  "place": "Omsk, Siberia occidental, URSS",
+  "place_en": "Omsk, western Siberia, USSR",
+  "precision": "exact"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "espacial",
+ "objectDetail": "cohete_misil",
+ "posterior": {
+  "mundano_natural": 0.94,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.03
+ },
+ "probability": 4,
+ "summary": "Al anochecer del 17 de octubre de 1989, cientos de habitantes de Omsk, en Siberia, vieron pasar una esfera brillante que lanzaba cuatro haces de luz. El mayor V. Loginov contó que el radar no la detectó, que varios pilotos sí la vieron y que en cinco minutos ya la observaban desde Altái, a unos 600 kilómetros. Él la creyó un objeto dirigido por alguna inteligencia. A las siete en punto de Omsk había despegado de Plesetsk el cohete del satélite Kosmos-2048, y su trayectoria calculada pasa al norte de la ciudad menos de diez minutos después.",
+ "summary_en": "At dusk on October 17, 1989, hundreds of people in Omsk, Siberia, saw a bright sphere pass by, casting four beams of light. Maj. V. Loginov said that radar did not detect it, that several pilots did see it, and that within five minutes it was being watched from Altai, some 600 kilometers away. He believed it was controlled by some kind of intelligence. At exactly 7 p.m. Omsk time, the rocket carrying the Kosmos-2048 satellite had lifted off from Plesetsk, and its calculated path runs north of the city less than ten minutes later.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/omsk-1989-portada.jpg",
+   "type": "image",
+   "title": "El relato del mayor Loginov, en el resumen estadounidense",
+   "title_en": "Major Loginov's account, in the U.S. summary",
+   "description": "En inglés: cuatro haces de luz, unos cinco minutos a la vista y nada en el radar.",
+   "description_en": "Four beams of light, about five minutes in view and nothing on radar.",
+   "source": "CIA, FBIS, nota de prensa extranjera del 22 de noviembre de 1989, p. 4",
+   "source_en": "CIA, FBIS, Foreign Press Note of November 22, 1989, p. 4",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/download/CIAUFO/USSR-%20MEDIA%20REPORT%20MULTITUDE%20OF%20UFO%20SIGHTINGS_text.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/omsk-1989-fbis.pdf",
+   "type": "pdf",
+   "title": "«URSS: los medios informan de multitud de ovnis» (en inglés)",
+   "title_en": "\"USSR: Media Report Multitude of UFO Sightings\"",
+   "description": "Cinco páginas sobre la ola de noticias de ovnis en la prensa soviética del otoño de 1989. Omsk está en la página 4.",
+   "description_en": "Five pages on the wave of UFO stories in the Soviet press in the fall of 1989. Omsk is on page 4.",
+   "source": "CIA, FBIS, nota de prensa extranjera del 22 de noviembre de 1989",
+   "source_en": "CIA, FBIS, Foreign Press Note of November 22, 1989",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/download/CIAUFO/USSR-%20MEDIA%20REPORT%20MULTITUDE%20OF%20UFO%20SIGHTINGS_text.pdf"
+  }
+ ],
+ "whatHappened": "El 17 de octubre de 1989 fue martes. Poco después de las siete de la tarde, cuando ya casi era de noche, mucha gente de Omsk se detuvo a mirar el cielo. El diario local Omskaya Pravda recogió sus llamadas y las publicó tres días después.\n\nLos relatos coinciden en lo principal y difieren en los detalles. Un vecino contó que a las 19:05 una bola plateada lanzó hacia el suelo un haz potente, como un reflector; luego empezó a girar, se rodeó de un resplandor lechoso y se alejó hacia el noreste sin hacer ruido. Una médica que volvía en auto con su marido vio una bola parecida a la luna llena entre niebla, con rayos en todas direcciones. Los rayos se volvieron hacia el oeste, formaron un rizo y el objeto se fue rápido hacia el este, convertido en dos puntos alargados.\n\nTres periodistas lo vieron a la orilla del río Irtish. Calcularon que iba a 2 o 3 kilómetros de altura, con varios arcos grises detrás y «varios reflectores fuertes y delgados» hacia abajo. De pronto los arcos envolvieron el objeto. Llamaron al aeropuerto: los controladores no tenían nada en el radar, pero las tripulaciones de dos aviones habían avisado de un objeto en movimiento.\n\nEl 21 de octubre, el diario nacional Sotsialisticheskaya Industriya publicó el testimonio del mayor V. Loginov, a quien un libro ruso posterior presenta como representante de la defensa aérea de Omsk. El mayor advirtió de entrada que el radar no había detectado nada y que hablaba solo de lo que se vio. Describió una esfera una vez y media más grande que la Luna, con cuatro «proyectores», unos paralelos al suelo y otros inclinados. Pareció detenerse sobre el aeropuerto civil y bajó un poco. Entonces los haces se apagaron y una estela giratoria la rodeó en un instante.\n\nSegún Loginov, estuvo a la vista unos cinco minutos y se alejó deprisa del noroeste hacia el este. Pilotos que volaban desde un aeródromo vecino la vieron, pero no apareció en sus radares. El aviso subió por la cadena de mando, y en menos de cinco minutos sus colegas del territorio de Altái respondieron que ya la tenían a la vista. De ahí dedujo que había recorrido unos 600 kilómetros a unos 7.000 kilómetros por hora. Concluyó que era un ovni controlado por alguna inteligencia, y no un fenómeno de la atmósfera.\n\nLa luz no se vio solo en Omsk. El mismo libro, del investigador G. Kolchin, añade que pasó antes sobre Surgut y Nefteyugansk, casi 700 kilómetros más al norte, y que los testigos de Surgut y de Omsk vieron cuatro rayos que se apagaban y volvían a encenderse. En noviembre, un servicio del Gobierno de Estados Unidos que resumía la prensa extranjera, el FBIS, tradujo las palabras del mayor en un informe sobre la ola de ovnis en los diarios soviéticos.",
+ "whatHappened_en": "October 17, 1989, was a Tuesday. Shortly after seven in the evening, with night almost fallen, many people in Omsk stopped to look at the sky. The local newspaper Omskaya Pravda took their calls and published them three days later.\n\nThe accounts agree on the main points and differ on the details. One resident said that at 7:05 p.m. a silvery ball threw a powerful beam at the ground, like a searchlight; then it began to spin, wrapped itself in a milky glow and flew off to the northeast without a sound. A doctor driving home with her husband saw a ball like a full moon in fog, with rays going in every direction. The rays swung to the west and formed a curl, and the object sped away to the east, by then two elongated points.\n\nThree reporters saw it from the bank of the Irtysh River. They judged it to be 2 or 3 kilometers up (about 1 to 2 miles), with several gray arcs behind it and \"several strong, thin searchlights\" pointing down. Suddenly the arcs wrapped around the object. They called the airport: controllers had nothing on radar, but the crews of two planes had reported a moving object.\n\nOn October 21 the national newspaper Sotsialisticheskaya Industriya ran the testimony of Maj. V. Loginov, whom a later Russian book introduces as a representative of Omsk's air defense. The major said at the outset that radar had detected nothing and that he was reporting only what people saw. He described a sphere one and a half times as large as the Moon, with four \"projectors,\" some parallel to the ground and some at an angle. It seemed to hover over the civil airport and dropped a little. Then the beams went out and a whirling trail surrounded it in an instant.\n\nAccording to Loginov, it was in view for about five minutes and receded quickly from the northwest toward the east. Pilots flying from a neighboring airfield saw it, but it did not show up on their radar. The report went up the chain of command, and within five minutes his colleagues in the Altai territory answered that they already had it in sight. From that he worked out that it had covered some 600 kilometers (370 miles) at about 7,000 kilometers per hour. He concluded that it was a UFO controlled by some kind of intelligence, not something in the atmosphere.\n\nOmsk was not the only place that saw the light. The same book, by the researcher G. Kolchin, adds that it had first passed over Surgut and Nefteyugansk, almost 700 kilometers (430 miles) to the north, and that witnesses in Surgut and Omsk saw four rays that went out and came back on. In November a U.S. government service that summarized the foreign press, the FBIS, translated the major's words in a report on the wave of UFO stories in Soviet newspapers.",
+ "whyMatters": "La hora es la clave. El catálogo espacial del astrónomo Jonathan McDowell registra que ese 17 de octubre, a las 13:00 de Greenwich, despegó del cosmódromo de Plesetsk un cohete Soyuz-U con el satélite Kosmos-2048. En Omsk eran las siete de la tarde: cinco minutos antes de la primera hora que dio un vecino.\n\nEl recorrido también coincide. Según un cálculo hecho para este caso con la inclinación de esa órbita, el cohete pasó a unos 200 kilómetros de Nefteyugansk, bien alto en su cielo, unos ocho o nueve minutos después de despegar. Un minuto más tarde cruzaba al norte de Omsk, a unos 430 kilómetros en línea recta y a 200 de altura, y seguía hacia Altái. Visto desde Omsk iba del noroeste al este, como dijo Loginov. En la ciudad el Sol ya se había puesto, pero allá arriba todavía iluminaba el cohete y sus gases.\n\nHay una explicación posible para los cuatro haces. La tercera etapa del Soyuz-U lleva cuatro toberas pequeñas de dirección, y ese motor se apaga justo cuando el satélite entra en órbita, entre los ocho y los nueve minutos. Que los haces se apagaran y apareciera un remolino encaja con ese final. Que volvieran a encenderse, como dice Kolchin, no encaja. Es solo una deducción: no se conoce ninguna fuente que la haya aplicado a Omsk.\n\nLos físicos soviéticos ya conocían el efecto. Yuri Platov y Boris Sokolov, responsables del programa estatal que investigó estos avisos, escribieron en 2000 que casi todas las observaciones nocturnas masivas se debían a lanzamientos y ensayos, y que se ven mejor en el crepúsculo. Así explicaron [[petrozavodsk-1977]], otro cohete de Plesetsk. No mencionan Omsk.\n\nLo que no encaja son las distancias. Los testigos hablaron de cientos de metros o de pocos kilómetros, y algunos vieron la luz más alta de lo que da el cálculo, unos 26 grados. Es un error fácil con una luz sin tamaño conocido. La distancia también podría explicar que los radares del aeropuerto no mostraran nada. Y los 7.000 kilómetros por hora salían de suponer que tardó cinco minutos: un satélite hace ese trayecto en menos de minuto y medio.\n\nQueda una duda con las fechas. El libro de Kolchin sitúa todo el recorrido el 17 de diciembre, pero el testimonio de Loginov se publicó el 21 de octubre: para Omsk, el mes está equivocado. Como Kolchin cita además un artículo del 19 de diciembre, queda por ver si lo de Surgut y Nefteyugansk ocurrió la misma noche.",
+ "whyMatters_en": "The time is the key. The space catalog kept by astronomer Jonathan McDowell records that on October 17, at 13:00 Greenwich time, a Soyuz-U rocket carrying the Kosmos-2048 satellite lifted off from the Plesetsk launch site. In Omsk it was seven in the evening: five minutes before the earliest exact time any resident gave.\n\nThe route matches as well. By a calculation made for this case from the tilt of that orbit, the rocket passed within about 200 kilometers (125 miles) of Nefteyugansk, high in its sky, some eight or nine minutes after liftoff. A minute later it was crossing north of Omsk, 430 kilometers (270 miles) away in a straight line and 200 kilometers (125 miles) up, on its way to Altai. Seen from Omsk it went from the northwest to the east, as Loginov said. The sun had already set on the city, but at that height it was still lighting the rocket and its gases.\n\nThere is a possible explanation for the four beams. The Soyuz-U's third stage has four small steering nozzles, and that engine shuts down just as the satellite enters orbit, between eight and nine minutes after liftoff. Beams going out and a whirl appearing would fit that ending. Beams coming back on, as Kolchin has it, would not. This is only a deduction: no known source has applied it to Omsk.\n\nSoviet physicists already knew the effect. Yuri Platov and Boris Sokolov, who helped run the state program that looked into such reports, wrote in 2000 that nearly all mass nighttime sightings were caused by launches and tests, and that they show up best at twilight. That is how they explained [[petrozavodsk-1977]], another Plesetsk rocket. They do not mention Omsk.\n\nWhat does not fit is the distances. Witnesses spoke of hundreds of meters or a few kilometers, and some saw the light higher in the sky than the calculated 26 degrees or so. That is an easy mistake with a light of unknown size. The distance might also explain why the airport's radar showed nothing. And the 7,000 kilometers per hour came from assuming it took five minutes: a satellite covers that stretch in less than a minute and a half.\n\nOne doubt remains about the dates. Kolchin's book puts the whole path on December 17, but Loginov's testimony was published on October 21, so for Omsk the month is wrong. Because Kolchin also cites an article of December 19, it is still unclear whether the Surgut and Nefteyugansk sightings happened on the same night.",
+ "evidence": [
+  "FBIS, «Foreign Press Note» del 22 de noviembre de 1989, p. 4: cita el testimonio del mayor V. Loginov en Sotsialisticheskaya Industriya del 21 de octubre: «I must tell you straight off that radar did not detect this object, and so I am reporting visual observations». El resumen no da el día del suceso.",
+  "Omskaya Pravda, 20 de octubre de 1989: fecha el suceso el 17 de octubre «a partir de las 19 horas, hora local», con relatos de varios barrios y de tres periodistas. Un empleado del servicio de tráfico del aeropuerto dijo que los controladores no vieron señal en el radar y que dos tripulaciones avisaron de un objeto «a 2 kilómetros de altura».",
+  "Catálogo GCAT de McDowell, lanzamiento 1989-083: Soyuz-U con el Kosmos-2048, Plesetsk, 17 de octubre de 1989, 13:00 de Greenwich; satélite separado a las 13:08, con una inclinación de 62,8 grados. En Omsk, a las 13:00 de Greenwich eran las 19:00.",
+  "Según un cálculo hecho para este caso con esos datos, el cohete pasó al norte de Omsk hacia las 19:09, a entre 26 y 28 grados sobre el horizonte y unos 430 kilómetros de distancia, todavía iluminado por el Sol. En la ciudad, el Sol estaba a unos 9,5 grados bajo el horizonte. A las 19:05, hora que dio un vecino, el cohete aún no asomaba o apenas lo hacía, y los testigos que midieron la altura dieron 45 y de 60 a 70 grados.",
+  "Del mismo informe del FBIS, p. 2: el académico Vladimir Migulin, director del instituto que estudiaba estos fenómenos, sostenía que más del 90 por ciento de los avistamientos tenía una explicación corriente, y los escépticos citaban los ensayos de cohetes.",
+  "G. Kolchin, «NLO, fakty i dokumenty»: sitúa la misma luz, con cuatro rayos, sobre Surgut, Nefteyugansk, Omsk y Altái, pero la fecha el 17 de diciembre. Cita dos artículos del mismo diario, del 21 de octubre y del 19 de diciembre de 1989, sin decir qué dato sale de cada uno. El catálogo GCAT no registra ningún lanzamiento espacial el 17 de diciembre."
+ ],
+ "evidence_en": [
+  "FBIS, \"Foreign Press Note\" of November 22, 1989, p. 4: quotes Maj. V. Loginov's testimony in Sotsialisticheskaya Industriya of October 21: \"I must tell you straight off that radar did not detect this object, and so I am reporting visual observations.\" The summary does not give the day of the event.",
+  "Omskaya Pravda, October 20, 1989: dates the event to October 17, \"from 7 p.m. local time,\" with accounts from several districts and from three reporters. An employee of the airport's traffic service said controllers saw no radar return and that two crews reported an object \"at an altitude of 2 kilometers.\"",
+  "McDowell's GCAT catalog, launch 1989-083: Soyuz-U with Kosmos-2048, Plesetsk, October 17, 1989, 13:00 Greenwich time; satellite separated at 13:08, orbital tilt 62.8 degrees. At 13:00 Greenwich time it was 7 p.m. in Omsk.",
+  "By a calculation made for this case from those data, the rocket passed north of Omsk at about 7:09 p.m., 26 to 28 degrees above the horizon and some 430 kilometers away, still in sunlight. In the city the sun was about 9.5 degrees below the horizon. At 7:05 p.m., the time one resident gave, the rocket was at or just below the horizon, and witnesses who estimated its angle gave 45 and 60 to 70 degrees.",
+  "From the same FBIS report, p. 2: academician Vladimir Migulin, director of the institute that studied such phenomena, maintained that over 90 percent of sightings had ordinary explanations, and skeptics pointed to rocket testing.",
+  "G. Kolchin, \"NLO, fakty i dokumenty\": places the same light, with four rays, over Surgut, Nefteyugansk, Omsk and Altai, but dates it December 17. He cites two articles from the same newspaper, of October 21 and December 19, 1989, without saying which detail comes from which. The GCAT catalog lists no space launch on December 17."
+ ],
+ "sources": [
+  {
+   "name": "FBIS, «Foreign Press Note — USSR: Media Report Multitude of UFO Sightings», 22 de noviembre de 1989",
+   "name_en": "FBIS, \"Foreign Press Note — USSR: Media Report Multitude of UFO Sightings,\" November 22, 1989",
+   "url": "https://archive.org/download/CIAUFO/USSR-%20MEDIA%20REPORT%20MULTITUDE%20OF%20UFO%20SIGHTINGS_text.pdf",
+   "note": "En inglés, cinco páginas, publicado por la CIA en 1991. El testimonio de Loginov está en la página 4.",
+   "note_en": "Five pages, released by the CIA in 1991. Loginov's testimony is on page 4."
+  },
+  {
+   "name": "Omskaya Pravda, «Snova NLO?» (¿Otra vez ovnis?), 20 de octubre de 1989, transcripción",
+   "name_en": "Omskaya Pravda, \"Snova NLO?\" (UFOs Again?), October 20, 1989, transcription",
+   "url": "http://www.awesta.sibirjak.ru/page-id-260.html",
+   "note": "En ruso. Artículo del diario local copiado en una página sobre fenómenos anómalos; es una transcripción, no la imagen del periódico.",
+   "note_en": "In Russian. The local newspaper's article copied on a page about anomalous phenomena; it is a transcription, not an image of the paper."
+  },
+  {
+   "name": "J. McDowell, General Catalog of Artificial Space Objects (GCAT), lanzamiento 1989-083",
+   "name_en": "J. McDowell, General Catalog of Artificial Space Objects (GCAT), launch 1989-083",
+   "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+   "note": "En inglés. Hora, lugar y cohete del lanzamiento del Kosmos-2048.",
+   "note_en": "Time, site and rocket of the Kosmos-2048 launch."
+  },
+  {
+   "name": "Y. Platov y B. Sokolov, «El estudio de los objetos voladores no identificados en la URSS», Vestnik RAN, 2000",
+   "name_en": "Y. Platov and B. Sokolov, \"The Study of Unidentified Flying Objects in the USSR,\" Vestnik RAN, 2000",
+   "url": "http://vivovoco.ibmh.msk.su/VV/JOURNAL/VRAN/UFO.HTM",
+   "note": "En ruso. Explica cómo se identificaban los lanzamientos y por qué se ven mejor en el crepúsculo.",
+   "note_en": "In Russian. Explains how launches were identified and why they show up best at twilight."
+  },
+  {
+   "name": "G. Kolchin, «NLO, fakty i dokumenty» (Ovnis, hechos y documentos)",
+   "name_en": "G. Kolchin, \"NLO, fakty i dokumenty\" (UFOs, Facts and Documents)",
+   "url": "http://www.uhlib.ru/nauchnaja_literatura_prochee/nlo_fakty_i_dokumenty/p1.php",
+   "note": "En ruso. Resume el recorrido de la luz desde Surgut hasta Altái y lo fecha el 17 de diciembre; notas 137 (artículo del 21 de octubre) y 138 (del 19 de diciembre).",
+   "note_en": "In Russian. Summarizes the light's path from Surgut to Altai and dates it December 17; notes 137 (article of October 21) and 138 (of December 19)."
+  },
+  {
+   "name": "A. Zak, RussianSpaceWeb, «The RD-0110 engine»",
+   "url": "https://www.russianspaceweb.com/rd0110.html",
+   "note": "En inglés. El motor de la tercera etapa del Soyuz-U y sus cuatro toberas de dirección.",
+   "note_en": "The Soyuz-U third-stage engine and its four steering nozzles."
+  }
+ ],
+ "classBasis": {
+  "es": "El catálogo GCAT registra el despegue de un Soyuz-U desde Plesetsk a las 19:00 de Omsk de ese mismo día, y un cálculo hecho para este caso lo sitúa al norte de la ciudad hacia las 19:09, con el rumbo que describió el mayor y a continuación sobre Altái. Platov y Sokolov, del programa estatal soviético, atribuyen a lanzamientos casi todas las observaciones nocturnas masivas, aunque no citan esta. En contra: no se conoce una fuente que haya relacionado antes las dos cosas, y los testigos vieron la luz más cerca y más alta de lo que da el cálculo.",
+  "en": "The GCAT catalog records a Soyuz-U lifting off from Plesetsk at 7 p.m. Omsk time that same day, and a calculation made for this case puts it north of the city at about 7:09 p.m., on the heading the major described and then over Altai. Platov and Sokolov, of the Soviet state program, attribute nearly all mass nighttime sightings to launches, though they do not cite this one. Against it: no known source has linked the two before, and witnesses saw the light closer and higher than the calculation gives.",
+  "source": "J. McDowell, GCAT, lanzamiento 1989-083 · Platov y Sokolov, Vestnik RAN (2000)",
+  "source_en": "J. McDowell, GCAT, launch 1989-083 · Platov and Sokolov, Vestnik RAN (2000)",
+  "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

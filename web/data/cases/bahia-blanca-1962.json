@@ -1,0 +1,161 @@
+{
+ "id": "bahia-blanca-1962",
+ "num": 1046,
+ "name": "Bahía Blanca · un fotógrafo de prensa retrata una luz ovalada",
+ "name_en": "Bahía Blanca · a press photographer captures an oval light",
+ "seoTitle": "Bahía Blanca 1962: la luz que fotografió un diario",
+ "seoTitle_en": "Bahía Blanca 1962: the light a newspaper photographed",
+ "seoDescription": "El 21 de mayo de 1962, un fotógrafo de La Nueva Provincia retrató una luz ovalada sobre Bahía Blanca. La foto fue portada y llegó a los archivos de la CIA.",
+ "seoDescription_en": "On May 21, 1962, a La Nueva Provincia photographer captured an oval light over Bahía Blanca. It made the front page and reached the CIA's files.",
+ "year_start": 1962,
+ "country": "AR",
+ "country_name": "Argentina",
+ "flag": "🇦🇷",
+ "location": {
+  "lat": -38.718,
+  "lng": -62.266,
+  "place": "Bahía Blanca, provincia de Buenos Aires",
+  "place_en": "Bahía Blanca, Buenos Aires Province",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.74,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.19
+ },
+ "probability": 22,
+ "summary": "Al anochecer del 21 de mayo de 1962, vecinos de Bahía Blanca, en el sur de la provincia de Buenos Aires, vieron en el cielo un objeto luminoso. Miguel Thomé, fotógrafo del diario local La Nueva Provincia, le tomó varias fotos, y una ocupó la portada del día siguiente: un óvalo blanco sobre fondo negro. Un boletín de la CIA recogió la noticia, y la Marina interrogó a pilotos que vieron luces la noche siguiente. Su informe no llegó a ninguna conclusión. Según un cálculo hecho para este caso, el planeta Venus se ponía casi a esa misma hora.",
+ "summary_en": "At nightfall on May 21, 1962, people in Bahía Blanca, in the south of Buenos Aires Province, saw a luminous object in the sky. Miguel Thomé, a photographer for the local paper La Nueva Provincia, took several pictures of it, and one filled the next day's front page: a white oval on a black background. A CIA bulletin picked up the news, and the navy questioned pilots who saw lights the following night. Its report reached no conclusion. By a calculation made for this case, the planet Venus was setting at almost that same hour.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "prueba",
+   "lead": true,
+   "src": "/pursue/bahia-blanca-1962-portada.jpg",
+   "type": "image",
+   "title": "La foto de la luz ovalada, en la portada del día siguiente",
+   "title_en": "The photo of the oval light, on the next day's front page",
+   "description": "La Nueva Provincia, martes 22 de mayo de 1962. Foto de Miguel Thomé.",
+   "description_en": "La Nueva Provincia, Tuesday, May 22, 1962. Photo by Miguel Thomé.",
+   "source": "La Nueva Provincia, 22 de mayo de 1962, reproducida por La Capital",
+   "source_en": "La Nueva Provincia, May 22, 1962, reproduced by La Capital",
+   "license": "Dominio público en Argentina · foto publicada en 1962, plazo de 20 años de la Ley 11.723 (art. 34) vencido",
+   "fallbackUrl": "https://www.lacapital.com.ar/informacion-general/un-avistamiento-ovni-bahia-blanca-los-documentos-desclasificados-la-cia-n501176.html"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/bahia-blanca-1962-fbis.pdf",
+   "type": "pdf",
+   "title": "Boletín estadounidense con los dos despachos de prensa (en inglés)",
+   "title_en": "U.S. bulletin with the two press dispatches",
+   "description": "Una página del servicio de escucha de medios extranjeros de la CIA (FBIS), 25 de mayo de 1962. Resume lo que dos despachos de la agencia AFP contaron del caso.",
+   "description_en": "One page from the CIA's foreign media monitoring service (FBIS), May 25, 1962. It summarizes what two dispatches by the AFP news agency said about the case.",
+   "source": "CIA, FBIS, documento C00015254",
+   "source_en": "CIA, FBIS, document C00015254",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/download/CIAUFO/ArgentinaUnidentifiedFlyingObjectspageBbbb3OnlyDoc_0005515661.pdf"
+  }
+ ],
+ "whatHappened": "El lunes 21 de mayo de 1962, hacia las 19:30, ya era de noche en Bahía Blanca. En la calle Chiclana, en pleno centro, varias personas miraban al cielo desde la puerta de sus casas. Señalaban un objeto luminoso, de un blanco intenso, que parecía dejar una estela en dirección contraria a la que llevaba. Quedó a la vista entre 15 y 20 minutos, según un libro del investigador español Antonio Ribera que se basa en la prensa local.\n\nSegún Ribera, por ellas se enteró Miguel Thomé, de 23 años, fotógrafo de La Nueva Provincia, el diario de la ciudad. Contó que subió al jeep del diario para buscar un lugar despejado y que el objeto parecía acercarse hacia allí. La agencia AFP sitúa las fotos junto al canal Maldonado, y una de ellas en el instante en que el objeto se detuvo y cambió de rumbo, cuando estaba más cerca del suelo.\n\nAl día siguiente, la imagen ocupó buena parte de la portada con el título «Excepcional Nota Periodística: Ovni Registrado». El pie daba los datos de la cámara, una Rolleiflex con película alemana y dos segundos de exposición, y aclaraba que se trataba de una ampliación. Se ve un óvalo blanco, algo inclinado, sobre un fondo oscuro, sin horizonte ni edificios.\n\nEl número de tomas cambia según quién lo cuente. El pie del diario menciona tres, una de ellas sin publicar porque el objeto estaba más lejos. Un despacho de AFP habla de dos. APRO, una asociación estadounidense de aficionados a los ovnis, escribió en julio que Thomé lo intentó cuatro veces y solo una salió bien.\n\nLa noticia llegó a Estados Unidos por el servicio de la CIA que escuchaba radios y agencias extranjeras. Su boletín del 25 de mayo resume dos despachos de AFP. El de ese mismo día dice que «muchas personas» vieron el cuerpo suspendido varios minutos sobre la ciudad y que después desapareció rápido. Añade que el observatorio de Córdoba pedía testimonios para saber si aquello era un grupo de meteoritos, parte de un satélite artificial u otra cosa.\n\nLa noche del 22 hubo más avisos, esta vez desde la base aeronaval Comandante Espora, cercana a la ciudad. Entre las 19:10 y las 19:45, tres aviadores en vuelo y dos oficiales en la torre de control vieron luces, dos de ellas anaranjadas. La Marina envió al médico naval Constantino Núñez a tomarles declaración. Su informe concluyó que los testimonios indicaban un «fenómeno luminoso anormal», pero que no permitían saber de qué se trataba.",
+ "whatHappened_en": "On Monday, May 21, 1962, at about 7:30 p.m., night had already fallen in Bahía Blanca. On Chiclana Street, in the heart of the city, several people stood at their front doors looking up. They were pointing at a luminous object, intensely white, that seemed to leave a trail opposite to its direction of travel. It stayed in view for 15 to 20 minutes, according to a book by the Spanish researcher Antonio Ribera that draws on the local press.\n\nBy Ribera's account, they alerted Miguel Thomé, 23, a photographer for La Nueva Provincia, the city's newspaper. He said he got into the paper's jeep to find an open spot and that the object seemed to be coming that way. The AFP news agency places the photos beside the Maldonado Canal, one of them at the very instant the object stopped and changed course, when it was closest to the ground.\n\nThe next day the picture took up much of the front page under the title \"Exceptional News Report: UFO Recorded.\" The caption gave the camera details, a Rolleiflex with German film and a two-second exposure, and explained that this was an enlargement. It shows a white oval, slightly tilted, on a dark background with no horizon or buildings.\n\nThe number of shots depends on who is telling the story. The newspaper's caption mentions three, one of them left out because the object was farther away. An AFP dispatch speaks of two. APRO, an American association of UFO enthusiasts, wrote in July that Thomé had tried four times and only one came out.\n\nThe news reached the United States through the CIA service that monitored foreign radio stations and news agencies. Its bulletin of May 25 summarizes two AFP dispatches. The one from that same day says that \"many people\" saw the body suspended over the city for several minutes before it quickly disappeared. It adds that the Córdoba observatory was asking for reports to find out whether this was a cluster of meteorites, part of an artificial satellite or something else.\n\nOn the night of the 22nd there were more reports, this time from the Comandante Espora naval air base near the city. Between 7:10 and 7:45 p.m., three airmen in flight and two officers in the control tower saw lights, two of them orange. The navy sent a naval doctor, Constantino Núñez, to take their statements. His report concluded that the testimony pointed to an \"abnormal luminous phenomenon\" but did not allow any conclusion about what it was.",
+ "whyMatters": "A favor de este caso hay un autor con nombre, una cámara conocida y una portada impresa horas después, en plena oleada argentina de avistamientos. Pero la foto tiene un límite serio. Sin horizonte, estrellas ni edificios no se puede medir el tamaño, la distancia ni la dirección del objeto, y tampoco comprobar que se moviera. No se conoce un análisis de los negativos.\n\nEl cielo de esa noche ofrece una pista. Según un cálculo hecho para este caso con la fecha, la hora y el lugar, a las 19:30 Venus brillaba a solo dos grados de altura, hacia el noroeste, y se puso a las 19:43. El 22 se puso a las 19:44. Ese mismo día, un alumno piloto vio a las 19:10 una luz anaranjada al noroeste, donde estaba el planeta. Hacia las 19:45, los oficiales de la torre vieron desaparecer otra en el horizonte. La Luna no explica las luces: las dos noches salió más tarde.\n\nVenus, sin embargo, no encaja con todo. Un planeta no se detiene, no cambia de rumbo ni deja estela, y a simple vista es un punto, no un óvalo; para registrarlo así, la cámara tendría que haberse movido o estar desenfocada. El alumno piloto vio su luz por debajo del horizonte y opinó que no podía ser un planeta ni un satélite; la de la torre se vio primero a diez grados de altura, demasiado arriba para Venus, y desapareció en el horizonte 15 segundos después, mucho más rápido de lo que se pone un planeta. El instructor situó la suya a unos 30 grados de altura, sobre Bahía Blanca y moviéndose hacia el sur, lejos de donde estaba Venus. La coincidencia de horas permite sospechar del planeta en parte de los relatos, no dar el caso por cerrado.\n\nEl episodio muestra también cómo crecen estas historias. En junio, el presidente de una comisión dedicada a los ovnis aseguró al diario La Razón que los radares de Puerto Belgrano habían captado el objeto de la foto; el informe naval no menciona ningún radar. Décadas después apareció el relato, de un testigo sin nombre público, de una nave estrellada y cuerpos recogidos por la Armada en esos días. El documento de 1962 dice otra cosa: Núñez revisó con un contador Géiger un supuesto lugar de aterrizaje y no halló radiactividad ni huellas.\n\nUna parte de la oleada tuvo una explicación distinta. Las luces del amanecer del 13 de mayo, vistas en varias provincias, se atribuyeron a un gran meteoro, como se cuenta en el caso del fragmento de San Juan [[san-juan-fragmento-1962]]. Un meteoro dura segundos, así que no sirve para una luz que la gente miró durante un cuarto de hora.",
+ "whyMatters_en": "This case has a named photographer, a known camera and a front page printed hours later, in the middle of an Argentine wave of sightings. But the photo has a serious limit. With no horizon, stars or buildings, there is no way to measure the object's size, distance or direction, or even to check that it was moving. No analysis of the negatives has been published, as far as is known.\n\nThat night's sky offers a clue. By a calculation made for this case from the date, time and place, at 7:30 p.m. Venus was shining just two degrees up in the northwest, and it set at 7:43. On the 22nd it set at 7:44. At 7:10 that evening a student pilot saw an orange light to the northwest, where the planet was. At about 7:45 the officers in the tower watched another one vanish on the horizon. The moon does not explain the lights: on both nights it rose later.\n\nVenus does not fit everything, though. A planet does not stop, change course or leave a trail, and to the naked eye it is a point, not an oval; to record one, the camera would have to have moved or been out of focus. The student pilot saw his light below the horizon and judged that it could not have been a planet or a satellite; the one from the tower was first seen ten degrees up, too high for Venus, and vanished on the horizon 15 seconds later, far faster than a planet sets. The instructor placed his about 30 degrees up, over Bahía Blanca and moving south, far from where Venus was. The matching times are reason to suspect the planet in some of the accounts, not to close the case.\n\nThe episode also shows how these stories grow. In June the head of a commission devoted to UFOs told the newspaper La Razón that radars at Puerto Belgrano had picked up the object in the photo; the navy report mentions no radar. Decades later came the story, from a witness not publicly named, of a crashed craft and bodies recovered by the navy in those days. The 1962 document says otherwise: Núñez went over a supposed landing site with a Geiger counter and found neither radioactivity nor marks.\n\nPart of the wave had a different explanation. The lights seen in several provinces at dawn on May 13 were put down to a large meteor, as told in the case of the San Juan fragment [[san-juan-fragmento-1962]]. A meteor lasts seconds, so it cannot account for a light that people watched for a quarter of an hour.",
+ "evidence": [
+  "La Nueva Provincia, 22 de mayo de 1962, portada: foto «obtenida a las 19.30 de ayer», con dos segundos de exposición; abajo, el titular «Logróse Fotografiar un Objeto Luminoso que Cruzó Ayer Sobre el Cielo de Bahía Blanca».",
+  "Boletín de la CIA del 25 de mayo de 1962, despacho de AFP desde Lima del 24 de mayo, 15:25 GMT: un reportero de La Nueva Provincia iba a pie cuando notó el objeto, condujo hasta el canal Maldonado y tomó «several photographs», una «the very instant the mysterious body stopped and changed its course».",
+  "Mismo boletín, despacho de AFP del 25 de mayo, 03:54 GMT: el objeto estuvo «suspended for several minutes over the city»; un fotógrafo local tomó «two pictures», en las que parece «a luminous oval». Los despachos no dan nombres ni aclaran si los dos hombres son el mismo.",
+  "Informe del Servicio de Informaciones Navales, enviado por la embajada argentina en Washington el 30 de octubre de 1962 a la asociación privada NICAP: un alumno piloto vio a las 19:10 del 22 de mayo, «in the Northwest», un objeto anaranjado por debajo del horizonte; el instructor, hacia las 19:30, un disco a unos 30° sobre Bahía Blanca durante 40 segundos a 1 minuto.",
+  "Mismo informe: otro alumno, hacia las 19:20 y a 4.000 pies, vio iluminarse su cabina y notó que la radio no transmitía. En la torre, hacia las 19:45, dos oficiales vieron una luz a 10° sobre el horizonte que 15 segundos después desapareció en él.",
+  "Según un cálculo hecho para este caso con las horas de los documentos (hora argentina, tres menos que la de Greenwich), Venus se puso a las 19:43 el día 21 y a las 19:44 el 22, hacia el noroeste; la Luna salió a las 20:00 y a las 20:54.",
+  "El archivo del Proyecto Blue Book, de la Fuerza Aérea de EE. UU., guarda una foto de un óvalo claro rotulada solo «May to June 1962 · Argentina». No dice el lugar ni el autor, y su forma no es la del óvalo de la portada."
+ ],
+ "evidence_en": [
+  "La Nueva Provincia, May 22, 1962, front page: a photo \"obtained at 7:30 p.m. yesterday\" with a two-second exposure; below it, the headline \"Luminous Object That Crossed the Sky Over Bahía Blanca Yesterday Is Photographed.\"",
+  "CIA bulletin of May 25, 1962, AFP dispatch from Lima of May 24, 1525 GMT: a La Nueva Provincia reporter was on foot when he noticed the object, drove to the Maldonado Canal and took \"several photographs,\" one \"the very instant the mysterious body stopped and changed its course.\"",
+  "Same bulletin, AFP dispatch of May 25, 0354 GMT: the object was \"suspended for several minutes over the city\"; a local photographer took \"two pictures\" in which it looks like \"a luminous oval.\" The dispatches give no names and do not say whether the two men are the same person.",
+  "Naval Information Service report, sent by the Argentine embassy in Washington on October 30, 1962, to the private group NICAP: at 7:10 p.m. on May 22 a student pilot saw an orange object below the horizon \"in the Northwest\"; at about 7:30 the instructor saw a disc some 30° up over Bahía Blanca for 40 seconds to 1 minute.",
+  "Same report: another student, at about 7:20 p.m. and 4,000 feet, saw his cabin light up and noticed his radio was not transmitting. In the tower, at about 7:45, two officers saw a light 10° above the horizon that disappeared into it 15 seconds later.",
+  "By a calculation made for this case from the times in the documents (Argentine time, three hours behind Greenwich), Venus set at 7:43 p.m. on the 21st and 7:44 on the 22nd, in the northwest; the moon rose at 8:00 and 8:54.",
+  "The files of Project Blue Book, the U.S. Air Force program, hold a photo of a pale oval labeled only \"May to June 1962 · Argentina.\" It names no place or photographer, and its shape is not that of the oval on the front page."
+ ],
+ "sources": [
+  {
+   "name": "CIA, boletín de escucha de medios extranjeros (FBIS), Argentina, 25 de mayo de 1962, página BBBB 3 (documento 0005515661)",
+   "name_en": "CIA, foreign media monitoring bulletin (FBIS), Argentina, May 25, 1962, page BBBB 3 (document 0005515661)",
+   "url": "https://archive.org/download/CIAUFO/ArgentinaUnidentifiedFlyingObjectspageBbbb3OnlyDoc_0005515661.pdf",
+   "note": "En inglés. Una página, desclasificada en febrero de 2010; los dos despachos de AFP ocupan el segundo apartado.",
+   "note_en": "One page, released in February 2010; the two AFP dispatches are in the second item."
+  },
+  {
+   "name": "La Nueva Provincia, portada del 22 de mayo de 1962, reproducida por La Capital (Rosario)",
+   "name_en": "La Nueva Provincia, front page of May 22, 1962, reproduced by La Capital (Rosario)",
+   "url": "https://www.lacapital.com.ar/informacion-general/un-avistamiento-ovni-bahia-blanca-los-documentos-desclasificados-la-cia-n501176.html",
+   "note": "Facsímil de la parte superior de la portada, con la foto y el nombre del autor en la nota.",
+   "note_en": "In Spanish. Facsimile of the top of the front page with the photo; the article names the photographer."
+  },
+  {
+   "name": "La Nueva (antes La Nueva Provincia), 12 de septiembre de 2023, con el informe naval de 1962",
+   "name_en": "La Nueva (formerly La Nueva Provincia), September 12, 2023, with the 1962 navy report",
+   "url": "https://www.lanueva.com/nota/2023-9-12-11-50-0-la-anterior-batalla-contra-ovnis-en-nuestra-region",
+   "note": "Reproduce la portada con el pie de foto y las tres páginas que envió la embajada argentina en octubre de 1962, en inglés. Cuenta también el relato tardío de los cuerpos.",
+   "note_en": "In Spanish. Reproduces the front page with its caption and the three pages, in English, that the Argentine embassy sent in October 1962. It also tells the late story of the bodies."
+  },
+  {
+   "name": "La Nueva, 29 de julio de 2022, recuerdos de Miguel Thomé",
+   "name_en": "La Nueva, July 29, 2022, Miguel Thomé's recollections",
+   "url": "https://www.lanueva.com/nota/2022-7-29-18-0-29-la-decada-en-la-que-bahia-blanca-fue-senalada-como-la-capital-nacional-de-los-ovnis",
+   "note": "Cita sus palabras sobre el jeep y la calle Don Bosco, sin decir de cuándo son. Allí es él quien nota el objeto, sin que nadie lo avise, y este tenía un aura «más grande que la luna llena».",
+   "note_en": "In Spanish. Quotes him on the jeep and Don Bosco Street without saying when he spoke. In this version he notices the object himself, with no one alerting him, and it had an aura \"bigger than the full moon.\""
+  },
+  {
+   "name": "Antonio Ribera, «Platillos volantes en Iberoamérica y España» (1969), pp. 81-87 y 96-98",
+   "name_en": "Antonio Ribera, \"Platillos volantes en Iberoamérica y España\" (1969), pp. 81-87 and 96-98",
+   "url": "https://archive.org/details/antonio-ribera-platillos-volantes-en-iberoamerica-y-espaa-pomaire-1969-pdf_compress",
+   "note": "Resume La Nueva Provincia y las fichas de un grupo de aficionados de Bahía Blanca: hora, calle, duración y cámara. Habla de dos tomas, una de ellas publicada. Recoge la entrevista del 23 de mayo a un capitán de Puerto Belgrano, que dijo que la Marina seguía estos casos desde 1952, y la afirmación sobre los radares.",
+   "note_en": "In Spanish. Summarizes La Nueva Provincia and the files of a Bahía Blanca enthusiasts' group: time, street, duration and camera. It speaks of two exposures, one of them published. It includes the May 23 interview with a captain at Puerto Belgrano, who said the navy had followed such cases since 1952, and the radar claim."
+  },
+  {
+   "name": "APRO Bulletin, julio de 1962, p. 5",
+   "name_en": "APRO Bulletin, July 1962, p. 5",
+   "url": "https://archive.org/details/AFU_19620700_APRO_Bulletin_July",
+   "note": "En inglés. Nota breve: cuatro tomas y una sola imagen lograda.",
+   "note_en": "Short item: four exposures, one picture obtained."
+  },
+  {
+   "name": "La Razón (Buenos Aires), 24 de mayo de 1962 (transcripción de Patrick Gross)",
+   "name_en": "La Razón (Buenos Aires), May 24, 1962 (transcription by Patrick Gross)",
+   "url": "https://ufologie.patrickgross.org/press/larazon24may1962.htm",
+   "note": "En inglés. El pedido del observatorio de Córdoba se refería a las luces vistas desde el amanecer del 13 de mayo en varios lugares del país, no solo a Bahía Blanca.",
+   "note_en": "The Córdoba observatory's request concerned lights seen since dawn on May 13 in several parts of the country, not just Bahía Blanca."
+  },
+  {
+   "name": "Project Blue Book, expediente 1962-05-6976948, «Argentina»",
+   "name_en": "Project Blue Book, file 1962-05-6976948, \"Argentina\"",
+   "url": "https://archive.org/details/1962-05-6976948-Argentina-7936-",
+   "note": "En inglés. Carátula y una foto sin lugar ni autor.",
+   "note_en": "Cover sheet and one photo with no place or photographer."
+  },
+  {
+   "name": "All-domain Anomaly Resolution Office (AARO), informe anual consolidado sobre UAP del año fiscal 2024 (14 nov 2024)",
+   "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024)",
+   "url": "https://www.energy.gov/sites/default/files/2026-09/PUBLIC%20DOMAIN%20-%20FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508-%20PUBLIC%20DOMAIN.pdf",
+   "note": "En inglés. Copia del Departamento de Energía de EE. UU. Tasa base (página 3 del PDF): la oficina resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Copy hosted by the U.S. Department of Energy. Base rate (PDF page 3): the office resolved 118 cases in the period and closed another 174 before publication, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna de las fuentes consultadas propone una causa para la luz de la foto. El observatorio de Córdoba solo planteó posibilidades (meteoritos, un satélite u otra causa) para el conjunto de la oleada, y el informe naval dijo que no se podía concluir nada. La clase se apoya en la tasa base: los casos parecidos que se resuelven resultan ser casi siempre objetos corrientes.",
+  "en": "None of the sources consulted proposes a cause for the light in the photo. The Córdoba observatory only raised possibilities (meteorites, a satellite or other causes) for the wave as a whole, and the navy report said nothing could be concluded. The class rests on the base rate: similar cases that do get resolved almost always turn out to be ordinary objects.",
+  "source": "Informe del Servicio de Informaciones Navales de Argentina, 1962; CIA, documento 0005515661; AARO, informe anual de 2024, p. 3",
+  "source_en": "Argentine Naval Information Service report, 1962; CIA, document 0005515661; AARO, 2024 annual report, p. 3",
+  "url": "https://www.lanueva.com/nota/2023-9-12-11-50-0-la-anterior-batalla-contra-ovnis-en-nuestra-region"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

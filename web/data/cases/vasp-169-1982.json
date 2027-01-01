@@ -1,0 +1,155 @@
+{
+ "id": "vasp-169-1982",
+ "num": 1051,
+ "name": "Vuelo VASP 169 · una luz acompaña a un avión hasta Río",
+ "name_en": "VASP Flight 169 · a light keeps pace with a jet to Rio",
+ "seoTitle": "Vuelo VASP 169 (1982): la luz, el radar y Venus",
+ "seoTitle_en": "VASP Flight 169 (1982): the light, the radar and Venus",
+ "seoDescription": "Un Boeing brasileño voló más de una hora junto a una luz y el radar de Brasilia dio un punto a su lado. La transcripción oficial muestra lo que dijo cada uno.",
+ "seoDescription_en": "A Brazilian Boeing flew beside a light for over an hour and Brasília radar reported a point next to it. The official transcript shows what each crew said.",
+ "year_start": 1982,
+ "country": "BR",
+ "country_name": "Brasil",
+ "flag": "🇧🇷",
+ "location": {
+  "lat": -13.25,
+  "lng": -41.88,
+  "place": "Ruta Fortaleza-Río de Janeiro, sobre el estado de Bahía",
+  "place_en": "Fortaleza to Rio de Janeiro air route, over Bahia state",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "planeta_estrella",
+ "posterior": {
+  "mundano_natural": 0.92,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.04
+ },
+ "probability": 6,
+ "summary": "La madrugada del 8 de febrero de 1982, el comandante de un Boeing 727 de la aerolínea brasileña VASP, con unas 150 personas a bordo, vio una luz intensa a la izquierda del avión. Cambiaba de color y siguió a la vista hasta poco antes de aterrizar en Río de Janeiro. El control de Brasilia dijo que no tenía nada allí y, media hora después, avisó de un punto de radar a ocho millas. Al día siguiente, sus técnicos lo atribuyeron a un defecto de la pantalla. La dirección coincide con la de Venus, que ya señaló por radio otro piloto, aunque el comandante sitúa el comienzo antes de que el planeta hubiera salido.",
+ "summary_en": "In the early hours of February 8, 1982, the captain of a Boeing 727 of the Brazilian airline VASP, with about 150 people aboard, saw a bright light to the left of the plane. It changed color and stayed in view until shortly before landing in Rio de Janeiro. Controllers in Brasília said they had nothing there and, half an hour later, reported a radar point eight miles away. The next day their technicians blamed a faulty screen. The direction matches that of Venus, which another pilot suggested over the radio, although the captain put the start before the planet had risen.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/vasp-169-1982-portada.jpg",
+   "type": "image",
+   "title": "«¿No será Venus?»: la pregunta del avión argentino",
+   "title_en": "\"Could it be Venus?\": the question from the Argentine plane",
+   "description": "En portugués, a las 4:20 de la madrugada, hora de Brasilia. QD 177 es el avión de Transbrasil.",
+   "description_en": "In Portuguese, at 4:20 a.m. Brasília time. QD 177 is the Transbrasil plane.",
+   "source": "Arquivo Nacional (Brasil), ARX.0.0.217, p. 8",
+   "source_en": "Arquivo Nacional (Brazil), ARX.0.0.217, p. 8",
+   "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)",
+   "fallbackUrl": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0217/BR_DFANBSB_ARX_0_0_0217_d0001de0001.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/vasp-169-1982-transcripcion.pdf",
+   "type": "pdf",
+   "title": "Transcripción oficial de las comunicaciones, tres páginas (en portugués)",
+   "title_en": "Official transcript of the radio exchanges, three pages (in Portuguese)",
+   "description": "Páginas 5, 7 y 8: la consulta a los otros dos aviones, el punto que apareció en el radar y la pregunta por Venus. Las horas van en tiempo universal, tres más que en Brasilia.",
+   "description_en": "Pages 5, 7 and 8: the query to the other two planes, the blip that appeared on radar and the question about Venus. Times are in Universal Time, three hours ahead of Brasília.",
+   "source": "Arquivo Nacional (Brasil), ARX.0.0.217, pp. 5, 7 y 8",
+   "source_en": "Arquivo Nacional (Brazil), ARX.0.0.217, pp. 5, 7 and 8",
+   "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)",
+   "fallbackUrl": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0217/BR_DFANBSB_ARX_0_0_0217_d0001de0001.pdf"
+  }
+ ],
+ "whatHappened": "El vuelo nocturno 169 de la aerolínea brasileña VASP salió de Fortaleza a la 1:50 de la madrugada del lunes 8 de febrero de 1982, rumbo a Río de Janeiro y São Paulo. Lo mandaba Gerson Maciel de Britto. Había luna llena y buena visibilidad.\n\nSegún el informe que Britto escribió a su empresa dos días después, a las 3:12, ya sobre Bahía, vio por su ventanilla izquierda un foco parecido a las luces de aterrizaje de otro avión. Era blanco y azulado, con el borde rojo y naranja, y le pareció que subía, bajaba, se alejaba y volvía. Hizo señales con los faros y nadie respondió. En la cabina también lo miraban el copiloto y el ingeniero de vuelo.\n\nA las 3:49 preguntó al centro de control de Brasilia, el CINDACTA, si tenía algún avión a su izquierda. La respuesta quedó grabada: no había ninguno. A las 4:05 dijo que volvían a ver «una luminosidad muy intensa» y pidió que consultaran a otros vuelos. Un Boeing de la aerolínea Transbrasil contestó que veía «una nube bastante grande y aparentemente fija». Uno de Aerolíneas Argentinas dijo que no veía nada, por la nubosidad.\n\nA las 4:18, ya en descenso hacia Río, el controlador cambió de respuesta. Dijo que recibía un punto justo a la izquierda del avión, a unas ocho millas (15 kilómetros), que seguía «precisamente» al VASP. Dos minutos después, Transbrasil informó de que también veía la luz. El piloto argentino preguntó por radio: «¿No será Venus?». Desde Transbrasil le respondieron que Brasilia la tenía en el radar.\n\nPor esos minutos, Britto despertó a los pasajeros para que miraran. Una lo comparó después con una lámpara de mercurio del alumbrado público y lo recordó «casi estático»; otra dijo que el interior del avión quedó iluminado. Varios tomaron fotos. Cerca de la pista, la luz pasó a verse por delante, hacia la bahía. El control de Río la buscó a petición de Britto y no la encontró. El comandante dejó de mirarla unos tres minutos antes de aterrizar, a las 4:37.\n\nEn el aeropuerto de São Paulo, un reportero de radio oyó los comentarios de los pasajeros, y esa semana la noticia llenó portadas. Britto siempre sostuvo que no era Venus.\n\nLa madrugada siguiente, el mismo vuelo volvió a pasar por allí. La tripulación vio una luz fuerte a la izquierda y pidió permiso para apuntar el avión hacia ella. Ni su radar ni el de Brasilia mostraban nada. La luz tenía pequeñas oscilaciones y a ratos se ponía anaranjada. Antes de retomar la ruta, el piloto dijo: «Creo que es Venus».",
+ "whatHappened_en": "Night flight 169 of the Brazilian airline VASP left Fortaleza at 1:50 a.m. on Monday, February 8, 1982, bound for Rio de Janeiro and São Paulo. Its captain was Gerson Maciel de Britto. The moon was full and visibility was good.\n\nAccording to the report Britto wrote for his company two days later, at 3:12, by then over Bahia, he saw through his left window a light that looked like another plane's landing lights. It was white and bluish with a red and orange edge, and it seemed to him to rise, drop, move away and come back. He signaled with his own lights and got no answer. The copilot and the flight engineer were watching it from the cockpit too.\n\nAt 3:49 he asked the control center in Brasília, known as CINDACTA, whether it had any aircraft to his left. The answer was recorded: there was none. At 4:05 he said they were again seeing \"a very intense luminosity\" and asked the center to check with other flights. A Boeing of the airline Transbrasil replied that it could see \"a fairly large and apparently fixed cloud.\" One from Aerolíneas Argentinas said it saw nothing, because of cloud.\n\nAt 4:18, with the plane already descending toward Rio, the controller changed his answer. He said he was picking up a point directly to the left of the aircraft, about eight miles (15 kilometers) away, following the VASP flight \"precisely.\" Two minutes later Transbrasil reported that it could see the light as well. The Argentine pilot asked over the radio, \"Couldn't it be Venus?\" Transbrasil answered that Brasília had it on radar.\n\nAround that time Britto woke the passengers so they could look. One later compared it to a mercury street lamp and remembered it as \"almost static\"; another said the inside of the plane was lit up. Several took photos. Near the runway the light came to be seen ahead, toward the bay. Rio control searched for it at Britto's request and could not find it. The captain stopped watching it about three minutes before landing, at 4:37.\n\nAt São Paulo's airport a radio reporter overheard the passengers' comments, and the story filled front pages that week. Britto always maintained that it was not Venus.\n\nEarly the next morning the same flight came through again. The crew saw a strong light to the left and asked permission to point the plane at it. Neither their radar nor Brasília's showed anything. The light wavered slightly and turned orange at times. Before going back on course, the pilot said, \"I think it's Venus.\"",
+ "whyMatters": "El caso suele contarse como una luz vista desde tres aviones y confirmada por un radar. La transcripción oficial, que el propio centro de control envió al Estado Mayor de la Aeronáutica en junio de 1982, permite comprobar cuánto hay de eso. El vuelo argentino, que Britto cita en su informe como confirmación, respondió primero que no veía nada y después preguntó si no sería Venus.\n\nEl radar tampoco es un apoyo firme. Cuando Brasilia avisó del punto, la luz llevaba una hora a la vista, según el informe de Britto, y media hora antes el propio controlador había dicho que allí no tenía nada. El martes 9, el mayor José Orlando Bellon, del centro de control, llevó a los periodistas ante la pantalla, les mostró el punto y lo llamó «anomalía electrónica»: un defecto de ese monitor, que no aparecía en los de al lado. El Ministerio había dado antes otra versión, un globo meteorológico o un reflejo de la Luna.\n\nAun así, el aviso influyó. El comandante de Transbrasil, Milton Missaglia, contó al diario O Estado de S. Paulo que al principio pensó en Venus y cambió de opinión al oír lo del radar. Más tarde, según el astrónomo Luiz Augusto da Silva, declaró que en esa posición solo había podido ver Venus. Su copiloto, Mário Pravato, respaldó a Britto sin reservas.\n\nVenus estaba en el sitio justo. Según un cálculo hecho para este caso con la ruta y las horas del vuelo, el planeta quedaba casi exactamente a la izquierda del avión. Desde aquella altura asomó por el horizonte hacia las 3:43, seis minutos antes de la primera consulta grabada. La noche siguiente, el rumbo que anotó la tripulación al apuntar hacia la luz también era el de Venus.\n\nQueda un cabo suelto: las 3:12. A esa hora Venus estaba todavía unos ocho grados por debajo del horizonte que se veía desde el avión. El astrónomo Luiz Augusto da Silva, que estudió el caso en 2013 y de nuevo en 2022, propone un espejismo que adelantó su salida, pero él mismo escribe que ese efecto suele alcanzar hasta unos cinco grados, y no se conoce ninguna medición que lo confirme. También puede fallar la hora, que viene de un informe escrito dos días después; la conversación con el centro de Recife, el que atendía el vuelo entonces, no figura en la transcripción.\n\nLas fotos no ayudan. Da Silva atribuye las de una pasajera a las luces del ala reflejadas en nubes cercanas.",
+ "whyMatters_en": "The case is usually told as a light seen from three planes and confirmed by radar. The official transcript, which the control center itself sent to the Air Force staff in June 1982, shows how much of that holds. The Argentine flight, which Britto's report cites as a confirmation, first answered that it saw nothing and later asked whether it might be Venus.\n\nThe radar is not solid support either. When Brasília reported the point, the light had been in view for an hour, by Britto's report, and half an hour earlier the controller himself had said he had nothing there. On Tuesday the 9th, Major José Orlando Bellon of the control center took reporters to the screen, showed them the point and called it an \"electronic anomaly\": a fault in that monitor, absent from the ones beside it. The ministry had earlier offered another version, a weather balloon or a reflection of the moon.\n\nEven so, the radar call carried weight. Transbrasil's captain, Milton Missaglia, told the newspaper O Estado de S. Paulo that he thought of Venus at first and changed his mind when he heard about the radar. Later, according to astronomer Luiz Augusto da Silva, he said that Venus was the only thing he could see in that position. His copilot, Mário Pravato, backed Britto without reservation.\n\nVenus was in the right place. By a calculation made for this case from the flight's route and times, the planet lay almost exactly to the left of the plane. From that altitude it cleared the horizon at about 3:43, six minutes before the first recorded query. On the following night, the heading the crew noted when they pointed at the light was also that of Venus.\n\nOne loose end remains: 3:12. At that time Venus was still about eight degrees below the horizon as seen from the plane. Astronomer Luiz Augusto da Silva, who studied the case in 2013 and again in 2022, proposes a mirage that brought its rising forward, but he himself writes that the effect usually works up to about five degrees, and there is no known measurement to confirm it. The time could also be wrong, since it comes from a report written two days later; the conversation with the Recife center, which was handling the flight at that point, is not in the transcript.\n\nThe photos do not help. Da Silva attributes one passenger's pictures to the wing lights reflected in nearby clouds.",
+ "evidence": [
+  "Informe de Britto a VASP, 10 de febrero de 1982, tres hojas: despegue a la 1:50 y primera observación tras 1 hora y 22 minutos de vuelo, 33 minutos después de Petrolina. Describe un foco de luz «compacta, muito viva», mucho más intenso que Venus y las estrellas, con desplazamientos verticales de unos 15 centímetros medidos sobre el vidrio. Da a entender así que veía también a Venus, que a las 3:12 no había salido. Dice que intentó «mentalizar uma forma telepática» de contacto y que no hubo interferencias en los sistemas del avión.",
+  "Transcripción del CINDACTA, horas de Greenwich (tres más que en Brasilia). 06:49: «não temos tráfego nenhum nessa posição nesse momento». 07:18: «estou recebendo um ponto desde cinquenta milhas sul de Belo Horizonte, um ponto exatamente na posição nove horas»; «em torno de oito milhas».",
+  "Misma transcripción, 07:06: Transbrasil 177 ve una nube grande y fija, «como o Vasp está reportando». 07:20: ve la luz en su «posição onze horas», adelante y a la izquierda; Aerolíneas Argentinas 169 pregunta «Não será Vênus?»; Transbrasil responde: «É, mas se Brasília tá recebendo no radar».",
+  "Misma transcripción, 9 de febrero, 06:51 a 06:57: el vuelo VASP 169 apunta hacia la luz, la sitúa en el sector 125 de la brújula y dice «Eu acho que é Vênus». Según un cálculo hecho para este caso, con unos 20 grados de declinación magnética ese sector equivale a 105 grados reales, los mismos que Venus.",
+  "Misma transcripción, 10 de febrero, 06:50 a 07:00: VASP 169 y Transbrasil 035 ven otra luz y la estiman a 10 o 15 grados sobre el horizonte. Venus, según el cálculo, estaba en esa dirección, pero solo a unos 4 grados. Nadie la identifica en la grabación.",
+  "O Estado de S. Paulo, 10 de febrero de 1982: los técnicos del CINDACTA notaron que, al cambiar de rumbo el avión, el ángulo de la luz varió en la misma medida, lo que hacía creer que estaba quieta. Admitieron que podía venir de un «objeto no identificado», pero a gran distancia y fuera del alcance de los radares. Folha de S. Paulo, 11 de febrero: el astrónomo Sylvio Ferraz Mello, de la Universidad de São Paulo, la identifica con Venus por la posición y la hora.",
+  "Posición calculada de Venus: a las 3:12, 10,8 grados bajo el horizonte del nivel del mar; a las 3:49, 2,2 grados bajo él, pero ya visible desde 9.450 metros, donde el horizonte queda unos 3 grados más bajo; al aterrizar en Río, a 10 grados de altura."
+ ],
+ "evidence_en": [
+  "Britto's report to VASP, February 10, 1982, three sheets: takeoff at 1:50 and first sighting after 1 hour and 22 minutes of flight, 33 minutes past Petrolina. He describes a \"compact, very vivid\" light, far more intense than Venus and the stars, with vertical shifts of about 15 centimeters measured on the glass. This implies that he could see Venus as well, which at 3:12 had not risen. He says he tried to \"mentalize a telepathic form\" of contact and that the aircraft's systems suffered no interference.",
+  "CINDACTA transcript, Greenwich times (three hours ahead of Brasília). 06:49: \"We have no traffic at all in that position at this moment.\" 07:18: \"I am receiving a point since fifty miles south of Belo Horizonte, a point exactly at the nine o'clock position\"; \"around eight miles.\"",
+  "Same transcript, 07:06: Transbrasil 177 sees a large, fixed cloud, \"as the Vasp is reporting.\" 07:20: it sees the light at its \"eleven o'clock position,\" ahead and to the left; Aerolíneas Argentinas 169 asks, \"Couldn't it be Venus?\"; Transbrasil replies, \"Yes, but if Brasília is getting it on radar.\"",
+  "Same transcript, February 9, 06:51 to 06:57: flight VASP 169 points at the light, places it in compass sector 125 and says, \"I think it's Venus.\" By a calculation made for this case, with about 20 degrees of magnetic declination that sector equals 105 true degrees, the same as Venus.",
+  "Same transcript, February 10, 06:50 to 07:00: VASP 169 and Transbrasil 035 see another light and put it 10 to 15 degrees above the horizon. By the calculation, Venus was in that direction but only about 4 degrees up. Nobody identifies it on the recording.",
+  "O Estado de S. Paulo, February 10, 1982: CINDACTA technicians noticed that when the plane changed heading, the angle of the light shifted by the same amount, which suggested it was standing still. They allowed that it might come from an \"unidentified object,\" but one far away and beyond what radar could pick up. Folha de S. Paulo, February 11: astronomer Sylvio Ferraz Mello of the University of São Paulo identifies it as Venus from its position and time.",
+  "Calculated position of Venus: at 3:12, 10.8 degrees below the sea-level horizon; at 3:49, 2.2 degrees below it but already visible from 9,450 meters (31,000 ft), where the horizon sits about 3 degrees lower; at landing in Rio, 10 degrees up."
+ ],
+ "sources": [
+  {
+   "name": "Archivo Nacional de Brasil, fondo ARX, documento 217: transcripción de las comunicaciones del CINDACTA del 8, 9 y 10 de febrero de 1982",
+   "name_en": "National Archives of Brazil, ARX collection, document 217: transcript of CINDACTA communications of February 8, 9 and 10, 1982",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0217/BR_DFANBSB_ARX_0_0_0217_d0001de0001.pdf",
+   "note": "En portugués, 12 páginas. Oficio del 3 de junio de 1982, parte del 20 de mayo y transcripción. Páginas 3 a 8, la noche del suceso; 8 a 11, la siguiente; 11 y 12, la del 10.",
+   "note_en": "In Portuguese, 12 pages. Cover letter of June 3, 1982, memo of May 20 and transcript. Pages 3 to 8, the night of the event; 8 to 11, the next one; 11 and 12, that of the 10th."
+  },
+  {
+   "name": "Gerson Maciel de Britto, «Relatório do vôo 169/0802-1982», VASP, 10 de febrero de 1982",
+   "name_en": "Gerson Maciel de Britto, \"Relatório do vôo 169/0802-1982,\" VASP, February 10, 1982",
+   "url": "https://fenomenum.com.br/documentos/brasil/1980/1982_relatorio_vasp.pdf",
+   "note": "En portugués, tres páginas firmadas. Copia alojada por el sitio Fenomenum.",
+   "note_en": "In Portuguese, three signed pages. Copy hosted by the Fenomenum website."
+  },
+  {
+   "name": "L. A. L. da Silva, «Unidentified Aerial Phenomena: The VASP-169 Flight Brazilian Episode Revisited», Journal of Scientific Exploration 27(4), 2013, pp. 637-654",
+   "name_en": "L. A. L. da Silva, \"Unidentified Aerial Phenomena: The VASP-169 Flight Brazilian Episode Revisited,\" Journal of Scientific Exploration 27(4), 2013, pp. 637-654",
+   "url": "https://www.researchgate.net/publication/288744329_Unidentified_Aerial_Phenomena_The_VASP-169_Flight_Brazilian_Episode_Revisited",
+   "note": "En inglés. Propone Venus con un espejismo y descarta el punto de radar como eco falso. Recoge que Missaglia, el comandante de Transbrasil, declaró más tarde que en la posición indicada solo pudo ver Venus.",
+   "note_en": "Proposes Venus with a mirage and dismisses the radar point as a false echo. Reports that Missaglia, the Transbrasil captain, later said Venus was the only thing he could see in the position given."
+  },
+  {
+   "name": "L. A. L. da Silva, «Caso VASP-169: reconstituindo o voo, e outros aspectos», Rede Omega Centauri, 21 de diciembre de 2022",
+   "name_en": "L. A. L. da Silva, \"Caso VASP-169: reconstituindo o voo, e outros aspectos,\" Rede Omega Centauri, December 21, 2022",
+   "url": "https://www.redeomegacentauri.org/2022/12/21/caso-vasp-169-reconstituindo-o-voo-e-outros-aspectos-2/",
+   "note": "En portugués. Reconstruye la ruta minuto a minuto, limita el espejismo a la primera media hora y analiza las fotos.",
+   "note_en": "In Portuguese. Rebuilds the route minute by minute, limits the mirage to the first half hour and analyzes the photos."
+  },
+  {
+   "name": "O Estado de S. Paulo, «Outros dois pilotos viram objeto voador» y «O Cindacta, cauteloso, não nega nem confirma», 10 de febrero de 1982",
+   "name_en": "O Estado de S. Paulo, \"Outros dois pilotos viram objeto voador\" and \"O Cindacta, cauteloso, não nega nem confirma,\" February 10, 1982",
+   "url": "https://fenomenum.com.br/wp-content/uploads/2022/03/vasp169-10fev82-estado-de-sp-UFOB-756x1024-1.jpg",
+   "note": "En portugués, recorte. Declaraciones de Missaglia y de Pravato, que empezó a ver la luz hacia las 3:40, y explicación del mayor Bellon sobre el punto del radar.",
+   "note_en": "In Portuguese, clipping. Statements by Missaglia and by Pravato, who began to see the light at about 3:40, and Major Bellon's explanation of the radar point."
+  },
+  {
+   "name": "Folha de S. Paulo, «Ovni é visto de três aeronaves», 9 de febrero de 1982",
+   "name_en": "Folha de S. Paulo, \"Ovni é visto de três aeronaves,\" February 9, 1982",
+   "url": "https://fenomenum.com.br/wp-content/uploads/2022/03/vasp169-folha-de-sp-9fev82-UFOB.jpg",
+   "note": "En portugués, recorte. Testimonio de una pasajera y primera versión oficial: globo meteorológico o Luna, y ninguna detección de radar. Britto dice que era su cuarto encuentro con ovnis.",
+   "note_en": "In Portuguese, clipping. A passenger's account and the first official version: weather balloon or moon, and no radar detection. Britto says it was his fourth encounter with UFOs."
+  },
+  {
+   "name": "Folha de S. Paulo, «“Objeto” é Vênus, afirma astrônomo», 11 de febrero de 1982",
+   "name_en": "Folha de S. Paulo, \"'Objeto' é Vênus, afirma astrônomo,\" February 11, 1982",
+   "url": "https://fenomenum.com.br/wp-content/uploads/2022/03/vasp169-11fev82-folha-de-sp-UFOB-305x1024-1.jpg",
+   "note": "En portugués, recorte. Ferraz Mello dice que, según el piloto de VASP, la observación empezó pasadas las 3:40, no a las 3:12 (los minutos se leen mal). Incluye la confirmación del copiloto y del ingeniero de vuelo de VASP y una foto de un pasajero anónimo.",
+   "note_en": "In Portuguese, clipping. Ferraz Mello says that, by the VASP pilot's account, the sighting began after 3:40, not at 3:12 (the minutes are hard to read). Includes confirmation by VASP's copilot and flight engineer and a photo by an anonymous passenger."
+  },
+  {
+   "name": "Fenomenum, «Caso VASP – Voo 169», 31 de marzo de 2022",
+   "name_en": "Fenomenum, \"Caso VASP – Voo 169,\" March 31, 2022",
+   "url": "https://fenomenum.com.br/o-caso-vasp-voo-169/",
+   "note": "En portugués. Defiende que no era Venus y reúne testimonios de pasajeros y prensa de la época.",
+   "note_en": "In Portuguese. Argues that it was not Venus and gathers passenger accounts and press of the time."
+  }
+ ],
+ "classBasis": {
+  "es": "Da Silva (2013 y 2022) identifica la luz con Venus porque su posición coincide con la que dio el comandante al principio y al final, y el astrónomo Sylvio Ferraz Mello había dicho lo mismo en la prensa esa semana. En contra, Britto negó siempre que fuera el planeta, que decía haber visto aparte y más tenue, y a las 3:12, la hora de su informe, Venus no había salido: esa media hora depende de un espejismo que no está comprobado o de un error en la hora. El punto de radar, atribuido por el centro de control a un defecto de la pantalla, no señala otra causa.",
+  "en": "Da Silva (2013 and 2022) identifies the light as Venus because its position matches the one the captain gave at the start and at the end, and astronomer Sylvio Ferraz Mello had said the same in the press that week. Against it, Britto always denied it was the planet, which he said he saw separately and fainter, and at 3:12, the time in his report, Venus had not risen: that half hour depends on an unproven mirage or on an error in the time. The radar point, which the control center put down to a faulty screen, does not indicate another cause.",
+  "source": "L. A. L. da Silva, Journal of Scientific Exploration 27(4), 2013, pp. 641-652",
+  "url": "https://www.researchgate.net/publication/288744329_Unidentified_Aerial_Phenomena_The_VASP-169_Flight_Brazilian_Episode_Revisited"
+ },
+ "evidenceReviewed": "2027-01-01"
+}
