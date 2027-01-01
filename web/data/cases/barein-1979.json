@@ -102,5 +102,20 @@
     "source_en": "James Oberg, \"The Persian Gulf UFO: Fiery drama comes to an end,\" Skeptical Inquirer, vol. 4, no. 4 (summer 1980), pp. 9-10",
     "url": "https://archive.org/details/skeptical-inquirer-1-25"
   },
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/barein-1979-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · la bola de fuego se parte sobre el mar",
+      "title_en": "Recreation · the fireball breaks up over the sea",
+      "description": "Un objeto alargado, con luces blancas delante y una cola ancha de bolas de fuego, visto desde la costa por quienes celebraban el Eid. La playa es la de Budaiya, en Baréin, en una foto posterior.",
+      "description_en": "A long object with white lights in front and a wide tail of fireballs, seen from the coast by people celebrating Eid. The beach is Budaiya, in Bahrain, from a later photo.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Shijaz, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Shijaz, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:BudaiyaBeach.JPG"
+    }
+  ]
 }

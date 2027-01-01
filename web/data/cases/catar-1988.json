@@ -114,5 +114,20 @@
     "source_en": "Al-Nadwah (Mecca), Feb 9, 1988, p. 15 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024), base rate",
     "url": "https://archive.org/details/Alnadwah1988SaudiArabiaArabic"
   },
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/catar-1988-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el disco de luces sobre la costa norte",
+      "title_en": "Recreation · the disc with lights over the north coast",
+      "description": "El disco con aire de cabina de helicóptero que describieron los vecinos, con la luz roja delante, la amarilla en el centro y la verde, más débil, detrás. La costa es la de Al Ruwais, en el distrito de Al Shamal, en una foto de 2010.",
+      "description_en": "The disc, rather like a helicopter cabin, that residents described, with the red light in front, the yellow in the middle and the fainter green behind. The coast is Al Ruwais, in the Al Shamal district, from a 2010 photo.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Alex Sergeev (www.asergeev.com), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Alex Sergeev (www.asergeev.com), Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Beach_in_Ruwais_Qatar.jpg"
+    }
+  ]
 }

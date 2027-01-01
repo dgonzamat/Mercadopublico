@@ -102,5 +102,20 @@
     "source": "Flying Saucer Review, vol. 2, n.º 6 (1956), p. 7 · AARO, informe del año fiscal 2025, pp. 2 y 5 (tasa base)",
     "source_en": "Flying Saucer Review, vol. 2, no. 6 (1956), p. 7 · AARO, Fiscal Year 2025 report, pp. 2 and 5 (base rate)"
   },
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/singapur-bennet-1956-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Bennet fotografía las dos luces desde su jardín",
+      "title_en": "Recreation · Bennet photographs the two lights from his garden",
+      "description": "Dos luces elípticas, sin haces ni estela, y el médico con su cámara. La casa con galería es de Singapur, pero de una foto de hacia 1880: no es la de Bennet.",
+      "description_en": "Two elliptical lights with no beams or trails, and the doctor with his camera. The house with a veranda is in Singapore but comes from a photo of about 1880: it is not Bennet's.",
+      "source": "Dibujo de UAP Codex a partir de una foto de J. Taylor, Wellcome Collection, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by J. Taylor, Wellcome Collection, Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Singapore;_a_large_bungalow_for_British_officers_with_tropic_Wellcome_V0037526.jpg"
+    }
+  ]
 }

@@ -144,5 +144,20 @@
     "source_en": "Gulf News, Dec 2, 1978, \"Police chase mystery UFO\" · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024), base rate",
     "url": "https://gulfnews.com/uae/from-the-pages-of-gulf-news-dated-december-2-to-7-1978-1.217249"
   },
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/dubai-1978-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · la lancha de la policía tras el óvalo brillante",
+      "title_en": "Recreation · the police boat after the bright oval",
+      "description": "La lancha policial que se sumó a la persecución y el óvalo de bordes difusos que describió «Gulf News». El fondo es la ría de Dubái en una foto de 2013; la ciudad de 1978 era más baja. La forma de la lancha es supuesta.",
+      "description_en": "The police boat that joined the chase and the hazy-edged oval described by Gulf News. The background is Dubai Creek in a 2013 photo; the city was lower in 1978. The shape of the boat is assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Francisco Anzola, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Francisco Anzola, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Dhows_on_Dubai_Creek_(8722991951).jpg"
+    }
+  ]
 }

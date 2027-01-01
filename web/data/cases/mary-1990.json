@@ -110,5 +110,20 @@
     "source": "Nikolai Lebedev, «Important (UFO) Developments in the Former Soviet Union»",
     "source_en": "Nikolai Lebedev, \"Important (UFO) Developments in the Former Soviet Union\""
   },
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/mary-1990-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el ataque que contó Lebedev, desmentido por un general",
+      "title_en": "Recreation · the attack Lebedev described, denied by a general",
+      "description": "El relato del periodista: un disco de 300 metros con ventanillas en el borde deshace con rayos de luz los tres misiles. No hay prueba de que ocurriera. Los edificios son de Mary, en una foto de 2011 con las antenas quitadas.",
+      "description_en": "The journalist's story: a 1,000-foot disc with portholes around its rim destroys three missiles with beams of light. There is no proof that it happened. The buildings are in Mary, from a 2011 photo with the satellite dishes removed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de David Stanley, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by David Stanley, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Apartment_Buildings_in_Mary.jpg"
+    }
+  ]
 }

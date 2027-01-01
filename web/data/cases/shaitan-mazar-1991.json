@@ -99,5 +99,20 @@
     "source": "Nikolái Subbotin, «Katastrofa NLO», Proza.ru · informe del 7 de septiembre de 1998",
     "source_en": "Nikolay Subbotin, \"Katastrofa NLO,\" Proza.ru · report of September 7, 1998"
   },
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/shaitan-mazar-1991-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · la expedición de 1998 llega a un lugar sin nave",
+      "title_en": "Recreation · the 1998 expedition reaches a place with no craft",
+      "description": "El 24 de agosto de 1998, el helicóptero deja al grupo en el punto que señaló Bachurin: solo hay piedras. La montaña es la del glaciar Inylchek Sur, en la misma región, en una foto de 1987; no es el lugar exacto.",
+      "description_en": "On August 24, 1998, the helicopter sets the group down at the spot Bachurin pointed out: there is nothing but stones. The mountain is by the South Inylchek Glacier, in the same region, from a 1987 photo; it is not the exact place.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Jaan Künnap, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Jaan Künnap, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(217)_Лагерь_на_леднике_Южный_Иныльчек_(4000m).jpg"
+    }
+  ]
 }

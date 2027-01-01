@@ -105,5 +105,20 @@
     "source_en": "Associated Press, on CBS News (April 5, 2010)",
     "url": "https://www.cbsnews.com/news/newspapers-ufo-prank-causes-mayhem-in-jordan"
   },
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/jafr-al-ghad-2010-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el aterrizaje que inventó el diario",
+      "title_en": "Recreation · the landing the newspaper invented",
+      "description": "Lo que contaba la broma de Al Ghad, que nunca ocurrió: tres platillos junto al pueblo, una luz muy fuerte y seres de más de tres metros. La calle es la principal de Jafr, en una foto de 2018.",
+      "description_en": "What Al Ghad's joke described, which never happened: three saucers beside the town, a very strong light and beings more than 10 feet tall. The street is Jafr's main road, from a 2018 photo.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Davide Mauro, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Davide Mauro, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Al-Jafr_main_road.jpg"
+    }
+  ]
 }

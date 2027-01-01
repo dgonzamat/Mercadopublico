@@ -99,5 +99,20 @@
       "note_en": "In Russian. The belief in the spirit that braids manes is on p. 65."
     }
   ],
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/balakan-kaptar-1959-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el ser sale del arroyo ante Merezhinski",
+      "title_en": "Recreation · the being leaves the stream in front of Merezhinsky",
+      "description": "El momento que contó Merezhinski: un ser delgado, mojado y de pelo blanco junto al agua, a la luz de la luna. El fondo es un lago de la región vecina, no el arroyo del relato. La ropa y el gesto del testigo son supuestos.",
+      "description_en": "The moment Merezhinsky described: a thin, wet being with white hair at the water's edge, by moonlight. The background is a lake in the neighboring area, not the stream in the story. The witness's clothes and stance are assumed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Alper Cebrayıl, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Alper Cebrayıl, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Gazangul_Lake.jpg"
+    }
+  ]
 }

@@ -106,5 +106,20 @@
       "note_en": "Secondary, in Russian. It says that Pronin, although he did not travel, had described the place in detail. The distance of 2,000 to 2,500 meters, the animals seen in the valley and each group's dates."
     }
   ],
-  "evidenceReviewed": "2027-01-01"
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/pamir-hombre-nieves-1957-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Pronin ve una figura en lo alto del risco",
+      "title_en": "Recreation · Pronin sees a figure on top of the crag",
+      "description": "La figura encorvada, vista a cientos de metros por el hidrólogo. El risco está junto al glaciar Fedchenko, en una foto posterior; no es el del valle del Balyand-Kiik. La figura se ve algo mayor de lo que se vería a esa distancia.",
+      "description_en": "The stooped figure, seen from hundreds of meters away by the hydrologist. The crag is beside the Fedchenko Glacier, in a later photo; it is not the one in the Balyand-Kiik valley. The figure is drawn somewhat larger than it would look at that distance.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Georgi Salnikov, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Georgi Salnikov, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Rigel_fedchenko.jpg"
+    }
+  ]
 }
