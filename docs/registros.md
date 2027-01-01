@@ -315,6 +315,13 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Nauru, sin ficha**: el barrido de los 840 números solo da una raya rara pescada en 1941 (dic 1941, p. 9), reconocida como raya por quien la contó.
 - **Timor Oriental, sin ficha**: el buque holandés Tromp (26 feb 1942) navegaba probablemente frente a Australia Occidental ese día, según Keith Basterfield; no se halló otro caso con fuente.
 
+### Registro (NO re-buscar) · fuentes y visuales de la tanda 37, países de Asia (1 ene 2027)
+
+- **Visuales**: solo `atsavan-1991` tiene documento libre (despacho del FBIS, CIA 0005517731). En las otras nueve las imágenes del caso tienen derechos o no se hallaron: dibujo de *UFO-Nyt* 4-80 (`barein-1979`), foto de Salimeen en *CENAP Report* 35 y *UFO-Nyt* (`dubai-1978`), recorte de Al Ghad en el Museum of Hoaxes (`jafr-al-ghad-2010`). La expedición de 1998 grabó en video (`shaitan-mazar-1991`), pero no se halló copia con licencia libre. `catar-1988`, `singapur-bennet-1956`, `mary-1990`, `balakan-kaptar-1959` y `pamir-hombre-nieves-1957`: sin imagen del suceso en las fuentes abiertas. Abren con recreación en grafito (`tools/ilustraciones/grafito/tanda-37/`).
+- **Sin consultar, por si se abren**: *The Straits Times* de julio de 1956 (`eresources.nlb.gov.sg` no responde desde la nube); *Al Raya* de enero y febrero de 1988; *Vecherni Peterburg* de noviembre de 1991; los expedientes del Golfo en `qdl.qa` (bloqueo antibot, no se evade).
+- **Vía que funcionó**: diarios árabes de los años setenta y ochenta en archive.org con texto buscable (*Arab News*, *Arab Times*, *Al-Nadwah*, *Al-Madina*); la cita se lee en la imagen de la página, porque el OCR árabe falla.
+- **Pistas futuras**: Dubái, 23 de marzo de 1981 (coronel Dhahi Khalfan, *Khaleej Times*); Baréin, 9 de septiembre de 2004; Dubái, diciembre de 1989 (*Arab Times*, 21 dic. 1989, p. 1).
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».

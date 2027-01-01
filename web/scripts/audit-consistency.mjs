@@ -518,6 +518,15 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "balakan-kaptar-1959": "Merezhinski no tomó la foto y las publicaciones de Porshnev no traen imagen del suceso (1 ene 2027)",
+  "barein-1979": "el dibujo de UFO-Nyt (1980) tiene derechos (1 ene 2027)",
+  "catar-1988": "ninguna de las notas de prensa halladas lleva foto (1 ene 2027)",
+  "dubai-1978": "la foto de Salimeen solo se conoce por Arab Times, CENAP y UFO-Nyt, con derechos (1 ene 2027)",
+  "jafr-al-ghad-2010": "la portada de Al Ghad tiene derechos (1 ene 2027)",
+  "mary-1990": "relato sin imagen; el artículo de 1991 no se ha hallado (1 ene 2027)",
+  "pamir-hombre-nieves-1957": "Pronin no tomó foto; las actas de la Academia se citan por Ilyina (2015), con derechos (1 ene 2027)",
+  "shaitan-mazar-1991": "la grabación de la expedición de 1998 no se halló con licencia libre (1 ene 2027)",
+  "singapur-bennet-1956": "la foto salió en la prensa de Singapur y no se ha hallado; las revistas de 1956 solo la describen (1 ene 2027)",
   "conyers-san-cristobal-2023": "la policía no publicó fotos del objeto ni de lo recogido (1 ene 2027)",
   "santa-lucia-la-cosa-1994": "las fotos del gusano son de Walt Stearns, con derechos (1 ene 2027)",
   "mauren-ufo-2017": "la imagen es del Volksblatt, con derechos sin aclarar (1 ene 2027)",
