@@ -2606,3 +2606,13 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| baton-rouge-dunbar-1800 | pendiente | Verificación en curso | no |
+| arrey-moore-1949 | pendiente | Verificación en curso | no |
+| roerich-kukunor-1927 | pendiente | Verificación en curso | no |
+| mowing-devil-1678 | pendiente | Verificación en curso | no |
+| falcon9-california-2017 | pendiente | Verificación en curso | no |
+| hms-caroline-1893 | pendiente | Verificación en curso | no |
+| cottingley-hadas-1917 | pendiente | Verificación en curso | no |
+| luna-hombres-murcielago-1835 | pendiente | Verificación en curso | no |
+| proteo-valvasor-1689 | pendiente | Verificación en curso | no |
+| nondescript-waterton-1825 | pendiente | Verificación en curso | no |

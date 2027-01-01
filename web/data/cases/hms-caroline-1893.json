@@ -1,0 +1,140 @@
+{
+ "id": "hms-caroline-1893",
+ "num": 935,
+ "name": "HMS Caroline · globos de luz acompañan a un buque dos noches",
+ "name_en": "HMS Caroline · globes of light keep pace with a ship two nights",
+ "seoTitle": "HMS Caroline 1893: las luces del mar al sur de Corea",
+ "seoTitle_en": "HMS Caroline 1893: the lights in the sea south of Korea",
+ "seoDescription": "En febrero de 1893 el capitán Norcock vio desde un buque británico globos de luz cerca de Jeju. Qué dice su carta a Nature y qué explicaciones se han propuesto.",
+ "seoDescription_en": "In February 1893 Captain Norcock saw globes of light near Jeju from a British warship. What his letter to Nature says and the explanations proposed.",
+ "year_start": 1893,
+ "country": "KR",
+ "country_name": "Corea del Sur",
+ "flag": "🇰🇷",
+ "location": {
+  "lat": 32.9667,
+  "lng": 126.55,
+  "place": "Mar al sur de la isla de Jeju (entonces Quelpart), Corea del Sur",
+  "place_en": "Sea south of Jeju Island (then Quelpart), South Korea",
+  "precision": "exact"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "natural",
+ "objectDetail": "optico",
+ "posterior": {
+  "mundano_natural": 0.8,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.02,
+  "indet": 0.18
+ },
+ "probability": 20,
+ "summary": "Las noches del 24 y el 25 de febrero de 1893, el buque británico HMS Caroline vio un grupo de luces redondas al norte de su ruta, cerca de la isla coreana de Jeju. Cambiaban de formación, y la segunda noche siguieron siete horas y media casi en la misma dirección mientras el barco avanzaba. El capitán Charles J. Norcock lo contó en la revista Nature. Primero pensó en fogatas o en luces de juncos elevadas por un espejismo, y al final se inclinó por algo parecido al fuego de San Telmo. Luces semejantes de Japón se explicaron después como lámparas de pescadores deformadas por el aire.",
+ "summary_en": "On the nights of February 24 and 25, 1893, the British warship HMS Caroline saw a group of round lights north of its course, near the Korean island of Jeju. They changed formation, and on the second night they stayed in almost the same direction for seven and a half hours while the ship moved on. Captain Charles J. Norcock described it in the journal Nature. He first thought of fires or of junks' lights raised by mirage, and in the end leaned toward something like St. Elmo's fire. Similar lights in Japan were later explained as fishermen's lamps distorted by the air.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/hms-caroline-1893-portada.jpg",
+   "type": "image",
+   "title": "La carta del capitán Norcock a Nature, 1893",
+   "title_en": "Captain Norcock's letter to Nature, 1893",
+   "description": "El comienzo de la carta, con la primera noche.",
+   "description_en": "The opening of the letter, with the first night.",
+   "source": "Nature, vol. 48, n.º 1230, 25 de mayo de 1893, p. 76",
+   "source_en": "Nature, vol. 48, no. 1230, May 25, 1893, p. 76",
+   "license": "Dominio público · impreso de 1893",
+   "fallbackUrl": "https://archive.org/details/sim_nature-uk_1893-05-25_48_1230"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/hms-caroline-1893-carta.pdf",
+   "type": "pdf",
+   "title": "Las dos páginas de Nature con la carta completa (en inglés)",
+   "title_en": "The two pages of Nature with the complete letter",
+   "description": "Páginas 76 y 77. La carta empieza en la segunda columna y termina con la firma «Chas. J. Norcock», fechada en Hong Kong el 10 de abril.",
+   "description_en": "Pages 76 and 77. The letter begins in the second column and ends with the signature \"Chas. J. Norcock,\" dated Hong Kong, April 10.",
+   "source": "Nature, vol. 48, n.º 1230, 25 de mayo de 1893",
+   "source_en": "Nature, vol. 48, no. 1230, May 25, 1893",
+   "license": "Dominio público · impreso de 1893"
+  }
+ ],
+ "whatHappened": "En febrero de 1893 el buque de guerra británico HMS Caroline navegaba de Shanghái hacia la entrada occidental del mar Interior de Japón. Lo mandaba el capitán Charles J. Norcock. El 24, a las diez de la noche, pasaba a unas dieciséis o diecisiete millas al sur de la isla que los europeos llamaban Quelpart, hoy Jeju, en Corea del Sur.\n\nEl oficial de guardia avisó de unas luces extrañas. Estaban entre el barco y la gran montaña de la isla, que Norcock llama monte Auckland y es el actual Hallasan. Hacía viento y frío, y había luna. A simple vista parecían a ratos una masa y a ratos una línea irregular. Como eran redondas, le recordaron a faroles chinos colgados en guirnalda entre los mástiles de un gran velero.\n\nSu primera impresión fue que eran fogatas en tierra o las luces de llamarada de algún junco «elevadas por un espejismo». El barco seguía hacia el este a siete nudos y las luces no quedaban atrás: se mantuvieron en el norte magnético hasta que se perdieron de vista cerca de medianoche. Norcock dedujo que no estaban en la costa, aunque tuvieran la montaña detrás.\n\nA la noche siguiente, otra vez hacia las diez, el Caroline había dejado atrás Port Hamilton, un pequeño archipiélago coreano, y navegaba hacia el este. Las luces reaparecieron en la misma dirección, a tres o cuatro grados sobre el horizonte. La noche era clara, tranquila y fría. Poco después, un islote que quedaba en medio las tapó por un rato.\n\nDurante horas la dirección no cambió, «como si las llevara algún barco que viajara en la misma dirección y a la misma velocidad». Solo variaba la figura del grupo: una masa con una luz apartada a la derecha, una media luna, un rombo, una guirnalda. Debajo se veía un resplandor en el horizonte. Con el telescopio, los globos parecían rojizos y soltaban un humo tenue.\n\nSiguieron a la vista hasta el amanecer, hacia las cinco y media. Para entonces se habían corrido un poco al oeste del norte. Con la luz del día apareció hacia el norte una tierra de 1.300 pies de altura, a cincuenta millas, «siendo extraordinario el espejismo».\n\nAl llegar a Kobe, el capitán leyó en un diario que unos pescadores habían visto la «luz desconocida de Japón» en el golfo de Shimabara y otras aguas, como solía ocurrir en los inviernos fríos y despejados. El diario la atribuía a fenómenos eléctricos. Norcock escribió a Nature desde Hong Kong el 10 de abril, y la carta se publicó el 25 de mayo.",
+ "whatHappened_en": "In February 1893 the British warship HMS Caroline was sailing from Shanghai toward the western entrance of Japan's Inland Sea. Its commander was Captain Charles J. Norcock. On the 24th, at ten at night, it was passing some sixteen or seventeen miles south of the island Europeans called Quelpart, now Jeju, in South Korea.\n\nThe officer of the watch reported some unusual lights. They lay between the ship and the island's great mountain, which Norcock calls Mount Auckland and is today's Hallasan. It was windy and cold, with a moon. To the naked eye they looked at times like a mass and at times like an irregular line. Being round, they reminded him of Chinese lanterns strung between the masts of a tall ship.\n\nHis first impression was that they were fires on shore or some junk's \"flare up\" lights \"raised by mirage.\" The ship kept moving east at seven knots and the lights did not fall behind: they stayed at magnetic north until they were lost to sight around midnight. Norcock concluded that they were not on the coast, even though the mountain was behind them.\n\nThe next night, again at about ten, the Caroline had cleared Port Hamilton, a small Korean island group, and was steering east. The lights reappeared in the same direction, three or four degrees above the horizon. The night was clear, still and cold. Soon afterward an islet in between hid them for a while.\n\nFor hours the direction did not change, \"as if carried by some vessel travelling in the same direction and at the same speed.\" Only the shape of the group varied: a mass with one light off to the right, a crescent, a diamond, a festoon. A glare could be seen on the horizon beneath them. Through a telescope the globes looked reddish and gave off a thin smoke.\n\nThey stayed in sight until daylight, at about half past five. By then they had shifted a little to the west of north. Daylight showed land 1,300 feet high to the north, fifty miles away, \"the mirage being extraordinary.\"\n\nOn reaching Kobe, the captain read in a daily paper that fishermen had seen the \"Unknown light of Japan\" in the Gulf of Shimabara and other waters, as was usual in cold, clear winters. The paper put it down to electrical phenomena. Norcock wrote to Nature from Hong Kong on April 10, and the letter was published on May 25.",
+ "whyMatters": "La carta vale por sus medidas: posición, rumbo, velocidad, altura y duración, anotadas por un capitán de la marina que buscaba una causa natural. Su título en Nature fue «Un fenómeno atmosférico en el mar del Norte de China», y termina pidiendo a los lectores que lo expliquen. No se conoce ninguna respuesta publicada en la revista.\n\nNorcock descartó un volcán, porque la primera noche había una montaña detrás, y dudó de las fogatas en tierra, porque la dirección no cambiaba. Se inclinó por «algo de la naturaleza de los fuegos de San Telmo», las descargas eléctricas que aparecen en la punta de los mástiles con tiempo tormentoso. Eso explica mal unas luces lejanas durante siete horas de una noche tranquila.\n\nLa pista más útil es la del diario de Kobe. Esas luces del golfo de Shimabara se conocen en Japón como shiranui, «fuego desconocido». El profesor japonés M. Miyanisi las estudió con cámaras y focos, y concluyó en 1942 que eran lámparas de pescadores deformadas por una refracción extraordinaria del aire. En Australia se llegó a una respuesta parecida para las luces Min Min [[min-min-lights-1838]].\n\nLa idea encaja con la primera impresión del capitán, con el color rojizo, el humo, el resplandor bajo las luces, los cambios de figura y el espejismo del amanecer. Pero nadie la ha puesto a prueba para este caso. Miyanisi trabajó en verano, con un mar cálido, y Norcock navegaba en pleno invierno.\n\nHay una objeción mayor. Según el astrónomo Andrew Young, el aire suele desviar la luz en el horizonte alrededor de medio grado, y aquí las luces estaban a tres o cuatro. Si hubieran estado junto a la costa coreana, a unas cincuenta millas, esa altura equivaldría a varios kilómetros, según un cálculo con los datos de la carta. O estaban mucho más cerca, o la altura se estimó mal. Una flota de pesca cercana tampoco explica sola una dirección casi fija durante unas cincuenta millas de viaje.\n\nEl caso entró en la literatura de lo inexplicado con Charles Fort, que lo resumió en El libro de los condenados, de 1919. Fort no mencionó el fuego de San Telmo ni la luz de Japón. Además contó que las luces «huyeron» del HMS Leander, otro buque británico. Según la carta, el capitán Castle, del Leander, desvió el rumbo creyendo ver un barco en llamas, notó que las luces ganaban altura al acercarse, las atribuyó a un volcán y siguió su camino.\n\nEn 2013 el investigador David Clarke escribió que las luces se movieron hacia el norte. Norcock solo dice que se veían al norte, sin avanzar.",
+ "whyMatters_en": "The letter's worth lies in its measurements: position, course, speed, altitude and duration, recorded by a naval captain who was looking for a natural cause. Its title in Nature was \"An Atmospheric Phenomenon in the North China Sea,\" and it ends by asking readers to explain it. There is no known reply published in the journal.\n\nNorcock ruled out a volcano, because on the first night there was a mountain behind the lights, and he doubted fires on shore, because the direction did not change. He leaned toward \"something in the nature of St. Elmo's fires,\" the electrical discharges that appear at the tips of masts in stormy weather. That is a poor explanation for distant lights seen for seven hours on a still night.\n\nThe most useful lead is the Kobe newspaper's. Those lights in the Gulf of Shimabara are known in Japan as shiranui, \"unknown fire.\" The Japanese professor M. Miyanisi studied them with cameras and lamps, and concluded in 1942 that they were fishermen's lamps distorted by extraordinary refraction in the air. In Australia a similar answer was reached for the Min Min lights [[min-min-lights-1838]].\n\nThe idea fits the captain's first impression, the reddish color, the smoke, the glare below the lights, the changes of shape and the mirage at dawn. But no one has tested it for this case. Miyanisi worked in summer, over a warm sea, and Norcock was sailing in the depths of winter.\n\nThere is a bigger objection. According to the astronomer Andrew Young, air typically bends light at the horizon by about half a degree, and here the lights stood at three or four. Had they been by the Korean coast, some fifty miles away, that altitude would amount to several miles up, by a calculation from the letter's figures. Either they were much closer, or the altitude was misjudged. Nor does a nearby fishing fleet by itself explain an almost fixed direction over some fifty miles of travel.\n\nThe case entered the literature of the unexplained through Charles Fort, who summarized it in The Book of the Damned in 1919. Fort mentioned neither St. Elmo's fire nor the light of Japan. He also said the lights \"had fled\" from HMS Leander, another British warship. According to the letter, the Leander's Captain Castle changed course believing he saw a ship on fire, found that the lights rose higher as he approached, put them down to a volcano and went on his way.\n\nIn 2013 the researcher David Clarke wrote that the lights moved northward. Norcock says only that they were seen to the north, without moving ahead.",
+ "evidence": [
+  "Primera noche: 24 de febrero de 1893, 22:00, a 32° 58′ N y 126° 33′ E, «sixteen to seventeen miles south of Quelpart island» («de dieciséis a diecisiete millas al sur de la isla de Quelpart»; Nature, p. 76).",
+  "Primera impresión del capitán: fuegos en tierra o «some junk's “flare up” lights raised by mirage» («luces de llamarada de algún junco elevadas por un espejismo»; p. 76).",
+  "Segunda noche: de las 22:00 a las 5:30, con rumbo magnético constante de N 2° O, a 3° o 4° sobre el horizonte; al final, una o dos cuartas al oeste del norte (p. 76).",
+  "Con telescopio: «of a reddish colour, and to emit a thin smoke» («de color rojizo, y que emitían un humo tenue»; p. 76).",
+  "Espejismo: al amanecer se vio tierra de 1.300 pies a cincuenta millas, «the mirage being extraordinary» («siendo extraordinario el espejismo»; p. 76).",
+  "HMS Leander: sus oficiales vieron luces «in the same locality» («en la misma zona»), en fecha que la carta no precisa, y al acercarse aumentaron de altura (p. 77).",
+  "Opinión final de Norcock: «something in the nature of St. Elmo's fires» («algo de la naturaleza de los fuegos de San Telmo»; p. 77).",
+  "Miyanisi, 1942: la refracción extraordinaria de las lámparas de los pescadores «is the essential nature of the Siranui» («es la naturaleza esencial del shiranui»; resumen, Journal of the Meteorological Society of Japan, 20, p. 52)."
+ ],
+ "evidence_en": [
+  "First night: February 24, 1893, 10 p.m., at 32° 58′ N, 126° 33′ E, \"sixteen to seventeen miles south of Quelpart island\" (Nature, p. 76).",
+  "The captain's first impression: fires on shore or \"some junk's 'flare up' lights raised by mirage\" (p. 76).",
+  "Second night: from 10 p.m. to 5:30 a.m., at a constant magnetic bearing of N. 2° W., 3° or 4° above the horizon; at the end, one or two points west of north (p. 76).",
+  "Through a telescope: \"of a reddish colour, and to emit a thin smoke\" (p. 76).",
+  "Mirage: at daylight, land 1,300 feet high was seen fifty miles away, \"the mirage being extraordinary\" (p. 76).",
+  "HMS Leander: its officers saw lights \"in the same locality,\" on a date the letter does not give, and they increased their altitude as the ship approached (p. 77).",
+  "Norcock's final view: \"something in the nature of St. Elmo's fires\" (p. 77).",
+  "Miyanisi, 1942: the extraordinary refraction of fishermen's lamplight \"is the essential nature of the Siranui\" (abstract, Journal of the Meteorological Society of Japan, 20, p. 52)."
+ ],
+ "sources": [
+  {
+   "name": "Charles J. Norcock, «An Atmospheric Phenomenon in the North China Sea», Nature, vol. 48, n.º 1230, 25 de mayo de 1893, pp. 76 y 77",
+   "name_en": "Charles J. Norcock, \"An Atmospheric Phenomenon in the North China Sea,\" Nature, vol. 48, no. 1230, May 25, 1893, pp. 76 and 77",
+   "url": "https://archive.org/details/sim_nature-uk_1893-05-25_48_1230",
+   "note": "Las citas en español están traducidas del inglés para este caso.",
+   "note_en": "The full letter."
+  },
+  {
+   "name": "M. Miyanisi, «The Observation of an Extraordinary Refraction of Light in the Siranui Sea», Journal of the Meteorological Society of Japan, 20(2), 1942, pp. 52-58",
+   "name_en": "M. Miyanisi, \"The Observation of an Extraordinary Refraction of Light in the Siranui Sea,\" Journal of the Meteorological Society of Japan, 20(2), 1942, pp. 52-58",
+   "url": "https://www.jstage.jst.go.jp/article/jmsj1923/20/2/20_2_52/_article",
+   "note": "Explica las luces japonesas, no las del Caroline.",
+   "note_en": "Explains the Japanese lights, not those of the Caroline."
+  },
+  {
+   "name": "Andrew T. Young, «Basic Principles for understanding atmospheric refraction phenomena», Universidad Estatal de San Diego",
+   "name_en": "Andrew T. Young, \"Basic Principles for understanding atmospheric refraction phenomena,\" San Diego State University",
+   "url": "https://aty.sdsu.edu/explain/principles.html",
+   "note": "Da alrededor de medio grado para la refracción habitual en el horizonte.",
+   "note_en": "Gives about half a degree for typical refraction at the horizon."
+  },
+  {
+   "name": "Charles Fort, The Book of the Damned (Nueva York, 1919)",
+   "name_en": "Charles Fort, The Book of the Damned (New York, 1919)",
+   "url": "https://archive.org/details/TheBookOfTheDamned",
+   "note": "Resume la carta sin sus explicaciones y añade la huida ante el Leander.",
+   "note_en": "Summarizes the letter without its explanations and adds the flight from the Leander."
+  },
+  {
+   "name": "David Clarke, The UFO Files (2013)",
+   "url": "https://archive.org/details/ufofilesinsidest0000clar",
+   "note": "Cuenta el caso como antecedente histórico e incluye la lectura de Fort.",
+   "note_en": "Tells the case as historical background and includes Fort's reading."
+  },
+  {
+   "name": "Paul Devereux, Earth Lights Revelation (1989)",
+   "url": "https://archive.org/details/earthlightsrevel0000deve",
+   "note": "Lo incluye entre las «luces de la tierra», luces que atribuye a procesos del propio planeta.",
+   "note_en": "Lists it among \"earth lights,\" which he attributes to processes of the planet itself."
+  }
+ ],
+ "classBasis": {
+  "es": "El capitán pensó primero en luces de un junco «elevadas por un espejismo» y comparó lo visto con la «luz desconocida de Japón». M. Miyanisi concluyó en 1942 que esa luz son lámparas de pescadores deformadas por una refracción extraordinaria. A favor: el color rojizo, el humo, el resplandor inferior, los cambios de forma y el espejismo del amanecer. En contra: los 3° o 4° de altura, la dirección casi fija durante unas 50 millas y la estación del año. Norcock acabó prefiriendo algo como el fuego de San Telmo, otro fenómeno natural. Nadie ha comprobado la explicación en este caso.",
+  "en": "The captain first thought of a junk's lights \"raised by mirage\" and compared what he saw with the \"Unknown light of Japan.\" In 1942 M. Miyanisi concluded that this light is fishermen's lamps distorted by extraordinary refraction. In favor: the reddish color, the smoke, the glare below, the changes of shape and the mirage at dawn. Against: the altitude of 3° or 4°, the almost fixed direction over some 50 miles and the season. Norcock ended up preferring something like St. Elmo's fire, another natural phenomenon. No one has tested the explanation for this case.",
+  "source": "Charles J. Norcock, «An Atmospheric Phenomenon in the North China Sea», Nature, vol. 48, n.º 1230, 25 de mayo de 1893, pp. 76 y 77",
+  "source_en": "Charles J. Norcock, \"An Atmospheric Phenomenon in the North China Sea,\" Nature, vol. 48, no. 1230, May 25, 1893, pp. 76 and 77",
+  "url": "https://archive.org/details/sim_nature-uk_1893-05-25_48_1230"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

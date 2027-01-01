@@ -1,0 +1,162 @@
+{
+ "id": "arrey-moore-1949",
+ "num": 931,
+ "name": "Arrey · un ingeniero de globos ve cruzar un óvalo blanco",
+ "name_en": "Arrey · a balloon engineer sees a white oval cross the sky",
+ "seoTitle": "Arrey 1949: el óvalo blanco que vio Charles B. Moore",
+ "seoTitle_en": "Arrey 1949: the white oval Charles B. Moore saw",
+ "seoDescription": "El 24 de abril de 1949, Charles B. Moore y cuatro marinos siguieron un objeto blanco y ovalado en Nuevo México. Qué midieron, qué supusieron y qué se propuso.",
+ "seoDescription_en": "On April 24, 1949, Charles B. Moore and four sailors followed a white oval object over New Mexico. What they measured, what they assumed and what was proposed.",
+ "year_start": 1949,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 32.875,
+  "lng": -107.325,
+  "place": "Tres millas al norte de Arrey, Nuevo México",
+  "place_en": "Three miles north of Arrey, New Mexico",
+  "precision": "exact"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.55,
+  "humana_clasificada": 0.05,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.04,
+  "indet": 0.34
+ },
+ "probability": 39,
+ "summary": "La mañana del 24 de abril de 1949, el ingeniero Charles B. Moore y cuatro marinos medían el viento con un globo cerca de Arrey, en Nuevo México. Vieron un objeto blanco y ovalado que cruzó medio cielo en cerca de un minuto, sin ruido ni estela. Moore lo miró con el telescopio del equipo, pero no logró enfocarlo bien. Nadie midió la distancia, así que la altura y la velocidad enormes que se publicaron después salían de una suposición. La Fuerza Aérea lo dejó sin identificar. Las dos causas propuestas, un espejismo del globo y un meteoro rasante, chocan con lo anotado ese día.",
+ "summary_en": "On the morning of April 24, 1949, engineer Charles B. Moore and four sailors were measuring the wind with a balloon near Arrey, New Mexico. They saw a white, oval object cross half the sky in about a minute, with no sound or trail. Moore looked at it through the team's telescope but could not bring it into sharp focus. Nobody measured its distance, so the enormous altitude and speed published later rested on an assumption. The Air Force left it unidentified. The two causes proposed, a mirage of the balloon and a grazing meteor, clash with what was written down at the time.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/arrey-moore-1949-portada.jpg",
+   "type": "image",
+   "title": "El informe de Charles B. Moore sobre el objeto de Arrey",
+   "title_en": "Charles B. Moore's report on the Arrey object",
+   "description": "Así lo contó Moore en el informe que la Marina envió a la CIA.",
+   "description_en": "Moore's own account, in the report the Navy sent to the CIA.",
+   "source": "Informe de C. B. Moore, anexo a la carta de la Oficina de Investigación Naval del 20 de mayo de 1949",
+   "source_en": "Report by C. B. Moore, enclosed with the Office of Naval Research letter of May 20, 1949",
+   "license": "Dominio público · documento oficial de EE. UU.",
+   "fallbackUrl": "http://www.nicap.org/docs/490424arrey_CIA_doc.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/arrey-moore-1949-expediente.pdf",
+   "type": "pdf",
+   "title": "El caso en los papeles de la Marina y la Fuerza Aérea (en inglés)",
+   "title_en": "The case in Navy and Air Force papers",
+   "description": "Diez páginas de 1949 y una ficha posterior, con el relato, el cuestionario y lo que respondieron los técnicos. Son la carta de la Marina y el informe de Moore (1 y 2), el mapa con la ruta supuesta (3), el cuestionario (4 y 5), las respuestas de tres oficinas de la Fuerza Aérea (6 a 10) y la ficha con la conclusión «sin identificar» (11). Las respuestas están archivadas en los legajos de Vicksburg y del sur de Oregón, no en uno propio.",
+   "description_en": "Ten pages from 1949 and a later record card, with the account, the questionnaire and the technicians' replies. They are the Navy letter and Moore's report (1 and 2), the map with the assumed track (3), the questionnaire (4 and 5), the replies of three Air Force offices (6 to 10) and the card with the conclusion \"unidentified\" (11). The replies are filed in the Vicksburg and Southern Oregon folders, not in one of their own.",
+   "source": "Oficina de Investigación Naval; proyectos Grudge y Blue Book de la Fuerza Aérea de EE. UU., 1949; copias de NICAP y archive.org",
+   "source_en": "Office of Naval Research; U.S. Air Force projects Grudge and Blue Book, 1949; copies from NICAP and archive.org",
+   "license": "Dominio público · documentos oficiales de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/ProjectBlueBook_1940s_case_files"
+  }
+ ],
+ "whatHappened": "Charles B. Moore trabajaba para la empresa General Mills, que fabricaba globos científicos. Antes había dirigido en la Universidad de Nueva York, por encargo de la Fuerza Aérea, unos globos de altura constante: el programa Mogul, que décadas después se propondría como origen de los restos de Roswell [[roswell-1947]]. En abril de 1949 preparaba para la Marina un lanzamiento cerca del campo de pruebas de White Sands. Para conocer el viento, su equipo soltaba globos pequeños y los seguía con un teodolito, un telescopio que da la dirección y la altura a la que apunta.\n\nEl domingo 24 de abril, hacia las 10:20, soltaron uno tres millas al norte de Arrey. Con Moore estaban cuatro marinos: el suboficial Akers, Davidson, Fitzsimmons y Moorman. Tras la lectura de las 10:30, Davidson tomó el teodolito, y Moore y Akers levantaron la vista para buscar el globo a simple vista. Hallaron algo blanquecino justo en la dirección a la que apuntaba el aparato. Creyeron que era el globo, pero se iba hacia el este demasiado rápido.\n\nMoore miró por el teodolito y vio que el globo seguía allí. Entonces buscó el otro objeto, que había pasado por delante del Sol. Iba tan rápido que no daba tiempo de girar las manivelas, así que un marino apuntaba el aparato a mano y Moore miraba. Describió un óvalo blanco, unas dos veces y media más largo que ancho, con un amarillo claro en un lado «como si estuviera en sombra». No pudo enfocarlo bien. «Por eso no vi ningún detalle claro», escribió.\n\nEl objeto siguió hacia el norte y se hizo más pequeño. Bajó de 45 a 25 grados sobre el horizonte y al final, según Moore, subió a unos 29 sin cambiar de dirección, hasta perderse de vista. Todo duró cerca de un minuto. El día era claro y silencioso, y nadie oyó un motor ni vio una estela. Quince minutos después el equipo soltó otro globo para medir el viento. Llegó a 93.000 pies, unos 28 kilómetros, y reventó a solo 13 millas al sur: ningún viento a esas alturas explicaba la velocidad del objeto.\n\nMoore firmó una declaración tres días más tarde. En ella hizo una cuenta que marcaría el caso. Si el objeto iba a la velocidad necesaria para escapar de la Tierra, escribió, habría volado a unos 300.000 pies, más de 90 kilómetros. Era una suposición y lo decía: en el cuestionario oficial, frente a la pregunta por la distancia, puso «desconocida». Ese mismo cuestionario no menciona la subida final: dice que el objeto desapareció a 25 grados.\n\nLa Marina mandó el informe a Washington, con copia a la CIA, porque el cambio de rumbo y altura «podría indicar cierto grado de vuelo controlado». La Fuerza Aérea pidió opinión a sus oficinas técnicas. La de proyectos de aviones respondió que no podía dar «ninguna pista» y que ningún desarrollo que conociera tenía relación. La de investigación repartió probabilidades que llamó arbitrarias: dos décimas para polvo, vapor o efectos ópticos, y una para aves o insectos, otra para aviones comunes y otra para aviones desconocidos. Hacían falta seis para concluir algo, y no concluyó nada. El laboratorio médico señaló que, sin distancia, no valían ni el tamaño ni la velocidad. El caso quedó como «sin identificar».",
+ "whatHappened_en": "Charles B. Moore worked for General Mills, a company that made scientific balloons. Before that, at New York University, he had headed a project on constant-level balloons for the Air Force: Project Mogul, which decades later would be proposed as the source of the Roswell debris [[roswell-1947]]. In April 1949 he was preparing a launch for the Navy near the White Sands Proving Ground. To learn the wind, his team released small balloons and followed them with a theodolite, a telescope that gives the direction and height it is pointed at.\n\nOn Sunday, April 24, at about 10:20 a.m., they released one three miles north of Arrey. With Moore were four sailors: Chief Akers, Davidson, Fitzsimmons and Moorman. After the 10:30 reading, Davidson took over the theodolite, and Moore and Akers looked up to find the balloon with the naked eye. They found something whitish right where the instrument was pointing. They took it for the balloon, but it was moving east too fast.\n\nMoore looked through the theodolite and saw that the balloon was still there. He then searched for the other object, which had passed in front of the sun. It was too fast to follow by turning the cranks, so one of the men aimed the instrument by hand while Moore looked. He described a white oval, about two and a half times as long as it was wide, with a light yellow on one side \"as though it were in shadow.\" He could not get a sharp focus. \"Therefore I saw no good detail at all,\" he wrote.\n\nThe object went on toward the north and grew smaller. It dropped from 45 to 25 degrees above the horizon and at the end, by Moore's account, climbed to about 29 without changing direction, until it was lost from sight. The whole thing lasted about a minute. The day was clear and quiet, and no one heard an engine or saw a trail. Fifteen minutes later the team released another balloon to measure the wind. It reached 93,000 ft, about 28 km, and burst only 13 miles to the south: no wind at those heights explained the object's speed.\n\nMoore gave a written statement three days later. In it he did a sum that would shape the case. If the object was moving at the speed needed to escape Earth, he wrote, it would have been flying at about 300,000 ft, more than 90 km up. That was an assumption, and he said so: on the official questionnaire, next to the question about distance, he put \"unknown.\" The same questionnaire does not mention the final climb: it says the object disappeared at 25 degrees.\n\nThe Navy sent the report to Washington, with a copy to the CIA, because the change in direction and height \"might indicate some degree of controlled flight.\" The Air Force asked its technical offices for an opinion. The aircraft projects section replied that it could give \"no hint\" and that no development work it knew of was connected. The research office handed out probabilities it called arbitrary: two-tenths for dust, vapor or optical effects, and one-tenth each for birds or insects, for ordinary aircraft and for unknown aircraft. It took six-tenths to conclude anything, so it concluded nothing. The medical laboratory pointed out that, without a distance, neither the size nor the speed could be relied on. The case was left as \"unidentified.\"",
+ "whyMatters": "Pocos testigos de la época sabían tanto de lo que se ve al seguir un globo como los que estaban aquel día junto al teodolito. Vieron el globo y el objeto a la vez, en sitios distintos, y por eso confundir uno con otro queda descartado. Pero el telescopio sirvió para mirar, no para registrar: no quedó una tabla con la posición del objeto segundo a segundo, ni una foto. Su velocidad en el cielo, unos cinco grados por segundo, se estimó con un cronómetro y el ancho de los dedos. Casi todo lo que se sabe sale del relato de Moore; no se conocen declaraciones firmadas de los cuatro marinos.\n\nLo que pasó después muestra cómo una suposición se convierte en medida. En agosto de 1949 el periódico Los Angeles Times citó a un oficial de White Sands que hablaba de una nave «con forma de huevo», a 35 o 40 millas de altura. En marzo de 1950 el comandante Robert B. McLaughlin, de la Marina, publicó en la revista True que el objeto medía unos 105 pies, volaba a 56 millas y era una nave de otro planeta. El capitán Edward Ruppelt, que dirigió la investigación de la Fuerza Aérea, escribió en 1956 que había pasado por delante de unas montañas, lo que permitió calcular su tamaño. Ese dato no está en el informe de Moore, y él lo negó.\n\nLa distancia lo cambia todo. Según un cálculo con la velocidad y el tamaño aparentes del informe, a un kilómetro el objeto habría medido unos 35 centímetros y habría volado a poco más de 300 kilómetros por hora. A 90 kilómetros habría sido enorme y veloz. Nada en los papeles permite elegir entre una cifra y otra.\n\nEl astrónomo Donald Menzel, de Harvard, propuso en 1953 que Moore había visto una imagen del propio globo, desviada y deformada por el aire. El físico atmosférico James McDonald respondió en 1968, en una audiencia del Congreso, que el aire desvía las imágenes una fracción mínima de grado, mientras que aquel objeto se alejó del globo más de noventa. Moore dijo después: «Lo que vi no fue un espejismo; era una nave con un desempeño muy poco común».\n\nEn 1995 el boletín Just Cause, dedicado a documentos oficiales sobre ovnis, sugirió un meteoro que rozó la atmósfera y volvió al espacio, como el que se vio de día sobre Utah y Canadá en 1972. Su autor solo sostuvo que no se podía descartar. Tiene en contra la falta de estela, y también la trayectoria: según un cálculo con los ángulos del informe, el objeto no siguió una línea recta, porque al pasar por el Sol estaba a más de 30 grados de ella. Un ave o un objeto liviano cercano podrían curvar su camino así, pero nadie lo ha defendido con argumentos para este caso. Otros técnicos de la misma empresa contaron casos parecidos de 1951, uno en Artesia [[artesia-globo-1951]] y otro en Minneapolis [[minneapolis-globos-1951]].",
+ "whyMatters_en": "Few witnesses of the time knew as much about what you see when tracking a balloon as the men at the theodolite that day. They saw the balloon and the object at the same time, in different places, so mistaking one for the other is ruled out. But the telescope was used to look, not to record: there is no table of the object's position second by second, and no photograph. Its speed across the sky, about five degrees per second, was estimated with a stopwatch and the width of fingers. Almost everything known comes from Moore's account; there are no known signed statements from the four sailors.\n\nWhat came next shows how an assumption turns into a measurement. In August 1949 the Los Angeles Times quoted a White Sands officer who spoke of an \"egg-shaped\" craft, 35 to 40 miles up. In March 1950 Commander Robert B. McLaughlin of the Navy wrote in the magazine True that the object was about 105 feet across, flew at 56 miles and was a ship from another planet. Captain Edward Ruppelt, who had led the Air Force investigation, wrote in 1956 that it had passed in front of some mountains, which made it possible to work out its size. That detail is not in Moore's report, and he denied it.\n\nDistance changes everything. By a calculation from the apparent speed and size in the report, at one kilometer the object would have been about 35 centimeters long and flying at a little over 300 km/h (about 195 mph). At 90 kilometers it would have been huge and very fast. Nothing in the papers allows a choice between one figure and the other.\n\nHarvard astronomer Donald Menzel proposed in 1953 that Moore had seen an image of the balloon itself, shifted and distorted by the air. Atmospheric physicist James McDonald replied in 1968, at a congressional hearing, that air shifts images by a tiny fraction of a degree, while that object moved more than ninety degrees away from the balloon. Moore later said: \"What I saw was not a mirage; it was a craft with highly unusual performance.\"\n\nIn 1995 Just Cause, a newsletter devoted to official UFO documents, suggested a meteor that grazed the atmosphere and went back into space, like the one seen in daylight over Utah and Canada in 1972. Its author claimed only that this could not be ruled out. Against it is the lack of a trail, and also the path: by a calculation from the angles in the report, the object did not follow a straight line, because when it passed the sun it was more than 30 degrees off one. A bird or a light object nearby could curve that way, but no one has made that case in detail for Arrey. Other technicians from the same company told similar stories from 1951, one in Artesia [[artesia-globo-1951]] and one in Minneapolis [[minneapolis-globos-1951]].",
+ "evidence": [
+  "Informe de Moore: el objeto iba «drifting east rapidly (5°/sec. as estimated by stopwatch and width of fingers)» («a la deriva hacia el este, rápido: 5 grados por segundo, estimados con cronómetro y ancho de los dedos»).",
+  "Aspecto: un elipsoide de proporción 2,5 a 1, de unos 0,02 grados de largo, blanco salvo un amarillo claro en un lado; «I could not get a hard focus on the object» («no pude enfocar bien el objeto»).",
+  "Trayectoria según los papeles: empezó a 210 grados de dirección y 45 de altura, pasó por el Sol (127 y 60), estaba a unos 35 de altura al este y terminó hacia los 20 a 25 grados de dirección. El informe dice que subió de 25 a 29 grados; el cuestionario, que desapareció a 25.",
+  "Cielo: el informe de Moore anota que no había nubes ni bruma; el cuestionario, una décima de cúmulos al oeste. Los dos descartan ruido y estela, y el cuestionario cree que brillaba por reflejo.",
+  "Respuesta del 27 de julio de 1949, firmada por el coronel George F. Smith: «This Office can give no hint of identification or possible origin of these objects as described» («esta oficina no puede dar ninguna pista de la identidad o el origen de estos objetos tal como se describen»).",
+  "Respuesta de la Oficina de Investigación Aérea, 1 de agosto de 1949: examina a la vez Arrey y un caso del sur de Oregón del 27 de mayo, y concluye que «we can intelligently make no conclusions» («no podemos sacar con fundamento ninguna conclusión»).",
+  "Informe de la oficina de investigaciones especiales de la Fuerza Aérea, 21 de septiembre de 1949: el artículo de Los Angeles Times del 30 de agosto era una elaboración de lo que Moore vio el 24 de abril.",
+  "Ficha de Blue Book, en un formulario de 1963: «UNIDENTIFIED». Resume mal el color, porque habla de una «luz amarilla» donde Moore describió un lado amarillo claro."
+ ],
+ "evidence_en": [
+  "Moore's report: the object was \"drifting east rapidly (5°/sec. as estimated by stopwatch and width of fingers).\"",
+  "Appearance: an ellipsoid with a ratio of 2.5 to 1, about 0.02 degrees long, white except for a light yellow on one side; \"I could not get a hard focus on the object.\"",
+  "Path according to the papers: it began at a bearing of 210 degrees and 45 degrees up, passed the sun (127 and 60), was about 35 degrees up when due east and ended at a bearing of about 20 to 25 degrees. The report says it climbed from 25 to 29 degrees; the questionnaire, that it disappeared at 25.",
+  "Sky: Moore's report notes no clouds and no haze; the questionnaire, one-tenth cumulus to the west. Both rule out sound and trail, and the questionnaire believes it shone by reflection.",
+  "Reply of July 27, 1949, signed by Colonel George F. Smith: \"This Office can give no hint of identification or possible origin of these objects as described.\"",
+  "Reply of the Office of Air Research, August 1, 1949: it examines Arrey together with a Southern Oregon case of May 27, and ends that \"we can intelligently make no conclusions.\"",
+  "Report of the Air Force Office of Special Investigations, September 21, 1949: the Los Angeles Times article of August 30 was an elaboration of what Moore saw on April 24.",
+  "Blue Book record card, on a 1963 form: \"UNIDENTIFIED.\" It gets the color wrong, citing a \"yellow light\" where Moore described one light yellow side."
+ ],
+ "sources": [
+  {
+   "name": "Carta de la Oficina de Investigación Naval (20 de mayo de 1949) con el informe de C. B. Moore, copia de la CIA",
+   "name_en": "Office of Naval Research letter (May 20, 1949) with C. B. Moore's report, CIA copy",
+   "url": "http://www.nicap.org/docs/490424arrey_CIA_doc.pdf",
+   "note": "Relato del testigo principal y datos del teodolito.",
+   "note_en": "The main witness's account and the theodolite data."
+  },
+  {
+   "name": "Papeles de Blue Book sobre Arrey: declaración del 27 de abril de 1949, mapa, cuestionario y ficha",
+   "name_en": "Blue Book papers on Arrey: statement of April 27, 1949, map, questionnaire and record card",
+   "url": "http://www.nicap.org/docs/490424arrey_docs2.pdf",
+   "note": "Páginas 1 a 11 de la copia de NICAP.",
+   "note_en": "Pages 1 to 11 of the NICAP copy."
+  },
+  {
+   "name": "Investigación de la Fuerza Aérea, informe inicial del 5 de mayo de 1949",
+   "name_en": "Air Force investigation, initial report of May 5, 1949",
+   "url": "http://www.nicap.org/docs/490424arrey_docs1.pdf",
+   "note": "Cita un mensaje del 3 de mayo que da el tono del lado en sombra como naranja, no amarillo.",
+   "note_en": "Quotes a May 3 message that gives the shaded side as orange, not yellow."
+  },
+  {
+   "name": "Proyecto Blue Book, casos de los años cuarenta: legajos 1949-04-6309272 (Vicksburg) y 1949-05-6313041 (sur de Oregón)",
+   "name_en": "Project Blue Book, 1940s case files: folders 1949-04-6309272 (Vicksburg) and 1949-05-6313041 (Southern Oregon)",
+   "url": "https://archive.org/details/ProjectBlueBook_1940s_case_files",
+   "note": "En el primero, el artículo de Los Angeles Times (pp. 4 a 25) y las respuestas de julio y agosto de 1949 (pp. 35 a 39); en el segundo, la de la Oficina de Investigación Aérea (pp. 35 a 37).",
+   "note_en": "In the first, the Los Angeles Times article (pp. 4 to 25) and the replies of July and August 1949 (pp. 35 to 39); in the second, the one from the Office of Air Research (pp. 35 to 37)."
+  },
+  {
+   "name": "Robert B. McLaughlin, «How Scientists Tracked a Flying Saucer», True (marzo de 1950)",
+   "name_en": "Robert B. McLaughlin, \"How Scientists Tracked a Flying Saucer,\" True (March 1950)",
+   "url": "http://www.nicap.org/true-mc.htm",
+   "note": "Presenta como medidas la altura, el tamaño y la velocidad.",
+   "note_en": "Presents altitude, size and speed as measurements."
+  },
+  {
+   "name": "Edward J. Ruppelt, The Report on Unidentified Flying Objects (1956)",
+   "url": "https://www.gutenberg.org/ebooks/17346",
+   "note": "Añade el paso por delante de las montañas.",
+   "note_en": "Adds the passage in front of the mountains."
+  },
+  {
+   "name": "James E. McDonald, declaración ante la Cámara de Representantes, 29 de julio de 1968, caso 29",
+   "name_en": "James E. McDonald, statement to the U.S. House of Representatives, July 29, 1968, Case 29",
+   "url": "https://files.ncas.org/ufosymposium/mcdonald.html",
+   "note": "Cita y refuta la explicación de Menzel (Flying Saucers, 1953).",
+   "note_en": "Quotes and rebuts Menzel's explanation (Flying Saucers, 1953)."
+  },
+  {
+   "name": "«Retrospective: The 1949 General Mills Incident», Just Cause, n.º 46 (diciembre de 1995)",
+   "name_en": "\"Retrospective: The 1949 General Mills Incident,\" Just Cause, no. 46 (December 1995)",
+   "url": "https://archive.org/details/just-cause-newsletter",
+   "note": "Propone el meteoro rasante y recoge que Moore negó lo de las montañas.",
+   "note_en": "Proposes the grazing meteor and reports that Moore denied the mountain detail."
+  },
+  {
+   "name": "Patrick Gross, «Arrey, New Mexico, April 24, 1949»",
+   "name_en": "Patrick Gross, \"Arrey, New Mexico, April 24, 1949\"",
+   "url": "https://ufologie.patrickgross.org/htm/arrey49.htm",
+   "note": "Reproduce lo que Moore contestó en 1986 al físico Bruce Maccabee sobre Menzel.",
+   "note_en": "Reproduces what Moore told physicist Bruce Maccabee in 1986 about Menzel."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente sostiene una causa que encaje con el registro. El espejismo del globo que propuso Menzel exige que el aire desvíe la imagen decenas de grados, y McDonald lo refutó. El meteoro rasante de Just Cause se ofreció solo como no descartable, y lo anotado no lo apoya: sin estela, brillo creído por reflejo y una ruta que no es recta. La Oficina de Investigación Aérea consideró polvo, óptica, aves y aviones, y no concluyó. Una causa corriente y cercana sigue siendo lo más probable, porque nadie midió la distancia ni logró enfocar el objeto; pero el viento medido descarta un globo y cinco personas vieron lo mismo.",
+  "en": "No source upholds a cause that fits the record. The mirage of the balloon proposed by Menzel needs the air to shift an image by tens of degrees, and McDonald rebutted it. The grazing meteor in Just Cause was offered only as something not ruled out, and the notes do not support it: no trail, a shine believed to be reflected, and a path that is not straight. The Office of Air Research weighed dust, optics, birds and aircraft, and reached no conclusion. An ordinary, nearby cause is still the most likely, because nobody measured the distance or got the object in focus; but the measured wind rules out a balloon, and five people saw the same thing.",
+  "source": "Oficina de Investigación Aérea, respuesta del 1 de agosto de 1949 (legajo 1949-05-6313041, pp. 35 a 37)",
+  "source_en": "Office of Air Research, reply of August 1, 1949 (folder 1949-05-6313041, pp. 35 to 37)",
+  "url": "https://archive.org/details/ProjectBlueBook_1940s_case_files"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

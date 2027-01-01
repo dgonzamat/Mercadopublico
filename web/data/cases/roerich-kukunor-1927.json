@@ -1,0 +1,177 @@
+{
+ "id": "roerich-kukunor-1927",
+ "num": 932,
+ "name": "Expedición Roerich · un óvalo brillante sobre el campamento",
+ "name_en": "Roerich expedition · a shiny oval over the camp",
+ "seoTitle": "Roerich 1927: el óvalo brillante sobre Kukunor",
+ "seoTitle_en": "Roerich 1927: the shiny oval over Kukunor",
+ "seoDescription": "Nicholas Roerich y seis miembros de su caravana vieron un objeto brillante en el cielo de China en 1927. Qué dicen sus diarios y los problemas de la hipótesis del globo.",
+ "seoDescription_en": "Nicholas Roerich and six of his party saw a shiny object in the sky over China in 1927. What their diaries say, and the problems with the balloon theory.",
+ "year_start": 1927,
+ "country": "CN",
+ "country_name": "China",
+ "flag": "🇨🇳",
+ "location": {
+  "lat": 39.2,
+  "lng": 95.5,
+  "place": "Valle de Sharagol, junto a la cordillera Humboldt, noroeste de China",
+  "place_en": "Sharagol Valley, beside the Humboldt Range, northwestern China",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.62,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.03,
+  "indet": 0.33
+ },
+ "probability": 36,
+ "summary": "La mañana del 5 de agosto de 1927, siete personas de la caravana del pintor ruso Nicholas Roerich vieron pasar un objeto blanco y brillante, ovalado con binoculares, sobre su campamento en el noroeste de China. Iba hacia el sur y cambió de rumbo. Ellos mismos pensaron en un globo. Décadas después se propuso uno de los globos meteorológicos del explorador Sven Hedin, pero ese día su campamento estaba a más de mil kilómetros. No hay foto ni medición, y la causa sigue sin confirmarse.",
+ "summary_en": "On the morning of August 5, 1927, seven people in the caravan of the Russian painter Nicholas Roerich saw a white, shiny object pass over their camp in northwestern China. Through field glasses it looked oval. It was heading south and changed course. They themselves thought of a balloon. Decades later, one of the explorer Sven Hedin's weather balloons was proposed, but that day his camp was more than 600 miles away. There is no photo or measurement, and the cause remains unconfirmed.",
+ "patterns": [
+  "8h"
+ ],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/roerich-kukunor-1927-portada.jpg",
+   "type": "image",
+   "title": "El párrafo de Roerich sobre el 5 de agosto",
+   "title_en": "Roerich's paragraph on August 5",
+   "description": "El relato completo, en la primera edición de Altai-Himalaya.",
+   "description_en": "The complete account, from the first edition of Altai-Himalaya.",
+   "source": "Nicholas Roerich, Altai-Himalaya (Nueva York, 1929), pp. 361 y 362",
+   "source_en": "Nicholas Roerich, Altai-Himalaya (New York, 1929), pp. 361 and 362",
+   "license": "Dominio público · impreso en EE. UU. en 1929"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/roerich-kukunor-1927-libros.pdf",
+   "type": "pdf",
+   "title": "El suceso en dos libros de Roerich (en inglés)",
+   "title_en": "The event in two of Roerich's books",
+   "description": "Las páginas en que Roerich contó dos veces el suceso. Las cuatro primeras son la portada, los derechos y las páginas 361 y 362 de Altai-Himalaya. Las otras dos imágenes recogen las páginas 148 a 151 de Heart of Asia, donde un lama pregunta si es un globo blanco o un aeroplano.",
+   "description_en": "The pages in which Roerich told the story twice. The first four are the title page, the copyright page and pages 361 and 362 of Altai-Himalaya. The other two images show pages 148 to 151 of Heart of Asia, where a lama asks whether it is a white balloon or an airplane.",
+   "source": "Altai-Himalaya (Frederick A. Stokes, Nueva York, 1929) y Heart of Asia (Roerich Museum Press, Nueva York, copyright de 1929)",
+   "source_en": "Altai-Himalaya (Frederick A. Stokes, New York, 1929) and Heart of Asia (Roerich Museum Press, New York, copyright 1929)",
+   "license": "Dominio público · impresos en EE. UU. con copyright de 1929"
+  }
+ ],
+ "whatHappened": "Nicholas Roerich era un pintor ruso conocido por sus decorados para el ballet, y también un místico. En abril de 1927 salió de Urga, la actual Ulán Bator, hacia el Tíbet, con su esposa Helena, su hijo George y una caravana de rusos, mongoles, buriatos y tibetanos. Ese verano acamparon seis semanas en el valle de Sharagol, a unos 2.700 metros de altitud. Allí levantaron un pequeño santuario budista dedicado a Shambhala, el reino oculto de la tradición tibetana.\n\nEl 5 de agosto por la mañana, unos hombres de la caravana señalaron un águila negra muy grande sobre el campamento. Siete personas se pusieron a mirarla. Otro hombre gritó que había algo mucho más arriba que el pájaro. «Todos vimos», escribió Roerich en el libro Altai-Himalaya, «algo grande y brillante que reflejaba el sol, como un óvalo enorme que se movía a gran velocidad».\n\nIba de norte a sur. Al cruzar el campamento cambió de rumbo, de sur a suroeste, y desapareció en el azul del cielo. Tuvieron tiempo de tomar los binoculares y distinguieron «una forma ovalada de superficie brillante», con un lado iluminado por el sol. Roerich no da duración, altura ni tamaño medido.\n\nEl médico de la expedición, Konstantin Riabinin, lo anotó en su propio diario, publicado en 1996. Un buriato llamado Tsultim miraba hacia el noreste. Al acercarse, los demás vieron a gran altura un objeto de un blanco vivo que se movía «rápida y suavemente» hacia el sur. Trajeron tres binoculares cuando ya se alejaba. Era redondeado y alargado, con luz en un costado.\n\nRiabinin atribuye el cambio de rumbo a otro testigo, «N. V.»: el coronel Nikolái Kordashevski, que se había unido a la caravana una semana antes. El diario del propio coronel dice que no podía llamarlo sino «aeróstato esférico». Le pareció, sin embargo, que giraba como si obedeciera a un timón, y no se parecía a ninguna nave que él conociera.\n\nEn el campamento se habló enseguida de un globo. Los buriatos supusieron que los chinos lo habían soltado. Riabinin lo descartó con una sonrisa: el lugar más cercano para lanzarlo era Suchow, a seis días de camino, y el viento soplaba «decididamente del oeste».\n\nA la mañana siguiente todos recibieron otra respuesta. Según Riabinin, se les dijo que había sido un aparato aéreo de la Hermandad, los maestros espirituales en los que creían los Roerich, que volvía al Tíbet tras cumplir un encargo. El origen está en un cuaderno de Helena Roerich, donde copiaba los mensajes que creía recibir de su maestro. En la entrada del 5 de agosto ella lamenta no haberlo visto. El maestro contesta que no había nada que ver: pasó muy alto, «simplemente como una piedra blanca».",
+ "whatHappened_en": "Nicholas Roerich was a Russian painter known for his ballet sets, and also a mystic. In April 1927 he left Urga, now Ulaanbaatar, for Tibet with his wife Helena, his son George and a caravan of Russians, Mongols, Buryats and Tibetans. That summer they camped for six weeks in the Sharagol Valley, at about 9,000 feet. There they built a small Buddhist shrine dedicated to Shambhala, the hidden kingdom of Tibetan tradition.\n\nOn the morning of August 5, some of the caravan men pointed out a very large black eagle above the camp. Seven people began to watch it. Another man shouted that there was something far above the bird. \"We all saw,\" Roerich wrote in his book Altai-Himalaya, \"something big and shiny reflecting the sun, like a huge oval moving at great speed.\"\n\nIt was going from north to south. As it crossed the camp it changed course, from south to southwest, and vanished into the blue sky. They had time to get their field glasses and made out \"an oval form with shiny surface,\" with one side lit by the sun. Roerich gives no duration, height or measured size.\n\nThe expedition's doctor, Konstantin Riabinin, recorded it in his own diary, published in 1996. A Buryat named Tsultim was looking toward the northeast. When the others came up to him, they saw a bright white object at a great height, moving \"quickly and smoothly\" south. Three pairs of field glasses were brought when it was already moving away. It was rounded and elongated, with light on one side.\n\nRiabinin credits the change of course to another witness, \"N. V.\": Colonel Nikolai Kordashevsky, who had joined the caravan a week earlier. The colonel's own diary says he could only call it a \"spherical aerostat,\" meaning a balloon. Yet it seemed to him to turn as if it were obeying a rudder, and it looked like no aircraft he knew.\n\nThe camp talked of a balloon at once. The Buryats supposed the Chinese had released it. Riabinin dismissed that with a smile: the nearest place to launch one was Suchow, six days' travel away, and the wind was \"definitely westerly.\"\n\nThe next morning everyone was given a different answer. According to Riabinin, they were told it had been an aircraft of the Brotherhood, the spiritual masters the Roerichs believed in, returning to Tibet after an errand. The source is a notebook kept by Helena Roerich, in which she copied down messages she believed came from her teacher. In the entry for August 5 she regrets not having seen it. The teacher replies that there was nothing to see: it passed very high, \"simply like a white stone.\"",
+ "whyMatters": "El relato se publicó en 1929, casi veinte años antes de que existiera la expresión «platillo volante», y por eso aparece en muchas listas de avistamientos antiguos. Su apoyo es mejor de lo habitual: tres participantes dejaron versión escrita. Pero los siete miraban juntos desde el mismo sitio, así que forman un solo testimonio, sin fotografía.\n\nLa explicación más citada es un globo meteorológico. La defendió el ufólogo Leon Davidson, y la recuperó en 2010 el escritor británico Mark Pilkington. El explorador sueco Sven Hedin cruzaba entonces el norte de China, y su meteorólogo, Waldemar Haude, soltaba un globo cada mañana. Hedin cuenta que unos mongoles se quedaron mudos ante una de esas bolas brillantes, hasta que solo se pudo seguir con binoculares.\n\nEl libro de Hedin sobre su expedición permite poner a prueba la idea. Anota que el globo del 5 de agosto de 1927 subió a 13.000 metros. Ese día su campamento quedaba al este, a unos 1.100 kilómetros del de Roerich, según un cálculo hecho para este caso con la situación aproximada de los dos. Era de goma amarilla o roja y medía entre 75 centímetros y 1,2 metros. El de aquella mañana no pudo recorrer esa distancia en unas horas.\n\nUno de días anteriores tampoco encaja bien: habría tenido que avanzar hacia el oeste, contra el viento que anotó Riabinin, sin reventar. El investigador Brad Sparks ya rechazaba la hipótesis en 2007 por el tamaño y la distancia. Eso debilita el globo de Hedin, no el parecido con un globo. Un objeto claro, redondeado y muy alto, que vira al entrar en otra capa de aire, se comporta como uno. Falta saber quién lo habría soltado.\n\nRoerich lo fue cambiando al contarlo. En Heart of Asia, la frase sobre el globo es la pregunta de un lama: «¿Qué es eso? ¿Un globo blanco? ¿Un aeroplano?». Allí lo sigue todo el campamento, el águila es un buitre y los lamas susurran «¡La señal de Shambhala!». Su edición rusa habla de un «aparato» y de una energía misteriosa, ideas que vienen del cuaderno de su esposa. Su hijo George, que describió el mismo campamento con detalle en su libro de 1931, no menciona el objeto.\n\nTambién circula una fecha falsa. El informe The UFO Evidence, del grupo civil NICAP (1964), lo situó en el Himalaya en 1926, y otros libros lo copiaron. Los diarios y el itinerario de la caravana dan 1927, y el valle está muy al norte del Himalaya.",
+ "whyMatters_en": "The account was published in 1929, almost twenty years before the phrase \"flying saucer\" existed, and so it appears in many lists of early sightings. Its support is better than usual: three participants left written versions. But the seven were watching together from the same spot, so they amount to a single testimony, with no photograph.\n\nThe most cited explanation is a weather balloon. The ufologist Leon Davidson argued for it, and the British writer Mark Pilkington revived it in 2010. The Swedish explorer Sven Hedin was crossing northern China at the time, and his meteorologist, Waldemar Haude, released a balloon every morning. Hedin says some Mongols stood speechless before one of those bright balls, until it could be followed only with field glasses.\n\nHedin's book on his expedition makes it possible to test the idea. He notes that the balloon of August 5, 1927, rose to 13,000 meters. That day his camp was to the east, about 700 miles from Roerich's, by a calculation made for this case from the approximate position of both. His balloons were yellow or red rubber, 2.5 to 4 feet across. That morning's balloon could not have covered the distance in a few hours.\n\nOne from an earlier day is not a good fit either: it would have had to travel west, against the wind Riabinin recorded, without bursting. The researcher Brad Sparks had already rejected the theory in 2007 on grounds of size and distance. That weakens Hedin's balloon, but not the resemblance to a balloon. A pale, rounded object, very high, that turns as it enters another layer of air is behaving like one. What is missing is anyone who could have released it.\n\nRoerich's telling changed over time. In Heart of Asia, the line about the balloon is a lama's question: \"What is that? A white balloon? An aeroplane?\" There the whole camp follows it, the eagle is a vulture and the lamas whisper \"The Sign of Shambhala!\" His Russian edition speaks of an \"apparatus\" and a mysterious energy, ideas that come from his wife's notebook. His son George, who described the same camp in detail in his 1931 book, does not mention the object.\n\nA wrong date is also in circulation. The UFO Evidence, a 1964 report by the civilian group NICAP, placed it in the Himalayas in 1926, and other books copied it. The diaries and the caravan's itinerary give 1927, and the valley lies far to the north of the Himalayas.",
+ "evidence": [
+  "Roerich: «something big and shiny reflecting the sun, like a huge oval moving at great speed» («algo grande y brillante que reflejaba el sol, como un óvalo enorme que se movía a gran velocidad»; Altai-Himalaya, p. 361).",
+  "Hora: Altai-Himalaya en inglés dice «about half-past nine» (hacia las nueve y media); el diario de Riabinin y la edición rusa dicen las diez y media.",
+  "Rumbo: de norte a sur y luego al suroeste, según Altai-Himalaya; del noreste al sur y luego al suroeste, según Heart of Asia (pp. 149 y 150). Riabinin escribe que iba hacia el sur y que giró «en cierto ángulo», según N. V.",
+  "Testigos: Roerich y Riabinin cuentan siete personas. El cuaderno de Helena Roerich dice que ella no lo vio.",
+  "Kordashevski, citado por los editores del cuaderno de Helena Roerich: «cambió de rumbo obedeciendo al giro exacto de un timón» y «por su construcción no se parecía a ninguna nave aérea conocida por mí» (N. Dekroa, 2000, p. 81; en ruso).",
+  "Globos de Hedin: «The morning's pilot-balloon had risen to 13,000 meters» («el globo piloto de la mañana había subido a 13.000 metros»), 5 de agosto de 1927, campamento XIII, junto al Hailutain-gol (History of the Expedition in Asia, tomo I, p. 115).",
+  "Tamaño y color: 75 y 120 centímetros, goma amarilla o roja; ni los mayores se distinguían bien por encima de 15 kilómetros (p. 97).",
+  "George Roerich narra la crecida del 28 de julio, la visita del lama del 7 de agosto y la del funcionario chino del 9 (Trails to Inmost Asia, 1931, pp. 243–247). El objeto del día 5 no aparece en esas páginas."
+ ],
+ "evidence_en": [
+  "Roerich: \"something big and shiny reflecting the sun, like a huge oval moving at great speed\" (Altai-Himalaya, p. 361).",
+  "Time: the English Altai-Himalaya says \"about half-past nine\"; Riabinin's diary and the Russian edition say half past ten.",
+  "Course: north to south and then southwest, according to Altai-Himalaya; northeast to south and then southwest, according to Heart of Asia (pp. 149 and 150). Riabinin writes that it was heading south and that it turned \"at a certain angle,\" according to N. V.",
+  "Witnesses: Roerich and Riabinin count seven people. Helena Roerich's notebook says she did not see it.",
+  "Kordashevsky, quoted by the editors of Helena Roerich's notebook: it \"changed course, obeying the precise turn of a rudder\" and \"in its construction did not resemble any aircraft known to me\" (N. Dekroa, 2000, p. 81; in Russian).",
+  "Hedin's balloons: \"The morning's pilot-balloon had risen to 13,000 meters,\" August 5, 1927, Camp XIII, by the Hailutain-gol (History of the Expedition in Asia, Part I, p. 115).",
+  "Size and color: 75 and 120 centimeters (2.5 and 4 ft), yellow or red rubber; even the largest could not be seen distinctly above 15 kilometers (p. 97).",
+  "George Roerich describes the flood of July 28, the lama's visit on August 7 and the Chinese official's on August 9 (Trails to Inmost Asia, 1931, pp. 243–247). The object of August 5 does not appear in those pages."
+ ],
+ "sources": [
+  {
+   "name": "Nicholas Roerich, Altai-Himalaya (Nueva York, 1929), pp. 361 y 362",
+   "name_en": "Nicholas Roerich, Altai-Himalaya (New York, 1929), pp. 361 and 362",
+   "url": "https://archive.org/details/altaihimalayatra00roer",
+   "note": "Las citas en español están traducidas para este caso.",
+   "note_en": "First published account of the sighting."
+  },
+  {
+   "name": "Nicholas Roerich, Heart of Asia (Nueva York, copyright de 1929), pp. 149 y 150",
+   "name_en": "Nicholas Roerich, Heart of Asia (New York, copyright 1929), pp. 149 and 150",
+   "url": "https://archive.org/details/1930N.Roerich.HeartOfAsia",
+   "note": "Segunda versión, dentro de un texto sobre Shambhala y sin fecha.",
+   "note_en": "Second version, undated, inside a text about Shambhala."
+  },
+  {
+   "name": "N. K. Roerich, Altai-Himalaya, edición rusa, capítulo «Mongolia»",
+   "name_en": "N. K. Roerich, Altai-Himalaya, Russian edition, chapter \"Mongolia\"",
+   "url": "https://roerich-lib.ru/n-k-rerikh/altaj-gimalai/1809-xi-mongoliya",
+   "note": "Habla de un «aparato esférico» y da las diez y media.",
+   "note_en": "Speaks of a \"spherical apparatus\" and gives half past ten."
+  },
+  {
+   "name": "K. N. Riabinin, Развенчанный Тибет (El Tíbet desenmascarado), Amrita-Ural, 1996, entradas del 5 y 6 de agosto de 1927",
+   "name_en": "K. N. Riabinin, Развенчанный Тибет (Tibet Unmasked), Amrita-Ural, 1996, entries for August 5 and 6, 1927",
+   "url": "http://svitk.ru/004_book_book/10b/2250_ryabin-razvenhanniy_tibet.php",
+   "note": "Diario del médico, en ruso.",
+   "note_en": "The doctor's diary, in Russian."
+  },
+  {
+   "name": "Helena Roerich, cuaderno 24, entrada del 5 de agosto de 1927 y nota 44 de los editores",
+   "name_en": "Helena Roerich, notebook 24, entry for August 5, 1927, and editors' note 44",
+   "url": "https://lebendige-ethik.net/index.php/biblioteka/dnevniki-e-i-rerikh/194-tetrad-24-30-03-1927-25-11-1927",
+   "note": "En ruso. La nota cita el diario de Kordashevski, publicado con el seudónimo N. Dekroa.",
+   "note_en": "In Russian. The note quotes Kordashevsky's diary, published under the pen name N. Dekroa."
+  },
+  {
+   "name": "George N. Roerich, Trails to Inmost Asia (1931), pp. 243–247",
+   "url": "https://archive.org/details/in.ernet.dli.2015.43990",
+   "note": "Describe el valle, el campamento y los sucesos de esas semanas.",
+   "note_en": "Describes the valley, the camp and the events of those weeks."
+  },
+  {
+   "name": "Sven Hedin, History of the Expedition in Asia 1927–1935, tomo I (1943), pp. 97 y 115",
+   "name_en": "Sven Hedin, History of the Expedition in Asia 1927–1935, Part I (1943), pp. 97 and 115",
+   "url": "https://archive.org/details/dokumen.pub_history-of-the-expedition-in-asia-1927-1935-part-i-1927-1928",
+   "note": "Tamaño, horario y alturas de los globos.",
+   "note_en": "Size, schedule and heights of the balloons."
+  },
+  {
+   "name": "Sven Hedin, Across the Gobi Desert",
+   "url": "https://archive.org/details/across-the-gobi-desert",
+   "note": "La escena de los mongoles que miran el globo.",
+   "note_en": "The scene of the Mongols watching the balloon."
+  },
+  {
+   "name": "Mark Pilkington, «Nicholas Roerich's UFO», Mirage Men (16 de septiembre de 2010)",
+   "name_en": "Mark Pilkington, \"Nicholas Roerich's UFO,\" Mirage Men (September 16, 2010)",
+   "url": "https://miragemen.wordpress.com/2010/09/16/nicholas-roerichs-ufo/",
+   "note": "Defiende el globo de Hedin y cita a Leon Davidson.",
+   "note_en": "Argues for Hedin's balloon and cites Leon Davidson."
+  },
+  {
+   "name": "Brad Sparks, análisis del caso Roerich, NICAP (5 de enero de 2007)",
+   "name_en": "Brad Sparks, analysis of the Roerich case, NICAP (January 5, 2007)",
+   "url": "http://www.nicap.org/270805himalayasdir.htm",
+   "note": "Rechaza el globo de Hedin y corrige la fecha de 1926.",
+   "note_en": "Rejects Hedin's balloon and corrects the 1926 date."
+  },
+  {
+   "name": "NICAP, The UFO Evidence (1964), copia de la sala de lectura de la CIA",
+   "name_en": "NICAP, The UFO Evidence (1964), copy in the CIA reading room",
+   "url": "https://archive.org/details/CIA-RDP81R00560R000100010001-0",
+   "note": "Da la fecha equivocada de 1926 y el Himalaya.",
+   "note_en": "Gives the wrong date of 1926 and the Himalayas."
+  }
+ ],
+ "classBasis": {
+  "es": "Mark Pilkington, que cita a Leon Davidson, considera que un globo perdido de la expedición de Hedin es la explicación más sencilla. Los propios testigos hablaron de un aeróstato, y Kordashevski dijo que no podía llamarlo de otro modo. En contra: ese día Hedin estaba a unos 1.100 km, el viento anotado era del oeste y no se conoce quién pudo lanzar otro. La clase descansa en la descripción (claro, redondeado, muy alto, con un viraje) y no en un lanzamiento identificado.",
+  "en": "Mark Pilkington, citing Leon Davidson, considers a stray balloon from Hedin's expedition the simplest explanation. The witnesses themselves spoke of an aerostat, and Kordashevsky said he could call it nothing else. Against: Hedin was about 700 miles away that day, the recorded wind was westerly, and no one else is known who could have launched one. The class rests on the description (pale, rounded, very high, with a turn), not on an identified launch.",
+  "source": "Mark Pilkington, «Nicholas Roerich's UFO», Mirage Men (16 de septiembre de 2010)",
+  "source_en": "Mark Pilkington, \"Nicholas Roerich's UFO,\" Mirage Men (September 16, 2010)",
+  "url": "https://miragemen.wordpress.com/2010/09/16/nicholas-roerichs-ufo/"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

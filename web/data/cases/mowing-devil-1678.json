@@ -1,0 +1,151 @@
+{
+ "id": "mowing-devil-1678",
+ "num": 933,
+ "name": "El diablo segador · el panfleto del campo de avena",
+ "name_en": "The Mowing-Devil · the pamphlet about a field of oats",
+ "seoTitle": "El diablo segador de 1678, ¿primer círculo de cultivo?",
+ "seoTitle_en": "The Mowing-Devil of 1678: the first crop circle?",
+ "seoDescription": "Un panfleto inglés de 1678 muestra al diablo segando avena en círculos. Se cita como el primer círculo de las cosechas, pero cuenta un cuento moral y habla de siega.",
+ "seoDescription_en": "An English pamphlet of 1678 shows the devil mowing oats in circles. It is cited as the first crop circle, but it tells a moral tale and describes cutting, not flattening.",
+ "year_start": 1678,
+ "country": "GB",
+ "country_name": "Reino Unido",
+ "flag": "🇬🇧",
+ "location": {
+  "lat": 51.81,
+  "lng": -0.24,
+  "place": "Hertfordshire, Inglaterra (lugar exacto sin indicar)",
+  "place_en": "Hertfordshire, England (exact place not given)",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "folclore",
+ "posterior": {
+  "mundano_natural": 0.92,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.07
+ },
+ "probability": 8,
+ "summary": "Un panfleto inglés de agosto de 1678 cuenta que un granjero de Hertfordshire juró que antes segaría su avena el diablo que un jornalero caro. Esa noche el campo pareció arder y por la mañana estaba segado en círculos. Desde 1989 se cita como el primer círculo de las cosechas. Pero el texto habla de avena cortada, no aplastada, y no da nombres ni lugar. El folclorista W. B. Gerish lo consideró un cuento inventado para dar una lección moral.",
+ "summary_en": "An English pamphlet of August 1678 tells how a Hertfordshire farmer swore the devil would mow his oats before an expensive laborer did. That night the field seemed to be on fire, and by morning it had been mowed in circles. Since 1989 it has been cited as the first crop circle. But the text speaks of oats that were cut, not flattened, and gives no names or place. The folklorist W. B. Gerish judged it an invented tale with a moral.",
+ "patterns": [
+  "8p"
+ ],
+ "category": "crop_circle",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/mowing-devil-1678-portada.jpg",
+   "type": "image",
+   "title": "El grabado del diablo segador",
+   "title_en": "The woodcut of the mowing devil",
+   "description": "El diablo siega la avena entre llamas, en la primera página del panfleto.",
+   "description_en": "The devil mows the oats among flames, on the first page of the pamphlet.",
+   "source": "The Mowing-Devil: Or, Strange News out of Hartford-shire (1678), Early English Books",
+   "license": "Dominio público · impreso de 1678"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/mowing-devil-1678-panfleto.pdf",
+   "type": "pdf",
+   "title": "El panfleto completo (en inglés)",
+   "title_en": "The complete pamphlet",
+   "description": "La portada con el grabado y las cinco páginas de texto. La siega en «círculos redondos» está en la página 5.",
+   "description_en": "The title page with the woodcut and the five pages of text. The mowing in \"round Circles\" is on page 5.",
+   "source": "The Mowing-Devil: Or, Strange News out of Hartford-shire (1678), Early English Books",
+   "license": "Dominio público · impreso de 1678"
+  }
+ ],
+ "whatHappened": "El panfleto se titula The Mowing-Devil: Or, Strange News out of Hartford-shire, «El diablo segador, o noticias extrañas de Hertfordshire», un condado al norte de Londres. Tiene una portada con un grabado y cinco páginas de texto. No lleva autor ni impresor. La fecha que aparece en la portada, 22 de agosto de 1678, es la de la licencia para imprimirlo, no la del suceso. El relato dice solo que ocurrió en ese mismo mes.\n\nUn granjero rico tenía madura una pequeña parcela de avena, de acre y medio, unos 6.000 metros cuadrados. Llamó a un vecino pobre que trabajaba en las cosechas y discutieron el precio. El segador pidió bastante y el granjero ofreció mucho menos. Por miedo a perder otros encargos, el segador corrió tras él y le propuso una tarifa más baja que cualquiera de ese año. El granjero, irritado, contestó que antes segaría su avena el mismo diablo.\n\n«Esa misma noche», sigue el texto, varios caminantes vieron el campo «todo en llamas» durante un rato, con gran espanto. Por la mañana fueron a contárselo al dueño. El granjero acudió convencido de que el fuego había devorado la cosecha. Encontró otra cosa: la avena estaba «cortada y lista para recoger».\n\nEl panfleto lo explica así: «como si el diablo hubiera querido mostrar su destreza en la labranza y desdeñara segar de la manera habitual, la cortó en círculos redondos y colocó cada paja con tal exactitud» que a un hombre le habría llevado más de una vida hacer lo de esa noche. El dueño, termina, todavía tenía miedo de retirarla.\n\nNadie dice haber visto al diablo. Aparece en el grabado, pequeño y negro, con una guadaña, en medio de una espiral ovalada de avena tumbada y rodeado de llamas. El texto tampoco menciona luces en el cielo, ruidos ni objetos voladores. No nombra al granjero, al segador, a los caminantes ni al pueblo.",
+ "whatHappened_en": "The pamphlet is titled The Mowing-Devil: Or, Strange News out of Hartford-shire, meaning Hertfordshire, a county north of London. It has a title page with a woodcut and five pages of text. It names no author or printer. The date on the title page, August 22, 1678, is that of the license to print it, not of the event. The story says only that it happened that same month.\n\nA rich farmer had a small crop of oats ready to cut, an acre and a half. He sent for a poor neighbor who worked at harvest time, and they argued over the price. The mower asked a good deal and the farmer offered much less. Afraid of losing other work, the mower ran after him and proposed a lower rate than any he had charged that year. The irritated farmer replied that the devil himself would mow his oats first.\n\n\"That same night,\" the text goes on, several passersby saw the field \"all on a Flame\" for some time, to their great alarm. In the morning they went to tell the owner. The farmer set out convinced that fire had devoured the crop. He found something else: the oats were \"Cut down ready to his hands.\"\n\nThe pamphlet puts it this way: \"as if the Devil had a mind to shew his dexterity in the art of Husbandry, and scorn'd to mow them after the usual manner, he cut them in round Circles, and plac't every straw with that exactness\" that it would have taken any man more than an age to do what was done that night. The owner, it ends, was still afraid to remove them.\n\nNobody claims to have seen the devil. He appears in the woodcut, small and black, with a scythe, in the middle of an oval spiral of fallen oats and surrounded by flames. Nor does the text mention lights in the sky, noises or flying objects. It does not name the farmer, the mower, the passersby or the village.",
+ "whyMatters": "El panfleto pasó más de tres siglos como una curiosidad local. Un libro sobre Hertfordshire de 1898 lo resumió y lamentó que faltaran el nombre del granjero y el sitio. El folclorista W. B. Gerish, que lo reprodujo a comienzos del siglo XX, fue tajante: la historia era «puramente imaginaria» y se escribió para enseñar que no se debe decir con ira lo que luego se puede lamentar.\n\nSu segunda vida empezó en agosto de 1989, en plena moda de los círculos en los cultivos del sur de Inglaterra. Betty Puttick, historiadora local, avisó a la ufóloga Jenny Randles de que recordaba ese grabado. En octubre, Bob Skinner lo encontró por su cuenta en un libro viejo de un mercado de antigüedades. Randles lo publicó en enero de 1990 como posible círculo del siglo XVII, aunque advirtió que podía ser una fantasía y citó el juicio de Gerish.\n\nEl parecido depende sobre todo del dibujo. Los círculos modernos tienen los tallos doblados y aplastados contra el suelo. Aquí el diablo lleva una guadaña y el texto repite que la avena fue segada. Lo señaló entonces incluso Colin Andrews, uno de los principales defensores del misterio, según la recopilación del ufólogo francés Patrick Gross.\n\nEl texto explica mejor su propósito. Empieza con un argumento religioso: si hay diablos hay infierno, si hay infierno hay cielo, y por tanto Dios. Dedica una página a reprender al rico que desprecia al pobre. El blog de historia Mercurius Politicus lo leyó en 2008 como una defensa del jornal justo, y sugirió que, si el fuego fue real, quizá lo prendieron el segador o los suyos. Es una conjetura: el panfleto no acusa a nadie.\n\nEra además un género popular. En la Inglaterra del siglo XVII se vendían en la calle relatos «verdaderos» de tormentas, apariciones y prodigios, leídos a menudo como avisos de Dios. Otro de 1679, Strange News from Lemster, anunciaba una mano y un brazo que salieron de la tierra y subieron al cielo. Ese año se reimprimió la historia del segador junto a la de una joven poseída por demonios.\n\nLas versiones modernas añadieron lo que faltaba. Gross recoge que Andrews y Stephen Spignesi hablaron de un demonio en llamas bajado del cielo, y que Lucy Pringle mencionó visiones y sonidos extraños. Nada de eso está en las cinco páginas. El origen comprobado de muchos círculos modernos es otro: los hicieron a mano Doug Bower y Dave Chorley, que lo confesaron en 1991 [[bower-chorley-crop-circles-1991]].",
+ "whyMatters_en": "For more than three centuries the pamphlet was a local curiosity. An 1898 book on Hertfordshire summarized it and regretted that the farmer's name and the location were missing. The folklorist W. B. Gerish, who reproduced it in the early 20th century, was blunt: the story was \"purely imaginary\" and was written to teach people not to say in anger what they might later regret.\n\nIts second life began in August 1989, at the height of the crop circle craze in southern England. Betty Puttick, a local historian, told the ufologist Jenny Randles that she remembered the woodcut. In October Bob Skinner came across it independently in an old book at an antiques market. Randles published it in January 1990 as a possible 17th-century circle, though she warned that it could be a fantasy and quoted Gerish's verdict.\n\nThe resemblance rests mostly on the picture. In modern circles the stalks are bent and pressed flat to the ground. Here the devil carries a scythe, and the text repeats that the oats were mowed. Even Colin Andrews, a leading champion of the mystery, pointed that out at the time, according to a compilation by the French ufologist Patrick Gross.\n\nThe text is a better guide to its purpose. It opens with a religious argument: if there are devils there is a hell, if there is a hell there is a heaven, and therefore a God. It spends a page scolding the rich man who despises the poor one. In 2008 the history blog Mercurius Politicus read it as a defense of fair wages, and suggested that, if the fire was real, the mower or his friends may have set it. That is a guess: the pamphlet accuses no one.\n\nIt also belonged to a popular genre. In 17th-century England \"true\" accounts of storms, apparitions and prodigies were sold in the street, and often read as warnings from God. Another from 1679, Strange News from Lemster, advertised a hand and an arm that rose out of the earth and up to the sky. That year the mower's story was reprinted alongside one about a young woman possessed by devils.\n\nModern versions supplied what was missing. Gross notes that Andrews and Stephen Spignesi spoke of a blazing demon that came down from the sky, and that Lucy Pringle mentioned visions and strange sounds. None of that is in the five pages. The proven origin of many modern circles is different: Doug Bower and Dave Chorley made them by hand, as they confessed in 1991 [[bower-chorley-crop-circles-1991]].",
+ "evidence": [
+  "Portada: «that very Night, the Crop of Oats shew'd as if it had been all of a Flame; but next Morning appear'd so neatly Mow'd by the Devil, or some Infernal Spirit, that no Mortal Man was able to do the like» («esa misma noche la avena pareció toda en llamas, pero a la mañana siguiente apareció tan bien segada por el diablo, o algún espíritu infernal, que ningún mortal habría podido hacer algo igual»).",
+  "Página 5: «he cut them in round Circles, and plac't every straw with that exactness» («la cortó en círculos redondos y colocó cada paja con esa exactitud»).",
+  "Testigos: «several Passengers» («varios caminantes»), sin nombre ni número (p. 4).",
+  "Fecha: «Licensed, August 22th. 1678» en la portada; «within the compass of this present Month of August» («en el curso de este mes de agosto») en la página 2.",
+  "Bygone Hertfordshire (1898): «unfortunately neither the name of the farmer nor the exact locality is recorded» («por desgracia no constan ni el nombre del granjero ni el lugar exacto»; p. 216).",
+  "Gerish: «The whole story is, of course, purely imaginary, and was simply written to point a moral» («toda la historia es, por supuesto, puramente imaginaria, y se escribió solo para dar una lección»; citado por Randles, UFO Times n.º 5, p. 32).",
+  "Reimpresión: Strange Newes, out of Hartford-shire and Kent (Londres, 1679) repite el texto junto a «A True Narrative of a Young Maid who was possest with several Devils» («relato verdadero de una joven poseída por varios diablos»)."
+ ],
+ "evidence_en": [
+  "Title page: \"that very Night, the Crop of Oats shew'd as if it had been all of a Flame; but next Morning appear'd so neatly Mow'd by the Devil, or some Infernal Spirit, that no Mortal Man was able to do the like.\"",
+  "Page 5: \"he cut them in round Circles, and plac't every straw with that exactness.\"",
+  "Witnesses: \"several Passengers,\" meaning passersby, with no names or number (p. 4).",
+  "Date: \"Licensed, August 22th. 1678\" on the title page; \"within the compass of this present Month of August\" on page 2.",
+  "Bygone Hertfordshire (1898): \"unfortunately neither the name of the farmer nor the exact locality is recorded\" (p. 216).",
+  "Gerish: \"The whole story is, of course, purely imaginary, and was simply written to point a moral\" (quoted by Randles, UFO Times No. 5, p. 32).",
+  "Reprint: Strange Newes, out of Hartford-shire and Kent (London, 1679) repeats the text alongside \"A True Narrative of a Young Maid who was possest with several Devils.\""
+ ],
+ "sources": [
+  {
+   "name": "The Mowing-Devil: Or, Strange News out of Hartford-shire (1678), Early English Books",
+   "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-mowing-devil_1678",
+   "note": "El panfleto completo. Las citas en español están traducidas para este caso.",
+   "note_en": "The complete pamphlet."
+  },
+  {
+   "name": "Strange Newes, out of Hartford-shire and Kent (Londres, 1679)",
+   "name_en": "Strange Newes, out of Hartford-shire and Kent (London, 1679)",
+   "url": "https://archive.org/details/per_witchcraft-in-europe-and-america_1679_936",
+   "note": "Repite la historia sin el grabado y dice que ocurrió «en agosto pasado». El ejemplar digitalizado parece una reedición facsimilar posterior.",
+   "note_en": "Repeats the story without the woodcut and dates it to \"August last past.\" The digitized copy appears to be a later facsimile reprint."
+  },
+  {
+   "name": "Lewis Evans, «Witchcraft in Hertfordshire», en William Andrews (ed.), Bygone Hertfordshire (1898), pp. 214–217",
+   "name_en": "Lewis Evans, \"Witchcraft in Hertfordshire,\" in William Andrews (ed.), Bygone Hertfordshire (1898), pp. 214–217",
+   "url": "https://archive.org/details/b24886506",
+   "note": "Resumen con una copia del grabado.",
+   "note_en": "Summary with a copy of the woodcut."
+  },
+  {
+   "name": "Jenny Randles, «The Hertfordshire “Mowing Devil” Woodcut», UFO Times n.º 5 (BUFORA, enero de 1990), pp. 30–32",
+   "name_en": "Jenny Randles, \"The Hertfordshire 'Mowing Devil' Woodcut,\" UFO Times No. 5 (BUFORA, January 1990), pp. 30–32",
+   "url": "https://archive.org/details/UFO_Times_No_05_Jan_1990",
+   "note": "Cuenta el redescubrimiento y cita a Gerish.",
+   "note_en": "Tells of the rediscovery and quotes Gerish."
+  },
+  {
+   "name": "Patrick Gross, «The Mowing Devil»",
+   "name_en": "Patrick Gross, \"The Mowing Devil\"",
+   "url": "https://ufologie.patrickgross.org/htm/mowingdevil.htm",
+   "note": "Recopila las ediciones y lo que añadieron los libros sobre círculos.",
+   "note_en": "Compiles the editions and what books on crop circles added."
+  },
+  {
+   "name": "«The Mowing-Devil», blog Mercurius Politicus (7 de junio de 2008)",
+   "name_en": "\"The Mowing-Devil,\" Mercurius Politicus blog (June 7, 2008)",
+   "url": "https://mercuriuspoliticus.wordpress.com/2008/06/07/the-mowing-devil/",
+   "note": "Lectura religiosa y social. Afirma que el texto no menciona círculos, pero la página 5 sí los menciona.",
+   "note_en": "Religious and social reading. It says the text does not mention circles, but page 5 does."
+  },
+  {
+   "name": "Erik Crnkovich, «Wonderful Weather», The Public Domain Review",
+   "name_en": "Erik Crnkovich, \"Wonderful Weather,\" The Public Domain Review",
+   "url": "https://publicdomainreview.org/essay/wonderful-weather/",
+   "note": "Sobre los panfletos de prodigios del siglo XVII.",
+   "note_en": "On 17th-century pamphlets about prodigies."
+  },
+  {
+   "name": "Strange News from Lemster in Herefordshire (Londres, 1679)",
+   "name_en": "Strange News from Lemster in Herefordshire (London, 1679)",
+   "url": "https://archive.org/details/bim_early-english-books-1641-1700_strange-news-from-lemste_1679",
+   "note": "Otro panfleto del mismo género.",
+   "note_en": "Another pamphlet of the same genre."
+  }
+ ],
+ "classBasis": {
+  "es": "El folclorista W. B. Gerish, citado por Jenny Randles: «Toda la historia es, por supuesto, puramente imaginaria, y se escribió solo para dar una lección, a saber, no decir nunca con ira lo que después pueda lamentarse». Lo apoyan la falta de nombres y de lugar, el sermón que ocupa buena parte del texto y el género al que pertenece. En contra, Randles admitía que detrás pudo haber un hecho real deformado. Nada en el panfleto permite comprobarlo.",
+  "en": "The folklorist W. B. Gerish, quoted by Jenny Randles: \"The whole story is, of course, purely imaginary, and was simply written to point a moral, viz, never to say in anger what might be afterwards a matter for regret.\" The lack of names and location, the sermon that fills much of the text and the genre it belongs to all support him. Against this, Randles allowed that a real event, later distorted, might lie behind it. Nothing in the pamphlet makes it possible to check.",
+  "source": "Jenny Randles, UFO Times n.º 5 (BUFORA, enero de 1990), p. 32, que cita a W. B. Gerish, Hertfordshire Folk Lore",
+  "source_en": "Jenny Randles, UFO Times No. 5 (BUFORA, January 1990), p. 32, quoting W. B. Gerish, Hertfordshire Folk Lore",
+  "url": "https://archive.org/details/UFO_Times_No_05_Jan_1990"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

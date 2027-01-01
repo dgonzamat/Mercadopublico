@@ -1,0 +1,184 @@
+{
+ "id": "falcon9-california-2017",
+ "num": 934,
+ "name": "Los Ángeles · la estela de un cohete Falcon 9 tomada por un ovni",
+ "name_en": "Los Angeles · a Falcon 9 rocket plume taken for a UFO",
+ "seoTitle": "Falcon 9 de 2017: la estela que Los Ángeles creyó un ovni",
+ "seoTitle_en": "Falcon 9 in 2017: the plume Los Angeles took for a UFO",
+ "seoDescription": "El 22 de diciembre de 2017, un cohete de SpaceX dejó una nube brillante sobre California y Arizona. Por qué brillaba, qué avisaron los bomberos y qué bromeó Musk.",
+ "seoDescription_en": "On December 22, 2017, a SpaceX rocket left a glowing cloud over California and Arizona. Why it shone, what firefighters announced and what Elon Musk joked.",
+ "year_start": 2017,
+ "country": "US",
+ "country_name": "Estados Unidos",
+ "flag": "🇺🇸",
+ "location": {
+  "lat": 34.05,
+  "lng": -118.24,
+  "place": "Los Ángeles y sur de California; también Phoenix, Arizona",
+  "place_en": "Los Angeles and Southern California; also Phoenix, Arizona",
+  "precision": "approx"
+ },
+ "tier": "S",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "espacial",
+ "objectDetail": "cohete_misil",
+ "posterior": {
+  "mundano_natural": 0.99,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.01
+ },
+ "probability": 1,
+ "summary": "Al anochecer del 22 de diciembre de 2017, una enorme nube luminosa con un punto brillante al frente cruzó el cielo del sur de California y se vio hasta en Phoenix, en Arizona. Muchos se preguntaron si era un ovni o un ataque. Era un cohete Falcon 9 de la empresa SpaceX, que había despegado a las 17:27 de la base Vandenberg, a la hora anunciada, con diez satélites de comunicaciones. En tierra ya oscurecía, pero la estela, mucho más alta, seguía recibiendo la luz del Sol. Trece minutos después del despegue, los bomberos de Los Ángeles avisaron de qué se trataba.",
+ "summary_en": "At nightfall on December 22, 2017, a huge glowing cloud with a bright point at its head crossed the sky over Southern California and was seen as far away as Phoenix, Arizona. Many people wondered whether it was a UFO or an attack. It was a Falcon 9 rocket of the company SpaceX, which had lifted off at 5:27 p.m. from Vandenberg Air Force Base, at the announced time, with ten communications satellites. It was getting dark on the ground, but the plume, much higher up, was still in sunlight. Thirteen minutes after liftoff, the Los Angeles Fire Department announced what it was.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "prueba",
+   "lead": true,
+   "src": "/pursue/falcon9-california-2017-portada.jpg",
+   "type": "image",
+   "title": "La estela del Falcon 9 vista desde California, el 22 de diciembre de 2017",
+   "title_en": "The Falcon 9 plume seen from California, December 22, 2017",
+   "description": "La estela del cohete, con la Luna creciente encima. Foto: Kevin Gill (CC BY 2.0).",
+   "description_en": "The rocket's plume, with the crescent Moon above it. Photo: Kevin Gill (CC BY 2.0).",
+   "source": "Kevin Gill, Wikimedia Commons y Flickr; reducida a 960 píxeles",
+   "source_en": "Kevin Gill, Wikimedia Commons and Flickr; reduced to 960 pixels",
+   "license": "CC BY 2.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Plume_from_SpaceX_Launch_of_Iridium-4_Falcon_9_Flight_46.jpg"
+  },
+  {
+   "role": "prueba",
+   "src": "/pursue/falcon9-california-2017-hawthorne.jpg",
+   "type": "image",
+   "title": "El vuelo completo desde la sede de SpaceX, en varias exposiciones",
+   "title_en": "The whole flight from SpaceX headquarters, in several exposures",
+   "description": "La línea roja de la derecha es el ascenso; al centro, la nube iluminada; a la izquierda, dos trazos que siguen por separado. SpaceX la publicó en su cuenta de Flickr con el nombre de la misión. El cohete de pie a la izquierda es una pieza en exhibición.",
+   "description_en": "The red line on the right is the climb; in the center, the sunlit cloud; on the left, two tracks that go on separately. SpaceX published it on its Flickr account under the mission's name. The rocket standing on the left is a display piece.",
+   "source": "SpaceX, «Iridium-4 Mission», 22 de diciembre de 2017",
+   "source_en": "SpaceX, \"Iridium-4 Mission,\" December 22, 2017",
+   "license": "CC0 1.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Iridium-4_Mission_(25557986177).jpg"
+  },
+  {
+   "role": "documento",
+   "src": "https://www.dvidshub.net/video/576834/spacex-falcon-9-iridium-4-launch",
+   "type": "link",
+   "title": "Video del despegue, de la Fuerza Aérea de EE. UU. (en inglés)",
+   "title_en": "U.S. Air Force video of the liftoff",
+   "description": "Un minuto de imágenes, con la hora del lanzamiento y el nombre de quien lo dirigió.",
+   "description_en": "One minute of footage, with the launch time and the name of the officer in command.",
+   "source": "DVIDS, video 576834, sargento mayor Kurt Villavicencio, 22 de diciembre de 2017",
+   "source_en": "DVIDS, video 576834, MSgt Kurt Villavicencio, December 22, 2017",
+   "license": "Dominio público · Fuerza Aérea de EE. UU."
+  }
+ ],
+ "whatHappened": "El lanzamiento no era un secreto. SpaceX, la empresa de cohetes de Elon Musk, había publicado un folleto con la hora exacta: las 17:27 del viernes 22 de diciembre de 2017, hora de California. Esa mañana la repitió en la red social Twitter, y un minuto antes del despegue volvió a avisar. El cohete, un Falcon 9, saldría de la base aérea Vandenberg, en la costa, a unos 230 kilómetros de Los Ángeles. Llevaba diez satélites para Iridium, una compañía de teléfonos por satélite.\n\nDespegó a la hora prevista. El catálogo del astrofísico Jonathan McDowell, que registra todos los lanzamientos espaciales, da las 17:27 y 34 segundos. El Sol se había puesto cerca de media hora antes. Según el folleto, a los dos minutos y 36 segundos se separó la primera etapa, la parte baja del cohete, y la segunda encendió su motor y siguió hacia el espacio.\n\nDesde Los Ángeles se vio subir un trazo que de pronto se abrió en un abanico blanco y azulado, con un punto brillante en la punta. Los autos se detuvieron en las autopistas para que la gente pudiera fotografiarlo, contó la agencia Associated Press. Hubo llamadas a los canales de televisión hasta en San Diego, a más de 320 kilómetros de la base, y el resplandor se vio desde Phoenix.\n\nMuchos no sabían del lanzamiento. En las redes se habló de un ovni, de una bomba nuclear y de Corea del Norte, que ese año había probado misiles de largo alcance. El periodista deportivo Jimmy Golen lo vio durante una visita a los estudios de Warner Bros., en Burbank. «La gente se preguntaba si tenía algo que ver con el cine, con la televisión o con un ovni», contó. Un medio en línea, BNO News, escribió que al menos 130 personas habían llamado al número de emergencias en una sola zona del condado, sin decir de dónde salía el dato.\n\nLa aclaración fue rápida. A las 17:40, el Departamento de Bomberos de Los Ángeles publicó un aviso «solo informativo»: la «luz misteriosa en el cielo» se debía, según los reportes, a un cohete lanzado desde Vandenberg para poner un satélite en el espacio. Tres minutos después, la oficina del sheriff del condado vecino de Ventura escribió que no había motivo de preocupación.\n\nMusk prefirió la broma. A las 18:50 publicó un video de la estela con seis palabras: «Nuclear alien UFO from North Korea», es decir, «ovni alienígena nuclear de Corea del Norte». La cantante Demi Lovato escribió en la misma red que no creía la «excusa» de SpaceX y que aquello era un ovni.",
+ "whatHappened_en": "The launch was no secret. SpaceX, Elon Musk's rocket company, had published a leaflet with the exact time: 5:27 p.m. Pacific time on Friday, December 22, 2017. That morning it repeated the time on Twitter, and it posted again one minute before liftoff. The rocket, a Falcon 9, would leave from Vandenberg Air Force Base, on the coast about 140 miles (230 km) from Los Angeles. It carried ten satellites for Iridium, a satellite phone company.\n\nIt lifted off on time. The catalog of astrophysicist Jonathan McDowell, which records every space launch, gives 5:27 and 34 seconds. The sun had set about half an hour before. According to the leaflet, at two minutes and 36 seconds the first stage, the lower part of the rocket, separated, and the second lit its engine and went on toward space.\n\nFrom Los Angeles people saw a climbing streak that suddenly opened into a white and bluish fan, with a bright point at the tip. Cars stopped on freeways so people could take pictures, the Associated Press reported. Calls came in to TV stations as far away as San Diego, more than 200 miles from the base, and the glow was seen from Phoenix.\n\nMany people did not know about the launch. On social media there was talk of a UFO, a nuclear bomb and North Korea, which had tested long-range missiles that year. Sports writer Jimmy Golen saw it while touring the Warner Bros. studios in Burbank. \"People were wondering if it had something to do with movies, or TV or a UFO,\" he said. An online outlet, BNO News, wrote that at least 130 people had called 911 in just one part of the county, without saying where the figure came from.\n\nThe explanation came quickly. At 5:40 p.m. the Los Angeles Fire Department published an \"information only\" notice: the \"mysterious light in the sky\" was reported to be the result of Vandenberg launching a rocket to put a satellite into space. Three minutes later, the sheriff's office of neighboring Ventura County wrote that there was no cause for concern.\n\nMusk preferred to joke. At 6:50 p.m. he posted a video of the plume with six words: \"Nuclear alien UFO from North Korea.\" The singer Demi Lovato wrote on the same network that she did not believe \"SpaceX's excuse\" and that the thing was a UFO.",
+ "whyMatters": "Pocos avistamientos masivos tienen una causa tan bien documentada. Hay un anuncio previo con la hora, un catálogo que la confirma, un video de la Fuerza Aérea y fotos de autores conocidos desde varios puntos. Todo coincide con lo que la gente vio. No hace falta ningún programa secreto: fue un vuelo comercial anunciado y transmitido en directo.\n\nEl efecto depende de la hora. Cuando un cohete sale poco después de la puesta del Sol, quien mira desde el suelo ya está a oscuras, pero a gran altura todavía es de día. Según un cálculo hecho para este caso con la hora del despegue y la posición del Sol, sobre Los Ángeles la luz llegaba aún a todo lo que estuviera por encima de unos 70 kilómetros. Allí arriba casi no hay aire, y el gas del motor se expande en una nube enorme. Un portavoz de SpaceX lo llamó «fenómeno crepuscular» al año siguiente. La revista digital Motherboard, que recogió el nombre, explicó que las partículas de la estela se condensan, se congelan y brillan porque aún les da el Sol. La NASA, que publicó una foto de aquella noche, lo dijo en pocas palabras: la estela brillaba tanto porque el Sol poniente la iluminaba desde atrás.\n\nTambién se entiende por qué parecía más de un objeto. La parte baja del cohete, ya separada, seguía su propio camino, y SpaceX no intentó recuperarla: la dejó caer al mar. Las fotos muestran un segundo punto de luz que se aparta del primero, y lo más probable es que fuera ella. En algunas aparece además la Luna creciente, que no tiene nada que ver.\n\nLa costa de California ofrece estos espectáculos desde hace décadas, porque de Vandenberg salen misiles de prueba y cohetes hacia el sur y el oeste. John Greenewald, creador del archivo de documentos oficiales The Black Vault, vio el de 2017 en persona y lo archivó como resuelto al día siguiente. Recordó que esos lanzamientos han causado muchos reportes de ovnis. En octubre de 2018 otro Falcon 9 repitió la escena sobre California.\n\nLa prisa también dejó errores. El medio local Patch, de Phoenix, explicó bien que era un cohete, pero añadió que llevaba una nave de la NASA. El catálogo de McDowell solo registra los diez satélites de Iridium y su soporte. El mismo efecto engañó en 2026 a vecinos de Sabah, en Malasia [[sabah-medusa-larga-marcha-2026]] y del este de la Rusia europea [[plesetsk-medusa-2026]].",
+ "whyMatters_en": "Few mass sightings have such a well-documented cause. There is an advance notice with the time, a catalog that confirms it, an Air Force video and photos by known authors from several places. All of it matches what people saw. No secret program is needed: it was a commercial flight, announced and broadcast live.\n\nThe effect depends on the hour. When a rocket leaves shortly after sunset, anyone watching from the ground is already in the dark, but high above it is still day. By a calculation made for this case from the time of liftoff and the position of the sun, over Los Angeles the light still reached everything above about 70 km (43 miles). There is almost no air up there, and the engine's gas spreads into an enormous cloud. A SpaceX spokesperson called it \"twilight phenomena\" the following year. Motherboard, the online magazine that reported the name, explained that particles in the exhaust condense, freeze and shine because the sun still reaches them. NASA, which published a photo from that night, put it briefly: the plume was so bright because it was backlit by the setting sun.\n\nIt is also clear why there seemed to be more than one object. The lower part of the rocket, now separated, went its own way, and SpaceX did not try to recover it: it was left to fall into the sea. The photos show a second point of light moving away from the first, most likely that stage. Some also include the crescent Moon, which has nothing to do with it.\n\nThe California coast has offered these displays for decades, because test missiles and rockets leave Vandenberg toward the south and west. John Greenewald, founder of The Black Vault, an archive of official documents, saw the 2017 one himself and filed it as solved the next day. He noted that such launches have caused many UFO reports. In October 2018 another Falcon 9 repeated the scene over California.\n\nHaste also left mistakes. The local outlet Patch, in Phoenix, explained correctly that it was a rocket, but added that it carried a NASA spacecraft. McDowell's catalog lists only the ten Iridium satellites and their dispenser. The same effect fooled people in 2026 in Sabah, Malaysia [[sabah-medusa-larga-marcha-2026]] and in the east of European Russia [[plesetsk-medusa-2026]].",
+ "evidence": [
+  "Folleto de SpaceX, diciembre de 2017: lanzamiento a las 17:27, hora del Pacífico, del 22 de diciembre (1:27 del 23 en hora universal), con diez satélites Iridium NEXT. La primera etapa no se recuperaría.",
+  "Catálogo GCAT de Jonathan McDowell, lanzamiento 2017-083: despegue a la 1:27:34, hora universal, desde la plataforma SLC-4E de Vandenberg.",
+  "Aviso de los bomberos de Los Ángeles, 17:40: «MYSTERIOUS LIGHT IN THE SKY IS REPORTED TO BE AS A RESULT OF VANDENBURG AIR FORCE BASE LAUNCHING ROCKET TO PUT SATELLITE INTO SPACE» («se informa de que la luz misteriosa en el cielo se debe a que la base aérea Vandenberg lanzó un cohete para poner un satélite en el espacio»).",
+  "Oficina del sheriff de Ventura, 17:43: «SpaceX rocket launch from Vandenberg was the flash you saw in the sky! No cause for concern» («¡el destello que vieron en el cielo era el lanzamiento de un cohete de SpaceX desde Vandenberg! No hay motivo de preocupación»).",
+  "Fuerza Aérea: confirma el despegue a las 17:27 desde Vandenberg. El coronel Michael S. Hough, jefe del Ala Espacial 30, dirigió el lanzamiento.",
+  "Mensaje de Elon Musk, 18:50: «Nuclear alien UFO from North Korea», con un video de la estela.",
+  "Foto astronómica del día de la NASA, 24 de diciembre de 2017: la estela se vio en partes del sur de California y Arizona, «backlit by the setting Sun» («iluminada desde atrás por el Sol poniente»)."
+ ],
+ "evidence_en": [
+  "SpaceX leaflet, December 2017: launch at 5:27 p.m. Pacific time on December 22 (1:27 UTC on December 23), with ten Iridium NEXT satellites. The first stage would not be recovered.",
+  "Jonathan McDowell's GCAT catalog, launch 2017-083: liftoff at 1:27:34 UTC from pad SLC-4E at Vandenberg.",
+  "Los Angeles Fire Department notice, 5:40 p.m.: \"MYSTERIOUS LIGHT IN THE SKY IS REPORTED TO BE AS A RESULT OF VANDENBURG AIR FORCE BASE LAUNCHING ROCKET TO PUT SATELLITE INTO SPACE.\"",
+  "Ventura County Sheriff's Office, 5:43 p.m.: \"SpaceX rocket launch from Vandenberg was the flash you saw in the sky! No cause for concern.\"",
+  "Air Force: confirms liftoff at 5:27 p.m. from Vandenberg. Colonel Michael S. Hough, 30th Space Wing commander, was the space launch commander.",
+  "Elon Musk's post, 6:50 p.m.: \"Nuclear alien UFO from North Korea,\" with a video of the plume.",
+  "NASA's Astronomy Picture of the Day, December 24, 2017: the plume was seen over parts of Southern California and Arizona, \"backlit by the setting Sun.\""
+ ],
+ "sources": [
+  {
+   "name": "SpaceX, folleto de la misión Iridium-4 (diciembre de 2017), copia de The Black Vault",
+   "name_en": "SpaceX, Iridium-4 mission press kit (December 2017), copy at The Black Vault",
+   "url": "https://www.theblackvault.com/casefiles/wp-content/uploads/2017/12/iridium4presskit.pdf",
+   "note": "Hora, carga y cronología del vuelo, escritas antes del lanzamiento.",
+   "note_en": "Time, payload and flight timeline, written before the launch."
+  },
+  {
+   "name": "Departamento de Bomberos de Los Ángeles, aviso a los medios del 22 de diciembre de 2017, 17:40",
+   "name_en": "Los Angeles Fire Department, Media Advisory of December 22, 2017, 5:40 p.m.",
+   "url": "https://www.lafd.org/alert/media-advisory-12222017"
+  },
+  {
+   "name": "Fuerza Aérea de EE. UU., «SpaceX Falcon 9 Iridium-4 Launch», DVIDS, video 576834",
+   "name_en": "U.S. Air Force, \"SpaceX Falcon 9 Iridium-4 Launch,\" DVIDS, video 576834",
+   "url": "https://www.dvidshub.net/video/576834/spacex-falcon-9-iridium-4-launch"
+  },
+  {
+   "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), lanzamiento 2017-083",
+   "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), launch 2017-083",
+   "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+   "note": "Hora del despegue; los objetos en órbita están en las tablas satcat y auxcat.",
+   "note_en": "Liftoff time; the objects in orbit are in the satcat and auxcat tables."
+  },
+  {
+   "name": "NASA, Astronomy Picture of the Day, «SpaceX Rocket Launch Plume over California» (24 de diciembre de 2017)",
+   "name_en": "NASA, Astronomy Picture of the Day, \"SpaceX Rocket Launch Plume over California\" (December 24, 2017)",
+   "url": "https://apod.nasa.gov/apod/ap171224.html"
+  },
+  {
+   "name": "Elon Musk, mensaje en Twitter (22 de diciembre de 2017, 18:50 en California)",
+   "name_en": "Elon Musk, post on Twitter (December 22, 2017, 6:50 p.m. in California)",
+   "url": "https://twitter.com/elonmusk/status/944399853316055040"
+  },
+  {
+   "name": "Oficina del sheriff de Ventura, mensaje en Twitter (22 de diciembre de 2017, 17:43)",
+   "name_en": "Ventura County Sheriff's Office, post on Twitter (December 22, 2017, 5:43 p.m.)",
+   "url": "https://twitter.com/VENTURASHERIFF/status/944382833975476224"
+  },
+  {
+   "name": "Associated Press, «Rocket lights sky as it carries satellites from California», The Salt Lake Tribune (23 de diciembre de 2017)",
+   "name_en": "Associated Press, \"Rocket lights sky as it carries satellites from California,\" The Salt Lake Tribune (December 23, 2017)",
+   "url": "https://www.sltrib.com/news/nation-world/2017/12/24/rocket-lights-sky-as-it-carries-satellites-from-california/",
+   "note": "Autopistas, San Diego, Phoenix y el testimonio de Jimmy Golen.",
+   "note_en": "Freeways, San Diego, Phoenix and Jimmy Golen's account."
+  },
+  {
+   "name": "David Mikkelson, «SpaceX Rocket Launch Baffles, Scares Southern California Residents», Snopes (24 de diciembre de 2017)",
+   "name_en": "David Mikkelson, \"SpaceX Rocket Launch Baffles, Scares Southern California Residents,\" Snopes (December 24, 2017)",
+   "url": "https://www.snopes.com/2017/12/24/spacex-rocket-launch-baffles-scares-southern-california-residents/",
+   "note": "Reúne los mensajes de testigos, de BNO News y de Demi Lovato.",
+   "note_en": "Collects the posts by witnesses, BNO News and Demi Lovato."
+  },
+  {
+   "name": "John Greenewald, «UFO Over Los Angeles, California, December 22, 2017 (Solved)», The Black Vault (23 de diciembre de 2017)",
+   "name_en": "John Greenewald, \"UFO Over Los Angeles, California, December 22, 2017 (Solved),\" The Black Vault (December 23, 2017)",
+   "url": "https://www.theblackvault.com/casefiles/ufo-los-angeles-california-december-22-2017-solved/"
+  },
+  {
+   "name": "«Why Do Some Rocket Launches Look Like UFOs?», Vice Motherboard (8 de octubre de 2018)",
+   "name_en": "\"Why Do Some Rocket Launches Look Like UFOs?\" Vice Motherboard (October 8, 2018)",
+   "url": "https://www.vice.com/en/article/what-is-the-twilight-phenomenon-spacex-rocket/",
+   "note": "Recoge el nombre del fenómeno de boca de un portavoz de SpaceX y lo explica, tras el lanzamiento de octubre de 2018.",
+   "note_en": "Gives the phenomenon's name from a SpaceX spokesperson and explains it, after the October 2018 launch."
+  },
+  {
+   "name": "Colin Miner, «Phoenix UFO Seen Friday Night Actually SpaceX Rocket», Patch (22 de diciembre de 2017)",
+   "name_en": "Colin Miner, \"Phoenix UFO Seen Friday Night Actually SpaceX Rocket,\" Patch (December 22, 2017)",
+   "url": "https://patch.com/arizona/phoenix/phoenix-ufo-seen-friday-night-actually-spacex-rocket",
+   "note": "Identifica el cohete, pero le atribuye por error una nave de la NASA.",
+   "note_en": "Identifies the rocket but wrongly gives it a NASA spacecraft."
+  }
+ ],
+ "classBasis": {
+  "es": "Los bomberos de Los Ángeles avisaron trece minutos después del despegue de que la «luz misteriosa» se debía a un cohete lanzado desde Vandenberg, y la oficina del sheriff de Ventura y la Fuerza Aérea lo confirmaron. La hora coincide con el folleto previo de SpaceX y con el catálogo de Jonathan McDowell. La NASA atribuyó el brillo de la estela a la luz del Sol poniente. No se conoce ningún dato que se oponga; quienes lo negaron en las redes no aportaron pruebas.",
+  "en": "Thirteen minutes after liftoff, the Los Angeles Fire Department announced that the \"mysterious light\" was due to a rocket launched from Vandenberg, and the Ventura County Sheriff's Office and the Air Force confirmed it. The time matches SpaceX's advance leaflet and Jonathan McDowell's catalog. NASA put the plume's brightness down to the light of the setting sun. There is no known evidence against it; those who denied it on social media offered no proof.",
+  "source": "Departamento de Bomberos de Los Ángeles, aviso a los medios del 22 de diciembre de 2017, 17:40",
+  "source_en": "Los Angeles Fire Department, Media Advisory of December 22, 2017, 5:40 p.m.",
+  "url": "https://www.lafd.org/alert/media-advisory-12222017"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

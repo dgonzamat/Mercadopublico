@@ -126,6 +126,10 @@
     { "id": "moha-moha", "group": "serpientes_marinas", "es": "Moha-moha", "en": "Moha-moha" },
     { "id": "serpiente-silver-lake", "group": "lacustres", "es": "Serpiente de Silver Lake", "en": "Silver Lake serpent" },
     { "id": "furia-infernal", "group": "invertebrados_misteriosos", "es": "Furia infernal (Furia infernalis)", "en": "Fury worm (Furia infernalis)" },
-    { "id": "megalonyx", "group": "supervivientes_fosiles", "es": "Megalonyx de Jefferson", "en": "Jefferson's megalonyx" }
+    { "id": "megalonyx", "group": "supervivientes_fosiles", "es": "Megalonyx de Jefferson", "en": "Jefferson's megalonyx" },
+    { "id": "hadas-cottingley", "group": "gente_pequena", "es": "Hadas de Cottingley", "en": "Cottingley Fairies" },
+    { "id": "hombres-murcielago-luna", "group": "extraterrestres", "es": "Hombres murciélago de la Luna (Vespertilio-homo)", "en": "Moon man-bats (Vespertilio-homo)" },
+    { "id": "proteo-cria-dragon", "group": "descubiertos", "es": "Proteo (la «cría de dragón» de Carniola)", "en": "Olm (Carniola's \"baby dragon\")" },
+    { "id": "nondescript-waterton", "group": "hominidos", "es": "Nondescript de Waterton", "en": "Waterton's Nondescript" }
   ]
 }
