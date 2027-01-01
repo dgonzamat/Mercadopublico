@@ -1,0 +1,158 @@
+{
+ "id": "hraschina-1751",
+ "num": 979,
+ "name": "Hrašćina · una bola de fuego deja caer dos trozos de hierro",
+ "name_en": "Hrašćina · a ball of fire drops two lumps of iron",
+ "seoTitle": "Hrašćina 1751: la bola de fuego que dejó caer hierro",
+ "seoTitle_en": "Hrašćina 1751: the fireball that dropped iron",
+ "seoDescription": "El 26 de mayo de 1751 una bola de fuego se partió sobre Hrašćina, en Croacia, y cayeron dos trozos de hierro. Siete vecinos declararon ante la Iglesia.",
+ "seoDescription_en": "On May 26, 1751, a ball of fire split over Hrašćina, Croatia, and two lumps of iron fell. Seven villagers testified before Church envoys.",
+ "year_start": 1751,
+ "country": "HR",
+ "country_name": "Croacia",
+ "flag": "🇭🇷",
+ "location": {
+  "lat": 46.1104,
+  "lng": 16.2273,
+  "place": "Hrašćina, al noreste de Zagreb, Croacia",
+  "place_en": "Hrašćina, northeast of Zagreb, Croatia",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "meteoro",
+ "posterior": {
+  "mundano_natural": 0.99,
+  "humana_clasificada": 0,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.01
+ },
+ "probability": 1,
+ "summary": "Hacia las seis de la tarde del 26 de mayo de 1751, una bola de fuego se partió en dos con un estruendo sobre Hrašćina, un pueblo cercano a Zagreb. Cayeron dos trozos de hierro, uno de casi 40 kilos, que los vecinos desenterraron. Era un meteorito. El obispado envió a dos canónigos, que interrogaron a siete testigos, y mandó el trozo mayor al emperador. Décadas después, algunos sabios de Viena se reían del rótulo «piedras caídas del cielo». El hierro sigue en el Museo de Historia Natural de Viena.",
+ "summary_en": "At about six in the evening on May 26, 1751, a ball of fire split in two with a roar over Hrašćina, a village near Zagreb. Two lumps of iron fell, one weighing almost 88 pounds, and the villagers dug them up. It was a meteorite. The diocese sent two canons, who questioned seven witnesses, and it passed the larger lump on to the emperor. Decades later, some scholars in Vienna were laughing at the label \"stones fallen from the sky.\" The iron is still in Vienna's Natural History Museum.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/hraschina-1751-portada.jpg",
+   "type": "image",
+   "title": "La caída vista desde Szigetvár, en Hungría: copia impresa en 1859 del dibujo de la época",
+   "title_en": "The fall seen from Szigetvár, Hungary: 1859 printed copy of the drawing made at the time",
+   "description": "A la izquierda, el Sol al oeste. El destello (A) termina en una bola (B) que baja dejando una cola torcida. Firmaron el relato dos párrocos y dos militares.",
+   "description_en": "On the left, the Sun in the west. The flash (A) ends in a ball (B) that comes down leaving a crooked tail. Two parish priests and two army officers signed the account.",
+   "source": "W. Haidinger, Sitzungsberichte der Akademie der Wissenschaften 35 (1859), lámina I, fig. 1",
+   "source_en": "W. Haidinger, Sitzungsberichte der Akademie der Wissenschaften 35 (1859), Plate I, Fig. 1",
+   "license": "Dominio público · impreso de 1859",
+   "fallbackUrl": "https://opac.geologie.ac.at/ais312/dokumente/Haidinger_1859_Meteoreisenfall%20Hraschina%20bei%20Agram.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/hraschina-1751-estela.jpg",
+   "type": "image",
+   "title": "La bola y su estela de humo en cinco momentos, según los testigos de Szigetvár",
+   "title_en": "The ball and its smoke trail at five moments, according to the Szigetvár witnesses",
+   "description": "La bola cae (1), queda una línea de humo (2) y el humo se va torciendo (3 a 5). La estrella junto a la nube es el lucero de la tarde, el planeta Venus.",
+   "description_en": "The ball falls (1), a line of smoke remains (2) and the smoke gradually twists (3 to 5). The star beside the cloud is the evening star, the planet Venus.",
+   "source": "W. Haidinger, Sitzungsberichte der Akademie der Wissenschaften 35 (1859), lámina I, fig. 2",
+   "source_en": "W. Haidinger, Sitzungsberichte der Akademie der Wissenschaften 35 (1859), Plate I, Fig. 2",
+   "license": "Dominio público · impreso de 1859",
+   "fallbackUrl": "https://opac.geologie.ac.at/ais312/dokumente/Haidinger_1859_Meteoreisenfall%20Hraschina%20bei%20Agram.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/hraschina-1751-acta.pdf",
+   "type": "pdf",
+   "title": "El acta del obispado, del 6 de julio de 1751, y el relato de Szigetvár (en latín y alemán)",
+   "title_en": "The diocese's record of July 6, 1751, and the Szigetvár account (in Latin and German)",
+   "description": "Las declaraciones de los siete testigos de Hrašćina (pp. 364-370), el relato firmado en Szigetvár (pp. 372-373) y la lámina completa, tal como los publicó el geólogo Wilhelm Haidinger.",
+   "description_en": "The statements of the seven Hrašćina witnesses (pp. 364-370), the account signed in Szigetvár (pp. 372-373) and the complete plate, as published by the geologist Wilhelm Haidinger.",
+   "source": "Sitzungsberichte der Akademie der Wissenschaften, Viena, 35 (1859), extracto",
+   "source_en": "Sitzungsberichte der Akademie der Wissenschaften, Vienna, 35 (1859), excerpt",
+   "license": "Dominio público · impreso de 1859",
+   "fallbackUrl": "https://opac.geologie.ac.at/ais312/dokumente/Haidinger_1859_Meteoreisenfall%20Hraschina%20bei%20Agram.pdf"
+  }
+ ],
+ "whatHappened": "Hacia las seis de la tarde del 26 de mayo de 1751, el párroco de Hrašćina, Georgius Marsich, de 39 años, vio en el cielo, hacia el este, una bola de fuego. El pueblo está entre Zagreb y Varaždin, en el norte de la actual Croacia. La bola se partió en dos con un estruendo que, según él, superaba con mucho el disparo de un cañón.\n\nLos dos pedazos bajaron algo separados, como cadenas de hierro al rojo enredadas. Hacían un ruido semejante al de muchísimos carros rodando por el aire. En el cielo quedó un humo oscuro que fue tomando varios colores. Al tocar tierra, el golpe sonó todavía más fuerte.\n\nEl trozo mayor cayó en un campo arado ocho días antes. Michael Kolar, criado del párroco, contó que el suelo tembló como en un terremoto. Él mismo lo desenterró: se había hundido tres codos, cerca de metro y medio, y la tierra alrededor parecía quemada y verdosa. El dueño del campo declaró que al ararlo no había allí ningún hoyo.\n\nEl trozo menor cayó en un prado, a unos 2.000 pasos del otro. Paul Prelok estaba acostado en su casa cuando oyó el estallido, y su familia entró corriendo a contarle lo que había caído. Johann Prelok, de 21 años, sí lo vio caer, a menos de 200 pasos, y fue a desenterrarlo con otros vecinos. Anna Szekovanich, que también lo vio, dijo que había pasado mucho miedo.\n\nLa noticia llegó al obispado de Zagreb, entonces llamada Agram. El vicario general, Wolfgang Kukuljević, envió a dos canónigos, que el 2 de julio interrogaron en la casa parroquial a siete testigos, uno por uno. Les preguntaron qué día fue, qué vieron, dónde cayó y quién lo sacó. Según el acta, los testigos estaban dispuestos a jurarlo si hacía falta; un cronista de la época, el canónigo Baltazar Adam Krčelić, escribió que declararon bajo juramento.\n\nEl acta se firmó el 6 de julio. El trozo mayor pesó 71 libras, casi 40 kilos, y viajó con ella hasta el obispo, que estaba en Presburgo, hoy Bratislava, para presentárselo a los soberanos. Krčelić añade que el propio emperador, Francisco I, lo había pedido. El pequeño, de unos 9 kilos, se repartió en pedazos y se perdió. Unos herreros quisieron hacer clavos con él, pero no les salieron bien.\n\nEl fenómeno se vio también desde muy lejos. En Szigetvár, Hungría, a unos 120 kilómetros al este, dos párrocos y dos militares firmaron un relato con dibujos. Vieron un destello, sin ningún ruido, y una bola que echaba chispas y caía detrás de un monte. La estela de humo se fue torciendo en zigzag y siguió a la vista hasta cerca de las diez de la noche. En el sur de la actual Alemania la vio un estudiante llamado Feder, que de mayor fue consejero en Hannover.",
+ "whatHappened_en": "At about six in the evening on May 26, 1751, the parish priest of Hrašćina, Georgius Marsich, age 39, saw a ball of fire in the sky to the east. The village lies between Zagreb and Varaždin, in the north of present-day Croatia. The ball split in two with a roar that, he said, was far louder than a cannon shot.\n\nThe two pieces came down slightly apart, like tangled chains of red-hot iron. They made a noise like a huge number of carts rolling through the air. A dark smoke stayed in the sky and gradually took on several colors. When they hit the ground, the crash was louder still.\n\nThe larger piece fell in a field that had been plowed eight days earlier. Michael Kolar, the priest's servant, said the ground shook as in an earthquake. He dug the piece out himself: it had sunk three cubits, more than four and a half feet, and the soil around it looked burned and greenish. The owner of the field stated that there had been no hole there when he plowed it.\n\nThe smaller piece fell in a meadow about 2,000 paces from the other. Paul Prelok was lying down at home when he heard the blast, and his family ran in to tell him what had fallen. Johann Prelok, 21, did see it come down, less than 200 paces away, and went to dig it up with other villagers. Anna Szekovanich, who also saw it, said she had been very frightened.\n\nWord reached the diocese of Zagreb, then known as Agram. The vicar general, Wolfgang Kukuljević, sent two canons, who on July 2 questioned seven witnesses, one by one, at the parish house. They asked what day it was, what they saw, where it fell and who took it out. According to the record, the witnesses were ready to swear to it if necessary; a chronicler of the time, Canon Baltazar Adam Krčelić, wrote that they testified under oath.\n\nThe record was signed on July 6. The larger piece weighed 71 pounds on the old local scale, almost 40 kilograms (88 lb), and traveled with it to the bishop, who was in Pressburg, now Bratislava, to be presented to the sovereigns. Krčelić adds that the emperor himself, Francis I, had asked for it. The small one, about 9 kilograms (20 lb), was shared out in bits and lost. Some blacksmiths tried to make nails from it, but they did not turn out well.\n\nThe event was also seen from far away. In Szigetvár, Hungary, about 75 miles to the east, two parish priests and two army officers signed an account with drawings. They saw a flash, with no sound at all, and a ball that threw off sparks and fell behind a hill. The smoke trail twisted into a zigzag and stayed in view until about ten at night. In the south of present-day Germany it was seen by a student named Feder, who later became a counselor in Hanover.",
+ "whyMatters": "Los siete vecinos contaron bien lo que pasó, y los sabios tardaron más de cuarenta años en creerlo. El hierro llegó a la colección imperial de Viena hacia 1777. El mineralogista Ignaz von Born, que la dirigía, se burló del cajón rotulado «piedras caídas del cielo». Lo cuenta Franz Güssmann, un profesor de la época que en 1785 defendió en vano que la caída era real.\n\nEn 1790 el abate Andreas Stütz, también de la colección, publicó el acta en alemán. Reconoció que los testigos coincidían y que no tenían motivo para mentir. Aun así, escribió que sería «imperdonable» en su tiempo dar siquiera por probables semejantes «cuentos». Propuso que un rayo había convertido mineral en hierro. El acta, sin embargo, no menciona ninguna tormenta, y en Szigetvár anotaron un cielo sereno.\n\nCuatro años más tarde, el físico Ernst Chladni leyó esas mismas páginas y llegó a la conclusión contraria. Un rayo no se ve ni se oye a la vez en regiones distintas de un país; una bola de fuego a gran altura, sí. Sostuvo que aquellas masas venían del espacio y que el acta podía creerse palabra por palabra. Puso además como ejemplo a los canónigos, que habían interrogado a los testigos por separado, sin mezclar su propia opinión. Stütz acabó dándole la razón. La gran caída de piedras de L'Aigle, en Francia, acabó de convencer a los demás en 1803.\n\nEl hierro dio todavía otra prueba. En 1808, el director del gabinete imperial de productos industriales, Alois von Widmannstätten, calentó una lámina pulida y vio aparecer un dibujo de líneas cruzadas. Son cristales de hierro y níquel, y hoy llevan su nombre. Sirven para reconocer muchos meteoritos de hierro.\n\nLos testigos también se equivocaron, sobre todo en las distancias. En Szigetvár creyeron que la bola había caído cerca, tras el monte, cuando fue a más de cien kilómetros. Es un error frecuente ante un meteoro muy brillante, como el que se vio en Gran Bretaña en 1783 [[gran-meteoro-1783]]. Krčelić, por su parte, supuso que el Sol había atraído partículas de hierro de una montaña vecina. Su explicación era falsa, pero buscaba una causa natural donde otros veían abrirse el cielo.",
+ "whyMatters_en": "The seven villagers described what happened well, and it took scholars more than forty years to believe it. The iron reached the imperial collection in Vienna around 1777. The mineralogist Ignaz von Born, who ran it, made fun of the drawer labeled \"stones fallen from the sky.\" The story comes from Franz Güssmann, a professor of the time who argued in vain in 1785 that the fall was real.\n\nIn 1790 Abbé Andreas Stütz, also of the collection, published the record in German. He granted that the witnesses agreed and had no reason to lie. Even so, he wrote that in his day it would be \"unforgivable\" to find such \"fairy tales\" even probable. He suggested that lightning had turned ore into iron. Yet the record mentions no storm, and in Szigetvár they noted a clear sky.\n\nFour years later the physicist Ernst Chladni read those same pages and came to the opposite conclusion. A bolt of lightning is not seen and heard at once in different regions of a country; a fireball at great height is. He argued that such masses came from space and that the record could be believed word for word. He also held up the canons as an example, because they had questioned the witnesses separately without mixing in their own opinion. Stütz came round to his view. The great fall of stones at L'Aigle, France, finally convinced the rest in 1803.\n\nThe iron had one more piece of evidence to give. In 1808 the director of the imperial cabinet of industrial products, Alois von Widmannstätten, heated a polished slice and saw a pattern of crossed lines appear. They are crystals of iron and nickel, and they now bear his name. They help identify many iron meteorites.\n\nThe witnesses made mistakes too, above all about distance. In Szigetvár they thought the ball had fallen nearby, behind the hill, when it was more than 60 miles away. That is a common error with a very bright meteor, like the one seen over Britain in 1783 [[gran-meteoro-1783]]. Krčelić, for his part, supposed that the Sun had drawn up particles of iron from a nearby mountain. His explanation was wrong, but he was looking for a natural cause where others saw the heavens opening.",
+ "evidence": [
+  "Acta del consistorio de Zagreb, 6 de julio de 1751: siete testigos con nombre y edad, interrogados el 2 de julio, 37 días después del suceso. Seis dijeron haber visto el fenómeno; Paul Prelok solo lo oyó. Un segundo criado del párroco, que ayudó a cavar, estaba de viaje y no declaró (Haidinger 1859, pp. 364-370).",
+  "Medidas del acta: trozo mayor, 71 libras en la balanza del obispado (70 según los testigos), con forma de triángulo irregular; trozo menor, unas 16 libras, del que solo se entregó una parte. Hoyos de tres y de unos dos codos de profundidad (pp. 366-369).",
+  "Relato de Szigetvár, firmado por Gabriel Cigani, Josephus Ant. Mazorani, Friedrich Carl von Linndenfels y el coronel De Laurents: destello «absque omni fragore» (sin ningún ruido), entre las seis y las siete de la tarde. Un texto dice que no había nubes y el otro menciona una nube blanca (pp. 372-373).",
+  "Crónica de Baltazar Adam Krčelić, que estaba cerca de Varaždin: cuenta que se vio algo «como una nubecilla», que hizo ruido y se extendió. Según él, los canónigos fueron a tomar declaración para que el emperador recibiera el hierro con un documento que lo acreditara, y el párroco ya había repartido parte del trozo menor. Da la fecha del 27 de mayo; las dos actas dicen el 26 (Haidinger 1860, pp. 520-522).",
+  "Un error de traducción: Stütz convirtió los tres codos de profundidad en tres «Klafter», unos 5,7 metros. Chladni repitió la cifra y Haidinger la corrigió con el original (1859, p. 371).",
+  "El Museo de Historia Natural de Viena da hoy 39,8 kg para la masa que conserva y 9 kg para la perdida. Sitúa en 1778 su paso a la colección imperial; Haidinger, en 1777."
+ ],
+ "evidence_en": [
+  "Record of the Zagreb consistory, July 6, 1751: seven witnesses, with names and ages, questioned on July 2, 37 days after the event. Six said they saw it; Paul Prelok only heard it. A second servant of the priest, who helped dig, was away and did not testify (Haidinger 1859, pp. 364-370).",
+  "Measurements in the record: larger piece, 71 pounds on the diocese's scale (70 according to the witnesses), shaped like an irregular triangle; smaller piece, about 16 pounds, of which only part was handed over. Holes three cubits and about two cubits deep (pp. 366-369).",
+  "Szigetvár account, signed by Gabriel Cigani, Josephus Ant. Mazorani, Friedrich Carl von Linndenfels and Colonel De Laurents: a flash \"absque omni fragore\" (without any noise), between six and seven in the evening. One text says there were no clouds and the other mentions a white cloud (pp. 372-373).",
+  "Chronicle of Baltazar Adam Krčelić, who was near Varaždin: he reports that something \"like a little cloud\" was seen, which made a noise and spread out. He says the canons were sent to take testimony so that the emperor would receive the iron with a document to vouch for it, and that the priest had already given away part of the smaller lump. He gives the date as May 27; both records say May 26 (Haidinger 1860, pp. 520-522).",
+  "A translation error: Stütz turned the depth of three cubits into three \"Klafter,\" almost 19 feet. Chladni repeated the figure, and Haidinger corrected it from the original (1859, p. 371).",
+  "Vienna's Natural History Museum now gives 39.8 kg for the mass it holds and 9 kg for the lost one. It dates the move to the imperial collection to 1778; Haidinger, to 1777."
+ ],
+ "sources": [
+  {
+   "name": "Wilhelm Haidinger, «Der Meteoreisenfall von Hraschina bei Agram am 26. Mai 1751», Sitzungsberichte der Akademie der Wissenschaften, Viena, 35 (1859), pp. 361-388",
+   "name_en": "Wilhelm Haidinger, \"Der Meteoreisenfall von Hraschina bei Agram am 26. Mai 1751,\" Sitzungsberichte der Akademie der Wissenschaften, Vienna, 35 (1859), pp. 361-388",
+   "url": "https://opac.geologie.ac.at/ais312/dokumente/Haidinger_1859_Meteoreisenfall%20Hraschina%20bei%20Agram.pdf",
+   "note": "Fuente primaria: reproduce el acta de 1751, el relato firmado en Szigetvár y sus dibujos. También cuenta el hallazgo de 1808.",
+   "note_en": "Primary source: reproduces the 1751 record, the account signed in Szigetvár and its drawings. It also tells of the 1808 discovery."
+  },
+  {
+   "name": "Wilhelm Haidinger, «Eine dritte Urkunde über den Meteoreisenfall von Hraschina bei Agram», Sitzungsberichte 39 (1860), pp. 519-525",
+   "name_en": "Wilhelm Haidinger, \"Eine dritte Urkunde über den Meteoreisenfall von Hraschina bei Agram,\" Sitzungsberichte 39 (1860), pp. 519-525",
+   "url": "https://opac.geologie.ac.at/ais312/dokumente/Haidinger_1860_Meteoreisenfall%20Hraschina%20bei%20Agram.pdf",
+   "note": "Publica la crónica de Krčelić, en latín y alemán.",
+   "note_en": "Publishes Krčelić's chronicle, in Latin and German."
+  },
+  {
+   "name": "Andreas Stütz, «Ueber einige vorgeblich vom Himmel gefallene Steine», Bergbaukunde 2 (1790), pp. 398-409",
+   "name_en": "Andreas Stütz, \"Ueber einige vorgeblich vom Himmel gefallene Steine,\" Bergbaukunde 2 (1790), pp. 398-409",
+   "url": "https://archive.org/details/bub_gb_1NPGOgOa9TEC",
+   "note": "Traduce el acta y la explica por un rayo; la frase sobre los cuentos está en la p. 407.",
+   "note_en": "Translates the record and explains it by lightning; the line about fairy tales is on p. 407."
+  },
+  {
+   "name": "Ernst Chladni, «Über den Ursprung der von Pallas gefundenen und anderer ihr ähnlicher Eisenmassen», Riga, 1794",
+   "name_en": "Ernst Chladni, \"Über den Ursprung der von Pallas gefundenen und anderer ihr ähnlicher Eisenmassen,\" Riga, 1794",
+   "url": "https://archive.org/details/chladni_pallas_eisenmassen_1794_german",
+   "note": "Rebate la explicación del rayo y atribuye el hierro a una bola de fuego llegada del espacio.",
+   "note_en": "Rebuts the lightning explanation and attributes the iron to a fireball from space."
+  },
+  {
+   "name": "Ernst Chladni, «Über Feuer-Meteore», Viena, 1819",
+   "name_en": "Ernst Chladni, \"Über Feuer-Meteore,\" Vienna, 1819",
+   "url": "https://archive.org/details/chladni_feuer_meteore_german",
+   "note": "Recoge la observación de Feder en Neustadt an der Aisch, Franconia.",
+   "note_en": "Records Feder's sighting at Neustadt an der Aisch, Franconia."
+  },
+  {
+   "name": "Friedrich Berwerth, «Die Meteoritensammlung des naturhistorischen Hofmuseums als Born der Meteoritenkunde», Sitzungsberichte 127 (1918), pp. 715-795",
+   "name_en": "Friedrich Berwerth, \"Die Meteoritensammlung des naturhistorischen Hofmuseums als Born der Meteoritenkunde,\" Sitzungsberichte 127 (1918), pp. 715-795",
+   "url": "https://archive.org/details/biostor-221081",
+   "note": "Historia de la colección de Viena; cita a Güssmann sobre las burlas de Born y cuenta que Stütz acabó aceptando la tesis de Chladni. Güssmann daba la caída por cierta, pero también la explicaba por un rayo.",
+   "note_en": "History of the Vienna collection; quotes Güssmann on Born's mockery and says that Stütz came to accept Chladni's view. Güssmann was sure the fall was real, but he too explained it by lightning."
+  },
+  {
+   "name": "Museo de Historia Natural de Viena, comunicado por los 270 años de la caída, 25 de mayo de 2021",
+   "name_en": "Natural History Museum Vienna, press release on the 270th anniversary of the fall, May 25, 2021",
+   "url": "https://idw-online.de/en/news769409"
+  }
+ ],
+ "classBasis": {
+  "es": "Chladni (1794) lo identificó como una bola de fuego cuya materia cayó al suelo, y el Museo de Historia Natural de Viena conserva el trozo mayor como meteorito de hierro. Lo respaldan el acta de 1751, con testigos que vieron la bola partirse y desenterraron los dos trozos, la observación a la vez desde Szigetvár y la estructura cristalina hallada en 1808. Stütz propuso en 1790 que un rayo había convertido mineral en hierro, pero ningún relato menciona tormenta y el cielo estaba sereno.",
+  "en": "Chladni (1794) identified it as a fireball whose material fell to the ground, and the Natural History Museum in Vienna keeps the larger piece as an iron meteorite. This is supported by the 1751 record, with witnesses who saw the ball split and dug up both pieces, the simultaneous sighting from Szigetvár, and the crystal structure found in 1808. Stütz suggested in 1790 that lightning had turned ore into iron, but no account mentions a storm and the sky was clear.",
+  "source": "Ernst Chladni, «Über den Ursprung der von Pallas gefundenen und anderer ihr ähnlicher Eisenmassen», Riga, 1794",
+  "source_en": "Ernst Chladni, \"Über den Ursprung der von Pallas gefundenen und anderer ihr ähnlicher Eisenmassen,\" Riga, 1794",
+  "url": "https://archive.org/details/chladni_pallas_eisenmassen_1794_german"
+ },
+ "evidenceReviewed": "2027-01-01"
+}
