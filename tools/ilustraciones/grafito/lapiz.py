@@ -7,7 +7,7 @@ w=1920;h=round(w*im.height/im.width);w0=np.asarray(im.resize((w,h),Image.LANCZOS
 if len(sys.argv)>3: # borra camión y autos: rellena con la franja vecina
     for x0,y0,x1,y1,dx in eval(sys.argv[3]): w0[y0:y1,x0:x1]=w0[y0:y1,x0+dx:x1+dx]
 rng=np.random.default_rng(3)
-lo,hi=np.percentile(w0,(1,98));L=np.clip((w0-lo)/(hi-lo),0,1)
+lo,hi=np.percentile(w0,(1,98));import os;hi=float(os.environ.get('HI',hi));L=np.clip((w0-lo)/(hi-lo),0,1)
 base=nd.gaussian_filter(L,1.2);loc=nd.gaussian_filter(L,28);L=np.clip(base+.38*(base-loc),0,1)
 import os;so=float(os.environ.get('SOMBRA',.0))   # aclara sombras y conserva el detalle dentro de ellas
 if so:
