@@ -97,19 +97,6 @@
       "description_en": "A report from Cagdianao, with a February 24 photograph by Roel N. Catoto.",
       "source": "MindaNews",
       "source_en": "MindaNews"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/dinagat-globster-2017-landsat-2000.jpg",
-      "title": "Las islas Dinagat vistas por satélite",
-      "title_en": "The Dinagat Islands from space",
-      "description": "La isla alargada de la izquierda es Dinagat; Cagdianao queda en su parte sur. A la derecha asoma Siargao. Imagen Landsat con fecha de 2000; sitúa el lugar y no muestra el cuerpo.",
-      "description_en": "The long island on the left is Dinagat; Cagdianao lies in its southern part. Siargao appears at the right edge. Landsat image dated 2000; it shows where the place is, not the body.",
-      "source": "NASA GIBS, compuesto anual Landsat WELD (NASA/USGS)",
-      "source_en": "NASA GIBS, Landsat WELD annual composite (NASA/USGS)",
-      "license": "Dominio público (gobierno de EE. UU.)",
-      "fallbackUrl": "https://nasa-gibs.github.io/gibs-api-docs/"
     }
   ],
   "sources": [

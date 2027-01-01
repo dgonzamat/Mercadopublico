@@ -79,19 +79,6 @@
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Planalto_serrano.JPG"
     },
     {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/minhocao-1877-fritz-muller.jpg",
-      "title": "Contexto · Fritz Müller en Blumenau, hacia 1891",
-      "title_en": "Context · Fritz Müller in Blumenau, around 1891",
-      "description": "El naturalista que reunió los relatos del Minhocão, fotografiado por Alfred Möller más de una década después de publicarlos. La última cifra del año no se lee bien en el pie de la foto. No se conoce ninguna imagen del animal ni de las zanjas. Recorte de la lámina que abre el tomo.",
-      "description_en": "The naturalist who gathered the Minhocão accounts, photographed by Alfred Möller more than a decade after he published them. The last digit of the year is hard to read in the photo's caption. There is no known image of the animal or the trenches. Cropped from the volume's frontispiece.",
-      "source": "Alfred Möller (ed.), Fritz Müller: Werke, Briefe und Leben (Jena)",
-      "source_en": "Alfred Möller (ed.), Fritz Müller: Werke, Briefe und Leben (Jena)",
-      "license": "Dominio público (fotografía de Alfred Möller, fallecido en 1922)",
-      "fallbackUrl": "https://archive.org/details/fritzmllerwerkeb2919mlle"
-    },
-    {
       "role": "documento",
       "type": "pdf",
       "src": "/pursue/minhocao-1877-muller-nature.pdf",

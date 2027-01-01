@@ -99,19 +99,6 @@
       "description_en": "No remains of the model are known: its shape, the shore and the second person are assumptions.",
       "source": "Dibujo de UAP Codex",
       "source_en": "UAP Codex drawing"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/ness-foto-cirujano-1934-orilla.jpg",
-      "title": "La orilla noroeste del lago Ness, al sur de Invermoriston",
-      "title_en": "The northwest shore of Loch Ness, south of Invermoriston",
-      "description": "Foto moderna, tomada por David Dixon el 5 de junio de 2025 desde el agua, a unos 5 km al sur de Invermoriston. Muestra el tipo de fondo que se ve en la imagen sin recortar de 1934: la orilla opuesta y nada que dé la escala. No es la foto del cirujano ni el lugar exacto. Licencia CC BY-SA 2.0; se aloja a 960 píxeles de ancho y recomprimida, sin otros cambios.",
-      "description_en": "Modern photograph, taken by David Dixon from the water on June 5, 2025, about 5 km (3 miles) south of Invermoriston. It shows the kind of background seen in the uncropped 1934 image: the opposite shore and nothing to give the scale. It is not the Surgeon's Photograph or its exact location. CC BY-SA 2.0 license; hosted at 960 pixels wide and recompressed, with no other changes.",
-      "source": "David Dixon, Geograph Britain and Ireland, vía Wikimedia Commons",
-      "source_en": "David Dixon, Geograph Britain and Ireland, via Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Conifer_plantation_on_the_western_shore_of_Loch_Ness_-_geograph.org.uk_-_8296033.jpg"
     }
   ],
   "sources": [

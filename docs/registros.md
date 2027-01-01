@@ -275,6 +275,10 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 - **Alto Nanay 2023, enlaces**: se citan sin enlace las páginas que exponen a una menor o muestran cadáveres de otros casos.
 - **STS-75**: el extracto del informe de la NASA lleva la portada y las pp. 6 y 12; la rotura está en la p. 6.
 
+### Registro (NO re-buscar) · fotos genéricas fuera de los críptidos (1 ene 2027)
+
+Se miraron todas las imágenes alojadas y salieron 41 que no eran del caso en 38 fichas (animales comunes, satélites, lagos, postales, láminas de otra especie). Quedan exentas en E21 y E63 las fichas sin imagen del suceso, con su motivo en `VISUAL_CERRADO_POR_LICENCIA`. Búsqueda del 1 ene 2027 en Commons, por nombre: sin resultados del caso para Kellas (salvo el ejemplar de Aberdeen, que ahora abre la ficha), moa de Craigieburn, mokele-mbembe, Enjuin, Naarding, Menlung y el ri; Dinagat solo devuelve las fotos de Trunko; el loro nocturno, láminas antiguas y mapas. `Pangboche hand photograph.png` (LIFE, 13 ene 1961) se declara de dominio público por falta de renovación, sin prueba: no se aloja. `marfa-lights-1883` abre con un recorte de la foto de Jon Hanson donde se ven dos luces; `pantex-2015`, con las dos imágenes del informe recortadas a 300 ppp.
+
 ### Registro (NO re-buscar) · fuentes de la tanda 31 (31 dic 2026)
 
 - **Palermo 1880**: el artículo de Riccò está en *L'Astronomie* VI (1887), pp. 66-68 (archive.org `lastronomierevu00flamgoog`). Sin resultados en *Il Naturalista Siciliano* IV-VI ni en el *Giornale di Scienze Naturali* XVII-XVIII; ADS pide verificación humana y no se consultó.

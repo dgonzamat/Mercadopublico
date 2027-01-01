@@ -79,19 +79,6 @@
       "source_en": "UAP Codex drawing"
     },
     {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/ness-dinsdale-1960-foyers.jpg",
-      "title": "Contexto · El lago Ness desde la orilla de Foyers",
-      "title_en": "Context · Loch Ness from the shore at Foyers",
-      "description": "Foto de Douglas Nelson, 2 de abril de 2023. Dinsdale filmó desde la carretera, más arriba, y después bajó hasta la orilla en esta zona. Se ve cómo el reflejo de la ladera opuesta deja una franja de agua oscura, como la que cruza el objeto en la película. No es un fotograma de 1960.",
-      "description_en": "Photo by Douglas Nelson, April 2, 2023. Dinsdale filmed from the road, higher up, and then drove down to the shore in this area. It shows how the reflection of the opposite hillside leaves a band of dark water, like the one the object crosses in the film. It is not a frame from 1960.",
-      "source": "Douglas Nelson, Geograph Britain and Ireland, vía Wikimedia Commons",
-      "source_en": "Douglas Nelson, Geograph Britain and Ireland, via Wikimedia Commons",
-      "license": "CC BY-SA 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Loch_Ness_at_Foyers_-_geograph.org.uk_-_7445868.jpg"
-    },
-    {
       "role": "documento",
       "type": "pdf",
       "src": "/pursue/ness-dinsdale-1960-informe-jaric.pdf",

@@ -80,19 +80,6 @@
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Australian_Outback_west_of_Middleton_-_panoramio_(30).jpg"
     },
     {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/loro-nocturno-1990-lamina.jpg",
-      "title": "Contexto · El loro nocturno en la obra de John Gould, siglo XIX",
-      "title_en": "Context · The Night Parrot in John Gould's 19th-century work",
-      "description": "No es el ejemplar de 1990. La lámina se hizo cuando Gould vio en Londres un ave viva enviada desde Australia, que le permitió corregir lo que solo conocía por una piel seca. Recortada y girada.",
-      "description_en": "This is not the 1990 specimen. The plate was made after Gould saw a living bird in London, sent from Australia, which let him improve on what he knew only from a dried skin. Cropped and rotated.",
-      "source": "John Gould, The Birds of Australia, suplemento; Smithsonian Libraries",
-      "source_en": "John Gould, The Birds of Australia, Supplement; Smithsonian Libraries",
-      "license": "Dominio público",
-      "fallbackUrl": "https://archive.org/details/birdsAustraliasSuppGoul"
-    },
-    {
       "role": "documento",
       "type": "link",
       "src": "https://museum-publications.australian.museum/aus-nat-hist-1991-v23-iss9/",

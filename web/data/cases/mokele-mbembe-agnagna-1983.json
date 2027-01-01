@@ -99,19 +99,6 @@
       "description_en": "Three pages of questions and answers, in volume 3, number 2. It is Agnagna's own version of what happened with the camera, the 35-millimeter pictures and the turtle on the first day.",
       "source": "Fuente: International Society of Cryptozoology, en archive.org",
       "source_en": "Source: International Society of Cryptozoology, on archive.org"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/lago-tele-landsat-1998.jpg",
-      "type": "image",
-      "title": "El lago Tele desde el espacio",
-      "title_en": "Lake Tele from space",
-      "description": "El óvalo negro es el lago; todo lo verde es selva, que en gran parte se inunda y llega hasta la orilla. Es un compuesto de imágenes Landsat con fecha de 1998, quince años posterior al suceso: muestra el lugar, no el avistamiento.",
-      "description_en": "The black oval is the lake; everything green is forest, much of it flooded, which comes right up to the shore. This is a composite of Landsat images dated 1998, fifteen years after the event: it shows the place, not the sighting.",
-      "source": "Fuente: NASA GIBS, compuesto anual Landsat WELD (NASA/USGS)",
-      "source_en": "Source: NASA GIBS, Landsat WELD annual composite (NASA/USGS)",
-      "license": "Dominio público (gobierno de EE. UU.)",
-      "fallbackUrl": "https://nasa-gibs.github.io/gibs-api-docs/"
     }
   ],
   "sources": [

@@ -79,19 +79,6 @@
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Bayou_DeView_Arkansas_in_the_Cache_River_National_Wildlife_Refuge.jpg"
     },
     {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/picamaderos-arkansas-2004-audubon.jpg",
-      "title": "Contexto · El picamaderos picomarfil pintado por Audubon",
-      "title_en": "Context · The ivory-billed woodpecker as painted by Audubon",
-      "description": "No es el ave de Arkansas: es una lámina del siglo XIX. Muestra un macho, de cresta roja, y dos hembras, de cresta negra. Se ven el pico claro y la gran mancha blanca del ala plegada, uno de los rasgos que lo distinguen del picamaderos norteamericano.",
-      "description_en": "This is not the Arkansas bird: it is a 19th-century plate. It shows a male, with a red crest, and two females, with black crests. The pale bill and the large white patch on the folded wing, one of the features that set it apart from the pileated woodpecker, are visible.",
-      "source": "John James Audubon, The Birds of America (1827-1838), lámina 66; Wikimedia Commons",
-      "source_en": "John James Audubon, The Birds of America (1827-1838), plate 66; Wikimedia Commons",
-      "license": "Dominio público (el autor murió en 1851)",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Campephilus_principalisAWP066AA2.jpg"
-    },
-    {
       "role": "documento",
       "type": "pdf",
       "src": "/pursue/picamaderos-arkansas-2004-plan-2010.pdf",

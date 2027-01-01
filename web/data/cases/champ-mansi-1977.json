@@ -77,19 +77,6 @@
       "source_en": "UAP Codex drawing"
     },
     {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/champ-mansi-1977-st-albans-bay.jpg",
-      "title": "Contexto · La bahía de St. Albans, en el lago Champlain, en una postal antigua",
-      "title_en": "Context · St. Albans Bay, Lake Champlain, on an old postcard",
-      "description": "Postal de Tichnor Brothers, impresa entre 1930 y 1945, con la vista desde Hathaway Point. La familia Mansi empezó su paseo en esta bahía y siguió hacia el norte. No es la foto de 1977 ni el lugar donde se tomó.",
-      "description_en": "Tichnor Brothers postcard, printed between 1930 and 1945, with the view from Hathaway Point. The Mansi family began their outing at this bay and then headed north. It is not the 1977 photo or the place where it was taken.",
-      "source": "Tichnor Brothers Collection, Boston Public Library, vía Wikimedia Commons",
-      "source_en": "Tichnor Brothers Collection, Boston Public Library, via Wikimedia Commons",
-      "license": "CC BY 2.0 (Boston Public Library; sin restricciones conocidas)",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:St._Albans_Bay,_Vt._on_Lake_Champlain_from_Hathaway_Point,_Vt._(2381103081).jpg"
-    },
-    {
       "role": "documento",
       "type": "link",
       "src": "https://archive.org/details/The-ISC-Journal-Collection",

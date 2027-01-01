@@ -112,19 +112,6 @@
       "description_en": "The case for a hoax, with the quotations behind it: Shipton's text in The Times, Murray's and Bourdillon's diaries, Ward's successive versions and what Hillary said.",
       "source": "Fuente: The Alpine Journal 2001, págs. 143-151",
       "source_en": "Source: The Alpine Journal 2001, pp. 143-151"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/menlung-landsat-2000.jpg",
-      "type": "image",
-      "title": "La cuenca del Menlung vista por satélite, medio siglo después",
-      "title_en": "The Menlung basin from space, half a century later",
-      "description": "El macizo blanco del centro izquierda es el Menlungtse. A su derecha y por debajo se curva el valle glaciar por el que bajaron Shipton, Ward y Sen Tenzing, al norte de la frontera entre Nepal y el Tíbet. Es un compuesto de imágenes Landsat con fecha de 2000: sirve para situar el lugar y no muestra las huellas ni el estado del glaciar en 1951.",
-      "description_en": "The white massif left of center is Menlungtse. To its right and below it curves the glacier valley that Shipton, Ward and Sen Tenzing came down, north of the border between Nepal and Tibet. This is a composite of Landsat images dated 2000: it shows where the place is, not the footprints or the state of the glacier in 1951.",
-      "source": "Fuente: NASA GIBS, compuesto anual Landsat WELD (NASA/USGS)",
-      "source_en": "Source: NASA GIBS, Landsat WELD annual composite (NASA/USGS)",
-      "license": "Dominio público (gobierno de EE. UU.)",
-      "fallbackUrl": "https://nasa-gibs.github.io/gibs-api-docs/"
     }
   ],
   "sources": [

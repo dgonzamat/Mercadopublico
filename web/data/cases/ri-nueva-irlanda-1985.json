@@ -98,19 +98,6 @@
       "description_en": "It includes the two blurred photographs, of the back and the tail, and the team's reasons for ruling out the dugong.",
       "source": "Cryptozoology 2 (1983), Sociedad Internacional de Criptozoología",
       "source_en": "Cryptozoology 2 (1983), International Society of Cryptozoology"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/ri-nueva-irlanda-1985-nokon-landsat-2000.jpg",
-      "title": "La costa de Nokon vista por satélite, 15 años después",
-      "title_en": "The Nokon coast from space, 15 years later",
-      "description": "El cabo del centro es el que separa las dos bahías de los relatos: la de Nokon queda en la costa de la izquierda y la de Huris, en la de la derecha. Las motas grises sobre el agua son defectos del compuesto. Imagen Landsat con fecha de 2000; sitúa el lugar y no muestra el animal.",
-      "description_en": "The headland in the center separates the two bays in the accounts: Nokon lies on the coast to the left, Huris on the right. The gray specks on the water are flaws in the composite. Landsat image dated 2000; it shows where the place is, not the animal.",
-      "source": "NASA GIBS, compuesto anual Landsat WELD (NASA/USGS)",
-      "source_en": "NASA GIBS, Landsat WELD annual composite (NASA/USGS)",
-      "license": "Dominio público (gobierno de EE. UU.)",
-      "fallbackUrl": "https://nasa-gibs.github.io/gibs-api-docs/"
     }
   ],
   "sources": [

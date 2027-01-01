@@ -79,19 +79,6 @@
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Kap_Deschnjow_4_2014-08-17.jpg"
     },
     {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/vaca-marina-steller-1962-waxel.jpg",
-      "title": "Contexto · La vaca marina (A) en un mapa de la expedición de Bering",
-      "title_en": "Context · The sea cow (A) on a chart from Bering's expedition",
-      "description": "No es lo que vio el Buran. La vaca marina es la figura A; a su izquierda hay un oso marino y un león marino. Viene de una copia del mapa de Sven Waxel, oficial que vio vivo al animal, y es de los pocos dibujos originales que quedan. Recortado y en gris.",
-      "description_en": "This is not what the Buran saw. The sea cow is figure A; to its left are a fur seal and a sea lion. It comes from a copy of the chart by Sven Waxel, an officer who saw the animal alive, and is one of the few original drawings left. Cropped, in grayscale.",
-      "source": "F. A. Golder, Bering's Voyages, tomo 2 (1925), fig. 29",
-      "source_en": "F. A. Golder, Bering's Voyages, vol. 2 (1925), fig. 29",
-      "license": "Dominio público (dibujo del siglo XVIII, publicado en 1891 y 1925)",
-      "fallbackUrl": "https://archive.org/details/beringsvoyagesac02gold"
-    },
-    {
       "role": "documento",
       "type": "pdf",
       "src": "/pursue/vaca-marina-steller-1962-steller.pdf",
@@ -114,19 +101,6 @@
       "description_en": "Preliminary translation by W. E. Ricker for the Canadian fisheries board (1965), put into electronic form by the Smithsonian in 2007. Where it says \"17th century,\" the Russian original says 18th.",
       "source": "Smithsonian, Museo Nacional de Historia Natural",
       "source_en": "Smithsonian National Museum of Natural History"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/vaca-marina-steller-1962-medicion.jpg",
-      "title": "Contexto · Steller mide una vaca marina en 1742, reconstrucción",
-      "title_en": "Context · Steller measures a sea cow in 1742, a reconstruction",
-      "description": "Dibujo del zoólogo Leonhard Stejneger a partir de las medidas que tomó Steller en la isla de Bering el 12 de julio de 1742. Da una idea del tamaño del animal junto a tres personas. En gris.",
-      "description_en": "Drawing by the zoologist Leonhard Stejneger, based on the measurements Steller took on Bering Island on July 12, 1742. It gives an idea of the animal's size next to three people. In grayscale.",
-      "source": "F. A. Golder, Bering's Voyages, tomo 2 (1925), fig. 28",
-      "source_en": "F. A. Golder, Bering's Voyages, vol. 2 (1925), fig. 28",
-      "license": "Dominio público (publicado en Estados Unidos en 1925)",
-      "fallbackUrl": "https://archive.org/details/beringsvoyagesac02gold"
     }
   ],
   "sources": [

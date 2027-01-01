@@ -75,19 +75,6 @@
       "source_en": "UAP Codex drawing based on a photo by Nina R, Wikimedia Commons",
       "license": "CC BY 2.0",
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Aberdare_National_Park,_Kenya_(30747173493).jpg"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/marozi-1931-leona-berlin.jpg",
-      "title": "Contexto · Leona de África oriental con manchas, zoológico de Berlín",
-      "title_en": "Context · A spotted East African lioness at the Berlin zoo",
-      "description": "No es uno de los leones de Trent. Es la foto, publicada en 1908, que Pocock comparó con la piel de los Aberdare por la extensión y la nitidez de las manchas, aunque creía probable que la cámara las hubiera exagerado. Muestra que un león adulto puede conservarlas. Convertida a gris.",
-      "description_en": "This is not one of Trent's lions. It is the photo, published in 1908, that Pocock compared with the Aberdare skin for the extent and distinctness of the spots, although he thought the camera had probably exaggerated them. It shows that an adult lion can keep them. Converted to grayscale.",
-      "source": "R. Lydekker, The Game Animals of Africa (1908), pág. 423, fig. 90; foto facilitada por el Dr. Heck",
-      "source_en": "R. Lydekker, The Game Animals of Africa (1908), p. 423, fig. 90; photo supplied by Dr. Heck",
-      "license": "Dominio público (publicado en 1908)",
-      "fallbackUrl": "https://archive.org/details/gameanimalsofafr00lyde"
     }
   ],
   "sources": [

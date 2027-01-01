@@ -75,19 +75,6 @@
       "source_en": "Frank Leslie's Illustrated Newspaper, September 26, 1868, p. 28",
       "license": "Dominio público (publicado en 1868)",
       "fallbackUrl": "https://archive.org/details/sim_leslies-weekly_1868-09-26_27_678"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/bear-lake-monstruo-1868-lago.jpg",
-      "title": "Contexto · Bear Lake desde el aire, en 2019",
-      "title_en": "Context · Bear Lake from the air in 2019",
-      "description": "Vista moderna del extremo norte del lago, en Idaho. St. Charles y Fish Haven, los pueblos entre los que viajaba el grupo de 1868, quedan a la derecha.",
-      "description_en": "Modern view of the lake's northern end, in Idaho. St. Charles and Fish Haven, the towns between which the 1868 party was traveling, are on the right.",
-      "source": "Vladsinger, vía Wikimedia Commons",
-      "source_en": "Vladsinger, via Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bear_Lake,_Idaho-Utah.jpg"
     }
   ],
   "sources": [

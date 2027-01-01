@@ -110,19 +110,6 @@
       "license": "Dominio público · obra del Gobierno de EE. UU."
     },
     {
-      "role": "contexto",
-      "src": "/pursue/NASA-Gemini4-GT4-EarthSky-OuterSpace-1965.jpg",
-      "type": "image",
-      "title": "Gemini 4 · fotografía de la misión (GT-4, cielo y espacio exterior, junio de 1965)",
-      "title_en": "Gemini 4 · mission photograph (GT-4, Earth-sky and outer space, June 1965)",
-      "source": "NASA · imagen s65-34776 (dominio público)",
-      "source_en": "NASA · image s65-34776 (public domain)",
-      "license": "Dominio público · NASA, obra del Gobierno de EE. UU.",
-      "fallbackUrl": "https://images.nasa.gov/details/s65-34776",
-      "description": "Fotografía tomada desde Gemini 4 en junio de 1965 (NASA, imagen s65-34776): el delta del Nilo, el canal de Suez y la península del Sinaí vistos desde la órbita. No muestra el objeto de McDivitt; ilustra lo que la tripulación veía y fotografiaba por la ventanilla.",
-      "description_en": "Photograph taken from Gemini 4 in June 1965 (NASA, image s65-34776): the Nile Delta, the Suez Canal and the Sinai Peninsula seen from orbit. It does not show McDivitt's object; it illustrates what the crew saw and photographed through the window."
-    },
-    {
       "role": "documento",
       "src": "/pursue/NASA-UAP-D016_Preliminary-Gemini-4-Crew-Debriefing_Part1_1965.pdf",
       "type": "pdf",
