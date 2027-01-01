@@ -145,6 +145,7 @@
     { "id": "serpiente-buena-vista", "group": "serpientes_marinas", "es": "Serpiente marina de Buena Vista", "en": "Buena Vista sea serpent" },
     { "id": "monstruo-segond", "group": "mantas_misteriosas", "es": "Monstruo del canal de Segond", "en": "Segond Channel monster" },
     { "id": "picogordo-santo-tome", "group": "lazaro", "es": "Picogordo de Santo Tomé", "en": "São Tomé grosbeak" },
-    { "id": "hipopotamo-pigmeo", "group": "descubiertos", "es": "Hipopótamo pigmeo", "en": "Pygmy hippopotamus" }
+    { "id": "hipopotamo-pigmeo", "group": "descubiertos", "es": "Hipopótamo pigmeo", "en": "Pygmy hippopotamus" },
+    { "id": "dragon-carpatos", "group": "animales_paradojicos", "es": "Dragón de los Cárpatos", "en": "Carpathian dragon" }
   ]
 }

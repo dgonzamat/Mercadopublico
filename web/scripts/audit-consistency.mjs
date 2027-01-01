@@ -524,6 +524,15 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "saladare-asmara-1970": "las fotos del médico están en The Edge of Reality (1975), con derechos (1 ene 2027)",
   "sheila-hayter-yibuti-1951": "no hay foto del suceso y el libro de Hayter (1959) tiene derechos (1 ene 2027)",
   "touni-minwi-mauricio-1994": "no se conoce ninguna imagen del personaje; la prensa de 1994 tiene derechos (1 ene 2027)",
+  "balakan-kaptar-1959": "Merezhinski no tomó la foto y las publicaciones de Porshnev no traen imagen del suceso (1 ene 2027)",
+  "barein-1979": "el dibujo de UFO-Nyt (1980) tiene derechos (1 ene 2027)",
+  "catar-1988": "ninguna de las notas de prensa halladas lleva foto (1 ene 2027)",
+  "dubai-1978": "la foto de Salimeen solo se conoce por Arab Times, CENAP y UFO-Nyt, con derechos (1 ene 2027)",
+  "jafr-al-ghad-2010": "la portada de Al Ghad tiene derechos (1 ene 2027)",
+  "mary-1990": "relato sin imagen; el artículo de 1991 no se ha hallado (1 ene 2027)",
+  "pamir-hombre-nieves-1957": "Pronin no tomó foto; las actas de la Academia se citan por Ilyina (2015), con derechos (1 ene 2027)",
+  "shaitan-mazar-1991": "la grabación de la expedición de 1998 no se halló con licencia libre (1 ene 2027)",
+  "singapur-bennet-1956": "la foto salió en la prensa de Singapur y no se ha hallado; las revistas de 1956 solo la describen (1 ene 2027)",
   "conyers-san-cristobal-2023": "la policía no publicó fotos del objeto ni de lo recogido (1 ene 2027)",
   "santa-lucia-la-cosa-1994": "las fotos del gusano son de Walt Stearns, con derechos (1 ene 2027)",
   "mauren-ufo-2017": "la imagen es del Volksblatt, con derechos sin aclarar (1 ene 2027)",
@@ -646,6 +655,14 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "bluff-creek-patterson-gimlin-1967": "la película es de Patterson, que la registró en 1967, y sus derechos se disputaron después; los fotogramas de Commons están propuestos para borrado (12 nov 2026) por dudas sobre el dominio público, los ítems de archive.org no tienen licencia verificable y la foto del molde es del Museo Estatal de Arizona, sin licencia; Openverse dio 429",
   // Ficha nueva del 18 dic 2026 (detalle en docs/registros.md):
   "faridpur-objeto-derribado-2026": "el mensaje de la ISPR es solo texto y las obras del Gobierno de Bangladés tienen derechos; las fotos de los restos y de Charkumari son de Prothom Alo y otros diarios, con copyright; isprbd.mil.bd no responde; Commons y archive.org secos",
+  // Fichas nuevas del 1 ene 2027 (detalle en docs/registros.md):
+  "seman-2007": "los relatos no mencionan foto ni parte de servicio; no se conoce la noticia original de 2007",
+  "andorra-enclar-1967": "el único artículo (Flying Saucer Review 13-6, 1967) no lleva fotos ni dibujos y tiene derechos",
+  "logoisk-2006": "el único intento de foto salió negro; las imágenes y los planos de Ufokom tienen derechos",
+  "gornji-lajici-2007": "las fotos de las piedras son de prensa, con derechos; no se conoce informe de análisis",
+  "luxemburgo-1986": "no se conoce foto del paso; los dibujos y el mapa de Sauval (Ciel et Terre, 1986) y los diarios tienen derechos",
+  "karbinci-2012": "el video es de Mentor Saiti (YouTube), sin licencia libre, y las demás imágenes son de prensa y de la empresa",
+  "xemxija-1989": "la foto salió en The Times (Malta) y en Hyphen (1991), con derechos; el negativo se lo llevó el turista",
   // Ficha nueva del 18 dic 2026 (detalle en docs/registros.md):
   "delta-dl500-oklahoma-2026": "no hay imagen de las luces: el audio del control aéreo es de FlightDeck y Flightdrama, sin licencia, sobre una animación del avión; ni Delta ni la FAA publicaron nada; Commons solo tiene fotos del avión en otros vuelos (contexto) y archive.org está seco",
 };
