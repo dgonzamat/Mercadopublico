@@ -1,0 +1,135 @@
+{
+ "id": "monaco-1954",
+ "num": 946,
+ "name": "Mónaco · dos plomeros ven cruzar una bola muy brillante",
+ "name_en": "Monaco · two plumbers see a dazzling ball cross the sky",
+ "year_start": 1954,
+ "country": "MC",
+ "country_name": "Mónaco",
+ "flag": "🇲🇨",
+ "location": {
+  "lat": 43.7384,
+  "lng": 7.4246,
+  "place": "Mónaco",
+  "place_en": "Monaco",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "meteoro",
+ "posterior": {
+  "mundano_natural": 0.85,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.02,
+  "indet": 0.11
+ },
+ "probability": 13,
+ "classBasis": {
+  "es": "Patrick Gross, que transcribió la noticia, la atribuye al meteoro que esa tarde se vio desde el Mediterráneo francés hasta Alsacia. El 15 de octubre de 1954 La Suisse publicó que, según el Observatorio de Ginebra, lo visto a las 18:10 era «un magnífico meteoro». En Mónaco encajan la hora, la duración de segundos, el brillo y el avance horizontal. Encajan peor el lugar y el rumbo: los testigos la situaron sobre un punto que parece ser Vistaero, al noreste, y dijeron que iba hacia Italia, mientras que el meteoro cruzó de sur a norte, al oeste de la ciudad.",
+  "en": "Patrick Gross, who transcribed the news item, attributes it to the meteor seen that evening from France's Mediterranean coast to Alsace. As early as October 15, 1954, the Swiss daily La Suisse reported that, according to the Geneva Observatory, what had been seen at 6:10 p.m. was \"a magnificent meteor.\" In Monaco the time, the duration of a few seconds, the brightness and the level path all fit. The place and the heading fit less well: the witnesses put the ball above a spot that seems to be Vistaero, northeast of Monaco, and said it was going toward Italy, while the meteor crossed from south to north, to the west of the city.",
+  "source": "P. Gross, ficha del caso de Mónaco (2017) y estudio del meteoro del 14 de octubre de 1954 (2009) · La Suisse, 15 oct 1954",
+  "source_en": "P. Gross, Monaco case page (2017) and study of the October 14, 1954, meteor (2009) · La Suisse, Oct 15, 1954",
+  "url": "https://ufologie.patrickgross.org/1954/14oct1954monacof.htm"
+ },
+ "summary": "El jueves 14 de octubre de 1954, a las 18:07, los plomeros Henri Palinelli y Dominique Selotti, vecinos de Mónaco, vieron pasar una bola muy brillante, con aspecto de «metal en fusión». Avanzaba en horizontal hacia Italia y la vieron solo unos segundos. Lo contó tres días después el diario Le Patriote, de Niza. A esa misma hora, un gran meteoro cruzó el cielo del sureste de Francia y de Ginebra, y es lo más probable que vieran, aunque el lugar y el rumbo que dieron no coinciden con los del meteoro.",
+ "summary_en": "At 6:07 p.m. on Thursday, October 14, 1954, the plumbers Henri Palinelli and Dominique Selotti, who lived in Monaco, watched a dazzling ball go by that looked like \"molten metal.\" It moved level toward Italy, and they saw it for only a few seconds. The Nice newspaper Le Patriote told the story three days later. At that same hour a great meteor crossed the sky over southeastern France and Geneva, and that is most likely what they saw, although the place and heading they gave do not match the meteor's.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "El 14 de octubre de 1954 cayó en jueves. El Sol se había puesto en Mónaco poco antes de las seis de la tarde y todavía quedaba claridad en el cielo. A las 18:07 «exactamente», según contaron después, dos plomeros que vivían en la ciudad, Henri Palinelli y Dominique Selotti, vieron una bola luminosa.\n\nLa describieron como muy brillante, con aspecto de «metal en fusión» y colores vivos, «como un cohete de fuegos artificiales». Estaba sobre un lugar que el periódico llama «Visiaero» e iba en horizontal hacia Italia. «Solo la vimos unos segundos», dijeron. Uno de los dos añadió que hasta entonces había sido «un gran escéptico».\n\nLa noticia salió el domingo 17 de octubre en Le Patriote, un diario de Niza, dentro de un artículo sobre «cosas volantes» escrito en tono de broma. El redactor pedía con sorna «nuestro platillo volante de cada día» y remataba la frase del testigo escéptico con un «¿tanto?». Dedicó a Mónaco tres párrafos, sin dibujo, altura, tamaño ni ruido. No se conoce otra entrevista con los dos hombres.\n\nEsa tarde mucha gente vio algo parecido en la región. En Marsella, a las 18:09, un grupo de periodistas de Le Provençal vio hacia el este una gran bola amarilla y anaranjada que dejaba estela y desapareció hacia el norte en cinco o seis segundos. En Toulon, varios vecinos describieron una bola de fuego que venía del mar y se perdió tras los montes en dos o tres segundos. En Antibes la llamaron platillo, cigarro, estela luminosa o cometa. Nice-Matin recogió avisos de otros pueblos de la costa, entre ellos Roquebrune-Cap-Martin, pegado a Mónaco.\n\nA las 18:10 la vieron también en Ginebra, a casi 300 kilómetros. El diario La Suisse preguntó al observatorio de la ciudad y publicó la respuesta al día siguiente: era «un magnífico meteoro», es decir, una roca del espacio que arde al entrar en la atmósfera. En el sur de Francia la explicación no convenció a todos. El diario Var-Matin consultó a la estación meteorológica, que no tenía registrada ninguna caída, y concluyó que era un objeto volador sin identificar.",
+ "whatHappened_en": "October 14, 1954, was a Thursday. In Monaco the Sun had set shortly before six in the evening and there was still some light in the sky. At 6:07 p.m. \"exactly,\" as they later said, two plumbers who lived in the city, Henri Palinelli and Dominique Selotti, saw a glowing ball.\n\nThey described it as very bright, with the look of \"molten metal\" and vivid colors, \"like a fireworks rocket.\" It was above a place the newspaper calls \"Visiaero\" and was moving level toward Italy. \"We only saw it for a few seconds,\" they said. One of the two added that until then he had been \"a great skeptic.\"\n\nThe story ran on Sunday, October 17, in Le Patriote, a Nice newspaper, as part of an article on \"flying things\" written as a joke. The reporter mockingly asked for \"our daily flying saucer\" and followed the skeptical witness's remark with \"as great as all that?\" He gave Monaco three paragraphs, with no drawing, height, size or sound. There is no known further interview with the two men.\n\nMany people in the region saw something similar that evening. In Marseille, at 6:09 p.m., a group of reporters from Le Provençal saw a large yellow-orange ball to the east, which left a trail and disappeared toward the north in five or six seconds. In Toulon, several residents described a ball of fire that came in from the sea and was lost behind the hills in two or three seconds. In Antibes people called it a saucer, a cigar, a trail of light or a comet. Nice-Matin gathered reports from other towns along the coast, among them Roquebrune-Cap-Martin, right next to Monaco.\n\nAt 6:10 p.m. it was also seen in Geneva, nearly 300 km away. The daily La Suisse asked the city's observatory and printed the answer the next day: it was \"a magnificent meteor,\" a rock from space burning up as it enters the atmosphere. In the south of France not everyone was convinced. The newspaper Var-Matin checked with the weather station, which had no record of a meteor fall, and concluded that it was an unidentified flying object.",
+ "whyMatters": "El caso de Mónaco se entiende al ponerlo junto a los demás de esa tarde. Patrick Gross, un investigador francés que transcribe la prensa de 1954, reunió 55 avisos del 14 de octubre compatibles con un mismo meteoro, desde la costa mediterránea hasta Alsacia. En su estudio, de 2009, no figura Mónaco; añadió la noticia en 2017 y le dio la misma explicación. Antes que él, en 1979, los ufólogos Michel Figuet y Jean-Louis Ruchon ya habían escrito que todo lo visto hacia las seis de ese día era un objeto a gran altura, probablemente un gran meteoro.\n\nBuena parte encaja. La hora difiere en dos o tres minutos de las de Marsella y Ginebra, algo normal con los relojes de la época. También cuadran los pocos segundos, el brillo de metal fundido y el avance en horizontal, porque un meteoro que pasa lejos puede no dar la impresión de caer.\n\nEl rumbo encaja peor. El meteoro fue de sur a norte y pasó al oeste de Mónaco, desde la zona de Toulon hasta el este de Ginebra. Visto desde la ciudad, debió ir de izquierda a derecha y perderse hacia el norte. Los testigos, en cambio, dijeron que iba hacia Italia, cuya frontera más cercana está al este. «Visiaero» parece una errata de Vistaero, un pequeño hotel que existía desde 1920 sobre la carretera de la Grande Corniche y dominaba la ciudad desde lo alto, al noreste. Desde Mónaco, una bola sobre ese punto habría estado lejos de la ruta del meteoro. La noticia, sin embargo, no dice dónde estaban los dos hombres, solo que vivían en Mónaco. Con un relato tan breve, esa duda no se puede resolver.\n\nLa noticia muestra además cómo se informaba en plena oleada de platillos de 1954. El mismo artículo ponía junto a los plomeros el relato de dos motociclistas que decían haber hablado con el piloto de un disco posado cerca de Toulon. Un solo meteoro, visto en decenas de localidades, se repartió así en decenas de historias sueltas, y cada pueblo contó la suya.",
+ "whyMatters_en": "The Monaco case makes sense once it is set beside the others from that evening. Patrick Gross, a French researcher who transcribes the 1954 press, gathered 55 reports from October 14 that fit a single meteor, from the Mediterranean coast to Alsace. Monaco is not in his 2009 study; he added the news item in 2017 and gave it the same explanation. Before him, in 1979, the ufologists Michel Figuet and Jean-Louis Ruchon had already written that everything seen around six that day was an object at great height, probably a large meteor.\n\nMuch of it fits. The time is within two or three minutes of those from Marseille and Geneva, which is normal for the watches of the period. So do the few seconds, the glow of molten metal and the level path, because a meteor passing far away may not seem to fall.\n\nThe heading fits less well. The meteor went from south to north and passed west of Monaco, from the Toulon area to a point east of Geneva. From the city it should have moved from left to right and been lost to the north. The witnesses, however, said it was going toward Italy, whose nearest border lies to the east. \"Visiaero\" looks like a misprint for Vistaero, a small hotel dating from 1920 on the Grande Corniche road that overlooked the city from the heights to the northeast. Seen from Monaco, a ball above that spot would have been far from the meteor's route. But the article does not say where the two men were, only that they lived in Monaco. With so short an account, that doubt cannot be settled.\n\nThe item also shows how the news was covered at the height of the 1954 saucer wave. The same article put next to the plumbers the story of two motorcyclists who said they had talked with the pilot of a disk that had landed near Toulon. A single meteor, seen in dozens of places, was thus split into dozens of separate stories, and each town told its own.",
+ "evidence": [
+  "Le Patriote de Nice et du Sud-Est, 17 de octubre de 1954, págs. 1 y 7: Henri Palinelli y Dominique Selotti, plomeros residentes en Mónaco, vieron el jueves «a las 18 h 7 exactamente», sobre el lugar llamado «Visiaero», una bola muy brillante con aspecto de «metal en fusión» que iba en horizontal hacia Italia; duración, «unos segundos». Transcripción de Patrick Gross.",
+  "Nice-Matin, 16 de octubre de 1954, pág. 4: casi a la hora del supuesto aterrizaje de Biot (18:15) se vio un aparato parecido sobre Grasse, Saint-Raphaël, Opio, Gourdon, Bar-sur-Loup y Roquebrune-Cap-Martin.",
+  "Le Provençal, 15 de octubre de 1954: periodistas del diario vieron en Marsella, a las 18:09, una gran bola amarilla y anaranjada al este de la ciudad, con estela y sin ruido, que desapareció hacia el norte tras cinco o seis segundos. La compararon con una estrella fugaz cien veces mayor.",
+  "La Suisse (Ginebra), 15 de octubre de 1954: el fenómeno se vio a las 18:10; el observatorio, a partir de las observaciones del aeropuerto de Cointrin, afirmó que era «un magnífico meteoro».",
+  "Patrick Gross, estudio publicado el 9 de abril de 2009: 74 casos franceses fechados el 14 de octubre de 1954, de los que 55 son compatibles con un meteoro que iba aproximadamente de sur a norte. El de Mónaco se añadió a su catálogo el 10 de enero de 2017, con la explicación «el meteoro de 18:13 ese día en esa región»."
+ ],
+ "evidence_en": [
+  "Le Patriote de Nice et du Sud-Est, October 17, 1954, pp. 1 and 7: Henri Palinelli and Dominique Selotti, plumbers living in Monaco, saw on Thursday \"at 6:07 p.m. exactly,\" above the place called \"Visiaero,\" a very bright ball with the look of \"molten metal\" moving level toward Italy; duration, \"a few seconds.\" Transcription by Patrick Gross.",
+  "Nice-Matin, October 16, 1954, p. 4: at nearly the time of the alleged landing in Biot (6:15 p.m.), a similar craft was seen over Grasse, Saint-Raphaël, Opio, Gourdon, Bar-sur-Loup and Roquebrune-Cap-Martin.",
+  "Le Provençal, October 15, 1954: in Marseille, at 6:09 p.m., reporters from the paper saw a large yellow-orange ball east of the city, with a trail and no sound, which disappeared toward the north after five or six seconds. They compared it to a shooting star a hundred times larger.",
+  "La Suisse (Geneva), October 15, 1954: the phenomenon was seen at 6:10 p.m.; the observatory, drawing on observations from Cointrin airport, stated that it was \"a magnificent meteor.\"",
+  "Patrick Gross, study published on April 9, 2009: 74 French cases dated October 14, 1954, of which 55 are compatible with a meteor traveling roughly from south to north. The Monaco case was added to his catalog on January 10, 2017, with the explanation \"the 6:13 p.m. meteor that day in that area.\""
+ ],
+ "sources": [
+  {
+   "name": "Le Patriote de Nice et du Sud-Est, 17 de octubre de 1954, págs. 1 y 7 — transcripción en francés de Patrick Gross",
+   "name_en": "Le Patriote de Nice et du Sud-Est, October 17, 1954, pp. 1 and 7 — French transcription by Patrick Gross",
+   "url": "https://ufologie.patrickgross.org/1954/14oct1954monacof.htm",
+   "note": "Única fuente de la época que se conoce sobre los dos testigos de Mónaco. Gross añade su explicación: el meteoro de las 18:13.",
+   "note_en": "The only known period source on the two Monaco witnesses. Gross adds his explanation: the 6:13 p.m. meteor."
+  },
+  {
+   "name": "Patrick Gross — «The October 14, 1954, 06:15 p.m. meteor» (9 de abril de 2009)",
+   "name_en": "Patrick Gross — \"The October 14, 1954, 06:15 p.m. meteor\" (April 9, 2009)",
+   "url": "https://ufologie.patrickgross.org/1954/papers/14oct1954meteor.htm",
+   "note": "Tabla de 55 casos compatibles con el meteoro y crítica de las horas que da la prensa.",
+   "note_en": "Table of 55 cases compatible with the meteor, and a critique of the times given in the press."
+  },
+  {
+   "name": "La Suisse (Ginebra), 15 de octubre de 1954, «Passage d'un météore» — transcripción de Patrick Gross",
+   "name_en": "La Suisse (Geneva), October 15, 1954, \"Passage d'un météore\" — transcription by Patrick Gross",
+   "url": "https://ufologie.patrickgross.org/1954/14oct1954annecyf.htm",
+   "note": "Primera identificación publicada: el Observatorio de Ginebra dijo al diario que era un meteoro.",
+   "note_en": "First published identification: the Geneva Observatory told the paper it was a meteor."
+  },
+  {
+   "name": "Le Provençal, 15 de octubre de 1954, y M. Figuet y J.-L. Ruchon (1979), sobre Marsella — transcripción de Patrick Gross",
+   "name_en": "Le Provençal, October 15, 1954, and M. Figuet and J.-L. Ruchon (1979), on Marseille — transcription by Patrick Gross",
+   "url": "https://ufologie.patrickgross.org/1954/14oct1954marseille.htm"
+  },
+  {
+   "name": "Var-Matin République, 16 de octubre de 1954, págs. 1 y 4, sobre Toulon — transcripción de Patrick Gross",
+   "name_en": "Var-Matin République, October 16, 1954, pp. 1 and 4, on Toulon — transcription by Patrick Gross",
+   "url": "https://ufologie.patrickgross.org/1954/14oct1954toulon.htm"
+  },
+  {
+   "name": "Nice-Matin, 16 de octubre de 1954, pág. 4, sobre Biot y la costa — transcripción de Patrick Gross",
+   "name_en": "Nice-Matin, October 16, 1954, p. 4, on Biot and the coast — transcription by Patrick Gross",
+   "url": "https://ufologie.patrickgross.org/press/nicematin16oct1954.htm"
+  },
+  {
+   "name": "PSS-Archi — Hôtel The Maybourne Riviera (antes Vistaéro), Roquebrune-Cap-Martin",
+   "name_en": "PSS-Archi — Hôtel The Maybourne Riviera (formerly Vistaéro), Roquebrune-Cap-Martin",
+   "url": "https://www.pss-archi.eu/immeubles/FR-06104-38953.html",
+   "note": "Sitúa el hotel Vistaéro y fecha a comienzos de los años sesenta el edificio actual; el nombre es anterior. No menciona el caso.",
+   "note_en": "Locates the Vistaéro hotel and dates the present building to the early 1960s; the name is older. It does not mention the case."
+  },
+  {
+   "name": "NEWS.MC — «Monaco Tales: UFO spotted over Monaco!» (9 de octubre de 2026)",
+   "name_en": "NEWS.MC — \"Monaco Tales: UFO spotted over Monaco!\" (October 9, 2026)",
+   "url": "https://news.mc/2026/10/09/ufo-spotted-over-monaco/",
+   "note": "Fuente secundaria: repasa el caso a partir de Gross y menciona la explicación del meteoro.",
+   "note_en": "Secondary source: retells the case from Gross and mentions the meteor explanation."
+  },
+  {
+   "name": "Archistorm · historia del hotel Vistaéro, sobre Roquebrune-Cap-Martin",
+   "name_en": "Archistorm · history of the Vistaéro hotel, above Roquebrune-Cap-Martin (in French)",
+   "url": "https://www.archistorm.com/experience-hoteliere-the-maybourne-riviera-jean-michel-wilmotte/",
+   "note": "Sitúa el hotel desde 1920 a 330 metros de altura, junto a la Grande Corniche. No menciona el caso.",
+   "note_en": "It places the hotel, dating from 1920, at 330 meters above sea level beside the Grande Corniche. It does not mention the case."
+  }
+ ],
+ "evidenceReviewed": "2027-01-01",
+ "documents": [
+  {
+   "src": "/pursue/monaco-1954-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · la bola brillante que dos plomeros vieron pasar en horizontal",
+   "title_en": "Recreation · the bright ball two plumbers saw pass on a level path",
+   "description": "La foto de base es de la década de 1890. La posición de la bola es aproximada, porque la noticia no dice dónde estaban los testigos.",
+   "description_en": "The base photo is from the 1890s. The position of the ball is approximate, because the news item does not say where the witnesses were.",
+   "source": "Dibujo de UAP Codex a partir de una foto de la colección Photochrom de la Biblioteca del Congreso de Estados Unidos, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by the Photochrom collection of the Library of Congress, Wikimedia Commons",
+   "license": "Dominio público",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:General_view_of_the_principality,_Monaco,_Riviera-LCCN2001699310.tif"
+  }
+ ]
+}
