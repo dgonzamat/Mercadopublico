@@ -287,11 +287,39 @@ Se miraron todas las imágenes alojadas y salieron 41 que no eran del caso en 38
 
 Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del suceso: Vins, Cressy, Ilkley (la foto del testigo tiene derechos), Todmorden, Pinuno (las fotos del CCC tienen derechos), Tasmania, Canarias 1976 y West Midlands. Tremonton abre con un detalle del video DVIDS 1023402 (segundo 32,67) en grises y con el contraste realzado, donde se ven los objetos; Washington 1952, con el diario del radar (D266, pág. 3 del extracto). Ata abre con el hallazgo entre ruinas salitreras (foto de Puelma; en Commons, La Noria solo tiene fotos de 1879 a 1910), en la versión del cuerpo desenterrado y sin dibujar los restos.
 
+### Registro (NO re-buscar) · territorios que no son miembros de la ONU, tanda 40 (1 ene 2027)
+
+- **Niue: sin ficha.** Lo único hallado es la explosión de la noche del 2 al 3 de agosto de 2011, atribuida enseguida a un meteoro (RNZ, Space.com), y un bólido reconocido como tal desde el inicio no entra. Se buscó en la web, en la lista de CNEOS, en los índices de texto de ufoscans.com y en los archivos OVNI neozelandeses de archive.org.
+- **Palestina, video de Gaza (29 mar 2023):** sin imagen libre del video ni del lanzamiento. En Commons, `Shavit 2 launch.png` lleva una licencia que no cuadra (fecha de 1961). El mensaje de X con el video ya no es público.
+- **Vaticano, cruz de 1954:** no se conoce foto; los montajes de revistas y los dibujos de los libros de Perego tienen derechos. FSR Case Histories 15 no se consiguió.
+- **Abjasia (Sujumi 2008), Osetia del Sur (Tsjinvali 1989) y Transnistria (Tiraspol 1990):** las fuentes no traen imagen. La cinta de Saidakov no aparece, y las copias en línea del libro de Gershtein no traen la lista de notas.
+- Las cinco abren con recreación en grafito (`tools/ilustraciones/grafito/tanda-40/`). Papers Past no abre desde la nube, así que falta la prensa neozelandesa sobre las Islas Cook (1960).
+- **Índices que sirvieron:** `ufoscans.com/llms-full-N.txt` (texto de Blue Book y del archivo OVNI de la CIA), para buscar por lugar; la búsqueda de texto de archive.org fallaba ese día.
+
+### Registro (NO re-buscar) · visuales y fuentes de la tanda de Europa (1 ene 2027)
+
+- **Sin imagen del suceso que se pueda alojar** (abren con recreación en grafito): `seman-2007` (ninguna foto mencionada; la noticia de 2007 no aparece, lo más antiguo es un repaso de *Standart* de oct 2010 copiado en un blog); `andorra-enclar-1967` (*Flying Saucer Review* 13-6, p. 25, sin dibujos); `logoisk-2006` (material de Ufokom, con derechos); `gornji-lajici-2007` (fotos de prensa); `luxemburgo-1986` (dibujos y mapa de Sauval en *Ciel et Terre* 102, con derechos); `karbinci-2012` (video de Mentor Saiti); `xemxija-1989` (foto en *The Times* de Malta, 27 oct 1989, y en *Hyphen*, 1991). En Commons, las consultas dieron límites (429) a ratos: se buscaron fotos del lugar, no del suceso.
+- **Con imagen o documento real**: `hraschina-1751` (Haidinger, 1859 y 1860), `dragones-carpatos-1672` (láminas de Hain, 1673) y `merivalja-objeto-1964` (pirita de la colección de Tallin, CC BY 4.0).
+- `merivalja-objeto-1964`: no se enlaza el artículo de Õhtuleht que identifica la casa, por sus residentes. `logoisk-2006`: una de las notas de Ufokom nombra a menores; la ficha no los nombra ni la enlaza.
+- **Prensa de Luxemburgo con texto completo**: `viewer.eluxemburgensia.lu/api/viewer2/search?query=…&startDate=…&endDate=…` responde desde la nube.
+- **Vistos y no elegidos**: Cërrik 1993 (Albania), Bergem 1980 (Luxemburgo), Minsk 2001 (Bielorrusia), Skopie 2004 y Kičevo 1990 (Macedonia del Norte): con menos fuentes que el caso elegido de su país.
+
 ### Registro (NO re-buscar) · fuentes de la tanda 31 (31 dic 2026)
 
 - **Palermo 1880**: el artículo de Riccò está en *L'Astronomie* VI (1887), pp. 66-68 (archive.org `lastronomierevu00flamgoog`). Sin resultados en *Il Naturalista Siciliano* IV-VI ni en el *Giornale di Scienze Naturali* XVII-XVIII; ADS pide verificación humana y no se consultó.
 - **Greenwich 1882**: la p. 318 del artículo de Capron se añadió al extracto desde la copia de Zenodo (registro 1431163).
 - **Moha-moha 1890**: las cartas de *Land and Water* (1891), Gould y Heuvelmans no se han visto en original; se citan por France (2017).
+
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 35, África oriental y austral (1 ene 2027)
+
+- **Saladare 1970**: las únicas fotos conocidas son las cuatro del médico, en *The Edge of Reality* (1975), con derechos. No se hallaron los recortes de prensa de Adís Abeba ni del diario italiano de Asmara.
+- **Leribe 1995**: los papeles falsos se difundieron en *UFO-Kurier* y CNI News, sin licencia; no se alojan. La búsqueda de Commons no respondió por límite de consultas. El caso de Nash sobre Lesoto (1958) se descartó por falta de detalle.
+- **Gustave 2002**: Commons solo tiene la foto de los restos de la instalación. La película y las fotos de Faye tienen derechos.
+- **Dowa 2003, Touni Minwi 1994, Sheila II 1951, Juba 2020**: sin foto libre del suceso en Commons, por nombre.
+- **Loon**: las posiciones de los 2.131 vuelos se bajan por hora en NetCDF de `star.nesdis.noaa.gov/data/sawc/wind_datasets/Loon/2020/`. Sirven para comprobar cualquier avistamiento de 2011 a 2021 bajo esos globos.
+- **The Marine Observer**: texto completo en la colección `met-office-journals-and-magazines` de archive.org; útil para luces vistas desde barcos.
+- **Hesketh Bell**: el catálogo de Cambridge (`archivesearch.lib.cam.ac.uk`) abre por WebFetch y describe sus fotos una por una; su diario no se ha leído en original.
+- **Esuatini, sin ficha**: el meteorito de Dwaleni (1970) se contó como meteorito desde el principio; lo demás son un aviso anónimo de 2006, notas de prensa sin testigos y cuentos recogidos como tales (Nya-nya Bulembu). Se buscó en boletines sudafricanos, sentencias y libros antiguos.
 
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 39, Caribe y microestados (1 ene 2027)
 
@@ -314,6 +342,38 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Sakteng 2022, Mondulkiri 2023**: no se conoce foto libre del pelo; el video de Fresh News tiene derechos. Abren con recreación en grafito. Live Science publica fotos del viaje, con derechos.
 - **Nauru, sin ficha**: el barrido de los 840 números solo da una raya rara pescada en 1941 (dic 1941, p. 9), reconocida como raya por quien la contó.
 - **Timor Oriental, sin ficha**: el buque holandés Tromp (26 feb 1942) navegaba probablemente frente a Australia Occidental ese día, según Keith Basterfield; no se halló otro caso con fuente.
+
+### Registro (NO re-buscar) · fuentes y visuales de la tanda 37, países de Asia (1 ene 2027)
+
+- **Visuales**: solo `atsavan-1991` tiene documento libre (despacho del FBIS, CIA 0005517731). En las otras nueve las imágenes del caso tienen derechos o no se hallaron: dibujo de *UFO-Nyt* 4-80 (`barein-1979`), foto de Salimeen en *CENAP Report* 35 y *UFO-Nyt* (`dubai-1978`), recorte de Al Ghad en el Museum of Hoaxes (`jafr-al-ghad-2010`). La expedición de 1998 grabó en video (`shaitan-mazar-1991`), pero no se halló copia con licencia libre. `catar-1988`, `singapur-bennet-1956`, `mary-1990`, `balakan-kaptar-1959` y `pamir-hombre-nieves-1957`: sin imagen del suceso en las fuentes abiertas. Abren con recreación en grafito (`tools/ilustraciones/grafito/tanda-37/`).
+- **Sin consultar, por si se abren**: *The Straits Times* de julio de 1956 (`eresources.nlb.gov.sg` no responde desde la nube); *Al Raya* de enero y febrero de 1988; *Vecherni Peterburg* de noviembre de 1991; los expedientes del Golfo en `qdl.qa` (bloqueo antibot, no se evade).
+- **Vía que funcionó**: diarios árabes de los años setenta y ochenta en archive.org con texto buscable (*Arab News*, *Arab Times*, *Al-Nadwah*, *Al-Madina*); la cita se lee en la imagen de la página, porque el OCR árabe falla.
+- **Pistas futuras**: Dubái, 23 de marzo de 1981 (coronel Dhahi Khalfan, *Khaleej Times*); Baréin, 9 de septiembre de 2004; Dubái, diciembre de 1989 (*Arab Times*, 21 dic. 1989, p. 1).
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 41, Caribe y Guayana (1 ene 2027)
+
+- **Sin fuente suficiente**: San Bartolomé (BL) y Anguila (AI). De Anguila solo hay un aviso anónimo de un minuto en NUFORC (19 oct 2001). Se miraron Blue Book, LDLN, FSR, APRO, MUFON, CNEOS, el volcado de NUFORC y la prensa local.
+- **Prensa de Aruba, Curazao y las Antillas Neerlandesas**: archive.org, colección `arubanewspapers` (Amigoe di Curaçao, Arubaanse Courant), con búsqueda de texto completo. El OCR leyó «10 september» donde la página dice «30 september» (`curazao-1956`): mirar siempre la imagen.
+- **Visuales**: `guadalupe-1959`, `kourou-1977`, `philipsburg-1990` y `san-martin-2023` no tienen imagen libre del suceso. Los dos primeros solo constan en una revista con derechos y en un resumen del GEIPAN (la web dio 503; falta abrir el expediente). De las fotos del halo de 2023 no se halló ninguna con licencia libre; Commons y Openverse respondieron con límite de consultas, así que esa búsqueda no está agotada.
+- **Martinica 1965**: la tabla de tiros del proyecto HARP está en DTIC AD0666744 (archive.org `DTIC_AD0666744`) y la gráfica de vientos de esa misma noche, en AD0645284, p. 33. Las fotos de estelas de esos escaneos son ilegibles.
+- **Guadalupe 1959**: la coincidencia con el misil Jupiter AM-32 (GCAT 1959-S267) es un cálculo propio; ninguna fuente publicada la propone, por eso la ficha queda en `sin_propuesta`.
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 43, territorios del Índico y el Pacífico (1 ene 2027)
+
+- **Petite-Île 1975** (`petite-ile-reunion-1975`): sin visual del caso. Los dibujos y mapas son de *Lumières dans la nuit* n.º 147, con derechos; el sitio del GEIPAN daba 503 y dos búsquedas no hallaron ficha suya. Abre con recreación.
+- **Sarraméa 1957** (`sarramea-1957`): sin visual del caso. *Pacific Islands Monthly* y *Lumières dans la nuit* n.º 96 tienen derechos y no se conocen fotos de las huellas; el diario de Numea no se localizó. Abre con recreación.
+- **Isla de Navidad 1984** (`musarana-isla-navidad-1984`): las fotos de los dos animales son de sus autores o del museo, con derechos; lleva el libro de 1900 y el informe de 1909 de Andrews.
+- **Macao**: no se halló un suceso en el propio territorio. El caso de 1959 (`macao-rb66-1959`) va con `country` CN porque la costa china queda a 77 km y Macao a 128.
+- **Sin ficha por falta de fuente seria**: Mayotte (solo el bólido de 2019, reconocido como meteoro), Wallis y Futuna (solo la explosión nuclear de la isla Johnston, 1958), Tokelau (el expediente de Blue Book de 1962 queda más cerca de Kiribati) y Pitcairn (caída de un Zenit, sin que nadie hablara de ovnis). Buscado en *Pacific Islands Monthly*, Blue Book, CIA, las revistas francesas y la web. Commons y Openverse limitaron parte de las consultas.
+
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 42, territorios de Europa y el Atlántico (1 ene 2027)
+
+- **Ra II 1970** (`islas-virgenes-ra-ii-1970`): no se conoce foto de la luz; las de la expedición tienen derechos. Abre con recreación sobre la réplica de Tenerife.
+- **Cabo Pembroke 1961** (`malvinas-falkland-avion-1961`): el expediente TRN/AVI/3#12 del archivo Jane Cameron es texto; el sitio bloquea la descarga y solo se leyó por WebFetch. El faro sí tiene foto libre.
+- **Åland 1946** (`aland-bola-fuego-1946`): no apareció el anuncio original de Mariehamn ni un diario de las islas; solo el eco de Étoile-Soir traducido en *Flying Saucer Review*.
+- **Gibraltar 2025** (`gibraltar-drones-2025`): no se ha publicado foto, video ni registro de radar.
+- **Saint-Pierre 1935** (`monstruo-saint-pierre-1935`): ni el *Foyer Paroissial* ni *L'Ouest-Éclair* traen imagen. No apareció la nota del *Times* ni la respuesta de París.
+- **Isla Mosquito 2007** (`autillo-mosquito-island-2007`): el informe no trae foto de las muestras y no se localizó un análisis posterior.
+- **Con documento propio**: `turcas-caicos-tres-aviones-2024` (partes de la FAA), `snaefell-antena-2001` y `jersey-luz-carpa-1993` (Ministerio de Defensa británico; en Jersey, solo la copia DEFE 24/1964, porque la otra deja iniciales sin tachar), `sirena-suduroy-1670` (Debes) y `manati-santa-elena-1691` (Dampier).
+- **Ascensión y Tristán de Acuña** van dentro de Santa Elena (ISO SH); no se buscó un caso propio para cada una. Commons limitó parte de las consultas.
 
 ## Fuentes rotas — vías de reparación agotadas
 

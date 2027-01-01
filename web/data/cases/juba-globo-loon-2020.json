@@ -1,0 +1,122 @@
+{
+  "id": "juba-globo-loon-2020",
+  "num": 1020,
+  "name": "Juba · dos objetos como drones y unos globos de internet",
+  "name_en": "Juba · two drone-like objects and a fleet of internet balloons",
+  "seoTitle": "Juba 2020: los objetos como drones eran globos Loon",
+  "seoTitle_en": "Juba 2020: the drone-like objects were Loon balloons",
+  "seoDescription": "A fines de octubre de 2020, dos objetos sobre Juba causaron pánico. El gobierno habló de un globo de Google y los datos de vuelo muestran varios.",
+  "seoDescription_en": "In late October 2020, two objects over Juba caused panic. The government said it was a Google balloon, and flight data show several nearby.",
+  "year_start": 2020,
+  "country": "SS",
+  "country_name": "Sudán del Sur",
+  "flag": "🇸🇸",
+  "location": {
+    "lat": 4.85,
+    "lng": 31.58,
+    "place": "Juba",
+    "place_en": "Juba",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "globo",
+  "posterior": {
+    "mundano_natural": 0.96,
+    "humana_clasificada": 0.01,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0,
+    "indet": 0.03
+  },
+  "probability": 3,
+  "summary": "A fines de octubre de 2020, vecinos de Juba, la capital de Sudán del Sur, vieron dos objetos parecidos a drones que, según la emisora Eye Radio, estuvieron sobre la ciudad dos días seguidos. Hubo pánico: unos lo tomaron por espionaje de su vida privada y otros por una invasión extranjera del espacio aéreo. El 3 de noviembre, el viceministro de Información dijo que era un globo de Google para llevar internet a zonas rurales. Los datos de vuelo publicados después por el proyecto Loon muestran varios globos sobre Juba esos días.",
+  "summary_en": "In late October 2020, residents of Juba, the capital of South Sudan, saw two drone-like objects that, according to the station Eye Radio, stayed over the city for two days in a row. There was panic: some took them as spying on their private lives and others as a foreign invasion of the country's airspace. On November 3, the deputy minister of information said it was a Google balloon meant to bring internet to rural areas. Flight data later released by the Loon project show several balloons over Juba on those days.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El viernes 30 de octubre de 2020, vecinos de Juba, la capital de Sudán del Sur, vieron dos objetos en el cielo, sobre sus casas. La emisora local Eye Radio los llamó «drone-like objects», objetos parecidos a drones, y contó que se habían quedado sobre la ciudad dos días seguidos.\n\nLa gente se asustó. Según la emisora, unos creyeron que los objetos invadían su intimidad y violaban sus derechos. Otros pensaron que agentes extranjeros habían entrado en el espacio aéreo del país. La nota no da nombres de testigos, ni la hora, ni dice de qué tamaño o color eran los objetos.\n\nEl martes 3 de noviembre respondió el gobierno. El viceministro de Información, Baba Medan, dijo a Eye Radio que se trataba de un globo de Google y que su uso estaba autorizado: «Hicimos un acuerdo con Google porque necesitamos tener internet móvil en la región, y está dirigido a las zonas rurales».\n\nNapoleon Adok, director de la autoridad nacional de comunicaciones, también habló en esa nota. Dijo que los globos no eran una amenaza, que volaban a 50.000 pies y que el servicio estaba en pruebas. La altura la convirtió mal: habló de casi 20 kilómetros, y 50.000 pies son unos 15.\n\nLos globos eran de Loon, una empresa del mismo grupo que Google. Flotaban en la estratosfera, por encima de los aviones comerciales, y llevaban una antena alimentada con paneles solares que daba señal de telefonía 4G. En julio de 2020, Loon había abierto en Kenia, país vecino, su primer servicio comercial en África. Para sostenerlo calculaba una flota de unos 35 globos en movimiento constante sobre el este del continente.\n\nCuando Loon cerró, en 2021, publicó la posición de sus 2.131 vuelos. Esos datos muestran que los globos estaban allí. Entre el jueves 29 y el sábado 31 de octubre, ocho pasaron a menos de 100 kilómetros del centro de Juba, a entre 16 y 19 kilómetros de altura. El miércoles 28, el más cercano había quedado a más de 300 kilómetros. El domingo 1 de noviembre ya se habían alejado a más de 170.\n\nEl viernes del que habla la emisora, el globo LN-184 estuvo unas cinco horas en total a menos de 50 kilómetros, entre las 7:15 y las 13:05, y a las 10:00 pasó a unos 11 kilómetros del centro. Otro, el LN-251, se acercó por la mañana y volvió de noche. El sábado, hacia las 17:30, los globos LN-193 y LN-251 se encontraban a unos 11 y 10 kilómetros del centro, separados entre sí por menos de seis.\n\nA fines de noviembre, el diario The City Review escribió que Loon había mantenido sus globos sobre Juba en una primera prueba. También recogió un matiz de Adok: su organismo todavía no había pedido que el proyecto se aplicara en el país y esperaba los resultados.",
+  "whatHappened_en": "On Friday, October 30, 2020, residents of Juba, the capital of South Sudan, saw two objects in the sky above their homes. The local station Eye Radio called them \"drone-like objects\" and reported that they had stayed over the city for two days in a row.\n\nPeople were frightened. According to the station, some believed the objects were invading their privacy and violating their rights. Others thought foreign agents had entered the country's airspace. The report names no witnesses, gives no time of day and does not say how big the objects were or what color.\n\nOn Tuesday, November 3, the government responded. The deputy minister of information, Baba Medan, told Eye Radio that it was a balloon operated by Google and that its use was authorized: \"We made an agreement with Google that we need to have the mobile internet in the region and that is targeting the rural areas.\"\n\nNapoleon Adok, head of the National Communication Authority, also spoke in that report. He said the balloons were not a threat, that they flew at 50,000 feet and that the service was being tested. He converted the altitude wrongly: he spoke of almost 20 kilometers, and 50,000 feet is about 15.\n\nThe balloons belonged to Loon, a company in the same group as Google. They floated in the stratosphere, above airliners, and carried an antenna powered by solar panels that provided a 4G phone signal. In July 2020, Loon had opened its first commercial service in Africa in neighboring Kenya. To sustain it, the company planned on a fleet of about 35 balloons in constant motion over the eastern part of the continent.\n\nWhen Loon closed in 2021, it released the positions of its 2,131 flights. Those data show that the balloons were there. Between Thursday, October 29, and Saturday, October 31, eight of them passed within 100 kilometers (62 miles) of central Juba, at altitudes of 16 to 19 kilometers. On Wednesday, October 28, the closest had been more than 300 kilometers away. By Sunday, November 1, they had moved off to more than 170.\n\nOn the Friday the station mentions, balloon LN-184 spent about five hours in all within 50 kilometers of the city, between 7:15 a.m. and 1:05 p.m., and at 10:00 it passed about 11 kilometers from the center. Another, LN-251, came close in the morning and returned at night. On Saturday, at about 5:30 p.m., balloons LN-193 and LN-251 were about 11 and 10 kilometers from the center and less than six kilometers from each other.\n\nIn late November, the newspaper The City Review wrote that Loon had hovered its balloons above Juba in a first test. It also carried a qualification from Adok: his agency had not yet asked for the project to be put into operation in the country and was waiting for the results.",
+  "whyMatters": "Aquí la explicación oficial se puede comprobar. Lo habitual es que un gobierno diga que fue un globo y que haya que creerle. En Juba, la empresa publicó después la posición de cada aparato, casi siempre minuto a minuto, y los globos aparecen sobre la ciudad en los días del susto.\n\nLos datos también corrigen al gobierno en un punto: no fue un solo globo. Durante esos tres días pasaron ocho, muchas veces varios a la vez, aunque también hubo horas sin ninguno cerca. La emisora habló de dos objetos, y el sábado por la tarde dos globos quedaron juntos cerca del centro. Sin la hora ni la dirección en que miraban los testigos, no se puede asegurar que fueran justamente esos dos.\n\nLa comparación con un dron también se entiende. Un globo que dirige su rumbo cambiando de altura puede quedarse horas en la misma zona, algo que la gente asocia con un aparato que vigila. Pero no volaba bajo sobre las casas. Según un cálculo con las medidas que publicó Loon, un globo de unos 21 metros de ancho, a 20 kilómetros, se ve casi nueve veces más pequeño que la Luna llena. A simple vista queda casi en un punto, sin detalles que permitan saber qué es.\n\nLa nota de Eye Radio no menciona ningún aviso previo a los vecinos. Loon llevaba meses volando sobre la región, y en agosto uno de sus globos había caído en el norte de la República Democrática del Congo. También allí hubo conmoción, y corrió el rumor de que era un satélite ruso. En Juba, la explicación llegó cuando los globos ya se habían ido.\n\nQueda sin aclarar qué permiso existía. El viceministro habló de un acuerdo con Google. El regulador dijo semanas después que no había pedido el servicio, aunque seguía el proyecto con interés.",
+  "whyMatters_en": "Here the official explanation can be checked. Usually a government says it was a balloon and people have to take its word. In Juba, the company later released the position of every craft, nearly always minute by minute, and the balloons appear over the city on the days of the scare.\n\nThe data also correct the government on one point: it was not a single balloon. Over those three days eight passed by, often several at a time, although there were also hours with none nearby. The station spoke of two objects, and on Saturday afternoon two balloons stood close together near the center. Without the time or the direction in which the witnesses were looking, there is no way to be sure it was those two.\n\nThe comparison with a drone also makes sense. A balloon that steers by changing altitude can stay in the same area for hours, which people associate with a craft that is watching them. But it was not flying low over the houses. By a calculation from the measurements Loon published, a balloon about 21 meters (69 feet) wide, 20 kilometers away, looks almost nine times smaller than the full Moon. To the naked eye it is little more than a dot, with no detail to show what it is.\n\nThe Eye Radio report mentions no advance notice to residents. Loon had been flying over the region for months, and in August one of its balloons had come down in the north of the Democratic Republic of the Congo. There was alarm there too, and a rumor spread that it was a Russian satellite. In Juba, the explanation came after the balloons had already left.\n\nWhat permission existed remains unclear. The deputy minister spoke of an agreement with Google. Weeks later the regulator said it had not requested the service, although it was following the project with interest.",
+  "evidence": [
+    "Eye Radio, 3 de noviembre de 2020: dos objetos volaron el viernes sobre las casas de Juba y, según se contó, estuvieron sobre la ciudad dos días seguidos. Recoge el pánico, las dos sospechas de los vecinos y las declaraciones de Baba Medan y Napoleon Adok.",
+    "Datos de vuelo de Loon, del 29 al 31 de octubre de 2020: los globos LN-163, LN-165, LN-172, LN-184, LN-193, LN-211, LN-216 y LN-251 pasaron a menos de 100 kilómetros del centro de Juba, según un cálculo con las posiciones publicadas.",
+    "Las menores distancias al centro, según el mismo cálculo y en hora local de entonces (tres más que la hora universal): LN-165, 14 kilómetros el jueves a las 19:16; LN-184, 11 kilómetros el viernes a las 10:01; LN-193, 9 kilómetros el sábado a las 17:37; LN-251, 10 kilómetros el sábado a las 17:33.",
+    "The City Review, 30 de noviembre de 2020: Loon mantuvo sus globos sobre Juba hacia fines de octubre, en una prueba hecha tras dos años de contactos con el gobierno a través de los reguladores de África Oriental."
+  ],
+  "evidence_en": [
+    "Eye Radio, November 3, 2020: two objects flew over homes in Juba on Friday and reportedly stayed over the city for two days in a row. It records the panic, the residents' two suspicions and the statements by Baba Medan and Napoleon Adok.",
+    "Loon flight data, October 29 to 31, 2020: balloons LN-163, LN-165, LN-172, LN-184, LN-193, LN-211, LN-216 and LN-251 passed within 100 kilometers of central Juba, by a calculation from the published positions.",
+    "Closest distances to the center, by the same calculation and in local time as it was then (three hours ahead of universal time): LN-165, 14 kilometers on Thursday at 7:16 p.m.; LN-184, 11 kilometers on Friday at 10:01 a.m.; LN-193, 9 kilometers on Saturday at 5:37 p.m.; LN-251, 10 kilometers on Saturday at 5:33 p.m.",
+    "The City Review, November 30, 2020: Loon hovered its balloons over Juba toward the end of October, in a test carried out after two years of contacts with the government through East Africa's regulators."
+  ],
+  "sources": [
+    {
+      "name": "Charles Wote, «Drone-like objects above Juba explained», Eye Radio (3 nov 2020)",
+      "name_en": "Charles Wote, \"Drone-like objects above Juba explained,\" Eye Radio (Nov 3, 2020)",
+      "url": "https://eyeradio.org/drone-like-objects-above-juba-explained/",
+      "note": "Fuente principal: el susto de los vecinos y la respuesta del gobierno. Firma la nota Charles Wote; no identifica a ningún testigo.",
+      "note_en": "Main source: the residents' scare and the government's response. Written by Charles Wote; it does not identify any witness."
+    },
+    {
+      "name": "Bradley Rhodes y Salvatore Candido, Loon Stratospheric Sensor Data, copia de la NOAA, octubre de 2020",
+      "name_en": "Bradley Rhodes and Salvatore Candido, Loon Stratospheric Sensor Data, NOAA copy, October 2020",
+      "url": "https://star.nesdis.noaa.gov/data/sawc/wind_datasets/Loon/2020/10/",
+      "note": "Posición, altura y hora de cada globo. El conjunto original, de 2021, está en Zenodo (doi 10.5281/zenodo.3755988). Las distancias a Juba se calcularon con estos datos.",
+      "note_en": "Position, altitude and time for each balloon. The original data set, from 2021, is on Zenodo (doi 10.5281/zenodo.3755988). The distances to Juba were calculated from these data."
+    },
+    {
+      "name": "Loon, descripción del conjunto de datos de vuelo (2021)",
+      "name_en": "Loon, description of the flight data set (2021)",
+      "url": "https://star.nesdis.noaa.gov/data/sawc/wind_datasets/docs/Loon_Stratospheric_Balloon_Data.pdf",
+      "note": "Explica qué mide cada campo y cada cuánto se transmitía: lo habitual era un dato por minuto.",
+      "note_en": "Explains what each field measures and how often it was transmitted: typically one reading per minute."
+    },
+    {
+      "name": "«Gov't engaging tech giants to hasten infrastructural development», The City Review (30 nov 2020)",
+      "name_en": "\"Gov't engaging tech giants to hasten infrastructural development,\" The City Review (Nov 30, 2020)",
+      "url": "https://cityreviewsouthsudan.com/govt-engaging-tech-giants-to-hasten-infrastructural-development/",
+      "note": "Atribuye los globos a una prueba de Loon y precisa que el regulador no había pedido el servicio.",
+      "note_en": "Attributes the balloons to a Loon test and specifies that the regulator had not requested the service."
+    },
+    {
+      "name": "Alastair Westgarth, «Loon Is Live in Kenya», Loon (6 jul 2020)",
+      "name_en": "Alastair Westgarth, \"Loon Is Live in Kenya,\" Loon (July 6, 2020)",
+      "url": "https://draft.x.company/blog/posts/loon-is-live-in-kenya/",
+      "note": "El director de Loon anuncia el servicio en Kenia y una flota de unos 35 globos sobre África Oriental.",
+      "note_en": "Loon's chief executive announces the service in Kenya and a fleet of about 35 balloons over eastern Africa."
+    },
+    {
+      "name": "«RDC: émoi dans le nord du pays après la chute d'un ballon stratosphérique de Loon», RTBF con Belga (25 ago 2020)",
+      "name_en": "\"RDC: émoi dans le nord du pays après la chute d'un ballon stratosphérique de Loon,\" RTBF with Belga (Aug 25, 2020)",
+      "url": "https://www.rtbf.be/article/rdc-emoi-dans-le-nord-du-pays-apres-la-chute-d-un-ballon-stratospherique-de-loon-10569083",
+      "note": "La caída de otro globo de Loon en el Congo, el rumor del satélite ruso y el tamaño del globo, como una cancha de tenis.",
+      "note_en": "The fall of another Loon balloon in the Congo, the rumor about a Russian satellite and the size of the balloon, comparable to a tennis court."
+    }
+  ],
+  "classBasis": {
+    "es": "El viceministro de Información de Sudán del Sur, Baba Medan, dijo que el objeto era un globo de Google, y el director del organismo regulador de comunicaciones dijo que conocía las actividades de Google en Juba. The City Review atribuyó los globos a una prueba de Loon. Los datos de vuelo de la empresa sitúan ocho globos a menos de 100 kilómetros de Juba entre el 29 y el 31 de octubre. Falta la hora de la observación, así que no se puede señalar cuáles vieron los vecinos.",
+    "en": "South Sudan's deputy minister of information, Baba Medan, said the object was a Google balloon, and the head of the communications regulator said he knew of Google's activities in Juba. The City Review attributed the balloons to a Loon test. The company's flight data place eight balloons within 100 kilometers of Juba between October 29 and 31. The time of the sighting is missing, so there is no way to tell which ones the residents saw.",
+    "source": "Eye Radio (3 nov 2020) · The City Review (30 nov 2020) · Loon Stratospheric Sensor Data",
+    "source_en": "Eye Radio (Nov 3, 2020) · The City Review (Nov 30, 2020) · Loon Stratospheric Sensor Data",
+    "url": "https://eyeradio.org/drone-like-objects-above-juba-explained/"
+  },
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/juba-globo-loon-2020-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Dos puntos claros sobre Juba",
+      "title_en": "Recreation · Two pale dots over Juba",
+      "description": "La calle es del barrio de Hai Amarat, en Juba, fotografiada en 2010. La noticia no dice desde dónde se vieron los objetos ni qué aspecto tenían: el lugar, los vecinos y la forma de gota son supuestos. Los puntos se dibujan más grandes de lo que se verían.",
+      "description_en": "The street is in the Hai Amarat district of Juba, photographed in 2010. The report does not say where the objects were seen from or what they looked like: the place, the residents and the teardrop shape are assumed. The dots are drawn larger than they would appear.",
+      "source": "Dibujo de UAP Codex a partir de una foto de VillaK, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by VillaK, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Juba_town_street_in_Hai-Amarat_district.jpg"
+    }
+  ]
+}

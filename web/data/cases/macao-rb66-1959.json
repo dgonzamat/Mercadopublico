@@ -1,0 +1,125 @@
+{
+ "id": "macao-rb66-1959",
+ "num": 1006,
+ "name": "Macao · la tripulación de un RB-66 ve ocho esferas sobre el mar",
+ "name_en": "Macau · an RB-66 crew sees eight dark spheres over the sea",
+ "seoTitle": "Macao 1959: ocho esferas oscuras vistas desde un RB-66",
+ "seoTitle_en": "Macau 1959: eight dark spheres seen from an RB-66",
+ "seoDescription": "La tripulación de un avión de reconocimiento de EE. UU. vio ocho objetos redondos al sur de Macao. Qué dijo cada informe y por qué la Fuerza Aérea dudó de la altura.",
+ "seoDescription_en": "A U.S. reconnaissance crew saw eight round objects south of Macau in June 1959. What each report said, and why the Air Force questioned their height.",
+ "year_start": 1959,
+ "country": "CN",
+ "country_name": "China",
+ "flag": "🇨🇳",
+ "location": {
+  "lat": 21.0,
+  "lng": 113.2,
+  "place": "Mar de China Meridional, unos 140 km al sur de Macao",
+  "place_en": "South China Sea, about 140 km south of Macau",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "terrestre_otros",
+ "posterior": {
+  "mundano_natural": 0.74,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.06,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.14
+ },
+ "probability": 17,
+ "summary": "La mañana del 22 de junio de 1959, poco después de salir el sol, el piloto y el artillero de un avión de reconocimiento RB-66C de la Fuerza Aérea de EE. UU. vieron ocho objetos redondos y oscuros al sur de Macao. Estaban repartidos en cuatro parejas, con un barco en cada extremo de la fila. Los creyeron en el aire, a baja altura, pero el centro técnico de la Fuerza Aérea respondió que desde 34.000 pies era casi imposible saberlo. La señal extraña que los llevó a mirar resultó ser un radar comercial. El caso se cerró como actividad en la superficie del mar: submarinos, pesqueros o mantas gigantes.",
+ "summary_en": "On the morning of June 22, 1959, shortly after sunrise, the pilot and the gunner of a U.S. Air Force RB-66C reconnaissance plane saw eight round, dark objects south of Macau. They were spread out in four pairs, with a ship at each end of the line. The men took them to be airborne at low altitude, but the Air Force's technical center replied that from 34,000 feet this was almost impossible to judge. The odd signal that had made them look turned out to be a commercial radar. The case was closed as activity on the surface of the sea: submarines, fishing boats or giant manta rays.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/macao-rb66-1959-portada.jpg",
+   "type": "image",
+   "title": "El relato del avistamiento en el informe de inteligencia",
+   "title_en": "The sighting as told in the intelligence report",
+   "description": "Ocho objetos en cuatro parejas, vistos por el piloto y el artillero.",
+   "description_en": "Eight objects in four pairs, seen by the pilot and the gunner.",
+   "source": "Project Blue Book, informe 1264291 (13 de julio de 1959), p. 8 del expediente",
+   "source_en": "Project Blue Book, report 1264291 (July 13, 1959), p. 8 of the file",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1959-06-8406845-SouthOfMacao-China"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/macao-rb66-1959-bluebook.pdf",
+   "type": "pdf",
+   "title": "Expediente de Project Blue Book, completo (en inglés)",
+   "title_en": "Project Blue Book file, complete",
+   "description": "Dieciocho páginas: la tarjeta del caso, los mensajes entre Filipinas, Japón, Hawái y Ohio, el informe de inteligencia del 13 de julio y la respuesta de la Marina del 12 de agosto. La película del radar no está: varias notas a mano dicen que se guardaba aparte.",
+   "description_en": "Eighteen pages: the case card, the messages between the Philippines, Japan, Hawaii and Ohio, the intelligence report of July 13 and the Navy's answer of August 12. The radar film is not included; several handwritten notes say it was kept separately.",
+   "source": "Project Blue Book, expediente 1959-06-8406845, vía archive.org",
+   "source_en": "Project Blue Book, file 1959-06-8406845, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1959-06-8406845-SouthOfMacao-China"
+  }
+ ],
+ "whatHappened": "El RB-66C era un birreactor de la Fuerza Aérea de EE. UU. que recogía señales de radar. Llevaba siete hombres: piloto, navegante, artillero y cuatro operadores de guerra electrónica. El 21 de junio de 1959, según la hora de Greenwich, uno del 11.º Escuadrón de Reconocimiento Táctico, con base en Yokota (Japón), volaba a 34.000 pies, unos 10.400 metros, sobre el mar de China Meridional. En la zona ya era la mañana del 22. El punto que dieron está a unos 140 kilómetros al sur de Macao, entonces bajo administración portuguesa y hoy región administrativa especial de China. Las islas de la costa china quedaban más cerca, a menos de 80 kilómetros.\n\nA las 22:23 de Greenwich, con el sol recién salido, uno de los operadores electrónicos captó una señal débil y extraña. Pidió al piloto que mirara en esa dirección, y el piloto y el artillero vieron cuatro parejas de objetos redondos y oscuros. Dos informes sitúan el avistamiento a las 22:40 y otros dos a las 22:46. Duró seis minutos, hasta que el avión dejó la zona con los objetos todavía a la vista.\n\nLas parejas formaban una fila de unas 50 millas, con un barco a pocas millas de cada extremo. Los barcos dejaban estela y los objetos no. Todo parecía ir despacio hacia el suroeste. Al acercarse el avión, los dos objetos de una pareja se juntaron. Los hombres creyeron que volaban a entre 200 y 500 pies del agua (60 a 150 metros), porque veían sombras separadas de ellos. El RB-66C les pasó justo por encima y siguieron viéndose redondos.\n\nEl tamaño nunca quedó claro. Lo compararon con la cúpula que protege la antena de un radar, pero un mensaje le da 25 o 30 pies de diámetro, otro 100, y el informe final anota los dos valores y llega hasta 200. El único observador con nombre es el mayor Noble J. McSwain, comandante del avión y oficial de operaciones del escuadrón.\n\nEl aviso salió el 22 de junio de la base Clark, en Filipinas, sede de la 13.ª Fuerza Aérea. Decía que seis marcaciones situaban la señal en la zona de los objetos. Un segundo mensaje, redactado allí tras interrogar a los aviadores y reenviado desde Hawái el 2 de julio, calificó de excelente la fiabilidad de la tripulación. Añadía que aquello no era «usual type of UFO sighting», el avistamiento habitual de ovnis, y que no había datos para proponer una identificación.\n\nDespués hubo otros dos encuentros, a unos 75 kilómetros al suroeste. El 3 de julio, también en hora de Greenwich, otra tripulación observó durante 13 minutos, con prismáticos de siete aumentos, un grupo de 16 objetos de color crema, ovalados y por parejas; el artillero contó ocho más. El 4 de julio, los mismos hombres vieron entre las nubes cinco objetos marrones de unos 60 pies de largo por 15 de ancho. «Appeared to be fishing boats», dice el informe: parecían barcos de pesca.",
+ "whatHappened_en": "The RB-66C was a twin-engine U.S. Air Force jet that collected radar signals. It carried seven men: pilot, navigator, gunner and four electronic warfare operators. On June 21, 1959, Greenwich time, one from the 11th Tactical Reconnaissance Squadron, based at Yokota, Japan, was flying at 34,000 feet over the South China Sea. Locally it was already the morning of the 22nd. The position given is about 140 kilometers (85 miles) south of Macau, then under Portuguese administration and now a special administrative region of China. The islands off the Chinese coast were closer, less than 80 kilometers away.\n\nAt 22:23 Greenwich time, with the sun just up, one of the electronic operators picked up a weak, strange signal. He asked the pilot to look in that direction, and the pilot and the gunner saw four pairs of round, dark objects. Two reports put the sighting at 22:40 and two others at 22:46. It lasted six minutes, until the plane left the area with the objects still in view.\n\nThe pairs formed a line about 50 miles long, with a ship a few miles off each end. The ships left wakes; the objects did not. Everything seemed to be moving slowly southwest. As the plane approached, the two objects in one pair drew together. The men believed they were flying 200 to 500 feet above the water, because they could see shadows set apart from them. The RB-66C passed directly overhead, and they still looked round.\n\nThe size was never settled. They compared it to the dome that protects a radar antenna, but one message makes that 25 or 30 feet across, another 100, and the final report lists both figures and goes as high as 200. The only observer named is Major Noble J. McSwain, the aircraft commander and the squadron's operations officer.\n\nThe first report went out on June 22 from Clark Air Base in the Philippines, headquarters of the Thirteenth Air Force. It said that six bearings placed the signal in the area of the objects. A second message, written there after the airmen were debriefed and forwarded from Hawaii on July 2, rated the crew's reliability as excellent. It added that this was not the \"usual type of UFO sighting\" and that there was no information on which to base an identification.\n\nTwo more encounters followed, about 75 kilometers to the southwest. On July 3, also Greenwich time, another crew watched a group of 16 cream-colored, oval objects in pairs for 13 minutes, using seven-power binoculars; the gunner counted eight more. On July 4 the same men saw, through the clouds, five brown objects about 60 feet long and 15 feet wide. They \"appeared to be fishing boats,\" the report says.",
+ "whyMatters": "La señal de radar parecía unir lo que captaban los aparatos con lo que veían los ojos, y ese vínculo se rompió. El informe de inteligencia del 13 de julio explica que, una vez analizada, resultó ser la de un radar comercial sin relación con los objetos. Su origen estaba bastante más lejos.\n\nQuedaba la película de la pantalla de radar del avión. Según el mismo informe, el fotograma 8180 muestra un eco que marca la posición de los objetos. La hora anotada es las 23:45, una hora después del avistamiento. Al ritmo de ese vuelo, el avión habría estado ya a unos 800 kilómetros. Puede ser un error al copiar la hora, pero el informe no lo aclara. En 1975 la película estaba en una división audiovisual, según una nota a mano, y no se conoce una copia publicada.\n\nEl centro de inteligencia técnica de la Fuerza Aérea (ATIC), en Ohio, respondió a los pocos días con un mensaje redactado por el mayor Robert J. Friend. Desde esa altura era casi imposible calcular la de un objeto de tamaño desconocido. Algo de 25 pies se vería tan pequeño que, sin prismáticos, no se podrían distinguir el color ni la sombra. Sugirió globos cautivos que sostuvieran un cable entre los dos barcos, o jirones de nubes bajas.\n\nLas sombras dan otra pista. El informe de julio las sitúa a unos tres diámetros de los objetos. El sol estaba muy bajo y alargaba mucho las sombras. Según un cálculo hecho para este caso con la posición y la hora del informe, una sombra tan próxima sitúa los objetos a menos de 20 pies del agua si medían 25 o 30, y por debajo de 130 aunque midieran 200. Ninguno de los dos resultados llega a la altura que creyeron ver. Con el tamaño menor, lo que describieron estaba casi pegado al mar.\n\nLa Marina de EE. UU. en Filipinas, consultada en agosto, no tenía información para identificarlos. Para los de junio pensó en aparatos meteorológicos, con reservas por el viento que hacía; los de principios de julio podían ser objetos a la deriva, y supuso que los del día 4 eran pesqueros. La tarjeta final resume el análisis del radar con tres posibilidades: submarinos, pesqueros o mantas gigantes. A mano, alguien escribió la conclusión: «surface activity». La manta gigante es oscura por arriba y puede medir 26 pies de punta a punta, según la agencia oceánica de EE. UU. (NOAA).\n\nNo consta en el expediente que ninguna de esas ideas se comprobara. La causa concreta sigue sin precisar, y el propio informe admite que la altura impidió una descripción detallada, aunque los pilotos tenían mucha experiencia en la región.",
+ "whyMatters_en": "The radar signal seemed to tie what the instruments picked up to what the men saw, and that link fell apart. The intelligence report of July 13 explains that, once analyzed, it proved to be a commercial radar that had nothing to do with the objects. Its source lay well beyond them.\n\nThat left the film of the plane's radar screen. According to the same report, frame 8180 shows an echo marking the position of the objects. The time given for it is 23:45, an hour after the sighting. At the speed of that flight, the plane would by then have been some 800 kilometers (500 miles) away. It may be a copying error, but the report does not say. In 1975 the film was held by an audiovisual division, according to a handwritten note, and there is no known published copy.\n\nThe Air Technical Intelligence Center (ATIC) in Ohio replied within days, in a message written by Major Robert J. Friend. From that height it was nearly impossible to judge the altitude of an object of unknown size. Something 25 feet across would look so small that, without binoculars, neither its color nor its shadow could be made out. He suggested captive balloons holding up a cable between the two ships, or shreds of low cloud.\n\nThe shadows offer another clue. The July report places them about three diameters from the objects. The sun was very low and stretched shadows a long way. By a calculation made for this case from the position and time in the report, a shadow that close puts the objects less than 20 feet above the water if they were 25 or 30 feet wide, and under 130 feet even if they were 200. Neither result reaches the height the men believed they saw. At the smaller size, what they described was almost touching the sea.\n\nThe U.S. Navy in the Philippines, consulted in August, had no information to identify them. For the June objects it thought of weather devices, with reservations because of the winds that day; those of early July could have been adrift, and it presumed that those of July 4 were fishing boats. The final card sums up the radar analysis with three possibilities: submarines, fishing boats or giant manta rays. Someone wrote the conclusion by hand: \"surface activity.\" The giant manta ray is dark on top and can measure 26 feet from tip to tip, according to the U.S. ocean agency, NOAA.\n\nThe file does not show that any of those ideas was tested. The specific cause remains undetermined, and the report itself admits that the altitude ruled out a detailed description, even though the pilots had plenty of experience in the region.",
+ "evidence": [
+  "Primer aviso, de la 13.ª Fuerza Aérea, 22 de junio de 1959 (pp. 13-14): ocho objetos esféricos de unos 25 pies en cuatro parejas separadas por unas 15 millas náuticas; un barco a unas 5 millas de cada extremo; «one of the pairs was seen to definitely move together on approach of aircraft».",
+  "Parte operativo del ala 67 de reconocimiento (pp. 17-18): dice que los objetos «were first noted» a las 22:23 por el operador «Raven Four», que tenía una señal extraña, y que el avistamiento fue a las 22:40. La señal siguió igual de intensa unas 250 millas náuticas tras dejar la zona. La tarjeta usa las 22:23. Otros datos: objetos de unos 100 pies, a 60 millas náuticas, con rumbo 215 grados y a 15 nudos. El mensaje de la 13.ª Fuerza Aérea da una visibilidad de 15 millas, muy inferior a esa distancia, y cúmulos que cubrían entre tres y cinco octavos del cielo, con la base a 1.200 pies (p. 4).",
+  "Mensaje de la 13.ª Fuerza Aérea reenviado el 2 de julio (pp. 3-5): «Reliability of crew excellent, objects were not usual type of UFO sighting. No information exists here upon which to base tentative identification of objects».",
+  "Informe de inteligencia 1264291, 13 de julio (pp. 7-8): piloto y artillero como testigos; señal «determined to be a commercial radar not associated with the objects»; eco de radar en el fotograma 8180, a las 23:45.02; en las películas del 3 y el 4 de julio los objetos no aparecen, por la ganancia alta.",
+  "Respuesta de la Marina en Filipinas, transmitida el 12 de agosto (p. 10): sin información que los identifique; «possibly meterological devices» para los de junio, objetos que pudieron salir días antes del estrecho de Hainan para los de principios de julio y pesqueros para los del 4.",
+  "Según un cálculo de efemérides hecho para este caso, el sol salió a las 21:46 de Greenwich y estaba a 7 grados de altura a las 22:23 y a 12 a las 22:46. A 500 pies de altura, la sombra habría caído a unos 2.350 pies. La ATIC usó 6 grados de sol y obtuvo 4.757 pies. Visto desde 34.000 pies, un objeto de 25 pies ocupa 2,5 minutos de arco."
+ ],
+ "evidence_en": [
+  "First report, from the Thirteenth Air Force, June 22, 1959 (pp. 13-14): eight spherical objects about 25 feet across, in four pairs about 15 nautical miles apart; a ship about 5 miles from each end; \"one of the pairs was seen to definitely move together on approach of aircraft.\"",
+  "Operational report of the 67th reconnaissance wing (pp. 17-18): it says the objects \"were first noted\" at 22:23 by operator \"Raven Four,\" who had a strange signal, and puts the sighting at 22:40. The signal stayed equally strong for about 250 nautical miles after the plane left the area. The card uses 22:23. Other details: objects of about 100 feet, 60 nautical miles away, on a track of 215 degrees at 15 knots. The Thirteenth Air Force message gives a visibility of 15 miles, far short of that distance, and cumulus clouds over three to five eighths of the sky, with bases at 1,200 feet (p. 4).",
+  "Thirteenth Air Force message forwarded on July 2 (pp. 3-5): \"Reliability of crew excellent, objects were not usual type of UFO sighting. No information exists here upon which to base tentative identification of objects.\"",
+  "Intelligence report 1264291, July 13 (pp. 7-8): pilot and gunner as witnesses; signal \"determined to be a commercial radar not associated with the objects\"; radar return on frame 8180, at 23:45.02; the films of July 3 and 4 do not show the objects, because of high gain.",
+  "Answer from the Navy in the Philippines, sent on August 12 (p. 10): no information identifying them; \"possibly meterological devices\" for the June objects, things that could have set out from Hainan Strait days earlier for those of early July, and fishing craft for those of July 4.",
+  "By an ephemeris calculation made for this case, the sun rose at 21:46 Greenwich time and stood 7 degrees high at 22:23 and 12 degrees at 22:46. From an altitude of 500 feet, the shadow would have fallen about 2,350 feet away. ATIC used a sun height of 6 degrees and got 4,757 feet. Seen from 34,000 feet, a 25-foot object spans 2.5 arcminutes."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente 1959-06-8406845, «South of Macao, China»",
+   "name_en": "Project Blue Book, file 1959-06-8406845, \"South of Macao, China\"",
+   "url": "https://archive.org/details/1959-06-8406845-SouthOfMacao-China",
+   "note": "Dieciocho páginas. Conclusión en la p. 1; primer aviso en las pp. 13-14; respuesta de la ATIC en las pp. 15-16; informe de inteligencia en las pp. 7-8.",
+   "note_en": "Eighteen pages. Conclusion on p. 1; first report on pp. 13-14; ATIC's reply on pp. 15-16; intelligence report on pp. 7-8."
+  },
+  {
+   "name": "Gilles Van Nederveen, «Sparks Over Vietnam: The EB-66 and the Early Struggle of Tactical Electronic Warfare» (Air University, 2000)",
+   "name_en": "Gilles Van Nederveen, \"Sparks Over Vietnam: The EB-66 and the Early Struggle of Tactical Electronic Warfare\" (Air University, 2000)",
+   "url": "https://apps.dtic.mil/sti/tr/pdf/ADA385145.pdf",
+   "note": "P. 11: los siete tripulantes del RB-66C y su trabajo de detección de radares.",
+   "note_en": "P. 11: the RB-66C's seven-man crew and its radar-detection work."
+  },
+  {
+   "name": "NOAA Fisheries, «Giant Manta Ray»",
+   "name_en": "NOAA Fisheries, \"Giant Manta Ray\"",
+   "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+   "note": "Tamaño y color de la manta gigante. No trata del caso.",
+   "note_en": "Size and color of the giant manta ray. It does not discuss the case."
+  },
+  {
+   "name": "Anuario de Macao 2018, capítulo de historia (Oficina de Comunicación Social de Macao)",
+   "name_en": "Macao Yearbook 2018, history chapter (Government Information Bureau, Macau)",
+   "url": "https://yearbook.gcs.gov.mo/yearbook_pdf/2018/myb2018ePA01CH23.pdf",
+   "note": "En inglés. El paso de la administración portuguesa a región administrativa especial de China en 1999.",
+   "note_en": "The change from Portuguese administration to a special administrative region of China in 1999."
+  }
+ ],
+ "classBasis": {
+  "es": "La tarjeta de Project Blue Book concluye «surface activity», actividad en la superficie, y cita el análisis del radar hecho por la ATIC: submarinos, pesqueros o mantas gigantes. No elige entre las tres. La apoyan la falta de una medida fiable de la altura, las sombras cercanas a los objetos y los pesqueros que otra tripulación vio en la zona el 4 de julio. En contra está lo que describieron los testigos: objetos redondos, sin estela y, según ellos, en el aire.",
+  "en": "The Project Blue Book card concludes \"surface activity\" and cites ATIC's radar analysis: submarines, fishing craft or giant manta rays. It does not choose among the three. Supporting it are the lack of any reliable measure of altitude, the shadows close to the objects and the fishing boats another crew saw in the area on July 4. Against it is what the witnesses described: round objects with no wake that they believed were airborne.",
+  "source": "Project Blue Book, expediente 1959-06-8406845, tarjeta (p. 1) e informe 1264291 (p. 8)",
+  "source_en": "Project Blue Book, file 1959-06-8406845, card (p. 1) and report 1264291 (p. 8)",
+  "url": "https://archive.org/details/1959-06-8406845-SouthOfMacao-China"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

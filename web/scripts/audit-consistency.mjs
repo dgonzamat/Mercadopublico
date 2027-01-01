@@ -518,6 +518,34 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "islas-virgenes-ra-ii-1970": "no se conoce foto de la luz; las de la expedición tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "malvinas-falkland-avion-1961": "el expediente es texto sin fotos y el archivo no deja copiarlo desde aquí (docs/registros.md, tanda 42, 1 ene 2027)",
+  "aland-bola-fuego-1946": "no se conoce foto; el diario francés y la revista tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "gibraltar-drones-2025": "no se ha publicado imagen del dron; las fotos de prensa tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "monstruo-saint-pierre-1935": "ni el boletín ni el diario traen imagen del animal (docs/registros.md, tanda 42, 1 ene 2027)",
+  "autillo-mosquito-island-2007": "el informe no trae foto de las egagrópilas (docs/registros.md, tanda 42, 1 ene 2027)",
+  "gaza-ofek-13-2023": "no hay copia libre del video ni del lanzamiento (docs/registros.md, tanda 40, 1 ene 2027)",
+  "sukhumi-2008": "Interfax no trae imagen y en la foto de celular solo salió un punto (docs/registros.md, tanda 40, 1 ene 2027)",
+  "tiraspol-1990": "la grabación de Saidakov no aparece y el libro no trae imágenes (docs/registros.md, tanda 40, 1 ene 2027)",
+  "tskhinvali-1989": "la crónica de Respublika no trae imagen del suceso (docs/registros.md, tanda 40, 1 ene 2027)",
+  "vatican-cross-1954": "no se conoce foto; los montajes y dibujos publicados tienen derechos (docs/registros.md, tanda 40, 1 ene 2027)",
+  "bestia-dowa-malaui-2003": "sin foto libre del animal ni de la búsqueda; las de prensa tienen derechos (1 ene 2027)",
+  "juba-globo-loon-2020": "la nota de Eye Radio no muestra los objetos y no hay foto libre de los globos sobre Juba (1 ene 2027)",
+  "leribe-lesoto-1995": "los papeles falsos se publicaron en revistas sin licencia libre (1 ene 2027)",
+  "saladare-asmara-1970": "las fotos del médico están en The Edge of Reality (1975), con derechos (1 ene 2027)",
+  "sheila-hayter-yibuti-1951": "no hay foto del suceso y el libro de Hayter (1959) tiene derechos (1 ene 2027)",
+  "touni-minwi-mauricio-1994": "no se conoce ninguna imagen del personaje; la prensa de 1994 tiene derechos (1 ene 2027)",
+  "balakan-kaptar-1959": "Merezhinski no tomó la foto y las publicaciones de Porshnev no traen imagen del suceso (1 ene 2027)",
+  "barein-1979": "el dibujo de UFO-Nyt (1980) tiene derechos (1 ene 2027)",
+  "catar-1988": "ninguna de las notas de prensa halladas lleva foto (1 ene 2027)",
+  "dubai-1978": "la foto de Salimeen solo se conoce por Arab Times, CENAP y UFO-Nyt, con derechos (1 ene 2027)",
+  "jafr-al-ghad-2010": "la portada de Al Ghad tiene derechos (1 ene 2027)",
+  "mary-1990": "relato sin imagen; el artículo de 1991 no se ha hallado (1 ene 2027)",
+  "pamir-hombre-nieves-1957": "Pronin no tomó foto; las actas de la Academia se citan por Ilyina (2015), con derechos (1 ene 2027)",
+  "shaitan-mazar-1991": "la grabación de la expedición de 1998 no se halló con licencia libre (1 ene 2027)",
+  "singapur-bennet-1956": "la foto salió en la prensa de Singapur y no se ha hallado; las revistas de 1956 solo la describen (1 ene 2027)",
+  "petite-ile-reunion-1975": "los dibujos y mapas son de Lumières dans la nuit, con derechos; el GEIPAN no respondió (1 ene 2027)",
+  "sarramea-1957": "las revistas que lo cuentan tienen derechos y no se conocen fotos de las huellas (1 ene 2027)",
   "conyers-san-cristobal-2023": "la policía no publicó fotos del objeto ni de lo recogido (1 ene 2027)",
   "santa-lucia-la-cosa-1994": "las fotos del gusano son de Walt Stearns, con derechos (1 ene 2027)",
   "mauren-ufo-2017": "la imagen es del Volksblatt, con derechos sin aclarar (1 ene 2027)",
@@ -635,11 +663,23 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "sabah-medusa-larga-marcha-2026": "los videos de Kota Kinabalu son de particulares en Threads y X, sin licencia; MYSA solo publicó en Facebook y mysa.gov.my no responde; la foto de la Armada filipina es de otro lugar y su licencia no está declarada; la foto del despegue es de CGTN (CMG) con copyright; Commons y archive.org secos",
   // Ficha nueva del 3 dic 2026 (detalle en docs/registros.md):
   "tivat-dubrovnik-1975": "el único documento es el boletín de APRO, con derechos; no se conoce foto de la luz ni la cinta de la torre (1 ene 2027)",
+  "guadalupe-1959": "la carta de Gascon solo consta en el boletín de la SAF y en LDLN 57, con derechos; no hay foto de las luces (1 ene 2027)",
+  "kourou-1977": "la web del GEIPAN no respondió (503) y del caso solo se conoce el resumen; nadie fotografió la luz ni la cometa (1 ene 2027)",
+  "philipsburg-1990": "relato de un solo testigo, sin foto ni documento; la página que lo publicó tiene derechos (1 ene 2027)",
+  "san-martin-2023": "los videos y fotos del halo son de particulares y de prensa, con derechos (1 ene 2027)",
   "zuiyo-maru-1977": "las cinco fotos y el dibujo de Michihiko Yano son de la tripulación y de la compañía Taiyo, sin licencia; el volumen de 1978 no está digitalizado y la figura de Tamura (1979) es de la revista Kagaku to Seibutsu, sin licencia libre; Commons, Openverse y archive.org sin nada del suceso con licencia",
   // Ficha nueva del 4 dic 2026 (detalle en docs/registros.md):
   "bluff-creek-patterson-gimlin-1967": "la película es de Patterson, que la registró en 1967, y sus derechos se disputaron después; los fotogramas de Commons están propuestos para borrado (12 nov 2026) por dudas sobre el dominio público, los ítems de archive.org no tienen licencia verificable y la foto del molde es del Museo Estatal de Arizona, sin licencia; Openverse dio 429",
   // Ficha nueva del 18 dic 2026 (detalle en docs/registros.md):
   "faridpur-objeto-derribado-2026": "el mensaje de la ISPR es solo texto y las obras del Gobierno de Bangladés tienen derechos; las fotos de los restos y de Charkumari son de Prothom Alo y otros diarios, con copyright; isprbd.mil.bd no responde; Commons y archive.org secos",
+  // Fichas nuevas del 1 ene 2027 (detalle en docs/registros.md):
+  "seman-2007": "los relatos no mencionan foto ni parte de servicio; no se conoce la noticia original de 2007",
+  "andorra-enclar-1967": "el único artículo (Flying Saucer Review 13-6, 1967) no lleva fotos ni dibujos y tiene derechos",
+  "logoisk-2006": "el único intento de foto salió negro; las imágenes y los planos de Ufokom tienen derechos",
+  "gornji-lajici-2007": "las fotos de las piedras son de prensa, con derechos; no se conoce informe de análisis",
+  "luxemburgo-1986": "no se conoce foto del paso; los dibujos y el mapa de Sauval (Ciel et Terre, 1986) y los diarios tienen derechos",
+  "karbinci-2012": "el video es de Mentor Saiti (YouTube), sin licencia libre, y las demás imágenes son de prensa y de la empresa",
+  "xemxija-1989": "la foto salió en The Times (Malta) y en Hyphen (1991), con derechos; el negativo se lo llevó el turista",
   // Ficha nueva del 18 dic 2026 (detalle en docs/registros.md):
   "delta-dl500-oklahoma-2026": "no hay imagen de las luces: el audio del control aéreo es de FlightDeck y Flightdrama, sin licencia, sobre una animación del avión; ni Delta ni la FAA publicaron nada; Commons solo tiene fotos del avión en otros vuelos (contexto) y archive.org está seco",
 };
@@ -2424,6 +2464,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // alojado del que sacar una página (`<id>-portada.jpg`). Las excepciones llevan
   // su porqué; si la ficha gana imagen o pierde el dibujo, se sacan de aquí.
   const DIBUJO_CON_DOCUMENTO = {
+    "martinica-1965": "el documento es la gráfica de vientos de esa noche: no muestra la luz ni cuenta el suceso",
     "granada-gairy-1975": "el acta de la ONU solo dice que vio un ovni; lo que vio lo contó después a la prensa",
   "kwajalein-1973": "el extracto de Bell Labs trata de los ensayos del atolón y no nombra el caso (1 ene 2027)",
     "lakenheath-bentwaters-1956": "el escaneo del expediente es casi ilegible",
@@ -2490,6 +2531,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "atacama-ata-2018": "figura del estudio del ejemplar",
     "blemios-ewaipanoma-1595": "grabado antiguo de la misma criatura",
     "celacanto-anjouan-1952": "el mismo avión que trajo el ejemplar",
+    "gustave-ruzizi-2002": "restos de la instalación hecha para capturar al animal",
     "jackalope-shope-1933": "ejemplares de museo con la enfermedad del caso",
     "kellas-gato-negro-1984": "un ejemplar real de gato de Kellas",
     "kongamato-melland-1923": "mapa del libro donde se contó el caso",

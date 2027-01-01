@@ -1,0 +1,120 @@
+{
+ "id": "villa-cisneros-1968",
+ "num": 997,
+ "name": "Villa Cisneros · una luz acompaña a un avión hasta Canarias",
+ "name_en": "Villa Cisneros · a light follows an airliner to the Canaries",
+ "seoTitle": "Villa Cisneros 1968: la luz que siguió al vuelo de Spantax",
+ "seoTitle_en": "Villa Cisneros 1968: the light that followed the Spantax flight",
+ "seoDescription": "El 14 de marzo de 1968 la tripulación de un avión de Spantax y el aeropuerto de Villa Cisneros, en el Sahara español, vieron una luz. El informe militar y la hipótesis de la estrella Arturo.",
+ "seoDescription_en": "On March 14, 1968, a Spantax crew and staff at Villa Cisneros airport, in Spanish Sahara, saw a light. The military inquiry and the case for the star Arcturus.",
+ "year_start": 1968,
+ "country": "EH",
+ "country_name": "Sahara Occidental",
+ "flag": "🌍",
+ "location": {
+  "lat": 23.72,
+  "lng": -15.93,
+  "place": "Aeropuerto de Villa Cisneros (hoy Dajla), Sahara Occidental",
+  "place_en": "Villa Cisneros airport (now Dakhla), Western Sahara",
+  "precision": "exact"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "planeta_estrella",
+ "posterior": {
+  "mundano_natural": 0.68,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.02,
+  "nohumano_abierto": 0.03,
+  "indet": 0.22
+ },
+ "probability": 27,
+ "summary": "La noche del 14 de marzo de 1968, los pilotos de un avión de Spantax que llegaba a Villa Cisneros, en el Sahara español, vieron una luz blanca que parecía volar a su altura y se apagó a los pocos segundos. Al despegar de vuelta a Las Palmas, la torre les avisó de una luz a su derecha, que la tripulación tuvo a la vista más de una hora. La vieron también oficiales y médicos en tierra. El instructor militar no halló explicación; el comandante había dicho que en la vuelta «bien pudiera ser una estrella».",
+ "summary_en": "On the night of March 14, 1968, the pilots of a Spantax airliner arriving at Villa Cisneros, in Spanish Sahara, saw a white light that seemed to fly at their height and went out after a few seconds. When they took off again for Las Palmas, the tower alerted them to a light on their right, which the crew kept in sight for over an hour. Officers and medical staff on the ground saw it too. The military investigator found no explanation; the captain had said that on the way back it \"could well be a star.\"",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/villa-cisneros-1968-portada.jpg",
+   "type": "image",
+   "title": "El croquis del capitán médico, con la luz y el avión",
+   "title_en": "The medical captain's sketch, with the light and the plane",
+   "description": "Arriba, la luz en su primera y su última posición; debajo, el avión y la pista.",
+   "description_en": "At top, the light in its first and last positions; below, the plane and the runway.",
+   "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+   "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+   "license": "CC BY 4.0"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/villa-cisneros-1968-expediente.pdf",
+   "type": "pdf",
+   "title": "El informe militar: las declaraciones de los testigos y las conclusiones",
+   "title_en": "The military inquiry: the witnesses' statements and the conclusions",
+   "description": "Catorce de las 21 páginas del original: el resumen con que se desclasificó en 1992, el informe del instructor, las declaraciones firmadas el 27 de marzo de 1968, el croquis del capitán médico, el extracto del 21 de marzo y el telegrama del 18. Faltan carátulas, índice y oficios de remisión. Los nombres ya venían borrados; aquí se taparon también las firmas. El enlace lleva al original completo.",
+   "description_en": "Fourteen of the original's 21 pages: the summary with which it was declassified in 1992, the investigator's report, the statements signed on March 27, 1968, the medical captain's sketch, the summary of March 21 and the telegram of March 18. Cover sheets, index and transmittal letters are left out. The names had already been erased; here the signatures are covered as well. The link leads to the full original.",
+   "source": "Ejército del Aire, Biblioteca Virtual de Defensa",
+   "source_en": "Spanish Air Force, Biblioteca Virtual de Defensa",
+   "license": "CC BY 4.0",
+   "fallbackUrl": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=143605"
+  }
+ ],
+ "whatHappened": "El jueves 14 de marzo de 1968, un avión Fokker de la compañía española Spantax hacía la línea de Las Palmas de Gran Canaria a Villa Cisneros. Esa ciudad, hoy Dajla, estaba en el Sahara, que España administraba entonces. Según el cuaderno de a bordo, que el segundo piloto enseñó décadas después, aterrizó a las 20:29 y volvió a despegar a las 21:15. La hora local coincidía con la universal.\n\nPoco antes de tomar tierra, a unos 3.000 pies de altura, el segundo piloto vio una luz. Le pareció que volaba a su altura y que hacía un giro de aproximación contrario al suyo, y pensó en otro avión. La torre contestó que no tenía ninguno. Segundos después, contó, la luz subió un poco y se apagó de repente, con el cielo despejado y la Luna llena. El comandante la describió blanca y brillante. El controlador no la vio.\n\nEn tierra, los pilotos lo comentaron con el oficial de tráfico. Cuando el avión despegó de regreso, un capitán médico con estudios de astronomía vio una luz rojiza y avisó. El oficial subió a la torre con un teniente y la miró con prismáticos. Parecía la luz de navegación de un avión, pero más potente, y avanzaba junto al aparato. El controlador la vio «casi pegada al avión». Llamaron a la tripulación y preguntaron si tenían una luz a la derecha. Respondieron que sí.\n\nEl capitán médico dio la medida más precisa. La situó en un rumbo de 40 grados, al noreste, y a unos 30 grados de altura, arriba y a la derecha del avión, con un brillo parecido al de Júpiter. En tres minutos y medio se movió unos 5 grados hacia el norte y pasó del rojizo al blanco. No creyó que fuera un avión, un satélite ni un meteoro, e hizo un croquis.\n\nA bordo, la luz siguió a la derecha durante casi todo el viaje. El comandante calculó 30 o 40 kilómetros de distancia; la azafata, 15. Les pareció que subía y bajaba. A los veinte minutos llamaron para decir que se acercaba, aunque no la creyeron peligrosa. La perdieron al bajar hacia Las Palmas, entre nubes. Los pasajeros no se enteraron de nada.\n\nLa prensa habló el 17 de marzo de pánico a bordo y de una azafata desmayada. La tripulación lo negó, y el Ejército del Aire abrió una investigación. El general al mando en Canarias informó a Madrid el día 18 y envió un resumen el 21. Las declaraciones se firmaron el 27.\n\nEl instructor contó más de cincuenta testigos, aunque solo recogió nueve declaraciones. Anotó que no coincidían en el color, blanco para la tripulación y naranja desde tierra, ni en la distancia: 15 kilómetros según la tripulación y tres como máximo desde tierra. Concluyó que «ninguno acierta a dar una explicación razonable», por lo que era «imposible determinar la naturaleza» de la luz. Los papeles se hicieron públicos en 1992.",
+ "whatHappened_en": "On Thursday, March 14, 1968, a Fokker airliner of the Spanish company Spantax was flying the route from Las Palmas, on Gran Canaria, to Villa Cisneros. That town, now Dakhla, was in the Sahara, then administered by Spain. According to the flight log, which the copilot showed decades later, it landed at 20:29 and took off again at 21:15. Local time was the same as universal time.\n\nShortly before touchdown, at about 3,000 feet, the copilot saw a light. It seemed to him to be flying at their height and turning onto an approach opposite to theirs, and he thought of another plane. The tower answered that it had none. Seconds later, he said, the light climbed a little and suddenly went out, with a clear sky and a full Moon. The captain described it as white and bright. The controller did not see it.\n\nOn the ground, the pilots talked about it with the traffic officer. When the plane took off for the return trip, a medical captain who had studied astronomy saw a reddish light and raised the alert. The officer went up to the tower with a lieutenant and looked at it through binoculars. It resembled an aircraft's navigation light, but stronger, and it moved along with the plane. The controller saw it \"almost stuck to the plane.\" They called the crew and asked whether they had a light on their right. The crew said yes.\n\nThe medical captain gave the most precise measurement. He placed it on a bearing of 40 degrees, to the northeast, and about 30 degrees high, above and to the right of the plane, about as bright as Jupiter. In three and a half minutes it moved some 5 degrees to the north and changed from reddish to white. He did not believe it was a plane, a satellite or a meteor, and he drew a sketch.\n\nOn board, the light stayed on the right for almost the whole trip. The captain put it at 30 or 40 kilometers (19 to 25 miles) away; the flight attendant, at 15 (9 miles). It seemed to them to rise and fall. Twenty minutes out they called to say it was coming closer, though they did not think it dangerous. They lost it among clouds as they descended toward Las Palmas. The passengers noticed nothing.\n\nOn March 17 the press spoke of panic on board and a flight attendant who had fainted. The crew denied it, and the Spanish Air Force opened an inquiry. The commanding general in the Canaries informed Madrid on March 18 and sent a summary on the 21st. The statements were signed on the 27th.\n\nThe investigator counted more than fifty witnesses but took only nine statements. He noted that they did not agree on color, white to the crew and orange from the ground, or on distance: 15 kilometers (9 miles) to the crew, three (2 miles) at most to those on the ground. He concluded that \"none manages to give a reasonable explanation,\" so that it was \"impossible to determine the nature\" of the light. The papers were made public in 1992.",
+ "whyMatters": "Pocas luces de aquellos años tuvieron testigos tan variados: dos pilotos, una azafata, personal de la torre, militares y dos sanitarios, en el aire y en tierra. Pero no está claro que todos vieran lo mismo. Hubo una luz antes del aterrizaje y otra después del despegue, y los propios testigos las unieron.\n\nPara la segunda, la primera persona que habló de una estrella fue el comandante. El resumen del 21 de marzo recoge que, en esa ocasión, «bien pudiera ser una estrella lo que estaba observando». En la declaración que firmó seis días después esa frase no aparece. A El Eco de Canarias le dijo que podía ser «una estrella o un coche en el desierto». La azafata, en cambio, descartó por completo una estrella.\n\nEl investigador Manuel Borraz propuso una en concreto, Arturo (Arcturus), la más brillante del cielo del norte. Un cálculo de posiciones hecho para este caso lo apoya. A las 21:15 acababa de asomar por el este-noreste; una hora después, cerca de Gran Canaria, estaba a unos 14 grados de altura. El avión volaba casi hacia el norte, así que la tenía delante y a la derecha todo el trayecto. Una estrella no se queda atrás, por rápido que se vuele, y cerca del horizonte cambia de color y de brillo.\n\nLa idea encaja peor con lo que se vio desde tierra. En el rumbo y la altura que dio el capitán médico estaban las estrellas de la Osa Mayor, unas cuarenta veces más débiles que Júpiter. El propio Júpiter brillaba esa noche, pero al este y mucho más alto. Borraz pensó en otras estrellas, como la Polar, aunque poco brillantes, y en 2009 dejó esa parte sin resolver por falta de datos, igual que la luz de la llegada, para la que no encontró ningún astro. El acercamiento que los pilotos comunicaron por radio tampoco lo explica una estrella, salvo como impresión.\n\nCon el tiempo, el relato cambió. En un libro de 1981, la luz era un «gran disco luminoso». En 2008 el segundo piloto la recordaba subiendo casi en vertical a una velocidad increíble, cuando en 1968 había hablado de un ascenso de «pequeño ángulo». Y en 2016 el comandante dijo al escritor Ricardo Campo que en el regreso él no vio ninguna luz, al contrario de lo que había firmado.\n\nUn testimonio añadido tampoco ayuda. El instructor citó a un capitán que viajaba con un convoy y vio una luz roja junto al avión. Ese militar contó años después que la vio hacia las 18:30 o las 19:00, a unos 100 kilómetros, y que nunca vio el avión.\n\nEspaña se retiró del territorio en 1976 y lo repartió entre Marruecos y Mauritania. Dajla quedó en la parte mauritana hasta 1979; desde entonces la administra Marruecos, igual que la mayor parte del territorio. El Frente Polisario reclama la independencia, y la ONU no ha dado por cerrada la cuestión.",
+ "whyMatters_en": "Few lights of those years had such varied witnesses: two pilots, a flight attendant, tower staff, military officers and two medical staff, in the air and on the ground. But it is not clear that they all saw the same thing. There was one light before the landing and another after takeoff, and it was the witnesses who joined them together.\n\nFor the second, the first person to mention a star was the captain. The summary of March 21 records that on that occasion it \"could well be a star he was watching.\" In the statement he signed six days later, that sentence is missing. He told the newspaper El Eco de Canarias that it might be \"a star or a car in the desert.\" The flight attendant, however, completely ruled out a star.\n\nResearcher Manuel Borraz proposed one in particular, Arcturus, the brightest in the northern sky. A calculation of positions made for this case supports him. At 21:15 it had just come up in the east-northeast; an hour later, near Gran Canaria, it stood about 14 degrees high. The plane was flying almost due north, so it had the star ahead and to the right the whole way. A star never falls behind, however fast one flies, and near the horizon it changes color and brightness.\n\nThe idea fits less well with what was seen from the ground. At the bearing and height given by the medical captain stood the stars of the Big Dipper, some forty times fainter than Jupiter. Jupiter itself was shining that night, but in the east and much higher. Borraz considered other stars, such as Polaris, though they are faint, and in 2009 he left that part unsolved for lack of data, along with the light seen on arrival, for which he found no matching star or planet. Nor can a star account for the approach the pilots reported by radio, except as an impression.\n\nOver time the story changed. In a 1981 book the light was a \"great luminous disk.\" In 2008 the copilot remembered it climbing almost vertically at incredible speed, when in 1968 he had spoken of a climb at a \"small angle.\" And in 2016 the captain told writer Ricardo Campo that on the way back he had seen no light at all, the opposite of what he had signed.\n\nOne additional account does not help either. The investigator cited a captain traveling with a convoy who saw a red light beside the plane. Years later that officer said he had seen it at about 18:30 or 19:00, some 100 kilometers (60 miles) away, and that he never saw the plane.\n\nSpain withdrew from the territory in 1976, leaving it divided between Morocco and Mauritania. Dakhla was in the Mauritanian part until 1979; since then it has been administered by Morocco, like most of the territory. The Polisario Front claims independence, and the UN has not considered the question settled.",
+ "evidence": [
+  "Comandante: antes de aterrizar, «una luz brillante de color blanca»; en el regreso, una luz blanca a la derecha, a unos 30 o 40 kilómetros, que siguieron viendo hasta iniciar el descenso (declaración del 27 de marzo de 1968, p. 9). Añadió que mantuvo «siempre» la misma posición respecto al avión; según la azafata, al iniciarse el descenso «fue colocándose sobre la vertical del avión» (p. 11).",
+  "Segundo piloto: la primera luz inició «una maniobra de ascenso con pequeño ángulo desapareciendo repentinamente»; color «ligeramente azulado» (p. 10).",
+  "Controlador: «una gran luz roja casi pegada al avión», que después distinguió como un objeto aparte (p. 14).",
+  "Capitán médico: rumbo de 40 grados, altura aproximada de 30 grados, magnitud «semejante a la del planeta Júpiter», unos tres minutos y medio de observación y un desplazamiento de unos 5 grados (p. 15; croquis, p. 16).",
+  "Resumen del general al mando, 21 de marzo de 1968: el comandante manifestó «que en esta ocasión bien pudiera ser una estrella lo que estaba observando» (p. 20).",
+  "Conclusión del instructor, 28 de marzo de 1968: «todos vieron el fenómeno y ninguno acierta a dar una explicación razonable por lo que es imposible determinar la naturaleza del mismo» (p. 8).",
+  "Posiciones calculadas para Villa Cisneros a las 21:15, hora universal: Arturo, rumbo 69 grados y 1 grado de altura; Júpiter, rumbo 101 y 55 de altura; Alioth, de la Osa Mayor, rumbo 37 y 26 de altura. A esa altura el aire debilita tanto una estrella que Arturo no se habría visto brillante en los primeros minutos del regreso."
+ ],
+ "evidence_en": [
+  "Captain: before landing, \"a bright white light\"; on the way back, a white light to the right, some 30 or 40 kilometers (19 to 25 miles) away, which they kept seeing until they began their descent (statement of March 27, 1968, p. 9). He added that it \"always\" kept the same position relative to the plane; according to the flight attendant, as the descent began it \"moved into place directly above the plane\" (p. 11).",
+  "Copilot: the first light began \"a climb at a small angle, suddenly disappearing\"; color \"slightly bluish\" (p. 10).",
+  "Controller: \"a large red light almost stuck to the plane,\" which he later made out as a separate object (p. 14).",
+  "Medical captain: bearing of 40 degrees, height of about 30 degrees, magnitude \"similar to that of the planet Jupiter,\" about three and a half minutes of observation and a shift of some 5 degrees (p. 15; sketch, p. 16).",
+  "Commanding general's summary, March 21, 1968: the captain stated \"that on this occasion it could well be a star he was watching\" (p. 20).",
+  "Investigator's conclusion, March 28, 1968: \"all saw the phenomenon and none manages to give a reasonable explanation, so it is impossible to determine its nature\" (p. 8).",
+  "Positions calculated for Villa Cisneros at 21:15 universal time: Arcturus, bearing 69 degrees, 1 degree high; Jupiter, bearing 101, 55 high; Alioth, in the Big Dipper, bearing 37, 26 high. That low, the air dims a star so much that Arcturus would not have looked bright in the first minutes of the return flight."
+ ],
+ "sources": [
+  {
+   "name": "Ejército del Aire (España), expediente 680314, «Villa Cisneros», desclasificado en 1992 (21 páginas), Biblioteca Virtual de Defensa",
+   "name_en": "Spanish Air Force, file 680314, \"Villa Cisneros,\" declassified in 1992 (21 pages), Biblioteca Virtual de Defensa",
+   "url": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=143605",
+   "note": "Fuente primaria. Las páginas citadas son las del PDF original. Las citas están copiadas del documento, con la ortografía corregida.",
+   "note_en": "Primary source. Page numbers are those of the original PDF. The quotations were translated from the Spanish for this case."
+  },
+  {
+   "name": "Ricardo Campo, «14 de marzo de 1968: un ovni de ida y vuelta», Naukas (25 de octubre de 2016)",
+   "name_en": "Ricardo Campo, \"14 de marzo de 1968: un ovni de ida y vuelta,\" Naukas (October 25, 2016)",
+   "url": "https://naukas.com/2016/10/25/14-de-marzo-de-1968-un-ovni-de-ida-y-vuelta/",
+   "note": "Recoge la entrevista de El Eco de Canarias (17 de marzo de 1968), las horas del cuaderno de a bordo, los análisis de Manuel Borraz y las entrevistas de 2008 y 2016 con los pilotos.",
+   "note_en": "Includes the interview in El Eco de Canarias (March 17, 1968), the times in the flight log, Manuel Borraz's analyses and the 2008 and 2016 interviews with the pilots."
+  },
+  {
+   "name": "MINURSO (ONU), «Background»",
+   "name_en": "MINURSO (UN), \"Background\"",
+   "url": "https://minurso.unmissions.org/background",
+   "note": "Historia del territorio desde la retirada de España.",
+   "note_en": "History of the territory since Spain's withdrawal."
+  }
+ ],
+ "classBasis": {
+  "es": "El comandante dijo al mando de Canarias, según el resumen del 21 de marzo de 1968, que la luz del regreso «bien pudiera ser una estrella». Manuel Borraz propuso Arturo, y las posiciones lo permiten: salía a la derecha de la ruta y subió unos 14 grados durante el vuelo. La clase cubre solo esa parte. La luz vista antes de aterrizar sigue sin causa propuesta que encaje, y la que observaron desde el aeropuerto no coincide con ninguna estrella tan brillante como decían. Tampoco explica Arturo que la luz pareciera brillante a los dos o tres minutos del despegue, cuando la estrella rozaba el horizonte. La azafata descartó una estrella y el instructor no dio explicación.",
+  "en": "The captain told the Canaries command, according to the summary of March 21, 1968, that the light on the return trip \"could well be a star.\" Manuel Borraz proposed Arcturus, and the positions allow it: it was rising to the right of the route and climbed to about 14 degrees during the flight. The class covers only that part. No proposed cause fits the light seen before landing, and the one watched from the airport matches no star as bright as they said. Nor does Arcturus explain why the light looked bright two or three minutes after takeoff, when the star was barely above the horizon. The flight attendant ruled out a star, and the investigator gave no explanation.",
+  "source": "Ricardo Campo, «14 de marzo de 1968: un ovni de ida y vuelta», Naukas (25 de octubre de 2016)",
+  "source_en": "Ricardo Campo, \"14 de marzo de 1968: un ovni de ida y vuelta,\" Naukas (October 25, 2016)",
+  "url": "https://naukas.com/2016/10/25/14-de-marzo-de-1968-un-ovni-de-ida-y-vuelta/"
+ },
+ "evidenceReviewed": "2027-01-01"
+}
