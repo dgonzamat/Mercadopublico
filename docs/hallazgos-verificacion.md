@@ -2948,6 +2948,42 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | xemxija-1989 | omisión | MEDIA: Open Minds advirtió que la gaviota no encajaba con el testigo de 2012 | no |
 | xemxija-1989 | cifra/hora | MEDIA: la altura en la foto va de 18 a 46 grados | no |
 | xemxija-1989 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| dakar-1952 | omisión | MEDIA: otro aviso escéptico de Argelia en la misma prensa (globos con luz) | no |
+| dakar-1952 | atribución | BAJA: cargo del testigo en la traducción de la CIA | no |
+| yaunde-1954 | atribución | MEDIA: el artículo de 1966 es de Jacques y Janine Vallée, no de uno solo | no |
+| yaunde-1954 | cifra/hora | MEDIA: no fue un solo despacho; al menos diecisiete diarios y «al menos cinco» lugares | no |
+| yaunde-1954 | omisión | MEDIA: la Luna casi llena estaba en el este, hacia donde se fue el objeto | no |
+| concorde-eclipse-1973 | omisión | ALTA: la nota situaba las nubes a unos 20 km, muy por debajo de las estelas conocidas | no |
+| concorde-eclipse-1973 | atribución | MEDIA: los siete meses sin publicar los explica Guérin; Turcat no se pronunció | no |
+| concorde-eclipse-1973 | cifra/hora | BAJA: la protesta de los investigadores se refiere al miércoles, no al jueves | no |
+| niamey-1968 | cifra/hora | MEDIA: altura mínima iluminada, 1.500 km y no 1.600 | no |
+| niamey-1968 | ausencia | MEDIA: el catálogo sí anota un misil R-12U ese día, sin hora | no |
+| niamey-1968 | atribución | BAJA: la fuente no dice de qué país era la Fuerza Aérea | no |
+| lome-1974 | omisión | MEDIA: la temporada de oleaje fuerte es agosto y septiembre, no marzo | no |
+| lome-1974 | ausencia | BAJA: no hay declaración de la mujer; Mesnard no sabía nada de ella | no |
+| tessalit-1951 | omisión | MEDIA: el límite de altura depende de que la sombra fuera nítida | no |
+| tessalit-1951 | ausencia | BAJA: «no se conoce» en lugar de afirmar que no hay parte de vuelo | no |
+| tagant-cocodrilos-1993 | omisión | ALTA: el ejemplar recogido en 1993 sí se analizó (Hekkala 2011); el tier pasa de A a S | no |
+| tagant-cocodrilos-1993 | atribución | BAJA: los muertos a golpes son del estudio de 2011, no del de 2014 | no |
+| gambo-1983 | atribución | MEDIA: la propuesta de Orrick era un zifio de Shepherd retorcido, no un jirón de piel | no |
+| gambo-1983 | omisión | MEDIA: la explicación del nombre mandinka y el entierro según Freeman | no |
+| gambo-1983 | cifra/hora | BAJA: la tienda de Baka Samba estaba en el mercado de Kotu, no en la playa | no |
+| cacheu-cocodrilos-2015 | omisión | ALTA: un cruce antiguo entre especies podría explicar el ADN; los autores piden confirmarlo | no |
+| cacheu-cocodrilos-2015 | cifra/hora | MEDIA: dos o tres muertos, según la fuente | no |
+| cacheu-cocodrilos-2015 | clasificación | MEDIA: se propuso «ordinaria»; el segundo lector la rechazó y queda como población reaparecida | no |
+| lagarto-gigante-cabo-verde-2002 | clasificación | ALTA: ninguna fuente nombra otro animal; pasa de ordinaria a sin decidir y de tier A a S | no |
+| lagarto-gigante-cabo-verde-2002 | omisión | ALTA: el equipo de Vasconcelos admite que podían quedar ejemplares | no |
+| lagarto-gigante-cabo-verde-2002 | cifra/hora | MEDIA: el boletín es de diciembre de 2004 y los huesos, de hacia 2002 | no |
+| dakar-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| yaunde-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| concorde-eclipse-1973 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| niamey-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lome-1974 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tessalit-1951 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tagant-cocodrilos-1993 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gambo-1983 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| cacheu-cocodrilos-2015 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lagarto-gigante-cabo-verde-2002 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | aruba-1954 | cifra | ALTA: «hacia las diez o las once» se había leído como una duración de una hora | no |
 | aruba-1954 | atribución | ALTA: el objeto «parecía quieto»; las notas dicen que flotaba o volaba y un vecino, que se movía | no |
 | aruba-1954 | atribución | MEDIA: el puerto disponía de binoculares, pero la nota no dice que los usara | no |

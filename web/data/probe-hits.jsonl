@@ -147,10 +147,21 @@
 {"date":"2026-12-31","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/silver-lake-serpiente-1855.json"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E63","where":"data/cases"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}
+{"date":"2027-01-01","probe":"audit-consistency","rule":"E53","where":"data/cases"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"cryptid obligatorio en un críptido: una criatura de data/cry","where":"cases/tagant-cocodrilos-1993.json"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E57","where":"data/cases"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E52","where":"data/cases"}
-{"date":"2027-01-01","probe":"audit-consistency","rule":"E53","where":"data/cases"}
 {"date":"2027-01-01","probe":"validate-schema","rule":"recreación: source y source_en deben decir de qué foto sale ","where":"cases/tivat-dubrovnik-1975.json"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E7","where":"data/cases/autillo-mosquito-island-2007.json"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E56","where":"data/cases"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"sin-id","where":"app/cases/[slug]/page.tsx"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/gambo-1983.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/niuafoou-apolo-12-1969.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/palaos-humanos-diminutos-2008.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/punae-samoa-1984.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/sakteng-pelo-2022.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/soumankoi-2024.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/tagant-cocodrilos-1993.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/tessalit-1951.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/tobago-cays-2011.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/yaunde-1954.json"}

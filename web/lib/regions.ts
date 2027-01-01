@@ -97,8 +97,9 @@ const COUNTRY_REGION: Record<string, Region> = {
   // África
   DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa",
   NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa",
-  SL: "africa", ZM: "africa", NA: "africa", CI: "africa", MZ: "africa", GN: "africa", BW: "africa", ST: "africa", LR: "africa",
-  TZ: "africa", MG: "africa", SO: "africa", RW: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa", RE: "africa",
+  SL: "africa", ZM: "africa", NA: "africa", SN: "africa", CM: "africa", TD: "africa", TG: "africa", ML: "africa", MR: "africa",
+  GM: "africa", GW: "africa", CV: "africa", TZ: "africa", MG: "africa", SO: "africa", RW: "africa", CI: "africa", MZ: "africa",
+  GN: "africa", BW: "africa", ST: "africa", LR: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa", RE: "africa",
   UG: "africa", LS: "africa", ER: "africa", BI: "africa", SZ: "africa", MW: "africa", MU: "africa", SC: "africa", SS: "africa",
 };
 

@@ -1,0 +1,138 @@
+{
+ "id": "lagarto-gigante-cabo-verde-2002",
+ "num": 1042,
+ "name": "Santa Luzia · dos huesos atribuidos a un lagarto extinto",
+ "name_en": "Santa Luzia · two bones attributed to an extinct giant skink",
+ "seoTitle": "El lagarto gigante de Cabo Verde: ¿sobrevivió?",
+ "seoTitle_en": "The Cape Verde giant skink: did it survive?",
+ "seoDescription": "Dos huesos en un excremento de gato hicieron pensar que el lagarto gigante de Cabo Verde seguía vivo. Qué decía el hallazgo y qué se buscó después.",
+ "seoDescription_en": "Two bones in a cat dropping suggested the Cape Verde giant skink was still alive. What the find showed, and what later searches turned up.",
+ "year_start": 2002,
+ "country": "CV",
+ "country_name": "Cabo Verde",
+ "flag": "🇨🇻",
+ "location": {
+  "lat": 16.744,
+  "lng": -24.753,
+  "place": "Topinho de Nhô Lopes, isla de Santa Luzia, Cabo Verde",
+  "place_en": "Topinho de Nhô Lopes, Santa Luzia island, Cape Verde",
+  "precision": "approx"
+ },
+ "tier": "S",
+ "probability": 55,
+ "posteriorCripto": {
+  "ordinaria": 0.45,
+  "fraude": 0,
+  "no_catalogada": 0,
+  "extraterrestre": 0,
+  "interdimensional": 0,
+  "indet": 0.55
+ },
+ "cryptidClass": "indet",
+ "cryptid": "lagarto-gigante-cabo-verde",
+ "classBasis": {
+  "es": "Ninguna fuente propone qué otro animal pudo ser. Los autores del hallazgo no pudieron atribuir los huesos a ninguna especie conocida en la isla, y los dientes, con cinco puntas o más, coincidían con los de un joven del lagarto gigante. En contra: el equipo de Félix Medina escribió en 2012 que la identificación no estaba probada más allá de toda duda razonable. No se conoce un segundo examen de los huesos ni su edad, y las búsquedas no han encontrado a la especie.",
+  "en": "No source suggests what other animal it might have been. The authors of the find could not assign the bones to any species known on the island, and the teeth, with five or more points, matched those of a young giant skink. Against it: Félix Medina's team wrote in 2012 that the identification had not been substantiated beyond reasonable doubt. There is no known second examination of the bones, their age is unknown, and searches have not found the species.",
+  "source": "J. A. Mateo, L. F. López Jurado y M. García Márquez, Boletín de la Asociación Herpetológica Española 15(2), págs. 73-75 · F. M. Medina y otros, Zoologia Caboverdiana 3(2), págs. 67-73 (2012)",
+  "source_en": "J. A. Mateo, L. F. López Jurado and M. García Márquez, Boletín de la Asociación Herpetológica Española 15(2), pp. 73-75 · F. M. Medina and others, Zoologia Caboverdiana 3(2), pp. 67-73 (2012)",
+  "url": "https://www.macaronesian.org/assets/files/file-c7686d7158ba62.pdf"
+ },
+ "summary": "En un boletín fechado en diciembre de 2004, tres herpetólogos españoles publicaron que un excremento de gato recogido en Santa Luzia, una isla deshabitada de Cabo Verde, contenía dos trozos de hueso de un joven lagarto gigante. La especie, Chioninia coctei, se daba por extinta desde comienzos del siglo XX, y el hallazgo hizo pensar que aún sobrevivía. Una búsqueda posterior no encontró ninguno, y otro equipo consideró que la identificación no estaba probada. La especie sigue clasificada como extinta.",
+ "summary_en": "In a bulletin dated December 2004, three Spanish herpetologists reported that a cat dropping collected on Santa Luzia, an uninhabited island in Cape Verde, held two pieces of bone from a young giant skink. The species, Chioninia coctei, had been considered extinct since the early 20th century, and the find suggested it might still survive. A later search found none, and another team judged the identification unproven. The species is still listed as extinct.",
+ "patterns": [],
+ "category": "cryptid",
+ "epistemicStatus": "documented",
+ "documents": [
+  {
+   "role": "documento",
+   "type": "image",
+   "src": "/pursue/lagarto-gigante-cabo-verde-2002-lamina.jpg",
+   "title": "El lagarto gigante de Cabo Verde en una lámina de 1883-1885",
+   "title_en": "The Cape Verde giant skink in a plate from 1883-1885",
+   "description": "Dibujo de J. Terrier para el atlas de la «Faune de la Sénégambie» de Alphonse Trémeau de Rochebrune, lámina XIII. La especie aún vivía en Branco y Raso. Es una versión recortada y retocada de la lámina, de dominio público.",
+   "description_en": "Drawing by J. Terrier for the atlas of Alphonse Trémeau de Rochebrune's \"Faune de la Sénégambie,\" plate XIII. The species was still living on Branco and Raso. This is a cropped and retouched version of the plate, in the public domain.",
+   "source": "J. Terrier, en Rochebrune, «Faune de la Sénégambie», atlas, lámina XIII; Wikimedia Commons",
+   "source_en": "J. Terrier, in Rochebrune, \"Faune de la Sénégambie,\" atlas, plate XIII; Wikimedia Commons",
+   "license": "Dominio público",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Macroscincus_coctei004.jpg"
+  },
+  {
+   "role": "documento",
+   "type": "image",
+   "src": "/pursue/lagarto-gigante-cabo-verde-2002-mapa.jpg",
+   "title": "La cabeza del lagarto gigante y las islas donde vivió",
+   "title_en": "The head of the giant skink and the islands where it lived",
+   "description": "Compara la cabeza de la especie extinta, arriba, con las de sus parientes vivos de Cabo Verde, a la misma escala. Las equis señalan Branco y Raso; los signos de interrogación, las islas donde su presencia no está asegurada, entre ellas Santa Luzia. Es la figura 1 del artículo de Pinho y otros (2022), con licencia CC BY 4.0, reducida de tamaño.",
+   "description_en": "It compares the head of the extinct species, at the top, with those of its living relatives in Cape Verde, at the same scale. The crosses mark Branco and Raso; the question marks, the islands where its presence is uncertain, Santa Luzia among them. This is figure 1 of the paper by Pinho and others (2022), licensed CC BY 4.0, reduced in size.",
+   "source": "Pinho y otros, PLOS ONE 17(7), e0270032 (2022), figura 1",
+   "source_en": "Pinho and others, PLOS ONE 17(7), e0270032 (2022), figure 1",
+   "license": "CC BY 4.0",
+   "fallbackUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0270032"
+  }
+ ],
+ "whatHappened": "El lagarto gigante de Cabo Verde era un eslizón, pariente de las lagartijas de escamas lisas, pero enorme: medía hasta unos 38 centímetros sin contar la cola. Un naturalista que lo estudió lo describió como nocturno o crepuscular, y compartía las madrigueras de las aves marinas. En el siglo XIX los naturalistas solo lo situaban en dos islotes desiertos del norte del archipiélago, Branco y Raso.\n\nLa sequía, los perros y los gatos llevados por el hombre y los pescadores que lo comían redujeron su número. Los coleccionistas hicieron el resto: cerca de 1890 dos comerciantes sacaron de Branco quizá más de doscientos ejemplares para venderlos en Europa. El último visto en libertad suele fecharse en 1912. Otra versión, recogida en una carta al Museo de Lisboa, cuenta que en 1915 unos perros soltados en Raso acabaron con los que quedaban.\n\nCasi un siglo después, un equipo de la Universidad de Las Palmas de Gran Canaria recorrió la vecina Santa Luzia, deshabitada, para saber qué comían los gatos asilvestrados. Recogió todos los excrementos que encontró en un itinerario de varios kilómetros y los llevó al laboratorio. Casi todos contenían restos de lagartijas y salamanquesas.\n\nUno era distinto. Apareció en la falda de un cerro, el Topinho de Nhô Lopes, y contenía dos trozos de hueso: un maxilar casi completo y un pedazo de la mandíbula inferior. Los dientes acababan en cinco puntas o más. José Antonio Mateo, Luis Felipe López Jurado y Marcos García Márquez no pudieron atribuirlos a ninguna especie conocida en la isla. Sí coincidían, escribieron, con un joven del lagarto gigante, de unos 15 centímetros sin la cola.\n\nSu nota salió en el boletín de la Asociación Herpetológica Española con un título que hablaba de «primeras evidencias de la supervivencia». Las fechas bailan según la fuente. El número lleva la de diciembre de 2004, los autores y otros científicos lo citan como de 2005, y el propio Mateo escribió en 2020 que los huesos aparecieron «allá por el año 2002».\n\nLa nota pedía buscar pronto en los acantilados del norte y en el monte Topona. Entre 2006 y 2008, el equipo de la bióloga Raquel Vasconcelos estudió los reptiles de todo el país. Tres personas buscaron al lagarto gigante en Santa Luzia durante cinco días, en 2006 según un artículo posterior, sin resultado. En 2017, otra misión lo buscó en Branco y tampoco lo encontró.",
+ "whatHappened_en": "The Cape Verde giant skink was a smooth-scaled lizard, but a huge one: it grew to about 38 centimeters, not counting the tail. A naturalist who studied it described it as nocturnal or active at twilight, and it shared the burrows of seabirds. In the 19th century naturalists placed it only on two desert islets in the north of the archipelago, Branco and Raso.\n\nDrought, the dogs and cats brought by people, and fishermen who ate the skinks cut their numbers. Collectors did the rest: around 1890 two dealers took perhaps more than two hundred from Branco to sell in Europe. The last one seen in the wild is usually dated to 1912. Another version, from a letter to the Lisbon Museum, says that dogs let loose on Raso in 1915 finished off those that were left.\n\nAlmost a century later, a team from the University of Las Palmas de Gran Canaria walked nearby Santa Luzia, which is uninhabited, to learn what its feral cats were eating. They picked up every dropping they could find along a route of several kilometers and took them to the laboratory. Nearly all held remains of small skinks and geckos.\n\nOne was different. It turned up on the slope of a hill, Topinho de Nhô Lopes, and held two pieces of bone: an almost complete maxilla, from the upper jaw, and a fragment of the lower jaw. The teeth ended in five or more points. José Antonio Mateo, Luis Felipe López Jurado and Marcos García Márquez could not assign them to any species known on the island. They did match, they wrote, a young giant skink about 15 centimeters long without the tail.\n\nTheir note appeared in the bulletin of the Spanish Herpetological Association under a title that spoke of the first evidence of its survival. The dates vary by source. The issue is marked December 2004, the authors and other scientists cite it as 2005, and Mateo himself wrote in 2020 that the bones had been found around 2002.\n\nThe note called for a prompt search of the northern cliffs and Mount Topona. Between 2006 and 2008 a team led by biologist Raquel Vasconcelos surveyed the reptiles of the whole country. Three people looked for the giant skink on Santa Luzia for five days, in 2006 according to a later paper, and found nothing. In 2017 another mission searched Branco, also without success.",
+ "whyMatters": "Un hueso puede ser la primera señal de que una especie sigue viva. Los mismos autores conocían un precedente: el lagarto gigante de El Hierro, en Canarias, se dio por extinguido y décadas después apareció una población en un risco casi inaccesible. Con dos huesos pidieron una expedición.\n\nEl problema es lo que no se pudo comprobar. Félix Medina y otros biólogos, que no habían participado en el hallazgo, analizaron 26 grupos de excrementos recogidos en la isla en julio de 2010. Hallaron sobre todo ratones, y ningún resto del lagarto gigante. Sobre el hallazgo anterior escribieron que no estaba probado más allá de toda duda razonable, y pidieron nuevos estudios. No se conoce un segundo examen de los huesos, ni un análisis de su edad o de su ADN.\n\nMedina recordaba también que los excrementos de gato aguantan mucho tiempo sin deshacerse y que es difícil fecharlos. Y en Santa Luzia abundan los huesos antiguos de la especie. Mateo y otros lo contaron en 2020: el lagarto vivió allí en gran número, y dejó de aparecer entre las presas de las lechuzas hacia 1673, unos dos siglos después de la llegada de los portugueses. Algunos resistieron más: un médico, el doctor Brillant, capturó uno en la isla en 1892.\n\nLos autores de la nota no dijeron haber encontrado al animal, sino que su supervivencia parecía «un hecho posible». En 2020 dos de ellos hablaban de «pobres indicios que obligan a guardar cierta esperanza» y reconocían que la especie es oficialmente extinta. El equipo de Vasconcelos también la clasificó como extinta, pero admitió que podían quedar unos pocos ejemplares en Santa Luzia o en otras islas.\n\nHoy el lagarto gigante solo puede estudiarse en los museos. En 2017 se identificaron cinco ejemplares olvidados en el Museo Oceanográfico de Mónaco, capturados en Branco a comienzos del siglo XX. El contenido intestinal de tres mostró que comían plantas e invertebrados. Uno de ellos volvió a Cabo Verde. Santa Luzia, mientras tanto, ha empezado a recuperar su fauna: en 2018 y 2019 se llevaron allí alondras de Raso, y en octubre de 2020 no se veían rastros de gatos desde julio.",
+ "whyMatters_en": "A bone can be the first sign that a species is still alive. The same authors knew of a precedent: the giant lizard of El Hierro, in the Canary Islands, was given up as extinct, and decades later a population turned up on an almost unreachable cliff. On the strength of two bones they called for an expedition.\n\nThe trouble is what could not be checked. Félix Medina and other biologists, who had no part in the find, analyzed 26 groups of droppings collected on the island in July 2010. They found mostly mice, and no trace of the giant skink. Of the earlier find they wrote that it had not been substantiated \"beyond reasonable doubt,\" and they asked for more surveys. There is no known second examination of the bones, nor any test of their age or DNA.\n\nMedina also noted that cat droppings last a long time without breaking down and are hard to date. And old bones of the species are plentiful on Santa Luzia. Mateo and others described this in 2020: the skink once lived there in great numbers, and it dropped out of the local owls' diet around 1673, some two centuries after the Portuguese arrived. A few held on longer: a physician, Dr. Brillant, caught one on the island in 1892.\n\nThe authors of the note did not say they had found the animal, only that its survival now seemed possible. In 2020 two of them wrote of poor signs that still left some hope, and acknowledged that the species is officially extinct. Vasconcelos's team also classed it as extinct, but allowed that a few animals might survive on Santa Luzia or other islands.\n\nToday the giant skink can only be studied in museums. In 2017 five forgotten specimens were identified at the Oceanographic Museum of Monaco, caught on Branco in the early 20th century. The gut contents of three showed that they ate plants and invertebrates. One of them went back to Cape Verde. Santa Luzia, meanwhile, has begun to recover its wildlife: Raso larks were taken there in 2018 and 2019, and by October 2020 there had been no sign of cats since July.",
+ "evidence": [
+  "La nota analiza 105 fragmentos de excremento: el 97 % contenía restos de reptiles, que eran dos tercios de las presas. También recoge que, según pescadores de São Nicolau y São Vicente, el lagarto gigante se siguió capturando para comer hasta mediados del siglo XX, después de la fecha habitual de extinción.",
+  "Coordenadas del hallazgo: la nota imprime 24º45’12”N y 16º44’38”W, con la latitud y la longitud cambiadas de sitio. Al invertirlas, el punto cae en Santa Luzia.",
+  "Medina y otros (2012): «this has not yet been substantiated beyond reasonable doubt». Su muestra de 2010 dio 147 presas, 117 de ellas ratones.",
+  "Vasconcelos y otros (Oryx, 2013): las búsquedas de la especie desde 1912 no han tenido éxito, y la Unión Internacional para la Conservación de la Naturaleza la clasifica como extinta.",
+  "Mateo y otros (2020) fecharon huesos acumulados por lechuzas en Santa Luzia: los más recientes del lagarto gigante son de entre 1631 y 1711.",
+  "Un artículo de 2022 llama «mandíbula» a la pieza principal. La nota original describe un maxilar, que es un hueso superior, y un trozo del angular, que es inferior."
+ ],
+ "evidence_en": [
+  "The note analyzes 105 fragments of droppings: 97% held remains of reptiles, which made up two thirds of the prey. It also cites fishermen from São Nicolau and São Vicente who said the giant skink was still caught for food until the mid-20th century, later than the usual extinction date.",
+  "Coordinates of the find: the note prints 24º45’12”N and 16º44’38”W, with latitude and longitude swapped. Put the right way around, the point falls on Santa Luzia.",
+  "Medina and others (2012): \"this has not yet been substantiated beyond reasonable doubt.\" Their 2010 sample yielded 147 prey items, 117 of them mice.",
+  "Vasconcelos and others (Oryx, 2013): searches for the species since 1912 have been unsuccessful, and the International Union for Conservation of Nature lists it as extinct.",
+  "Mateo and others (2020) dated bones left by owls on Santa Luzia: the most recent from the giant skink are from between 1631 and 1711.",
+  "A 2022 paper calls the main piece a \"mandible.\" The original note describes a maxilla, an upper jaw bone, and a piece of the angular, a lower one."
+ ],
+ "sources": [
+  {
+   "name": "J. A. Mateo, L. F. López Jurado y M. García Márquez, «Primeras evidencias de la supervivencia del escinco gigante de Cabo Verde, Macroscincus coctei (Duméril & Bibron, 1839)», Boletín de la Asociación Herpetológica Española 15(2), págs. 73-75",
+   "name_en": "J. A. Mateo, L. F. López Jurado and M. García Márquez, \"Primeras evidencias de la supervivencia del escinco gigante de Cabo Verde, Macroscincus coctei (Duméril & Bibron, 1839),\" Boletín de la Asociación Herpetológica Española 15(2), pp. 73-75",
+   "url": "https://www.macaronesian.org/assets/files/file-c7686d7158ba62.pdf",
+   "note": "La nota del hallazgo, con una foto del hueso y otra del lugar. El número lleva fecha de diciembre de 2004; se cita como de 2005.",
+   "note_en": "The note reporting the find, with a photo of the bone and one of the site. The issue is dated December 2004; it is cited as 2005."
+  },
+  {
+   "name": "F. M. Medina y otros, «Diet of feral cats Felis catus L., 1758 on Santa Luzia, Cape Verde Islands», Zoologia Caboverdiana 3(2), págs. 67-73 (2012)",
+   "name_en": "F. M. Medina and others, \"Diet of feral cats Felis catus L., 1758 on Santa Luzia, Cape Verde Islands,\" Zoologia Caboverdiana 3(2), pp. 67-73 (2012)",
+   "url": "http://www.scvz.org/zoolcv/vol3no2/Medina%20et%20al%20Feral%20cat%20diet%20S%20Luzia.pdf",
+   "note": "Segundo estudio de los excrementos de gato de la isla; pone en duda la identificación.",
+   "note_en": "Second study of cat droppings on the island; it questions the identification."
+  },
+  {
+   "name": "J. A. Mateo y otros, «La muerte anunciada de dos gigantes macaronésicos», Boletín de la Asociación Herpetológica Española 31(2) (2020)",
+   "name_en": "J. A. Mateo and others, \"La muerte anunciada de dos gigantes macaronésicos,\" Boletín de la Asociación Herpetológica Española 31(2) (2020)",
+   "url": "https://lacerta.de/AF/Bibliografie/BIB_15485.pdf",
+   "note": "Historia de la extinción, por dos de los autores del hallazgo. Sitúa los huesos hacia 2002.",
+   "note_en": "History of the extinction, by two of the authors of the find. It puts the bones at around 2002."
+  },
+  {
+   "name": "R. Vasconcelos y otros, «Review of the distribution and conservation status of the terrestrial reptiles of the Cape Verde Islands», Oryx 47(1), págs. 77-87 (2013)",
+   "name_en": "R. Vasconcelos and others, \"Review of the distribution and conservation status of the terrestrial reptiles of the Cape Verde Islands,\" Oryx 47(1), pp. 77-87 (2013)",
+   "url": "https://doi.org/10.1017/S0030605311001438",
+   "note": "Incluye la búsqueda de cinco días en Santa Luzia.",
+   "note_en": "Includes the five-day search on Santa Luzia."
+  },
+  {
+   "name": "C. J. Pinho y otros, «Digging in a 120 years-old lunch: What can we learn from collection specimens of extinct species?», PLOS ONE 17(7), e0270032 (2022)",
+   "name_en": "C. J. Pinho and others, \"Digging in a 120 years-old lunch: What can we learn from collection specimens of extinct species?,\" PLOS ONE 17(7), e0270032 (2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9258829/",
+   "note": "Los ejemplares de Mónaco, la fecha de 1912 y la misión de 2017 en Branco.",
+   "note_en": "The Monaco specimens, the 1912 date and the 2017 mission to Branco."
+  },
+  {
+   "name": "M. Brooke y otros, «Lessons and surprises from an inter-island re-introduction of the Critically Endangered Raso lark Alauda razae of Cape Verde», PARKS 26(2) (2020)",
+   "name_en": "M. Brooke and others, \"Lessons and surprises from an inter-island re-introduction of the Critically Endangered Raso lark Alauda razae of Cape Verde,\" PARKS 26(2) (2020)",
+   "url": "https://parksjournal.com/wp-content/uploads/2020/11/Brooke-10.2305-IUCN.CH_.2020.PARKS-26-2MB.en_.pdf",
+   "note": "Las alondras trasladadas a Santa Luzia y la retirada de los gatos.",
+   "note_en": "The larks moved to Santa Luzia and the removal of the cats."
+  }
+ ],
+ "evidenceReviewed": "2027-01-01"
+}
