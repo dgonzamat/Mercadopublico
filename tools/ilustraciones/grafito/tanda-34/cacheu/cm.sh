@@ -1,0 +1,1 @@
+q="$1"; curl -s -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/120" -G "https://commons.wikimedia.org/w/index.php" --data-urlencode "search=$q" -d "ns6=1&limit=30&title=Special:MediaSearch&type=image" -o /tmp/cm.html -w "== $q %{http_code}\n"; grep -oE 'href="https://commons.wikimedia.org/wiki/File:[^"]+"' /tmp/cm.html | sort -u | sed 's/.*File://;s/"$//' | head -25

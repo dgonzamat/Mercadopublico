@@ -45,7 +45,20 @@
  "epistemicStatus": "documented",
  "documents": [
   {
-   "role": "prueba",
+   "src": "/pursue/cacheu-cocodrilos-2015-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · Un cocodrilo de unos cinco metros en la orilla y una piragua de pescadores, en el río Cacheu",
+   "title_en": "Recreation · A crocodile about five meters long on the bank and a fishing canoe, on the Cacheu River",
+   "description": "Hecha a partir de dos fotos: el río Cacheu en São Vicente en 2013, no en São Domingos, y un cocodrilo del Nilo de Sudáfrica en 2011 («Croc basking by the lake», de Steve Slater). El tamaño sigue el del mayor de los dos animales muertos en 2015. La escena es una suposición: no muestra un ataque concreto.",
+   "description_en": "Based on two photos: the Cacheu River at São Vicente in 2013, not at São Domingos, and a Nile crocodile in South Africa in 2011 (\"Croc basking by the lake,\" by Steve Slater). The size follows the larger of the two animals killed in 2015. The scene is a guess: it does not show a specific attack.",
+   "source": "Dibujo de UAP Codex a partir de una foto de jbdodane / Steve Slater, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by jbdodane / Steve Slater, Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Rio_Farim-Cacheu,_São_Vicente,_Guinea-Bissau_(9087168099).jpg"
+  },
+  {
+   "role": "contexto",
    "type": "image",
    "src": "/pursue/cacheu-cocodrilos-2015-arbol-adn.jpg",
    "title": "Árbol genético de los cocodrilos de Guinea-Bisáu (2025)",
@@ -58,7 +71,7 @@
    "fallbackUrl": "https://www.nature.com/articles/s41598-025-08789-3"
   },
   {
-   "role": "documento",
+   "role": "contexto",
    "type": "image",
    "src": "/pursue/cacheu-cocodrilos-2015-mapa.jpg",
    "title": "Mapa de las especies de cocodrilo halladas en Guinea-Bisáu",
