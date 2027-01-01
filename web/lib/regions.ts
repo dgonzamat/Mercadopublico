@@ -60,7 +60,9 @@ const COUNTRY_REGION: Record<string, Region> = {
   CK: "oceania", EH: "africa", XS: "africa",
   // Norteamérica
   US: "norteamerica", CA: "norteamerica", MX: "norteamerica", PR: "norteamerica",
-  GL: "norteamerica", BM: "norteamerica",
+  GL: "norteamerica", BM: "norteamerica", PM: "norteamerica",
+  FO: "europa", AX: "europa", GI: "europa", IM: "europa", JE: "europa",
+  TC: "latinoamerica", VG: "latinoamerica", VI: "latinoamerica", FK: "latinoamerica", SH: "africa",
   // Latinoamérica (Centro, Sur y Caribe hispano)
   AR: "latinoamerica", BO: "latinoamerica", BR: "latinoamerica", CL: "latinoamerica",
   CO: "latinoamerica", CR: "latinoamerica", EC: "latinoamerica", PE: "latinoamerica", PY: "latinoamerica",

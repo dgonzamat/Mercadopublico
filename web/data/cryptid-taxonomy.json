@@ -25,7 +25,9 @@
     { "id": "ungulados_criptidos", "es": "Ungulados críptidos", "en": "Cryptid ungulates", "origin": "cryptid ungulates (Coleman, «Top Ten Cryptid Ungulates», Cryptomundo, 7 de julio de 2010, que recoge el «crypto-ungulates» de Shuker); Eberhart (Mysterious Creatures, 2002) reúne en su entrada de mamíferos con pezuñas 38 «mystery animals»" },
     { "id": "hombres_lobo", "es": "Hombres lobo", "en": "Werewolves", "origin": "werewolves / loup-garou (Walshe et al., Geoforum, 2022, sobre el Touni Minwi de Mauricio; Wikipedia: Werewolf)" },
     { "id": "invertebrados_misteriosos", "es": "Invertebrados misteriosos", "en": "Mystery invertebrates", "origin": "mystery invertebrates (Shuker, etiqueta de ShukerNature aplicada a su artículo sobre la Furia infernalis, julio de 2016)" },
-    { "id": "mantas_misteriosas", "es": "Mantas misteriosas", "en": "Mystery mantas", "origin": "mystery manta (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" }
+    { "id": "mantas_misteriosas", "es": "Mantas misteriosas", "en": "Mystery mantas", "origin": "mystery manta (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" },
+    { "id": "sirenios_misteriosos", "es": "Sirenios misteriosos", "en": "Mystery sirenians", "origin": "mystery sirenian (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" },
+    { "id": "tiburones_gigantes", "es": "Tiburones gigantes", "en": "Giant sharks", "origin": "giant shark (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" }
   ],
   "creatures": [
     { "id": "bigfoot", "group": "hominidos", "es": "Bigfoot", "en": "Bigfoot" },
@@ -148,6 +150,10 @@
     { "id": "monstruo-segond", "group": "mantas_misteriosas", "es": "Monstruo del canal de Segond", "en": "Segond Channel monster" },
     { "id": "picogordo-santo-tome", "group": "lazaro", "es": "Picogordo de Santo Tomé", "en": "São Tomé grosbeak" },
     { "id": "hipopotamo-pigmeo", "group": "descubiertos", "es": "Hipopótamo pigmeo", "en": "Pygmy hippopotamus" },
+    { "id": "sirena-feroe", "group": "sirenas", "es": "Sirena de las Feroe", "en": "Faroese mermaid" },
+    { "id": "manati-santa-elena", "group": "sirenios_misteriosos", "es": "Manatí de Santa Elena", "en": "St. Helena manatee" },
+    { "id": "monstruo-saint-pierre", "group": "tiburones_gigantes", "es": "Monstruo de Saint-Pierre", "en": "Saint-Pierre monster" },
+    { "id": "autillo-islas-virgenes", "group": "extintos_recientes", "es": "Autillo de las Islas Vírgenes", "en": "Virgin Islands screech owl" },
     { "id": "dragon-carpatos", "group": "animales_paradojicos", "es": "Dragón de los Cárpatos", "en": "Carpathian dragon" }
   ]
 }

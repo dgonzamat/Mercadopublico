@@ -2859,6 +2859,61 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | hipopotamo-pigmeo-1912 | ausencia | MEDIA: ninguna fuente dice que las fotos cerraran la discusión | no |
 | hipopotamo-pigmeo-1912 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | kalahari-1989 | clasificación | MEDIA: `country` ZA→BW; las dos versiones del bulo sitúan la caída dentro de Botsuana (UFO Afrinews 3; UFO Times 7) | no |
+| aland-bola-fuego-1946 | atribución | ALTA: Lindner era el propio testigo, no quien recogió el relato de otro | no |
+| aland-bola-fuego-1946 | hechos | ALTA: Lindblad lo vio desde Ljugarn, en Gotland, a las 20:47 | no |
+| aland-bola-fuego-1946 | omisión | MEDIA: Lindner anotó un cielo bastante nublado y una llama que bajó en vertical | no |
+| aland-bola-fuego-1946 | atribución | MEDIA: el título hablaba de una luz que cruzó el archipiélago, y la noticia no lo dice | no |
+| aland-bola-fuego-1946 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| autillo-mosquito-island-2007 | cifra/hora | ALTA: de los 205 puntos, solo en 95 se puso la grabación | no |
+| autillo-mosquito-island-2007 | ausencia | ALTA: no consta si las muestras se enviaron; la ficha lo daba por no hecho | no |
+| autillo-mosquito-island-2007 | omisión | MEDIA: las egagrópilas se recogieron y se miraron; un escarabajo del inventario salió de ellas | no |
+| autillo-mosquito-island-2007 | atribución | MEDIA: que el rastro fuera del autillo es la hipótesis de los autores | no |
+| autillo-mosquito-island-2007 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gibraltar-drones-2025 | atribución | ALTA: las pesquisas no habían dado fruto «por el momento» y seguían abiertas | no |
+| gibraltar-drones-2025 | atribución | MEDIA: el diario dice dónde se vieron los drones, no desde dónde volaban | no |
+| gibraltar-drones-2025 | hechos | MEDIA: en octubre hubo retrasos, no desvíos | no |
+| gibraltar-drones-2025 | clasificación | MEDIA: tier A→B (regla 9: testigos sin identificar) | no |
+| gibraltar-drones-2025 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| islas-virgenes-ra-ii-1970 | cifra/hora | MEDIA: entre las dos horas del lanzamiento hay casi nueve minutos, no ocho | no |
+| islas-virgenes-ra-ii-1970 | atribución | MEDIA: ninguna fuente dice que la luz fuera silenciosa | no |
+| islas-virgenes-ra-ii-1970 | hechos | MEDIA: la luz anaranjada del 10 de junio la vio solo Heyerdahl; los dos tripulantes, la noche siguiente | no |
+| islas-virgenes-ra-ii-1970 | omisión | MEDIA: el catálogo registra el lanzamiento como fallido | no |
+| islas-virgenes-ra-ii-1970 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| jersey-luz-carpa-1993 | omisión | ALTA: la luz era cuadrada y caía desde arriba sobre el techo; no encaja bien con una linterna | no |
+| jersey-luz-carpa-1993 | omisión | MEDIA: nadie más admitió haber oído o visto algo | no |
+| jersey-luz-carpa-1993 | atribución | MEDIA: el director habló de otra persona que buscaba el mismo ruido | no |
+| jersey-luz-carpa-1993 | ausencia | MEDIA: la carta no menciona el cielo | no |
+| jersey-luz-carpa-1993 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| malvinas-falkland-avion-1961 | cifra/hora | ALTA: el aviso de Salvador se anotó el 13, pero el avistamiento es del 11 | no |
+| malvinas-falkland-avion-1961 | omisión | ALTA: desde el cabo Dolphin no se leyeron completas unas siete cifras, y otro aviso habla de diez minutos dando vueltas | no |
+| malvinas-falkland-avion-1961 | omisión | MEDIA: la carta del gobernador trata de pronósticos meteorológicos y de un lanzamiento para la base de Decepción | no |
+| malvinas-falkland-avion-1961 | ausencia | MEDIA: los papeles de 1961 no mencionan el radar | no |
+| malvinas-falkland-avion-1961 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| manati-santa-elena-1691 | atribución | ALTA: el animal de 1739 dormía en la playa y lo mataron dos hombres | no |
+| manati-santa-elena-1691 | atribución | ALTA: Shuker da el misterio por no resuelto y no descarta un sirenio | no |
+| manati-santa-elena-1691 | omisión | MEDIA: Mundy halló el animal malherido y lo mató cuando volvía al mar | no |
+| manati-santa-elena-1691 | omisión | MEDIA: otra noticia antigua habla de un dugongo de ojos verdes | no |
+| manati-santa-elena-1691 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| monstruo-saint-pierre-1935 | atribución | ALTA: en 1874 se pensó en otra especie; el tiburón blanco lo propusieron dos zoólogos en 1925 | no |
+| monstruo-saint-pierre-1935 | atribución | MEDIA: la frase «monstruo marino» es del despacho, no de un diario de Londres | no |
+| monstruo-saint-pierre-1935 | omisión | MEDIA: la red se había puesto la víspera | no |
+| monstruo-saint-pierre-1935 | omisión | MEDIA: el boletín local no menciona ni los dientes clavados ni las patrullas | no |
+| monstruo-saint-pierre-1935 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| sirena-suduroy-1670 | ausencia | ALTA: «lo vieron muchos hombres» es lo que escribe Debes; no dice quién se lo contó | no |
+| sirena-suduroy-1670 | omisión | ALTA: el estudio de 2004 trata una sirena del siglo XIII con un pez en las manos | no |
+| sirena-suduroy-1670 | atribución | MEDIA: el testimonio de 1664 es de la criatura llamada «perro de las ballenas» | no |
+| sirena-suduroy-1670 | entrada | MEDIA: se apoya en un libro de 1673, sin acta ni prensa; se mantiene en B por el precedente de otros críptidos antiguos del corpus | no |
+| sirena-suduroy-1670 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| snaefell-antena-2001 | cifra/hora | MEDIA: los borradores del ministerio dan dos horas distintas para la primera búsqueda | no |
+| snaefell-antena-2001 | omisión | MEDIA: la policía admitió que no había entrevistado a ningún dueño de un aeromodelo | no |
+| snaefell-antena-2001 | omisión | MEDIA: tiempo frío y despejado según una fuente, niebla según otra | no |
+| snaefell-antena-2001 | clasificación | MEDIA: el porqué de la clase cuenta ahora que el aeromodelo también se descartó | no |
+| snaefell-antena-2001 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| turcas-caicos-tres-aviones-2024 | hechos | MEDIA: solo uno de los dos partes figura cerrado | no |
+| turcas-caicos-tres-aviones-2024 | atribución | MEDIA: los partes no dan hora ni lugar de las otras dos tripulaciones | no |
+| turcas-caicos-tres-aviones-2024 | cifra/hora | MEDIA: las 20 millas se cuentan desde Gran Turca, no desde el avión, y no se dice cómo se midieron | no |
+| turcas-caicos-tres-aviones-2024 | omisión | MEDIA: el ejemplo de la AARO se resolvió por un lanzamiento de satélites, no por destellos en el horizonte | no |
+| turcas-caicos-tres-aviones-2024 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | seman-2007 | atribución | MEDIA: el caso de Menzel y Boyd es parecido, no «casi gemelo»: hubo ecos de radar y aparentes acercamientos | no |
 | seman-2007 | omisión | MEDIA: los relatos no dan rumbo, pero «en el horizonte con el mar» apunta al lado del Adriático | no |
 | seman-2007 | atribución | BAJA: la Fuerza Aérea atribuyó el caso de Japón a Venus como causa probable | no |

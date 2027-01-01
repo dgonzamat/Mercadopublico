@@ -151,4 +151,6 @@
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E52","where":"data/cases"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E53","where":"data/cases"}
 {"date":"2027-01-01","probe":"validate-schema","rule":"recreación: source y source_en deben decir de qué foto sale ","where":"cases/tivat-dubrovnik-1975.json"}
+{"date":"2027-01-01","probe":"audit-consistency","rule":"E7","where":"data/cases/autillo-mosquito-island-2007.json"}
+{"date":"2027-01-01","probe":"audit-consistency","rule":"E56","where":"data/cases"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"sin-id","where":"app/cases/[slug]/page.tsx"}

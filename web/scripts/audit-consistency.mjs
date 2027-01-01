@@ -518,6 +518,12 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "islas-virgenes-ra-ii-1970": "no se conoce foto de la luz; las de la expedición tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "malvinas-falkland-avion-1961": "el expediente es texto sin fotos y el archivo no deja copiarlo desde aquí (docs/registros.md, tanda 42, 1 ene 2027)",
+  "aland-bola-fuego-1946": "no se conoce foto; el diario francés y la revista tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "gibraltar-drones-2025": "no se ha publicado imagen del dron; las fotos de prensa tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "monstruo-saint-pierre-1935": "ni el boletín ni el diario traen imagen del animal (docs/registros.md, tanda 42, 1 ene 2027)",
+  "autillo-mosquito-island-2007": "el informe no trae foto de las egagrópilas (docs/registros.md, tanda 42, 1 ene 2027)",
   "gaza-ofek-13-2023": "no hay copia libre del video ni del lanzamiento (docs/registros.md, tanda 40, 1 ene 2027)",
   "sukhumi-2008": "Interfax no trae imagen y en la foto de celular solo salió un punto (docs/registros.md, tanda 40, 1 ene 2027)",
   "tiraspol-1990": "la grabación de Saidakov no aparece y el libro no trae imágenes (docs/registros.md, tanda 40, 1 ene 2027)",
