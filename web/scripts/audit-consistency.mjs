@@ -518,6 +518,23 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "petite-ile-reunion-1975": "los dibujos y mapas son de Lumières dans la nuit, con derechos; el GEIPAN no respondió (1 ene 2027)",
+  "sarramea-1957": "las revistas que lo cuentan tienen derechos y no se conocen fotos de las huellas (1 ene 2027)",
+  "conyers-san-cristobal-2023": "la policía no publicó fotos del objeto ni de lo recogido (1 ene 2027)",
+  "santa-lucia-la-cosa-1994": "las fotos del gusano son de Walt Stearns, con derechos (1 ene 2027)",
+  "mauren-ufo-2017": "la imagen es del Volksblatt, con derechos sin aclarar (1 ene 2027)",
+  "monaco-1954": "la noticia de Le Patriote salió sin dibujo ni foto y solo se conoce por transcripción (1 ene 2027)",
+  "san-marino-2017": "las fotos de Balella y Tomasella son de una revista con derechos (1 ene 2027)",
+  "buena-vista-serpiente-marina-1935": "la revista no publicó imagen del animal; la ficha enlaza la carta (tanda 38, 1 ene 2027)",
+  "segond-monstruo-lanchas-1957": "nadie vio al animal y la revista no publicó imagen; la página tiene derechos (tanda 38, 1 ene 2027)",
+  "funafuti-amanecer-1997": "un solo informe escrito, sin fotos ni dibujos (tanda 38, 1 ene 2027)",
+  "sakteng-pelo-2022": "no se conoce foto publicada del pelo; las del viaje (Live Science, BBC) tienen derechos (tanda 38, 1 ene 2027)",
+  "mondulkiri-drones-2023": "el único video es de Fresh News, con derechos (tanda 38, 1 ene 2027)",
+  "beira-1988": "foto del suceso no se conoce: el comandante dijo que nadie tenía cámara; el libro y el boletín de Hind y el mapa de Stratocat tienen derechos (1 ene 2027)",
+  "hewaheta-1971": "solo hay dibujos en revistas con derechos (APRO, Skylook, Just Cause) (1 ene 2027)",
+  "kudahuvadhoo-2014": "no se conoce una foto del avión; las imágenes de prensa son de la isla y tienen derechos (1 ene 2027)",
+  "soumankoi-2024": "las fotos del aparato son de vecinos y prensa, republicadas por StratoCat sin licencia libre (1 ene 2027)",
+  "tobago-cays-2011": "las fotos de la Guardia Costera salieron en iWitness News y Searchlight sin licencia libre (1 ene 2027)",
   "arun-huellas-yeti-1972": "la única foto hallada es la de McNeely en Oryx (Cambridge), con derechos (22 dic 2026)",
   "bluff-creek-huellas-1958": "la foto de Crew con el molde (Humboldt Times) y las de las huellas tienen derechos; barrido del 24 dic 2026",
   "bodmin-bestia-1995": "el informe del MAFF lleva logotipo y escudo excluidos de la licencia abierta, su figura 3 usa fotos con derechos y las del cráneo son de prensa (23 dic 2026)",
@@ -2409,6 +2426,8 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // alojado del que sacar una página (`<id>-portada.jpg`). Las excepciones llevan
   // su porqué; si la ficha gana imagen o pierde el dibujo, se sacan de aquí.
   const DIBUJO_CON_DOCUMENTO = {
+    "granada-gairy-1975": "el acta de la ONU solo dice que vio un ovni; lo que vio lo contó después a la prensa",
+  "kwajalein-1973": "el extracto de Bell Labs trata de los ensayos del atolón y no nombra el caso (1 ene 2027)",
     "lakenheath-bentwaters-1956": "el escaneo del expediente es casi ilegible",
     "langley-drones-2023": "actas del Senado: la portada no nombra el caso",
     "kuwait-oil-fields-1978": "cable transcrito en texto plano, sin original escaneado",
@@ -2459,6 +2478,8 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // suceso, no genéricas»): ni el buque, ni el monumento, ni el retrato, ni la
   // causa probable. Una imagen `contexto` solo se admite si es del propio suceso.
   const CONTEXTO_DEL_SUCESO = {
+    "antigua-corredora-1965": "el animal del caso, vivo",
+    "dominica-diablotin-2015": "el ave del caso, viva",
     "1998-ky26-2026": "el propio objeto a escala",
     "apollo12-streaks-1969": "placas de la misión publicadas por la NASA para el caso",
     "colorado-springs-mach-triangle-2023": "representación del objeto hecha por el FBI",
@@ -2481,6 +2502,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "nandi-bear-1912": "la huella atribuida al animal",
     "orang-pendek-1924": "el cráneo del falso ejemplar",
     "pecari-del-chaco-1975": "el animal del caso, vivo",
+    "picogordo-santo-tome-1991": "el ave del caso, viva",
     "storsjon-proteccion-1986": "caricatura de prensa sobre el mismo monstruo",
     "takahe-1948": "fotos de la expedición de 1949",
     "tasmania-globster-1960": "micrografía del tejido, figura del estudio",

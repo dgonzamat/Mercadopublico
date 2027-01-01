@@ -57,13 +57,13 @@ const near = (bbox, lat, lng, padDeg) => {
 const geoSrc = fs.readFileSync(path.join(ROOT, "lib/i18n-geo.ts"), "utf8");
 const EN_TO_ES = { "United States of America": "Estados Unidos", "Dem. Rep. Congo": "R. D. del Congo",
   // Vecinos sin ficha propia, que no están en i18n-geo y salían en inglés (31 dic 2026).
-  Jordan: "Jordania", Azerbaijan: "Azerbaiyán", Belarus: "Bielorrusia", Cameroon: "Camerún", Croatia: "Croacia", Slovenia: "Eslovenia", Slovakia: "Eslovaquia", Czechia: "Chequia", Lithuania: "Lituania", Latvia: "Letonia", Turkmenistan: "Turkmenistán", Tajikistan: "Tayikistán", Kyrgyzstan: "Kirguistán", Qatar: "Catar", "S. Sudan": "Sudán del Sur", "W. Sahara": "Sahara Occidental", "Bosnia and Herz.": "Bosnia y Herz.", "Dominican Rep.": "Rep. Dominicana", "Central African Rep.": "Rep. Centroafricana", "Côte d'Ivoire": "Costa de Marfil", "Eq. Guinea": "Guinea Ecuatorial", Gabon: "Gabón", Botswana: "Botsuana", Cambodia: "Camboya", Macedonia: "Macedonia del Norte" };
+  Jordan: "Jordania", Azerbaijan: "Azerbaiyán", Belarus: "Bielorrusia", Cameroon: "Camerún", Croatia: "Croacia", Slovenia: "Eslovenia", Slovakia: "Eslovaquia", Czechia: "Chequia", Lithuania: "Lituania", Latvia: "Letonia", Turkmenistan: "Turkmenistán", Tajikistan: "Tayikistán", Kyrgyzstan: "Kirguistán", Qatar: "Catar", "S. Sudan": "Sudán del Sur", "W. Sahara": "Sahara Occidental", "Bosnia and Herz.": "Bosnia y Herz.", "Dominican Rep.": "Rep. Dominicana", "Central African Rep.": "Rep. Centroafricana", "Côte d'Ivoire": "Costa de Marfil", "Eq. Guinea": "Guinea Ecuatorial", Gabon: "Gabón", Botswana: "Botsuana", Cambodia: "Camboya", Macedonia: "Macedonia del Norte", "Solomon Is.": "Islas Salomón" };
 for (const m of geoSrc.matchAll(/^\s*(?:"([^"]+)"|([\p{L} .]+)):\s*"([^"]+)",/gmu)) EN_TO_ES[m[3]] ??= m[1] ?? m[2];
 if (Object.keys(EN_TO_ES).length < 50) {
   console.error("build-maps: el diccionario de países de lib/i18n-geo.ts rindió menos de 50 entradas");
   process.exit(1);
 }
-const EN_NAME = { "United States of America": "United States", "Dem. Rep. Congo": "DR Congo" };
+const EN_NAME = { "United States of America": "United States", "Dem. Rep. Congo": "DR Congo", "Solomon Is.": "Solomon Islands" };
 
 const casesDir = path.join(ROOT, "data/cases");
 const cases = fs.readdirSync(casesDir).filter((f) => f.endsWith(".json"))
@@ -297,7 +297,11 @@ function wideMap(c, locale) {
   };
   const taken = [{ x0: W - 96, x1: W, y0: 0, y1: 96 }, { x0: 0, x1: 16 + barPx + 30, y0: H - 40, y1: H }];
   const title = locale === "es" ? region.name : region.name_en;
-  const [mx, my] = p.centroid(shapes.length ? fc : { type: "Point", coordinates: [lng, lat] });
+  const [cx, cy] = p.centroid(shapes.length ? fc : { type: "Point", coordinates: [lng, lat] });
+  // Una isla o un país diminuto queda debajo de su propio rótulo: se rodea y el nombre sube.
+  const [[bx0, by0], [bx1, by1]] = shapes.length ? p.bounds(fc) : [[0, 0], [W, H]];
+  const ring = Math.max(bx1 - bx0, by1 - by0) < 40 ? Math.max(bx1 - bx0, by1 - by0) / 2 + 12 : 0;
+  const [mx, my] = [cx, ring ? cy - ring - 12 : cy];
   taken.push(box(title, mx, my + 5, 15));
   const texts = [];
   const put = (f, name, size, min) => {
@@ -328,6 +332,7 @@ ${shapes.length ? `<path d="${compact(shapes.map((f) => coarsePath(proj, 1)(f)).
 <path d="${compact(bordD)}" fill="none" stroke="${C.muted}" stroke-width="0.6" stroke-dasharray="3 2"/>
 ${usa ? `<path d="${compact(p(usStateLines))}" fill="none" stroke="${C.muted}" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.8"/>` : ""}
 ${texts.map((l) => `<text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="middle" ${FONT} font-size="${l.size}" letter-spacing="1.2" fill="${C.muted}">${esc(l.name.toUpperCase())}</text>`).join("")}
+${ring ? `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${ring.toFixed(1)}" fill="none" stroke="${C.accent}" stroke-width="1.5" stroke-dasharray="4 3"/>` : ""}
 <text x="${mx.toFixed(1)}" y="${(my + 5).toFixed(1)}" text-anchor="middle" ${FONT} font-size="15" font-weight="600" fill="${C.text}" stroke="${C.bg}" stroke-width="3" paint-order="stroke">${esc(title)}</text>
 <g transform="translate(16 ${H - 22})" ${FONT} font-size="11" fill="${C.text}">
 <rect width="${barPx.toFixed(1)}" height="4" fill="${C.text}"/>
