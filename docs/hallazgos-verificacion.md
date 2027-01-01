@@ -2709,3 +2709,36 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mondulkiri-drones-2023 | atribución | BAJA: la traducción del gobierno se declara «no oficial» | no |
 | mondulkiri-drones-2023 | cifra/hora | BAJA: se retiró la mayoría de las tropas, no todas | no |
 | mondulkiri-drones-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| abiyan-1952 | atribución | MEDIA: el servicio meteorológico de Argelia habló antes del 7 de agosto; esa es la fecha del diario de Dakar (CIA 00-W-25291, p. 2) | no |
+| abiyan-1952 | cifra/hora | MEDIA: la luz se encogió y desapareció; la ficha decía que se apagó de golpe (CIA 00-W-24639, p. 4) | no |
+| abiyan-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| beira-1988 | omisión | ALTA: la tripulación siguió viendo las luces ya de noche (Hind, p. 117), lo que pesa contra el globo | no |
+| beira-1988 | cifra/hora | ALTA: el margen del cálculo del vuelo JACEE 8 va de las 13:30 a las 6:00 del día siguiente, no de las 17:30 a las 20:00 | no |
+| beira-1988 | clasificación | MEDIA: causa ordinaria de 0,92 a 0,88; ninguna fuente une el vuelo con el caso | no |
+| beira-1988 | omisión | MEDIA: la jefa de cabina dijo que la luz hería los ojos en tierra | no |
+| beira-1988 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tobago-cays-2011 | omisión | MEDIA: los turistas venían de Ucrania, según Searchlight | no |
+| tobago-cays-2011 | atribución | MEDIA: lo de satélite sin dueño es de Vice, no del visitante que lo contó | no |
+| tobago-cays-2011 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| soumankoi-2024 | atribución | ALTA: los dos niños de la pantalla estaban junto al aparato; la ficha los dejaba como un misterio (Guineenews) | no |
+| soumankoi-2024 | atribución | ALTA: ninguna fuente abierta dice que los dos británicos nieguen los cargos; es la prensa la que los llama infundados | no |
+| soumankoi-2024 | atribución | MEDIA: la NASA dijo que no volaba globos científicos en la zona, no que el globo no fuera suyo | no |
+| soumankoi-2024 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kudahuvadhoo-2014 | omisión | ALTA: Gibson dice que publicó el registro de vuelo y que un controlador lo confirmó (The Week, 11 dic 2016) | no |
+| kudahuvadhoo-2014 | omisión | ALTA: los radares de la capital no alcanzaban la isla, según Le Monde | no |
+| kudahuvadhoo-2014 | cifra/hora | MEDIA: el comunicado de la Fuerza de Defensa es del 18 de marzo, no del 19 | no |
+| kudahuvadhoo-2014 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| picogordo-santo-tome-1991 | atribución | ALTA: los de 2002 pensaron que podía ser rara de verdad, y Melo volvió en 2017 a la idea de las copas; la ficha daba la cuestión por resuelta | no |
+| picogordo-santo-tome-1991 | clasificación | MEDIA: tier A→B (relato publicado diez meses después, sin ejemplar ni foto) | no |
+| picogordo-santo-tome-1991 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| hewaheta-1971 | ausencia | ALTA: «ninguna fuente propone una causa» era falso; Just Cause (dic 1986) conjetura un avión furtivo | no |
+| hewaheta-1971 | clasificación | MEDIA: tier A→B (las entrevistas son de un solo periodista y se publicaron desde dos semanas después) | no |
+| hewaheta-1971 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kwajalein-1973 | cifra/hora | ALTA: hubo tres Minuteman en agosto, no dos (GCAT, 2, 9 y 24 de agosto) | no |
+| kwajalein-1973 | atribución | MEDIA: la confusión por restos consta solo para el radar de Meck, y ninguna fuente la propone para este caso | no |
+| kwajalein-1973 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| hipopotamo-pigmeo-1912 | omisión | ALTA: Johnston (1906, p. 716) ya citaba a europeos que lo habían visto vivo | no |
+| hipopotamo-pigmeo-1912 | omisión | ALTA: en su segundo relato, Schomburgk dice que en Monrovia lo daban por «muy dudoso», no por inexistente | no |
+| hipopotamo-pigmeo-1912 | ausencia | MEDIA: ninguna fuente dice que las fotos cerraran la discusión | no |
+| hipopotamo-pigmeo-1912 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kalahari-1989 | clasificación | MEDIA: `country` ZA→BW; las dos versiones del bulo sitúan la caída dentro de Botsuana (UFO Afrinews 3; UFO Times 7) | no |

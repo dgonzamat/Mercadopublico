@@ -137,6 +137,8 @@
     { "id": "gusano-mongol", "group": "invertebrados_misteriosos", "es": "Gusano de la muerte mongol (olgoi-jorjoi)", "en": "Mongolian death worm (olgoi-khorkhoi)" },
     { "id": "cosa-santa-lucia", "group": "invertebrados_misteriosos", "es": "La Cosa de Santa Lucía", "en": "The St. Lucia Thing" },
     { "id": "serpiente-buena-vista", "group": "serpientes_marinas", "es": "Serpiente marina de Buena Vista", "en": "Buena Vista sea serpent" },
-    { "id": "monstruo-segond", "group": "mantas_misteriosas", "es": "Monstruo del canal de Segond", "en": "Segond Channel monster" }
+    { "id": "monstruo-segond", "group": "mantas_misteriosas", "es": "Monstruo del canal de Segond", "en": "Segond Channel monster" },
+    { "id": "picogordo-santo-tome", "group": "lazaro", "es": "Picogordo de Santo Tomé", "en": "São Tomé grosbeak" },
+    { "id": "hipopotamo-pigmeo", "group": "descubiertos", "es": "Hipopótamo pigmeo", "en": "Pygmy hippopotamus" }
   ]
 }
