@@ -374,6 +374,15 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Isla Mosquito 2007** (`autillo-mosquito-island-2007`): el informe no trae foto de las muestras y no se localizó un análisis posterior.
 - **Con documento propio**: `turcas-caicos-tres-aviones-2024` (partes de la FAA), `snaefell-antena-2001` y `jersey-luz-carpa-1993` (Ministerio de Defensa británico; en Jersey, solo la copia DEFE 24/1964, porque la otra deja iniciales sin tachar), `sirena-suduroy-1670` (Debes) y `manati-santa-elena-1691` (Dampier).
 - **Ascensión y Tristán de Acuña** van dentro de Santa Elena (ISO SH); no se buscó un caso propio para cada una. Commons limitó parte de las consultas.
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 44, candidatos a tier S de la cronología de Eberhart (1 ene 2027)
+
+- **Con documento propio**: `madrid-f104-1968` (expediente del Ejército del Aire, Biblioteca Virtual de Defensa), `ciampino-1954` y `orly-1956` (Blue Book, archive.org).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `perth-1980`, `caselle-1973`, `san-petersburgo-1995`, `bogota-hk1273-1977`, `calama-f5-1978` y `santiago-1985`. Lo que existe tiene derechos: recortes de prensa, croquis de *IUR*, el mapa de *MUFON UFO Journal* 218 y la televisión chilena.
+- **En reserva por falta de fuentes**: Países Bajos, 29 ene 1962 (E4414), un párrafo en *UFO Investigator* de ago-sep 1962, sin nombre del piloto ni de la base, y nada más en NICAP; y Dachstein, 7 may 1980 (E7605), media página en *FSR* 26/4 y un resumen en wiener-online.at, donde un portavoz militar habla de un globo meteorológico. No están en *LDLN* 196-202.
+- **Turín 1973** estaba descartado por tener solo prensa francesa; la fuente buena son los artículos de Fiorino (1997) y Russo (2023) en cisu.org, con el informe del radar de Mortara.
+- **Tiers**: de once candidatos a S quedaron en S tres (Madrid, Perth, Santiago), con las reglas 1, 2, 5 y 7.
+- **Commons desde la nube**: la API y Openverse dan 429; la búsqueda web limitada a `commons.wikimedia.org` da los nombres de archivo, y `Special:FilePath` con `?width=960` baja si se reintenta cada 9 segundos.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda de países grandes (1 ene 2027)
 
 - **Norte de China 1982** (`norte-de-china-1982`): sin visual del caso. Los dibujos de los testigos están en revistas y libros chinos con derechos. Abre con recreación. El Kosmos-1381 y los otros dos satélites de ese día no sirven: a las 22:05 estaban bajo el horizonte.

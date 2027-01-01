@@ -1,0 +1,74 @@
+{
+ "perth-1980": {
+  "jpg": "perth.jpg",
+  "title": "Recreación · Los cuatro discos sobre el aeropuerto de Perth",
+  "title_en": "Recreation · The four discs over Perth airport",
+  "description": "La torre de control y la ciudad salen de una foto de 2007; los objetos siguen el relato de la familia Russell, sin que se conozca su tamaño ni su altura.",
+  "description_en": "The control tower and the city come from a 2007 photo; the objects follow the Russell family's account, and their size and height are not known.",
+  "base": {
+   "autor": "Gnangarra",
+   "licencia": "CC BY 2.5",
+   "file": "Perth_airport_01_gnangarra.JPG"
+  }
+ },
+ "caselle-1973": {
+  "jpg": "caselle.jpg",
+  "title": "Recreación · La luz vista desde la cabina al aterrizar en Turín",
+  "title_en": "Recreation · The light seen from the cockpit on landing at Turin",
+  "description": "La cabina es la de otro avión, fotografiado en 2007 en Estados Unidos; los montes se apoyan en una foto del aeropuerto de Caselle de 2008.",
+  "description_en": "The cockpit belongs to another aircraft, photographed in 2007 in the United States; the mountains draw on a 2008 photo of Caselle airport.",
+  "base": {
+   "autor": "Dmitry Denisenkov",
+   "licencia": "CC BY-SA 3.0",
+   "file": "DC-9_Cockpit.jpg"
+  }
+ },
+ "san-petersburgo-1995": {
+  "jpg": "pulkovo.jpg",
+  "title": "Recreación · El triángulo de luces visto desde Pulkovo",
+  "title_en": "Recreation · The triangle of lights seen from Pulkovo",
+  "description": "El aeropuerto sale de una foto de 2011; la chimenea y las luces siguen lo que contó el controlador Baryshok.",
+  "description_en": "The airport comes from a 2011 photo; the chimney and the lights follow what controller Baryshok described.",
+  "base": {
+   "autor": "Dmitry Avdeev",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Pulkovo_Airport_panoramic_view.jpg"
+  }
+ },
+ "bogota-hk1273-1977": {
+  "jpg": "bogota.jpg",
+  "title": "Recreación · La luz frente al vuelo 132 de Avianca",
+  "title_en": "Recreation · The light ahead of Avianca flight 132",
+  "description": "El avión es otro de Avianca, fotografiado en Bogotá en 1982; las montañas, el nevado del Ruiz en 2018.",
+  "description_en": "The aircraft is another Avianca plane, photographed in Bogotá in 1982; the mountains are Nevado del Ruiz in 2018.",
+  "base": {
+   "autor": "Richard Vandervord",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Avianca_Boeing_727-21_HK-1803.jpg"
+  }
+ },
+ "calama-f5-1978": {
+  "jpg": "calama.jpg",
+  "title": "Recreación · El F-5 sube hacia el triángulo azul",
+  "title_en": "Recreation · The F-5 climbs toward the blue triangle",
+  "description": "El desierto sale de una foto aérea de 2021 cerca de Calama; el avión, de un F-5 de Estados Unidos fotografiado en 1981.",
+  "description_en": "The desert comes from a 2021 aerial photo near Calama; the aircraft, from a US F-5 photographed in 1981.",
+  "base": {
+   "autor": "Rapidavocado",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Aerial_view_of_the_Andes_seen_from_the_vicinity_of_Calama,_Chile.png"
+  }
+ },
+ "santiago-1985": {
+  "jpg": "santiago.jpg",
+  "title": "Recreación · Los dos objetos sobre Santiago",
+  "title_en": "Recreation · The two objects over Santiago",
+  "description": "La ciudad y la cordillera salen de una foto de 2007. Los objetos se dibujan con la forma que dio la televisión y mucho más cerca entre sí de lo que se vieron.",
+  "description_en": "The city and the mountains come from a 2007 photo. The objects are drawn with the shape shown on television and much closer together than they were seen.",
+  "base": {
+   "autor": "Victor San Martin",
+   "licencia": "CC BY-SA 2.0",
+   "file": "Santiago_en_invierno.jpg"
+  }
+ }
+}

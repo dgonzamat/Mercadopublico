@@ -1,0 +1,162 @@
+{
+ "id": "orly-1956",
+ "num": 1055,
+ "name": "Orly · un objeto en el radar y una luz roja ante un DC-3",
+ "name_en": "Orly · an object on radar and a red light ahead of a DC-3",
+ "seoTitle": "Orly 1956: el «fantasma» del radar de París",
+ "seoTitle_en": "Orly 1956: the \"phantom\" on the Paris radar",
+ "seoDescription": "La noche del 17 de febrero de 1956, el radar de Orly siguió durante horas un objeto enorme. Un piloto de Air France, avisado por radio, vio una luz roja.",
+ "seoDescription_en": "On the night of February 17, 1956, radar at Orly followed a huge object for hours. An Air France pilot, warned by radio, saw a flashing red light.",
+ "year_start": 1956,
+ "country": "FR",
+ "country_name": "Francia",
+ "flag": "🇫🇷",
+ "location": {
+  "lat": 48.72,
+  "lng": 2.38,
+  "place": "Aeropuerto de Orly y cielo al oeste de París",
+  "place_en": "Orly airport and the sky west of Paris",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "instrumento",
+ "objectDetail": "sensor_radar",
+ "posterior": {
+  "mundano_natural": 0.5,
+  "humana_clasificada": 0.06,
+  "adversaria": 0.03,
+  "nohumano_encubierto": 0.02,
+  "nohumano_abierto": 0.04,
+  "indet": 0.35
+ },
+ "probability": 41,
+ "summary": "La noche del 17 al 18 de febrero de 1956, los técnicos de radar del aeropuerto de Orly, en París, dijeron haber seguido unas cuatro horas un objeto dos veces mayor que un avión comercial, unas veces quieto y otras a 2.400 kilómetros por hora. El piloto de un DC-3 de Air France, avisado por radio, vio con su operador una luz roja intermitente. El radar de Le Bourget no registró nada, según casi toda la prensa. La Fuerza Aérea de Estados Unidos lo atribuyó a un fallo del radar y a Venus, que a esa hora ya se había puesto.",
+ "summary_en": "On the night of February 17-18, 1956, radar technicians at Orly airport in Paris said they had followed for about four hours an object twice the size of an airliner, sometimes motionless and sometimes doing 1,500 miles per hour. The pilot of an Air France DC-3, warned by radio, saw a flashing red light along with his radio operator. Radar at Le Bourget recorded nothing, according to most press reports. The U.S. Air Force blamed a radar malfunction and Venus, which had already set by then.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/orly-1956-portada.jpg",
+   "type": "image",
+   "title": "Lo que la Fuerza Aérea de EE. UU. concluyó sobre Orly",
+   "title_en": "What the U.S. Air Force concluded about Orly",
+   "description": "En inglés. Los puntos 2 y 3 son los de Orly; el 1 trata de otra luz, vista la noche siguiente en el sur de Francia.",
+   "description_en": "Points 2 and 3 are about Orly; point 1 concerns another light, seen the following night in southern France.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., p. 1 del expediente",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, p. 1 of the file",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1956-02-7340538-OrlyAFFrance"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/orly-1956-blue-book.pdf",
+   "type": "pdf",
+   "title": "La ficha de Blue Book, que mezcla dos sucesos (en inglés)",
+   "title_en": "The Blue Book card, which mixes two events",
+   "description": "La fecha, la hora y el resumen corresponden a la tripulación de un avión militar C-119 que voló entre Marsella y Montélimar el 18 de febrero. De Orly son las «4 hrs radar» y los comentarios 2 y 3. El resto del expediente es el informe de ese avión y recortes de prensa, que no se reproducen.",
+   "description_en": "The date, time and summary belong to the crew of a military C-119 flying between Marseille and Montélimar on February 18. Orly accounts for the \"4 hrs radar\" and comments 2 and 3. The rest of the file is that aircraft's report and press clippings, which are not reproduced.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU.",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1956-02-7340538-OrlyAFFrance"
+  }
+ ],
+ "whatHappened": "El viernes 17 de febrero de 1956, hacia las 22:50, apareció en el radar del aeropuerto de Orly, al sur de París, una mancha que no correspondía a ningún vuelo previsto. Según los técnicos, abultaba el doble que la de un avión comercial. Se quedaba quieta un rato y luego se movía tan rápido que calcularon 2.400 kilómetros por hora. La llamaron por radio y nadie contestó.\n\nA las 23:55 despegó de Orly un DC-3 de carga de Air France con destino a Londres. Lo pilotaba Michel Desavoye, de 36 años, que hacía esa ruta cada noche desde hacía un mes. A los pocos minutos, la torre le avisó de que el radar tenía un aparato sin identificar en su camino. Volaba entonces a unos 1.500 metros sobre Orgeval, al oeste de París.\n\nDesavoye contó a la prensa lo que pasó. Él y su operador de radio vieron, un poco a la derecha y casi a su misma altura, una luz roja que parpadeaba. El piloto cambió de rumbo para evitar el obstáculo y la luz desapareció de golpe. Al volver a su ruta, el radar le dijo que el aparato estaba encima de él. «Pero esta vez no vi nada», declaró al diario Le Méridional.\n\nPara Desavoye no era un avión, porque habría visto sus luces de posición, ni un globo sonda, ni una luz del suelo, porque tenía debajo un banco de niebla. Era una noche muy negra, dijo, y la luz parecía el doble de grande que la de posición de un avión. De madrugada, al regresar, lo interrogaron los técnicos de Orly y un coronel de la Fuerza Aérea, y confirmó su relato por escrito.\n\nMientras tanto, el radar seguía mostrando el objeto, que parecía acompañar a los aviones que despegaban o aterrizaban. Un semanario alemán, Quick, publicó en marzo los apellidos de dos técnicos, Deveaux y Baruc, y dijo que eran diez los que lo habían visto en pantalla. Según el New York Herald Tribune, duró desde las once de la noche hasta las tres de la madrugada.\n\nNingún otro radar lo confirmó con claridad. Los periódicos dijeron que el radar de Le Bourget, el otro aeropuerto de París, no había visto nada, y tampoco los radares militares cercanos. Solo el New York Daily News afirmó lo contrario sobre Le Bourget. The New York Times añadió que una estación de radiofaro al suroeste de la ciudad también había informado del objeto. Orly avisó a la defensa aérea hacia medianoche, según Le Figaro, pero el radar militar de Meaux no intervino.",
+ "whatHappened_en": "At about 10:50 p.m. on Friday, February 17, 1956, a spot that matched no scheduled flight appeared on the radar at Orly airport, south of Paris. According to the technicians, it was twice the size of an airliner's. It would hold still for a while and then move so fast that they worked out a speed of 1,500 miles (2,400 kilometers) per hour. They called it by radio and no one answered.\n\nAt 11:55 p.m. an Air France DC-3 freighter took off from Orly for London. The pilot was Michel Desavoye, 36, who had flown that route every night for a month. A few minutes later the tower warned him that radar showed an unidentified craft in his path. He was then at about 1,500 meters (4,900 ft) over Orgeval, west of Paris.\n\nDesavoye told the press what happened. He and his radio operator saw, a little to the right and at nearly the same height, a flashing red light. The pilot changed course to avoid the obstacle and the light suddenly went out. When he returned to his route, radar told him that the craft was above him. \"But this time I did not see anything,\" he told the newspaper Le Méridional.\n\nDesavoye was sure it was not an airplane, because he would have seen its position lights. Nor was it a weather balloon, he said, or a light on the ground, because there was a fog bank below him. The night was very black, and the light looked twice as large as an aircraft's position light. When he got back before dawn he was questioned by the Orly technicians and an Air Force colonel, and he confirmed his account in writing.\n\nMeanwhile the radar went on showing the object, which seemed to follow aircraft as they took off or landed. In March a German weekly, Quick, published the surnames of two technicians, Deveaux and Baruc, and said that ten of them had seen it on the screens. According to the New York Herald Tribune, it lasted from eleven at night until three in the morning.\n\nNo other radar clearly confirmed it. The newspapers said that radar at Le Bourget, the other Paris airport, had seen nothing, and neither had nearby military radars. Only the New York Daily News said the opposite about Le Bourget. The New York Times added that a radio beacon station southwest of the city had also reported the object. Orly alerted the air defenses at about midnight, according to Le Figaro, but the military radar at Meaux did not step in.",
+ "whyMatters": "Lo que queda de Orly es prensa. No se conoce ningún parte publicado de los técnicos ni el texto completo del informe escrito de Desavoye. Tampoco figuran en el expediente de la Fuerza Aérea de Estados Unidos, cuya ficha advierte que el dato del radar es «unofficial», no oficial, y que sale de un artículo de periódico. Por eso el caso se apoya en lo que contaron los testigos y no en un registro del radar.\n\nEsa misma ficha propuso dos causas. Para el radar, una avería, porque las demás estaciones de la zona no captaron nada. Los diarios, sin embargo, publicaron que el equipo de Orly se había revisado a fondo ese fin de semana y funcionaba con normalidad. Un radar sano también puede mostrar objetos que no existen si recibe interferencias o señales desviadas por el aire. El diario L'Express recogió esa idea ya el día 20: una imagen parásita, como las interferencias de la radio.\n\nPara la luz roja, la ficha sugirió Venus. No pudo ser. Aquella noche Venus se puso en París hacia las 21:50, dos horas antes de que despegara el DC-3, según un cálculo con la fecha y el lugar. El error tiene su explicación: el expediente mezcla Orly con otro avistamiento, el de un avión militar C-119 que voló entre Marsella y Montélimar la noche siguiente, más temprano, cuando Venus todavía estaba sobre el horizonte.\n\nLa tercera propuesta fue del observatorio de París: un globo meteorológico estadounidense soltado en Alemania. En los medios aeronáuticos respondieron que un globo no vuela a 2.400 kilómetros por hora. La cifra, con todo, depende de que la mancha fuera siempre el mismo objeto. La velocidad más alta que se publicó, 3.600 kilómetros por hora, sale de un salto de unos 30 kilómetros en 30 segundos entre dos pueblos del sur de París. Dos señales distintas que se encienden por turnos darían el mismo resultado.\n\nEl caso creció después. Flying Saucer Review, una revista británica de ovnis, citó ese mismo año un informe de Desavoye al ministerio francés de Aviación Civil: decía haber observado el objeto treinta segundos, sin poder fijar su forma ni su tamaño. El escritor francés Aimé Michel añadió que el objeto bloqueaba el radar cada vez que los técnicos cambiaban de frecuencia. Ni los treinta segundos ni el bloqueo figuran en los artículos de febrero de 1956 que se citan como fuentes.\n\nQueda sin explicar la coincidencia: un piloto avisado de que tenía algo delante vio una luz más o menos donde se la anunciaron. El aviso pudo hacerle fijarse en una luz corriente. Él, que conocía la ruta, dijo que nunca había visto nada parecido.",
+ "whyMatters_en": "What survives of Orly is newspaper copy. There is no known published report from the technicians, nor a full published copy of Desavoye's written report. Neither is in the U.S. Air Force file, whose card warns that the radar report is \"unofficial\" and comes from a newspaper article. The case therefore rests on what the witnesses said, not on a radar record.\n\nThat same card proposed two causes. For the radar, a malfunction, because the other stations in the area picked up nothing. Yet the newspapers reported that the Orly equipment had been thoroughly checked that weekend and was working normally. A healthy radar can also show objects that are not there if it receives interference or signals bent by the air. The newspaper L'Express carried that idea as early as February 20: a parasitic image, like static on a radio.\n\nFor the red light, the card suggested Venus. It cannot have been. That night Venus set in Paris at about 9:50 p.m., two hours before the DC-3 took off, by a calculation from the date and place. The mistake has an explanation: the file mixes Orly with another sighting, by a military C-119 flying between Marseille and Montélimar the following night, at an earlier hour, when Venus was still above the horizon.\n\nThe third proposal came from the Paris observatory: an American weather balloon released in Germany. Aviation circles replied that a balloon does not fly at 1,500 miles per hour. Still, that figure depends on the spot having always been the same object. The highest speed published, 3,600 kilometers (about 2,250 miles) per hour, comes from a jump of some 30 kilometers (18 miles) in 30 seconds between two towns south of Paris. Two separate signals lighting up in turn would give the same result.\n\nThe story grew later. That same year Flying Saucer Review, a British UFO magazine, quoted a report by Desavoye to the French Ministry of Civil Aviation: he said he had watched the object for thirty seconds without being able to settle its shape or size. French writer Aimé Michel added that the object jammed the radar every time the technicians changed frequency. Neither the thirty seconds nor the jamming appears in the February 1956 articles listed among the sources.\n\nOne coincidence is left unexplained: a pilot warned that something was ahead of him saw a light roughly where he had been told to expect it. The warning may have drawn his attention to an ordinary light. He knew the route, and he said he had never seen anything like it.",
+ "evidence": [
+  "Le Méridional, 21 de febrero de 1956: «un feu clignotant rouge», un poco a la derecha y «sensiblement à la même hauteur que nous». Da el apellido del operador de radio como Baupetuy; Flying Saucer Review, como Beaupertuis.",
+  "New York Herald Tribune, 21 de febrero de 1956 (copia en el expediente de Blue Book): los técnicos siguieron cuatro horas un objeto que se detenía a 4.500 pies; «the Orly apparatus was inspected thoroughly and nothing amiss was found».",
+  "The New York Times, 20 de febrero de 1956: altura aparente de 5.000 pies; lo comunicó también un radiofaro al suroeste de París, pero no el radar de Le Bourget. El New York Daily News, el 19, dijo que se vio «for a few minutes» en los radares de Orly y de Le Bourget. Aimé Michel escribió después que el de Le Bourget estaba fuera de servicio esa noche; si fue así, su silencio no prueba nada.",
+  "Primera versión, Le Méridional, 19 de febrero de 1956: el piloto vio la luz sobre Les Mureaux, a 1.300 metros, y otra vez poco después, hacia Le Bourget. El propio Desavoye dijo dos días más tarde que la segunda vez no vio nada.",
+  "L'Express, 20 de febrero de 1956: de Gometz-le-Châtel a Boissy-Saint-Léger, primero «10 segundos» y luego «50 kilómetros en 30 segundos». Flying Saucer Review da 30 kilómetros en 30 segundos. En el mapa hay unos 29, que en medio minuto son unos 3.450 kilómetros por hora.",
+  "Ficha de Blue Book, comentarios 2 y 3: «All other stations in area failed to pick up target indicating that target due to radar malfunction. 3) Rpt of Air France pilot in DC-3 prob (Venus)». Para el radar marca «Insufficient Data for Evaluation».",
+  "Despacho de United Press, 21 de febrero de 1956 (en el expediente): era la tercera vez en menos de un año que el «fantasma» salía en los radares de Orly, y el Gobierno francés había abierto una investigación. No se conoce su resultado."
+ ],
+ "evidence_en": [
+  "Le Méridional, February 21, 1956: \"un feu clignotant rouge\" (a flashing red light), a little to the right and \"sensiblement à la même hauteur que nous\" (at about the same height as us). It spells the radio operator's surname Baupetuy; Flying Saucer Review, Beaupertuis.",
+  "New York Herald Tribune, February 21, 1956 (copy in the Blue Book file): the technicians followed for four hours an object that hovered at 4,500 ft; \"the Orly apparatus was inspected thoroughly and nothing amiss was found.\"",
+  "The New York Times, February 20, 1956: apparent altitude 5,000 ft; a radio beacon station southwest of Paris also reported it, but the Le Bourget radar did not. The New York Daily News, on February 19, said it was recorded \"for a few minutes\" on radar at both Orly and Le Bourget. Aimé Michel later wrote that the Le Bourget radar was out of service that night; if so, its silence proves nothing.",
+  "First version, Le Méridional, February 19, 1956: the pilot saw the light over Les Mureaux, at 1,300 meters (4,300 ft), and again shortly afterward, toward Le Bourget. Two days later Desavoye himself said that the second time he saw nothing.",
+  "L'Express, February 20, 1956: from Gometz-le-Châtel to Boissy-Saint-Léger, first \"10 seconds\" and then \"50 kilometers in 30 seconds.\" Flying Saucer Review gives 30 kilometers in 30 seconds. On the map it is about 29 kilometers (18 miles), which in half a minute works out to about 3,450 kilometers (2,140 miles) per hour.",
+  "Blue Book card, comments 2 and 3: \"All other stations in area failed to pick up target indicating that target due to radar malfunction. 3) Rpt of Air France pilot in DC-3 prob (Venus).\" For the radar it checks \"Insufficient Data for Evaluation.\"",
+  "United Press dispatch, February 21, 1956 (in the file): it was the third time in less than a year that the \"phantom\" had shown up on Orly's radar, and the French government had opened an investigation. Its outcome is not known."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente «Orly AF, France», febrero de 1956",
+   "name_en": "Project Blue Book, file \"Orly AF, France,\" February 1956",
+   "url": "https://archive.org/details/1956-02-7340538-OrlyAFFrance",
+   "note": "En inglés, 8 páginas: 1, ficha; 2 a 4, informe del C-119, ajeno a Orly; 5 a 8, prensa sobre Orly.",
+   "note_en": "8 pages: 1, card; 2 to 4, the C-119 report, unrelated to Orly; 5 to 8, press coverage of Orly."
+  },
+  {
+   "name": "Le Méridional, 21 de febrero de 1956, página 6",
+   "name_en": "Le Méridional, February 21, 1956, page 6",
+   "url": "https://ufology.patrickgross.org/press/lemeridional21feb1956f.htm",
+   "note": "En francés, transcrito por Patrick Gross. Declaración de Desavoye.",
+   "note_en": "In French, transcribed by Patrick Gross. Desavoye's statement."
+  },
+  {
+   "name": "Le Méridional, 19 de febrero de 1956, página 1",
+   "name_en": "Le Méridional, February 19, 1956, page 1",
+   "url": "https://ufology.patrickgross.org/press/lemeridional19feb1956.htm",
+   "note": "Traducido al inglés por Patrick Gross. Primera versión y explicación del observatorio.",
+   "note_en": "Translated by Patrick Gross. First version and the observatory's explanation."
+  },
+  {
+   "name": "L'Express, 20 de febrero de 1956",
+   "name_en": "L'Express, February 20, 1956",
+   "url": "https://ufology.patrickgross.org/press/lexpress20feb1956.htm",
+   "note": "Traducido al inglés por Patrick Gross. Según el diario, los especialistas no creían en un platillo: o un avión espía secreto o una imagen parásita por interferencias.",
+   "note_en": "Translated by Patrick Gross. According to the newspaper, specialists did not believe in a saucer: it was either a secret spy plane or a parasitic image caused by interference."
+  },
+  {
+   "name": "Le Figaro, 21 de febrero de 1956",
+   "name_en": "Le Figaro, February 21, 1956",
+   "url": "https://ufology.patrickgross.org/press/lefigaro21feb1956.htm",
+   "note": "Traducido al inglés por Patrick Gross. El radar funcionaba bien; aviso a la defensa aérea y silencio del radar de Meaux.",
+   "note_en": "Translated by Patrick Gross. The radar was working properly; the alert to air defense and the silence of the Meaux radar."
+  },
+  {
+   "name": "The New York Times, 20 de febrero de 1956",
+   "name_en": "The New York Times, February 20, 1956",
+   "url": "https://ufology.patrickgross.org/press/nyt20feb1956.htm",
+   "note": "En inglés, transcrito por Patrick Gross.",
+   "note_en": "Transcribed by Patrick Gross."
+  },
+  {
+   "name": "New York Daily News, 19 de febrero de 1956",
+   "name_en": "New York Daily News, February 19, 1956",
+   "url": "https://ufology.patrickgross.org/press/nydailynews19feb1956.htm",
+   "note": "En inglés, transcrito por Patrick Gross. Dice que lo registraron los dos aeropuertos.",
+   "note_en": "Transcribed by Patrick Gross. It says both airports recorded the object."
+  },
+  {
+   "name": "Flying Saucer Review, vol. 2, n.º 2 (1956), página 3",
+   "name_en": "Flying Saucer Review, vol. 2, no. 2 (1956), page 3",
+   "url": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/18.FSR.pdf",
+   "note": "En inglés. Da por error la fecha del 19 de febrero. Nombra a otro testigo, el señor Devot, vecino de Étiolles, al sur de Orly, que vio como una lámpara de aceite encendida con viento fuerte.",
+   "note_en": "It wrongly dates the event to February 19. It names another witness, a Mr. Devot of Étiolles, south of Orly, who described \"a lighted oil lamp in a strong wind.\""
+  },
+  {
+   "name": "Patrick Gross, «Orly airport, France, February 1956»",
+   "name_en": "Patrick Gross, \"Orly airport, France, February 1956\"",
+   "url": "https://ufology.patrickgross.org/htm/orly1956.htm",
+   "note": "En inglés. Reproduce a Aimé Michel y el artículo de Quick de marzo de 1956, con los apellidos Deveaux y Baruc.",
+   "note_en": "It reproduces Aimé Michel and the March 1956 article in Quick, with the surnames Deveaux and Baruc."
+  }
+ ],
+ "classBasis": {
+  "es": "Cubre solo el radar. La ficha de Blue Book lo atribuye a un «radar malfunction» porque las demás estaciones no captaron nada, y L'Express mencionó una imagen parásita por interferencias. Se le opone la revisión del equipo, que según la prensa no halló defectos; eso debilita la avería, no la interferencia. Además, según Aimé Michel, el radar de Le Bourget no funcionaba esa noche. La luz roja que vio la tripulación queda sin causa: la ficha propuso Venus, que ya se había puesto.",
+  "en": "It covers only the radar. The Blue Book card blames a \"radar malfunction\" because no other station picked anything up, and L'Express mentioned a parasitic image caused by interference. Against it is the equipment check, which according to the press found no fault; that weakens the malfunction, not the interference. Aimé Michel also wrote that the Le Bourget radar was not working that night. The red light the crew saw has no cause: the card proposed Venus, which had already set.",
+  "source": "Project Blue Book, expediente «Orly AF, France», página 1; L'Express, 20 de febrero de 1956",
+  "source_en": "Project Blue Book, file \"Orly AF, France,\" page 1; L'Express, February 20, 1956",
+  "url": "https://archive.org/details/1956-02-7340538-OrlyAFFrance"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

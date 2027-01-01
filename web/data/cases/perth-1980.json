@@ -1,0 +1,106 @@
+{
+ "id": "perth-1980",
+ "num": 1056,
+ "name": "Perth · cuatro objetos vistos desde la torre y en el radar",
+ "name_en": "Perth · four objects seen from the tower and on radar",
+ "seoTitle": "Perth 1980: cuatro objetos vistos desde la torre y en el radar",
+ "seoTitle_en": "Perth 1980: four objects seen from the tower and on radar",
+ "seoDescription": "El 4 de diciembre de 1980 la torre del aeropuerto de Perth vio cuatro objetos donde el radar marcaba cuatro señales. Qué anotó el diario y qué dijo la Fuerza Aérea.",
+ "seoDescription_en": "On December 4, 1980, the Perth airport tower saw four objects where radar showed four returns. What the journal recorded and what the Air Force said.",
+ "year_start": 1980,
+ "country": "AU",
+ "country_name": "Australia",
+ "flag": "🇦🇺",
+ "location": {
+  "lat": -31.94,
+  "lng": 115.967,
+  "place": "Aeropuerto de Perth, Australia Occidental",
+  "place_en": "Perth Airport, Western Australia",
+  "precision": "exact"
+ },
+ "tier": "S",
+ "epistemicStatus": "documented",
+ "mundanoType": "natural",
+ "objectDetail": "atmosferico",
+ "posterior": {
+  "mundano_natural": 0.8,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.13
+ },
+ "probability": 16,
+ "summary": "El 4 de diciembre de 1980, una familia de Perth, en Australia Occidental, llamó al aeropuerto para avisar de cuatro discos que giraban y brillaban al sol. El radar mostraba cuatro señales al noreste, y diez minutos después la torre vio cuatro objetos en esa misma posición, según el diario de los controladores. Ya a primera hora habían seguido otro objeto durante cinco minutos. Un avión militar despegó tras los primeros avisos del aeropuerto y no encontró nada. La Fuerza Aérea habló de una atmósfera fuera de lo común, sin darlo por seguro.",
+ "summary_en": "On December 4, 1980, a family in Perth, Western Australia, phoned the airport to report four discs spinning and flashing in the sun. Radar showed four returns to the northeast, and ten minutes later the tower saw four objects in that same position, according to the controllers' journal. Early that morning they had already followed another object for five minutes. A military jet went up after the airport's first reports and found nothing. The Air Force spoke of unusual atmospheric conditions, without calling it a firm answer.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "El jueves 4 de diciembre de 1980, hacia las 7:23 de la mañana, los bomberos del aeropuerto de Perth, en la costa oeste de Australia, vieron algo que destellaba al sol. Avisaron a la torre de control, que también lo vio. El radar lo siguió durante cinco minutos con una señal clara, a unos 11 kilómetros al este. Después entró en la zona ciega que todo radar tiene justo encima, y la torre lo perdió de vista al mismo tiempo.\n\nTodo eso quedó en el diario de control aéreo, el cuaderno donde los controladores anotan lo que ocurre en su turno. La entrada es de las 7:38. Calcula una velocidad de 120 nudos (unos 220 kilómetros por hora) hacia el sureste, «contra el viento». La base militar de Pearce, al norte de la ciudad, contestó que su radar aún no tenía operadores.\n\nA las 11:30 llamó por teléfono la señora Russell, desde el barrio de Lockridge, al norte del aeropuerto. Estaba mirando cuatro discos muy altos que daban tumbos, destellaban al sol y se movían hacia las pistas. El radar tenía entonces cuatro señales a unos 9 kilómetros al noreste, que avanzaban hacia el sureste a solo 20 nudos (37 kilómetros por hora). Diez minutos después, la torre vio cuatro objetos. El diario añade que las posiciones del radar coincidían con lo que veían los controladores.\n\nLa última anotación es de las 12:22. El radar de Pearce tenía una señal 33 kilómetros al sur de la base, a 26.000 pies de altura (unos 7.900 metros), y la torre vio un objeto en la vertical de una de sus pistas. Cinco minutos más tarde, la altura era de 72.000 pies, casi 22.000 metros.\n\nTras los primeros avisos del aeropuerto, a una hora que la prensa no precisa, la Real Fuerza Aérea Australiana había hecho despegar un Macchi, un avión de entrenamiento a reacción. El piloto no vio nada. Entre la una y la una y media, el radar de la base captó otro objeto, y ese sí se identificó: era un globo meteorológico, soltado después de los avistamientos del aeropuerto, según el portavoz de Pearce, Ian Lindsay.\n\nLa prensa dio la noticia al día siguiente, con el nombre de uno de los controladores, Graham Moyle. Ellis Kell, director regional de Transporte, habló de «discos plateados que daban tumbos» y dijo que no había aviones ni globos en la zona que lo explicaran. Danielle Russell, de 12 años, contó que había visto pasar cuatro objetos de norte a sur y que cambiaban de rojo a azul y verde.\n\nCinco años después, el investigador Peter Zehmeister entrevistó a la familia. La madre recordó que los objetos hicieron una especie de ballet, se pararon unos segundos sobre la casa y se fueron hacia el sur a gran velocidad. Danielle recordaba cuatro o cinco: uno quieto en el centro y los demás moviéndose a su alrededor.",
+ "whatHappened_en": "On Thursday, December 4, 1980, at about 7:23 a.m., firefighters at the airport in Perth, on Australia's west coast, saw something glinting in the sun. They told the control tower, which saw it too. Radar followed it for five minutes with a clear return, starting about 11 kilometers (7 miles) to the east. It then entered the blind zone that every radar has directly overhead, and the tower lost sight of it at the same time.\n\nAll of this went into the air traffic control journal, the book where controllers note what happens on their shift. The entry was made at 7:38. It estimates a speed of 120 knots (about 140 mph) toward the southeast, \"against wind.\" The military base at Pearce, north of the city, replied that its radar was not yet staffed.\n\nAt 11:30 a Mrs. Russell phoned from the suburb of Lockridge, north of the airport. She was watching four discs, very high up, tumbling and flashing in the sun as they moved toward the airfield. Radar then had four returns about 9 kilometers (6 miles) to the northeast, heading southeast at only 20 knots (23 mph). Ten minutes later, the tower saw four objects. The journal adds that the radar positions agreed with what the controllers were seeing.\n\nThe last entry is from 12:22 p.m. The Pearce radar had a return 33 kilometers (21 miles) south of the base at 26,000 feet, and the tower saw an object directly above one of its runways. Five minutes later, the altitude was 72,000 feet.\n\nAfter the airport's first reports, at a time the newspapers do not give, the Royal Australian Air Force had sent up a Macchi, a jet trainer. The pilot saw nothing. Between 1:00 and 1:30 p.m. the base radar picked up another object, and that one was identified: it was a weather balloon, released after the airport sightings, according to Pearce spokesman Ian Lindsay.\n\nThe newspapers carried the story the next day and named one of the controllers, Graham Moyle. Ellis Kell, the regional director of transport, spoke of \"silver tumbling discs\" and said there were no aircraft or balloons in the area to explain them. Danielle Russell, 12, said she had seen four objects cross from north to south, changing from red to blue and green.\n\nFive years later, researcher Peter Zehmeister interviewed the family. The mother remembered the objects performing a kind of ballet, stopping over the house for a few seconds and then leaving to the south at great speed. Danielle remembered four or five: one still in the center, with the others moving around it.",
+ "whyMatters": "Lo que distingue a este caso es una línea escrita ese mismo día en el diario de control aéreo, que anotaba lo que comunicaban el radar y la torre. Cuatro señales en la pantalla y cuatro objetos a la vista, en la misma posición y con diez minutos de diferencia. Además, el aviso de la familia llegó antes de que la torre los viera.\n\nEl registro tiene límites. Se conoce por una transcripción: el investigador Keith Basterfield la publicó en 2018, a partir de la copia que Zehmeister obtuvo del aeropuerto. Varias cifras no encajan entre sí. Un objeto que pasa del este a la vertical del aeropuerto no va hacia el sureste. La familia recordaba una velocidad enorme, y el radar dio a las cuatro señales solo 37 kilómetros por hora. Y los periódicos sitúan los avistamientos entre las 8 y las 11, mientras que el diario empieza antes de las 7:30 y termina pasadas las 12.\n\nLa prensa también mezcló dos episodios. Publicó que los discos fueron seguidos desde más de 8.000 metros hasta más de 20.000, pero en el diario esas alturas son las de la señal única de las 12:22, no las de los cuatro objetos. Subir 14.000 metros en cinco minutos es casi diez veces más rápido de lo que asciende un globo meteorológico. Tampoco está claro si era la misma señal que la base identificó como globo una hora después.\n\nUn portavoz de la Fuerza Aérea dio la única explicación de la época: la llegada repentina del calor pudo producir un fenómeno atmosférico. Los datos le dan algo de apoyo. El globo sonda de las 8 de la mañana midió 17 grados junto al suelo y casi 24 a unos 480 metros de altura. Esa capa de aire caliente sobre aire fresco desvía las ondas del radar y puede crear señales falsas. Pero la medida es de tres horas y media antes de los cuatro discos. Tampoco explica por qué la torre vio cuatro objetos donde la pantalla los marcaba, ni por qué la familia contó los mismos.\n\nOtra pista, más débil, está en la velocidad. El diario no da la altura de las cuatro señales, y el viento cambiaba mucho con ella. A las dos de la tarde, a casi 7.000 metros, soplaba hacia el este-sureste a unos 40 kilómetros por hora, casi igual que las cuatro señales de las 11:30. Si estaban a esa altura, cuatro objetos ligeros llevados por el viento, como globos, se habrían movido así. Las fuentes de la época no lo plantean, y Kell descartó los globos meteorológicos. El objeto de la mañana, seis veces más rápido, no encaja con esa idea.\n\nLa Fuerza Aérea dijo que solo le interesaba comprobar que no hubiera aviones ni objetos evidentes en su espacio aéreo. Comprobado eso, el asunto quedó sin resolver.",
+ "whyMatters_en": "What sets this case apart is a line written that same day in the air traffic control journal, which noted what the radar and the tower were reporting. Four returns on the screen and four objects in sight, in the same position and ten minutes apart. The family's call also came before the tower saw them.\n\nThe record has its limits. It is known through a transcript: researcher Keith Basterfield published it in 2018 from the copy that Zehmeister obtained from the airport. Several figures do not fit together. An object that goes from the east to directly above the airport is not heading southeast. The family remembered great speed, yet radar gave the four returns only 23 mph. And the newspapers put the sightings between 8 and 11 a.m., while the journal begins before 7:30 and ends after noon.\n\nThe press also blended two episodes. It reported that the discs were tracked from more than 8,000 meters up to more than 20,000, but in the journal those altitudes belong to the single return at 12:22, not to the four objects. Climbing 46,000 feet in five minutes is nearly ten times faster than a weather balloon rises. Nor is it clear whether this was the same return that the base identified as a balloon an hour later.\n\nAn Air Force spokesman gave the only explanation of the day: the sudden onset of hot weather could have produced an atmospheric phenomenon. The data lend it some support. The 8 a.m. weather balloon measured 17°C (63°F) at ground level and nearly 24°C (74°F) at about 480 meters (1,600 feet). Warm air lying over cool air like that bends radar waves and can create false returns. But the reading was taken three and a half hours before the four discs. Nor does it explain why the tower saw four objects where the screen placed them, or why the family counted the same number.\n\nAnother, weaker clue lies in the speed. The journal gives no altitude for the four returns, and the wind changed a great deal with height. At 2 p.m., at almost 7,000 meters (23,000 feet), it was blowing toward the east-southeast at about 25 mph, nearly the same as the four returns at 11:30. If they were at that height, four light objects carried by the wind, such as balloons, would have moved that way. The accounts of the time do not raise the idea, and Kell ruled out weather balloons. The morning object, six times faster, does not fit it.\n\nThe Air Force said it was concerned only with establishing that there were no aircraft or obvious objects in its airspace. Once that was done, the matter was left unsolved.",
+ "evidence": [
+  "Diario de control aéreo, entrada de las 23:38 GMT del 3 de diciembre (7:38 del día 4 en Perth): «First sighted by RFF 15 min ago glinting in sun. Sighted by TWR. Radar had a paint for 5 mins». RFF son los bomberos y TWR, la torre. Posición inicial: 097 grados, 6 millas náuticas.",
+  "Entrada de las 03:30 GMT (11:30): llamada de la señora Russell por cuatro discos «\"tumbling\" and flashing in the sun»; el radar da cuatro señales a 045 grados y 5 millas náuticas, a 20 nudos hacia el sureste. La lista de avisos reunida por Zehmeister pone la observación de Danielle a las 10:35 y añade la de una señora Gamble, que entre las 11:20 y las 11:30 vio en Burrendah un solo objeto blanco y ovalado.",
+  "Entrada de las 03:40 GMT (11:40): «PH TWR sights 4 objects. Radar positions of 4 returns agrees with TWR sightings». La de las 04:05 dice que las trayectorias serían idénticas a la del primer avistamiento.",
+  "Entrada de las 04:22 GMT (12:22): señal en el radar de Pearce a 18 millas náuticas al sur de la base y 26.000 pies; cinco minutos después, 72.000 pies. Según un cálculo hecho para este caso con las coordenadas de la base, ese punto cae a unos 5 kilómetros del centro del aeropuerto.",
+  "The Sun, Melbourne, 6 de diciembre de 1980: un portavoz de la Fuerza Aérea dijo que la llegada repentina del calor «could have produced an atmospheric phenomenon». La señora Russell, en cambio, recordó en 1985 un día hermoso y sin calor: «it was not hot».",
+  "The West Australian, 5 de diciembre de 1980: Ian Lindsay, de la base de Pearce, explicó que el objeto captado entre la una y la una y media de la tarde era un globo meteorológico; el Macchi no había visto nada. El Western Mail del mismo día cita a un portavoz de Transporte: la señal pudo perderse a 20.000 metros por entrar en la zona ciega del radar o salir de su alcance.",
+  "Globos sonda del aeropuerto de Perth, 4 de diciembre de 1980: 17,0 °C en superficie y 23,6 °C a 481 metros en el sondeo de las 00 GMT; viento de 290 grados y 11,3 metros por segundo a 6.900 metros en el de las 06 GMT."
+ ],
+ "evidence_en": [
+  "Air traffic control journal, entry for 23:38 GMT on December 3 (7:38 a.m. on December 4 in Perth): \"First sighted by RFF 15 min ago glinting in sun. Sighted by TWR. Radar had a paint for 5 mins.\" RFF is the fire crew and TWR the tower. Starting position: 097 degrees, 6 nautical miles.",
+  "Entry for 03:30 GMT (11:30 a.m.): call from Mrs. Russell about four discs \"'tumbling' and flashing in the sun\"; radar reports four returns at 045 degrees and 5 nautical miles, moving southeast at 20 knots. Zehmeister's list of reports puts Danielle's sighting at 10:35 a.m. and adds one from a Mrs. Gamble, who saw a single white oval object at Burrendah between 11:20 and 11:30.",
+  "Entry for 03:40 GMT (11:40 a.m.): \"PH TWR sights 4 objects. Radar positions of 4 returns agrees with TWR sightings.\" The 04:05 entry says the tracks would be identical with the first sighting.",
+  "Entry for 04:22 GMT (12:22 p.m.): return on the Pearce radar 18 nautical miles due south of the base at 26,000 feet; five minutes later, 72,000 feet. By a calculation made for this case from the base's coordinates, that point falls about 5 kilometers (3 miles) from the center of the airport.",
+  "The Sun, Melbourne, December 6, 1980: an Air Force spokesman said the sudden onset of hot weather \"could have produced an atmospheric phenomenon.\" Mrs. Russell, however, remembered in 1985 a beautiful day: \"it was not hot.\"",
+  "The West Australian, December 5, 1980: Ian Lindsay, of the Pearce base, explained that the object picked up between 1:00 and 1:30 p.m. was a weather balloon; the Macchi had seen nothing. That day's Western Mail quotes a Department of Transport spokesman: the return may have been lost at 20,000 meters because it entered the radar's blind zone or went out of range.",
+  "Weather balloons from Perth Airport, December 4, 1980: 17.0°C at the surface and 23.6°C at 481 meters in the 00 GMT sounding; wind from 290 degrees at 11.3 meters per second at 6,900 meters in the 06 GMT one."
+ ],
+ "sources": [
+  {
+   "name": "Keith Basterfield, «The 4 December 1980, Perth, radar/visual case - new data»",
+   "name_en": "Keith Basterfield, \"The 4 December 1980, Perth, radar/visual case - new data\"",
+   "url": "https://ufos-scientificresearch.blogspot.com/2018/10/the-4-december-1980-perth-radarvisual.html",
+   "note": "En inglés, 24 de octubre de 2018. Transcribe el diario de control aéreo, tres notas de The West Australian y Western Mail y las entrevistas de 1985.",
+   "note_en": "October 24, 2018. Transcribes the air traffic control journal, three articles from The West Australian and the Western Mail, and the 1985 interviews."
+  },
+  {
+   "name": "The Sun (Melbourne), «Jet hunt for UFOs - mystery», 6 de diciembre de 1980",
+   "name_en": "The Sun (Melbourne), \"Jet Hunt for UFOs - Mystery,\" December 6, 1980",
+   "url": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201981%2001%20-%20no%20138.pdf",
+   "note": "En inglés. Reproducido en la página 12 de UFO Newsclipping Service n.º 138, enero de 1981.",
+   "note_en": "Reproduced on page 12 of UFO Newsclipping Service no. 138, January 1981."
+  },
+  {
+   "name": "NOAA, archivo mundial de radiosondeos (IGRA), estación Perth Airport",
+   "name_en": "NOAA, Integrated Global Radiosonde Archive (IGRA), Perth Airport station",
+   "url": "https://www.ncei.noaa.gov/data/integrated-global-radiosonde-archive/access/data-por/ASM00094610-data.txt.zip",
+   "note": "Estación ASM00094610, sondeos del 4 de diciembre de 1980 a las 00 y las 06 GMT.",
+   "note_en": "Station ASM00094610, soundings of December 4, 1980, at 00 and 06 GMT."
+  }
+ ],
+ "classBasis": {
+  "es": "Un portavoz de la Fuerza Aérea Australiana dijo que las condiciones atmosféricas eran fuera de lo común y que la llegada repentina del calor pudo producir un fenómeno atmosférico. El globo sonda de las 8 de la mañana midió aire más caliente a 480 metros que en el suelo, una situación que favorece señales falsas de radar. En contra: el portavoz no lo dio por seguro, esa medida es de tres horas y media antes de los cuatro discos y el diario de los controladores anota que la torre veía cuatro objetos en la posición que daba el radar.",
+  "en": "A Royal Australian Air Force spokesman said atmospheric conditions were unusual and that the sudden onset of hot weather could have produced an atmospheric phenomenon. The 8 a.m. weather balloon measured warmer air at 480 meters than at ground level, a situation that favors false radar returns. Against it: the spokesman did not call it certain, that reading was taken three and a half hours before the four discs, and the controllers' journal notes that the tower saw four objects in the position radar gave.",
+  "source": "The Sun (Melbourne), 6 de diciembre de 1980; The West Australian, 6 de diciembre de 1980",
+  "source_en": "The Sun (Melbourne), December 6, 1980; The West Australian, December 6, 1980",
+  "url": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201981%2001%20-%20no%20138.pdf"
+ },
+ "evidenceReviewed": "2027-01-01",
+ "documents": [
+  {
+   "src": "/pursue/perth-1980-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · Los cuatro discos sobre el aeropuerto de Perth",
+   "title_en": "Recreation · The four discs over Perth airport",
+   "description": "La torre de control y la ciudad salen de una foto de 2007; los objetos siguen el relato de la familia Russell, sin que se conozca su tamaño ni su altura.",
+   "description_en": "The control tower and the city come from a 2007 photo; the objects follow the Russell family's account, and their size and height are not known.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Gnangarra, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Gnangarra, Wikimedia Commons",
+   "license": "CC BY 2.5",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Perth_airport_01_gnangarra.JPG"
+  }
+ ]
+}

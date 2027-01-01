@@ -1,0 +1,149 @@
+{
+ "id": "ciampino-1954",
+ "num": 1054,
+ "name": "Ciampino · la torre de control ve 45 minutos un «medio cigarro»",
+ "name_en": "Ciampino · control tower watches a \"half cigar\" for 45 minutes",
+ "seoTitle": "Ciampino 1954: el «medio cigarro» sobre Roma",
+ "seoTitle_en": "Ciampino 1954: the \"half cigar\" over Rome",
+ "seoDescription": "El 17 de septiembre de 1954, oficiales italianos siguieron con prismáticos un objeto plateado al oeste de Roma. La prensa habló de radar; el Ministerio lo negó.",
+ "seoDescription_en": "On September 17, 1954, Italian officers followed a silver object west of Rome through binoculars. The press reported a radar contact; the Air Ministry denied it.",
+ "year_start": 1954,
+ "country": "IT",
+ "country_name": "Italia",
+ "flag": "🇮🇹",
+ "location": {
+  "lat": 41.8,
+  "lng": 12.59,
+  "place": "Aeropuerto de Ciampino y cielo al oeste de Roma",
+  "place_en": "Ciampino airport and the sky west of Rome",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.6,
+  "humana_clasificada": 0.06,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.02,
+  "nohumano_abierto": 0.04,
+  "indet": 0.26
+ },
+ "probability": 32,
+ "summary": "La tarde del 17 de septiembre de 1954, oficiales de la Aeronáutica italiana vieron desde la torre de Ciampino un objeto plateado al oeste de Roma. Quieto parecía una medusa; en movimiento, un cigarro con una estela corta. Bajó, se detuvo, volvió a subir y se perdió entre nubes tras 45 minutos. Muchos romanos llamaron a los periódicos. La prensa dijo que un radar lo había seguido, pero, según un diario francés, el Ministerio del Aire lo negó. La Fuerza Aérea de Estados Unidos lo anotó como probable globo.",
+ "summary_en": "Late in the afternoon of September 17, 1954, Italian Air Force officers in the Ciampino control tower saw a silver object west of Rome. Motionless, it looked like a jellyfish; moving, like a cigar with a short trail. It came down, stopped, climbed again and was lost among clouds after 45 minutes. Many Romans called the newspapers. The press said a radar had tracked it but, according to a French daily, the Air Ministry denied that. The U.S. Air Force filed it as a probable balloon.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/ciampino-1954-portada.jpg",
+   "type": "image",
+   "title": "El telegrama que describe el objeto: «forma de medusa»",
+   "title_en": "The cable describing the object: \"shape of jellyfish\"",
+   "description": "En inglés, enviado desde Roma el 18 de septiembre de 1954.",
+   "description_en": "Sent from Rome on September 18, 1954.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., caso de Ciampino, p. 4 del expediente",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, Ciampino case, p. 4 of the file",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1954-09-8726711-N-RomeCiampino-Italy"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/ciampino-1954-blue-book.pdf",
+   "type": "pdf",
+   "title": "El telegrama y las dos valoraciones de la Fuerza Aérea (en inglés)",
+   "title_en": "The cable and the Air Force's two assessments",
+   "description": "Las dos páginas del telegrama, con las notas a mano de quien lo revisó; la ficha de trámite, que dice «probable globo», y la lista de octubre de 1954, que dice «probable avión a gran altura». Son las páginas 4, 5, 1 y 2 del expediente. Se omiten un recorte de prensa y un boletín privado.",
+   "description_en": "The two pages of the cable, with the reviewer's handwritten notes; the record card, which says \"Probable balloon\"; and the October 1954 list, which says \"Probable high Altitude a/c.\" These are pages 4, 5, 1 and 2 of the file. A press clipping and a private newsletter are left out.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU.",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1954-09-8726711-N-RomeCiampino-Italy"
+  }
+ ],
+ "whatHappened": "El viernes 17 de septiembre de 1954, a las 17:45 hora italiana, el teniente Giustiniani, de la Aeronáutica Militar, estaba en la torre de control de Ciampino, el aeropuerto situado 14 kilómetros al sureste de Roma. Los operadores vigilaban el cielo cuando vieron acercarse un objeto desde el oeste, casi en la dirección del Sol, que estaba por ponerse.\n\nEl relato más detallado es un telegrama que un destacamento meteorológico de la Fuerza Aérea estadounidense en Roma envió al día siguiente, a partir de lo que contó Giustiniani. El objeto era plateado, con vetas rojas y violetas en un lado y un círculo oscuro debajo que quizá fuera otra cosa. Quieto tenía «forma de medusa»; en movimiento parecía un cigarro, en parte por la estela. Con el brazo extendido medía menos de un centímetro. Desde la torre no se oyó ningún sonido.\n\nSegún los de la torre, se acercó hasta unos 30 kilómetros, bajó a una altura aparente de entre 1.800 y 3.000 metros y se quedó quieto. Luego se movió hacia el norte, en dirección a Civitavecchia, ganó altura y se alejó hacia el oeste, hasta confundirse con unas nubes sobre el mar. Lo tuvieron a la vista con claridad durante 30 minutos y a ratos otros 15, a simple vista y con prismáticos.\n\nGiustiniani no estaba solo. El telegrama nombra al coronel Musco, comandante del aeropuerto; a su segundo, el coronel Pagliacci, y al capitán Montana, del centro de control de Roma. Cita además a otros operadores y a varios visitantes. En la ciudad, la gente llamó a los periódicos, según la agencia AP.\n\nLa prensa contó una escena más agitada. Los despachos publicados en Francia hablaban de un «medio cigarro» a unos 1.200 metros, con humo luminoso en la punta más estrecha, que cayó 400 metros de golpe y recuperó altura poniéndose vertical. Añadían que la base militar de Pratica di Mare, en la costa, lo había seguido por radar unos 20 minutos y que el radar había mostrado una antena.\n\nMichael Chinigo, de la agencia estadounidense INS, aseguró haberlo visto y oído: un trueno entrecortado, como una serie de explosiones, y luego silencio cuando se detuvo. Habló de 39 minutos de radar. Sin embargo, el diario francés Le Télégramme publicó el 20 de septiembre que un comunicado del Ministerio del Aire italiano desmentía esa parte: los radares militares no habían detectado ningún cigarro volante.",
+ "whatHappened_en": "At 5:45 p.m. Italian time on Friday, September 17, 1954, Lt. Giustiniani of the Italian Air Force was in the control tower at Ciampino, the airport 14 kilometers (9 miles) southeast of Rome. The operators were watching the sky when they saw an object approach from the west, almost in the direction of the Sun, which was about to set.\n\nThe most detailed account is a cable that a U.S. Air Force weather detachment in Rome sent the next day, based on what Giustiniani told them. The object was silver, with red and violet streaks along one side and a dark circle beneath it that may have been something separate. Motionless, it had the \"shape of jellyfish\"; moving, it looked like a cigar, partly because of its trail. At arm's length it measured less than a centimeter. No sound was heard from the tower.\n\nAccording to the men in the tower, it came to within about 30 kilometers (19 miles), dropped to an apparent height of 6,000 to 10,000 feet (1,800 to 3,000 meters) and stayed still. It then moved north, toward Civitavecchia, gained height and went off to the west until it blended in with some clouds over the sea. They had it clearly in sight for 30 minutes and on and off for another 15, with the naked eye and through binoculars.\n\nGiustiniani was not alone. The cable names Col. Musco, the airport commander; his deputy, Col. Pagliacci; and Capt. Montana of Rome Control. It also mentions other operators and several visitors. In the city, people called the newspapers, according to the AP news agency.\n\nThe press told a livelier story. The dispatches printed in France spoke of a \"half cigar\" at about 1,200 meters (3,900 ft), with glowing smoke at its narrower end, that suddenly fell 400 meters (1,300 ft) and climbed back by turning upright. They added that the military base at Pratica di Mare, on the coast, had followed it on radar for about 20 minutes and that the radar had shown an antenna.\n\nMichael Chinigo, of the American news agency INS, said he had both seen and heard it: a staccato thunder, like a series of explosions, and then silence when it stopped. He spoke of 39 minutes on radar. But on September 20 the French daily Le Télégramme reported that an Italian Air Ministry communiqué denied that part: military radar had detected no flying cigar.",
+ "whyMatters": "Roma 1954 suele citarse como un caso de radar, y el radar es justo la parte sin respaldo. El telegrama estadounidense dice solo que una unidad de defensa aérea lo había seguido, según le contaron, que el informe no estaba disponible y que no se sabía quién operaba el equipo. Después llegó el desmentido que publicó Le Télégramme. Lo sólido es lo que vieron, desde una torre de control, varios militares con nombre y cargo.\n\nLos 103 minutos que calculó Le Télégramme salen, al parecer, de un error de reloj. Los despachos situaban el comienzo a las 16:45 y el final a las 18:28, las dos en hora de Greenwich. El telegrama da de 16:45 a 17:30 de Greenwich, y en Italia era una hora más: las 18:28 cuadran con el final si eran hora italiana. Así, la duración vuelve a ser de unos 45 minutos.\n\nCon ese ajuste, la hora del radar tampoco encaja. El diario France-Soir puso la detección en Pratica di Mare a las 18:49. Si también era hora italiana, llegó casi 20 minutos después de que la torre perdiera el objeto de vista, de modo que no confirmaría lo que veían en Ciampino.\n\nLa Fuerza Aérea de Estados Unidos dio dos explicaciones distintas. En una lista de octubre de 1954 anotó «probable avión a gran altura», y alguien escribió al lado lo que parece un «No». La ficha de trámite del caso dice «probable globo». Esa misma ficha pone la hora a las 6:45 de la mañana, aunque describe un objeto visto antes de la puesta del Sol: al parecer, las 16:45 del telegrama se copiaron como 06:45.\n\nEl globo tiene a favor la forma de medusa, el color plateado, la lentitud y las pausas. En contra está el viento, que soplaba del noroeste en todas las alturas medidas, hasta 50.000 pies (15.000 metros), mientras el objeto se iba hacia el norte y luego hacia el oeste. Un revisor lo escribió en el margen: «Motion contrary to wind directions», movimiento contrario a los vientos. El jefe del destacamento meteorológico opinó que no parecía una radiosonda, un globo pequeño con instrumentos para medir el aire.\n\nQueda una salida: más arriba de 15.000 metros el viento no se conocía, y las distancias y alturas eran estimaciones hechas a contraluz. Un globo grande, mucho más alto de lo que creían, podría haber seguido otro viento. Ningún documento del expediente nombra un lanzamiento que lo confirme. El avión a gran altura explicaría la estela corta, pero no los minutos que el objeto pasó quieto.",
+ "whyMatters_en": "Rome 1954 is often cited as a radar case, and the radar is precisely the part with nothing behind it. The American cable says only that an air defense unit had reportedly tracked the object, that the report was not available and that nobody knew who had been operating the equipment. Then came the denial printed in Le Télégramme. The solid part is what several officers with names and posts saw from a control tower.\n\nThe 103 minutes worked out by Le Télégramme seem to come from a clock error. The dispatches put the start at 4:45 p.m. and the end at 6:28 p.m., both in Greenwich time. The cable gives 4:45 to 5:30 p.m. Greenwich, and Italy was an hour ahead: 6:28 matches the end if it was Italian time. That brings the duration back to about 45 minutes.\n\nWith that adjustment, the radar time does not fit either. The newspaper France-Soir put the detection at Pratica di Mare at 6:49 p.m. If that was also Italian time, it came almost 20 minutes after the tower had lost sight of the object, so it would not confirm what they were seeing at Ciampino.\n\nThe U.S. Air Force gave two different explanations. In an October 1954 list it wrote \"Probable high Altitude a/c\" (aircraft), and someone penciled what looks like a \"No\" beside it. The record card for the case says \"Probable balloon.\" That same card gives the time as 6:45 in the morning, although it describes an object seen just before sunset: the cable's 16:45 was apparently copied as 06:45.\n\nIn favor of a balloon are the jellyfish shape, the silver color, the slow pace and the pauses. Against it is the wind, which blew from the northwest at every height measured, up to 50,000 feet (15,000 meters), while the object went north and then west. A reviewer wrote it in the margin: \"Motion contrary to wind directions.\" The commander of the weather detachment thought it did not look like a radiosonde, a small balloon carrying weather instruments.\n\nOne way out remains: above 50,000 feet the wind was unknown, and the distances and heights were estimates made looking into the light. A large balloon, much higher than they thought, could have been following a different wind. No document in the file names a launch that would confirm it. A high-flying aircraft would explain the short trail, but not the minutes the object spent motionless.",
+ "evidence": [
+  "Telegrama del destacamento meteorológico 29-6, Roma, 18 de septiembre de 1954: «SHAPE OF JELLYFISH WHEN STATIONARY BUT CIGAR SHAPED IN MOTION DUE PARTLY TO TRAIL». El objeto, menos de un centímetro con el brazo extendido; la estela, unos dos.",
+  "Mismo telegrama, hora: de 16:45 a 17:15 de Greenwich, y a ratos hasta las 17:30, «JUST BEFORE SUNSET AND TOWARDS SUN». Según un cálculo con la fecha y el lugar, el Sol se puso en Ciampino a las 17:17 de Greenwich, hacia el oeste.",
+  "Mismo telegrama, radar: «ALSO REPORTED TRACKED BY RADAR BY AIR DEFENSE UNIT BUT REPORT NOT AVAL». Y más abajo, «IDENTIFY OF RADAR PERSONNEL UNKNOWN».",
+  "Mismo telegrama, tiempo: menos de un octavo de nubes, sobre el mar; visibilidad de 25 millas; vientos de entre 300 y 330 grados desde 6.000 hasta 50.000 pies. Termina: «WOULD NOT APPEAR TO BE RADIOSONDE».",
+  "Ficha de trámite de Blue Book: «Probable balloon», hora «17/0645Z» y «Reported to have been detected by radar - Rept not complete on this».",
+  "Lista de avistamientos europeos de Blue Book, referencia del 29 de octubre de 1954: «mysterious object shaped like a half a cigar», 40 minutos, «Probable high Altitude a/c».",
+  "Despachos de prensa del 19 de septiembre de 1954 (La Croix, Le Méridional): el observatorio de Monte Mario descartó un bólido. France-Soir, el 22: varios miles de personas lo vieron, y pasó sobre Roma a 10.000 metros antes de bajar mucho más."
+ ],
+ "evidence_en": [
+  "Cable from Weather Detachment 29-6, Rome, September 18, 1954: \"SHAPE OF JELLYFISH WHEN STATIONARY BUT CIGAR SHAPED IN MOTION DUE PARTLY TO TRAIL.\" The object was less than a centimeter at arm's length; the trail, about two.",
+  "Same cable, time: 4:45 to 5:15 p.m. Greenwich, and occasionally until 5:30, \"JUST BEFORE SUNSET AND TOWARDS SUN.\" By a calculation from the date and place, the Sun set at Ciampino at 5:17 p.m. Greenwich, due west.",
+  "Same cable, radar: \"ALSO REPORTED TRACKED BY RADAR BY AIR DEFENSE UNIT BUT REPORT NOT AVAL.\" And further down, \"IDENTIFY OF RADAR PERSONNEL UNKNOWN.\"",
+  "Same cable, weather: less than one-eighth cloud, over the water; visibility 25 miles; winds from between 300 and 330 degrees from 6,000 up to 50,000 ft. It ends: \"WOULD NOT APPEAR TO BE RADIOSONDE.\"",
+  "Blue Book record card: \"Probable balloon,\" time \"17/0645Z\" and \"Reported to have been detected by radar - Rept not complete on this.\"",
+  "Blue Book list of European sightings, reference dated October 29, 1954: \"mysterious object shaped like a half a cigar,\" 40 minutes, \"Probable high Altitude a/c.\"",
+  "Press dispatches of September 19, 1954 (La Croix, Le Méridional): the Monte Mario observatory ruled out a fireball. France-Soir, September 22: several thousand people saw it, and it crossed Rome at 10,000 meters (33,000 ft) before coming much lower."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente de Ciampino, 17 de septiembre de 1954",
+   "name_en": "Project Blue Book, Ciampino file, September 17, 1954",
+   "url": "https://archive.org/details/1954-09-8726711-N-RomeCiampino-Italy",
+   "note": "En inglés, 7 páginas: 1, ficha; 2 y 3, lista de octubre; 4 y 5, telegrama; 6, recorte del New York Herald Tribune con el despacho de AP; 7, boletín de CRIFO.",
+   "note_en": "7 pages: 1, card; 2 and 3, October list; 4 and 5, cable; 6, New York Herald Tribune clipping with the AP dispatch; 7, CRIFO newsletter."
+  },
+  {
+   "name": "Le Télégramme de Brest et de l'Ouest, 20 de septiembre de 1954, página 1",
+   "name_en": "Le Télégramme de Brest et de l'Ouest, September 20, 1954, page 1",
+   "url": "https://ufologie.patrickgross.org/press/telegrammedebrest20sep1954bf.htm",
+   "note": "En francés, transcrito por Patrick Gross. Recoge el desmentido del Ministerio del Aire sobre el radar y los 103 minutos.",
+   "note_en": "In French, transcribed by Patrick Gross. It carries the Air Ministry's denial about the radar, and the 103 minutes."
+  },
+  {
+   "name": "Le Méridional, 19 de septiembre de 1954, página 8",
+   "name_en": "Le Méridional, September 19, 1954, page 8",
+   "url": "https://ufology.patrickgross.org/press/lemeridional19sep1954.htm",
+   "note": "Traducido al inglés por Patrick Gross. Caída de 400 metros, radar de Pratica di Mare y horas.",
+   "note_en": "Translated by Patrick Gross. The 400-meter drop, the Pratica di Mare radar and the times."
+  },
+  {
+   "name": "La Croix, 19 de septiembre de 1954, página 1",
+   "name_en": "La Croix, September 19, 1954, page 1",
+   "url": "https://ufology.patrickgross.org/press/lacroix19sep1954.htm",
+   "note": "Traducido al inglés por Patrick Gross.",
+   "note_en": "Translated by Patrick Gross."
+  },
+  {
+   "name": "France-Soir, 22 de septiembre de 1954, página 1",
+   "name_en": "France-Soir, September 22, 1954, page 1",
+   "url": "https://ufology.patrickgross.org/press/francesoir22sep1954.htm",
+   "note": "Traducido al inglés por Patrick Gross. Hora y posiciones del radar, y un objeto a 10.000 metros.",
+   "note_en": "Translated by Patrick Gross. Radar time and positions, and an object at 10,000 meters."
+  },
+  {
+   "name": "CRIFO Newsletter, 1 de octubre de 1954, página 8",
+   "name_en": "CRIFO Newsletter, October 1, 1954, page 8",
+   "url": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20%28CRIFO,%20Leonard%20Stringfield%29/Orbit%20-%20Vol%201%20-%201954-1955.pdf",
+   "note": "En inglés. Boletín privado que reproduce los despachos de AP y de Chinigo (INS). Da la fecha del despacho, el 18, como la del suceso.",
+   "note_en": "Private newsletter that reprints the AP dispatch and Chinigo's (INS). It gives the date of the dispatch, September 18, as that of the event."
+  },
+  {
+   "name": "Massimiliano Aiello, «17 Settembre 1954. Avvistamento ufo» (2013)",
+   "name_en": "Massimiliano Aiello, \"17 Settembre 1954. Avvistamento ufo\" (2013)",
+   "url": "http://massimilianoaiello.blogspot.com/2013/02/17-settembre-1954-avvistamento-ufo.html",
+   "note": "En italiano. Resume a Roberto Pinotti: Giustiniani lo vio a las 17:45 hora local.",
+   "note_en": "In Italian. It summarizes Roberto Pinotti: Giustiniani saw it at 5:45 p.m. local time."
+  }
+ ],
+ "classBasis": {
+  "es": "La ficha de Blue Book marca «Probably Balloon» y repite «Probable balloon». Es una causa discutida, no refutada. Se le oponen la nota al margen del telegrama, «Motion contrary to wind directions», y la opinión del jefe del destacamento meteorológico de que no parecía una radiosonda. Por encima de 50.000 pies el viento no se conocía, así que un globo más alto sigue siendo posible. En una lista con referencia de octubre de 1954, la misma Fuerza Aérea propuso un avión a gran altura.",
+  "en": "The Blue Book card checks \"Probably Balloon\" and repeats \"Probable balloon.\" The cause is disputed, not refuted. Against it are the note in the margin of the cable, \"Motion contrary to wind directions,\" and the weather detachment commander's view that it did not look like a radiosonde. Above 50,000 ft the wind was unknown, so a higher balloon remains possible. In a list with an October 1954 reference, the same Air Force suggested a high-altitude aircraft.",
+  "source": "Project Blue Book, expediente de Ciampino, páginas 1, 2, 4 y 5",
+  "source_en": "Project Blue Book, Ciampino file, pages 1, 2, 4 and 5",
+  "url": "https://archive.org/details/1954-09-8726711-N-RomeCiampino-Italy"
+ },
+ "evidenceReviewed": "2027-01-01"
+}
