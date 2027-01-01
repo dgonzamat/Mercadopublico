@@ -3054,3 +3054,43 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | norfolk-1962 | omisión | MEDIA: la misma lista que da «Aircraft» fue objetada por un oficial en 1966 | no |
 | norfolk-1962 | atribución | MEDIA: el oficial solo creía que se cuestionaban algunas causas; «the SAAB» no se explica en la nota | no |
 | norfolk-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| brasilia-alvorada-1977 | ausencia | MEDIA: «ninguno volvió a ver nada» unía a dos aviones; el de Manaos nunca había visto nada | no |
+| brasilia-alvorada-1977 | omisión | MEDIA: la milla de distancia es en pantalla, con altura desconocida, y el nivel que dio el centro explica en parte que el piloto no viera nada | no |
+| brasilia-alvorada-1977 | atribución | MEDIA: las cartas del cielo del resumen son de Río; la hora de Venus y Marte solo cuadra como hora local | no |
+| brasilia-alvorada-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gama-1978 | cifra/hora | ALTA: unía el avión visto en un radar con la luz de los oficiales, que son horas distintas | no |
+| gama-1978 | omisión | ALTA: faltaban las luces «como de navegación» del jefe de la guardia y el soldado que escribió que no era un avión | no |
+| gama-1978 | cifra/hora | ALTA: el sargento y el cabo cuentan al revés el orden de la piedra y el disparo | no |
+| gama-1978 | atribución | MEDIA: un técnico no dice que mirara la pantalla | no |
+| gama-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| golfo-nuevo-1960 | atribución | MEDIA: «no submarines were found» es una nota de los editores de los documentos diplomáticos, no un papel de 1960 | no |
+| golfo-nuevo-1960 | omisión | MEDIA: cita de Clement recortada; faltaba que la información indicaba un submarino | no |
+| golfo-nuevo-1960 | omisión | MEDIA: faltaban el contacto de radar que cuenta Time y el análisis del aceite | no |
+| golfo-nuevo-1960 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bahia-blanca-1962 | cifra/hora | MEDIA: las luces anaranjadas del informe naval son dos, no una | no |
+| bahia-blanca-1962 | omisión | MEDIA: la luz de la torre cayó al horizonte en 15 segundos, lo que pesa contra Venus | no |
+| bahia-blanca-1962 | atribución | MEDIA: que unos vecinos avisaran a Thomé es la versión de Ribera; AFP dice que la notó él | no |
+| bahia-blanca-1962 | fuente | MEDIA: el informe de la AARO no abría en su dirección; sustituido por la copia de energy.gov | no |
+| bahia-blanca-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| omsk-1989 | cifra/hora | ALTA: Kolchin cita dos artículos, de octubre y de diciembre; no está probado que lo de Surgut fuera la misma noche | no |
+| omsk-1989 | fuente | MEDIA: la relación con el Kosmos-2048 es un cálculo propio; se declara en la prosa y en la clase | no |
+| omsk-1989 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| norte-de-china-1982 | cifra/hora | ALTA: los misiles UR-100 apenas habrían asomado desde Hebei y no se habrían visto desde Jiangsu | no |
+| norte-de-china-1982 | omisión | MEDIA: faltaban las objeciones de Wang Sichao y el análisis presentado en 2010 | no |
+| norte-de-china-1982 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ord-river-1963 | atribución | ALTA: la lista de 1966 no da la causa como firme; la columna se titula «Possible Cause» | no |
+| ord-river-1963 | omisión | MEDIA: el humo queda al sureste de Turner, así que las direcciones solo encajan a grandes rasgos | no |
+| ord-river-1963 | cifra/hora | MEDIA: la respuesta de Woomera llegó a Canberra el 26; «en tres días» no se sostiene | no |
+| ord-river-1963 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| moe-1963 | ausencia | ALTA: el informe sí habla de las vacas; lo que calla es su pánico y al hijo | no |
+| moe-1963 | omisión | ALTA: Brew dijo que había dibujado un croquis para los militares | no |
+| moe-1963 | omisión | ALTA: el giro que contó Brew es el menos común en los tornados del hemisferio sur; el orquestador rebajó el parche, porque el informe no dice desde dónde se miraba | no |
+| moe-1963 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| vasp-169-1982 | omisión | ALTA: Britto escribió que vio Venus aparte y más tenue | no |
+| vasp-169-1982 | omisión | ALTA: el comandante de Transbrasil volvió después a la explicación de Venus | no |
+| vasp-169-1982 | cifra/hora | MEDIA: el aviso de radar llegó media hora después de la primera consulta, no «más de media hora» después de la luz | no |
+| vasp-169-1982 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mongolia-delta-2010 | atribución | ALTA: la Fuerza Aérea recogió las piezas, pero sus notas no confirman el lanzamiento | no |
+| mongolia-delta-2010 | cifra/hora | MEDIA: la hora de la caída sale de la órbita y no podía contarse además como confirmación | no |
+| mongolia-delta-2010 | cifra/hora | MEDIA: el GCAT da la reentrada un día después que las demás fuentes | no |
+| mongolia-delta-2010 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

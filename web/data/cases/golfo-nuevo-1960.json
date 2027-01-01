@@ -1,0 +1,170 @@
+{
+ "id": "golfo-nuevo-1960",
+ "num": 1045,
+ "name": "Golfo Nuevo · la Armada persigue a un intruso que nadie encontró",
+ "name_en": "Golfo Nuevo · the navy hunts an intruder no one ever found",
+ "seoTitle": "Golfo Nuevo 1960: el submarino que nadie encontró",
+ "seoTitle_en": "Golfo Nuevo 1960: the submarine no one ever found",
+ "seoDescription": "En febrero de 1960, la Armada Argentina atacó durante semanas contactos de sonar en el golfo Nuevo, en la Patagonia. No apareció ningún submarino.",
+ "seoDescription_en": "In February 1960 the Argentine Navy spent weeks attacking sonar contacts in Golfo Nuevo, Patagonia. No submarine was ever found.",
+ "year_start": 1960,
+ "country": "AR",
+ "country_name": "Argentina",
+ "flag": "🇦🇷",
+ "location": {
+  "lat": -42.7,
+  "lng": -64.6,
+  "place": "Golfo Nuevo, frente a Puerto Madryn, Chubut",
+  "place_en": "Golfo Nuevo, off Puerto Madryn, Chubut Province",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "instrumento",
+ "objectDetail": "sensor_radar",
+ "posterior": {
+  "mundano_natural": 0.52,
+  "humana_clasificada": 0.04,
+  "adversaria": 0.32,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.1
+ },
+ "probability": 12,
+ "summary": "El 30 de enero de 1960, buques de la Armada Argentina detectaron con sonar un objeto sumergido en el golfo Nuevo, una bahía casi cerrada de la Patagonia. Lo tomaron por un submarino extranjero y durante casi cuatro semanas lo buscaron y atacaron con barcos, aviones y cargas de profundidad. El Gobierno llegó a hablar de dos intrusos. El 25 de febrero la Marina dio por terminada la búsqueda sin haber capturado ni hundido nada. El presidente Arturo Frondizi sostuvo que eran submarinos soviéticos; Moscú lo negó, y la prensa recordó que el sonar también confunde ballenas y pecios.",
+ "summary_en": "On January 30, 1960, Argentine Navy ships picked up a submerged object on sonar in Golfo Nuevo, an almost landlocked bay in Patagonia. They took it for a foreign submarine and spent nearly four weeks hunting and attacking it with ships, aircraft and depth charges. The government came to speak of two intruders. On February 25 the navy called off the search without having captured or sunk anything. President Arturo Frondizi maintained that they were Soviet submarines; Moscow denied it, and the press pointed out that sonar can also be fooled by whales and old wrecks.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/golfo-nuevo-1960-portada.jpg",
+   "type": "image",
+   "title": "«Oficial: son dos submarinos los intrusos. Uno averiado»",
+   "title_en": "\"Official: the intruders are two submarines. One is damaged\"",
+   "description": "Portada del diario Crónica, de Rosario, el 13 de febrero de 1960.",
+   "description_en": "Front page of the newspaper Crónica, of Rosario, February 13, 1960.",
+   "source": "Crónica (Rosario), 13 de febrero de 1960",
+   "source_en": "Crónica (Rosario), February 13, 1960",
+   "license": "Dominio público en Argentina · diario de 1960, plazo de la Ley 11.723 (art. 8) vencido",
+   "fallbackUrl": "https://archive.org/details/DiarioCronicaRosario19600213"
+  }
+ ],
+ "whatHappened": "La mañana del sábado 30 de enero de 1960, unos buques de la Armada Argentina navegaban con cadetes a bordo por el golfo Nuevo, en la costa de Chubut. El sonar, que localiza objetos sumergidos por el rebote del sonido, marcó algo sólido que se movía despacio a unos 27 metros de profundidad. Según la revista estadounidense Time, los barcos lo atacaron y el objeto fue más rápido que ellos. Horas después, un avión de patrulla Neptune informó que había visto un submarino, pero se perdió.\n\nEl lunes 1 de febrero, el secretario de Marina, el contralmirante Gastón Clement, todavía era cauto. Contó a los periodistas que hubo tres contactos y que el primero «pudo haber sido el de un submarino». De los otros dos solo dijo: «no se…». Cuando le preguntaron la nacionalidad respondió «No sé», aunque agregó que la información indicaba «la presencia de un submarino en el Atlántico Sur».\n\nLa cautela duró poco. El 8 de febrero, el subsecretario de Marina afirmó que los contactos demostraban «la existencia de un sumergible» en el golfo. La zona se cerró a barcos y aviones comerciales, y la boca quedó vigilada por buques de guerra. Time contó más de 30 aviones y una docena de barcos en la operación. Estados Unidos vendió a Argentina cargas de profundidad, boyas de escucha y equipo electrónico. El 13 de febrero, un comunicado oficial habló de dos submarinos: uno averiado y otro en perfectas condiciones.\n\nLos diarios decían además que el intruso se dejaba ver. El 12 de febrero, la agencia UPI contó desde Puerto Madryn que había emergido por sexta vez en una semana y describió su torreta, corta y en forma de tronco. Tres días después añadió que desde el patrullero King se lo había visto salir con la proa hacia arriba. Esos despachos no dicen quién hizo las observaciones, y no se conoce ninguna fotografía.\n\nEl 15 de febrero, una fuente de la Marina admitió que el contacto se había perdido y que la nave quizá había huido. Hubo más ataques, entre ellos el lanzamiento de un torpedo estadounidense que buscaba su objetivo por el sonido. El 25 de febrero, la Secretaría de Marina anunció el final de las operaciones. Clement reconoció que no se había logrado «la captura o destrucción de los submarinos incursores», aunque sostuvo que la misión estaba cumplida porque los había obligado a irse.\n\nDos días más tarde, el presidente de Estados Unidos, Dwight Eisenhower, volaba con Frondizi hacia Bariloche y le preguntó si de verdad había habido submarinos. Frondizi contestó que sí, que se creía que eran dos y quizá un tercero. Según él, estudiaban la ruta del cabo de Hornos, que sería vital si una guerra cerraba el canal de Panamá, y los soviéticos entrenaban así a sus tripulaciones con poco riesgo, por lo anticuado del equipo argentino.",
+ "whatHappened_en": "On the morning of Saturday, January 30, 1960, Argentine Navy ships with cadets aboard were sailing in Golfo Nuevo, on the coast of Chubut Province. Their sonar, which locates submerged objects by bouncing sound off them, showed something solid moving slowly about 90 feet (27 meters) down. According to Time magazine, the ships attacked and the object outran them. A few hours later a Neptune patrol plane reported spotting a submarine, but it was lost.\n\nOn Monday, February 1, the navy secretary, Rear Admiral Gastón Clement, was still cautious. He told reporters there had been three contacts and that the first \"could have been a submarine.\" Of the other two he said only that \"I don't…\" and trailed off. Asked about its nationality, he answered, \"I don't know,\" but added that the information pointed to \"the presence of a submarine in the South Atlantic.\"\n\nThe caution did not last. On February 8 the navy undersecretary said the contacts proved there was a submarine in the gulf. The area was closed to commercial ships and aircraft, and warships guarded the entrance. Time counted more than 30 planes and a dozen ships in the operation. The United States sold Argentina depth charges, listening buoys and electronic gear. On February 13 an official statement spoke of two submarines, one damaged and the other in perfect condition.\n\nThe newspapers also said the intruder was letting itself be seen. On February 12 the UPI news agency reported from Puerto Madryn that it had surfaced for the sixth time in a week, and described its conning tower as short and shaped like a tree trunk. Three days later it added that the patrol ship King had watched it come up bow first. Those dispatches do not say who made the observations, and there is no known photograph.\n\nOn February 15 a navy source conceded that contact had been lost and that the vessel might have escaped. More attacks followed, including the launch of an American torpedo that homed in on sound. On February 25 the navy announced the end of operations. Clement acknowledged that \"the capture or destruction of the intruding submarines\" had not been achieved, but argued that the mission had succeeded because they had been forced to leave.\n\nTwo days later U.S. President Dwight Eisenhower was flying to Bariloche with Frondizi and asked him whether there really had been submarines. Frondizi said there had: two, it was believed, and possibly a third. In his view they were checking the route around Cape Horn, which would be vital if a war closed the Panama Canal, and it gave the Soviets a way to train their crews at little risk, given how outdated Argentina's equipment was.",
+ "whyMatters": "El episodio circula hoy como el de un objeto submarino no identificado, un «osni», porque nadie mostró nunca la nave y ningún país la reconoció. El escritor español Antonio Ribera lo unió en 1969 a relatos de discos que entraban y salían del mar, y el estadounidense Ivan Sanderson le dio un lugar central en su libro de 1970 sobre ovnis bajo el agua. En su momento, en cambio, las autoridades argentinas buscaban un submarino de otro país, y los indicios que daban a la prensa apuntaban al bloque soviético.\n\nLa idea del submarino tuvo defensores bien informados. Un oficial que asesoró al mando de la operación y luego redactó el informe final contó, décadas después, que cuatro contactos de una sola fase se dieron por seguros porque alguien vio parte de la nave, y que en uno se observaron disparos que daban en una torreta. Enfrente están las negativas de Estados Unidos, el Reino Unido y la Unión Soviética, y una nota de los editores de los documentos diplomáticos de Estados Unidos, que resume así el caso: pese a tres semanas de búsqueda, «no submarines were found» (no se halló ningún submarino).\n\nPara la explicación corriente hay razones que da el propio bando argentino. El mismo oficial describe capas de agua a distinta temperatura que desviaban el sonido, cartas del fondo poco precisas y una mayoría de contactos clasificados solo como «posibles». Time recordaba entonces que el sonar puede confundir un submarino con una ballena, un pecio o un relieve del fondo.\n\nUna prueba de lo fácil que era equivocarse llegó enseguida. El 2 de marzo, el submarino nuclear estadounidense Triton navegaba sumergido a unas 300 millas del golfo Nuevo, según su diario, cuando captó un contacto que parecía «bastante real». Su comandante conocía las noticias argentinas y decidió acercarse. Resultó ser un cardumen de peces. Eso no explica lo ocurrido en el golfo, pero muestra que una tripulación experta podía llevarse la misma impresión en aguas de la región.\n\nTambién pesó la política. Era la tercera alarma de este tipo en 21 meses, y la Marina pedía dinero para renovar sus medios; Clement rechazó que todo fuera un pretexto para comprarlos. La Fuerza Aérea la acusó de sacrificar el prestigio del país a sus propios fines. Ninguna de esas sospechas demuestra un engaño. Queda por ver si el informe final de la operación, que se elevó al mando de la Armada, conserva registros que permitan distinguir una nave de un falso contacto.",
+ "whyMatters_en": "The episode circulates today as a case of an unidentified submerged object, or USO, because no one ever produced the vessel and no country claimed it. In 1969 the Spanish writer Antonio Ribera linked it to stories of discs flying in and out of the sea, and the American Ivan Sanderson gave it a central place in his 1970 book about underwater UFOs. At the time, though, the Argentine authorities were hunting another country's submarine, and the hints they gave the press pointed to the Soviet bloc.\n\nThe submarine theory had well-informed defenders. An officer who advised the commander of the operation and later drafted the final report wrote decades afterward that four contacts in a single phase were rated as certain because someone had seen part of the vessel, and that in one of them shots were seen hitting a conning tower. Against that stand the denials by the United States, Britain and the Soviet Union, and an editors' note in the published U.S. diplomatic records that sums the affair up: despite a three-week search, \"no submarines were found.\"\n\nSome of the best reasons for an ordinary explanation come from the Argentine side itself. The same officer describes layers of water at different temperatures that bent the sound, imprecise charts of the seabed and a majority of contacts rated only as \"possible.\" Time noted back then that sonar can mistake a whale, an old wreck or a rise in the seabed for a submarine.\n\nProof of how easy it was to be fooled came right away. On March 2 the American nuclear submarine Triton was traveling submerged about 300 miles from Golfo Nuevo, by its own log, when it picked up a contact that looked \"pretty real.\" Its captain knew the news from Argentina and decided to take a closer look. It turned out to be a school of fish. That does not explain what happened in the gulf, but it shows that an expert crew could get the same impression in waters of the region.\n\nPolitics mattered too. This was the third such alarm in 21 months, and the navy was asking for money to modernize; Clement rejected the claim that it was all a ploy to buy equipment. The air force accused the navy of sacrificing the country's prestige to its own ends. None of those suspicions proves a hoax. It remains to be seen whether the operation's final report, which went up to the naval staff, holds records that could tell a vessel from a false contact.",
+ "evidence": [
+  "El Litoral (Santa Fe), 1 de febrero de 1960, p. 3, despacho de UPI: Clement dice que el primer contacto, «con sonar, el día sábado, pudo haber sido el de un submarino», y que la información «indica la presencia de un submarino en el Atlántico Sur». Otro despacho de UPI, del 15 de febrero, pone el comienzo en la noche del 29 de enero; el asesor de la operación da las 9:10 del día 30.",
+  "Crónica (Rosario), 13 de febrero de 1960, portada: comunicado de la Secretaría de Marina, que «confirma que se trata de dos submarinos intrusos», uno averiado. La misma página lleva un despacho de Moscú: el departamento de prensa del Gobierno soviético «afirmó hoy no saber nada» del submarino.",
+  "El Litoral, 12 de febrero de 1960, portada: una «alta fuente del gobierno» dijo a United Press que la nave podía ser rusa, polaca, de Alemania oriental o china, y otro despacho la comparó con los submarinos alemanes del tipo XXI. Según este, el análisis del aceite hallado en el mar daba indicios parecidos, pero no había información oficial. El diario cuenta allí dos alarmas anteriores: el 21 de mayo de 1958 en el golfo Nuevo y el 19 de octubre de 1959 en el golfo San Jorge.",
+  "El Litoral, 25 de febrero de 1960, portada: comunicado que da «por terminadas las operaciones de patrullado en la zona del Golfo Nuevo» y mensaje de Clement, según el cual «se ha detectado al incursor y se lo ha hostigado sin tregua».",
+  "Memorando de la conversación entre Eisenhower y Frondizi, 27 de febrero de 1960, clasificado entonces como secreto: «it was believed that there had been two and possibly a third». El jefe del Estado Mayor de la Armada se sumó y detalló los contactos y ataques. La nota 3 de los editores dice que no se halló ningún submarino.",
+  "Informe oficial del viaje del USS Triton, 2 de marzo de 1960, 2:32 a 2:58, p. B-23: «Possible submarine contact», «It looks pretty real» y, al acercarse, «Final evaluation; a close pack of fish».",
+  "Hispanic American Report, abril de 1960, pp. 127-129: la Fuerza Aérea criticó en público a la Marina por «sacrificing Argentine prestige to its own ends», y los diarios de Uruguay y Chile se burlaron de Frondizi."
+ ],
+ "evidence_en": [
+  "El Litoral (Santa Fe), February 1, 1960, p. 3, UPI dispatch: Clement says the first contact, \"with sonar, on Saturday, could have been a submarine,\" and that the information \"indicates the presence of a submarine in the South Atlantic.\" Another UPI dispatch, of February 15, puts the start on the night of January 29; the operation's adviser gives 9:10 a.m. on the 30th.",
+  "Crónica (Rosario), February 13, 1960, front page: a navy statement that \"confirms that these are two intruding submarines,\" one of them damaged. The same page carries a Moscow dispatch in which the Soviet government's press department \"said today it knows nothing\" about the submarine.",
+  "El Litoral, February 12, 1960, front page: a \"high government source\" told United Press the vessel could be Russian, Polish, East German or Chinese, and another dispatch compared it to German Type XXI submarines. It said tests on oil found in the water pointed the same way, but there was no official word. The paper also recalls two earlier alarms there: May 21, 1958, in Golfo Nuevo and October 19, 1959, in the Gulf of San Jorge.",
+  "El Litoral, February 25, 1960, front page: a statement declaring \"the patrol operations in the Golfo Nuevo area\" over, and a message from Clement saying \"the intruder has been detected and harassed without respite.\"",
+  "Memorandum of the conversation between Eisenhower and Frondizi, February 27, 1960, classified secret at the time: \"it was believed that there had been two and possibly a third.\" The navy's chief of staff joined them and detailed the contacts and attacks. The editors' note 3 says no submarines were found.",
+  "Official report of the USS Triton's voyage, March 2, 1960, 2:32 to 2:58 a.m., p. B-23: \"Possible submarine contact,\" \"It looks pretty real\" and, on closing in, \"Final evaluation; a close pack of fish.\"",
+  "Hispanic American Report, April 1960, pp. 127-129: the air force publicly criticized the navy for \"sacrificing Argentine prestige to its own ends,\" and newspapers in Uruguay and Chile mocked Frondizi."
+ ],
+ "sources": [
+  {
+   "name": "Departamento de Estado de EE. UU., Foreign Relations of the United States, 1958–1960, volumen V, documento 205",
+   "name_en": "U.S. Department of State, Foreign Relations of the United States, 1958–1960, Volume V, Document 205",
+   "url": "https://history.state.gov/historicaldocuments/frus1958-60v05/d205",
+   "note": "En inglés. Memorando de la conversación entre Eisenhower y Frondizi en el avión presidencial, 27 de febrero de 1960, punto 3 y nota 3. Remite a los papeles del caso en los archivos del Departamento (735.5400).",
+   "note_en": "Memorandum of the conversation between Eisenhower and Frondizi aboard the presidential plane, February 27, 1960, item 3 and note 3. It points to the Department's papers on the incident (file 735.5400)."
+  },
+  {
+   "name": "El Litoral (Santa Fe), 1 de febrero de 1960, p. 3",
+   "name_en": "El Litoral (Santa Fe), February 1, 1960, p. 3",
+   "url": "https://archive.org/details/DiarioElLitoral19600201",
+   "note": "Despacho de UPI con las primeras respuestas de Clement a los periodistas. La colección digital tiene también la portada del 9 de febrero, con la confirmación del subsecretario de Marina.",
+   "note_en": "In Spanish. UPI dispatch with Clement's first answers to reporters. The digital collection also has the front page of February 9, with the navy undersecretary's confirmation."
+  },
+  {
+   "name": "El Litoral (Santa Fe), 12 de febrero de 1960, portada",
+   "name_en": "El Litoral (Santa Fe), February 12, 1960, front page",
+   "url": "https://archive.org/details/DiarioElLitoral19600212",
+   "note": "Despachos de UPI sobre las salidas a la superficie, las nacionalidades posibles, los casos de 1958 y 1959 y la venta de equipo de Estados Unidos.",
+   "note_en": "In Spanish. UPI dispatches on the surfacings, the possible nationalities, the 1958 and 1959 incidents and the U.S. equipment sale."
+  },
+  {
+   "name": "Crónica (Rosario), 13 de febrero de 1960, portada",
+   "name_en": "Crónica (Rosario), February 13, 1960, front page",
+   "url": "https://archive.org/details/DiarioCronicaRosario19600213",
+   "note": "Comunicado de los dos submarinos y respuesta de Moscú. Las portadas del 15 y el 20 de febrero, en la misma colección, traen las palabras del embajador soviético y el lanzamiento del torpedo.",
+   "note_en": "In Spanish. The statement about two submarines and Moscow's answer. The front pages of February 15 and 20, in the same collection, carry the Soviet ambassador's words and the torpedo launch."
+  },
+  {
+   "name": "El Litoral (Santa Fe), 15 de febrero de 1960, portada",
+   "name_en": "El Litoral (Santa Fe), February 15, 1960, front page",
+   "url": "https://archive.org/details/DiarioElLitoral19600215",
+   "note": "UPI: pérdida del contacto y relato de lo visto desde el patrullero King.",
+   "note_en": "In Spanish. UPI: the loss of contact and the account of what was seen from the patrol ship King."
+  },
+  {
+   "name": "El Litoral (Santa Fe), 25 de febrero de 1960, portada",
+   "name_en": "El Litoral (Santa Fe), February 25, 1960, front page",
+   "url": "https://archive.org/details/DiarioElLitoral19600225",
+   "note": "Comunicado del final de la operación y mensaje de Clement a la Marina.",
+   "note_en": "In Spanish. The statement ending the operation and Clement's message to the navy."
+  },
+  {
+   "name": "Time, «The Ping in Golfo Nuevo», 22 de febrero de 1960",
+   "name_en": "Time, \"The Ping in Golfo Nuevo,\" February 22, 1960",
+   "url": "https://time.com/archive/6872691/argentina-the-ping-in-golfo-nuevo",
+   "note": "En inglés. Profundidades, medios empleados, negativas de Estados Unidos y el Reino Unido, y las causas de error del sonar. Cuenta también que al octavo día el radar captó «a sub, or its snorkel» sobre la superficie y que se oyeron golpes como de martillo durante dos días. Añade que no había «a scintilla of hard evidence» (ni el menor indicio sólido) sobre la nacionalidad de la nave ni sobre lo que haría allí.",
+   "note_en": "Depths, forces used, the U.S. and British denials, and what can fool sonar. It also reports that on the eighth day radar spotted \"a sub, or its snorkel\" above the surface and that a sound like hammering was heard for two days. It adds that there was not \"a scintilla of hard evidence\" of the vessel's nationality or of what it would be doing there."
+  },
+  {
+   "name": "Hispanic American Report, vol. 13, n.º 2, abril de 1960",
+   "name_en": "Hispanic American Report, vol. 13, no. 2, April 1960",
+   "url": "https://archive.org/details/sim_hispanic-american-report_1960-04_13_2",
+   "note": "En inglés. Revista académica estadounidense; resume la búsqueda, las sospechas sobre el presupuesto y la pelea con la Fuerza Aérea. Dice que Moscú no negó nada hasta después del 14 de febrero, pero la portada de Crónica del 13 ya traía una respuesta soviética.",
+   "note_en": "U.S. academic review; it sums up the search, the budget suspicions and the quarrel with the air force. It says Moscow denied nothing until after February 14, but Crónica's front page of the 13th already carried a Soviet answer."
+  },
+  {
+   "name": "Relato del asesor antisubmarino de la operación, del libro «Testimonios de Tiempos Difíciles» (blog Fuerzas de Defensa de la República Argentina, 30 ago 2025)",
+   "name_en": "Account by the operation's antisubmarine adviser, from the book \"Testimonios de Tiempos Difíciles\" (blog Fuerzas de Defensa de la República Argentina, Aug 30, 2025)",
+   "url": "https://fdra.blogspot.com/2025/08/incidente-de-golfo-nuevo-en-1960-cuando.html",
+   "note": "Adaptación de un texto escrito unos cincuenta años después; llega hasta el 19 de febrero. Descarta que los contactos en aguas poco profundas fueran cetáceos y reconoce que la hipótesis de dos submarinos «nunca fue confirmada con certeza». El blog avisa de que la prosa está reescrita y no da el nombre del autor.",
+   "note_en": "In Spanish. Adaptation of a text written some fifty years later; it runs up to February 19. It rules out whales for the contacts in shallow water and concedes that the two-submarine hypothesis \"was never confirmed with certainty.\" The blog says the prose has been reworked and does not name the author."
+  },
+  {
+   "name": "Marina de EE. UU., «USS Triton SSRN 586 First Submerged Circumnavigation 1960»",
+   "name_en": "U.S. Navy, \"USS Triton SSRN 586 First Submerged Circumnavigation 1960\"",
+   "url": "https://archive.org/details/USSTritonSSRN586",
+   "note": "En inglés. Diario del viaje, p. B-23 (página 27 del PDF).",
+   "note_en": "Log of the voyage, p. B-23 (PDF page 27)."
+  },
+  {
+   "name": "Antonio Ribera, «Platillos volantes en Iberoamérica y España» (1969), pp. 99-100",
+   "name_en": "Antonio Ribera, \"Platillos volantes en Iberoamérica y España\" (1969), pp. 99-100",
+   "url": "https://archive.org/details/antonio-ribera-platillos-volantes-en-iberoamerica-y-espaa-pomaire-1969-pdf_compress",
+   "note": "Relaciona el caso con relatos de objetos que entraban y salían del mar en la Patagonia.",
+   "note_en": "In Spanish. Links the case to stories of objects entering and leaving the sea in Patagonia."
+  },
+  {
+   "name": "Ivan T. Sanderson, «Invisible Residents» (1970)",
+   "name_en": "Ivan T. Sanderson, \"Invisible Residents\" (1970)",
+   "url": "https://archive.org/details/ivan-sanderson-invisible-residents",
+   "note": "En inglés. Presenta el golfo Nuevo como un caso clave de sus objetos submarinos no identificados.",
+   "note_en": "Presents Golfo Nuevo as a key case among his unidentified submerged objects."
+  }
+ ],
+ "classBasis": {
+  "es": "Time planteó en 1960 que el sonar puede tomar por submarino una ballena, un pecio o un relieve del fondo, y el asesor de la operación reconoció malas condiciones para el sonido y una mayoría de contactos solo «posibles». Los editores de los documentos diplomáticos de Estados Unidos anotaron que no se halló ningún submarino. Contra esa lectura pesan los cuatro contactos que la Armada dio por vistos y la convicción del presidente Frondizi de que eran soviéticos, sin que apareciera una prueba material.",
+  "en": "Time pointed out in 1960 that sonar can take a whale, a wreck or a rise in the seabed for a submarine, and the operation's adviser acknowledged poor sound conditions and a majority of contacts that were only \"possible.\" The editors of the published U.S. diplomatic records noted that no submarines were found. Against that reading stand the four contacts the navy logged as seen and President Frondizi's conviction that they were Soviet, though no physical proof ever turned up.",
+  "source": "Time, 22 de febrero de 1960; FRUS 1958–1960, vol. V, doc. 205, nota 3",
+  "source_en": "Time, February 22, 1960; FRUS 1958–1960, vol. V, doc. 205, note 3",
+  "url": "https://time.com/archive/6872691/argentina-the-ping-in-golfo-nuevo"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "brasilia-alvorada-1977",
+ "num": 1043,
+ "name": "Brasilia · el radar sigue un objeto sobre palacio y aeropuerto",
+ "name_en": "Brasília · radar tracks an object over the palace and airport",
+ "seoTitle": "Brasilia 1977: el objeto que el radar siguió sobre la Alvorada",
+ "seoTitle_en": "Brasília 1977: the object radar tracked over the palace",
+ "seoDescription": "Una grabación del control aéreo de Brasilia, del 29 de mayo de 1977, recoge cómo el radar siguió un objeto lento y un avión militar vio una luz azul muy alta.",
+ "seoDescription_en": "An air traffic control recording from May 29, 1977, captures radar following a slow object over Brasília while a military pilot sees a blue light far above.",
+ "year_start": 1977,
+ "country": "BR",
+ "country_name": "Brasil",
+ "flag": "🇧🇷",
+ "location": {
+  "lat": -15.83,
+  "lng": -47.87,
+  "place": "Palacio de la Alvorada y aeropuerto de Brasilia, Brasil",
+  "place_en": "Alvorada Palace and Brasília airport, Brazil",
+  "precision": "approx"
+ },
+ "tier": "S",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.52,
+  "humana_clasificada": 0.08,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.02,
+  "nohumano_abierto": 0.04,
+  "indet": 0.32
+ },
+ "probability": 38,
+ "summary": "La noche del 28 de mayo de 1977, el radar del aeropuerto de Brasilia mostró un objeto lento que nadie identificaba. Según el controlador, llegó desde el norte y pasó sobre el palacio de la Alvorada, residencia del presidente, y los ministerios. Un avión de la Fuerza Aérea no vio nada cuando lo tenía a una milla. Después, el piloto describió sobre el aeropuerto una luz azul, «como si fuese una estrella», que se movía muy alto. Fue hacia ella y no la alcanzó. Se conservan la grabación de las conversaciones y un resumen militar; ninguno propone una explicación.",
+ "summary_en": "On the night of May 28, 1977, radar at Brasília's airport showed a slow object no one could identify. According to the controller, it came in from the north and passed over the Alvorada Palace, the president's residence, and the ministries. An Air Force plane saw nothing when the object was a mile away. Later its pilot described a blue light over the airport, \"as if it were a star,\" moving and very high. He headed for it and could not reach it. The recording of the conversations and a military summary survive; neither offers an explanation.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/brasilia-alvorada-1977-portada.jpg",
+   "type": "image",
+   "title": "Los croquis del control aéreo: el objeto, el avión y el aeropuerto",
+   "title_en": "Air control sketches: the object, the plane and the airport",
+   "description": "«FAB 4570 a 1 milla náutica del objeto, sin verlo», dice el de la derecha. BR es Brasilia.",
+   "description_en": "\"FAB 4570 1 NM from the object without seeing it,\" says the one on the right. BR is Brasília.",
+   "source": "Arquivo Nacional (Brasil), ARX.0.0.183, p. 11",
+   "source_en": "Arquivo Nacional (Brazil), ARX.0.0.183, p. 11",
+   "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)",
+   "fallbackUrl": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0183/BR_DFANBSB_ARX_0_0_0183_d0001de0001.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/brasilia-alvorada-1977-resumen.pdf",
+   "type": "pdf",
+   "title": "Resumen de las comunicaciones y croquis, diciembre de 1978 (en portugués)",
+   "title_en": "Summary of the radio exchanges and sketches, December 1978 (in Portuguese)",
+   "description": "Tres páginas del resumen que preparó el centro de control de Brasilia: las conversaciones con los aviones y los dibujos de cada momento.",
+   "description_en": "Three pages of the summary prepared by the Brasília control center: the exchanges with the aircraft and the drawings of each moment.",
+   "source": "Arquivo Nacional (Brasil), ARX.0.0.183, pp. 9-11",
+   "source_en": "Arquivo Nacional (Brazil), ARX.0.0.183, pp. 9-11",
+   "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)",
+   "fallbackUrl": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0183/BR_DFANBSB_ARX_0_0_0183_d0001de0001.pdf"
+  }
+ ],
+ "whatHappened": "Era sábado por la noche en Brasilia, las 22:36 del 28 de mayo de 1977. En la hora universal que usa la aviación ya era el día 29, y por eso los papeles llevan esa fecha. El controlador que guiaba los aviones hacia el aeropuerto llamó a uno de la Fuerza Aérea que venía a aterrizar, el FAB 4570. Le preguntó si veía algo delante, a unas 10 millas náuticas (18 kilómetros). En su pantalla había un objeto de altura y tipo desconocidos que se movía muy despacio.\n\nEl piloto no vio nada. Poco después, el controlador le pidió una curva cerrada a la derecha: el objeto estaba a una milla del avión, a dos del aeropuerto, «pasando por él». La respuesta fue la misma: «O 4570 não está avistando nada», no estoy viendo nada.\n\nEntonces la señal desapareció de la pantalla y volvió a aparecer, ya sobre el aeropuerto. El controlador contó que la había seguido desde unas 15 millas. Había llegado por el norte de la ciudad y había pasado sobre el palacio de la Alvorada, residencia oficial del presidente, y sobre la explanada de los ministerios.\n\nEsta vez el piloto sí vio algo sobre el aeropuerto: «luz azul, como se fosse uma estrela, mas está se deslocando». Era una luz azul, como una estrella, pero se movía. También dijo que estaba muy alta. Puso rumbo a ella y pronto avisó de que no iba a poder llegar hasta allá arriba. El controlador le indicó que lo dejara. El avión volvió a la aproximación y aterrizó.\n\nHacia las 23:25, otro avión despegó con destino a Manaos. El controlador le explicó que durante más de una hora habían captado un objeto en esa dirección de salida, el noroeste. El último contacto había sido unos cinco minutos antes, a 15 millas. Añadió que el centro de control de área había calculado por computadora una velocidad de unos 125 nudos (230 km/h) y una altura de entre 17.000 y 18.000 pies, algo más de 5 kilómetros. El piloto se ofreció a desviarse para mirar.\n\nCasi a la vez, un avión civil, el PT-NJA, preguntó si había algo en el radar, porque tenía «el objeto sobre nosotros». El controlador no tenía nada en ese punto. El piloto admitió que quizá se había equivocado, aunque situó lo que vio al oeste, en dirección a Anápolis. El controlador le pidió que avisara de cualquier cosa, porque no todo aparece siempre en el radar. El avión de Manaos no vio nada en la dirección indicada, y el PT-NJA no volvió a ver el objeto. La grabación termina a las 23:45.",
+ "whatHappened_en": "It was Saturday night in Brasília, 10:36 p.m. on May 28, 1977. In the universal time used in aviation it was already the 29th, which is why the papers carry that date. The controller guiding planes toward the airport called an Air Force aircraft coming in to land, FAB 4570. He asked whether the crew could see anything ahead, about 10 nautical miles (18 km) away. His screen showed an object of unknown altitude and type, moving very slowly.\n\nThe pilot saw nothing. Shortly afterward the controller asked him for a tight right turn: the object was one mile from the plane and two from the airport, \"passing it.\" The answer was the same: \"O 4570 não está avistando nada,\" 4570 isn't seeing anything.\n\nThen the blip vanished from the screen and came back, now over the airport. The controller said he had followed it from about 15 miles out. It had come in from the north of the city and passed over the Alvorada Palace, the president's official residence, and over the avenue of government ministries.\n\nThis time the pilot did see something above the airport: \"luz azul, como se fosse uma estrela, mas está se deslocando.\" A blue light, like a star, but moving. He also said it was very high. He turned toward it and soon reported that he would not be able to get up there. The controller told him to give it up. The plane went back to its approach and landed.\n\nAt about 11:25 p.m. another plane took off for Manaus. The controller explained that for more than an hour they had been picking up an object in that departure sector, to the northwest. The last contact had been about five minutes earlier, 15 miles out. He added that the area control center had used its computer to work out a speed of about 125 knots (145 mph) and an altitude between 17,000 and 18,000 feet. The pilot offered to alter course and take a look.\n\nAt almost the same time a civilian plane, PT-NJA, asked whether there was anything on radar, because it had \"the object above us.\" The controller had nothing at that spot. The pilot allowed that he might be mistaken, though he placed what he had seen to the west, toward Anápolis. The controller asked him to report anything at all, because not everything always shows up on radar. The Manaus plane saw nothing in the direction given, and PT-NJA did not see the object again. The recording ends at 11:45 p.m.",
+ "whyMatters": "De muchos casos de radar solo queda lo que alguien recordó después. Aquí se puede escuchar al controlador describir su pantalla mientras ocurre y al piloto contestarle. La Fuerza Aérea guardó esas voces, y hoy están en el Archivo Nacional de Brasil. Es una copia abreviada: el locutor advierte que la cinta «foi compactada» y que los tiempos no son reales.\n\nLa imagen del radar se perdió. En diciembre de 1978, un teniente del centro de defensa aérea y control de tráfico de Brasilia reunió en un resumen los casos conocidos. En la primera página avisa de que todas las cintas de video se habían borrado y de que en ese trabajo «não se procurou explicações ou conclusões»: no se buscaron explicaciones ni conclusiones.\n\nLo más fuerte es la coincidencia sobre el aeropuerto: el radar ponía el objeto allí y el piloto vio allí una luz. Pero la coincidencia es incompleta. El piloto no vio nada cuando el objeto debía estar más cerca y miró al aeropuerto después de que el controlador se lo señalara. Una luz lejana y muy alta puede parecer que está sobre un lugar sin estarlo.\n\nTampoco encaja todo en el radar. A 125 nudos, 15 millas se recorren en unos siete minutos, pero entre el paso sobre el aeropuerto y el último contacto transcurrió, al parecer, más de media hora. O el objeto dio vueltas, o la velocidad cambió, o no siempre era la misma señal. La cifra de 125 nudos es normal en un avión ligero. Un globo no la alcanza con el viento de esa noche: una reconstrucción del tiempo da menos de 10 nudos a esa altura. Que fuera un avión sin identificar es posible, pero ningún documento conocido lo comprueba.\n\nEl resumen incluye cartas del cielo y anota que Venus y Marte estaban a la vista a las 03:30, hora universal. Según un cálculo hecho para este caso, salieron casi tres horas después, así que no pudieron ser la luz. Sí había estrellas blancas azuladas, como Vega, baja al nordeste, y Espiga, muy alta. Vistas desde un avión que gira, pueden parecer en movimiento, aunque no dan señal de radar.\n\nEl episodio se ha contado como un intento de derribo: un artículo de 2026 dice que un caza trató de alcanzar el objeto a tiros. El papel no habla de disparos. Dice que el avión «aproou», puso proa hacia el objeto, «mas não conseguiu atingi-lo». Ahí, «atingir» significa llegar hasta él, y la grabación lo aclara: el piloto dice que está demasiado alto.",
+ "whyMatters_en": "With many radar cases, all that is left is what someone remembered later. Here you can hear the controller describe his screen as it happens and the pilot answer him. The Air Force kept those voices, and today they are in Brazil's National Archives. It is a shortened copy: the announcer warns that the tape \"foi compactada\" (was compressed) and that the timing is not real.\n\nThe radar picture itself is gone. In December 1978 a lieutenant at Brasília's air defense and traffic control center gathered the known cases into a summary. Its first page warns that all the video tapes had been erased and that in this work \"não se procurou explicações ou conclusões\": no explanations or conclusions were sought.\n\nThe strongest point is the match over the airport: radar put the object there, and the pilot saw a light there. But the match is incomplete. The pilot saw nothing when the object should have been closest, and he looked toward the airport after the controller had pointed him to it. A distant light very high in the sky can seem to be over a place without being there.\n\nThe radar side does not all fit either. At 125 knots, 15 miles take about seven minutes, yet apparently more than half an hour went by between the pass over the airport and the last contact. Either the object circled, or its speed changed, or it was not always the same blip. A speed of 125 knots is normal for a light aircraft. A balloon could not reach it in that night's wind: a reconstruction of the weather gives less than 10 knots at that altitude. An unidentified plane is possible, but no known document confirms it.\n\nThe summary includes star charts and notes that Venus and Mars were up at 03:30 universal time. By a calculation made for this case, they rose almost three hours later, so they could not have been the light. There were bluish-white stars, such as Vega, low in the northeast, and Spica, very high. From a turning plane they can seem to move, although a star gives no radar echo.\n\nThe episode has been retold as an attempted shootdown: a 2026 article says a fighter tried to hit the object. The document says nothing about shooting. It says the plane \"aproou,\" pointed its nose at the object, \"mas não conseguiu atingi-lo.\" There \"atingir\" means to reach it, and the recording makes that clear: the pilot says it is too high.",
+ "evidence": [
+  "Grabación del Control de Aproximación de Brasilia, ítem 0706 del Archivo Nacional. El locutor la presenta con fecha del 29 de mayo de 1977 e inicio a las 01:36 Zulu, y la cierra a las 02:45 Zulu. Eso equivale a las 22:36 y las 23:45 del 28 de mayo en Brasilia, tres horas menos.",
+  "Ítem 0183, p. 9, el controlador al FAB 4570: «Objeto a 1 NM de sua aeronave, na proa do BR, a 2 NM do Aeroporto, está passando por ele». El piloto: «O 4570 não está avistando nada». La milla es la distancia en la pantalla: el controlador acababa de dar la altura por desconocida, y a 17.000 pies el objeto habría estado kilómetros por encima.",
+  "Misma página, el controlador: «veio do setor norte de Brasília, sobrevoo o Palácio da Alvorada, a Esplanada dos Ministérios, agora deve estar sobre o Aeroporto». El piloto: «Positivo, estou avistando, mas está muito alto. Uma luz azul se deslocando».",
+  "Ítem 0183, p. 10, hacia las 02:25 Zulu: «Durante mais de 1 hora captamos objeto no seu setor de saída (Manaus)»; último contacto «na radial 300 a 15 NM»; velocidad «de aprox. 125 NM» y nivel oscilando entre 170 y 180. El papel escribe NM, millas náuticas, para una velocidad. En la grabación, el controlador dice que el último contacto fue «a cinco minutos atrás».",
+  "Misma página: el TYS no vio nada en la dirección indicada y el PT-NJA «não viu mais nada». La página 11 dibuja a mano cinco posiciones del objeto respecto del aeropuerto.",
+  "Ítem 0183, p. 1, fechada el 6 de diciembre de 1978: «Não existe no CINDACTA I nenhuma gravação de vídeo, todas as fitas foram desgravadas», y algunos casos solo conservan cintas de radio y de teléfono.",
+  "Según un cálculo hecho para este caso con la posición del aeropuerto, Venus salió a las 06:20 y Marte a las 06:23, hora universal. A las 01:36, la Luna estaba a 59 grados de altura, Espiga a 69 y Vega a 14. El reanálisis ERA5 da entre 5 y 10 nudos de viento a 500 hectopascales, unos 19.000 pies."
+ ],
+ "evidence_en": [
+  "Brasília Approach Control recording, National Archives item 0706. The announcer gives the date as May 29, 1977, and the start as 01:36 Zulu, and closes it at 02:45 Zulu. That is 10:36 p.m. and 11:45 p.m. on May 28 in Brasília, three hours behind.",
+  "Item 0183, p. 9, the controller to FAB 4570: \"Objeto a 1 NM de sua aeronave, na proa do BR, a 2 NM do Aeroporto, está passando por ele\" (object 1 nautical mile from your aircraft, 2 from the airport, passing it). The pilot: \"O 4570 não está avistando nada.\" The mile is the distance on the screen: the controller had just called the altitude unknown, and at 17,000 feet the object would have been miles overhead.",
+  "Same page, the controller: \"veio do setor norte de Brasília, sobrevoo o Palácio da Alvorada, a Esplanada dos Ministérios, agora deve estar sobre o Aeroporto\" (it came from the north, flew over the palace and the ministries, and should now be over the airport). The pilot: \"Positivo, estou avistando, mas está muito alto. Uma luz azul se deslocando\" (I see it, but it is very high; a blue light, moving).",
+  "Item 0183, p. 10, at about 02:25 Zulu: \"Durante mais de 1 hora captamos objeto no seu setor de saída (Manaus)\"; last contact \"na radial 300 a 15 NM\"; speed \"de aprox. 125 NM\" and a flight level wavering between 170 and 180. The paper writes NM, nautical miles, for a speed. On the recording the controller puts the last contact \"a cinco minutos atrás,\" five minutes before.",
+  "Same page: TYS saw nothing in the direction given, and PT-NJA \"não viu mais nada\" (saw nothing more). Page 11 has hand-drawn sketches of five positions of the object relative to the airport.",
+  "Item 0183, p. 1, dated December 6, 1978: \"Não existe no CINDACTA I nenhuma gravação de vídeo, todas as fitas foram desgravadas\" (no video recording exists; all the tapes were erased), and for some cases only radio and telephone tapes survive.",
+  "By a calculation made for this case from the airport's position, Venus rose at 06:20 and Mars at 06:23 universal time. At 01:36 the moon was 59 degrees up, Spica 69 and Vega 14. The ERA5 reanalysis gives winds of 5 to 10 knots at 500 hectopascals, about 19,000 feet."
+ ],
+ "sources": [
+  {
+   "name": "Arquivo Nacional (Brasil), fondo OVNI, BR DFANBSB ARX.0.0.706, grabación 2 de 2",
+   "name_en": "Arquivo Nacional (Brazil), UFO collection, BR DFANBSB ARX.0.0.706, recording 2 of 2",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0706/BR_DFANBSB_ARX_0_0_0706_d0002de0002.mp3",
+   "note": "Audio en portugués. La conversación con el FAB 4570 empieza en los últimos cinco minutos, tras el anuncio «Fita 73, pistas 8 e 9». Las frases citadas coinciden en dos transcripciones automáticas o figuran en el resumen de 1978.",
+   "note_en": "Audio in Portuguese. The exchange with FAB 4570 starts in the last five minutes, after the announcement \"Fita 73, pistas 8 e 9.\" The phrases quoted either match in two automatic transcriptions or appear in the 1978 summary."
+  },
+  {
+   "name": "Arquivo Nacional (Brasil), fondo OVNI, BR DFANBSB ARX.0.0.706, grabación 1 de 2",
+   "name_en": "Arquivo Nacional (Brazil), UFO collection, BR DFANBSB ARX.0.0.706, recording 1 of 2",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0706/BR_DFANBSB_ARX_0_0_0706_d0001de0002.mp3",
+   "note": "Audio en portugués. Los primeros seis minutos y medio: el final de la conversación con el FAB 4570, el vuelo a Manaos y el PT-NJA. Después empieza otro caso, de septiembre de 1978.",
+   "note_en": "Audio in Portuguese. The first six and a half minutes: the end of the exchange with FAB 4570, the Manaus flight and PT-NJA. Another case, from September 1978, follows."
+  },
+  {
+   "name": "Arquivo Nacional (Brasil), fondo OVNI, BR DFANBSB ARX.0.0.183, resumen de casos del CINDACTA I, 6 dic 1978",
+   "name_en": "Arquivo Nacional (Brazil), UFO collection, BR DFANBSB ARX.0.0.183, summary of CINDACTA I cases, Dec 6, 1978",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0183/BR_DFANBSB_ARX_0_0_0183_d0001de0001.pdf",
+   "note": "En portugués. Página 1, las advertencias; páginas 9 a 11, las conversaciones y los croquis; páginas 12 y 13, las cartas del cielo, hechas para Río de Janeiro. Venus y Marte ya habían salido a las 03:30 de la hora local, no de la universal que anota.",
+   "note_en": "In Portuguese. Page 1, the caveats; pages 9 to 11, the conversations and sketches; pages 12 and 13, the star charts, drawn for Rio de Janeiro. Venus and Mars had risen by 03:30 local time, not by 03:30 universal time as noted."
+  },
+  {
+   "name": "Agenda do Poder, «A história não oficial dos UFOs de Brasília», 5 jun 2026",
+   "name_en": "Agenda do Poder, \"A história não oficial dos UFOs de Brasília,\" June 5, 2026",
+   "url": "https://agendadopoder.com.br/a-historia-nao-oficial-dos-ufos-de-brasilia/",
+   "note": "En portugués. La versión del caza que «tentou alvejar o objeto». También atribuye a esa noche un comentario sobre Venus que en el resumen de 1978 pertenece a otro caso de ese mes (p. 3).",
+   "note_en": "In Portuguese. The version with the fighter that \"tentou alvejar o objeto\" (tried to shoot the object). It also assigns to that night a remark about Venus that in the 1978 summary belongs to another case that month (p. 3)."
+  },
+  {
+   "name": "ERA5, reanálisis meteorológico del centro europeo ECMWF, copia pública de WeatherBench 2",
+   "name_en": "ERA5, weather reanalysis by the European center ECMWF, public WeatherBench 2 copy",
+   "url": "https://weatherbench2.readthedocs.io/en/latest/data-guide.html",
+   "note": "En inglés. Vientos en la celda de Brasilia a las 00:00 y 06:00, hora universal, del 29 de mayo de 1977. La celda mide 1,5 grados, unos 160 kilómetros.",
+   "note_en": "Winds in the grid cell for Brasília at 00:00 and 06:00 universal time on May 29, 1977. The cell is 1.5 degrees, about 100 miles, across."
+  },
+  {
+   "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+   "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente consultada propone una causa: el resumen militar dice que en él «não se procurou explicações ou conclusões». Venus y Marte no habían salido, y un globo no va a 125 nudos con menos de 10 de viento. Un avión sin identificar encaja con la velocidad, pero nadie lo comprobó. La tasa base apunta a causas corrientes: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+  "en": "No source consulted proposes a cause: the military summary says that in it \"não se procurou explicações ou conclusões\" (no explanations or conclusions were sought). Venus and Mars had not risen, and a balloon does not do 125 knots in a wind of under 10. An unidentified plane fits the speed, but nobody checked. The base rate points to ordinary causes: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "Arquivo Nacional, BR DFANBSB ARX.0.0.183, pp. 1 y 9-10 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), p. 3, tasa base",
+  "source_en": "Arquivo Nacional, BR DFANBSB ARX.0.0.183, pp. 1 and 9-10 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+  "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0183/BR_DFANBSB_ARX_0_0_0183_d0001de0001.pdf"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

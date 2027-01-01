@@ -1,0 +1,147 @@
+{
+ "id": "gama-1978",
+ "num": 1044,
+ "name": "Gama · guardias de un radar disparan hacia una luz y sombras",
+ "name_en": "Gama · radar station guards fire at a light and at shadows",
+ "seoTitle": "Caso Gama 1978: disparos en un radar militar de Brasil",
+ "seoTitle_en": "Gama case 1978: shots fired at a Brazilian radar base",
+ "seoDescription": "El 20 de junio de 1978, los guardias de un radar militar cerca de Brasilia dispararon hacia una luz y unas sombras. Sus informes, escritos en horas, se conservan.",
+ "seoDescription_en": "On June 20, 1978, guards at a military radar site near Brasília fired at a light and at shadows. The reports they wrote within hours still survive.",
+ "year_start": 1978,
+ "country": "BR",
+ "country_name": "Brasil",
+ "flag": "🇧🇷",
+ "location": {
+  "lat": -15.99,
+  "lng": -48.05,
+  "place": "Estación de radar de Gama, Distrito Federal, Brasil",
+  "place_en": "Gama radar station, Federal District, Brazil",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.68,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.04,
+  "indet": 0.23
+ },
+ "probability": 28,
+ "summary": "La noche del 20 de junio de 1978, en una estación militar de radar cercana a Brasilia, los guardias oyeron ruidos en la cerca, un silbido y una piedra contra el techo. También vieron una luz de varios colores sobre las antenas. Dispararon hacia unas sombras en la maleza y, desde otro puesto, hacia la luz. Tres oficiales acudieron y vieron una luz acercarse y perderse. El radar no detectó nada extraño. El jefe de la estación descartó un avión, pero uno de sus oficiales describió faros y una luz roja que parpadeaba, como en los aviones.",
+ "summary_en": "On the night of June 20, 1978, at a military radar station near Brasília, guards heard noises at the fence, a whistle and a stone hitting the roof. They also saw a light of several colors over the antennas. They fired at shadows in the brush and, from another post, at the light. Three officers went out and saw a light approach and disappear. Radar picked up nothing unusual. The station's commander ruled out an aircraft, but one of his officers described headlights and a blinking red light, as on a plane.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/gama-1978-portada.jpg",
+   "type": "image",
+   "title": "Cómo describieron el objeto los militares de Gama",
+   "title_en": "How the Gama servicemen described the object",
+   "description": "En portugués: «velocidad espantosa», «apariencia de estrella», «sin ruido», «forma no definida».",
+   "description_en": "In Portuguese: \"astonishing speed,\" \"starlike appearance,\" \"no noise,\" \"undefined shape.\"",
+   "source": "Arquivo Nacional (Brasil), ARX.0.0.183, p. 15",
+   "source_en": "Arquivo Nacional (Brazil), ARX.0.0.183, p. 15",
+   "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)",
+   "fallbackUrl": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0183/BR_DFANBSB_ARX_0_0_0183_d0001de0001.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/gama-1978-resumen.pdf",
+   "type": "pdf",
+   "title": "«O caso Gama», resumen de diciembre de 1978 (en portugués)",
+   "title_en": "\"O caso Gama,\" summary of December 1978 (in Portuguese)",
+   "description": "Las dos páginas que el centro de control de Brasilia dedicó al caso. Los apellidos están tachados en esta copia.",
+   "description_en": "The two pages the Brasília control center devoted to the case. Surnames have been blacked out in this copy.",
+   "source": "Arquivo Nacional (Brasil), ARX.0.0.183, pp. 14-15",
+   "source_en": "Arquivo Nacional (Brazil), ARX.0.0.183, pp. 14-15",
+   "license": "Documento oficial público (Arquivo Nacional; Lei 9.610, art. 8.º, IV)",
+   "fallbackUrl": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0183/BR_DFANBSB_ARX_0_0_0183_d0001de0001.pdf"
+  }
+ ],
+ "whatHappened": "La estación de Gama, al suroeste de Brasilia, daba a la Fuerza Aérea brasileña radar y comunicaciones para vigilar el cielo de la capital. El martes 20 de junio de 1978, hacia las 20:30, el sargento que atendía los transmisores de radio volvía de cenar. El vigilante le dijo que había oído ruidos raros en la maleza.\n\nUnos 20 minutos después sonó el cerrojo del portón, que estaba torcido y hacía ruido al abrirse. El sargento apagó las luces, oyó un silbido y llamó al jefe de la guardia. Este llegó con cuatro soldados, y vieron una luz quieta en el aire, por debajo de la altura de una antena. Cuando se acercaron, se alejó hasta perderse. Un soldado escribió que era roja y amarilla y que «parecía un helicóptero».\n\nHacia las 21:30, en la caseta de microondas, otro vigilante y un soldado vieron pasar un objeto con muchas luces. Volvió unos ocho minutos después, muy bajo, y le dispararon: uno, un tiro; el otro, tres. El objeto se fue. Un soldado que vigilaba junto al radar contó que algo de varios colores se quedó quieto allí 15 minutos y pasó luego sobre el edificio del mando.\n\nHacia las 22:20, según un soldado, la luz volvió a la caseta de radio, y cayó una piedra en el techo. El jefe de seguridad, avisado por teléfono, autorizó disparar fusiles al aire para que quien estuviera escondido se delatara. Nadie respondió. Desde el techo, el sargento distinguió sombras que se movían entre la maleza y un cabo disparó hacia allí. Según el sargento, la respuesta fue otra piedra, que por poco le cae en la cabeza al cabo. Este lo contó al revés: la piedra cayó cerca y entonces disparó.\n\nTres oficiales llegaron hacia las 23:00. Cerca de las 23:50, al salir de la caseta de radio, vieron una luz lejana que se acercaba deprisa y en silencio. El jefe de la estación escribió que parecía una estrella, que cambió a rojo y amarillo, pareció detenerse unos minutos y desapareció sobre la caseta de microondas. Otro oficial, especialista en meteorología, calculó que no estuvo a menos de cinco kilómetros.\n\nNadie la encontró en los radares. La defensa aérea no notó nada. El técnico del radar de Gama se puso a observar a las 21:00, sin precisar si en la pantalla, y no vio nada que lo confirmara. Otro técnico miró la suya en cuanto lo avisaron y solo halló una señal: en ese instante pasaba un avión. La torre del aeropuerto dijo que a esa hora solo había aterrizado uno. Por orden del coronel al mando en Brasilia, todos escribieron lo que habían visto.",
+ "whatHappened_en": "The Gama station, southwest of Brasília, gave the Brazilian Air Force radar and communications to watch the sky over the capital. On Tuesday, June 20, 1978, at about 8:30 p.m., the sergeant who ran the radio transmitters came back from dinner. The watchman told him he had heard odd noises in the brush.\n\nSome 20 minutes later the bolt on the gate rattled; it was bent and made a noise when opened. The sergeant switched off the lights, heard a whistle and called the head of the guard. He arrived with four soldiers, and they saw a light hanging in the air, lower than the top of an antenna. As they came closer it moved away until it was lost from sight. One soldier wrote that it was red and yellow and \"looked like a helicopter.\"\n\nAt about 9:30 p.m., at the microwave hut, another watchman and a soldier saw an object with many lights go by. It came back about eight minutes later, very low, and they shot at it: one fired once, the other three times. The object left. A soldier on guard by the radar said something of several colors stayed still there for 15 minutes and then moved over the command building.\n\nAt about 10:20 p.m., according to one soldier, the light came back to the radio hut, and a stone landed on the roof. The security chief, reached by phone, authorized rifle shots into the air so that anyone hiding would give himself away. No one responded. From the roof the sergeant made out shadows moving in the brush, and a corporal fired toward them. By the sergeant's account the answer was another stone, which nearly landed on the corporal's head. The corporal told it the other way around: the stone fell close by, and then he fired.\n\nThree officers arrived at about 11 p.m. Shortly before midnight, as they left the radio hut, they saw a distant light approaching fast and in silence. The station commander wrote that it looked like a star, turned red and yellow, seemed to stop for a few minutes and vanished over the microwave hut. Another officer, a weather specialist, reckoned it never came closer than five kilometers (three miles).\n\nNobody found it on radar. Air defense noticed nothing. The technician at Gama's own radar began watching at 9 p.m., without saying whether on the screen, and saw nothing to confirm it. Another technician checked his screen as soon as he was told and found a single blip: a plane was passing over at that instant. The airport tower said only one aircraft had landed around that time. On orders from the colonel in charge in Brasília, everyone wrote down what they had seen.",
+ "whyMatters": "Pocos casos militares conservan tantas voces del mismo día. El expediente reúne unos veinte escritos del 20 y el 21 de junio, casi todos a mano, de oficiales, soldados, técnicos y vigilantes civiles. Repartidos por varios puntos del recinto, muchos coinciden en lo básico: había una luz, no hacía ruido y se movía. Dos operadores anotaron que miraron y no vieron nada.\n\nEse conjunto mezcla al menos dos cosas. Una es la luz. La otra son los ruidos, el silbido, el portón y las piedras, que hacen pensar en personas alrededor de la cerca. Así lo entendieron allí: el jefe de la guardia escribió sobre la «presença de pessoas estranhas» y el jefe de seguridad buscaba intrusos, aunque la ronda no encontró a nadie. Tras tres horas de alarma, cualquier luz en el cielo pesaba más.\n\nEl jefe de la estación concluyó que no era un avión, que no se podía identificar y que no cabía una ilusión óptica. En octubre, la sección de inteligencia del mando aéreo regional repitió esas frases casi palabra por palabra. Pero en el mismo legajo está lo que escribió el oficial meteorólogo sobre la última luz: era como los faros que usan los aviones para aterrizar, con uno delante, otro detrás y una luz roja en medio que parpadeaba. De perfil tenía forma de cigarro, «semejante a la de los aviones».\n\nEso describe bastante bien un avión visto de lejos, y el silencio es menos raro a cinco kilómetros. Nadie dejó escrito qué vuelo sería, y el avión no explica por sí solo la luz que otros vieron baja e inmóvil a las 21:00. Por eso el caso sigue sin una causa firme.\n\nEl cielo ayuda poco. El resumen que la Fuerza Aérea hizo en diciembre anota que Marte y Saturno estaban a la vista a las 20:30. Según un cálculo hecho para este caso, los dos se habían puesto antes de las 22:35. Había luna llena, que a medianoche estaba casi en lo más alto. Ninguno de ellos se mueve ni se apaga de golpe.\n\nCon los años el relato creció. El coronel Sócrates Monteiro, que dirigía el centro de Brasilia y fue después ministro de Aeronáutica, recordó el caso ante la Revista UFO, que habló de un gran objeto con forma de disco. Los informes de 1978 no mencionan ningún disco: el sargento de los transmisores escribió que las luces no dejaban ver la forma.",
+ "whyMatters_en": "Few military cases keep so many voices from the same day. The file holds about twenty statements from June 20 and 21, nearly all handwritten, by officers, soldiers, technicians and civilian watchmen. They were spread around the compound, and many agree on the basics: there was a light, it made no noise and it moved. Two operators noted that they looked and saw nothing.\n\nThe set mixes at least two things. One is the light. The other is the noises, the whistle, the gate and the stones, which suggest people around the fence. That is how it was understood there: the head of the guard wrote of the \"presença de pessoas estranhas\" (presence of strangers), and the security chief was after intruders, although the patrol found no one. After three hours of alarm, any light in the sky carried more weight.\n\nThe station commander concluded that it was not an aircraft, that it could not be identified and that an optical illusion was out of the question. In October the intelligence section of the regional air command repeated those lines almost word for word. But the same file holds what the weather officer wrote about the last light: it was like the lamps planes use for landing, with one in front, one behind and a blinking red light in the middle. Seen from the side it had a cigar shape, \"similar to that of airplanes.\"\n\nThat is a fair description of a plane seen from far away, and silence is less strange at three miles. Nobody wrote down which flight it might have been, and a plane alone does not explain the light others saw low and motionless at around 9 p.m. That is why the case still has no firm cause.\n\nThe sky offers little help. The summary the Air Force made in December notes that Mars and Saturn were up at 8:30 p.m. By a calculation made for this case, both had set before 10:35 p.m. The moon was full and nearly overhead at midnight. None of them moves about or suddenly goes out.\n\nOver the years the story grew. Colonel Sócrates Monteiro, who ran the Brasília center and later became Air Force minister, recalled the case for the magazine Revista UFO, which wrote of a large disc-shaped object. The 1978 reports mention no disc: the radio sergeant wrote that the lights kept the shape from being made out.",
+ "evidence": [
+  "Informe del comandante de la estación, 21 de junio de 1978 (ítem 0185, pp. 1-3): una luz que se acercó «com velocidade espantosa», aunque el vigilante de la caseta de radio la vio irse «vagarosamente» (p. 18). El comandante concluye «Não se tratava de nenhuma aeronave» y «Não existia a menor possibilidade de ilusão ótica».",
+  "Informe del oficial meteorólogo, 21 de junio (pp. 6-7): una luz «semelhante aos que existem nos aviões, e que são usados para os pousos», un faro delante y otro detrás, una luz roja que «piscava» y forma de «charuto», «semelhante à dos aviões». También le extrañaron el silencio y una trayectoria «aparentemente irregular», primero en semicírculo y luego recta. Un segundo objeto apareció cuando el primero se iba. Al jefe de seguridad, la velocidad le pareció anormal para una aeronave (p. 5).",
+  "Informe del jefe de seguridad (pp. 4-5): ordenó «disparo de fuzil automático HK 33 para o alto» para que los posibles intrusos se delataran. Lo avisaron a las 22:30, aunque el técnico del radar anotó que a las 21:00 ya le hablaron de pedradas (p. 28); la torre le dijo que «apenas uma aeronave havia descido no aeroporto à hora do acontecido».",
+  "Técnico de la estación T-VT, 20 de junio (p. 27): no halló «nada de anormal, a não ser um plot associado, mas neste exato momento encontrava-se sobrevoando um avião». El jefe de la guardia: la defensa aérea «nada notou em seus radares» (p. 12), y la luz «piscava como que luzes de navegação de aeronave», parpadeaba como las de navegación de una aeronave (p. 11). Un soldado, en cambio, avisó de que «não era avião» (p. 24).",
+  "Puesto de microondas (pp. 10 y 14): el vigilante dice «eu dei um tiro»; el soldado, que vio «espécie de um avião» que volvió muy bajo y que le disparó tres veces; en las últimas líneas, casi borradas, parece decir que tiró dos más al creer ver unos bultos en la maleza. El resumen de diciembre (ítem 0183, p. 14) lo reduce a «vários disparos na direção do objeto, não obtiveram resposta».",
+  "El resumen de diciembre de 1978 dice que se vio «a uns 15 metros do LP-23», el radar, y parado unos 15 minutos. Los originales son de dos personas: un cabo lo vio moverse a una base de «15 metros aproximadamente, perto do LP-23» (p. 13), y un soldado lo vio quieto 15 minutos (p. 16).",
+  "Según un cálculo hecho para este caso con la posición de Gama, Saturno se puso a las 21:59 y Marte a las 22:31. La Luna, llena, estaba a 34 grados de altura a las 20:30 y a 80 a las 23:50."
+ ],
+ "evidence_en": [
+  "Station commander's report, June 21, 1978 (item 0185, pp. 1-3): a light that approached \"com velocidade espantosa\" (at astonishing speed), although the radio hut watchman saw it leave \"vagarosamente\" (slowly, p. 18). The commander concludes \"Não se tratava de nenhuma aeronave\" (it was no aircraft) and \"Não existia a menor possibilidade de ilusão ótica\" (not the slightest chance of an optical illusion).",
+  "Weather officer's report, June 21 (pp. 6-7): a light \"semelhante aos que existem nos aviões, e que são usados para os pousos\" (like those planes use for landing), one lamp in front and one behind, a red light that \"piscava\" (blinked) and a \"charuto\" (cigar) shape, \"semelhante à dos aviões.\" He was also struck by the silence and by an \"aparentemente irregular\" (apparently irregular) path, first a half circle and then straight. A second object appeared as the first was leaving. To the security chief, the speed seemed abnormal for an aircraft (p. 5).",
+  "Security chief's report (pp. 4-5): he ordered \"disparo de fuzil automático HK 33 para o alto\" (HK 33 rifle fire into the air) so that possible intruders would reveal themselves. He was told at 10:30 p.m., although the radar technician noted that stone throwing was already mentioned to him at 9 p.m. (p. 28); the tower told him \"apenas uma aeronave havia descido no aeroporto à hora do acontecido\" (only one aircraft had landed at the time).",
+  "Technician at the T-VT station, June 20 (p. 27): he found \"nada de anormal, a não ser um plot associado, mas neste exato momento encontrava-se sobrevoando um avião\" (nothing unusual except one associated blip, but at that exact moment a plane was flying over). The head of the guard: air defense \"nada notou em seus radares\" (noticed nothing, p. 12), and the light blinked \"como que luzes de navegação de aeronave,\" like navigation lights (p. 11). One soldier, though, reported that it \"não era avião\" (was no plane, p. 24).",
+  "Microwave post (pp. 10 and 14): the watchman says \"eu dei um tiro\" (I fired one shot); the soldier says he saw a \"kind of airplane\" that came back very low, and that he fired at it three times; in the last lines, almost faded away, he seems to say he fired twice more, thinking he saw figures in the brush. The December summary (item 0183, p. 14) boils this down to \"vários disparos na direção do objeto, não obtiveram resposta\" (several shots toward the object, no response).",
+  "The December 1978 summary says it was seen \"a uns 15 metros do LP-23,\" the radar, and motionless for about 15 minutes. The originals come from two people: a corporal saw it moving at some \"15 metros aproximadamente, perto do LP-23\" (p. 13), and a soldier saw it still for 15 minutes (p. 16).",
+  "By a calculation made for this case from Gama's position, Saturn set at 9:59 p.m. and Mars at 10:31 p.m. The moon, full, was 34 degrees up at 8:30 p.m. and 80 degrees up at 11:50 p.m."
+ ],
+ "sources": [
+  {
+   "name": "Arquivo Nacional (Brasil), fondo OVNI, BR DFANBSB ARX.0.0.185, informes de la estación de Gama, 20-21 jun 1978",
+   "name_en": "Arquivo Nacional (Brazil), UFO collection, BR DFANBSB ARX.0.0.185, reports from the Gama station, June 20-21, 1978",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0185/BR_DFANBSB_ARX_0_0_0185_d0001de0001.pdf",
+   "note": "En portugués, 28 páginas: el informe mecanografiado del comandante y las declaraciones manuscritas. Algunas están muy borrosas.",
+   "note_en": "In Portuguese, 28 pages: the commander's typed report and the handwritten statements. Some are badly faded."
+  },
+  {
+   "name": "Arquivo Nacional (Brasil), fondo OVNI, BR DFANBSB ARX.0.0.190, oficio del 23 jun 1978",
+   "name_en": "Arquivo Nacional (Brazil), UFO collection, BR DFANBSB ARX.0.0.190, letter of June 23, 1978",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0190/BR_DFANBSB_ARX_0_0_0190_d0001de0001.pdf",
+   "note": "En portugués. El jefe del centro de Brasilia envía al Estado Mayor de la Aeronáutica copias de 11 informes.",
+   "note_en": "In Portuguese. The head of the Brasília center sends the Air Force General Staff copies of 11 reports."
+  },
+  {
+   "name": "Arquivo Nacional (Brasil), fondo OVNI, BR DFANBSB ARX.0.0.187, informe del VI Comando Aéreo Regional, 17 oct 1978",
+   "name_en": "Arquivo Nacional (Brazil), UFO collection, BR DFANBSB ARX.0.0.187, report by the Sixth Regional Air Command, Oct 17, 1978",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0187/BR_DFANBSB_ARX_0_0_0187_d0001de0001.pdf",
+   "note": "En portugués. Páginas 1 y 2: la lista de testigos y las cuatro conclusiones, tomadas del informe de junio.",
+   "note_en": "In Portuguese. Pages 1 and 2: the list of witnesses and the four conclusions, taken from the June report."
+  },
+  {
+   "name": "Arquivo Nacional (Brasil), fondo OVNI, BR DFANBSB ARX.0.0.183, resumen de casos del CINDACTA I, 6 dic 1978",
+   "name_en": "Arquivo Nacional (Brazil), UFO collection, BR DFANBSB ARX.0.0.183, summary of CINDACTA I cases, Dec 6, 1978",
+   "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0183/BR_DFANBSB_ARX_0_0_0183_d0001de0001.pdf",
+   "note": "En portugués. Páginas 14 y 15, «O caso Gama», con la posición de los planetas; páginas 16 a 18, cartas del cielo.",
+   "note_en": "In Portuguese. Pages 14 and 15, \"O caso Gama,\" with the position of the planets; pages 16 to 18, star charts."
+  },
+  {
+   "name": "Revista UFO, «Ex-ministro da Aeronáutica faz declarações sobre discos voadores», 1 ene 2010",
+   "name_en": "Revista UFO, \"Ex-ministro da Aeronáutica faz declarações sobre discos voadores,\" January 1, 2010",
+   "url": "https://ufo.com.br/artigos/ex-ministro-da-aeronautica-faz-declaracoes-sobre-discos-voadores",
+   "note": "En portugués. El recuerdo de Monteiro, 31 años después: dice que prohibió seguir disparando. La frase del «objeto discóide de grandes proporções» es de la redacción de la revista.",
+   "note_en": "In Portuguese. Monteiro's recollection 31 years later: he says he banned any more shooting. The phrase \"objeto discóide de grandes proporções\" is the magazine's own wording."
+  },
+  {
+   "name": "Portal Fenomenum, «Militares da FAB dispararam contra OVNIs, próximo à Brasília», 7 jun 2025",
+   "name_en": "Portal Fenomenum, \"Militares da FAB dispararam contra OVNIs, próximo à Brasília,\" June 7, 2025",
+   "url": "https://fenomenum.com.br/o-caso-gama/",
+   "note": "En portugués. Reproduce la entrevista de Revista UFO n.º 163 con Monteiro, que atribuye las piedras a la propulsión del objeto, y enlaza otra copia de los papeles.",
+   "note_en": "In Portuguese. Reprints the Revista UFO no. 163 interview with Monteiro, who puts the stones down to the object's propulsion, and links another copy of the papers."
+  },
+  {
+   "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+   "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base (pág. 3): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Base rate (p. 3): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente fija una causa. El comandante escribió «Não se tratava de nenhuma aeronave», pero un oficial que vio con él la última luz la comparó con los faros y la forma de los aviones. El jefe de la guardia escribió que las luces parpadeaban como las de navegación de una aeronave. Un soldado, en cambio, avisó de que no era un avión. Las piedras y el portón apuntan a intrusos, que la ronda no halló. La luz baja e inmóvil queda sin explicar. La tasa base apunta a causas corrientes: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+  "en": "No source settles on a cause. The commander wrote \"Não se tratava de nenhuma aeronave\" (it was no aircraft), but an officer who saw the last light with him likened it to the lamps and shape of airplanes. The head of the guard wrote that the lights blinked like an aircraft's navigation lights. One soldier, though, reported that it was no plane. The stones and the gate point to intruders, whom the patrol did not find. The low, motionless light remains unexplained. The base rate points to ordinary causes: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "Arquivo Nacional, BR DFANBSB ARX.0.0.185, pp. 3, 7, 11-12 y 24 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), p. 3, tasa base",
+  "source_en": "Arquivo Nacional, BR DFANBSB ARX.0.0.185, pp. 3, 7, 11-12 and 24 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+  "url": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0185/BR_DFANBSB_ARX_0_0_0185_d0001de0001.pdf"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

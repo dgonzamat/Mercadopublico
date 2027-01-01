@@ -374,6 +374,15 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Isla Mosquito 2007** (`autillo-mosquito-island-2007`): el informe no trae foto de las muestras y no se localizó un análisis posterior.
 - **Con documento propio**: `turcas-caicos-tres-aviones-2024` (partes de la FAA), `snaefell-antena-2001` y `jersey-luz-carpa-1993` (Ministerio de Defensa británico; en Jersey, solo la copia DEFE 24/1964, porque la otra deja iniciales sin tachar), `sirena-suduroy-1670` (Debes) y `manati-santa-elena-1691` (Dampier).
 - **Ascensión y Tristán de Acuña** van dentro de Santa Elena (ISO SH); no se buscó un caso propio para cada una. Commons limitó parte de las consultas.
+### Registro (NO re-buscar) · visuales y fuentes de la tanda de países grandes (1 ene 2027)
+
+- **Norte de China 1982** (`norte-de-china-1982`): sin visual del caso. Los dibujos de los testigos están en revistas y libros chinos con derechos. Abre con recreación. El Kosmos-1381 y los otros dos satélites de ese día no sirven: a las 22:05 estaban bajo el horizonte.
+- **Mongolia 2010** (`mongolia-delta-2010`): la foto de prensa tiene derechos. Las de la Fuerza Aérea de Estados Unidos con el tanque recuperado (march.afrc.af.mil, 2011) serían de dominio público, pero el sitio da 403 desde la nube; hay que bajarlas con un navegador. Mientras tanto abre con recreación.
+- **Con material propio**: `brasilia-alvorada-1977` y `gama-1978` (Archivo Nacional de Brasil, ARX 0183 y 0185; el SIAN abre sin cuenta por la dirección directa del PDF), `vasp-169-1982` (ARX 0217), `ord-river-1963` y `moe-1963` (expediente 580/1/1 parte 4 de la RAAF), `bahia-blanca-1962` (portada de *La Nueva Provincia* y boletín FBIS), `golfo-nuevo-1960` y `omsk-1989` (FBIS).
+- **Datos personales**: el extracto alojado de Gama lleva tachados los apellidos; el expediente entero los muestra.
+- **Prensa argentina con texto completo** en archive.org: `DiarioElLitoralAAAAMMDD` y `DiarioCronicaRosarioAAAAMMDD`.
+- **Omsk**: Kolchin da el 17 de diciembre de 1989; la fecha buena es el 17 de octubre.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 34, África occidental y central (1 ene 2027)
 
 - **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `tessalit-1951`, `yaunde-1954`, `niamey-1968`, `concorde-eclipse-1973`, `lome-1974` y `gambo-1983`. Lo único que existe tiene derechos: la portada de LDLN 289-290, la prensa de octubre de 1954, el dibujo de FSR 22/4, la foto del Concorde (CNRS y agencia) y los croquis de Burnham. Commons solo dio vistas del lugar; varias categorías (F-WTSS, Kololi, Beaches in the Gambia) no respondieron por límite de consultas: no están agotadas.
