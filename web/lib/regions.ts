@@ -57,15 +57,18 @@ const COUNTRY_REGION: Record<string, Region> = {
   CO: "latinoamerica", CR: "latinoamerica", EC: "latinoamerica", PE: "latinoamerica", PY: "latinoamerica",
   UY: "latinoamerica", VE: "latinoamerica", PA: "latinoamerica", GT: "latinoamerica",
   CU: "latinoamerica", SV: "latinoamerica", NI: "latinoamerica", HN: "latinoamerica",
-  HT: "latinoamerica", DO: "latinoamerica", TT: "latinoamerica", SR: "latinoamerica", BS: "latinoamerica", BB: "latinoamerica", JM: "latinoamerica", BZ: "latinoamerica",
+  HT: "latinoamerica", DO: "latinoamerica", TT: "latinoamerica", SR: "latinoamerica", GY: "latinoamerica", BS: "latinoamerica", BB: "latinoamerica", JM: "latinoamerica", BZ: "latinoamerica",
+  AG: "latinoamerica", DM: "latinoamerica", GD: "latinoamerica", KN: "latinoamerica", LC: "latinoamerica", VC: "latinoamerica",
   // Europa
   BE: "europa", CZ: "europa", ES: "europa", FR: "europa", GB: "europa", IT: "europa",
   NO: "europa", SE: "europa", DE: "europa", NL: "europa", PT: "europa", IE: "europa",
   PL: "europa", CH: "europa", AT: "europa", DK: "europa", FI: "europa", GG: "europa",
-  GR: "europa", RO: "europa", UA: "europa", IS: "europa", BG: "europa", HU: "europa", RS: "europa", MD: "europa",
+  GR: "europa", RO: "europa", UA: "europa", IS: "europa", BG: "europa", HU: "europa", RS: "europa", MD: "europa", SI: "europa",
+  LT: "europa", LV: "europa", ME: "europa", HR: "europa", LI: "europa", MC: "europa", SM: "europa",
   // Asia (incluye Rusia/Eurasia)
-  RU: "asia", IN: "asia", NP: "asia", PK: "asia", PH: "asia", JP: "asia", CN: "asia", KR: "asia", ID: "asia", TH: "asia",
-  SU: "asia", KZ: "asia", AF: "asia", VN: "asia", MY: "asia", KP: "asia", TW: "asia", LA: "asia", MM: "asia", BN: "asia", HK: "asia", UZ: "asia", BD: "asia", GE: "asia",
+  RU: "asia", IN: "asia", NP: "asia", PK: "asia", PH: "asia", JP: "asia", CN: "asia", KR: "asia", ID: "asia",
+  TH: "asia", SU: "asia", KZ: "asia", AF: "asia", VN: "asia", MY: "asia", KP: "asia", TW: "asia", LA: "asia",
+  MM: "asia", BN: "asia", HK: "asia", UZ: "asia", BD: "asia", GE: "asia", MN: "asia", KH: "asia", BT: "asia", LK: "asia", MV: "asia",
   AM: "asia", AZ: "asia", KG: "asia", SG: "asia", TJ: "asia", TM: "asia",
   // Medio Oriente
   IR: "medio-oriente", TR: "medio-oriente", IL: "medio-oriente", SA: "medio-oriente",
@@ -76,10 +79,11 @@ const COUNTRY_REGION: Record<string, Region> = {
   CY: "medio-oriente",
   BH: "medio-oriente", QA: "medio-oriente", JO: "medio-oriente",
   // Oceanía
-  AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania",
+  AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania", SB: "oceania", PW: "oceania",
+  WS: "oceania", TO: "oceania", TV: "oceania", VU: "oceania", MH: "oceania",
   // África
-  DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa",
-  TZ: "africa", MG: "africa", SO: "africa", RW: "africa",
+  DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa", CI: "africa", MZ: "africa", GN: "africa", BW: "africa", ST: "africa", LR: "africa",
+  TZ: "africa", MG: "africa", SO: "africa", RW: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa",
 };
 
 /** Región de un código ISO de país (o undefined si no está mapeado). */
