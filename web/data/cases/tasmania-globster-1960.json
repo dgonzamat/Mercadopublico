@@ -69,7 +69,20 @@
   ],
   "documents": [
     {
-      "role": "prueba",
+      "src": "/pursue/tasmania-globster-1960-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Jack Boote ante la masa de cuatro lóbulos, según la describió en 1960",
+      "title_en": "Recreation · Jack Boote before the four-lobed mass, as he described it in 1960",
+      "description": "Hecha a partir de una foto de 2017 de West Point, en la misma costa oeste de Tasmania. El tamaño, los lóbulos y la lana siguen su relato; no se conoce una foto de la masa entera.",
+      "description_en": "Based on a 2017 photo of West Point, on the same west coast of Tasmania. The size, the lobes and the wool follow his account; no photo of the whole mass is known.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Steven Penton, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Steven Penton, Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Lighthouse_Beach,_Tasmania_(32861128152).jpg"
+    },
+    {
+      "role": "contexto",
       "type": "image",
       "src": "/pursue/tasmania-globster-1960-micrografias.jpg",
       "title": "El tejido de Tasmania (C) junto a grasa de ballena jorobada (F), al microscopio electrónico",

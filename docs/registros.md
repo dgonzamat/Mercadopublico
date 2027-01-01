@@ -279,6 +279,10 @@ De las 199 fichas UAP que abrían con dibujo, 18 pasaron a abrir con una imagen 
 
 Se miraron todas las imágenes alojadas y salieron 41 que no eran del caso en 38 fichas (animales comunes, satélites, lagos, postales, láminas de otra especie). Quedan exentas en E21 y E63 las fichas sin imagen del suceso, con su motivo en `VISUAL_CERRADO_POR_LICENCIA`. Búsqueda del 1 ene 2027 en Commons, por nombre: sin resultados del caso para Kellas (salvo el ejemplar de Aberdeen, que ahora abre la ficha), moa de Craigieburn, mokele-mbembe, Enjuin, Naarding, Menlung y el ri; Dinagat solo devuelve las fotos de Trunko; el loro nocturno, láminas antiguas y mapas. `Pangboche hand photograph.png` (LIFE, 13 ene 1961) se declara de dominio público por falta de renovación, sin prueba: no se aloja. `marfa-lights-1883` abre con un recorte de la foto de Jon Hanson donde se ven dos luces; `pantex-2015`, con las dos imágenes del informe recortadas a 300 ppp.
 
+### Registro (NO re-buscar) · fichas que abrían con un papel sin el suceso (1 ene 2027)
+
+Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del suceso: Vins, Cressy, Ilkley (la foto del testigo tiene derechos), Todmorden, Pinuno (las fotos del CCC tienen derechos), Tasmania, Canarias 1976 y West Midlands. Tremonton abre con un detalle del video DVIDS 1023402 (segundo 32,67) en grises y con el contraste realzado, donde se ven los objetos; Washington 1952, con el diario del radar (D266, pág. 3 del extracto). Ata se queda con la calle de La Noria: las versiones del hallazgo no coinciden y no se dibujan los restos. Commons sin resultados para «Lockheed F-94».
+
 ### Registro (NO re-buscar) · fuentes de la tanda 31 (31 dic 2026)
 
 - **Palermo 1880**: el artículo de Riccò está en *L'Astronomie* VI (1887), pp. 66-68 (archive.org `lastronomierevu00flamgoog`). Sin resultados en *Il Naturalista Siciliano* IV-VI ni en el *Giornale di Scienze Naturali* XVII-XVIII; ADS pide verificación humana y no se consultó.

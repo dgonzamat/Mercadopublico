@@ -36,7 +36,21 @@
   "category": "incident",
   "documents": [
     {
+      "src": "/pursue/vins-sur-caramy-1957-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El cono en la carretera, con las varillas que vibraban, junto a la señal",
+      "title_en": "Recreation · The cone on the road, with its vibrating rods, beside the sign",
+      "description": "Hecha a partir de una foto de otra carretera del mismo departamento, la D71 del Var, tomada en 2026. La forma, el tamaño y la señal siguen el relato de las dos mujeres; el número y el largo de las varillas son una suposición.",
+      "description_en": "Based on a photo of another road in the same department, the D71 in Var, taken in 2026. The shape, size and sign follow the two women's account; the number and length of the rods are a guess.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Андрей Романенко, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Андрей Романенко, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Route_départementale_71_(Var).jpg"
+    },
+    {
       "role": "documento",
+      "lead": false,
       "src": "/pursue/vins-sur-caramy-1957-nota.jpg",
       "type": "image",
       "title": "La nota de la Fuerza Aérea a la embajada en París",

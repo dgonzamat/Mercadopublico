@@ -35,7 +35,21 @@
   "category": "incident",
   "documents": [
     {
-      "role": "prueba",
+      "src": "/pursue/west-midlands-2008-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Las dos luces a la altura del helicóptero de la policía",
+      "title_en": "Recreation · The two lights level with the police helicopter",
+      "description": "El helicóptero es un EC135 de la policía británica fotografiado en Gloucestershire, del mismo modelo que el del caso. La distancia y el tamaño de las luces son aproximados: el piloto las estimó a unos 100 metros.",
+      "description_en": "The helicopter is a British police EC135 photographed in Gloucestershire, the same model as the one in the case. The distance and size of the lights are approximate: the pilot put them about 100 meters away.",
+      "source": "Dibujo de UAP Codex a partir de una foto de James, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by James, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:G-HEOI_Eurocopter_EC135_Helicopter_National_Police_Air_Service_(24502772976).jpg"
+    },
+    {
+      "role": "documento",
+      "lead": false,
       "src": "/pursue/west-midlands-2008-portada.jpg",
       "type": "image",
       "title": "Respuesta oficial sobre el caso, noviembre de 2008",

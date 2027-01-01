@@ -94,7 +94,21 @@
   ],
   "documents": [
     {
+      "src": "/pursue/ilkley-moor-1987-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La figura que el testigo dijo ver en el sendero, con el gesto de que no se acercara",
+      "title_en": "Recreation · The figure the witness said he saw on the path, gesturing him to stay away",
+      "description": "Sigue el relato del testigo, no su fotografía, que tiene derechos de autor. El sendero es de Ilkley Moor, en una foto de 2023, pero no es el punto exacto.",
+      "description_en": "It follows the witness's account, not his photograph, which is under copyright. The path is on Ilkley Moor, in a 2023 photo, but it is not the exact spot.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Bill Boaden, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Bill Boaden, Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Path_on_Ilkley_Moor_-_geograph.org.uk_-_7536967.jpg"
+    },
+    {
       "role": "documento",
+      "lead": false,
       "src": "/pursue/ilkley-moor-1987-portada.jpg",
       "type": "image",
       "title": "Respuesta del Ministerio de Defensa británico sobre Ilkley, julio de 1988",

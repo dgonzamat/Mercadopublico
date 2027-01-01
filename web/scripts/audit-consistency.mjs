@@ -2423,6 +2423,12 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "hudson-valley-1983": "carta que solo dice que no hay registros, con la dirección del solicitante",
     "odense-kalundborg-1991": "noticia de Checoslovaquia sobre esa noche: no trata lo visto en Dinamarca",
     "oleada-mexico-1965": "aerograma de Mexicali: no trata la concentración en Reforma",
+    "vins-sur-caramy-1957": "nota entre oficinas: no describe el objeto",
+    "cressy-tasmania-1960": "carta de 1961 sobre el trámite, no sobre lo visto",
+    "ilkley-moor-1987": "respuesta del Ministerio, sin el relato",
+    "todmorden-godfrey-1980": "el Ministerio solo dice que no tiene el informe",
+    "canary-islands-1976": "oficio de remisión: no cuenta el suceso",
+    "west-midlands-2008": "respuesta que remite a otro informe, sin describir las luces",
   };
   const conDibujo = uapCases.filter((c) => (c.documents || []).some(isDrawing));
   const tapaReal = conDibujo.filter((c) =>
@@ -2468,12 +2474,14 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "kongamato-melland-1923": "mapa del libro donde se contó el caso",
     "lhakpa-la-huellas-1921": "foto y mapa de la propia expedición",
     "lovelock-gigantes-1911": "lámina del informe de la excavación",
+    "mancha-chile-2003": "micrografía del tejido, figura del estudio",
     "monje-marino-1546": "el animal propuesto, en el mismo libro del caso",
     "nandi-bear-1912": "la huella atribuida al animal",
     "orang-pendek-1924": "el cráneo del falso ejemplar",
     "pecari-del-chaco-1975": "el animal del caso, vivo",
     "storsjon-proteccion-1986": "caricatura de prensa sobre el mismo monstruo",
     "takahe-1948": "fotos de la expedición de 1949",
+    "tasmania-globster-1960": "micrografía del tejido, figura del estudio",
     "tigre-queensland-1871": "la huella dibujada por un testigo",
     "tilacino-avisos-tasmania-2019": "el animal que describen los avisos, vivo",
     "valhalla-serpiente-marina-1905": "el yate y un testigo, del libro del viaje",

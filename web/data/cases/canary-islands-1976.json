@@ -87,7 +87,21 @@
   },
   "documents": [
     {
+      "src": "/pursue/canary-islands-1976-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El halo sobre Fuerteventura y la luz que subió en espiral, vistos desde el mar",
+      "title_en": "Recreation · The halo over Fuerteventura and the light that rose in a spiral, seen from the sea",
+      "description": "Sigue lo que declaró la tripulación de la corbeta Atrevida. La costa es la del sur de Fuerteventura, en una foto de 2015; el tamaño del halo es aproximado.",
+      "description_en": "It follows the statement of the crew of the corvette Atrevida. The coast is southern Fuerteventura, in a 2015 photo; the size of the halo is approximate.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Gerd Eichmann, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Gerd Eichmann, Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Fuerteventura-Suedkueste-04-2015-gje.jpg"
+    },
+    {
       "role": "documento",
+      "lead": false,
       "src": "/pursue/canary-islands-1976-portada.jpg",
       "type": "image",
       "title": "Oficio del Mando Aéreo de Canarias, 21 de julio de 1976",

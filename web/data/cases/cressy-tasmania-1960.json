@@ -92,7 +92,21 @@
   },
   "documents": [
     {
+      "src": "/pursue/cressy-tasmania-1960-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El cigarro con bandas oscuras y los objetos pequeños, junto al chubasco",
+      "title_en": "Recreation · The cigar with dark bands and the small objects, beside the squall",
+      "description": "Hecha a partir de una foto de 2010 de Poatina, en la misma región de Tasmania, no de la vista desde la rectoría. El objeto se dibuja más grande de como se habría visto a más de 5 kilómetros.",
+      "description_en": "Based on a 2010 photo of Poatina, in the same part of Tasmania, not the view from the rectory. The object is drawn larger than it would have looked from more than 5 kilometers away.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Peripitus, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Peripitus, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Poatina_Tasmania.JPG"
+    },
+    {
       "role": "documento",
+      "lead": false,
       "src": "/pursue/cressy-tasmania-1960-portada.jpg",
       "type": "image",
       "title": "Carta de la Fuerza Aérea australiana, 9 de mayo de 1961",
