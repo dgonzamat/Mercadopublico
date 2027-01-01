@@ -129,6 +129,7 @@
     { "id": "megalonyx", "group": "supervivientes_fosiles", "es": "Megalonyx de Jefferson", "en": "Jefferson's megalonyx" },
     {"id": "gambo", "group": "serpientes_marinas", "es": "Gambo (serpiente marina de Gambia)", "en": "Gambo (Gambian sea serpent)"},
     {"id": "cocodrilo-nilo-africa-occidental", "group": "lazaro", "es": "Cocodrilo del Nilo de África occidental", "en": "West African Nile crocodile"},
+    {"id": "cocodrilo-sahara", "group": "lazaro", "es": "Cocodrilo del Sahara", "en": "Saharan crocodile"},
     {"id": "lagarto-gigante-cabo-verde", "group": "extintos_recientes", "es": "Lagarto gigante de Cabo Verde", "en": "Cape Verde giant skink"}
   ]
 }
