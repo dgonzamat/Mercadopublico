@@ -78,6 +78,7 @@ const COUNTRY_REGION: Record<string, Region> = {
   // África
   DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa",
   TZ: "africa", MG: "africa", SO: "africa", RW: "africa",
+  UG: "africa", LS: "africa", ER: "africa", BI: "africa", SZ: "africa", MW: "africa", MU: "africa", SC: "africa", SS: "africa",
 };
 
 /** Región de un código ISO de país (o undefined si no está mapeado). */

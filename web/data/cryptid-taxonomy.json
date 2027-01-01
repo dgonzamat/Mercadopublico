@@ -23,6 +23,7 @@
     { "id": "humanoides_reptilianos", "es": "Humanoides reptilianos", "en": "Reptilian humanoids", "origin": "reptilian humanoids (Hill, Fortean Times 333, noviembre de 2015: «bipedal reptilian humanoid»; Wikipedia: List of reptilian humanoids)" },
     { "id": "animales_paradojicos", "es": "Animales paradójicos", "en": "Animalia Paradoxa", "origin": "Paradoxa (Linnaeus, Systema naturae, 1.ª ed., 1735, Regnum animale): la sección empieza por «HYDRA corpore anguino, pedibus duobus, collis septem» e incluye «BOROMETZ s. AGNUS SCYTHICUS plantis accensetur, & agno adsimilatur»; Animalia Paradoxa es el nombre moderno de esa lista (Wikipedia: Animalia Paradoxa)" },
     { "id": "ungulados_criptidos", "es": "Ungulados críptidos", "en": "Cryptid ungulates", "origin": "cryptid ungulates (Coleman, «Top Ten Cryptid Ungulates», Cryptomundo, 7 de julio de 2010, que recoge el «crypto-ungulates» de Shuker); Eberhart (Mysterious Creatures, 2002) reúne en su entrada de mamíferos con pezuñas 38 «mystery animals»" },
+    { "id": "hombres_lobo", "es": "Hombres lobo", "en": "Werewolves", "origin": "werewolves / loup-garou (Walshe et al., Geoforum, 2022, sobre el Touni Minwi de Mauricio; Wikipedia: Werewolf)" },
     { "id": "invertebrados_misteriosos", "es": "Invertebrados misteriosos", "en": "Mystery invertebrates", "origin": "mystery invertebrates (Shuker, etiqueta de ShukerNature aplicada a su artículo sobre la Furia infernalis, julio de 2016)" }
   ],
   "creatures": [
@@ -126,6 +127,11 @@
     { "id": "moha-moha", "group": "serpientes_marinas", "es": "Moha-moha", "en": "Moha-moha" },
     { "id": "serpiente-silver-lake", "group": "lacustres", "es": "Serpiente de Silver Lake", "en": "Silver Lake serpent" },
     { "id": "furia-infernal", "group": "invertebrados_misteriosos", "es": "Furia infernal (Furia infernalis)", "en": "Fury worm (Furia infernalis)" },
-    { "id": "megalonyx", "group": "supervivientes_fosiles", "es": "Megalonyx de Jefferson", "en": "Jefferson's megalonyx" }
+    { "id": "megalonyx", "group": "supervivientes_fosiles", "es": "Megalonyx de Jefferson", "en": "Jefferson's megalonyx" },
+    { "id": "lukwata", "group": "lacustres", "es": "Lukwata", "en": "Lukwata" },
+    { "id": "gustave", "group": "bestias_devoradoras", "es": "Gustave, el cocodrilo del Ruzizi", "en": "Gustave, the Ruzizi crocodile" },
+    { "id": "bestia-malaui", "group": "bestias_devoradoras", "es": "Bestia de Malaui", "en": "Malawi terror beast" },
+    { "id": "touni-minwi", "group": "hombres_lobo", "es": "Touni Minwi", "en": "Touni Minwi" },
+    { "id": "coco-de-mar", "group": "descubiertos", "es": "Árbol submarino del coco de mar (Pausengi)", "en": "Undersea coco de mer tree (Pausengi)" }
   ]
 }
