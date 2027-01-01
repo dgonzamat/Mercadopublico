@@ -1,0 +1,193 @@
+{
+ "id": "musarana-isla-navidad-1984",
+ "num": 1007,
+ "name": "Isla de Navidad · hallan viva la musaraña dada por extinta",
+ "name_en": "Christmas Island · shrew given up as extinct is found alive",
+ "seoTitle": "La musaraña de la isla de Navidad: dos veces extinta",
+ "seoTitle_en": "The Christmas Island shrew: declared extinct twice",
+ "seoDescription": "Se daba por extinta desde 1908. En 1984 y 1985 aparecieron vivas una hembra y un macho en la isla de Navidad. Nadie ha vuelto a registrar otra.",
+ "seoDescription_en": "It had been given up as extinct since 1908. In 1984 and 1985 a female and a male turned up alive on Christmas Island. No other has been recorded since.",
+ "year_start": 1984,
+ "year_end": 1985,
+ "country": "CX",
+ "country_name": "Isla de Navidad",
+ "flag": "🇨🇽",
+ "location": {
+  "lat": -10.49,
+  "lng": 105.62,
+  "place": "Selva del oeste de la isla de Navidad, océano Índico",
+  "place_en": "Rainforest in the west of Christmas Island, Indian Ocean",
+  "precision": "approx"
+ },
+ "tier": "S",
+ "probability": 1,
+ "posteriorCripto": {
+  "ordinaria": 0.01,
+  "fraude": 0,
+  "no_catalogada": 0.98,
+  "extraterrestre": 0,
+  "interdimensional": 0,
+  "indet": 0.01
+ },
+ "cryptidClass": "no_catalogada",
+ "speciesDescribed": true,
+ "cryptid": "musarana-isla-navidad",
+ "classBasis": {
+  "es": "Los dos animales capturados en 1984 y 1985 están en el Museo de Australia Occidental con los números M25639 y M25640, identificados por Mark Eldridge. En 2014 Eldridge, Meek y Johnson publicaron la comparación del gen del citocromo b de uno de ellos con el de ejemplares de 1898: coincidían entre sí y se distinguían, al nivel de especie, de las demás musarañas de su género con secuencias disponibles. Era, pues, la musaraña que Andrews dio por probablemente extinta en 1909, hoy reconocida como Crocidura trichura.",
+  "en": "The two animals caught in 1984 and 1985 are in the Western Australian Museum under numbers M25639 and M25640, identified by Mark Eldridge. In 2014 Eldridge, Meek and Johnson published a comparison of the cytochrome b gene of one of them with that of specimens from 1898: they matched one another and differed, at the species level, from every other shrew of the genus with available sequences. It was therefore the shrew that Andrews called probably extinct in 1909, now recognized as Crocidura trichura.",
+  "source": "M. D. B. Eldridge, P. D. Meek y R. N. Johnson, Conservation Biology 28: 572-579 (2014)",
+  "source_en": "M. D. B. Eldridge, P. D. Meek and R. N. Johnson, Conservation Biology 28: 572-579 (2014)",
+  "url": "https://doi.org/10.1111/cobi.12177"
+ },
+ "summary": "En diciembre de 1984 dos biólogos atraparon viva en la isla de Navidad, territorio australiano del Índico, una musaraña que se daba por extinta desde 1908. En marzo de 1985 apareció un macho. Los pusieron en terrarios separados, el macho murió a las tres semanas y la hembra vivió más de un año. El ADN confirmó en 2014 que era la misma musaraña que abundaba en la isla en 1898, y que formaba una especie propia. Nadie ha vuelto a registrar otra, y en 2025 la Unión Internacional para la Conservación de la Naturaleza la declaró extinta.",
+ "summary_en": "In December 1984 two biologists on Christmas Island, an Australian territory in the Indian Ocean, caught a live shrew of a kind given up as extinct since 1908. In March 1985 a male turned up. They were kept in separate terrariums; the male died within three weeks and the female lived for more than a year. In 2014 DNA confirmed that this was the same shrew that had been common all over the island in 1898, and that it was a species of its own. No other has been recorded since, and in 2025 the International Union for Conservation of Nature declared it extinct.",
+ "patterns": [],
+ "category": "cryptid",
+ "epistemicStatus": "documented",
+ "documents": [
+  {
+   "src": "/pursue/musarana-isla-navidad-1984-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · Una musaraña como la que se halló en 1984",
+   "title_en": "Recreation · A shrew like the one found in 1984",
+   "description": "Dibujo sobre la foto de una musaraña de campo, otra especie del mismo género.",
+   "description_en": "Drawing over a photo of a lesser white-toothed shrew, another species of the same genus.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Zag, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Zag, Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Crocidura_suaveolens_(crop).jpg"
+  },
+  {
+   "role": "contexto",
+   "src": "/pursue/musarana-isla-navidad-1984-andrews-1909.pdf",
+   "type": "pdf",
+   "title": "El informe de Andrews sobre su visita de 1908 (en inglés)",
+   "title_en": "Andrews's account of his 1908 visit",
+   "description": "Las dos primeras páginas del informe que leyó ante la Sociedad Zoológica de Londres. Cuentan la desaparición de las dos ratas de la isla, la llegada de las ratas negras y la ausencia de la musaraña.",
+   "description_en": "The first two pages of the account he read before the Zoological Society of London. They report the disappearance of the island's two rats, the arrival of black rats and the absence of the shrew.",
+   "source": "Proceedings of the Zoological Society of London, 1909, pp. 101-102, vía archive.org",
+   "source_en": "Proceedings of the Zoological Society of London, 1909, pp. 101-102, via archive.org",
+   "license": "Dominio público · C. W. Andrews murió en 1924",
+   "fallbackUrl": "https://archive.org/details/biostor-58204"
+  },
+  {
+   "role": "contexto",
+   "src": "/pursue/musarana-isla-navidad-1984-andrews-1900.pdf",
+   "type": "pdf",
+   "title": "La musaraña en el libro de Andrews de 1900 (en inglés)",
+   "title_en": "The shrew in Andrews's book of 1900",
+   "description": "Dos páginas con las medidas de diez ejemplares y la descripción del animal cuando era común en toda la isla.",
+   "description_en": "Two pages with the measurements of ten specimens and a description of the animal when it was common all over the island.",
+   "source": "C. W. Andrews, «A Monograph of Christmas Island (Indian Ocean)», Museo Británico, 1900, pp. 27-28, vía archive.org",
+   "source_en": "C. W. Andrews, \"A Monograph of Christmas Island (Indian Ocean),\" British Museum, 1900, pp. 27-28, via archive.org",
+   "license": "Dominio público · C. W. Andrews murió en 1924",
+   "fallbackUrl": "https://archive.org/details/monographofchris00andruoft"
+  }
+ ],
+ "whatHappened": "En diciembre de 1984, dos biólogos que despejaban una senda en la selva de la isla de Navidad vieron correr por el suelo un animal que la ciencia daba por perdido. Era una hembra de musaraña, un insectívoro de hocico puntiagudo que pesa unos cinco gramos, y salió de un helecho nido de ave caído sobre el camino. Hugh Yorkston y Jeff Tranter la atraparon viva. La isla, un territorio australiano del océano Índico al sur de Java, no tenía un registro confirmado de la especie desde hacía más de ochenta años.\n\nNo siempre había sido rara. El naturalista británico Charles Andrews pasó allí parte de 1897 y 1898 y la encontró por todas partes. De noche, escribió, su chillido «like the cry of a bat», como el grito de un murciélago, se oía por todos lados. Vivía en huecos de rocas y raíces, y parecía comer sobre todo escarabajos pequeños. Andrews se llevó al Museo Británico diez ejemplares.\n\nCuando volvió en 1908, la isla exportaba fosfato, y con los barcos habían llegado ratas negras. Las dos ratas propias de la isla, que antes abundaban, habían desaparecido. Andrews culpó a una enfermedad traída por las ratas de los barcos. De la musaraña dijo que «probablemente» también se había extinguido: en tres meses no vio ni oyó ninguna.\n\nHay un episodio intermedio que se supo mucho después. En 1958, mientras se desmontaba selva para extraer fosfato cerca de South Point, en el sur, aparecieron dos musarañas que fueron soltadas. El plan de recuperación del Gobierno australiano lo da por no confirmado, porque se basa en lo que D. Powell contó a un investigador en 1997. El comité científico que asesora al Gobierno sí contó ese año como el del redescubrimiento.\n\nLa hembra de 1984 vivió más de un año en un terrario, alimentada con saltamontes que sus cuidadores cazaban. En marzo de 1985 apareció un segundo ejemplar, un macho. Lo vio al final de la tarde P. Goh, en un sendero de No. 1 Dale, en la costa oeste. Lo instalaron en otro terrario. Ella era mansa; él, agresivo y con aspecto enfermo. No llegaron a juntarlos, y el macho murió unas tres semanas después.\n\nLos dos cuerpos se conservan en el Museo de Australia Occidental, en Perth. Nadie ha vuelto a registrar otra musaraña en la isla. Entre 1997 y 1998 el biólogo Paul Meek la buscó durante 17 meses en 15 puntos, con trampas y tubos que retienen pelo, sin resultado. Tampoco apareció en el estómago de cientos de gatos salvajes. En octubre de 2025 la Unión Internacional para la Conservación de la Naturaleza (UICN) la declaró extinta.",
+ "whatHappened_en": "In December 1984 two biologists clearing a rainforest track on Christmas Island saw an animal that science had given up for lost run across the ground. It was a female shrew, a sharp-nosed insect eater weighing about five grams (less than a fifth of an ounce), and it came out of a bird's nest fern that had fallen onto the path. Hugh Yorkston and Jeff Tranter caught it alive. The island, an Australian territory in the Indian Ocean south of Java, had not had a confirmed record of the species in more than eighty years.\n\nIt had not always been rare. The British naturalist Charles Andrews spent part of 1897 and 1898 there and found it everywhere. At night, he wrote, its shrill squeak, \"like the cry of a bat,\" could be heard on all sides. It lived in holes in rocks and the roots of trees, and seemed to feed mainly on small beetles. Andrews took ten specimens back to the British Museum.\n\nWhen he returned in 1908, the island was exporting phosphate, and black rats had arrived with the ships. The island's own two species of rat, once abundant, were gone. Andrews blamed a disease brought in by the ship rats. The shrew, he said, was \"probably also extinct\": in three months he had neither seen nor heard one.\n\nThere is an episode in between that came to light much later. In 1958, while rainforest was being cleared to mine phosphate near South Point, in the south, two shrews turned up and were let go. The Australian government's recovery plan treats it as unconfirmed, because it rests on what D. Powell told a researcher in 1997. The scientific committee that advises the government did count that year as the rediscovery.\n\nThe 1984 female lived for more than a year in a terrarium, fed on grasshoppers that her keepers caught. In March 1985 a second animal turned up, a male. P. Goh spotted it late one afternoon on a walking track at No. 1 Dale, on the west coast. It was put in a separate terrarium. She was docile; he was aggressive and looked unwell. They were never put together, and the male died about three weeks later.\n\nBoth bodies are kept at the Western Australian Museum in Perth. No one has recorded another shrew on the island since. In 1997 and 1998 the biologist Paul Meek searched 15 sites over 17 months, with traps and tubes that snag hair, and found nothing. Nor did it show up in the stomachs of hundreds of feral cats. In October 2025 the International Union for Conservation of Nature (IUCN) declared it extinct.",
+ "whyMatters": "La musaraña de la isla de Navidad se dio por extinta dos veces. La primera fue un error, y los animales de 1984 y 1985 lo demostraron. También dejaron una duda que no resolvían por sí solos: si eran la misma musaraña de Andrews u otra, asiática, llegada en barco. Las ratas negras habían entrado así.\n\nLa respuesta la dio el ADN. Mark Eldridge, del Museo Australiano de Sídney, comparó con Paul Meek y Rebecca Johnson un gen de ejemplares de 1898 con el de uno de los capturados en los años ochenta. Coincidían. El resultado, publicado en 2014, mostró además que no era una variedad local de una musaraña asiática, como se creía desde 1888, sino una especie propia, Crocidura trichura. Era la única musaraña de Australia, y hacía casi treinta años que nadie la veía.\n\nLas fuentes no cuentan igual los hallazgos. El plan de recuperación de 2004 dice que los dos animales aparecieron en 1985, con menos de un mes de diferencia. El museo registra la hembra el 19 de diciembre de 1984 y el macho el 27 de marzo de 1985, más de tres meses después, y el biólogo John Woinarski también habla de diciembre y marzo. Por eso unos textos dan 1985 como año del redescubrimiento y otros 1984. En las dos versiones coincidieron vivos una hembra y un macho, pero por poco tiempo: unas tres semanas, según Woinarski.\n\nTampoco está cerrado por qué se hundió. La rata de Maclear, una de las dos desaparecidas, sí tenía el parásito de las ratas negras: un estudio de 2008 lo halló en ejemplares de museo. Sus autores advirtieron que ese parásito es propio de las ratas y que no cabía esperar que afectara a una musaraña; les parecía más probable la competencia o la depredación. El plan de 2004 y el comité australiano, en cambio, tuvieron la enfermedad por la causa más probable.\n\nEl segundo adiós es un cálculo, no una certeza. En 2023 Woinarski y dos colegas estimaron una probabilidad del 96,3 % de que ya no existiera, con solo cuatro animales registrados desde 1900, contando los dos de 1958, y reconocieron que casi ninguna búsqueda reciente iba dirigida a ella. Ya había pasado décadas sin que nadie la viera en una isla de 135 kilómetros cuadrados.",
+ "whyMatters_en": "The Christmas Island shrew was given up as extinct twice. The first time was a mistake, as the animals of 1984 and 1985 proved. They also left a question that they could not settle on their own: whether they were the same shrew Andrews knew or a different one from Asia that had come in by ship. That was how the black rats had arrived.\n\nDNA gave the answer. Mark Eldridge of the Australian Museum in Sydney, working with Paul Meek and Rebecca Johnson, compared a gene from specimens collected in 1898 with that of one of the animals caught in the 1980s. They matched. The result, published in 2014, also showed that it was not a local variety of an Asian shrew, as had been thought since 1888, but a species of its own, Crocidura trichura. It was Australia's only shrew, and nobody had seen it for almost thirty years.\n\nThe sources do not tell the finds the same way. The 2004 recovery plan says both animals turned up in 1985, less than a month apart. The museum records the female on December 19, 1984, and the male on March 27, 1985, more than three months later, and the biologist John Woinarski also speaks of December and March. That is why some texts give 1985 as the year of the rediscovery and others 1984. In both versions a female and a male were alive at the same time, but not for long: about three weeks, according to Woinarski.\n\nNor is it settled why the species collapsed. Maclear's rat, one of the two that vanished, did carry the black rats' parasite: a 2008 study found it in museum specimens. Its authors cautioned that the parasite is specific to rats and would not be expected to affect a shrew; they thought competition or predation more likely. The 2004 plan and the Australian committee, by contrast, held disease to be the most likely cause.\n\nThe second farewell is an estimate, not a certainty. In 2023 Woinarski and two colleagues put the likelihood that it no longer existed at 96.3%, with only four animals recorded since 1900, counting the two from 1958, and acknowledged that hardly any recent survey had been aimed at it. It had already gone decades without being seen on an island of 135 square kilometers (52 square miles).",
+ "evidence": [
+  "Andrews, 1900, pp. 27-28: diez ejemplares medidos, de 65 a 82 mm de cabeza y cuerpo, con la cola cubierta de pelos finos. «This little animal is extremely common all over the island».",
+  "Andrews, 1909, p. 102: la musaraña «is probably also extinct, at least no specimen was either seen or heard during my visit».",
+  "Museo de Australia Occidental, M25639: hembra, 19 de diciembre de 1984, «Yorkston, H. et al»; en líquido y con el cráneo aparte. Identificada por M. Eldridge.",
+  "Museo de Australia Occidental, M25640: macho, 27 de marzo de 1985, «Goh, P. & Hng Kim Chey». Identificado por M. Eldridge.",
+  "Plan de recuperación de 2004, p. 8: el primer animal corrió desde un helecho caído en la zona LB4, en la meseta central, y vivió unos doce meses en cautiverio; el segundo se halló a 30 o 40 metros al norte del arroyo de No. 1 Dale. La ficha oficial de la especie sitúa los dos hallazgos en el lado oeste. Woinarski calcula de 12 a 18 meses para la hembra.",
+  "Mismo plan, p. 8: tres avisos de 1996 y 1997 se investigaron y se juzgaron improbables. La ficha oficial de la especie cuenta cuatro observaciones sin confirmar, de 1997.",
+  "Meek, 2000: 4.150 noches de trampa en 15 puntos durante 17 meses, en 1997 y 1998, sin encontrarla."
+ ],
+ "evidence_en": [
+  "Andrews, 1900, pp. 27-28: ten specimens measured, 65 to 82 mm in head and body, with the tail covered in fine hairs. \"This little animal is extremely common all over the island.\"",
+  "Andrews, 1909, p. 102: the shrew \"is probably also extinct, at least no specimen was either seen or heard during my visit.\"",
+  "Western Australian Museum, M25639: female, December 19, 1984, \"Yorkston, H. et al\"; kept in fluid, with the skull separate. Identified by M. Eldridge.",
+  "Western Australian Museum, M25640: male, March 27, 1985, \"Goh, P. & Hng Kim Chey.\" Identified by M. Eldridge.",
+  "2004 recovery plan, p. 8: the first animal ran from a fallen fern in the area known as LB4, on the central plateau, and lived some twelve months in captivity; the second was found 30 to 40 meters north of the stream at No. 1 Dale. The official species profile places both finds on the western side. Woinarski puts the female's captivity at 12 to 18 months.",
+  "Same plan, p. 8: three reports from 1996 and 1997 were investigated and judged unlikely. The official species profile counts four unconfirmed observations, from 1997.",
+  "Meek, 2000: 4,150 trap nights at 15 sites over 17 months, in 1997 and 1998, without finding it."
+ ],
+ "sources": [
+  {
+   "name": "Museo de Australia Occidental, registros M25639 y M25640, en GBIF",
+   "name_en": "Western Australian Museum, records M25639 and M25640, on GBIF",
+   "url": "https://www.gbif.org/occurrence/731977874",
+   "note": "Fecha, sexo y colectores de la hembra. El macho es el registro 731977876. Fija los hallazgos en diciembre de 1984 y marzo de 1985.",
+   "note_en": "Date, sex and collectors of the female. The male is record 731977876. It places the finds in December 1984 and March 1985."
+  },
+  {
+   "name": "M. D. B. Eldridge, P. D. Meek y R. N. Johnson, «Taxonomic Uncertainty and the Loss of Biodiversity on Christmas Island, Indian Ocean», Conservation Biology 28: 572-579 (2014)",
+   "name_en": "M. D. B. Eldridge, P. D. Meek and R. N. Johnson, \"Taxonomic Uncertainty and the Loss of Biodiversity on Christmas Island, Indian Ocean,\" Conservation Biology 28: 572-579 (2014)",
+   "url": "https://doi.org/10.1111/cobi.12177",
+   "note": "El análisis de ADN. Consultado en su resumen.",
+   "note_en": "The DNA analysis. Consulted in its abstract."
+  },
+  {
+   "name": "M. Schulz, «National Recovery Plan for the Christmas Island Shrew Crocidura attenuata trichura», Gobierno de Australia, 2004",
+   "name_en": "M. Schulz, \"National Recovery Plan for the Christmas Island Shrew Crocidura attenuata trichura,\" Australian government, 2004",
+   "url": "https://www.agriculture.gov.au/sites/default/files/documents/crocidura-attenuata-trichura.pdf",
+   "note": "Pp. 4, 8 y 10: los dos hallazgos, que fecha en 1985, y el relato sin confirmar de 1958.",
+   "note_en": "Pp. 4, 8 and 10: the two finds, which it dates to 1985, and the unconfirmed 1958 report."
+  },
+  {
+   "name": "Threatened Species Scientific Committee, «Conservation Advice Crocidura trichura», 15 de febrero de 2018",
+   "name_en": "Threatened Species Scientific Committee, \"Conservation Advice Crocidura trichura,\" February 15, 2018",
+   "url": "http://www.environment.gov.au/biodiversity/threatened/species/pubs/86568-conservation-advice-15022018.pdf",
+   "note": "Pp. 2-6: redescubrimiento en 1958, últimos individuos en 1984 y 1985, amenazas y búsquedas.",
+   "note_en": "Pp. 2-6: rediscovery in 1958, last individuals in 1984 and 1985, threats and searches."
+  },
+  {
+   "name": "Gobierno de Australia, «Crocidura trichura», Species Profile and Threats Database",
+   "name_en": "Australian government, \"Crocidura trichura,\" Species Profile and Threats Database",
+   "url": "http://www.environment.gov.au/cgi-bin/sprat/public/publicspecies.pl?taxon_id=86568",
+   "note": "La ficha oficial de la especie: hallazgos, hábitat y observaciones sin confirmar.",
+   "note_en": "The official species profile: finds, habitat and unconfirmed observations."
+  },
+  {
+   "name": "C. W. Andrews, informe sobre su visita a la isla de Navidad en 1908, Proceedings of the Zoological Society of London, 1909, pp. 101-103",
+   "name_en": "C. W. Andrews, account of his visit to Christmas Island in 1908, Proceedings of the Zoological Society of London, 1909, pp. 101-103",
+   "url": "https://archive.org/details/biostor-58204"
+  },
+  {
+   "name": "C. W. Andrews, «A Monograph of Christmas Island (Indian Ocean)», Museo Británico, 1900",
+   "name_en": "C. W. Andrews, \"A Monograph of Christmas Island (Indian Ocean),\" British Museum, 1900",
+   "url": "https://archive.org/details/monographofchris00andruoft"
+  },
+  {
+   "name": "J. Woinarski, «And then there were none: Australia's only shrew declared extinct», The Conversation, octubre de 2025",
+   "name_en": "J. Woinarski, \"And then there were none: Australia's only shrew declared extinct,\" The Conversation, October 2025",
+   "url": "https://theconversation.com/and-then-there-were-none-australias-only-shrew-declared-extinct-265988",
+   "note": "Nombra a Yorkston y Tranter y cuenta el cautiverio de los dos animales.",
+   "note_en": "Names Yorkston and Tranter and describes the captivity of the two animals."
+  },
+  {
+   "name": "J. C. Z. Woinarski, B. Tiernan y S. M. Legge, «Should the Christmas Island shrew (Crocidura trichura) be considered extinct?», Australian Mammalogy 46, AM23033 (2023)",
+   "name_en": "J. C. Z. Woinarski, B. Tiernan and S. M. Legge, \"Should the Christmas Island shrew (Crocidura trichura) be considered extinct?,\" Australian Mammalogy 46, AM23033 (2023)",
+   "url": "https://doi.org/10.1071/AM23033",
+   "note": "La estimación del 96,3 %. Consultado en su resumen.",
+   "note_en": "The 96.3% estimate. Consulted in its abstract."
+  },
+  {
+   "name": "P. D. Meek, «The decline and current status of the Christmas Island shrew», Australian Mammalogy 22: 43-49 (2000)",
+   "name_en": "P. D. Meek, \"The decline and current status of the Christmas Island shrew,\" Australian Mammalogy 22: 43-49 (2000)",
+   "url": "https://doi.org/10.1071/AM00043",
+   "note": "Las búsquedas de 1997 y 1998. Consultado en su resumen.",
+   "note_en": "The 1997 and 1998 searches. Consulted in its abstract."
+  },
+  {
+   "name": "K. B. Wyatt y otros, «Historical Mammal Extinction on Christmas Island (Indian Ocean) Correlates with Introduced Infectious Disease», PLoS ONE 3(11): e3602 (2008)",
+   "name_en": "K. B. Wyatt and others, \"Historical Mammal Extinction on Christmas Island (Indian Ocean) Correlates with Introduced Infectious Disease,\" PLoS ONE 3(11): e3602 (2008)",
+   "url": "https://doi.org/10.1371/journal.pone.0003602",
+   "note": "El parásito en las ratas de la isla y la objeción sobre la musaraña.",
+   "note_en": "The parasite in the island's rats and the objection about the shrew."
+  },
+  {
+   "name": "Lista Roja de la UICN, «Crocidura trichura», evaluación de 2025",
+   "name_en": "IUCN Red List, \"Crocidura trichura,\" 2025 assessment",
+   "url": "https://www.iucnredlist.org/species/136379/254622730",
+   "note": "Categoría: extinta. Evaluación fechada el 19 de abril de 2025 y anunciada el 10 de octubre.",
+   "note_en": "Category: Extinct. Assessment dated April 19, 2025, and announced on October 10."
+  }
+ ],
+ "evidenceReviewed": "2027-01-01"
+}
