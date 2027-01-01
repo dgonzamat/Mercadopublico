@@ -149,7 +149,10 @@ export function caseJsonLd(
             (locale === "es" ? c.country_name : countryEn(c.country_name)),
           address: {
             "@type": "PostalAddress",
-            addressCountry: c.country,
+            // Los códigos propios (XA, XN…; ver lib/regions.ts) no son ISO: va el nombre.
+            addressCountry: /^X[A-JL-Z]$/.test(c.country)
+              ? (locale === "es" ? c.country_name : countryEn(c.country_name)).split(" (")[0]
+              : c.country,
             addressLocality: place || undefined,
           },
           // Sin coordenadas si el lugar no se reveló o no está en la Tierra:

@@ -1,0 +1,148 @@
+{
+ "id": "somaliland-explosions-1995",
+ "num": 1014,
+ "name": "Somalilandia · nómadas oyen una gran explosión en el aire",
+ "name_en": "Somaliland · nomads hear a huge blast in the air",
+ "year_start": 1995,
+ "country": "XS",
+ "country_name": "Somalilandia (territorio en disputa)",
+ "flag": "🌍",
+ "location": {
+  "lat": 9.4,
+  "lng": 47.3,
+  "place": "Este de Somalilandia (lugar exacto no revelado)",
+  "place_en": "Eastern Somaliland (exact location undisclosed)",
+  "precision": "none",
+  "region": {
+   "name": "Somalilandia",
+   "name_en": "Somaliland",
+   "areas": [
+    "Somaliland"
+   ]
+  }
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "espacial",
+ "objectDetail": "cohete_misil",
+ "posterior": {
+  "mundano_natural": 0.64,
+  "humana_clasificada": 0.08,
+  "adversaria": 0.06,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.2
+ },
+ "probability": 22,
+ "summary": "En diciembre de 1995, nómadas del este de Somalilandia contaron que habían oído una explosión muy fuerte en el aire, acompañada de luz y sin ningún ruido previo. El presidente del territorio, Mohamed Egal, envió una comisión de cuatro personas, que halló animales en estampida y vecinos con erupciones en la piel. El 25 de enero de 1996, en la BBC, rechazó que se tratara de ovnis y dijo que tenía que ser un misil disparado desde algún lugar. No se recogieron restos. Un servicio de escucha de Estados Unidos transcribió la entrevista, que hoy está en el archivo de la CIA.",
+ "summary_en": "In December 1995, nomads in eastern Somaliland said they had heard a very loud explosion in the air, with a light and no noise beforehand. The territory's president, Mohamed Egal, sent a four-person commission, which found animals stampeding and residents with skin rashes. On January 25, 1996, on the BBC, he rejected talk of UFOs and said it must have been a missile fired from somewhere. No debris was collected. A U.S. monitoring service transcribed the interview, which is now in the CIA's files.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/somaliland-explosions-1995-portada.jpg",
+   "type": "image",
+   "title": "El relato de los testigos, en la transcripción de la entrevista",
+   "title_en": "The witnesses' account, in the interview transcript",
+   "description": "Egal cuenta lo que dijeron los testigos: ningún ruido y, de pronto, la explosión y su luz en el aire.",
+   "description_en": "Egal relays what the witnesses said: no noise and then, suddenly, the blast and its light in the air.",
+   "source": "FBIS, 25 ene 1996, p. 10 del cable",
+   "source_en": "FBIS, January 25, 1996, p. 10 of the cable",
+   "license": "Obra del Gobierno de EE. UU.; transcribe una emisión de la BBC"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/somaliland-explosions-1995-fbis.pdf",
+   "type": "pdf",
+   "title": "La entrevista completa de Mohamed Egal en la BBC (3 págs., en inglés)",
+   "title_en": "Mohamed Egal's complete BBC interview (3 pp.)",
+   "description": "Transcripción de la entrevista que el programa «Focus on Africa» emitió el 25 de enero de 1996 a las 17:05 GMT. La envió esa noche la oficina de FBIS en Abiyán. Lleva el sello «Approved for Release, MAR 1997». La última página avisa de que puede contener material con derechos de autor. La CIA conserva otra copia, numerada C00098714.",
+   "description_en": "Transcript of the interview broadcast by the program \"Focus on Africa\" on January 25, 1996, at 17:05 GMT. The FBIS office in Abidjan sent it that night. It is stamped \"Approved for Release, MAR 1997.\" The last page warns that it may contain copyrighted material. The CIA holds another copy, numbered C00098714.",
+   "source": "CIA, sala de lectura electrónica (FOIA)",
+   "source_en": "CIA, FOIA Electronic Reading Room",
+   "license": "Obra del Gobierno de EE. UU.; transcribe una emisión de la BBC"
+  }
+ ],
+ "whatHappened": "En la última semana de enero de 1996 empezaron a circular noticias de unas explosiones misteriosas en el este de Somalilandia. Habían ocurrido, al parecer, en diciembre, pero la zona era tan remota que tardaron semanas en conocerse. Las causas que se barajaban iban de los objetos voladores no identificados a las pruebas de cohetes.\n\nSomalilandia ocupa el noroeste de lo que Somalia considera su territorio. Se declaró independiente en 1991 sin reconocimiento de la ONU y en la fecha del suceso tenía su propio gobierno en la ciudad de Hargeisa. Lo presidía desde 1993 Mohamed Egal, quien había sido primer ministro de Somalia en los años sesenta.\n\nEl 25 de enero de 1996, el periodista Timothy Ecott entrevistó por teléfono a Egal para el programa «Focus on Africa», de la BBC. El presidente contó que los primeros informes habían llegado de la población nómada. Entonces mandó a cuatro personas: dos médicos, un «veteran doctor» (así dice la transcripción; quizá un veterinario) y un ministro. Llegaron casi dos semanas después del suceso y le entregaron un informe que él calificó de «muy, muy alarmante».\n\nSegún Egal, la comisión encontró a la mayoría de los animales todavía «en una especie de demencia»: no pastaban y corrían en estampida por todas partes. Algunas de las personas que estaban muy cerca tenían erupciones en la piel. A otras les habían salido forúnculos o sufrían dolores de estómago. En ese punto la grabación se oía mal: el transcriptor puso con interrogación que casi se les caía la piel. El gobierno iba a enviar más médicos para evaluar los daños.\n\nEcott preguntó si había testigos. Egal resumió lo que contaban: no oyeron ningún ruido hasta que de pronto sonó «una explosión muy, muy, muy fuerte» y vieron su luz en el aire. De esa falta de ruido dedujo que lo que explotó se movía más rápido que el sonido. Nadie había recogido restos. La zona era tan grande, dijo, que la comisión no tuvo medios ni tiempo para recorrerla.\n\nEl periodista mencionó que algunas agencias de noticias hablaban de ovnis. «No, no, no, no», contestó Egal; no afirmaba eso «ni nada fantástico». Creía que alguien había disparado un misil que estalló sobre su país, a propósito o por accidente. Estadounidenses, británicos y franceses, añadió, vigilaban el mundo entero y tenían que saber quién había sido. Había pedido ayuda a las embajadas de los tres países, a la BBC y a la agencia Reuters. «Nadie ha respondido todavía», dijo.",
+ "whatHappened_en": "In the last week of January 1996, reports began to circulate of mysterious explosions in eastern Somaliland. They had apparently taken place in December, but the area was so remote that word took weeks to get out. The causes being suggested ranged from unidentified flying objects to rocket tests.\n\nSomaliland covers the northwest of what Somalia considers its territory. It declared independence in 1991 without UN recognition, and at the time of the event it had its own government in the city of Hargeisa. Its president since 1993 was Mohamed Egal, who had been prime minister of Somalia in the 1960s.\n\nOn January 25, 1996, journalist Timothy Ecott interviewed Egal by phone for the BBC program \"Focus on Africa.\" The president said the first reports had come from the nomadic population. He then sent four people: two doctors, a \"veteran doctor\" (the transcript's words; possibly a veterinarian) and a minister. They got there almost two weeks after the event and gave him a report he called \"very, very alarming.\"\n\nAccording to Egal, the commission found most of the animals still \"in a sort of a demented stage\": they were not grazing and were stampeding all over the place. Some of the people who had been very close had skin rashes. Others had boils or stomach aches. The recording was hard to hear at that point: the transcriber marked with a question mark that they were almost shedding their skin. The government was going to send more doctors to assess the harm.\n\nEcott asked whether there were eyewitnesses. Egal summed up what they said: they heard no noise until suddenly there was \"a very, very, very loud explosion,\" and they saw its light in the air. From that lack of noise he inferred that whatever blew up was moving faster than sound. No one had picked up debris. The area was so big, he said, that the commission had neither the means nor the time to cover it.\n\nThe journalist mentioned that some news agencies were talking about UFOs. \"No, no, no, no,\" Egal replied; he was not claiming that \"or any fantastic claims like that.\" He believed someone had fired a missile that exploded over his country, on purpose or by accident. The Americans, the British and the French, he added, watched the whole world and had to know who it was. He had asked for help from the three countries' embassies, the BBC and the Reuters news agency. \"Nobody has yet responded,\" he said.",
+ "whyMatters": "Todo lo que se sabe del suceso sale de esa entrevista. La transcribió FBIS, el servicio estadounidense que escuchaba emisoras extranjeras, y la difundió esa misma noche a mandos militares y a otras oficinas del Gobierno. El documento prueba que Egal dijo esas cosas, no que hayan ocurrido así. Él no estuvo allí: repite un informe que no se ha publicado, hecho por personas sin nombre, sobre testigos sin nombre.\n\nSu explicación, el misil, es una deducción. No citó restos, ni un punto de lanzamiento, ni un testigo que viera un aparato. El catálogo de lanzamientos del astrónomo Jonathan McDowell no recoge ninguno en diciembre de 1995 desde el Cuerno de África, la península arábiga o Irak. Esa lista es amplia, pero no registra todos los misiles militares, y menos los de corto alcance.\n\nUn meteoro grande produciría una escena parecida: llega mucho más rápido que el sonido y puede estallar en el aire con luz y estruendo. Egal no lo mencionó. La NASA publica una lista de bólidos captados por sensores del Gobierno de Estados Unidos, y para diciembre de 1995 tiene tres. Uno entró sobre Ecuador y otro junto a la Antártida. El tercero, del día 27 a las 12:55 UTC, no lleva coordenadas. La NASA avisa de que la lista no es completa, así que no confirma ni descarta nada.\n\nTambién reentraron restos de satélites y cohetes ese mes, entre ellos el soviético Kosmos 398, el día 10. El catálogo no dice dónde cayeron, y sin la fecha exacta de la explosión no hay con qué compararlos.\n\nLas dolencias son lo más llamativo y lo menos comprobado. Que el ganado huya de un estruendo es normal; que siguiera así dos semanas después es más raro. Años más tarde, la ONU recogió quejas de problemas de piel y de respiración en la costa somalí del Índico, atribuidas a residuos tóxicos abandonados. Es otra zona, y nadie los relacionó con este caso en las fuentes reunidas. Tampoco era un lugar en paz: el 15 de enero, un ataque del gobierno en la ciudad de Burao dejó al menos 59 muertos.\n\nEl documento se ha contado mal. En 2025, el sitio Unredacted lo presentó como el informe de un atentado con bomba que había causado muertos, y puso en boca de Egal la frase «El Estado sigue intacto». En las tres páginas no hay muertos, ni sospechosos, ni esa frase. La palabra «bomb» solo aparece en el título que le puso FBIS.",
+ "whyMatters_en": "Everything known about the event comes from that interview. It was transcribed by FBIS, the U.S. service that monitored foreign broadcasts, which sent it out that same night to military commands and other government offices. The document proves that Egal said these things, not that they happened that way. He was not there: he relays an unpublished report, made by unnamed people, about unnamed witnesses.\n\nHis explanation, the missile, is an inference. He cited no debris, no launch point and no witness who saw a craft. Astronomer Jonathan McDowell's launch catalog lists none in December 1995 from the Horn of Africa, the Arabian Peninsula or Iraq. That list is extensive, but it does not record every military missile, least of all short-range ones.\n\nA large meteor would produce a similar scene: it arrives far faster than sound and can explode in the air with a flash and a boom. Egal did not mention it. NASA publishes a list of fireballs picked up by U.S. government sensors, and it has three for December 1995. One came in over Ecuador and another by Antarctica. The third, on the 27th at 12:55 UTC, has no coordinates. NASA warns that the list is not complete, so it neither confirms nor rules out anything.\n\nDebris from satellites and rockets also reentered that month, including the Soviet Kosmos 398 on the 10th. The catalog does not say where it fell, and without the exact date of the explosion there is nothing to compare it with.\n\nThe ailments are the most striking part and the least verified. Livestock fleeing a loud boom is normal; still doing so two weeks later is stranger. Years afterward the UN collected complaints of skin and breathing problems on Somalia's Indian Ocean coast, attributed to dumped toxic waste. That is a different area, and none of the sources gathered here links them to this case. Nor was the territory at peace: on January 15, a government attack in the city of Burao left at least 59 dead.\n\nThe document has been misreported. In 2025 the website Unredacted presented it as a report on a bombing that had killed people, and had Egal say, \"The state remains intact.\" The three pages contain no deaths, no suspects and no such sentence. The word \"bomb\" appears only in the title FBIS gave it.",
+ "evidence": [
+  "Presentación del programa: explosiones misteriosas «in the remote eastern region of the self-declared Republic of Somaliland», ocurridas al parecer en diciembre y atribuidas a causas que iban «from unidentified flying objects, UFO's, to rocket tests» (p. 9 del cable).",
+  "La comisión: «two doctors, a veteran doctor, and one minister», enviada «almost a fortnight after this thing has taken place», casi dos semanas después (p. 10).",
+  "Síntomas según Egal: «skin rashes», forúnculos, dolores de estómago y «very unusual motions» de estómago; la frase «shedding their outer skin» lleva interrogación del transcriptor (p. 10).",
+  "Testigos, citados por Egal: «they heard no noise», y después «a very, very, very loud explosion» con «the light of the explosion in the air» (p. 10).",
+  "Explicación de Egal: «there must have been a missile fired from somewhere, which has exploded either deliberately over our country or whether it has exploded inadvertently, we can't tell» (p. 10). Sostuvo, sin aportar pruebas, que las potencias lo sabían y callaban: quien lo disparó «is still in the good books of those who know» («sigue gozando del favor de quienes lo saben»).",
+  "El presentador habla de explosiones, en plural; Egal solo describe una (pp. 9 y 10). El documento no da el día ni el nombre del lugar.",
+  "Lista de bólidos de CNEOS (NASA/JPL), diciembre de 1995: día 9 (2,9° S, 79,0° O), día 22 (70,2° S, 73,3° O) y día 27 a las 12:55:01 UTC, sin posición."
+ ],
+ "evidence_en": [
+  "Introduction to the broadcast: mysterious explosions \"in the remote eastern region of the self-declared Republic of Somaliland,\" apparently in December, attributed to causes \"from unidentified flying objects, UFO's, to rocket tests\" (p. 9 of the cable).",
+  "The commission: \"two doctors, a veteran doctor, and one minister,\" who went there \"almost a fortnight after this thing has taken place\" (p. 10).",
+  "Symptoms according to Egal: \"skin rashes,\" boils, stomach aches and \"very unusual\" stomach motions; the phrase \"shedding their outer skin\" carries the transcriber's question mark (p. 10).",
+  "Witnesses, as quoted by Egal: \"they heard no noise,\" and then \"a very, very, very loud explosion\" with \"the light of the explosion in the air\" (p. 10).",
+  "Egal's explanation: \"there must have been a missile fired from somewhere, which has exploded either deliberately over our country or whether it has exploded inadvertently, we can't tell\" (p. 10). He claimed, without offering proof, that the powers knew and kept quiet: whoever fired it \"is still in the good books of those who know.\"",
+  "The presenter speaks of explosions, plural; Egal describes only one (pp. 9 and 10). The document gives neither the day nor the name of the place.",
+  "CNEOS fireball list (NASA/JPL), December 1995: the 9th (2.9° S, 79.0° W), the 22nd (70.2° S, 73.3° W) and the 27th at 12:55:01 UTC, with no position."
+ ],
+ "sources": [
+  {
+   "name": "FBIS (servicio de escucha de emisoras extranjeras de EE. UU.), «Somaliland President Egal Speaks on Mysterious Bomb Blast», transcripción de la BBC del 25 ene 1996; CIA, C00098714",
+   "name_en": "FBIS (U.S. foreign broadcast monitoring service), \"Somaliland President Egal Speaks on Mysterious Bomb Blast,\" transcript of the BBC, January 25, 1996; CIA, C00098714",
+   "url": "https://uapcodex.org/pursue/somaliland-explosions-1995-fbis.pdf",
+   "note": "Fuente primaria, tres páginas. Las citas en español están traducidas del inglés para este caso.",
+   "note_en": "Primary source, three pages."
+  },
+  {
+   "name": "NASA/JPL, Centro de Estudios de Objetos Cercanos a la Tierra (CNEOS), lista de bólidos y bolas de fuego",
+   "name_en": "NASA/JPL, Center for Near Earth Object Studies (CNEOS), fireball and bolide list",
+   "url": "https://cneos.jpl.nasa.gov/fireballs/intro.html",
+   "note": "«No pretende ser una lista completa»: solo recoge los más brillantes. Consultada el 1 de enero de 2027 por su interfaz de datos.",
+   "note_en": "\"Not meant to be a complete list\": it notes only the brightest. Consulted on January 1, 2027, through its data interface."
+  },
+  {
+   "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT): lanzamientos y satélites",
+   "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT): launches and satellites",
+   "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv"
+  },
+  {
+   "name": "Junta de Inmigración y Refugiados de Canadá, «Chronology of Events: April 1995 - January 1997» (Somalia), en Refworld",
+   "name_en": "Immigration and Refugee Board of Canada, \"Chronology of Events: April 1995 - January 1997\" (Somalia), on Refworld",
+   "url": "https://www.refworld.org/reference/countryrep/irbc/1996/en/96335",
+   "note": "Situación política y combates de Burao, 15 de enero de 1996, contra fuerzas opositoras apoyadas por Aidid. No menciona las explosiones del este.",
+   "note_en": "Political situation and the fighting in Burao, January 15, 1996, against opposition forces backed by Aidid. It does not mention the explosions in the east."
+  },
+  {
+   "name": "Naciones Unidas, nota de prensa UNEP/268 sobre los daños del tsunami (2005)",
+   "name_en": "United Nations, press release UNEP/268 on tsunami damage (2005)",
+   "url": "https://press.un.org/en/2005/unep268.doc.htm",
+   "note": "Residuos tóxicos y problemas de salud en Hobyo y Warsheik, en la costa del Índico.",
+   "note_en": "Toxic waste and health problems at Hobyo and Warsheik, on the Indian Ocean coast."
+  },
+  {
+   "name": "Wikipedia, «Muhammad Haji Ibrahim Egal»",
+   "name_en": "Wikipedia, \"Muhammad Haji Ibrahim Egal\"",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Haji_Ibrahim_Egal",
+   "note": "Fechas de sus cargos.",
+   "note_en": "Dates of his offices."
+  },
+  {
+   "name": "Unredacted, «Somaliland President Egal Speaks on Mysterious Bomb Blast» (8 may 2025)",
+   "name_en": "Unredacted, \"Somaliland President Egal Speaks on Mysterious Bomb Blast\" (May 8, 2025)",
+   "url": "https://www.unredacted.info/cia-files/somaliland-president-egal-speaks-on-mysterious-bomb-blast/",
+   "note": "Resumen posterior que contradice el documento: habla de muertos y cita frases que no figuran en él.",
+   "note_en": "Later summary that contradicts the document: it speaks of deaths and quotes sentences that are not in it."
+  }
+ ],
+ "classBasis": {
+  "es": "La única causa que propone una persona con responsabilidad en el caso es la de Mohamed Egal: «tuvo que ser un misil disparado desde algún lugar», que estalló sobre el territorio. Es una deducción suya, apoyada en que los testigos no oyeron nada antes de la explosión. Se le opone que no se recogieron restos, que no se conoce el lanzamiento y que un meteoro daría la misma escena. La presentación de la BBC ya hablaba de pruebas de cohetes. Ninguna de las dos cosas explica las dolencias descritas.",
+  "en": "The only cause put forward by someone with responsibility in the case is Mohamed Egal's: \"there must have been a missile fired from somewhere,\" which exploded over the territory. It is his own inference, based on the witnesses hearing nothing before the blast. Against it, no debris was collected, no launch is known, and a meteor would produce the same scene. The BBC introduction already mentioned rocket tests. Neither idea explains the ailments described.",
+  "source": "FBIS (servicio de escucha de emisoras extranjeras de EE. UU.), «Somaliland President Egal Speaks on Mysterious Bomb Blast», transcripción de la BBC del 25 ene 1996; CIA, C00098714",
+  "source_en": "FBIS (U.S. foreign broadcast monitoring service), \"Somaliland President Egal Speaks on Mysterious Bomb Blast,\" transcript of the BBC, January 25, 1996; CIA, C00098714",
+  "url": "https://uapcodex.org/pursue/somaliland-explosions-1995-fbis.pdf"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

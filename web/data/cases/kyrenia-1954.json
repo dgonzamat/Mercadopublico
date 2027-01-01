@@ -1,0 +1,132 @@
+{
+ "id": "kyrenia-1954",
+ "num": 1009,
+ "name": "Kyrenia · un empleado de embajada ve un cigarro plateado",
+ "name_en": "Kyrenia · an embassy employee sees a silver cigar",
+ "seoTitle": "Kyrenia 1954: el «cigarro gordo» plateado de Chipre",
+ "seoTitle_en": "Kyrenia 1954: the silver \"fat cigar\" of Cyprus",
+ "seoDescription": "En octubre de 1954 un empleado de la embajada de EE. UU. en Damasco vio en Kyrenia, Chipre, un objeto con forma de cigarro. Qué anotó la Fuerza Aérea y qué aviones había.",
+ "seoDescription_en": "In October 1954 an employee of the U.S. embassy in Damascus saw a cigar-shaped object at Kyrenia, Cyprus. What the Air Force wrote down and which aircraft were there.",
+ "year_start": 1954,
+ "country": "XN",
+ "country_name": "Chipre del Norte (territorio en disputa)",
+ "flag": "🌍",
+ "location": {
+  "lat": 35.34,
+  "lng": 33.32,
+  "place": "Kyrenia (en turco, Girne), costa norte de Chipre",
+  "place_en": "Kyrenia (Girne in Turkish), north coast of Cyprus",
+  "precision": "exact"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "avion",
+ "posterior": {
+  "mundano_natural": 0.73,
+  "humana_clasificada": 0.04,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.18
+ },
+ "probability": 21,
+ "summary": "El 20 de octubre de 1954, un empleado de la embajada de Estados Unidos en Damasco que pasaba sus vacaciones en Kyrenia, en la costa norte de Chipre, vio un objeto con forma de «cigarro gordo», de un plateado metálico brillante, sin sonido ni estela. Lo contó al volver, y el informe salió de Siria el 7 de diciembre. Solo quedan unas líneas: no dicen la hora, el rumbo ni cuánto duró. La Fuerza Aérea de EE. UU. pensó en un avión británico; Chipre era colonia del Reino Unido y tenía una base con aviones a reacción.",
+ "summary_en": "On October 20, 1954, an employee of the U.S. embassy in Damascus on vacation at Kyrenia, on the north coast of Cyprus, saw an object shaped like a \"fat cigar,\" bright metallic silver, with no sound and no trail. He told the story on his return, and the report left Syria on December 7. Only a few lines survive: they do not give the time, the heading or how long it lasted. The U.S. Air Force thought of a British aircraft; Cyprus was a British colony and had a base with jet aircraft.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/kyrenia-1954-portada.jpg",
+   "type": "image",
+   "title": "El resumen del informe enviado desde Damasco",
+   "title_en": "The summary of the report sent from Damascus",
+   "description": "Todo lo que se conserva del relato; el nombre del testigo está tachado.",
+   "description_en": "All that survives of the account; the witness's name is blacked out.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/kyrenia-1954-bluebook.pdf",
+   "type": "pdf",
+   "title": "Los papeles del caso en Blue Book: la tarjeta y el resumen",
+   "title_en": "The Blue Book papers on the case: the record card and the summary",
+   "description": "Las dos páginas que se conservan. La primera es la tarjeta de Blue Book, en un formulario impreso en septiembre de 1963, con la conclusión «PROBABLY AIRCRAFT». La segunda es el resumen del informe IR-132-54, fechado el 7 de diciembre de 1954 en la oficina del agregado aéreo en Damasco. El nombre del testigo estaba tachado en la copia original; aquí la tachadura se hizo más ancha.",
+   "description_en": "The two surviving pages. The first is the Blue Book record card, on a form printed in September 1963, with the conclusion \"PROBABLY AIRCRAFT.\" The second is the summary of report IR-132-54, dated December 7, 1954, at the air attaché's office in Damascus. The witness's name was blacked out in the original copy; here the black bar was made wider.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1954-10-8727659-CYPRUS-MEDITTEREANEAN-"
+  }
+ ],
+ "whatHappened": "El miércoles 20 de octubre de 1954, un empleado de la embajada de Estados Unidos en Damasco estaba de vacaciones en Kyrenia, un pueblo con puerto en la costa norte de Chipre. Allí vio en el cielo algo que no supo identificar. Su forma, dijo, era la de un «fat cigar», un cigarro gordo. Era de un color plateado metálico y brillante. No hacía ruido ni dejaba estela.\n\nEso es todo lo que se conserva de su relato. Su nombre está tachado en la copia pública. El papel no dice a qué hora fue, hacia dónde iba el objeto, a qué altura parecía estar, cuánto tiempo lo miró ni si había alguien con él.\n\nDe vuelta en Siria, el hombre se lo contó a un oficial de la oficina del agregado aéreo, el representante de la Fuerza Aérea en la embajada. El informe lleva fecha del 7 de diciembre de 1954, 48 días después. Hoy solo se puede leer un resumen de cinco renglones, con número de registro del centro de inteligencia técnica de la Fuerza Aérea, en Ohio. Termina con una valoración: «Possible aircraft (British)», posible avión británico.\n\nLa idea tenía base. Chipre era entonces una colonia del Reino Unido, y a unos 20 kilómetros de Kyrenia, al otro lado de las montañas, estaba la base aérea de Nicosia. Una relación de las unidades de la Real Fuerza Aérea (RAF) en octubre de 1954 sitúa allí aviones a reacción Meteor, dedicados a remolcar blancos y a entrenar el vuelo con instrumentos. También estaba el 14.º Escuadrón de la fuerza aérea neozelandesa, con cazas Vampire y Meteor. Había además un campo de prácticas de tiro y una escala para aviones de paso.\n\nAños más tarde, alguien resumió el caso en una tarjeta del Proyecto Blue Book, el programa de la Fuerza Aérea sobre ovnis. El formulario se imprimió en septiembre de 1963, así que la tarjeta es, como pronto, casi nueve años posterior al suceso. En el apartado de la conclusión se lee «PROBABLY AIRCRAFT», probablemente un avión. La duración figura como «Not reported», no informada; la hora y el rumbo son tres guiones.\n\nLa tarjeta cambió dos cosas al copiar. El «posible» avión del informe pasó a «probable», sin que se añadiera ningún dato. Y donde el resumen dice que no había «trail», estela, la tarjeta escribió «no tail», sin cola. Quien lea solo la tarjeta imaginará un aparato al que le faltaba la cola; el testigo habló de otra cosa.",
+ "whatHappened_en": "On Wednesday, October 20, 1954, an employee of the U.S. embassy in Damascus was on vacation at Kyrenia, a harbor town on the north coast of Cyprus. There he saw something in the sky he could not identify. Its shape, he said, was that of a \"fat cigar.\" It was a bright metallic silver. It made no sound and left no trail.\n\nThat is all that survives of his account. His name is blacked out in the public copy. The paper does not say what time it was, where the object was heading, how high it seemed to be, how long he watched it or whether anyone was with him.\n\nBack in Syria, the man told an officer in the office of the air attaché, the Air Force's representative at the embassy. The report is dated December 7, 1954, 48 days later. All that can be read today is a five-line summary bearing a file number from the Air Force's technical intelligence center in Ohio. It ends with an assessment: \"Possible aircraft (British).\"\n\nThe idea had some basis. Cyprus was then a British colony, and some 20 kilometers (12 miles) from Kyrenia, on the other side of the mountains, was the Nicosia air base. A listing of Royal Air Force (RAF) units for October 1954 places Meteor jets there, used for towing targets and for instrument flight training. No. 14 Squadron of the New Zealand air force was there too, with Vampire and Meteor fighters. There was also a gunnery practice camp and a staging post for aircraft passing through.\n\nYears later, someone summed up the case on a card for Project Blue Book, the Air Force's UFO program. The form was printed in September 1963, so the card was made nearly nine years after the event at the earliest. The conclusion reads \"PROBABLY AIRCRAFT.\" The duration is given as \"Not reported\"; the time and the course are three dashes.\n\nThe card changed two things in the copying. The \"possible\" aircraft of the report became \"probably,\" with no new information added. And where the summary says there was no \"trail,\" the card says \"no tail.\" Anyone reading only the card will picture a craft with its tail missing; the witness was talking about something else.",
+ "whyMatters": "El caso muestra cómo una observación pierde datos en cada copia. Hubo un relato oral, un informe de Damasco, un resumen en Ohio y una tarjeta hecha casi una década después. De lo que el testigo respondió a las preguntas del oficial, si las hubo, quedan cuatro rasgos: la forma, el color, el silencio y la falta de estela.\n\nLos cuatro admiten un avión. Un fuselaje de metal sin pintar que refleja el sol, visto de lejos y de costado, puede parecer un cigarro si las alas no se distinguen. El ruido se pierde con la distancia, y un avión solo deja estela a cierta altura y con cierta humedad. Pero los mismos rasgos no bastan para probarlo. Nadie comprobó qué voló ese día desde Nicosia, o al menos el resumen no lo dice, y el nombre de ningún avión concreto aparece en los papeles.\n\nTampoco se sabe si el testigo conocía bien los aviones. Su puesto en la embajada no figura, solo que trabajaba en ella. Era un hombre que se tomó la molestia de contarlo a un militar de su propio país, y eso habla de su interés, no de la naturaleza del objeto.\n\nLa fecha ayuda a situarlo. En el otoño de 1954 la prensa europea publicó muchos relatos de platillos y cigarros volantes, sobre todo en Francia, y el testigo pudo haberlos leído. El resumen no dice si fue así. En Yugoslavia, el agregado aéreo de Estados Unidos relacionó por escrito una oleada local de finales de octubre con esa publicidad [[belgrado-1954]].\n\nOtros dos casos de ese mes en el archivo de Blue Book sirven de comparación. El 13 de octubre, en la base de Nouasseur, en Marruecos, un militar que seguía un globo con un teodolito, un instrumento de medida, vio pasar durante 30 segundos un objeto redondo y plateado, también silencioso. Anotó ángulos de altura y de dirección, y quedó como no identificado. El 21 de octubre, un día después de Kyrenia, una tripulación vio cerca de la base inglesa de Heyford un objeto «tubular» con chispas rojas durante dos o tres segundos, y se archivó como meteoro. En los dos hay una duración y un recorrido que permiten razonar. En Kyrenia no hay ninguno de los dos.\n\nKyrenia quedó en 1974 en la parte de la isla que controla Turquía desde su intervención militar. Las autoridades turcochipriotas proclamaron allí un Estado en 1983; el Consejo de Seguridad de la ONU consideró inválida esa declaración y solo Turquía lo reconoce. Nada de eso existía en la fecha del suceso, cuando toda la isla tenía administración británica.",
+ "whyMatters_en": "The case shows how an observation loses information with every copy. There was a spoken account, a report from Damascus, a summary in Ohio and a card made almost a decade later. Of whatever the witness answered to the officer's questions, if there were any, four features remain: the shape, the color, the silence and the lack of a trail.\n\nAll four allow for an airplane. A fuselage of unpainted metal reflecting the sun, seen from far off and from the side, can look like a cigar if the wings cannot be made out. Engine noise fades with distance, and a plane leaves a trail only at certain heights and humidity. But the same features are not enough to prove it. Nobody checked what was flying out of Nicosia that day, or at least the summary does not say so, and no particular aircraft is named in the papers.\n\nNor is it known whether the witness was familiar with aircraft. His job at the embassy is not given, only that he worked there. He was a man who took the trouble to tell a serviceman of his own country about it, which speaks of his interest and not of what the object was.\n\nThe date helps place it. In the fall of 1954 the European press published many stories of flying saucers and cigars, above all in France, and the witness may have read them. The summary does not say whether he had. In Yugoslavia, the U.S. air attaché linked a local wave in late October to that publicity in writing [[belgrado-1954]].\n\nTwo other cases from that month in the Blue Book archive offer a comparison. On October 13, at the Nouasseur base in Morocco, a serviceman tracking a balloon with a theodolite, a measuring instrument, saw a round, silver object pass for 30 seconds, also silent. He noted angles of height and direction, and it was left unidentified. On October 21, a day after Kyrenia, an aircrew near the English base at Heyford saw a \"tubular\" object with red sparks for two or three seconds, and it was filed as a meteor. Both have a duration and a path that can be reasoned about. Kyrenia has neither.\n\nIn 1974 Kyrenia fell within the part of the island that Turkey has controlled since its military intervention. The Turkish Cypriot authorities proclaimed a state there in 1983; the UN Security Council considered that declaration invalid, and only Turkey recognizes the state. None of this existed at the time of the event, when the whole island was under British administration.",
+ "evidence": [
+  "Resumen del informe IR-132-54: «The shape was that of fat cigar. Color of bright metallic silver. No sound, nor trail» («La forma era la de un cigarro gordo. Color plateado metálico brillante. Sin sonido ni estela»; p. 2).",
+  "Testigo: un hombre de la embajada de Estados Unidos en Damasco, de nombre tachado, que estaba de vacaciones en Kyrenia el 20 de octubre de 1954 (p. 2).",
+  "Plazo: el informe de la oficina del agregado aéreo en Damasco es del 7 de diciembre de 1954, 48 días después de la observación (p. 2).",
+  "Valoración original: «Possible aircraft (British)» (p. 2). La tarjeta posterior concluye «PROBABLY AIRCRAFT» y comenta «Possibly British a/c» (p. 1).",
+  "Error de copia: el resumen dice «nor trail» (sin estela) y la tarjeta, «no tail» (sin cola).",
+  "Base de Nicosia en octubre de 1954: una escuadrilla de remolque de blancos y otra de entrenamiento con instrumentos, ambas con Meteor, y el 14.º Escuadrón neozelandés, con Vampire y Meteor (relación de unidades de la RAF, rafweb.org)."
+ ],
+ "evidence_en": [
+  "Summary of report IR-132-54: \"The shape was that of fat cigar. Color of bright metallic silver. No sound, nor trail\" (p. 2).",
+  "Witness: a man from the U.S. embassy in Damascus, name blacked out, who was on vacation at Kyrenia on October 20, 1954 (p. 2).",
+  "Delay: the report from the air attaché's office in Damascus is dated December 7, 1954, 48 days after the sighting (p. 2).",
+  "Original assessment: \"Possible aircraft (British)\" (p. 2). The later card concludes \"PROBABLY AIRCRAFT\" and comments \"Possibly British a/c\" (p. 1).",
+  "Copying error: the summary says \"nor trail\" and the card says \"no tail.\"",
+  "Nicosia air base in October 1954: a target-towing flight and an instrument training flight, both with Meteors, and No. 14 Squadron of New Zealand, with Vampires and Meteors (RAF order of battle, rafweb.org)."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente 1954-10-8727659, «Cyprus (Mediterranean)» (2 páginas)",
+   "name_en": "Project Blue Book, file 1954-10-8727659, \"Cyprus (Mediterranean)\" (2 pages)",
+   "url": "https://archive.org/details/1954-10-8727659-CYPRUS-MEDITTEREANEAN-",
+   "note": "Fuente primaria: la tarjeta y el resumen del informe IR-132-54.",
+   "note_en": "Primary source: the record card and the summary of report IR-132-54."
+  },
+  {
+   "name": "Air of Authority, «Middle East Air Force, October 1954» (relación de unidades de la RAF)",
+   "name_en": "Air of Authority, \"Middle East Air Force, October 1954\" (RAF order of battle)",
+   "url": "https://www.rafweb.org/Members%20Pages/Orders%20of%20Battle/1954/10_Oct/1954_10_MEAF.htm",
+   "note": "Unidades y aviones en Nicosia ese mes.",
+   "note_en": "Units and aircraft at Nicosia that month."
+  },
+  {
+   "name": "Project Blue Book, expediente 1954-10-8727440, «Nouasseur, French Morocco»",
+   "name_en": "Project Blue Book, file 1954-10-8727440, \"Nouasseur, French Morocco\"",
+   "url": "https://archive.org/details/1954-10-8727440-NOUASSEUR-FRENCHMORROCCO",
+   "note": "Caso de comparación, 13 de octubre de 1954.",
+   "note_en": "Comparison case, October 13, 1954."
+  },
+  {
+   "name": "Project Blue Book, expediente 1954-10-8727665, «Heyford, England»",
+   "name_en": "Project Blue Book, file 1954-10-8727665, \"Heyford, England\"",
+   "url": "https://archive.org/details/1954-10-8727665-HEYFORD-ENGLAND",
+   "note": "Caso de comparación, 21 de octubre de 1954.",
+   "note_en": "Comparison case, October 21, 1954."
+  },
+  {
+   "name": "Consejo de Seguridad de la ONU, resolución 541 (1983)",
+   "name_en": "UN Security Council, Resolution 541 (1983)",
+   "url": "https://www.refworld.org/legal/resolution/unsc/1983/en/8954",
+   "note": "Situación jurídica del norte de Chipre.",
+   "note_en": "Legal status of northern Cyprus."
+  }
+ ],
+ "classBasis": {
+  "es": "El informe de Damasco valoró el objeto como «Possible aircraft (British)», y la tarjeta de Blue Book concluye «PROBABLY AIRCRAFT». Un fuselaje plateado, visto de lejos, encaja con la forma y el color, y en Nicosia, a unos 20 kilómetros, había aviones Meteor y Vampire. La identificación es débil: ninguno de los dos papeles nombra un avión ni dice que se consultaran los vuelos de ese día, y faltan la hora, el rumbo y la duración.",
+  "en": "The Damascus report assessed the object as \"Possible aircraft (British),\" and the Blue Book card concludes \"PROBABLY AIRCRAFT.\" A silver fuselage seen from far off fits the shape and color, and there were Meteor and Vampire aircraft at Nicosia, some 20 kilometers (12 miles) away. The identification is weak: neither paper names an aircraft or says that the day's flights were checked, and the time, heading and duration are missing.",
+  "source": "Project Blue Book, expediente 1954-10-8727659, «Cyprus (Mediterranean)» (2 páginas)",
+  "source_en": "Project Blue Book, file 1954-10-8727659, \"Cyprus (Mediterranean)\" (2 pages)",
+  "url": "https://archive.org/details/1954-10-8727659-CYPRUS-MEDITTEREANEAN-"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

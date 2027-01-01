@@ -518,6 +518,11 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "gaza-ofek-13-2023": "no hay copia libre del video ni del lanzamiento (docs/registros.md, tanda 40, 1 ene 2027)",
+  "sukhumi-2008": "Interfax no trae imagen y en la foto de celular solo salió un punto (docs/registros.md, tanda 40, 1 ene 2027)",
+  "tiraspol-1990": "la grabación de Saidakov no aparece y el libro no trae imágenes (docs/registros.md, tanda 40, 1 ene 2027)",
+  "tskhinvali-1989": "la crónica de Respublika no trae imagen del suceso (docs/registros.md, tanda 40, 1 ene 2027)",
+  "vatican-cross-1954": "no se conoce foto; los montajes y dibujos publicados tienen derechos (docs/registros.md, tanda 40, 1 ene 2027)",
   "arun-huellas-yeti-1972": "la única foto hallada es la de McNeely en Oryx (Cambridge), con derechos (22 dic 2026)",
   "bluff-creek-huellas-1958": "la foto de Crew con el molde (Humboldt Times) y las de las huellas tienen derechos; barrido del 24 dic 2026",
   "bodmin-bestia-1995": "el informe del MAFF lleva logotipo y escudo excluidos de la licencia abierta, su figura 3 usa fotos con derechos y las del cráneo son de prensa (23 dic 2026)",

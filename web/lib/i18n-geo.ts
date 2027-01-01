@@ -172,6 +172,16 @@ const COUNTRY_EN: Record<string, string> = {
   Nicaragua: "Nicaragua",
   Namibia: "Namibia",
   "Taiwán": "Taiwan",
+  "Ciudad del Vaticano": "Vatican City",
+  "Palestina": "Palestine",
+  "Kosovo": "Kosovo",
+  "Sahara Occidental": "Western Sahara",
+  "Islas Cook": "Cook Islands",
+  "Somalilandia (territorio en disputa)": "Somaliland (disputed territory)",
+  "Chipre del Norte (territorio en disputa)": "Northern Cyprus (disputed territory)",
+  "Abjasia (territorio en disputa)": "Abkhazia (disputed territory)",
+  "Osetia del Sur (territorio en disputa)": "South Ossetia (disputed territory)",
+  "Transnistria (territorio en disputa)": "Transnistria (disputed territory)",
 };
 
 /** Traduce un country_name del español al inglés; fallback al valor original. */

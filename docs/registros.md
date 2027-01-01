@@ -283,6 +283,15 @@ Se miraron todas las imágenes alojadas y salieron 41 que no eran del caso en 38
 
 Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del suceso: Vins, Cressy, Ilkley (la foto del testigo tiene derechos), Todmorden, Pinuno (las fotos del CCC tienen derechos), Tasmania, Canarias 1976 y West Midlands. Tremonton abre con un detalle del video DVIDS 1023402 (segundo 32,67) en grises y con el contraste realzado, donde se ven los objetos; Washington 1952, con el diario del radar (D266, pág. 3 del extracto). Ata abre con el hallazgo entre ruinas salitreras (foto de Puelma; en Commons, La Noria solo tiene fotos de 1879 a 1910), en la versión del cuerpo desenterrado y sin dibujar los restos.
 
+### Registro (NO re-buscar) · territorios que no son miembros de la ONU, tanda 40 (1 ene 2027)
+
+- **Niue: sin ficha.** Lo único hallado es la explosión de la noche del 2 al 3 de agosto de 2011, atribuida enseguida a un meteoro (RNZ, Space.com), y un bólido reconocido como tal desde el inicio no entra. Se buscó en la web, en la lista de CNEOS, en los índices de texto de ufoscans.com y en los archivos OVNI neozelandeses de archive.org.
+- **Palestina, video de Gaza (29 mar 2023):** sin imagen libre del video ni del lanzamiento. En Commons, `Shavit 2 launch.png` lleva una licencia que no cuadra (fecha de 1961). El mensaje de X con el video ya no es público.
+- **Vaticano, cruz de 1954:** no se conoce foto; los montajes de revistas y los dibujos de los libros de Perego tienen derechos. FSR Case Histories 15 no se consiguió.
+- **Abjasia (Sujumi 2008), Osetia del Sur (Tsjinvali 1989) y Transnistria (Tiraspol 1990):** las fuentes no traen imagen. La cinta de Saidakov no aparece, y las copias en línea del libro de Gershtein no traen la lista de notas.
+- Las cinco abren con recreación en grafito (`tools/ilustraciones/grafito/tanda-40/`). Papers Past no abre desde la nube, así que falta la prensa neozelandesa sobre las Islas Cook (1960).
+- **Índices que sirvieron:** `ufoscans.com/llms-full-N.txt` (texto de Blue Book y del archivo OVNI de la CIA), para buscar por lugar; la búsqueda de texto de archive.org fallaba ese día.
+
 ### Registro (NO re-buscar) · fuentes de la tanda 31 (31 dic 2026)
 
 - **Palermo 1880**: el artículo de Riccò está en *L'Astronomie* VI (1887), pp. 66-68 (archive.org `lastronomierevu00flamgoog`). Sin resultados en *Il Naturalista Siciliano* IV-VI ni en el *Giornale di Scienze Naturali* XVII-XVIII; ADS pide verificación humana y no se consultó.

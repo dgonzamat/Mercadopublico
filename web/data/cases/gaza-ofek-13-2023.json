@@ -1,0 +1,145 @@
+{
+ "id": "gaza-ofek-13-2023",
+ "num": 1013,
+ "name": "Gaza · un video muestra un objeto brillante en la madrugada",
+ "name_en": "Gaza · a video shows a bright object before dawn",
+ "year_start": 2023,
+ "country": "PS",
+ "country_name": "Palestina",
+ "flag": "🇵🇸",
+ "location": {
+  "lat": 31.53,
+  "lng": 34.48,
+  "place": "Norte de la Franja de Gaza, Palestina",
+  "place_en": "Northern Gaza Strip, Palestine",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "espacial",
+ "objectDetail": "cohete_misil",
+ "posterior": {
+  "mundano_natural": 0.96,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.02
+ },
+ "probability": 2,
+ "summary": "La madrugada del 29 de marzo de 2023 circularon en redes sociales fotos y videos de un objeto brillante en el cielo nocturno del norte de Gaza. Quienes los compartían preguntaban qué era. El verificador palestino Tahaqaq consultó a Daoud Tarwa, presidente de la Asociación Palestina de Astronomía, quien respondió que era el lanzamiento del satélite militar israelí Ofek 13 desde la base de Palmachim, a unos 40 kilómetros. El Ministerio de Defensa de Israel anunció el despegue a las 2:10, hora israelí, la 1:10 en Gaza.",
+ "summary_en": "In the early hours of March 29, 2023, photos and videos of a bright object in the night sky over northern Gaza spread on social media. The people sharing them asked what it was. The Palestinian fact-checker Tahaqaq consulted Daoud Tarwa, president of the Palestinian Astronomical Society, who said it was the launch of the Israeli military satellite Ofek 13 from Palmachim air base, about 25 miles away. Israel's Ministry of Defense announced a liftoff at 2:10 a.m. Israeli time, 1:10 a.m. in Gaza.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "En la madrugada del miércoles 29 de marzo de 2023, usuarios de redes sociales compartieron fotos y videos de un objeto brillante en el cielo de la Franja de Gaza. El territorio lo gobernaba de hecho el movimiento Hamás desde 2007. Palestina es Estado observador de la ONU, sin ser miembro. Uno de los videos llevaba un texto corto: aparición de un «cuerpo extraño» en el cielo del norte de Gaza.\n\nLa noticia pasó enseguida a la prensa de Jordania. A las 4:03, el diario digital Assawsana publicó que el objeto luminoso se había visto «alrededor de las tres de la madrugada» y que los usuarios se preguntaban qué era. Citaba ya una respuesta, tomada de medios palestinos y de la agencia Shehab: sería un satélite espía israelí, el Ofek 13, llevado al espacio por un cohete. El portal Al Wakeel repitió lo mismo unas horas después.\n\nEl Ministerio de Defensa de Israel había anunciado ese lanzamiento. Su comunicado dice que el satélite despegó a las 2:10 de ese miércoles desde un campo de pruebas del centro del país, en un cohete Shavit. El diario israelí Ynet añadió que vecinos de la zona contaron que habían oído el cohete. Una emisora de Rishon LeZion, al sur de Tel Aviv, tituló su nota con «el ruido que hizo temblar» el lugar a esa hora, aunque los lectores no coincidieron: uno contestó que lo había oído y varios, que no.\n\nLa hora cambia según el reloj que se use. Israel había adelantado los relojes el 24 de marzo. Las autoridades palestinas aplazaron ese año el cambio hasta el 29 de abril. Por eso las 2:10 de Israel eran la 1:10 en Gaza. Jordania, con horario de verano todo el año, marcaba también las 2:10. El registro de lanzamientos del astrónomo Jonathan McDowell da el equivalente universal: las 23:10 del 28 de marzo.\n\nTahaqaq, un observatorio palestino que comprueba lo que circula en las redes, consultó a Daoud Tarwa, presidente de la Asociación Palestina de Astronomía. Tarwa contestó que lo visto era el Ofek 13, un satélite militar que observa con radar de día y de noche. Dijo que el cohete había salido de la base de Palmachim, al sur de Tel Aviv, a la 1:10, hora palestina. Explicó que esos cohetes suelen lanzarse hacia el mar para proteger a la población si algo falla.\n\nEl verificador buscó una segunda fuente en la web de Makan, la radiotelevisión pública israelí en árabe. Makan confirmaba el cohete y el satélite, y añadía que horas antes se había ordenado desviar hacia el norte los aviones del aeropuerto Ben Gurion. Ese mismo día Tahaqaq publicó su conclusión: calificó lo difundido de «relativamente cierto» y dijo que era un satélite israelí que cruzó el cielo, según Tarwa.",
+ "whatHappened_en": "In the early hours of Wednesday, March 29, 2023, social media users shared photos and videos of a bright object in the sky over the Gaza Strip. The Hamas movement had been the territory's de facto government since 2007. Palestine is a UN observer state, not a member. One of the videos carried a short caption: a \"strange object\" had appeared in the sky of northern Gaza.\n\nThe story quickly reached the press in Jordan. At 4:03 a.m. the news site Assawsana reported that the glowing object had been seen \"around three in the morning\" and that users were asking what it was. It already had an answer, taken from Palestinian media and the Shehab news agency: this was probably an Israeli spy satellite, Ofek 13, carried into space by a rocket. The Al Wakeel news site ran the same account a few hours later.\n\nIsrael's Ministry of Defense had announced that launch. Its press release says the satellite lifted off at 2:10 that Wednesday morning from a test site in the center of the country, on a Shavit rocket. The Israeli newspaper Ynet added that people living nearby reported hearing the rocket. A radio station in Rishon LeZion, south of Tel Aviv, headlined its story with \"the noise that shook\" the area at that hour, although readers disagreed: one replied that they had heard it and several that they had not.\n\nThe time depends on whose clock is used. Israel had moved its clocks forward on March 24. The Palestinian authorities put off the change that year until April 29. So 2:10 in Israel was 1:10 in Gaza. Jordan, which keeps summer time all year, also read 2:10. Astronomer Jonathan McDowell's launch log gives the universal equivalent: 23:10 on March 28.\n\nTahaqaq, a Palestinian observatory that checks what circulates online, consulted Daoud Tarwa, president of the Palestinian Astronomical Society. Tarwa replied that what people had seen was Ofek 13, a military satellite that observes by radar day and night. He said the rocket had left Palmachim air base, south of Tel Aviv, at 1:10 a.m. Palestinian time. He explained that such rockets are usually launched toward the sea to protect the population if something goes wrong.\n\nThe fact-checker looked for a second source on the website of Makan, Israel's public broadcaster in Arabic. Makan confirmed the rocket and the satellite, and added that hours earlier planes at Ben Gurion Airport had been ordered to divert to the north. Tahaqaq published its conclusion that same day: it rated the claim \"relatively true\" and said it was an Israeli satellite crossing the sky, according to Tarwa.",
+ "whyMatters": "La explicación se apoya en datos que se pueden comprobar por separado. Hay un despegue anunciado por quien lo hizo, con hora y lugar, y registrado en un catálogo independiente. También cuadra la distancia: Palmachim está en la costa, a unos 40 kilómetros del norte de Gaza, según un cálculo hecho para este caso con las coordenadas de los dos lugares. Un cohete que sube a esa distancia, de noche, se ve a simple vista.\n\nEl rumbo ayuda a entender la escena. Lo habitual es lanzar hacia el este para aprovechar el giro de la Tierra. Israel lanza hacia el oeste, sobre el Mediterráneo, para que las etapas gastadas no caigan en zonas pobladas ni se sobrevuele a los vecinos. Quien miraba desde la costa de Gaza tenía el despegue al norte y el vuelo sobre el mar.\n\nLa luz tuvo que ser la del propio motor. En otros lanzamientos, el Sol ilumina los gases a gran altura y dibuja abanicos o espirales, como en el cohete chino visto desde el norte de Chile [[norte-chile-cohete-2026]]. Aquí no era posible al comienzo del vuelo. A la 1:10 el Sol estaba unos 50 grados por debajo del horizonte de Gaza, según un cálculo con la fecha, la hora y el lugar, y la sombra de la Tierra cubría todo el ascenso.\n\nLa prensa jordana habló de las tres, unos 50 minutos después del despegue en el reloj de ese país. Esa hora llega tarde: uno de los videos ya estaba publicado en la red X a las 2:33 de Jordania, 23 minutos después del despegue. Queda un punto sin cerrar, el video mismo. Las notas no nombran a quien lo grabó ni el lugar exacto, y el artículo de Tahaqaq no describe un análisis de las imágenes: se basa en la coincidencia con el lanzamiento y en el criterio de Tarwa.\n\nEl suceso no fue único en la región. El 18 de diciembre de 2026, una prueba de un motor de cohete en el centro de Israel dejó una estela que se vio desde Chipre y Líbano y despertó preguntas e inquietud; el Ministerio de Defensa aclaró que era un ensayo previsto. En Gaza la pregunta tuvo respuesta en cuestión de horas: la dieron medios palestinos y la confirmó un astrónomo palestino.",
+ "whyMatters_en": "The explanation rests on facts that can be checked separately. There is a liftoff announced by those who carried it out, with a time and a place, and recorded in an independent catalog. The distance fits too: Palmachim is on the coast, about 25 miles from northern Gaza, by a calculation made for this case from the coordinates of the two places. A rocket climbing at that distance, at night, is visible to the naked eye.\n\nThe direction helps make sense of the scene. Rockets usually launch eastward to take advantage of the Earth's rotation. Israel launches westward, over the Mediterranean, so that spent stages do not fall on populated areas and the rocket does not fly over its neighbors. Anyone watching from the Gaza coast had the liftoff to the north and the flight out over the sea.\n\nThe light had to come from the engine itself. In other launches the Sun lights up the exhaust at great height and draws fans or spirals, as with the Chinese rocket seen from northern Chile [[norte-chile-cohete-2026]]. That was not possible here early in the flight. At 1:10 a.m. the Sun was about 50 degrees below Gaza's horizon, by a calculation from the date, time and place, and the Earth's shadow covered the whole climb.\n\nThe Jordanian press said three o'clock, about 50 minutes after liftoff by that country's clocks. That is too late: one of the videos was already on X at 2:33 a.m. Jordanian time, 23 minutes after liftoff. One point remains open, the video itself. The reports do not name the person who filmed it or the exact spot, and Tahaqaq's article does not describe an analysis of the footage: it relies on the match with the launch and on Tarwa's judgment.\n\nThis was not the only such event in the region. On December 18, 2026, a rocket engine test in central Israel left a trail that was seen from Cyprus and Lebanon and raised questions and concern; the Ministry of Defense explained that it was a planned test. In Gaza the question was answered within hours: Palestinian media gave the explanation and a Palestinian astronomer confirmed it.",
+ "evidence": [
+  "Lo que circuló: «ظهور جسم غريب في سماء شمال قطاع غزة» («aparición de un cuerpo extraño en el cielo del norte de la Franja de Gaza»), según el texto que comprobó Tahaqaq (29 mar 2023).",
+  "Identificación: Daoud Tarwa, presidente de la Asociación Palestina de Astronomía, dijo a Tahaqaq que era el Ofek 13, lanzado desde Palmachim a la 1:10, hora local palestina. El observatorio calificó el contenido de «relativamente cierto». Tarwa dijo también que el rumbo al mar se ajusta al giro de la Tierra; en realidad va en contra, como explica NASASpaceflight.",
+  "Comunicado del Ministerio de Defensa de Israel: el Ofek 13 se lanzó «at 02:10 IST today (Wednesday)» («a las 2:10, hora de Israel, hoy miércoles») desde un campo de pruebas del centro de Israel, con un cohete Shavit.",
+  "Catálogo GCAT de Jonathan McDowell: lanzamiento 2023-044, Shavit 2, 28 de marzo de 2023 a las 23:10 UTC, desde Palmachim; órbita inclinada 139,2 grados, contraria al giro de la Tierra.",
+  "Horas: la base de zonas horarias de IANA fija el inicio del horario de verano palestino de 2023 en el 29 de abril. Assawsana, de Jordania, sitúa el objeto «alrededor de las tres de la madrugada» en una nota publicada a las 4:03. Pero la cuenta @NEWS24_KW publicó el video en X a las 23:33 UTC (1:33 en Gaza), según el identificador del mensaje que reproduce Al Wakeel.",
+  "Vuelo: la primera etapa del Shavit 2 funciona 55 segundos y la segunda llega a 110 km de altura; la trayectoria va al oeste, sobre el Mediterráneo (NASASpaceflight, mar 2023).",
+  "Testigos del otro lado: Ynet recoge que vecinos de la zona del lanzamiento, en Israel, oyeron el cohete."
+ ],
+ "evidence_en": [
+  "What circulated: \"ظهور جسم غريب في سماء شمال قطاع غزة\" (\"a strange object appears in the sky of the northern Gaza Strip\"), according to the caption Tahaqaq checked (March 29, 2023).",
+  "Identification: Daoud Tarwa, president of the Palestinian Astronomical Society, told Tahaqaq it was Ofek 13, launched from Palmachim at 1:10 a.m. Palestinian local time. The observatory rated the content \"relatively true.\" Tarwa also said the seaward course suits the Earth's rotation; in fact it runs against it, as NASASpaceflight explains.",
+  "Press release from Israel's Ministry of Defense: Ofek 13 was launched \"at 02:10 IST today (Wednesday)\" from a test site in central Israel, on a Shavit rocket.",
+  "Jonathan McDowell's GCAT catalog: launch 2023-044, Shavit 2, March 28, 2023, at 23:10 UTC, from Palmachim; orbit inclined 139.2 degrees, against the Earth's rotation.",
+  "Times: the IANA time zone database sets the start of Palestinian summer time in 2023 at April 29. Assawsana, in Jordan, places the object \"around three in the morning\" in a story published at 4:03 a.m. But the account @NEWS24_KW posted the video on X at 23:33 UTC (1:33 a.m. in Gaza), according to the ID of the post embedded by Al Wakeel.",
+  "Flight: the Shavit 2 first stage burns for 55 seconds and the second reaches an altitude of 110 km (68 miles); the path runs west over the Mediterranean (NASASpaceflight, March 2023).",
+  "Witnesses on the other side: Ynet reports that people living near the launch site, in Israel, heard the rocket."
+ ],
+ "sources": [
+  {
+   "name": "Tahaqaq, Observatorio Palestino de Verificación, «Un satélite cruza el cielo de Palestina la noche pasada» (en árabe, 29 mar 2023)",
+   "name_en": "Tahaqaq, the Palestinian fact-checking observatory, \"A satellite crosses the sky of Palestine last night\" (in Arabic, March 29, 2023)",
+   "url": "https://tahaqaq.ps/factcheck/8371/",
+   "note": "Fuente de la identificación. Cita a Daoud Tarwa (داوود طروة) y a la emisora Makan. Las citas están traducidas del árabe para este caso.",
+   "note_en": "Source of the identification. It quotes Daoud Tarwa (داوود طروة) and the broadcaster Makan. Quotations were translated from the Arabic for this case."
+  },
+  {
+   "name": "Ministerio de Defensa de Israel, comunicado sobre el lanzamiento del Ofek 13 (en inglés, 29 mar 2023)",
+   "name_en": "Israel Ministry of Defense, press release on the Ofek 13 launch (March 29, 2023)",
+   "url": "https://mod.gov.il/en/press-releases/press-room/imod-and-iai-successfully-launched-the-ofek-13-satellite-which-has-begun-to-orbit-into-space"
+  },
+  {
+   "name": "Assawsana (Jordania), «Un cuerpo extraño en el cielo de Palestina: ¿qué ocurre?» (en árabe, 29 mar 2023, 4:03)",
+   "name_en": "Assawsana (Jordan), \"A strange object in the sky of Palestine: what is the story?\" (in Arabic, March 29, 2023, 4:03 a.m.)",
+   "url": "https://www.assawsana.com/article/587215"
+  },
+  {
+   "name": "Al Wakeel (Jordania), «Video: aparición de un cuerpo extraño en el cielo de Palestina» (en árabe, 29 mar 2023)",
+   "name_en": "Al Wakeel (Jordan), \"Video: a strange object appears in the sky of Palestine\" (in Arabic, March 29, 2023)",
+   "url": "https://www.alwakeelnews.com/Section_23/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B8%D9%87%D9%88%D8%B1-%D8%AC%D8%B3%D9%85-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%81%D9%8A-%D8%B3%D9%85%D8%A7%D8%A1-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86_624669"
+  },
+  {
+   "name": "Ynet, «Israel lanzó al espacio el satélite Ofek 13» (en hebreo, 29 mar 2023)",
+   "name_en": "Ynet, \"Israel launched the Ofek 13 satellite into space\" (in Hebrew, March 29, 2023)",
+   "url": "https://www.ynet.co.il/news/article/skowdezb3"
+  },
+  {
+   "name": "BE106, Rishon LeZion, nota sobre el ruido de las 2:10 (en hebreo, 29 mar 2023)",
+   "name_en": "BE106, Rishon LeZion, story on the 2:10 a.m. noise (in Hebrew, March 29, 2023)",
+   "url": "https://www.be106.net/231/67261"
+  },
+  {
+   "name": "NASASpaceflight, «Israeli Shavit-2 successfully launches Ofek 13 military satellite» (mar 2023)",
+   "name_en": "NASASpaceflight, \"Israeli Shavit-2 successfully launches Ofek 13 military satellite\" (March 2023)",
+   "url": "https://www.nasaspaceflight.com/2023/03/ofek-13/",
+   "note": "Rumbo hacia el oeste y funcionamiento de las etapas.",
+   "note_en": "Westward course and how the stages work."
+  },
+  {
+   "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), lista de lanzamientos",
+   "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), launch list",
+   "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv"
+  },
+  {
+   "name": "IANA, base de datos de zonas horarias, archivo de Asia",
+   "name_en": "IANA, Time Zone Database, Asia file",
+   "url": "https://data.iana.org/time-zones/tzdb/asia",
+   "note": "Cambios de hora de 2023 en Palestina, Israel y Jordania.",
+   "note_en": "2023 clock changes in Palestine, Israel and Jordan."
+  },
+  {
+   "name": "Sigmalive, «Israeli missile test visible across Cyprus and Lebanon» (18 dic 2026)",
+   "name_en": "Sigmalive, \"Israeli missile test visible across Cyprus and Lebanon\" (December 18, 2026)",
+   "url": "https://en.sigmalive.com/israeli-missile-test-visible-across-cyprus-and-lebanon/"
+  },
+  {
+   "name": "Naciones Unidas, «Non-member States»; y OCHA, «Gaza Strip: the humanitarian impact of 15 years of the blockade» (jun 2022)",
+   "name_en": "United Nations, \"Non-member States\"; and OCHA, \"Gaza Strip: the humanitarian impact of 15 years of the blockade\" (June 2022)",
+   "url": "https://www.ochaopt.org/content/gaza-strip-humanitarian-impact-15-years-blockade-june-2022",
+   "note": "Situación del territorio. La condición de observador de Palestina figura en un.org/en/about-us/non-member-states.",
+   "note_en": "Status of the territory. Palestine's observer status is listed at un.org/en/about-us/non-member-states."
+  }
+ ],
+ "classBasis": {
+  "es": "Daoud Tarwa, presidente de la Asociación Palestina de Astronomía, dijo al verificador palestino Tahaqaq que lo visto era el satélite Ofek 13 en su cohete, lanzado desde Palmachim a la 1:10, hora palestina. El comunicado israelí da la misma hora en su huso, las 2:10, y el catálogo GCAT la registra como las 23:10 UTC del día 28. Uno de los videos ya estaba publicado en X 23 minutos después, así que la hora de la prensa jordana, alrededor de las tres, llega tarde. En contra pesa que Tahaqaq no describe un análisis del video ni nombra a quien lo grabó.",
+  "en": "Daoud Tarwa, president of the Palestinian Astronomical Society, told the Palestinian fact-checker Tahaqaq that what people saw was the Ofek 13 satellite on its rocket, launched from Palmachim at 1:10 a.m. Palestinian time. The Israeli press release gives the same moment on its own clock, 2:10 a.m., and the GCAT catalog records it as 23:10 UTC on the 28th. One of the videos was already on X 23 minutes later, so the Jordanian press's time, around three o'clock, is too late. Against it, Tahaqaq does not describe an analysis of the video or name the person who filmed it.",
+  "source": "Tahaqaq, Observatorio Palestino de Verificación, «Un satélite cruza el cielo de Palestina la noche pasada» (en árabe, 29 mar 2023)",
+  "source_en": "Tahaqaq, the Palestinian fact-checking observatory, \"A satellite crosses the sky of Palestine last night\" (in Arabic, March 29, 2023)",
+  "url": "https://tahaqaq.ps/factcheck/8371/"
+ },
+ "evidenceReviewed": "2027-01-01",
+ "documents": [
+  {
+   "src": "/pursue/gaza-ofek-13-2023-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La luz vista desde la costa de Gaza, de madrugada",
+   "title_en": "Recreation · The light seen from the Gaza coast before dawn",
+   "description": "La foto de base es del puerto de Gaza en 2014, al atardecer. No se sabe desde dónde se grabó el video.",
+   "description_en": "The base photo shows Gaza's port in 2014, at sunset. Where the video was filmed is not known.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Ramez Habboub, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Ramez Habboub, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Beacon_port_Gaza_City.jpg"
+  }
+ ]
+}

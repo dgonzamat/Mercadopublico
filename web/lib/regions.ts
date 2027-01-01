@@ -47,6 +47,12 @@ export const REGION_LABELS: Record<Region, { es: string; en: string }> = {
  *
  * Por eso la completitud ya no depende de acordarse: `audit-consistency.mjs`
  * E35 falla el build si un caso trae un país que esta tabla no conoce.
+ *
+ * Territorios en disputa sin código ISO: llevan uno propio del rango «X?» que la
+ * norma reserva a los usuarios, para no sumarlos al Estado vecino ni perderlos
+ * en /cobertura: XA Abjasia, XN Chipre del Norte, XO Osetia del Sur, XS
+ * Somalilandia, XT Transnistria (1 ene 2027). Van con globo, no con bandera. XK,
+ * de Kosovo, es de uso común y tiene bandera. El JSON-LD publica su nombre.
  */
 const COUNTRY_REGION: Record<string, Region> = {
   // Norteamérica
@@ -63,8 +69,10 @@ const COUNTRY_REGION: Record<string, Region> = {
   NO: "europa", SE: "europa", DE: "europa", NL: "europa", PT: "europa", IE: "europa",
   PL: "europa", CH: "europa", AT: "europa", DK: "europa", FI: "europa", GG: "europa",
   GR: "europa", RO: "europa", UA: "europa", IS: "europa", BG: "europa", HU: "europa", RS: "europa", MD: "europa",
+  VA: "europa", XK: "europa", XT: "europa",
   // Asia (incluye Rusia/Eurasia)
   RU: "asia", IN: "asia", NP: "asia", PK: "asia", PH: "asia", JP: "asia", CN: "asia", KR: "asia", ID: "asia", TH: "asia",
+  XA: "asia", XO: "asia",
   SU: "asia", KZ: "asia", AF: "asia", VN: "asia", MY: "asia", KP: "asia", TW: "asia", LA: "asia", MM: "asia", BN: "asia", HK: "asia", UZ: "asia", BD: "asia", GE: "asia",
   // Medio Oriente
   IR: "medio-oriente", TR: "medio-oriente", IL: "medio-oriente", SA: "medio-oriente",
@@ -73,10 +81,13 @@ const COUNTRY_REGION: Record<string, Region> = {
   SY: "medio-oriente",
   LB: "medio-oriente",
   CY: "medio-oriente",
+  PS: "medio-oriente", XN: "medio-oriente",
   // Oceanía
   AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania",
+  CK: "oceania",
   // África
   DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa",
+  EH: "africa", XS: "africa",
   TZ: "africa", MG: "africa", SO: "africa", RW: "africa",
 };
 

@@ -2606,3 +2606,31 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| cook-islands-1960 | omisión | MEDIA: faltaba otra reentrada en el GCAT, la etapa S00056 (23 sep, 13:45 UTC con duda), unas 20 horas antes | no |
+| kyrenia-1954 | cifra/hora | MEDIA: «al menos nueve años» entre el suceso y la tarjeta; son 8 años y 11 meses como mínimo | no |
+| kyrenia-1954 | atribución | BAJA: «semanas después»: solo consta la fecha del informe, no la del relato | no |
+| villa-cisneros-1968 | omisión | ALTA: Arturo estaba a menos de dos grados cuando el comandante vio la luz brillante (p. 9); bajó la parte convencional del reparto de 0,74 a 0,68 | no |
+| villa-cisneros-1968 | omisión | MEDIA: «sobre la vertical del avión» (p. 11), «siempre con la misma posición» (p. 9), y los colores y distancias de la p. 8 | no |
+| villa-cisneros-1968 | atribución | MEDIA: el capitán médico había hecho estudios de astronomía, no era «aficionado»; Borraz sí propuso estrellas para tierra | no |
+| vatican-cross-1954 | atribución | MEDIA: el artículo de FSR reproduce material del libro de 1957; «la mayoría» de los acompañantes eran «molte persone» | no |
+| vatican-cross-1954 | omisión | MEDIA: Russo no pudo subir a la terraza; faltaban las formaciones del día 12 y los 1.400 km/h sin referencia | no |
+| decani-fresco-1350 | omisión | MEDIA: origen de las franjas negras de la imagen y del crédito a BLAGO; la revista francesa Spoutnik | no |
+| gaza-ofek-13-2023 | cifra/hora | ALTA: la hora figuraba como punto abierto; el identificador del mensaje en X lo fecha a las 23:33 UTC, 23 minutos tras el despegue | no |
+| gaza-ofek-13-2023 | atribución | MEDIA: la ficha daba un motivo del «relativamente cierto» que Tahaqaq no da | no |
+| somaliland-explosions-1995 | ausencia | MEDIA: «nadie había buscado restos»: la comisión dijo que no tuvo medios ni tiempo de revisar todo el terreno (p. 10) | no |
+| somaliland-explosions-1995 | omisión | MEDIA: Egal sostuvo que las potencias lo sabían y callaban (p. 10); aviso de derechos de la última página | no |
+| sukhumi-2008 | atribución | MEDIA: «la pregunta que corría por la ciudad» no está en Interfax; la agencia Sputnik solo da el misil de 2017 como posible | no |
+| tskhinvali-1989 | nombre | MEDIA: Yuli Platov, no Yuri | no |
+| tskhinvali-1989 | omisión | MEDIA: cohete meteorológico desde Kapustin Yar el 12 jul, 16:28 UTC (GCAT 1989-W184) | no |
+| tiraspol-1990 | ausencia | MEDIA: «ninguna de las fuentes menciona a Venus» era falso: el libro la nombra en otros capítulos | no |
+| tiraspol-1990 | omisión | MEDIA: a Saidakov lo mataron en 1998; la calle 25 de Octubre es la dirección del objeto, no el lugar del testigo | no |
+| cook-islands-1960 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| kyrenia-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| villa-cisneros-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| vatican-cross-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| decani-fresco-1350 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| gaza-ofek-13-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| somaliland-explosions-1995 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| sukhumi-2008 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| tskhinvali-1989 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| tiraspol-1990 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
