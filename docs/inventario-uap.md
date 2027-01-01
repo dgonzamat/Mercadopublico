@@ -368,3 +368,1159 @@ Las fichas reciben su número al publicarse, así que se citan por id. En `main`
 - **39 (publicada):** AG, DM, GD, KN, LC, LI, MC, SM.
 
 Fuera de los 78 miembros de la ONU, las tandas 40, 41, 42 y 43 publicaron 39 territorios y Estados no miembros (fichas 985-1012 y 1022-1032). Quedaron sin ficha por falta de fuente Niue, Anguila, San Bartolomé, Mayotte, Wallis y Futuna, Tokelau y Pitcairn; el detalle está en `docs/registros.md`.
+
+## Cronología de Eberhart (1 ene 2027)
+
+Pedido del dueño (1 ene 2027): recorrer entera la cronología de George Eberhart, *UFOs and Intelligence* (edición del 13 mar 2026, `https://archive.org/details/ufosand-intelligence`), filtrar por las políticas del corpus y traer aquí los casos que las cumplen, ordenados por país.
+
+**Resultado: 805 casos de 84 países y territorios**, más los del mar y los de lugar no revelado, que cuentan aparte en la tabla. Salen de 10.499 entradas. Tras quitar lo que no es un avistamiento, las oleadas y los casos con ficha, y juntar las entradas del mismo suceso, quedaron 2654 casos sin ficha fuera de Estados Unidos.
+
+| Motivo por el que no entran | Casos |
+|---|---|
+| Solo citan libros o textos muy posteriores al suceso | 979 |
+| Citan prensa, una revista o un expediente de la época, sin enlace al original o por medio de una transcripción | 488 |
+| La fuente está en un sitio que no abre desde el contenedor (newspapers.com, HathiTrust, etc.) | 162 |
+| Muy poca información, anteriores a 1700 o sin suceso real | 173 |
+| Meteoros | 26 |
+| Solo figuran en bases de relatos sin investigar (NUFORC y similares) | 21 |
+
+**Cómo leerlo.** El número E identifica la entrada; la página del PDF, la fuente y el enlace están en [`inventario-eberhart.csv`](inventario-eberhart.csv). «Cumple» quiere decir que hay un enlace que responde a un documento oficial, a prensa o a una revista fechados hasta dos años después del suceso. **Lo decidió un programa por el tipo y la fecha de la fuente; no es una verificación del caso.** Solo en los cien primeros se comprobó que el texto de la fuente nombra a los testigos o el lugar, o se miró la página si era un escaneo; aun así nadie ha leído todavía cada expediente entero. En cinco de los cien la comprobación quedó a medias: E3496 (escaneo sin texto legible), E8377, E7712 y E7637 (coinciden pocas palabras) y E2209 (página de los Archivos Nacionales de EE. UU. sin leer el documento). La cronología tiene errores: todo dato se coteja en la fuente antes de redactar.
+
+**Estados Unidos no está en la lista**: quedan unos 3.450 casos separados solo de forma automática, y es el país con más fichas. Nauru, Timor Oriental, Esuatini, Niue, Mayotte, Wallis y Futuna, Tokelau, Pitcairn, Anguila y San Bartolomé no tienen ninguna entrada.
+
+**Enlaces de la cronología que han cambiado de sitio** (1 ene 2027): en `files.afu.se` hay que quitar `afudocs/` de la ruta; los números de *Flying Saucer Review* de ignaciodarnaude.com llevan a la portada y están en `archive.org/details/the-flying-saucer-review-ultimate-collection`; los del *MUFON UFO Journal* de projectaquarius.mufon.com, en `MUFON_UFO_Journal_-_Skylook`; y los de cia.gov, en `CIAUFO`. Responden con código 200 aunque no sirvan el documento, así que el código no basta. Antes de enlazar un expediente hay que mirar si deja leer datos personales.
+
+### Casos por país
+
+| País | Casos | En los cien primeros |
+|---|---|---|
+| Afganistán | 1 | 1 |
+| Alemania | 17 | 3 |
+| Antártida | 2 | 1 |
+| Antigua Yugoslavia | 1 | — |
+| Arabia Saudita | 1 | — |
+| Argelia | 1 | — |
+| Argentina | 40 | 12 |
+| Australia | 61 | 9 |
+| Austria | 4 | 1 |
+| Bahamas | 1 | — |
+| Barbados | 1 | 1 |
+| Bélgica | 13 | — |
+| Bermudas | 2 | — |
+| Bolivia | 4 | 1 |
+| Bosnia y Herzegovina | 1 | — |
+| Brasil | 42 | 11 |
+| Canadá | 120 | 6 |
+| Chequia | 1 | 1 |
+| Chile | 6 | 2 |
+| China | 7 | 5 |
+| Colombia | 5 | 1 |
+| Corea del Norte | 1 | 1 |
+| Corea del Sur | 2 | 2 |
+| Costa Rica | 1 | — |
+| Costa de Marfil | 1 | — |
+| Cuba | 1 | — |
+| Dinamarca | 7 | 1 |
+| Egipto | 2 | 1 |
+| Emiratos Árabes Unidos | 1 | — |
+| Eslovenia | 2 | — |
+| España | 20 | 1 |
+| Filipinas | 1 | — |
+| Finlandia | 7 | — |
+| Francia | 39 | 1 |
+| Gabón | 1 | — |
+| Granada | 1 | — |
+| Grecia | 2 | 1 |
+| Guatemala | 1 | — |
+| Guernesey | 1 | — |
+| Haití | 1 | 1 |
+| Hungría | 3 | — |
+| India | 3 | 2 |
+| Indonesia | 4 | 1 |
+| Irán | 4 | — |
+| Irlanda | 2 | — |
+| Islandia | 1 | 1 |
+| Islas Salomón | 1 | — |
+| Italia | 35 | 4 |
+| Japón | 11 | 3 |
+| Kazajistán | 1 | — |
+| Lituania | 2 | 1 |
+| Madagascar | 1 | — |
+| Malasia | 2 | — |
+| Marruecos | 1 | — |
+| México | 7 | — |
+| Nepal | 1 | — |
+| Noruega | 8 | 1 |
+| Nueva Zelanda | 29 | — |
+| Países Bajos | 2 | 2 |
+| Pakistán | 1 | — |
+| Panamá | 1 | — |
+| Papúa Nueva Guinea | 2 | — |
+| Perú | 4 | — |
+| Polonia | 5 | — |
+| Portugal | 6 | 2 |
+| Puerto Rico | 8 | — |
+| Reino Unido | 133 | 4 |
+| Reunión | 1 | — |
+| Rumania | 1 | — |
+| Rusia | 9 | 5 |
+| Siria | 1 | — |
+| Sri Lanka | 1 | — |
+| Sudáfrica | 12 | 3 |
+| Suecia | 21 | 2 |
+| Suiza | 3 | — |
+| Tailandia | 3 | 1 |
+| Taiwán | 1 | — |
+| Turquía | 7 | 1 |
+| Ucrania | 3 | — |
+| Uruguay | 6 | — |
+| Venezuela | 16 | 1 |
+| Vietnam | 1 | 1 |
+| Yemen | 1 | 1 |
+| Zimbabue | 2 | — |
+| En el mar | 10 | — |
+| Lugar no revelado | 5 | — |
+
+### Los cien primeros, por país
+
+La tanda indica el orden propuesto, de diez en diez: primero los países extensos con menos fichas; después, radar y aviación en países poco cubiertos. El tier se decide al redactar. «—» quiere decir que la cronología no da explicación.
+
+| E | País | Fecha | Lugar | Suceso | Explicación conocida | Fuente | Tanda |
+|---|---|---|---|---|---|---|---|
+| E3284 | Afganistán | 24 ene 1955 | Takala, Baghlan | El agregado aéreo de EE. UU. transmite el «aterrizaje de un platillo» | — | [Blue Book](https://archive.org/details/1956-01-7340421-Afghanistan/page/n2/mode/1up) | 6 |
+| E1958 | Alemania | 17 jun 1950 | Haselbach, Turingia | Oskar Linke y su hija dicen haber visto un disco en el suelo y dos figuras | — | [Journal of UFO History](https://files.afu.se/Downloads/Magazines/United%20States/Journal%20of%20UFO%20History%20%28Richard%20Hall%29/Journal%20of%20UFO%20History%20-%20Vol%202%20No%203.pdf) | 8 |
+| E872 | Alemania | 26 may 1943 | Cerca de Essen | La tripulación de un bombardero Halifax ve un cilindro plateado y dorado | — | [BUFORA](https://www.bufora.org.uk/_files/ugd/4719c2_2550d9d953ee4167b9a7d714644511db.pdf) | 8 |
+| E4429 | Alemania | 26 mar 1962 | Base de Ramstein | El capitán J. M. Lowery ve un objeto fino y cilíndrico muy veloz; consta como no identificado | — | [documento oficial, Black Vault](https://www.theblackvault.com/documentarchive/project-blue-book-ramstein-air-force-base-ufo-encounter-march-26-1962-unidentified/) | 8 |
+| E4457 | Antártida | 7 jun 1962 | Estación Hallett | Una luz muy brillante vista desde la base; figura en los expedientes de la Fuerza Aérea | Júpiter, según Blue Book; discutido | [documentos en NICAP](http://www.nicap.org/docs2/1962-06-07%20Hallett%20Station.pdf) | 10 |
+| E4222 | Argentina | 3 jul 1960 | Villa General Belgrano, Córdoba | El capitán Hugo Niotti, de la Fuerza Aérea, fotografía un objeto oscuro junto al camino | Discutida: se ha propuesto una mancha de la película (lista de países grandes, n.º 9) | [CUFOS](https://cufos.org/PDFs/CUFOS_Associate_Newsletter/AN1_8.pdf) | 1 |
+| E4448 | Argentina | 22 may 1962 | Base Comandante Espora, Bahía Blanca | Una formación de aviones navales y la torre ven varios objetos durante 35 minutos | — | [UFO Investigator](https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/018%20OCT-NOV%201962.pdf) | 1 |
+| E4444 | Argentina | 13 may 1962 | Ruta de Bahía Blanca a Jacinto Aráuz, La Pampa | Tres camioneros ven una hilera de luces en un campo que se eleva al acercarse | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201963%2007%2000%20-%20July.pdf) | 2 |
+| E5648 | Argentina | 6 jun 1968 | Aeropuerto de Punta Arenas | El comandante Tiviroli, su copiloto y 18 pasajeros de un Avro de Aerolíneas Argentinas ven un objeto durante 5 minutos | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201968%2005%2000%20-%20May-June.pdf) | 2 |
+| E5679 | Argentina | 22 jul 1968 | Mendoza | La enfermera Adela Casalvieri dice haber visto un objeto y figuras en el patio del hospital | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/83.FSR.pdf) | 3 |
+| E7093 | Argentina | 13 feb 1978 | San Justo, Santa Fe | A dos hombres se les detiene el auto ante una luz blanca y ven una figura alta | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201978%2004%20-%20no%20105.pdf) | 3 |
+| E7745 | Argentina | 3 abr 1981 | Santa Rosa, La Pampa | Unas 50 personas ven un objeto sobre la Escuela Agrotécnica | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201981%2005%20-%20no%20142.pdf) | 3 |
+| E7268 | Argentina | 23 sep 1978 | Sur de Bahía Blanca | Los corredores Acevedo y Moya dicen que su auto fue elevado durante un rally | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201978%2011%20-%20no%20112.pdf) | 9 |
+| E4611 | Argentina | 12 nov 1963 | A bordo del ARA Punta Médanos | La tripulación ve un objeto grande por la popa; se alteran los instrumentos | — | [UFO Investigator](https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/028%20AUG-SEPT%201965.pdf) | 9 |
+| E6681 | Argentina | 14 jul 1976 | Aeropuerto de Viedma, Río Negro | Dos luces hacen maniobras durante dos horas sobre el aeropuerto | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201976%2008%20-%20no%2088.pdf) | 9 |
+| E5628 | Argentina | principios may 1968 | Chascomús | El matrimonio Vidal dice haber aparecido en México tras una niebla | Invención, según reconoció en 1998 el cineasta Aníbal Uset | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201968%2009%2000%20-%20September-October.pdf) | 9 |
+| E5653 | Argentina | 14 jun 1968 | Villa Carlos Paz, Córdoba | María Elodia Pretzel dice haber visto una figura luminosa en el motel familiar | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/150.FSR.pdf) | 9 |
+| E2767 | Australia | 10 may 1953 | Mackay, Queensland | El capitán B. L. Jones y su copiloto ven desde un DC-3 un objeto «como una cúpula de vidrio iluminada» | — | [recorte de prensa](https://files.afu.se/Downloads/Topics/0%20-%20Countries/Australia/Cuttings/1953%2005%2017_Sunday%20Mail%20%28Australia%29%20-%20Ana%20Pilot%20To%20%27Drome_%E2%80%94.pdf) | 1 |
+| E5697 | Australia | 22 ago 1968 | Zanthus, Australia Occidental | Dos pilotos ven un objeto grande con otros menores alrededor | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201969%2001%2000%20-%20January-February.pdf) | 1 |
+| E4824 | Australia | 15 jul 1965 | Tidbinbilla, Canberra | Operadores de la torre de Canberra ven un objeto cerca de la estación que seguía al Mariner 4 | Venus, según Keith Basterfield | [CUFOS](https://files.afu.se/Downloads/Magazines/Australia/Australian%20CUFOS%20Journal/ACUFOS%20Journal%20vol%202%20no%202.pdf) | 2 |
+| E7703 | Australia | 4 dic 1980 | Perth | Los controladores del aeropuerto informan de «discos plateados» durante la mañana | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201981%2001%20-%20no%20138.pdf) | 3 |
+| E4967 | Australia | 4 abr 1966 | Burkes Flat, Victoria | A Ronald Sullivan se le desvían los faros del auto hacia una luz junto al camino | — | [recorte de prensa](https://files.afu.se/Downloads/Topics/0%20-%20Countries/Australia/Cuttings/1966%2004%2012_The%20Canberra%20Times%20%28Australia%29%20-%20Flying%20Saucer%20Scare%20On%20Road.pdf) | 3 |
+| E4800 | Australia | 24 may 1965 | Epsom, Queensland | Tres hombres ven un objeto luminoso en el suelo o cerca de él, junto al hotel Retreat | — | [Panorama](https://files.afu.se/Downloads/Magazines/Australia/Panorama%20%28Stone%29/Panorama%20-%20Vol%2004%20No%2003%20-%201965.pdf) | 10 |
+| E5852 | Australia | 31 ago 1969 | Norte de Nueva Gales del Sur | Cientos de personas ven un objeto alargado y un Canberra de la RAAF no lo alcanza | — | [Australian Flying Saucer Review](https://files.afu.se/Downloads/Magazines/Australia/Australian%20Flying%20Saucer%20Review/Australian%20Flying%20Saucer%20Review%20-%201970%2007%20-%20no%202%20VUFORS.pdf) | 10 |
+| E4594 | Australia | 19 sep 1963 | Wonthaggi, Victoria | Más de 140 vecinos ven un objeto naranja durante 25 minutos | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201964%2005%2000%20-%20May.pdf) | 10 |
+| E6768 | Australia | 16 dic 1976 | Aeropuerto de Kalgoorlie | El meteorólogo Michael Winterborne ve dos veces un objeto blanco ovalado | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201977%2002-03%20-%20no%2094-95.pdf) | 10 |
+| E7605 | Austria | 7 may 1980 | Macizo de Dachstein | Un avión de KLM ve una esfera gris y Austria envía tres Saab 105 | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/149.FSR.pdf) | 5 |
+| E8043 | Barbados | 12 abr 1984 | Aeropuerto Grantley Adams | El radar sigue un grupo de ecos y el Gobierno pone en alerta a la Fuerza de Defensa | — | [notesfromthemargin.wordpress.com](https://notesfromthemargin.wordpress.com/2008/03/13/1984-ufos-place-barbados-defence-force-on-full-alert-this-really-happened/) | 4 |
+| E6292 | Bolivia | 8 nov 1973 | La Paz | Un avión del Lloyd Aéreo Boliviano y un piloto militar ven un objeto luminoso | — | [MUFON UFO Journal](https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1974_09.pdf) | 4 |
+| E3506 | Brasil | 26 jul 1956 | Río de Janeiro | Dos discos sobre el portaaviones USS Franklin D. Roosevelt, atracado en el puerto | — | [documentos en NICAP](https://www.nicap.org/reports/58XXXXacc_fdr_rep.htm) | 1 |
+| E3230 | Brasil | 21 nov 1954 | Paraíba do Sul | Tripulación y pasajeros del PP-ANM ven pasar bajo el avión una formación de discos | — | [CRIFO Orbit](https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20%28CRIFO,%20Leonard%20Stringfield%29/Orbit%20-%20Vol%201%20-%201954-1955.pdf) | 1 |
+| E3496 | Brasil | 16 jul 1956 | Caraguatatuba, São Paulo | El abogado João de Freitas Guimarães cuenta que subió a una nave en la playa | — | [Archivo Nacional de Brasil](http://querepublicaeessa.an.gov.br/images/Ovni/BR_DFANBSB_ARX_0_0_0006_d0001de0001.pdf) | 2 |
+| E5377 | Brasil | 30 jul 1967 | Frente a Garopaba, Santa Catarina | La tripulación del mercante argentino Naviero ve un objeto luminoso bajo el agua junto al barco | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201967%2007%2000%20-%20July-August.pdf) | 2 |
+| E4206 | Brasil | 13 may 1960 | Paracuru, Ceará | Más de cien personas ven un disco a baja altura sobre el centro | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201960%2009%2000%20-%20September.pdf) | 3 |
+| E4334 | Brasil | 5 jun 1961 | Vía Anchieta, São Paulo | Dos patrulleros acuden a un avistamiento en la carretera a Santos | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201961%2007%2000%20-%20July.pdf) | 3 |
+| E4933 | Brasil | 12 mar 1966 | Duque de Caxias, Río de Janeiro | Un guardia y diez empleados de la Fábrica Nacional de Motores ven una luz acercarse | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201966%2003%2000%20-%20March-April.pdf) | 9 |
+| E5924 | Brasil | 30 ago 1970 | Represa de Funil, Itatiaia | El guardia Almiro Martins de Freitas ve una hilera de luces y queda con problemas de visión | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201971%2004%20-%20no%2024.pdf) | 9 |
+| E4476 | Brasil | 17–19 ago 1962 | Duas Pontes, Diamantina | Un niño dice que dos esferas se llevaron a su padre, Rivalino Mafra da Silva | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201962%2009%2000%20-%20September.pdf) | 9 |
+| E5773 | Brasil | 7 feb 1969 | Pirassununga, São Paulo | Tiago Machado y vecinos ven un objeto posado en un cerro | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201969%2003%2000%20-%20March-April%201969.pdf) | 9 |
+| E6003 | Brasil | 9 ago 1971 | De Pratinha a Sacramento, Minas Gerais | El comandante Vicente Lopes Buono dice que un objeto sigue a su avión 20 minutos | — | [UFO Investigator](https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/065%20AUGUST%201971.pdf) | 9 |
+| E9557 | Canadá | 22 dic 2016 | Sur de Goose Bay, Terranova | Tres aviones informan de un objeto, un piloto maniobra y despegan cazas CF-18 | — | [CADORS, Transport Canada](https://wwwapps.tc.gc.ca/Saf-Sec-Sur/2/cadors-screaq/rd.aspx?cno%3d2016A1096%26dtef%3d%26dtet%3d2022-06-06%26otp%3d-1%26ftop%3d%253e%253d%26ftno%3d0%26ijop%3d%253e%253d%26ijno%3d0%26olc%3d%26prv%3d-1%26rgn%3d-1%26tsbno%3d%26tsbi%3d-1%26arno%3d%26ocatno%3d%26ocatop%3d1%26oevtno%3d%26oevtop%3d1%26evtacoc%3d3%26fltno%3d%26fltr%3d-1%26cars%3d-1%26acat%3d-1%26nar%3d%26aiddl%3d-1%26aidxt%3d%26optdl%3d-1%26optcomt%3d%26optseq%3d%26optxt%3d%26opdlxt%3dResults%2bwill%2bappear%2bin%2bthis%2blist%26mkdl%3d-1%26mkxt%3d%26mdldl%3d-1%26mdlxt%3d%26cmkdl%3dC%26cmkxt%3d%26rt%3dQR%26hypl%3dy%26cnum%3d2016A1096) | 7 |
+| E9553 | Canadá | 19 sep 2016 | Costa norte de Columbia Británica | Un piloto de Air Canada Express informa de tres luces rojas por encima de su avión | — | [CADORS, Transport Canada](https://wwwapps.tc.gc.ca/saf-sec-sur/2/cadors-screaq/rd.aspx?cno%3d2016P1783%26dtef%3d%26dtet%3d2021-07-27%26otp%3d-1%26ftop%3d%253e%253d%26ftno%3d0%26ijop%3d%253e%253d%26ijno%3d0%26olc%3d%26prv%3d-1%26rgn%3d-1%26tsbno%3d%26tsbi%3d-1%26arno%3d%26ocatno%3d%26ocatop%3d1%26oevtno%3d%26oevtop%3d1%26evtacoc%3d3%26fltno%3d%26fltr%3d-1%26cars%3d-1%26acat%3d-1%26nar%3d%26aiddl%3d-1%26aidxt%3d%26optdl%3d-1%26optcomt%3d%26optseq%3d%26optxt%3d%26opdlxt%3dResults%2bwill%2bappear%2bin%2bthis%2blist%26mkdl%3d-1%26mkxt%3d%26mdldl%3d-1%26mdlxt%3d%26cmkdl%3dC%26cmkxt%3d%26rt%3dQR%26hypl%3dy%26cnum%3d2016P1783) | 7 |
+| E9555 | Canadá | 14 nov 2016 | Lago Ontario | Un avión de Porter esquiva un objeto y dos tripulantes resultan heridos | Posible dron, según la prensa | [CADORS, Transport Canada](https://wwwapps.tc.gc.ca/Saf-Sec-Sur/2/cadors-screaq/rd.aspx?cno%3d%26dtef%3d2016-11-14%26dtet%3d2016-11-30%26otp%3d2%26ftop%3d%253e%253d%26ftno%3d0%26ijop%3d%253e%253d%26ijno%3d2%26olc%3d%26prv%3d-1%26rgn%3d-1%26tsbno%3d%26tsbi%3d-1%26arno%3d%26ocatno%3d%26ocatop%3d1%26oevtno%3d%26oevtop%3d1%26evtacoc%3d3%26fltno%3d%26fltr%3d-1%26cars%3d-1%26acat%3d-1%26nar%3d%26aiddl%3d-1%26aidxt%3d%26optdl%3d-1%26optcomt%3d%26optseq%3d%26optxt%3d%26opdlxt%3dResults%2bwill%2bappear%2bin%2bthis%2blist%26mkdl%3d-1%26mkxt%3d%26mdldl%3d-1%26mdlxt%3d%26cmkdl%3dC%26cmkxt%3d%26rt%3dQR%26hypl%3dy%26cnum%3d2016O2991) | 7 |
+| E3523 | Canadá | 27 ago 1956 | Fort Macleod, Alberta | El piloto R. J. Childerhose fotografía desde un F-86 una luz intensa junto a una tormenta | — | [documentos en NICAP](https://www.nicap.org/reports/560827alberta_report.pdf) | 7 |
+| E2794 | Canadá | 30 jun 1953 | Estación de radar de Ramore, Ontario | Al menos diez militares ven un objeto naranja durante 20 minutos | — | [Blue Book](https://archive.org/details/1953-06-6385545-Ramore-Ontario-Canada/mode/2up) | 7 |
+| E8233 | Canadá | 16 may 1987 | De Toronto a Winnipeg | El capitán Rick Olsen y su copiloto siguen 4 minutos un eco enorme en el radar meteorológico de un Boeing 737 | — | [MUFON UFO Journal](https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1987_10.pdf) | 7 |
+| E4144 | Chequia | 16 nov 1959 | Checoslovaquia, hoy Chequia | A dos oficiales se les para el motor y una banda de luz pasa sobre un aeródromo militar | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/37.FSR.pdf) | 5 |
+| E7333 | Chile | 16 dic 1978 | Calama | El radar detecta un objeto y salen tres F-5E, que ven un triángulo enorme | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201979%2008%20-%20no%20121.pdf) | 4 |
+| E8131 | Chile | 17 ago 1985 | Zona central de Chile | Puntos luminosos filmados por la televisión, fotografiados por astrónomos y seguidos por radar | Por confirmar: la Fuerza Aérea habló al principio de globos | [MUFON UFO Journal](https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1986_06.pdf) | 4 |
+| E8121 | China | 11 jun 1985 | Lanzhou | El vuelo CA 933 de Pekín a París se cruza con un objeto y el capitán Wang Shuting casi aterriza de emergencia | — | [CUFOS](https://cufos.org/PDFs/CUFOS_Associate_Newsletter/AN6_3.pdf) | 1 |
+| E8472 | China | 28 mar 1990 | Chongqing | Objeto de unos 20 metros con luces naranjas y verdes, según un cable de inteligencia que cita prensa de Hong Kong | — | [documento oficial, Black Vault](https://documents.theblackvault.com/documents/ufos/dia3ufo.pdf) | 2 |
+| E7643 | China | 24 ago 1980 | Changping, Gran Muralla | Tres excursionistas fotografían tres luces en forma de T invertida | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201981%2003%20-%20no%20140.pdf) | 2 |
+| E7712 | China | 27 dic 1980 | Lanzhou, Gansu | Unos obreros que patinan en el parque Yantan ven un triángulo rojo durante 7 minutos | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%207%20No.%206%20Nov.-Dec.%201982.pdf) | 3 |
+| E7637 | China | ago 1980 | Universidad Tsinghua, Pekín | Dos estudiantes ven un objeto ovalado con luces que sube en vertical | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%207%20No.%206%20Nov.-Dec.%201982.pdf) | 3 |
+| E6803 | Colombia | 21 ene 1977 | Aeropuerto El Dorado, Bogotá | La tripulación del HK-1273 de Avianca ve una luz intensa que el radar también capta | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%202%20No.%207%20July%201977.pdf) | 4 |
+| E2209 | Corea del Norte | 23 feb o 24 1952 | Sinuiju | El navegante de un B-29 ve un cilindro azulado bajo el avión | — | [Archivos Nacionales de EE. UU.](https://catalog.archives.gov/id/28940625?objectPage=7) | 6 |
+| E2756 | Corea del Sur | 19 abr 1953 | Frente occidental de Corea | Cuatro observadores aéreos del Ejército ven un objeto blanco en forma de delta | — | [documentos en NICAP](http://www.nicap.org/docs/530419korea.pdf) | 6 |
+| E2313 | Corea del Sur | 6 jun 1952 | Base de Kimpo, Seúl | Un suboficial del 77.º escuadrón australiano ve un objeto plateado | — | [documentos en NICAP](http://www.nicap.org/docs/1952_06_05_KOR_KR-11_Kimpo-AFB_BB_Smith.pdf) | 6 |
+| E3806 | Dinamarca | 21 nov 1957 | Gesten | El comerciante Hans Haugaard Hansen ve un triángulo a baja altura sobre un campo | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/29.FSR.pdf) | 8 |
+| E6840 | Egipto | 9 mar 1977 | Lago Qarun | La tripulación del vuelo ET-701 de Ethiopian Airlines ve una formación de ocho luces | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%202%20No.%205%20May%201977.pdf) | 4 |
+| E5705 | España | 5 sep 1968 | Madrid | Miles de personas ven un objeto brillante y sale un F-104; el radar lo sigue a gran altura | Por confirmar: posible globo estratosférico | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201968%2009%2000%20-%20September-October.pdf) | 5 |
+| E3443 | Francia | 17 feb 1956 | Aeropuerto de Orly, París | El radar sigue un eco del doble del tamaño de un avión | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/18.FSR.pdf) | 8 |
+| E7810 | Grecia | 12 nov 1981 | Chortiatis, Salónica | El radar de una base de la OTAN capta ecos sin identificar y salen seis cazas | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%207%20No.%201%20Jan.%201982.pdf) | 4 |
+| E7659 | Haití | 22 sep 1980 | Sur de Haití | El vuelo 440 de Pan Am casi choca con un objeto en forma de cigarro | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Nov.-Dec.%201980%20%28Frontiers%20of%20Science%29.pdf) | 10 |
+| E3088 | India | 15 sep 1954 | Kadori, Manbhum | El gerente de una mina y cientos de vecinos ven bajar un disco sobre tres aldeas | — | [CRIFO Orbit](https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20%28CRIFO,%20Leonard%20Stringfield%29/Orbit%20-%20Vol%201%20-%201954-1955.pdf) | 1 |
+| E5466 | India | 13 oct 1967 | Laitkor, Meghalaya | Vecinos ven un objeto giratorio con luces que baja hacia un arroyo | — | [UFO Investigator](https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/039%20NOV-DEC%201967.pdf) | 2 |
+| E6844 | Indonesia | 10 mar 1977 | Campo petrolero Arjuna, mar de Java | Diez tripulantes de dos petroleros ven un objeto del tamaño aparente de la Luna | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%203%20No.%202%20Feb.%201978.pdf) | 10 |
+| E6770 | Islandia | 18 dic 1976 | Volcán Mælifell | El radar de un avión de Flugfélag Íslands capta un eco a gran velocidad, sin contacto visual | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%202%20No.%203%20March%201977.pdf) | 4 |
+| E6301 | Italia | 30 nov 1973 | Aeropuerto de Caselle, Turín | Riccardo Marano y otros pilotos ven una luz de varios colores; el comandante del aeródromo dice verla en el radar | Estaba descartado por tener solo prensa francesa; ahora hay dos artículos de la época | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/113.FSR.pdf) | 5 |
+| E7015 | Italia | 27 oct 1977 | Elmas, Cagliari | Un disco naranja sigue a tres helicópteros del Ejército más de 5 minutos | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%203%20No.%204%20April%201978.pdf) | 5 |
+| E7308 | Italia | 8 nov 1978 | San Benedetto del Tronto, Adriático | Tres pescadores ven una esfera salir del mar y otro barco capta un objeto sumergido | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201978%2012%2000%20-%20Vol%2027%20No%206.pdf) | 5 |
+| E3090 | Italia | 17 sep 1954 | Roma, Ciampino | Cientos de personas y personal militar ven un «cigarro» sobre la ciudad | — | [CRIFO Orbit](https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20%28CRIFO,%20Leonard%20Stringfield%29/Orbit%20-%20Vol%201%20-%201954-1955.pdf) | 8 |
+| E7223 | Japón | 17 ago 1978 | Nemuro, Hokkaido | Varios radares siguen un eco lento y salen dos F-4E | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%203%20No.%209%20Sept.%201978.pdf) | 6 |
+| E1298 | Japón | 1 jul 1947 | Base de Chitose, Hokkaido | El radar sigue un eco que invierte el rumbo varias veces; memorando de la Fuerza Aérea de 1947 | — | [documentos en NICAP](http://www.nicap.org/docs/26sept1947letter.pdf) | 6 |
+| E2579 | Japón | 28 sep 1952 | Isla de Tsushima | Un radar capta seis veces ecos detrás de aviones propios | Anomalía atmosférica, según la tarjeta de Blue Book | [documentos en NICAP](http://www.nicap.org/docs2/1952-09-28%20TsuShima-Japan-min.pdf) | 6 |
+| E6722 | Lituania | 10 sep 1976 | Sobre Lituania | La tripulación del vuelo BE 831 de Moscú a Londres ve una luz cegadora e inmóvil; informe de la CIA | — | [archivos de la CIA](https://archive.org/download/CIAUFO/AerialObservationOfIntenseSourceOfLightDoc_0005515703.pdf) | 4 |
+| E4048 | Noruega | 12 mar 1959 | Bergen | Varios vecinos ven cinco objetos cruzar de norte a sur; nota de prensa en los archivos de la CIA | — | [archivos de la CIA](https://archive.org/download/CIAUFO/UfosObservedOverNorwayDoc_0005516086.pdf) | 8 |
+| E6862 | Países Bajos | 14 abr 1977 | Maastricht | La tripulación del vuelo SR-798 de Swissair ve cuatro destellos y el radar de tierra sigue un eco junto al avión | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%202%20No.%206%20June%201977.pdf) | 5 |
+| E4414 | Países Bajos | 29 ene 1962 | Este de los Países Bajos | Un piloto de F-86 ve un objeto que también captan su radar y la torre | — | [UFO Investigator](https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/017%20AUG-SEPT%201962.pdf) | 5 |
+| E6729 | Portugal | 19 sep 1976 | Aeropuerto de Lisboa | Un Boeing 707 de TAP casi choca con un objeto; un controlador lo ve, sin radar | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201976%2011-12%20-%20no%2091-92.pdf) | 5 |
+| E4823 | Portugal | 12 jul 1965 | Portugal | Una mujer ve un objeto de madrugada; la prensa habla de relojes detenidos | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201965%2009%2000%20-%20September-October.pdf) | 8 |
+| E8047 | Reino Unido | 19 abr 1984 | Aeropuerto de Anglia Oriental | Tres controladores ven un objeto acercarse a una pista y marcharse | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2011.%20No.%202%20March-April%201986.pdf) | 7 |
+| E7296 | Reino Unido | 23 oct 1978 | Leicestershire y Warwickshire | Unas 200 personas ven un objeto triangular; el radar no registra nada | — | [prensa, recortes de APCIC](https://files.afu.se/Downloads/Magazines/United%20States/APCIC%20clipping%20service/APCIC%20-%20Vol%2004%20No%2002%20-%201979.pdf) | 7 |
+| E4613 | Reino Unido | 20 nov 1963 | Mar del Norte, frente a Blyth | El capitán y tres tripulantes del carbonero Thrift ven una luz roja que desaparece; el radar capta dos ecos y no hallan restos | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/58.FSR.pdf) | 7 |
+| E3807 | Reino Unido | 21 nov 1957 | Silpho, Yorkshire del Norte | Tres personas ven caer un objeto y se recupera un disco metálico pequeño | Fraude con un cilindro de agua caliente, según la prensa | [bbc.com](https://www.bbc.com/news/uk-england-york-north-yorkshire-43005961) | 7 |
+| E8441 | Rusia | 24 dic o 25 1989 | Cheliábinsk | El piloto Vladímir Kuzmin ve un objeto gris en forma de cigarro desde un L-29 durante más de 8 minutos; después le aparece una erupción en la cara | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2016%20No.%202%20March-April%201991.pdf) | 1 |
+| E8506 | Rusia | 2 sep 1990 | Península de Kola, Múrmansk | La defensa aérea sigue una esfera grande y la derriba | Globo meteorológico, según la propia nota | [archivos de la CIA](https://archive.org/download/CIAUFO/Airship-likeUfoSightedOverMurmanskDoc_0005516711.pdf) | 1 |
+| E8765 | Rusia | 14 mar 1995 | San Petersburgo | Serie de avistamientos en una tarde, uno de ellos con radar | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2020%20No.%205%20Winter%201995.pdf) | 2 |
+| E8377 | Rusia | 6 jun 1989 | Konantsevo, Vólogda | Unos escolares dicen que una esfera aterriza en un prado y que aparece una figura sin cabeza | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/195.FSR.pdf) | 2 |
+| E7622 | Rusia | 14 jun 1980 | Moscú | Mucha gente ve una enorme herradura rojiza en el cielo | Por confirmar: se la ha atribuido al lanzamiento de un satélite | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/202.FSR.pdf) | 3 |
+| E7281 | Sudáfrica | 2 oct 1978 | Reserva de Groendal | Cuatro estudiantes ven un objeto plateado en el suelo y tres figuras | — | [Southern UFO News](https://files.afu.se/Downloads/Magazines/South%20Africa/Southern%20UFO%20News%20%28Contact%29/Southern%20UFO%20News%20-%20No%2008%20-%201979.pdf) | 10 |
+| E4866 | Sudáfrica | 16 sep 1965 | Carretera de Pretoria a Bronkhorstspruit | Dos policías ven un objeto posado en la carretera que deja el asfalto quemado | — | [UFO Investigator](https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/028%20AUG-SEPT%201965.pdf) | 10 |
+| E6099 | Sudáfrica | 12 nov 1972 | Rosmead | Tres soldados ven una luz sobre un depósito y aparece dañada una cancha de tenis | — | [APRO Bulletin](https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201973%2001%2000%20-%20January-Februari.pdf) | 10 |
+| E4189 | Suecia | 6 mar 1960 | Norrtälje | Esse Jansson busca un satélite y fotografía una luz en el cielo | — | [Weltraumbote](https://files.afu.se/Downloads/Magazines/Switzerland/Weltraumbote/Weltraumbote%20-%20No%2060-61%20-%201961.pdf) | 8 |
+| E9015 | Suecia | 27 jul 1999 | Lago Backsjön, Värmland | Varios vecinos ven un objeto en forma de cohete caer al agua | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2025%20No.%203%20Fall%202000.pdf) | 8 |
+| E2987 | Tailandia | may 1954 | Base de Korat | El capitán Uthai Lunayatjata y un alumno ven un objeto en un vuelo de instrucción | — | [CRIFO Orbit](https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20%28CRIFO,%20Leonard%20Stringfield%29/Orbit%20-%20Vol%202%20-%201955-1956.pdf) | 6 |
+| E7863 | Turquía | 24 may 1982 | Marmaris, Muğla | Muchos turistas ven una luz naranja detenida 5 minutos sobre el mar | — | [IUR](https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%208.%20No.%201%20Jan.-Feb.%201983.pdf) | 5 |
+| E6646 | Venezuela | 15 mar 1976 | Aeropuerto Simón Bolívar, Maiquetía | El radar sigue dos objetos sobre las pistas | — | [prensa, UFO Newsclipping Service](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201976%2004-05%20-%20no%2084-85.pdf) | 4 |
+| E5287 | Vietnam | 17 abr 1967 | Saigón | Un militar de inteligencia ve cinco objetos ovalados en formación; informe del mismo día | — | [documentos en NICAP](http://www.nicap.org/docs2/670417Saigon_docs.pdf) | 6 |
+| E6341 | Yemen | 8 feb 1974 | Al Mukalla | Tres hombres ven tres objetos grandes desde el techo de una mezquita | — | [Flying Saucer Review](https://archive.org/download/the-flying-saucer-review-ultimate-collection/114.FSR.pdf) | 6 |
+
+### El resto, por país y prioridad
+
+Dentro de cada país van primero los casos con documento oficial, radar, tripulaciones o varios testigos. El lugar se extrajo de la entrada en inglés y puede fallar. Donde la propia cronología da una explicación, se anota.
+
+**Alemania (14)**
+
+- E525 · 13 mar 1913 · lugar sin extraer · airminded.org · posible invención
+- E5179 · 26 ene 1967 · Heidelberg, Germany · APRO Bulletin
+- E7936 · 26–27 abr 1983 · the Nuremberg Observatory · JUFOF · globo
+- E8647 · 16 dic 1992 · Leipzig, Germany · JUFOF
+- E10346 · 12 ene 2025 · Manching, Bavaria, Germany · thedebrief.org
+- E10439 · 2–3 oct 2025 · Munich Airport · bbc.com
+- E6309 · 10 dic 1973 · the Bavarian Alps, Germany · Flying Saucer Review
+- E10281 · 3–4 dic 2024 · Ramstein- Miesenbach, Germany · theguardian.com
+- E10428 · 25–26 sep 2025 · Schleswig-Holstein, Germany · united24media.com
+- E5894 · 9 abr 1970 · Schemmerhofen, Baden-Württemberg, Germany · Flying Saucer Review
+- E8435 · 5 dic o 12 1989 · Aachen, Germany · IUR
+- E7943 · 24 may 1983 · Jüchen, Germany · JUFOF
+- E8463 · 21 feb 1990 · lugar sin extraer · IUR
+- E10230 · 8 ago 2024 · Brunsbüttel, Germany · twz.com
+
+**Antártida (1)**
+
+- E7365 · 6 ene 1979 · Antarctic · IUR
+
+**Antigua Yugoslavia (1)**
+
+- E5551 · 3 ene 1968 · Belgrade, Yugoslavia · Saucer Scoop
+
+**Arabia Saudita (1)**
+
+- E10048 · 17 jul 2023 · Saudi Arabia · documento oficial, Black Vault
+
+**Argelia (1)**
+
+- E6743 · finales oct 1976 · lugar sin extraer · IUR
+
+**Argentina (28)**
+
+- E4750 · ene 1965 · San Rafael, Mendoza, Argentina · Flying Saucer Review
+- E6113 · 30 dic 1972 · Tres Arroyos, Buenos Aires · Flying Saucer Review
+- E4442 · 11 may 1962 · Bahía Blanca, Argentina · APRO Bulletin
+- E4545 · 7 feb 1963 · Alberti, Buenos Aires, Argentina · Flying Saucer Review
+- E5670 · 2 jul 1968 · Sierra Chica, Buenos Aires, Argentina · Flying Saucer Review
+- E5750 · finales dic 1968 · Patagonia · CUFOS
+- E7344 · 28 dic 1978 · Arroyito, Córdoba, Argentina · prensa, UFO Newsclipping Service
+- E6088 · 27 sep 1972 · Santa Isabel, Cordoba, Argentina · Stendek
+- E6348 · 13 mar 1974 · San Juan, Puerto Rico · MUFON UFO Journal
+- E1897 · 18 mar 1950 · lugar sin extraer · Cuadernos de Ufologia · posible invención de prensa
+- E8291 · 3 mar 1988 · General Belgrano, Buenos Aires, Argentina · IUR
+- E6478 · 4 ene 1975 · Bahía Blanca, Argentina · APRO Bulletin · posible fraude
+- E4474 · 2 ago 1962 · Corrientes, Argentina · UFO Investigator
+- E5663 · 29 jun 1968 · San Luis del Palmar, Corrientes, Argentina · Flying Saucer Review
+- E6043 · 16 mar 1972 · General Rodriguez, Buenos Aires, Argentina · Flying Saucer Review
+- E4706 · 14 sep 1964 · the San Miguel Observatory, Buenos Aires, Argentina · Flying Saucer Review
+- E4710 · 20 sep 1964 · Caleta Olivia, Santa Cruz · Ovnis - Un desafio a la ciencia
+- E5986 · 24 may 1971 · Mendoza, Argentina · Data Net
+- E6076 · 28 ago 1972 · Bahía Blanca, Buenos Aires, Argentina · Flying Saucer Review
+- E4073 · 20 may 1959 · lugar sin extraer · APRO Bulletin
+- E6086 · 21 sep 1972 · Santa Isabel, Córdoba, Argentina · Stendek
+- E6278 · 28 oct 1973 · Bahía Blanca, Argentina · APRO Bulletin
+- E4721 · 14 nov 1964 · Buenos Aires, Argentina · APRO Bulletin
+- E6171 · jun 1973 · Orense, Buenos Aires, Argentina · Flying Saucer Review
+- E4542 · 17 ene 1963 · Entre Ríos · Flying Saucer Review
+- E7366 · 13 ene 1979 · Loreto, Santiago del Estero, Argentina · Flying Saucer Review
+- E5700 · 1 sep 1968 · Mendoza, Argentina · Flying Saucer Review
+- E9120 · 6 sep 2002 · Sampacho, Cordoba, Argentina · UFO-Nytt
+
+**Australia (52)**
+
+- E6498 · 26 feb 1975 · Lake Sorell, Tasmania · ufohistoryfiles.com
+- E6642 · 7 mar 1976 · lugar sin extraer · prensa, UFO Newsclipping Service
+- E7570 · 7 feb 1980 · Stirling, South Australia · prensa, UFO Newsclipping Service
+- E2910 · 1 ene 1954 · Doncaster East, Melbourne, Victoria · recorte de prensa
+- E2909 · ene 1954 · Harts Range, Northern Territory, Australia · recorte de prensa
+- E6837 · 2 mar 1977 · Port Neill, South Australia · recorte de prensa
+- E4637 · 21 feb 1964 · Para Hills, South Australia · UFO Investigator
+- E3721 · 16 oct 1957 · Mentone, Victoria, Australia · recorte de prensa
+- E6021 · 25 dic 1971 · Tooligie, South Australia · recorte de prensa
+- E6165 · 23 may 1973 · Mount Gambier, South Australia · prensa, UFO Newsclipping Service
+- E4966 · 2 abr 1966 · Balwyn, Victoria · APRO Bulletin
+- E5297 · 29 abr 1967 · Mount Newman, Western Australia · Australian Flying Saucer Review
+- E5632 · 10 may 1968 · Coogee Beach, New South Wales, Australia · Spacelink
+- E4311 · 10 mar 1961 · Bowna, New South Wales · Australian Flying Saucer Review
+- E4920 · 20 ene 1966 · lugar sin extraer · Panorama
+- E5975 · 2 abr 1971 · West Kempsey, New South Wales, Australia · Flying Saucer Review
+- E6532 · jul 1975 · Hobart Airport, Cambridge, Tasmania · ACOS Bulletin new
+- E1223 · 5 feb 1947 · Lock, South Australia · recorte de prensa
+- E2777 · 24 may? 1953 · the Garden Point Mission · prensa, Trove
+- E2942 · mar? 1954 · Alice Springs, Northern Territory · recorte de prensa
+- E5815 · 22 may 1969 · Glenorchy, Tasmania · UFO Investigator
+- E1943 · 24 may? 1950 · Mount Gambier, South Australia · prensa, Trove
+- E385 · 20 nov 1902 · Adelaide Observatory · prensa, Trove
+- E4049 · 13 mar 1959 · Mannum, South Australia · Australian Saucer Record
+- E6156 · 30 abr 1973 · lugar sin extraer · Flying Saucer Review
+- E492 · 25 oct 1910 · Minderoo Station, Western Australia · prensa, Trove
+- E3784 · 8 nov 1957 · Canberra, Australia · IUR
+- E6775 · 19 dic 1976 · Aquinas College, Salter Point, Western Australia · Australian UFO Bulletin
+- E497 · 5 may 1911 · lugar sin extraer · prensa, Trove
+- E1235 · may 1947 · Gogeldrie, New South Wales · prensa, Trove
+- E5485 · 30 oct 1967 · Western Australia · Australian Flying Saucer Review
+- E6636 · 21 feb 1976 · Maydena, Tasmania · Australian UFO Bulletin
+- E6638 · finales feb 1976 · Kettering, Tasmania · CUFOS
+- E7382 · 9 feb 1979 · Cowley Beach, Queensland · MUFON UFO Journal
+- E487 · 21 ene 1910 · Milbong, Queensland, Australia · recorte de prensa
+- E4826 · 19 jul 1965 · Vaucluse, New South Wales · UFO Investigator
+- E7047 · 9 dic 1977 · Kununurra, Western Australia · ACOS Bulletin new
+- E7117 · 29 mar 1978 · Albury, New South Wales, Australia · MUFON UFO Journal
+- E8833 · 22 may 1996 · Tasmania, Australia · UFO Investigator
+- E9046 · 5 ago 2000 · Old Noarlunga, South Australia · IUR
+- E4642 · 13 mar 1964 · Tilley Swamp, South Australia · UFO Investigator
+- E7212 · 5 ago 1978 · Lake Sorell, Tasmania · Australian UFO Bulletin
+- E9235 · 27 ago 2005 · Lenah Valley, Tasmania · IUR
+- E6733 · 25 sep 1976 · Mildura, Victoria, Australia · Australian UFO Bulletin
+- E7663 · 30 sep 1980 · Rosedale, Victoria, Australia · Australian UFO Bulletin
+- E8274 · 14 dic 1987 · Launceston, Tasmania · Australian UFO Bulletin
+- E8834 · 29 may 1996 · lugar sin extraer · UFO Investigator
+- E8915 · 24 jun 1997 · Lachlan, Tasmania · IUR
+- E8986 · 6 nov 1998 · Childers, Queensland · IUR
+- E6815 · 3 feb 1977 · Seven Mile Beach, Tasmania, Australia · UFO Investigator
+- E8686 · 8 ago 1993 · the Dandenong Foothills of Victoria, Australia · IUR
+- E5401 · 24 ago 1967 · Wodonga, Victoria, Australia · APRO Bulletin
+
+**Austria (3)**
+
+- E6280 · 28 oct 1973 · Bad Traunstein, Austria · Flying Saucer Review
+- E6296 · 17 nov 1973 · Ulltichschlag, Austria · Flying Saucer Review
+- E7170 · 26 jun o 27 1978 · Vienna, Austria · IUR
+
+**Bahamas (1)**
+
+- E10329 · 23 dic 2024 · Miami, Florida · nbcmiami.com
+
+**Bélgica (13)**
+
+- E7007 · 17 oct 1977 · Uccle, Belgium · IUR
+- E8438 · 12 dic 1989 · Jupille-sur-Meuse, Belgium · Inforespace
+- E8485 · 4 may 1990 · Stockay, Liège, Belgium · IUR
+- E8541 · 6 ene 1991 · Spontin, Belgium · IUR
+- E10451 · 4 nov 2025 · Brussels Airport · bbc.com
+- E6863 · 17 abr 1977 · La Louvière, Hainaut, Belgium · IUR
+- E8531 · 9 dic 1990 · Belle-Vue, Belgium · IUR
+- E6336 · 24 ene 1974 · lugar sin extraer · Inforespace
+- E8516 · 21 oct 1990 · Rachamps, Belgium · IUR
+- E8517 · 23 oct 1990 · Athus, Belgium · IUR
+- E8518 · 23 oct 1990 · Pepinster, Belgium · IUR
+- E8529 · 22 nov 1990 · Fleurus, Belgium · IUR
+- E6331 · 7 ene 1974 · Warneton, Belgium · LDLN
+
+**Bermudas (2)**
+
+- E6660 · 23 abr 1976 · the Atlantic · APRO Bulletin
+- E7947 · 6 jun 1983 · Cape May, New Jersey, Eggé · Pursuit - SITU
+
+**Bolivia (3)**
+
+- E5655 · 16 jun y 19 1968 · El Choro, Poopó, Bolivia · Flying Saucer Review
+- E5601 · 10 mar 1968 · lugar sin extraer · Flying Saucer Review
+- E5548 · principios 1968 · Uyuni, Bolivia · Flying Saucer Review
+
+**Bosnia y Herzegovina (1)**
+
+- E8585 · 19 sep 1991 · lugar sin extraer · IUR
+
+**Brasil (31)**
+
+- E5427 · 14 sep o 17 1967 · Belo Horizonte, Brazil · MUFON UFO Journal
+- E3841 · 16 dic 1957 · Chrockatt de Sá, Minas Gerais, Brazil · SPACE
+- E6163 · 22 may 1973 · the State of São Paulo, Brazil · APRO Bulletin
+- E8955 · 2 ene 1998 · São Paulo, Brazil · UFO Newsletter
+- E5727 · 2 oct 1968 · Lins, São Paulo, Brazil, Turíbio Pereira · Flying Saucer Review
+- E5830 · 26 jun 1969 · Ibiúna, São Paulo, Brazil · Flying Saucer Review
+- E4994 · 8 may 1966 · Ipameri, Goiás, Brazil · Saucer News
+- E5789 · 11 mar 1969 · Campinas, São Paulo, Brazil · memoria.bn.gov.br
+- E6711 · principios sep 1976 · São Paulo, Brazil · IUR
+- E7901 · 29 nov 1982 · Botucatú, São Paulo, Brazil · prensa, UFO Newsclipping Service
+- E3857 · 2 ene 1958 · Bahia, Brazil · APRO Bulletin
+- E5780 · 26 feb 1969 · lugar sin extraer · Flying Saucer Review
+- E4936 · 16 mar 1966 · Ipanema, Brazil · APRO Bulletin
+- E5954 · 25 ene 1971 · Florianópolis, Santa Catarina, Brazil · LDLN
+- E3880 · 19 feb 1958 · Porteiro Ortiz, Mato Grosso do Sul, Brazil · APRO Bulletin
+- E6313 · 19 dic 1973 · Sidrolândia, Mato Grosso do Sul, Brazil · SBEDV
+- E3881 · 24 feb 1958 · Santo Antônio de Jesus, Bahia, Brazil · APRO Bulletin
+- E4607 · 31 oct 1963 · Iguape, São Paulo, Brazil · APRO Bulletin
+- E5638 · 17 may 1968 · Caconde, São Paulo, Brazil · APRO Bulletin
+- E5698 · 25 ago 1968 · Lins, São Paulo, Brazil · SBEDV
+- E5669 · 1 jul 1968 · the Faculdade de Medicina de Botucatu, São Paulo, Brazil · Flying Saucer Review
+- E4937 · 17 mar 1966 · Barra da Tijuca, Rio de Janeiro, Brazil · APRO Bulletin
+- E5556 · 17 ene 1968 · Brasília, Brazil · APRO Bulletin
+- E5825 · 17 jun 1969 · Ibiúna, São Paulo, Brazil · Flying Saucer Review
+- E3226 · 13 nov 1954 · Urai, Paraná, Brazil · APRO Bulletin
+- E4884 · 22 oct 1965 · Canhotinho, Pernambuco, Brazil · Flying Saucer Review
+- E5395 · 13 ago 1967 · the Estancia de Santa Maria, Ignácio da Souza · APRO Bulletin
+- E5953 · 23 ene 1971 · lugar sin extraer · Flying Saucer Review
+- E5809 · 4–9 may 1969 · Matozinhos, Minas Gerais, Brazil · Flying Saucer Review
+- E6979 · 15 sep 1977 · Paciência, Rio de Janeiro, Brazil · APRO Bulletin
+- E4925 · 25 feb 1966 · Quipapá, Pernambuco, Brazil · SBEDV
+
+**Canadá (114)**
+
+- E9966 · 29 ene 2023 · Yellowknife, Northwest Territories · CADORS, Transport Canada
+- E5785 · 4 mar 1969 · Ottawa, Ontario · files.afu.se
+- E5721 · 29 sep 1968 · Vancouver Island, British Columbia · Canadian UFO Report
+- E6698 · 6 ago 1976 · Gaspésie National Park, Quebec · documentos en NICAP
+- E5216 · 26 feb 1967 · Shallow Lake, Ontario · Saucers, Space & Science
+- E9104 · 11 dic 2001 · lugar sin extraer · IUR
+- E557 · 14 feb 1915 · Brockville, Ontario · timesmachine.nytimes.com
+- E7804 · 8 oct 1981 · Kelsey Bay, Vancouver Island, British Columbia · documentos en NICAP
+- E9976 · 12 feb 2023 · Quebec · CADORS, Transport Canada
+- E9119 · 13 ago 2002 · Cow Bay, Nova Scotia · IUR
+- E6048 · 24 abr 1972 · Willow Point, British Columbia · prensa, UFO Newsclipping Service
+- E8527 · 7 nov 1990 · lugar sin extraer · caelestia.be
+- E8920 · jul 1997 · Sault Ste · IUR
+- E1313 · 3 jul 1947 · Charlottetown, Prince Edward Island · documentos en NICAP
+- E8687 · 12 ago 1993 · North Lethbridge, Alberta · IUR
+- E1297 · 1 jul 1947 · North Bedeque, Prince Edward Island · documentos en NICAP
+- E9298 · 17 oct 2007 · Mactaquac, New Brunswick · ufohistoryfiles.com
+- E9542 · 15 abr 2016 · Toronto, Ontario · CADORS, Transport Canada
+- E9655 · 17 nov 2018 · Calgary, Alberta · CADORS, Transport Canada
+- E1290 · 29 jun 1947 · Ottawa, Ontario · documentos en NICAP
+- E5145 · 30 dic 1966 · the Pacific · UFO Investigator
+- E5327 · 31 may 1967 · Beausejour, Manitoba · APRO Bulletin
+- E5778 · 19 feb 1969 · Lebel-sur-Quévillon, Quebec · files.afu.se
+- E1424 · 10 jul 1947 · Stephenville Crossing, Newfoundland · IUR
+- E5550 · 2 ene 1968 · Whitehorse, Yukon Territory, Canada · UFO Investigator
+- E6407 · 16 ago 1974 · Port Coquitlam, British Columbia · Canadian UFO Report
+- E543 · 3 sep 1914 · Petrolia, Ontario · prensa, Canadiana
+- E5007 · 1 jun 1966 · Clarkson, Ontario · UFO Investigator
+- E5465 · 13 oct 1967 · Mirror, Alberta · APRO Bulletin
+- E7802 · 2 oct 1981 · Victoria, British Columbia · Flying Saucer Review
+- E10398 · 2 jul 2025 · Rich Valley, Alberta · ctvnews.ca
+- E539 · 13 ago 1914 · Sweaburg, Ontario · prensa, Canadiana
+- E7940 · 20 may 1983 · Canadian, Texas · IUR
+- E8416 · 1 nov 1989 · La Ronge, Saskatchewan · IUR
+- E588 · 6 jul 1916 · Windsor, Ontario · prensa, Canadiana
+- E6503 · 18 mar 1975 · Waterdown, Ontario · UFO Investigator
+- E8911 · 8 jun 1997 · Treherne, Manitoba · IUR
+- E8409 · 11 oct 1989 · Centennial Park, Langenburg, Saskatchewan · IUR
+- E5671 · 2 jul 1968 · Wooler, Ontario · Flying Saucer Review
+- E7103 · 11 mar 1978 · L’Île-Perrot, Quebec · IUR
+- E8407 · 9 oct 1989 · lugar sin extraer · IUR
+- E8863 · 15 oct 1996 · Trois Rivières, Quebec · IUR
+- E9005 · 5 mar 1999 · Kimberley, British Columbia · IUR
+- E1974 · 2 jul 1950 · lugar sin extraer · s3.us-west-1.wasabisys.com
+- E6219 · 6 oct 1973 · St · APRO Bulletin
+- E8371 · 30 may 1989 · Winnipeg, Manitoba · IUR
+- E8942 · 17 nov 1997 · Winnipeg, Manitoba · IUR
+- E6347 · 10 mar 1974 · lugar sin extraer · prensa, UFO Newsclipping Service
+- E8897 · 30 mar 1997 · Whitehorse, Yukon · IUR
+- E574 · 5 feb 1916 · Montreal, Quebec · prensa, Canadiana
+- E5631 · 4 may 1968 · Seal Island, Nova Scotia · APRO Bulletin
+- E6352 · 23 mar 1974 · Boshkung Lake, Ontario · prensa, UFO Newsclipping Service
+- E9039 · 30 mar 2000 · Little Fox Lakes, Yukon Territory · IUR
+- E544 · 8–10 sep 1914 · Springbank, Ontario · prensa, Canadiana
+- E4950 · 25 mar 1966 · Saanich Inlet, British Columbia · Flying Saucer Review
+- E5071 · 21 sep 1966 · Summerside, Prince Edward Island, Canada · UFO Investigator
+- E5432 · 18 sep 1967 · Mount Burke, Alberta · APRO Bulletin
+- E5603 · 11 mar 1968 · Marshalltown, Nova Scotia · Saucers, Space & Science
+- E5810 · 11 may 1969 · Chapeau, Quebec · Saucers, Space & Science
+- E5886 · 1 ene 1970 · Duncan, British Columbia · cbc.ca
+- E9109 · 15 mar 2002 · Dartmouth, Nova Scotia · IUR
+- E9158 · 11 ago 2003 · New Westminster, British Columbia · IUR
+- E5099 · 15 oct 1966 · Newfoundland, New Jersey · IUR
+- E5399 · 23 ago 1967 · lugar sin extraer · APRO Bulletin
+- E5423 · 11 sep 1967 · Kincardine, Ontario · Saucers, Space & Science
+- E5456 · 7 oct 1967 · the Raspberry Ridge Lookout Station · APRO Bulletin
+- E5714 · 18 sep 1968 · Ste · Canadian UFO Report
+- E6293 · 8 nov 1973 · Embrun, Ontario · APRO Bulletin
+- E7672 · 8 oct 1980 · lugar sin extraer · APRO Bulletin
+- E7889 · 18 oct 1982 · Halifax, Nova Scotia · CUFOS
+- E8825 · 12 mar 1996 · Trout Lake, Northwest Territories, Canada · IUR
+- E5310 · 7 may 1967 · Edmonton, Alberta · APRO Bulletin
+- E5858 · 10 oct 1969 · Kazabazua, Quebec · Saucers, Space & Science
+- E5859 · 12 oct 1969 · Murdochville, Quebec · Saucers, Space & Science
+- E6821 · 10 feb 1977 · Southville, Nova Scotia · IUR
+- E7743 · 21 mar 1981 · Toronto, Ontario · CUFOS
+- E7756 · 16 may 1981 · Kamloops, British Columbia · IUR
+- E7803 · 5 oct 1981 · Victoria, British Columbia · Flying Saucer Review
+- E8851 · 17 ago 1996 · Riding Mountain National Park, Manitoba · IUR
+- E8884 · 22 feb 1997 · lugar sin extraer · IUR
+- E4183 · 22 feb 1960 · Sarnia, Ontario · UFO Investigator
+- E5340 · 13 jun 1967 · Caledonia, Ontario · Saucers, Space & Science
+- E5463 · 11 oct 1967 · Aldersyde, Alberta · APRO Bulletin
+- E5584 · 19 feb 1968 · Bengough, Saskatchewan · UFO Investigator
+- E5992 · 7 jun 1971 · Rosedale, Alberta · Canadian UFO Report
+- E6297 · 18 nov 1973 · Tracy, Quebec · UFO Quebec
+- E6995 · 1 oct 1977 · Libau, Manitoba · IUR
+- E7124 · 2 abr 1978 · Calgary, Alberta · IUR
+- E7590 · 13 abr 1980 · Halifax, Nova Scotia · CUFOS
+- E8411 · 13 oct 1989 · Langenburg, Saskatchewan · IUR
+- E8918 · 28 jun 1997 · Blind River, Ontario · IUR
+- E8941 · 13 nov 1997 · Lac La Biche, Alberta · IUR
+- E8946 · 8 dic 1997 · lugar sin extraer · IUR
+- E8947 · 14 dic 1997 · Vancouver, British Columbia · IUR
+- E8949 · 22 dic 1997 · Halifax, Nova Scotia · IUR
+- E9067 · 5 ene 2001 · Whitehorse, Yukon Territory · IUR
+- E9091 · 12 ago 2001 · Victoria, British Columbia · IUR
+- E9143 · 12 feb 2003 · Vancouver, British Columbia · IUR
+- E9147 · 3 mar 2003 · Houston, British Columbia · IUR
+- E9156 · 6 ago 2003 · North Bay, Ontario · IUR
+- E9166 · 8 dic 2003 · Houston, British Columbia · IUR
+- E9197 · 17 sep 2004 · Sault Ste · IUR
+- E4527 · 30 nov 1962 · Lethbridge, Alberta · APRO Bulletin
+- E6395 · 25 jun 1974 · St · APRO Bulletin
+- E7131 · 9 abr 1978 · Toronto, Ontario · IUR
+- E7522 · 14 nov 1979 · Killaly, Saskatchewan · CUFOS
+- E8399 · 15 sep 1989 · lugar sin extraer · IUR
+- E8410 · 12 oct 1989 · Winnipeg, Manitoba · IUR
+- E8412 · 16 oct 1989 · Langruth, Manitoba · IUR
+- E8413 · 16 oct 1989 · Langenburg, Saskatchewan · IUR
+- E8847 · 17 jul 1996 · Langruth, Manitoba · IUR
+- E8921 · 3 jul 1997 · Nojack, Alberta · IUR
+- E8926 · 4 ago 1997 · Hadashville, Manitoba · IUR
+- E9141 · 31 ene 2003 · Villeneuve, Alberta · IUR
+
+**Chile (4)**
+
+- E7280 · oct? 1978 · Mejillones, Chile · caelestia.be
+- E9007 · 2 abr 1999 · Puerto Natales, Tierra del Fuego, Chile · IUR
+- E4827 · 20 jul 1965 · Chañaral, Atacama, Chile · LDLN
+- E5174 · finales ene 1967 · Riachuelo, Osomo, Chile · UFO Chile
+
+**China (2)**
+
+- E9412 · 11 oct 2010 · Taiyuan, Shaanxi, China · agoracosmopolitan.com
+- E9413 · 13 oct 2010 · the Qinling · beforeitsnews.com
+
+**Colombia (4)**
+
+- E5835 · 4 jul 1969 · Anolaima, Colombia · APRO Bulletin
+- E6612 · 1976 · El Banco, Magdalena, Colombia · Flying Saucer Review
+- E5577 · 12 feb 1968 · Orocué, Colombia · APRO Bulletin · pieza del Apolo 5
+- E7414 · 9 may 1979 · Choconta, Colombia · IUR
+
+**Costa Rica (1)**
+
+- E7008 · 20 oct 1977 · San José, Costa Rica · IUR
+
+**Costa de Marfil (1)**
+
+- E384 · 28 oct 1902 · the North Atlantic · paperspast.natlib.govt.nz
+
+**Cuba (1)**
+
+- E3973 · sep o oct 1958 · Guantanamo Bay Naval Base, Cuba · documentos en NICAP
+
+**Dinamarca (6)**
+
+- E6672 · 21 jun 1976 · Ringsted, Zealand, Denmark · IUR
+- E6494 · 19 feb 1975 · lugar sin extraer · MUFON UFO Journal
+- E4590 · 14 sep 1963 · Oporto, Portugal · Flying Saucer Review
+- E8791 · 29 sep 1995 · lugar sin extraer · UFO Investigator
+- E5302 · may 1967 · Holbæk, Denmark · Saucer Scoop
+- E5169 · 18 ene 1967 · Zealand, Denmark · UFO Investigator
+
+**Egipto (1)**
+
+- E3371 · 11 ago 1955 · Cairo, Illinois · APRO Bulletin
+
+**Emiratos Árabes Unidos (1)**
+
+- E8796 · 27 nov 1995 · Dubai, United Arab Emirates · prensa, UFO Newsclipping Service
+
+**Eslovenia (2)**
+
+- E6822 · 11 feb 1977 · Gaberke, Slovenia · MUFON UFO Journal
+- E6816 · 4 feb 1977 · Senožeti, Slovenia · MUFON UFO Journal
+
+**España (19)**
+
+- E7689 · 11 nov 1980 · Barcelona, Maella, Palma de Mallorca · Flying Saucer Review
+- E5421 · 10 sep 1967 · Reus, Tarragona, Spain · Flying Saucer Review
+- E7440 · 25 jul 1979 · Turís, Valencia, Spain · IUR
+- E6757 · 19 nov 1976 · Madrid, Spain · IUR
+- E5898 · 11 may 1970 · Morón de La Frontera, Seville, Spain · Stendek
+- E4867 · 17 sep 1965 · lugar sin extraer · APRO Bulletin
+- E6357 · 27 mar 1974 · Málaga, Spain · Flying Saucer Review
+- E5998 · 7 jul 1971 · San Juan · Flying Saucer Review
+- E6355 · 26 mar 1974 · Valdehijaderos, Salamanca, Spain · Flying Saucer Review
+- E6832 · 22 feb 1977 · Valencia · Stendek
+- E6350 · 20 mar 1974 · El Castillo · Stendek
+- E6706 · 15 ago 1976 · lugar sin extraer · Flying Saucer Review
+- E5920 · 16 ago 1970 · Burriana, Castellón, Spain · Stendek
+- E6538 · 17 jul 1975 · Villaester de Abajo, Pedrosa del Rey, Valladolid, Spain · Flying Saucer Review
+- E6703 · 11 ago 1976 · La Linea de Concepción, Spain · Flying Saucer Review
+- E5919 · 16 ago 1970 · Matalascañas, Seville, Spain · Stendek
+- E7293 · mediados oct 1978 · Jaraba, Zaragoza, Spain · Flying Saucer Review
+- E6392 · 14 jun 1974 · Medellín, Badajoz, Spain · Flying Saucer Review
+- E6645 · 14 mar 1976 · Llíria, Valencia, Spain · LDLN
+
+**Filipinas (1)**
+
+- E6880 · 1 may 1977 · Mudeng, Philippines · IUR
+
+**Finlandia (7)**
+
+- E6763 · principios dic 1976 · Oulu, Finland · IUR
+- E5951 · 3 ene 1971 · Saapunki, Kuusano, Finland · Flying Saucer Review
+- E5957 · 5 feb 1971 · Kinnula, Finland · Flying Saucer Review · broma confesada
+- E5282 · 11 abr 1967 · Kokkola, Finland · Flying Saucer Review
+- E5284 · 12 abr 1967 · lugar sin extraer · Flying Saucer Review
+- E7209 · 3 ago 1978 · Nurmijärvi, Finland · IUR
+- E7428 · 19 jun 1979 · Rauma, Finland · Flying Saucer Review
+
+**Francia (38)**
+
+- E2885 · 9 dic 1953 · Saint-Émilion, Gironde, France · archivos de la CIA
+- E6745 · 24 oct 1976 · Hobling, Moselle, France · Ufologia
+- E6354 · 23 mar 1974 · Albiosc, Alpes-de-Haute- Provence, France · documentos en NICAP · posible fraude
+- E6549 · 29 ago 1975 · Muret, Haute-Garonne, France · LDLN
+- E3006 · 1 jun 1954 · Boston, Massachusetts · Flying Saucer News
+- E9507 · 5–20 oct 2014 · Blaye, Gironde · theguardian.com
+- E960 · 23 dic 1944 · Haguenau, France · United States
+- E6311 · 13 dic 1973 · the Chaîne · the-independent.com
+- E6380 · 20 may 1974 · Landévennec, Finistère, France · IUR
+- E3129 · 5 oct 1954 · Loctudy, Finistère, France · content.time.com
+- E6791 · 1 ene 1977 · Valence, Drôme, France · IUR
+- E6709 · 22 ago 1976 · Dossenheim-sur-Zinsel, Bas-Rhin, France · LDLN
+- E9037 · 10 ene 2000 · Sézanne, Marne, France · IUR
+- E5921 · 18 ago 1970 · lugar sin extraer · Flying Saucer Review
+- E3216 · 5 nov 1954 · La Roche-en-Brénil, Côte · LDLN
+- E5775 · 16 feb 1969 · Bignoux, Vienne, France · Flying Saucer Review
+- E5914 · 25 jul 1970 · Jabreilles-les-Bordes, Haute-Vienne, France · LDLN
+- E7386 · 18 feb 1979 · Mur-de-Barrez, Aveyron, France · LDLN
+- E10098 · 18 nov 2023 · lugar sin extraer · uapcheck.com
+- E3130 · 5 oct 1954 · Mertrud, Haute Marne, France · content.time.com · probable fraude
+- E5970 · 29 mar 1971 · Draguignan, Var, France · Flying Saucer Review
+- E10425 · 22 sep 2025 · Mourmelon-le-Grand, Marne, France · euronews.com
+- E3619 · 14 abr 1957 · Vins-sur- Caramy, Var, France · Ouranos
+- E4277 · 9 dic 1960 · the Château · Ouranos
+- E6597 · 8 dic 1975 · Le Palais-sur-Vienne, Haute-Vienne, France · LDLN
+- E925 · verano (hemisferio norte) 1944 · La Verchère, Saône-et-Loire, France · LDLN
+- E3174 · 17 oct 1954 · Cier-de-Rivière, Haute-Garonne, France · LDLN
+- E3175 · 17 oct 1954 · Corbières, Alpes-de-Hautes-Provence, France · LDLN
+- E4272 · 19 nov 1960 · Rouen, France · Flying Saucer Review
+- E6074 · 12 ago 1972 · Taizé, Saône-et-Loire, France · Flying Saucer Review
+- E3086 · 14 sep 1954 · Saint-Prouant, Vendée, France · IUR
+- E3124 · 3 oct 1954 · Bressuire, Deux-Sèvres, France · OVNI Presence · fraude
+- E5788 · 11 mar 1969 · Saint-Julien, Côtes-du-Nord · LDLN
+- E6018 · 14 nov 1971 · Lachapelle, Lot-et- Garonne, France · Flying Saucer Review
+- E3177 · 18 oct 1954 · Gelles, Puy-de-Dôme, France · LDLN
+- E3483 · verano (hemisferio norte) 1956 · Vitry-lès-Nogent, Haute-Marne, France · LDLN
+- E6261 · 19 oct 1973 · Draguignan, Var, France · Flying Saucer Review
+- E6670 · 11 jun 1976 · the Pont · MUFON UFO Journal
+
+**Gabón (1)**
+
+- E4620 · 25 dic 1963 · Libreville, Gabon · LDLN
+
+**Granada (1)**
+
+- E7187 · 14 jul 1978 · UFO · IUR
+
+**Grecia (1)**
+
+- E4032 · feb 1959 · Digeliotika, Greece · APRO Bulletin
+
+**Guatemala (1)**
+
+- E6997 · 5 oct 1977 · Guatemala City, Guatemala · IUR
+
+**Guernesey (1)**
+
+- E10067 · 13 sep 2023 · lugar sin extraer · guernseypress.com
+
+**Hungría (3)**
+
+- E8250 · 23 ago 1987 · Hajdúböszörmény, Hungary · IUR
+- E8213 · 9 ene 1987 · Józsa · IUR
+- E8260 · 14 sep 1987 · Debrecen, Hungary · IUR
+
+**India (1)**
+
+- E7134 · mediados abr 1978 · Mumbai, India · IUR
+
+**Indonesia (3)**
+
+- E6991 · 27 sep 1977 · Wowoni Island, Sulawesi, Indonesia · IUR
+- E6883 · 3 may 1977 · Jakarta, Indonesia · IUR
+- E6928 · 6 jul 1977 · lugar sin extraer · IUR
+
+**Irán (4)**
+
+- E7188 · 16 jul 1978 · Tehran, Iran · IUR
+- E7148 · 13 may 1978 · Shiraz, Iran · CUFOS
+- E7286 · 8 oct 1978 · Lake Urmia, Iran · CUFOS
+- E7656 · 12 sep 1980 · Bojnord, North Khorasan, Iran · IUR
+
+**Irlanda (2)**
+
+- E4900 · 26 dic 1965 · Cappoquin, County Waterford, Ireland · Flying Saucer Review
+- E7119 · 31 mar 1978 · Dublin, Ireland · IUR
+
+**Islas Salomón (1)**
+
+- E838 · 12 ago 1942 · the Solomon Islands · Civilian Saucer Intelligence
+
+**Italia (31)**
+
+- E7263 · 17 sep 1978 · Torrita di Siena, Italy · Flying Saucer Review
+- E4543 · 4 feb 1963 · Piove di Sacco, Padua, Italy · Saucer News · fraude
+- E6399 · 10 jul 1974 · Pavia, Italy · MUFON UFO Journal
+- E7334 · 20 dic 1978 · Bellaria, Rimini, Italy · Notiziario UFO
+- E5962 · 23 feb 1971 · Piedmont, Italy · Notiziario UFO · posible cohete experimental
+- E7311 · 12 nov 1978 · Rome, Italy · prensa, UFO Newsclipping Service
+- E4533 · 18 dic 1962 · Milan, Italy · BUFORA - 1959-1963 LUFORO BULLETIN Vols.1 to 4
+- E4541 · 11 ene 1963 · San Pietro Vernotico, Italy · News Fortiane
+- E7254 · 7 sep 1978 · Sassello, Savona, Italy · IUR
+- E5065 · 5 sep 1966 · Venice, Italy · Flying Saucer Review
+- E6299 · 24 nov 1973 · Susa, Turin, Italy · Notiziario UFO
+- E6961 · 13 ago (approximately) 1977 · lugar sin extraer · IUR
+- E7258 · 13 sep 1978 · lugar sin extraer · Flying Saucer Review
+- E7178 · 4 jul 1978 · the Parco · IUR
+- E6333 · 18 ene 1974 · lugar sin extraer · APRO Bulletin
+- E8094 · 9 oct 1984 · Florence, Italy · Flying Saucer Review
+- E7259 · 14 sep 1978 · Italy · IUR · probable meteoro
+- E4331 · 3 jun 1961 · Savona, Italy · Flying Saucer Review
+- E7343 · 26 dic 1978 · Cigagna, Genoa, Italy · Notiziario UFO
+- E7946 · 5 jun 1983 · Varzi, Pavia, Italy · IUR
+- E3222 · 11 nov (or 14) 1954 · lugar sin extraer · APRO Bulletin
+- E7283 · 7 oct 1978 · San Cataldo, Sicily, Italy · LDLN
+- E8093 · 8 oct 1984 · Prata di Principato Ultra, Avellino, Italy · LDLN
+- E6294 · mediados nov 1973 · Istrana Air Base, Veneto · Flying Saucer Review
+- E7138 · 27 abr 1978 · Rome, Italy · IUR
+- E7247 · 2 sep 1978 · Alessandrio, Piedmont, Italy · Notiziario UFO
+- E3227 · 14 nov 1954 · Forli, Italy · APRO Bulletin
+- E7146 · 10 may 1978 · Clavarazza, Genoa, Italy · IUR
+- E7328 · 12 dic 1978 · Ancona · Notiziario UFO
+- E8948 · 14 dic 1997 · Terni, Umbria, Italy · Strange Daze
+- E7298 · 25 oct 1978 · San Donato di Tagliacozzo, Abruzzo, Italy · IUR
+
+**Japón (8)**
+
+- E2259 · 22 abr 1952 · Naha Air Base on Okinawa, Japan · documentos en NICAP
+- E4791 · 18 mar (or 21) 1965 · Hiroshima, Japan · UFO Investigator
+- E8384 · 6 jul 1989 · Hakui, Ishikawa Prefecture, Japan · IUR
+- E3471 · 1 may 1956 · Tokyo, Japan · Flying Saucers
+- E3705 · 4 oct 1957 · Ichinoseki, Iwate Prefecture, Japan · Flying Saucer Review
+- E5204 · 13 feb 1967 · Tokyo, Japan · APRO Bulletin
+- E1012 · 3 may 1945 · Micronesia · United States
+- E3622 · 19 abr 1957 · Tokyo, Japan · SPACE
+
+**Kazajistán (1)**
+
+- E7865 · 1 jun 1982 · lugar sin extraer · Flying Saucer Review
+
+**Lituania (1)**
+
+- E10441 · 5 oct 2025 · Vilnius, Lithuania · bbc.com
+
+**Madagascar (1)**
+
+- E7229 · 21 ago 1978 · Fort-Dauphin · prensa, recortes de APCIC
+
+**Malasia (2)**
+
+- E5642 · 27 may 1968 · Kuala Lumpur, Malaysia · Flying Saucer Review
+- E3930 · 2 jun 1958 · lugar sin extraer · Space Probe
+
+**Marruecos (1)**
+
+- E5908 · 11 jun 1970 · Safi, Morocco · APRO Bulletin
+
+**México (7)**
+
+- E5201 · 11 feb? 1967 · Oaxaca State, Mexico · APRO Bulletin
+- E3834 · 11 dic 1957 · Mexico City · APRO Bulletin
+- E6045 · 19 mar 1972 · Santa Maria Acuexcomac, Puebla, Mexico · MUFON UFO Journal
+- E4694 · 9 ago 1964 · the Cerro Viejo, Sonora, Mexico · APRO Bulletin
+- E6164 · 22 may 1973 · Tierra Blanca, Veracruz, Mexico · Flying Saucer Review
+- E7151 · 15 may 1978 · lugar sin extraer · IUR
+- E9194 · 28 ago 2004 · Tapachula, Chiapas, Mexico · IUR
+
+**Nepal (1)**
+
+- E7797 · 26 sep 1981 · the Himalayas · IUR
+
+**Noruega (7)**
+
+- E4820 · 6 jul 1965 · the North Atlantic Ocean · Flying Saucer Review · posible reentrada del Kosmos 69
+- E3028 · 30 jun 1954 · lugar sin extraer · Flying Saucer Review
+- E7023 · 1 nov 1977 · Nybygda, Ringerike, Norway · APRO Bulletin
+- E5933 · 29 oct 1970 · Helleland, Rogaland, Norway · Scandinavian Newsletter
+- E7887 · 14 oct 1982 · Alta, Troms · Nordic UFO Newsletter
+- E3234 · 23 nov 1954 · Torpo, Viken County, Norway · Civilian Saucer Intelligence
+- E3065 · 20 ago 1954 · Mosjøen, Norway · Flying Saucer Review
+
+**Nueva Zelanda (29)**
+
+- E444 · 11 jul 1909 · Kaitangata · paperspast.natlib.govt.nz
+- E3405 · 1 nov 1955 · Waitara, New Zealand · ufocusnz.org.nz
+- E5325 · 30 may 1967 · Palmerston North, New Zealand · APRO Bulletin
+- E5853 · 4 sep 1969 · Ngatea, New Zealand · nzherald.co.nz
+- E7515 · 27 oct 1979 · lugar sin extraer · CUFOS
+- E4464 · 9 jul 1962 · lugar sin extraer · APRO Bulletin
+- E7125 · 2 abr 1978 · Henderson, New Zealand · Australian UFO Bulletin
+- E9277 · 8 mar 2007 · lugar sin extraer · ufocusnz.org.nz
+- E5563 · 24 ene 1968 · Island Bay, New Zealand · Saucer Scoop
+- E611 · 12 ago 1918 · Durie Hill, Whanganui, New Zealand · paperspast.natlib.govt.nz
+- E3082 · 9 sep 1954 · Nelson, New Zealand · CRIFO Orbit
+- E7105 · 12 mar 1978 · Kawerau, New Zealand · Australian UFO Bulletin
+- E612 · 13 ago 1918 · lugar sin extraer · paperspast.natlib.govt.nz
+- E5708 · 10 sep 1968 · Taradale, New Zealand · APRO Bulletin
+- E609 · 1 mar 1918 · Tahunanui Beach, Nelson, New Zealand · paperspast.natlib.govt.nz
+- E5748 · 18 dic? 1968 · Wairakei, New Zealand · Flying Saucer Review
+- E3901 · 9 abr 1958 · Nelson, New Zealand · Space Probe
+- E5706 · 6 sep 1968 · Taradale, New Zealand · APRO Bulletin
+- E4720 · 9 nov 1964 · Kailoa Station, Gisborne, New Zealand · APRO Bulletin
+- E4892 · 13 nov 1965 · South Island, New Zealand · Flying Saucer Review
+- E7043 · 6 dic 1977 · Tatapouri Point, New Zealand · IUR
+- E2779 · 30 may 1953 · Palmerston North, New Zealand · APRO Bulletin
+- E5865 · 30 oct 1969 · Waipukurau Aerodrome, New Zealand · Flying Saucer Review
+- E6851 · 22 mar 1977 · Wellington, New Zealand · IUR
+- E7104 · 11 mar 1978 · the Waimata Valley, New Zealand · IUR
+- E4140 · 3 nov 1959 · lugar sin extraer · Flying Saucer Review
+- E9278 · 16 mar 2007 · Tauranga, New Zealand · ufocusnz.org.nz
+- E9460 · 19–20 mar 2013 · Warkworth, New Zealand · ufocusnz.org.nz
+- E7042 · 2 dic 1977 · the Waimata Valley of New Zealand · IUR
+
+**Pakistán (1)**
+
+- E502 · 17 feb 1912 · the Arabian Sea · eresources.nlb.gov.sg
+
+**Panamá (1)**
+
+- E7165 · 17 jun 1978 · Balboa, Panama · IUR
+
+**Papúa Nueva Guinea (2)**
+
+- E992 · 19 mar 1945 · the Admiralty Islands · documentos en NICAP
+- E914 · jun 1944 · Torokina Beach, Bougainville Island, Papua New Guinea · ufocusnz.org.nz
+
+**Perú (4)**
+
+- E5390 · 6 ago 1967 · lugar sin extraer · APRO Bulletin
+- E6257 · 19 oct 1973 · Cocachacra, Peru · UFO Research Newsletter · posible fraude
+- E6718 · 8 sep 1976 · lugar sin extraer · IUR
+- E7342 · 25 dic 1978 · the Caynarachi River, San Martín · prensa, UFO Newsclipping Service
+
+**Polonia (5)**
+
+- E156 · 23 mar 1892 · Warsaw, Poland · timesmachine.nytimes.com
+- E824 · 25 mar 1942 · the Zuiderzee · thedebrief.org
+- E10429 · finales sep 2025 · NATO Falcon Autumn · united24media.com
+- E7489 · 5 sep 1979 · Sztum, Poland · Flying Saucer Review
+- E6814 · 2 feb 1977 · Gostyń, Poland · IUR
+
+**Portugal (4)**
+
+- E7896 · 2 nov 1982 · Serra de Montejunto and Torres Vedras, Portugal · IUR
+- E6337 · 26 ene 1974 · Lisbon, Portugal · APRO Bulletin
+- E4821 · 9 jul 1965 · Santa Maria Island · APRO Bulletin
+- E6702 · 10 ago 1976 · Albufeira, Portugal · Flying Saucer Review
+
+**Puerto Rico (8)**
+
+- E9108 · 20 feb 2002 · lugar sin extraer · IUR · probable aeróstato
+- E10008 · 26 abr 2023 · Puerto Rico’s Rafael Hernández Airport · thedebrief.org
+- E8338 · 28 dic 1988 · Cabo Rojo, Puerto Rico · MUFON UFO Journal
+- E6077 · ago–oct 1972 · San Juan and Ponce · Flying Saucer Review
+- E6329 · 3 ene 1974 · Bayamón, Puerto Rico · Awareness
+- E6972 · 4 sep 1977 · Corozal, Puerto Rico · Flying Saucer Review
+- E6714 · 1 sep 1976 · Aguada, Puerto Rico · IUR
+- E8552 · 31 mar 1991 · Palmarejo, Puerto Rico · Ufologist, The
+
+**Reino Unido (129)**
+
+- E7563 · 13 ene 1980 · London, England · Probe Report
+- E9763 · 1 sep 2020 · Leeds Airport, England · airproxboard.org.uk
+- E8421 · 11 nov 1989 · London · api.parliament.uk · probable meteoro
+- E4572 · 22 jul 1963 · Parr, St · Flying Saucer Review
+- E3723 · 21 oct 1957 · RAF Gaydon · Flying Saucer Review
+- E6833 · 23 feb 1977 · West Yorkshire, England · Northern UFO News
+- E8247 · 4 ago 1987 · Exmouth, Devon, England · prensa, UFO Newsclipping Service
+- E2850 · 9 oct 1953 · RAF Bawdsey · APRO Bulletin
+- E3334 · 25 may 1955 · lugar sin extraer · Flying Saucer News
+- E6882 · 3 may 1977 · Hainault · Flying Saucer Review
+- E7348 · 31 dic 1978 · the North York Moors, England · Northern UFO News · reentrada de un cohete
+- E9877 · principios feb 2022 · lugar sin extraer · westerntelegraph.co.uk
+- E5480 · 26 oct 1967 · Ringstead Bay, Dorset, England · UFO Investigator
+- E6550 · 30 ago? 1975 · Little Britain, Ontario · prensa, UFO Newsclipping Service
+- E9003 · 3 feb 1999 · the North Sea · IUR
+- E7363 · 4 ene 1979 · lugar sin extraer · Earthlink
+- E568 · 4 sep 1915 · lugar sin extraer · Northern UFO News
+- E6602 · 19 dic 1975 · Redditch, Worcestershire, England · Northern UFO News
+- E6965 · 28 ago 1977 · Windermere, Cumbria, England · Northern UFO News
+- E7246 · 1 sep 1978 · Llanerchymedd, Anglesey, Wales · Flying Saucer Review
+- E8045 · 15 abr 1984 · Llangernyw, North Wales · IUR
+- E8050 · 22 abr 1984 · Saltfleet, Lincolnshire, England · Northern UFO News
+- E3538 · 22 sep 1956 · lugar sin extraer · Flying Saucer Review
+- E4795 · 24 abr 1965 · Scoriton · BUFORA · fraude
+- E572 · 31 ene 1916 · Romford, Essex, England · UFO Brigantia
+- E2937 · 15 feb 1954 · the Lake District, England · Flying Saucer News · probable fraude
+- E3690 · 1 sep 1957 · Porthcawl, Bridgend County, Wales · Flying Saucer Review
+- E6654 · 2 abr 1976 · Bury, Greater Manchester, England · Flying Saucer Review
+- E563 · finales jun 1915 · Ashburton, Devon, England · Northern UFO News
+- E3372 · 16 ago 1955 · Bradford, West Yorks, England · Flying Saucer News
+- E7914 · 19 ene 1983 · Swansea · prensa, UFO Newsclipping Service
+- E509 · 17 ene 1913 · lugar sin extraer · airminded.org
+- E4447 · 21 may 1962 · lugar sin extraer · UFO Investigator
+- E7374 · 26 ene 1979 · Denbigh, Wales · Northern UFO News
+- E7472 · 27 ago 1979 · Yateley, Hampshire, England · Flying Saucer Review
+- E8137 · 27 sep 1985 · Long Clawson, England · prensa, UFO Newsclipping Service
+- E10390 · 19 may 2025 · lugar sin extraer · sentinel-news.org
+- E6951 · 3 ago 1977 · Thaxted, Essex, UK · BUFORA
+- E8273 · 9–10 dic 1987 · Nottingham, England · Northern UFO News
+- E8682 · 26 jun 1993 · Hartcliffe, Bristol, England · IUR
+- E521 · 21 feb 1913 · the Church Fenton · airminded.org
+- E549 · 21 oct 1914 · London, Ontario · prensa, Canadiana
+- E3037 · 8 jul 1954 · Orrell, Greater Manchester, England · Flying Saucer News
+- E5489 · 6 nov 1967 · Sopley, Hampshire, England · Spacelink
+- E6133 · 9 feb 1973 · lugar sin extraer · prensa, UFO Newsclipping Service
+- E6666 · 11 may 1976 · lugar sin extraer · Northern UFO News
+- E8757 · 2 ene 1995 · Brancepeth Castle, County Durham, England · prensa, UFO Newsclipping Service
+- E9659 · 19–21 dic 2018 · West Sussex, England · thesun.co.uk
+- E4006 · 28 dic 1958 · Portglenone, County Antrim, Northern Ireland · APRO Bulletin
+- E4617 · 10 dic 1963 · Shropshire, England · Northern UFO News
+- E7404 · 19 abr 1979 · Croy, Inverness, Scotland · prensa, UFO Newsclipping Service
+- E5892 · 28 mar 1970 · Warminster, Wiltshire, England · Flying Saucer Review · fraude
+- E6004 · 16 ago 1971 · lugar sin extraer · Flying Saucer Review
+- E6189 · 12 ago 1973 · Broxburn, West Lothian, Scotland · Awareness
+- E6904 · 6 jun 1977 · Barnard Castle, Teesdale, England · Flying Saucer Review
+- E4419 · feb 1962 · Mosborough, Sheffield, England · Flying Saucer Review
+- E4570 · 16 jul 1963 · Charlton, Wiltshire, England · Flying Saucer Review
+- E5854 · 6 sep 1969 · Reading, England · Flying Saucer Review
+- E5368 · 10 jul 1967 · Whippingham Primary School, Isle of Wight, England · Flying Saucer Review
+- E5479 · 26 oct 1967 · Hook, Hampshire, England · Flying Saucer Review
+- E7666 · oct 1980 · Perthshire, Scotland · CUFOS · posible fraude con un globo
+- E8560 · 26 abr 1991 · Warrington, Cheshire, England · IUR
+- E8690 · 2 sep 1993 · West Manchester, England · IUR
+- E5418 · 6 sep 1967 · Meir, Stoke-on-Trent, England · IUR
+- E8684 · ago 1993 · Rhyl, Clwyd, Wales · IUR
+- E6705 · 14 ago 1976 · Lake District National Park, Cumbria, England · Northern UFO News
+- E8983 · 18 oct 1998 · Sandwell Valley, West Midlands, England · prensa, UFO Newsclipping Service
+- E507 · 4 ene 1913 · Dover, England · airminded.org
+- E523 · 25 feb 1913 · Hornsea, Yorkshire, England · airminded.org
+- E3596 · 15 feb 1957 · Wardle, Lancashire, England · Flying Saucer Review
+- E6495 · 23 feb 1975 · Orpington, Greater London, England · BUFORA
+- E7380 · 8 feb 1979 · Broad Hinton, Wiltshire, England · prensa, UFO Newsclipping Service
+- E8657 · 19 ene 1993 · Ellastone, West Midlands, England · prensa, UFO Newsclipping Service
+- E8678 · 14 may 1993 · Ashbourne, England · prensa, UFO Newsclipping Service
+- E8824 · 9 mar 1996 · Gallows Corner, Romford, East London, England · prensa, UFO Newsclipping Service
+- E512 · 27 ene 1913 · Stretford, Greater Manchester, England · airminded.org
+- E516 · 2 feb 1913 · East Croydon, England · airminded.org
+- E518 · 5 feb 1913 · Newport, Cardiff · airminded.org
+- E3531 · 7 sep 1956 · The Loup · Flying Saucer Review
+- E3803 · 16 nov 1957 · Birmingham, England · Flying Saucer Review
+- E4612 · 16 nov 1963 · Saltwood, Kent, England · Flying Saucer Review
+- E5044 · 15 ago 1966 · Wood Green, London, England · Flying Saucer Review
+- E5180 · 28 ene 1967 · Studham Lower School, Bedfordshire, England · Flying Saucer Review
+- E5738 · 20 nov 1968 · Hanbury, Staffordshire, England · BUFORA
+- E7316 · 22 nov 1978 · Church Stowe, Northamptonshire, England · Northern UFO News
+- E8720 · mar 1994 · Bestwood Village, Nottinghamshire, England · prensa, UFO Newsclipping Service
+- E8967 · 5 jun 1998 · Llanidloes, Powys, Wales · prensa, UFO Newsclipping Service
+- E8969 · 26 jun 1998 · Stourbridge, England · prensa, UFO Newsclipping Service
+- E963 · 1945 · Sheffield, Yorkshire, England · Northern UFO News
+- E6603 · 28 dic 1975 · Gateshead, Durham, England · Northern UFO News
+- E6871 · 22 abr 1977 · Milford Haven, Pembrokeshire, Wales · prensa, UFO Newsclipping Service
+- E7175 · 3 jul 1978 · Louth, Lincolnshire, England · Northern UFO News
+- E7290 · 8 oct 1978 · Lowton, England · Northern UFO News
+- E8823 · 1 mar 1996 · Southport, Merseyside, England · prensa, UFO Newsclipping Service
+- E8837 · 4 jun 1996 · Cornwall, England · Northern UFO News
+- E9006 · 24 mar 1999 · Brinsley, Nottinghamshire · prensa, UFO Newsclipping Service
+- E4421 · 9 feb 1962 · lugar sin extraer · Flying Saucer Review
+- E4622 · 27 dic 1963 · Epping, Essex, England · Flying Saucer Review
+- E4907 · 7 ene 1966 · Wilmslow, Cheshire, England · Flying Saucer Review
+- E7542 · 11 dic 1979 · Bolton, Greater Manchester, England · Flying Saucer Review
+- E4780 · 12 feb 1965 · Bath, Somerset, England · Flying Saucer Review
+- E5033 · 22 jul 1966 · Llandrindod Wells, Powys, Wales · Flying Saucer Review
+- E5484 · 27 oct 1967 · Winchester, Hampshire, England · Awareness
+- E5827 · 19 jun 1969 · Bircham Newton, Norfolk, England · Flying Saucer Review
+- E5940 · 20 nov 1970 · Scunthorpe, England · South Lincs UFO Study Group
+- E6801 · 21 ene 1977 · Bridlington, Yorkshire, England · Flying Saucer Review
+- E6841 · 9 mar 1977 · Nelson, Lancashire, England · Flying Saucer Review
+- E6905 · 6 jun 1977 · Waltham Abbey, Essex, England · Flying Saucer Review
+- E6942 · finales jul 1977 · Newbiggin-by-the-Sea, Northumberland, England · Flying Saucer Review
+- E6971 · sep 1977 · lugar sin extraer · Flying Saucer Review
+- E7009 · 20 oct 1977 · Bromley, Kent, England · IUR
+- E7649 · 6 sep 1980 · Hampshire, England · Probe Report
+- E3304 · 11 mar 1955 · Bexleyheath, London, England · Flying Saucer Review
+- E4898 · 15 dic 1965 · lugar sin extraer · Flying Saucer Review
+- E5623 · 27 abr 1968 · Brislington, Bristol, England · Flying Saucer Review
+- E5988 · 25 may 1971 · Odstone, Leicestershire, England · Flying Saucer Review
+- E6954 · 4 ago 1977 · Teddington · IUR
+- E7080 · 27 ene 1978 · Frodsham, Cheshire, England · Flying Saucer Review
+- E7707 · 6 dic 1980 · Poole, Dorset, England · Flying Saucer Review
+- E8046 · 18 abr 1984 · Suffolk, England · IUR
+- E8542 · feb 1991 · Warrington, Cheshire, England · IUR
+- E4343 · 4 jul 1961 · Ryde, Isle of Wight, England · Flying Saucer Review
+- E4713 · 7 oct 1964 · lugar sin extraer · Flying Saucer Review
+- E4781 · 14 feb 1965 · Dover, England · Flying Saucer Review
+- E5296 · 28 abr 1967 · Brixham, Devon, England · UFO Investigator
+- E8051 · 25 abr 1984 · Blairgowrie, Scotland · IUR
+- E6804 · finales ene 1977 · Shoreditch, Hackney, London · Flying Saucer Review
+- E6753 · 14 nov 1976 · Winchester, England · Flying Saucer Review
+- E6989 · finales sep 1977 · Parkstone, Poole, Dorset, England · Flying Saucer Review
+
+**Reunión (1)**
+
+- E5685 · 31 jul 1968 · La Plaine · Flying Saucer Review
+
+**Rumania (1)**
+
+- E6340 · 8 feb 1974 · Vălenii de Munte, Romania · APRO Bulletin
+
+**Rusia (4)**
+
+- E5562 · 23 ene 1968 · Kaluga, Russia · Saucer Scoop
+- E10001 · 4 abr? 2023 · Saint Petersburg, Russia · newsweek.com
+- E8764 · 14 mar 1995 · St · IUR
+- E8932 · 17 sep 1997 · lugar sin extraer · republicworld.com
+
+**Siria (1)**
+
+- E9776 · 2021 · Syria · liberationtimes.com
+
+**Sri Lanka (1)**
+
+- E4172 · 18 ene 1960 · Kollupitiya, Colombo, Sri Lanka · Flying Saucer Review
+
+**Sudáfrica (9)**
+
+- E3734 · 1 nov 1957 · Krugersdorp, Gauteng, South Africa · Flying Saucer Review
+- E7362 · 4 ene 1979 · Krugersdorp, Gauteng, South Africa · Afrinews
+- E3462 · 7 abr 1956 · Rosetta, KwaZulu-Natal, South Africa · Flying Saucer Review
+- E6541 · 31 jul 1975 · Loxton, Northern Cape, South Africa · prensa, UFO Newsclipping Service
+- E5955 · 26 ene 1971 · Bredasdorp, Western Cape, South Africa · prensa, UFO Newsclipping Service
+- E8768 · 10 abr 1995 · Merweville, South Africa · Afrinews
+- E6066 · 11 jul 1972 · Cyrildene, Johannesburg, South Africa · Flying Saucer Review
+- E4618 · 14 dic 1963 · Parys, South Africa · Flying Saucer Review
+- E6391 · 14 jun 1974 · Hattingspruit, KwaZulu-Natal, South Africa · MUFON UFO Journal
+
+**Suecia (19)**
+
+- E9023 · 11 nov 1999 · Tomelilla, Skåne, Sweden · IUR
+- E9873 · 17 ene 2022 · Forsmark, Sweden · bbc.com
+- E5896 · 29–30 abr 1970 · Lake Anten, Västra Götaland, Sweden · Flying Saucer Review
+- E6861 · 10 abr 1977 · Flykälen, Jämtland, Sweden · prensa, UFO Newsclipping Service
+- E1228 · 21 mar 1947 · lugar sin extraer · timesmachine.nytimes.com
+- E5922 · 29 ago 1970 · Enebacken, Sweden · Flying Saucer Review
+- E7805 · 15 oct 1981 · Hällefors, Sweden · Nordic UFO Newsletter
+- E6764 · 5 dic 1976 · Sollefteå, Västernorrland, Sweden · UFO Information
+- E3677 · 5 ago 1957 · Gotland, Sweden · APRO Bulletin
+- E5232 · 5 mar 1967 · Lövåsen, Vilhelmina, Sweden · APRO Bulletin
+- E5256 · 22 mar 1967 · Tjuvkil, Västra Götaland, Sweden · Sokaren
+- E6617 · 7 ene 1976 · Undersåker, Jamtland, Sweden · UFO-Nytt Kalmar-Öland
+- E4889 · 5 nov? 1965 · Luleå, Sweden · Flying Saucer Review
+- E5979 · 30 abr 1971 · Åsenhöga, Gnosjö, Sweden · Flying Saucer Review
+- E6010 · 20 sep 1971 · Öjebyn, Sweden · GICOFF-Information
+- E7834 · 2 feb 1982 · Skövde, Sweden · IUR
+- E8718 · 15 feb 1994 · Grillby, Sweden · AFU Newsletter
+- E5400 · 23 ago 1967 · Östergötland, Sweden · APRO Bulletin
+- E4002 · 20 dic 1958 · Helsingborg, Sweden · APRO Bulletin
+
+**Suiza (3)**
+
+- E4845 · 3 ago 1965 · Vignelz, Canton Bern, Switzerland · Flying Saucer Review
+- E8515 · 14 oct 1990 · Zürich, Switzerland · IUR
+- E7905 · 21 dic 1982 · Orbe, Vaud, Switzerland · CUFOS
+
+**Tailandia (2)**
+
+- E501 · 24 ago 1911 · the Gulf of Thailand · eresources.nlb.gov.sg
+- E5791 · 14 mar 1969 · Thailand · UFO Investigator
+
+**Taiwán (1)**
+
+- E7764 · 12 jun 1981 · lugar sin extraer · CUFOS
+
+**Turquía (6)**
+
+- E1583 · principios may 1948 · Adapazari, Sakarya · Blue Book
+- E7857 · 23 abr 1982 · Ankara, Turkey · IUR
+- E7815 · 15 dic 1981 · Aksaray · IUR
+- E7817 · 21 dic 1981 · Aksaray, Turkey · IUR
+- E7832 · 15 ene 1982 · Havsa, Edirne · IUR
+- E7866 · 3 jun 1982 · Demirköy, Kirklareli, Turkey · IUR
+
+**Ucrania (3)**
+
+- E8378 · 24 jun 1989 · Kyiv, Ukraine · IUR
+- E8379 · 30 jun 1989 · Kyiv, Ukraine · IUR
+- E8382 · 4 jul 1989 · Kyiv, Ukraine · IUR
+
+**Uruguay (6)**
+
+- E6693 · 1 ago 1976 · Tacuarembó, Uruguay · prensa, UFO Newsclipping Service
+- E6867 · 19 abr 1977 · Rocha, Uruguay · prensa, UFO Newsclipping Service
+- E7383 · 13 feb 1979 · lugar sin extraer · prensa, UFO Newsclipping Service
+- E6828 · 18 feb 1977 · Salto, Uruguay · APRO Bulletin
+- E7393 · 2 mar 1979 · Rivera, Uruguay · IUR
+- E6740 · 19 oct 1976 · Paso de Los Toros, Durazno, Uruguay · IUR
+
+**Venezuela (15)**
+
+- E3609 · 23 mar 1957 · lugar sin extraer · APRO Bulletin
+- E3291 · 10 feb 1955 · Caracas, Venezuela · APRO Bulletin
+- E4327 · 22 may 1961 · Santa Teresa del Tuy, Venezuela · APRO Bulletin
+- E5013 · 11 jun 1966 · Coro, Falcón State, Venezuela · APRO Bulletin
+- E3844 · 18 dic 1957 · Caracas, Venezuela · APRO Bulletin
+- E3257 · 16 dic 1954 · San Carlos, Venezuela · APRO Bulletin
+- E4290 · ene 1961 · lugar sin extraer · APRO Bulletin
+- E3433 · 18 ene? 1956 · Los Caracas, Venezuela · CRIFO Orbit
+- E3451 · 4 mar 1956 · La Guaira, Venezuela · APRO Bulletin
+- E4865 · 15 sep 1965 · lugar sin extraer · APRO Bulletin
+- E5385 · 4 ago 1967 · lugar sin extraer · UFO Investigator
+- E5402 · 25 ago o 27 1967 · Catia La Mar, Vargas, Venezuela · UFO Investigator
+- E4909 · 8 ene 1966 · Valencia, Venezuela · APRO Bulletin
+- E4919 · 19 ene 1966 · Acarigua, Venezuela · APRO Bulletin
+- E5384 · 3 ago 1967 · Caracas, Venezuela · APRO Bulletin
+
+**Zimbabue (2)**
+
+- E7788 · 15 ago 1981 · Mutare, Zimbabwe · MUFON UFO Journal
+- E6537 · 15–16 jul 1975 · Bulawayo, Zimbabwe · MUFON UFO Journal
+
+**En el mar (10)**
+
+- E4257 · 25 sep 1960 · lugar sin extraer · documentos en NICAP
+- E9184 · primavera (hemisferio norte) 2004 · lugar sin extraer · thedebrief.org
+- E8166 · 26 feb 1986 · London, England · IUR · meteoro o basura espacial
+- E1986 · 4 ago 1950 · the North Atlantic · archivos de la CIA
+- E3048 · 28 jul 1954 · Cape Cod, Massachusetts · timesmachine.nytimes.com
+- E6527 · 23 jun 1975 · lugar sin extraer · BUFORA
+- E3465 · 13 abr 1956 · the Pacific Ocean · Akualele Research Group
+- E7879 · 17 sep 1982 · the South Atlantic · UFO Research Australia Newsletter
+- E7232 · 23 ago 1978 · the Indian Ocean · IUR
+- E8879 · invierno (hemisferio norte) 1997 · the South Pacific · IUR
+
+**Lugar no revelado (5)**
+
+- E10192 · 16 may 2024 · the Middle East · dvidshub.net
+- E9869 · 2022 · the US Africa Command · dvidshub.net
+- E10011 · 9 may 2023 · the Middle East · dvidshub.net
+- E10124 · 2024 · the US Africa Command · dvidshub.net
+- E10260 · 31 oct 2024 · the Middle East · dvidshub.net
