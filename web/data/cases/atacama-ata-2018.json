@@ -70,14 +70,14 @@
       "src": "/pursue/atacama-ata-2018-recreacion.webp",
       "type": "image",
       "role": "contexto",
-      "title": "Recreación · La calle principal de La Noria, el pueblo donde apareció el cuerpo",
-      "title_en": "Recreation · The main street of La Noria, the town where the body was found",
-      "description": "El pueblo aparece como era hacia 1910, sin las personas de la foto; hoy está abandonado. El dibujo no muestra los restos.",
-      "description_en": "The town is shown as it was around 1910, without the people in the photo; it is now abandoned. The drawing does not show the remains.",
-      "source": "Dibujo de UAP Codex a partir de una foto de autor desconocido (Biblioteca Nacional de Chile), Wikimedia Commons",
-      "source_en": "UAP Codex drawing based on a photo by an unknown author (Biblioteca Nacional de Chile), Wikimedia Commons",
-      "license": "Dominio público",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:La_Noria_1910.jpg"
+      "title": "Recreación · El hallazgo del cuerpo, desenterrado entre las ruinas de un pueblo salitrero",
+      "title_en": "Recreation · The finding of the body, dug up among the ruins of a nitrate town",
+      "description": "Sigue la versión del Consejo de Monumentos Nacionales y de la prensa chilena: el cuerpo salió de la tierra. Otra versión dice que estaba en un estante. Las ruinas son las de otra oficina salitrera, Francisco Puelma; el hombre, la pala y el atado de tela son una suposición. No se muestran los restos.",
+      "description_en": "It follows the version of Chile's National Monuments Council and the Chilean press: the body came out of the ground. Another version says it was on a shelf. The ruins are those of another nitrate works, Francisco Puelma; the man, the shovel and the cloth bundle are a guess. The remains are not shown.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Cristiancito1980, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Cristiancito1980, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Calle_larga-Puelma.jpg"
     },
     {
       "role": "contexto",

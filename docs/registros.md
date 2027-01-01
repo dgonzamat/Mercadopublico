@@ -281,7 +281,7 @@ Se miraron todas las imágenes alojadas y salieron 41 que no eran del caso en 38
 
 ### Registro (NO re-buscar) · fichas que abrían con un papel sin el suceso (1 ene 2027)
 
-Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del suceso: Vins, Cressy, Ilkley (la foto del testigo tiene derechos), Todmorden, Pinuno (las fotos del CCC tienen derechos), Tasmania, Canarias 1976 y West Midlands. Tremonton abre con un detalle del video DVIDS 1023402 (segundo 32,67) en grises y con el contraste realzado, donde se ven los objetos; Washington 1952, con el diario del radar (D266, pág. 3 del extracto). Ata se queda con la calle de La Noria: las versiones del hallazgo no coinciden y no se dibujan los restos. Commons sin resultados para «Lockheed F-94».
+Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del suceso: Vins, Cressy, Ilkley (la foto del testigo tiene derechos), Todmorden, Pinuno (las fotos del CCC tienen derechos), Tasmania, Canarias 1976 y West Midlands. Tremonton abre con un detalle del video DVIDS 1023402 (segundo 32,67) en grises y con el contraste realzado, donde se ven los objetos; Washington 1952, con el diario del radar (D266, pág. 3 del extracto). Ata abre con el hallazgo entre ruinas salitreras (foto de Puelma; en Commons, La Noria solo tiene fotos de 1879 a 1910), en la versión del cuerpo desenterrado y sin dibujar los restos.
 
 ### Registro (NO re-buscar) · fuentes de la tanda 31 (31 dic 2026)
 
