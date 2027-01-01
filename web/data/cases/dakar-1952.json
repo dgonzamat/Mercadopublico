@@ -1,0 +1,117 @@
+{
+  "id": "dakar-1952",
+  "num": 950,
+  "name": "Dakar · una estela rojiza cruza el cielo al amanecer",
+  "name_en": "Dakar · a reddish streak crosses the dawn sky",
+  "seoTitle": "Dakar 1952: una luz de cinco segundos al amanecer",
+  "seoTitle_en": "Dakar 1952: a five-second light in the dawn sky",
+  "seoDescription": "El 3 de julio de 1952, un técnico de radio vio cinco segundos un objeto con estelas rojizas sobre Dakar, Senegal. El diario que lo publicó lo creyó un meteoro.",
+  "seoDescription_en": "On July 3, 1952, a radio engineer saw an object with reddish streaks over Dakar, Senegal, for five seconds. The newspaper that ran the story thought it a meteor.",
+  "year_start": 1952,
+  "country": "SN",
+  "country_name": "Senegal",
+  "flag": "🇸🇳",
+  "location": {
+    "lat": 14.72,
+    "lng": -17.43,
+    "place": "Hann, Dakar, Senegal",
+    "place_en": "Hann, Dakar, Senegal",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "meteoro",
+  "posterior": {
+    "mundano_natural": 0.87,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.07
+  },
+  "probability": 10,
+  "summary": "A las 6:08 de la mañana del 3 de julio de 1952, el director técnico de la emisora de radio de Hann, en Dakar, vio un objeto achatado y afilado que dejaba estelas rojizas con un tinte azulado. Cruzó un cielo despejado en unos cinco segundos. El diario local Paris-Dakar publicó su relato y añadió la opinión de su redactor: era un meteoro. Los datos encajan con esa explicación. La noticia se conserva porque la CIA la tradujo, sin evaluarla, en un informe sobre aeronaves no convencionales en el África francesa.",
+  "summary_en": "At 6:08 a.m. on July 3, 1952, the technical manager of the radio station at Hann, in Dakar, saw a flat, tapered object trailing reddish streaks with a bluish tinge. It crossed a clear sky in about five seconds. The local daily Paris-Dakar printed his account and added its own reporter's opinion: it was a meteor. The details fit that explanation. The story survives because the CIA translated it, without evaluating it, in a report on unconventional aircraft in French Africa.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/dakar-1952-documento.jpg",
+      "type": "image",
+      "title": "La noticia de Dakar, traducida por la CIA",
+      "title_en": "The Dakar story, translated by the CIA",
+      "description": "Primera de las tres páginas del informe 00-W-25291, distribuido el 9 de febrero de 1953. Lo de Dakar es la primera noticia, con el comentario del redactor al final. Lleva la advertencia «THIS IS UNEVALUATED INFORMATION»: información sin evaluar. La agencia tachó algunos datos internos.",
+      "description_en": "First of the three pages of report 00-W-25291, distributed on February 9, 1953. Dakar is the first item, with the reporter's comment at the end. It carries the warning \"THIS IS UNEVALUATED INFORMATION.\" The agency blacked out some internal details.",
+      "source": "CIA, informe 00-W-25291 (documento C00015470), vía archive.org",
+      "source_en": "CIA, report 00-W-25291 (document C00015470), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/CIAUFO/ReportsOfUnconventionalAircraftInFrenchAfricaCorsicaAndWesternEuropeDoc_0005516157.pdf"
+    }
+  ],
+  "whatHappened": "En julio de 1952, Dakar era la capital del África Occidental Francesa, la federación de colonias de la que formaba parte Senegal. La ciudad crecía deprisa: había pasado de 50.000 habitantes en 1940 a 200.000 en 1950, según la revista francesa Réalités. Hann, un barrio junto a la bahía, tenía una estación de radiodifusión.\n\nEl director técnico de esa estación estaba la mañana del 3 de julio en la ruta del Front de Terre, al norte del centro de la ciudad. Eran las 6:08 en punto, según el relato que recogió la prensa. Las estrellas ya no se veían y el cielo estaba despejado. Miraba al sur, hacia Dakar, cuando algo apareció por encima del centro de recepción de la radio.\n\nDescribió un objeto achatado pero afilado, que soltaba estelas de luz bastante largas, rojizas y con un tinte azulado. Se movía a una «velocidad de vértigo», que él calculó en dos o tres veces la de los aviones más rápidos. Lo tuvo a la vista unos cinco segundos.\n\nSegún el testigo, cruzó de oeste a este y desapareció con un giro brusco hacia arriba. Creía que volaba a unos 1.500 metros cuando lo vio, aunque admitió que era difícil juzgar la altura. Su nombre no aparece en la traducción que se conserva, y no se menciona a nadie más que lo viera.\n\nParis-Dakar, el diario de la ciudad, publicó el relato con fecha de ese mismo día. Debajo, su redactor dio otra lectura: el objeto era un meteoro y había desaparecido hacia abajo, no hacia arriba. La traducción no explica en qué se basaba para corregir al testigo.\n\nNueve días después, la noticia salió en otra colonia y con otra forma. La Guinée Française, un periódico de Conakry, en Guinea, citaba a France-Afrique, un semanario de Dakar. Hablaba ya de un «platillo volante», conservaba la hora, la forma y los 1.500 metros, y añadía que no había aviones en vuelo sobre la ciudad. Pero decía que el objeto iba hacia el sur, no hacia el este, y no mencionaba la opinión de que fuera un meteoro.\n\nLas dos versiones llegaron a Washington. La CIA revisaba prensa extranjera y traducía lo que pudiera interesar a otras agencias. Distribuyó la de Conakry el 2 de septiembre de 1952 y la de Paris-Dakar el 9 de febrero de 1953. Las dos llevan la advertencia de que la información no está evaluada, y ninguna de las dos avisa de que existe la otra.",
+  "whatHappened_en": "In July 1952, Dakar was the capital of French West Africa, the federation of colonies that included Senegal. The city was growing fast: it had gone from 50,000 inhabitants in 1940 to 200,000 in 1950, according to the French magazine Réalités. Hann, a district on the bay, had a broadcasting station.\n\nOn the morning of July 3, the station's technical manager was on the Route du Front de Terre, north of the city center. It was exactly 6:08, according to the account the press picked up. The stars were no longer visible and the sky was clear. He was looking south, toward Dakar, when something appeared above the radio reception center.\n\nHe described a flat but tapered object giving off rather long streaks of light, reddish with a bluish tinge. It was moving at \"a dizzy speed,\" which he put at two or three times that of the fastest planes. He had it in view for about five seconds.\n\nAccording to the witness, it crossed from west to east and disappeared with a swoop upward. He believed it was at about 1,500 meters when he first noticed it, though he admitted that the altitude was hard to judge. His name does not appear in the surviving translation, and no other witness is mentioned.\n\nParis-Dakar, the city's daily, ran the account under that same day's date. Below it, the paper's reporter offered a different reading: the object was a meteor, and it had disappeared downward, not upward. The translation does not say what he based that correction on.\n\nNine days later the story appeared in another colony in another form. La Guinée Française, a newspaper in Conakry, Guinea, quoted France-Afrique, a Dakar weekly. It now spoke of a \"flying saucer,\" kept the time, the shape and the 1,500 meters, and added that no aircraft were in flight over the city. But it said the object was moving south, not east, and it did not mention the view that it was a meteor.\n\nBoth versions reached Washington. The CIA went through the foreign press and translated what might interest other agencies. It distributed the Conakry version on September 2, 1952, and the Paris-Dakar one on February 9, 1953. Both carry a warning that the information is unevaluated, and neither points out that the other exists.",
+  "whyMatters": "La explicación más sencilla la dio el propio diario el primer día, y los datos la apoyan. Cinco segundos, una luz con cola y colores vivos son rasgos corrientes de un bólido, un meteoro muy brillante. La Sociedad Americana de Meteoros señala que los bólidos suelen durar unos segundos, que se han descrito en colores que van del rojo al azul y que pueden dejar un rastro luminoso.\n\nLa velocidad también encaja, si se corrige la altura. El avión más rápido de entonces, según la marca oficial, volaba a unos 1.080 km/h. Dos o tres veces eso, a 1.500 metros de altura, es una velocidad angular que puede traducirse a otra distancia. Según un cálculo hecho para este caso, la misma luz situada a 80 km de altura, donde arden muchos meteoros, iría a entre 32 y 48 km por segundo. Los meteoros entran en la atmósfera a entre 11 y 72.\n\nQueda el giro hacia arriba, lo único que el testigo y el redactor discutieron. Un meteoro no remonta el vuelo, pero uno que se acerca al observador parece subir en el cielo aunque esté bajando, por simple perspectiva. En cinco segundos y sin referencias, es una impresión fácil de tener. No prueba que fuera eso lo que pasó, y nadie más dio su versión.\n\nEl caso muestra además cómo cambia una noticia al copiarse. Entre Dakar y Conakry se perdió la explicación, apareció la palabra «platillo» y el rumbo pasó del este al sur, quizá porque el testigo miraba al sur. Quien leyera solo la versión de septiembre no sabía que alguien había propuesto un meteoro.\n\nAquel verano la prensa del África francesa publicó muchas historias parecidas, y varias apuntan a lo mismo. Diez días después, una bola de fuego recorrió el cielo de medio Marruecos ([[casablanca-1952]]). El 7 de agosto, Paris-Dakar recogió otra respuesta escéptica: según el director del servicio meteorológico de Argelia, los platillos vistos sobre Argel eran globos sonda con una luz.",
+  "whyMatters_en": "The simplest explanation came from the newspaper itself on the first day, and the details support it. Five seconds, a light with a tail and vivid colors are common features of a fireball, a very bright meteor. The American Meteor Society notes that fireballs usually last a few seconds, that they have been reported in colors from red to blue, and that they can leave a glowing trail.\n\nThe speed fits too, once the altitude is corrected. The fastest plane of the day, going by the official record, flew at about 1,080 km/h. Two or three times that, at 1,500 meters up, is an angular speed that can be translated to another distance. By a calculation made for this case, the same light placed 80 km up, where many meteors burn, would be moving at 32 to 48 km per second. Meteors enter the atmosphere at 11 to 72.\n\nThat leaves the upward swoop, the one point on which the witness and the reporter disagreed. A meteor does not climb, but one that is approaching the observer seems to rise in the sky even as it descends, purely because of perspective. In five seconds and with nothing to measure against, it is an easy impression to get. That does not prove it is what happened, and no one else gave their version.\n\nThe case also shows how a story changes as it is copied. Between Dakar and Conakry the explanation was lost, the word \"saucer\" appeared and the heading shifted from east to south, perhaps because the witness was facing south. Anyone who read only the September version had no way of knowing that a meteor had been suggested.\n\nThat summer the press in French Africa ran many similar stories, and several point the same way. Ten days later a ball of fire crossed the sky over half of Morocco ([[casablanca-1952]]). On August 7, Paris-Dakar carried another skeptical answer: according to the head of the Algerian weather bureau, the saucers seen over Algiers were weather balloons carrying a light.",
+  "evidence": [
+    "Paris-Dakar, 3 de julio de 1952, traducido en el informe 00-W-25291 de la CIA (p. 1): el director técnico de la estación de Hann, a las 6:08, ve unos cinco segundos un objeto «flat but tapered», achatado pero afilado, que va de oeste a este.",
+    "El mismo texto recoge la opinión del redactor del diario: el objeto «was a meteor» y desapareció «in a downward, not upward, trajectory», hacia abajo y no hacia arriba.",
+    "La Guinée Française (Conakry), 12 de julio de 1952, traducida en el informe 00-W-23845 de la CIA (p. 1): cita a France-Afrique, da rumbo sur y unos 1.500 metros, y dice que no había aviones en vuelo sobre Dakar a esa hora.",
+    "Los dos informes van marcados «THIS IS UNEVALUATED INFORMATION». El de febrero de 1953 tiene señaladas como destinatarias las casillas del Departamento de Estado, el Ejército, la Marina y la Fuerza Aérea.",
+    "Según un cálculo hecho para este caso con las coordenadas de Hann y la hora de Greenwich, la que se usaba en Dakar, el Sol estaba a las 6:08 a casi 9 grados bajo el horizonte y salió unos 40 minutos después. Concuerda con un cielo claro en el que ya no se distinguían las estrellas."
+  ],
+  "evidence_en": [
+    "Paris-Dakar, July 3, 1952, translated in CIA report 00-W-25291 (p. 1): at 6:08 a.m. the technical manager of the Hann station sees, for about five seconds, a \"flat but tapered\" object moving from west to east.",
+    "The same text gives the opinion of the paper's reporter: the object \"was a meteor\" and disappeared \"in a downward, not upward, trajectory.\"",
+    "La Guinée Française (Conakry), July 12, 1952, translated in CIA report 00-W-23845 (p. 1): it quotes France-Afrique, gives a southward heading and about 1,500 meters, and says no aircraft were in flight over Dakar at the time.",
+    "Both reports are stamped \"THIS IS UNEVALUATED INFORMATION.\" The one from February 1953 has the boxes for the State Department, Army, Navy and Air Force checked as recipients.",
+    "By a calculation made for this case from the coordinates of Hann and Greenwich time, which Dakar used, the Sun was almost 9 degrees below the horizon at 6:08 and rose about 40 minutes later. That agrees with a brightening sky in which the stars could no longer be made out."
+  ],
+  "sources": [
+    {
+      "name": "CIA, informe 00-W-25291, «Reports of Unconventional Aircraft in French Africa, Corsica, and Western Europe» (9 feb 1953)",
+      "name_en": "CIA, report 00-W-25291, \"Reports of Unconventional Aircraft in French Africa, Corsica, and Western Europe\" (February 9, 1953)",
+      "url": "https://archive.org/download/CIAUFO/ReportsOfUnconventionalAircraftInFrenchAfricaCorsicaAndWesternEuropeDoc_0005516157.pdf",
+      "note": "Tres páginas. Traduce la noticia de Paris-Dakar del 3 de julio (p. 1) y la del servicio meteorológico argelino, del 7 de agosto (p. 2). Es la traducción, no el periódico.",
+      "note_en": "Three pages. It translates the Paris-Dakar story of July 3 (p. 1) and the one on the Algerian weather bureau of August 7 (p. 2). It is the translation, not the newspaper."
+    },
+    {
+      "name": "CIA, informe 00-W-23845, «Unidentified Flying Objects over Morocco and French West Africa» (2 sep 1952)",
+      "name_en": "CIA, report 00-W-23845, \"Unidentified Flying Objects over Morocco and French West Africa\" (September 2, 1952)",
+      "url": "https://archive.org/download/CIAUFO/UnidentifiedFlyingObjectsOverMoroccoAndFrenchWestAfricaDoc_0005516149.pdf",
+      "note": "Traduce la versión de La Guinée Française del 12 de julio (p. 1), que a su vez cita al semanario France-Afrique.",
+      "note_en": "It translates the July 12 version in La Guinée Française (p. 1), which in turn quotes the weekly France-Afrique."
+    },
+    {
+      "name": "American Meteor Society, «Fireball FAQ»",
+      "name_en": "American Meteor Society, \"Fireball FAQ\"",
+      "url": "https://www.amsmeteors.org/fireballs/faqf/",
+      "note": "Duración, colores, rastros y velocidades de entrada de los meteoros brillantes (11 a 72 km/s).",
+      "note_en": "Duration, colors, trails and entry speeds of bright meteors (11 to 72 km/s)."
+    },
+    {
+      "name": "Wikipedia, «Flight airspeed record»",
+      "name_en": "Wikipedia, \"Flight airspeed record\"",
+      "url": "https://en.wikipedia.org/wiki/Flight_airspeed_record",
+      "note": "Marca oficial vigente en julio de 1952: 1.079,6 km/h, de un F-86A en septiembre de 1948. Se usa solo para el cálculo de velocidad.",
+      "note_en": "Official record standing in July 1952: 1,079.6 km/h, set by an F-86A in September 1948. Used only for the speed calculation."
+    },
+    {
+      "name": "«Le groupe de Breteuil: Paris-Dakar, Abidjan-Matin…», Réalités, junio de 1960, reproducido por entreprises-coloniales.fr",
+      "name_en": "\"Le groupe de Breteuil: Paris-Dakar, Abidjan-Matin…,\" Réalités, June 1960, reproduced by entreprises-coloniales.fr",
+      "url": "https://www.entreprises-coloniales.fr/afrique-occidentale/Breteuil-Afrique_noire.pdf",
+      "note": "Historia del diario, fundado en 1933, y población de Dakar en 1940 y 1950.",
+      "note_en": "History of the daily, founded in 1933, and population of Dakar in 1940 and 1950."
+    }
+  ],
+  "classBasis": {
+    "es": "El redactor de Paris-Dakar escribió, junto al relato del testigo, que el objeto era un meteoro y que cayó hacia abajo (informe de la CIA 00-W-25291, p. 1). A favor: unos cinco segundos, estelas rojizas y azuladas, gran velocidad y cielo despejado antes de salir el Sol. En contra: el testigo lo vio achatado y dijo que se fue hacia arriba, y hay una sola persona que lo cuente. La CIA no evaluó la noticia.",
+    "en": "Alongside the witness's account, the Paris-Dakar reporter wrote that the object was a meteor and that it went downward (CIA report 00-W-25291, p. 1). In favor: about five seconds, reddish and bluish streaks, great speed and a clear sky before sunrise. Against: the witness saw it as flat and said it left upward, and only one person reported it. The CIA did not evaluate the story.",
+    "source": "Paris-Dakar, 3 de julio de 1952, en el informe de la CIA 00-W-25291, p. 1",
+    "source_en": "Paris-Dakar, July 3, 1952, in CIA report 00-W-25291, p. 1",
+    "url": "https://archive.org/download/CIAUFO/ReportsOfUnconventionalAircraftInFrenchAfricaCorsicaAndWesternEuropeDoc_0005516157.pdf"
+  },
+  "evidenceReviewed": "2027-01-01"
+}

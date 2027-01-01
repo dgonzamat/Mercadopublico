@@ -1,0 +1,150 @@
+{
+  "id": "concorde-eclipse-1973",
+  "num": 952,
+  "name": "Concorde 001 · una mancha brillante en una foto del eclipse",
+  "name_en": "Concorde 001 · a bright blob in a photo from the eclipse flight",
+  "seoTitle": "La «soucoupe» del Concorde: la foto del eclipse de 1973",
+  "seoTitle_en": "The Concorde \"saucer\": the 1973 eclipse flight photo",
+  "seoDescription": "Una foto tomada desde el Concorde 001 sobre Chad en 1973 mostró una mancha con forma de platillo. Un astrofísico la atribuyó a la nube de un meteoro.",
+  "seoDescription_en": "A 1973 photo taken from Concorde 001 over Chad showed a saucer-shaped blob. A French astrophysicist attributed it to a cloud left by a meteor.",
+  "year_start": 1973,
+  "country": "TD",
+  "country_name": "Chad",
+  "flag": "🇹🇩",
+  "location": {
+    "lat": 13.9,
+    "lng": 15.2,
+    "place": "Sobre Chad, cerca de Fort-Lamy (hoy Yamena)",
+    "place_en": "Over Chad, near Fort-Lamy (now N'Djamena)",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "meteoro",
+  "posterior": {
+    "mundano_natural": 0.87,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.09
+  },
+  "probability": 10,
+  "summary": "El 30 de junio de 1973, el avión supersónico Concorde 001 siguió un eclipse total de Sol a través de África. Al revelar las fotos del vuelo, un técnico francés halló en una, tomada sobre Chad, una mancha brillante con forma de platillo que él no había visto. La televisión la mostró el 31 de enero de 1974 y la prensa habló de una «soucoupe volante» de 200 metros. Cuatro días después, el astrofísico que la había examinado propuso una causa natural: la nube que deja un meteoro al deshacerse. No se conoce un estudio publicado que lo compruebe.",
+  "summary_en": "On June 30, 1973, the supersonic Concorde 001 followed a total solar eclipse across Africa. When the photos from the flight were developed, a French technician found in one of them, taken over Chad, a bright saucer-shaped blob he had not seen himself. French television showed it on January 31, 1974, and newspapers wrote of a 200-meter \"flying saucer.\" Four days later, the astrophysicist who had examined the image proposed a natural cause: the cloud left by a meteor as it broke up. There is no known published study that tested the idea.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El 30 de junio de 1973, la sombra de la Luna cruzó África de oeste a este. El prototipo Concorde 001 despegó de Las Palmas, en las islas Canarias, a las 10:08, hora universal, para volar dentro de ella. Lo pilotaba André Turcat y llevaba a bordo científicos de Francia, el Reino Unido y Estados Unidos. Alcanzó la sombra sobre Mauritania y pasó 74 minutos en la oscuridad del eclipse total, diez veces más que un observador en tierra.\n\nUno de los franceses era Jean Begot, técnico del Centro Nacional de Investigación Científica (CNRS). Hizo fotos por una ventanilla, y una de ellas, tomada sobre Chad, guardaba algo que él no advirtió. Según Le Figaro, solo reparó en ella al revelar la película.\n\nEn el original, en color, solo había un punto brillante sobre el cielo negro. Ampliado 150 veces, se convertía en una mancha de base plana y parte superior redondeada, con una especie de copete encima. Era amarilla en el centro, verde en el borde inferior y roja en el superior.\n\nLa hora que dieron los astrónomos fue las 12:15. Uno de ellos añadió que eso era una hora después de las 11:12, hora universal, así que ambas se leen en la misma escala. El Concorde había salido de la sombra unos ocho minutos antes, al norte de la capital, Fort-Lamy, donde aterrizó a las 12:56. La foto es entonces de justo después del eclipse total, como dijeron France-Soir y la televisión, y no de su transcurso, como decía el comunicado de los astrónomos.\n\nEl Instituto de Astrofísica de París estudió la imagen sin publicarla durante siete meses. Después hubo filtraciones, según uno de sus astrónomos. El 31 de enero de 1974, el noticiero de las ocho de la noche la mostró y entrevistó a tres hombres. El primero, uno de los fotógrafos de la misión, contó que no había visto nada raro por el visor. El segundo, el astrofísico Serge Koutchmy, había examinado la imagen y descartaba un accidente óptico o fotográfico. Calculaba que la mancha medía unos cien metros y estaba a 15 o 20 kilómetros del avión, algo más arriba. El tercero, Jean-Claude Pecker, director del instituto, admitió: «no sabemos qué es».\n\nLos diarios del día siguiente fueron menos cautos. Le Parisien libéré abrió con una «soucoupe volante» (platillo volante) de 200 metros sobre el lago Chad. Atribuyó a Koutchmy la frase de que era un objeto «totalmente desconocido para los hombres». Ese mismo día, France-Soir contaba que los investigadores protestaban por lo que se les había hecho decir, y que nada permitía hablar de un platillo.\n\nEl 4 de febrero, el astrónomo Pierre Guérin leyó en el programa de televisión «Actuel 2» una nota firmada por Koutchmy ese día. La hipótesis más probable, «y de muy lejos», era una nube en la alta atmósfera, formada al deshacerse un meteoro de las Beta Táuridas. Es una lluvia de meteoros que llega de día a fines de junio y que se asocia al cometa Encke.",
+  "whatHappened_en": "On June 30, 1973, the Moon's shadow crossed Africa from west to east. The prototype Concorde 001 took off from Las Palmas, in the Canary Islands, at 10:08 Universal Time to fly inside it. André Turcat was at the controls, with scientists from France, Britain and the United States on board. The plane met the shadow over Mauritania and spent 74 minutes in the darkness of the total eclipse, ten times longer than an observer on the ground.\n\nOne of the French team was Jean Begot, a technician at the National Center for Scientific Research (CNRS). He took pictures through a window, and one of them, taken over Chad, held something he had not noticed. According to Le Figaro, he spotted it only when the film was developed.\n\nThe color original showed only a bright point against a black sky. Enlarged 150 times, it became a blob with a flat base and a rounded top, with a sort of tuft above it. It was yellow in the center, green along the lower edge and red along the upper one.\n\nThe astronomers gave the time as 12:15. One of them added that this was an hour after 11:12 Universal Time, so both are on the same clock. Concorde had left the shadow about eight minutes earlier, north of the capital, Fort-Lamy, where it landed at 12:56. The photo therefore dates from just after the total eclipse, as France-Soir and the television news said, and not from during it, as the astronomers' statement put it.\n\nThe Paris Institute of Astrophysics studied the image for seven months without publishing it. Then there were leaks, according to one of its astronomers. On January 31, 1974, the eight o'clock television news showed it and interviewed three men. The first, one of the mission's photographers, said he had seen nothing odd in the viewfinder. The second, the astrophysicist Serge Koutchmy, had examined the picture and ruled out an optical or photographic accident. He estimated that the blob was about 100 meters across and 15 to 20 kilometers from the plane, a little higher up. The third, Jean-Claude Pecker, the institute's director, admitted: \"we don't know what it is.\"\n\nThe next day's newspapers were less cautious. Le Parisien libéré led with a 200-meter \"flying saucer\" over Lake Chad. It quoted Koutchmy as saying the object was \"totally unknown to mankind.\" That same day, France-Soir reported that the researchers were protesting about words put in their mouths, and that nothing justified talk of a saucer.\n\nOn February 4, the astronomer Pierre Guérin read out a note on the television program \"Actuel 2,\" signed by Koutchmy that day. The most likely hypothesis, \"by a very long way,\" was a cloud high in the atmosphere, formed when a meteor from the Beta Taurids broke up. That is a meteor shower that arrives in daylight in late June and is linked to Comet Encke.",
+  "whyMatters": "La imagen tiene una procedencia poco común: salió de un vuelo científico, con fecha, avión y fotógrafo conocidos, y la examinó un instituto de astrofísica. Lo que le falta es todo lo demás. Hay una sola toma. Pecker dijo que nadie a bordo vio el fenómeno y que, al ser único, escapaba al análisis.\n\nTurcat complica un poco ese punto. Declaró que no había notado nada especial, pero que vio «ese punto luminoso que podía ser un planeta». No queda claro si hablaba del vuelo o de la foto. Le Parisien libéré, en cambio, escribió que el piloto también había visto el objeto, verde y rojo. En una entrevista más larga, con L'Aurore, Turcat dijo que conocía la imagen desde hacía dos meses y sugirió, antes que Koutchmy, la desintegración de un meteorito.\n\nLa explicación encaja con la fecha: las Beta Táuridas alcanzan su máximo hacia el 28 o 29 de junio. Como su actividad es diurna, suele seguirse con radar, y la nota de Koutchmy subrayaba que sería la primera vez que se veía de día un fenómeno así.\n\nTambién tiene un punto flojo. Las estelas persistentes de los meteoros se forman a unos 90 kilómetros de altura, y cuatro días antes Koutchmy había situado la mancha a 18 o 20 kilómetros. Su nota hablaba de una nube «estratosférica o mesosférica», dos capas muy distintas. Turcat también la creía mucho más alta que el avión. Si estaba más arriba, estaba también más lejos, y el tamaño de 100 a 200 metros ya no sirve.\n\nLa propia nota presentaba la idea como una hipótesis que se estaba comprobando. No se conoce un artículo científico con la fotografía, la comprobación ni los cálculos. En noviembre de 1973, ocho autores, Begot entre ellos, habían contado el vuelo en la revista Nature; el resumen de ese artículo no menciona la mancha.\n\nEl caso enseña también cómo crece una noticia. La cifra de 200 metros, que dependía de una distancia supuesta, pasó a titulares como un dato. La explicación también se publicó, en L'Aurore y en otros periódicos, y el anuario de Larousse de 1974 dio el asunto por resuelto como un meteorito. Hasta la revista ufológica Lumières dans la nuit dio por cerrado el debate, aunque recordó que era solo una hipótesis.",
+  "whyMatters_en": "The image has an unusually good pedigree: it came from a scientific flight, with a known date, aircraft and photographer, and an institute of astrophysics examined it. What it lacks is everything else. There is a single frame. Pecker said that nobody on board saw the phenomenon and that, being unique, it was beyond analysis.\n\nTurcat complicates that point a little. He said he had noticed nothing special but had seen \"that point of light, which could have been a planet.\" It is unclear whether he meant during the flight or in the photo. Le Parisien libéré, however, wrote that the pilot had also seen the object, green and red. In a longer interview, with L'Aurore, Turcat said he had known about the image for two months and suggested, before Koutchmy did, that a meteorite had broken up.\n\nThe explanation fits the date: the Beta Taurids peak around June 28 or 29. Because the shower is active in daytime, it is usually tracked by radar, and Koutchmy's note stressed that this would be the first time such a phenomenon had been seen by day.\n\nIt also has a weak point. Persistent meteor trains form about 90 kilometers up, and four days earlier Koutchmy had placed the blob at 18 to 20 kilometers. His note spoke of a \"stratospheric or mesospheric\" cloud, two very different layers. Turcat, too, thought it was far above the plane. If it was higher, it was also farther away, and the size of 100 to 200 meters no longer holds.\n\nThe note itself presented the idea as a hypothesis being checked. There is no known scientific paper with the photograph, the check or the calculations. In November 1973, eight authors, Begot among them, had described the flight in the journal Nature; the abstract of that article does not mention the blob.\n\nThe case also shows how a story grows. The figure of 200 meters, which depended on an assumed distance, reached the headlines as a fact. The explanation was published too, in L'Aurore and other papers, and the 1974 Larousse yearbook treated the matter as settled, a meteorite. Even the UFO magazine Lumières dans la nuit considered the debate closed, while noting that this was only a hypothesis.",
+  "evidence": [
+    "Le Figaro, 1 de febrero de 1974: Begot «a remarqué un point brillant sur la pellicule» al revelarla y amplió la imagen 150 veces. El centro es amarillo; los bordes inferior y superior, verde y rojo.",
+    "France-Soir, 1 de febrero de 1974, firmado por Robert Clarke: la foto se tomó a través de una ventanilla «peu de temps après l'éclipse de soleil». Koutchmy calcula entre 100 y 200 metros de ancho, a 10 o 20 kilómetros del avión y a 18.000 o 20.000 metros de altura.",
+    "Pecker, en el mismo diario: «Personne, à bord de “Concorde”, n'a vu le phénomène». La mancha no aparece en ninguna otra fotografía.",
+    "Nota de Koutchmy leída por Guérin el 4 de febrero de 1974: la mancha se fotografió a las 12:15 y la Tierra cruzó el enjambre de las Beta Táuridas a las 11:12, hora universal.",
+    "Según un cálculo hecho para este caso con las posiciones del Sol y la Luna, a las 12:07, hora universal, la sombra estaba sobre el oeste de Chad. Si las 12:15 fueran hora local, una hora menos en la escala universal, la sombra y el avión estarían sobre Malí.",
+    "Larousse, Journal de l'année 1974: la mancha «était l'éclatement d'une météorite pénétrant dans la haute atmosphère durant l'éclipse»."
+  ],
+  "evidence_en": [
+    "Le Figaro, February 1, 1974: Begot \"a remarqué un point brillant sur la pellicule\" (noticed a bright point on the film) when it was developed, and enlarged the image 150 times. The center is yellow; the lower and upper edges, green and red.",
+    "France-Soir, February 1, 1974, by Robert Clarke: the photo was taken through a window \"peu de temps après l'éclipse de soleil\" (shortly after the solar eclipse). Koutchmy estimates a width of 100 to 200 meters, 10 to 20 kilometers from the plane and 18,000 to 20,000 meters up.",
+    "Pecker, in the same newspaper: \"Personne, à bord de 'Concorde', n'a vu le phénomène\" (nobody on board Concorde saw the phenomenon). The blob appears in no other photograph.",
+    "Koutchmy's note, read by Guérin on February 4, 1974: the blob was photographed at 12:15, and Earth crossed the Beta Taurid stream at 11:12 Universal Time.",
+    "By a calculation made for this case from the positions of the Sun and Moon, at 12:07 Universal Time the shadow was over western Chad. If 12:15 were local time, an hour earlier in Universal Time, the shadow and the plane would have been over Mali.",
+    "Larousse, Journal de l'année 1974: the blob \"était l'éclatement d'une météorite pénétrant dans la haute atmosphère durant l'éclipse\" (was a meteorite breaking up as it entered the upper atmosphere during the eclipse)."
+  ],
+  "sources": [
+    {
+      "name": "INA, «L'ovni photographié du Concorde qui a défrayé la chronique en 1973»",
+      "url": "https://www.ina.fr/ina-eclaire-actu/l-ovni-photographie-du-concorde-qui-a-defraye-la-chronique-en-1973",
+      "note": "Archivo audiovisual público francés. Resume y cita el noticiero del 31 de enero de 1974, con Koutchmy y Pecker, y el programa del 4 de febrero.",
+      "note_en": "French public audiovisual archive. It summarizes and quotes the news broadcast of January 31, 1974, with Koutchmy and Pecker, and the program of February 4."
+    },
+    {
+      "name": "Robert Clarke, France-Soir, 1 de febrero de 1974 (recorte conservado por SCEAU)",
+      "name_en": "Robert Clarke, France-Soir, February 1, 1974 (clipping held by SCEAU)",
+      "url": "https://sceau-archives-ovni.org/fonds/fonds_psy/presse_france/1970-1979_france-soir/1970-1979_france-soir_p004.pdf",
+      "note": "Trae la foto, con derechos de autor, y las declaraciones de Koutchmy, Pecker y Turcat.",
+      "note_en": "It carries the photo, which is under copyright, and the statements by Koutchmy, Pecker and Turcat."
+    },
+    {
+      "name": "Le Figaro, 1 de febrero de 1974 (recorte conservado por SCEAU)",
+      "name_en": "Le Figaro, February 1, 1974 (clipping held by SCEAU)",
+      "url": "https://sceau-archives-ovni.org/fonds/fonds_psy/presse_france/1974-1978-1979_le_figaro/1974-1978-1979_le_figaro_p000.pdf",
+      "note": "Da la ampliación de 150 veces y los colores del original.",
+      "note_en": "It gives the 150-times enlargement and the colors of the original."
+    },
+    {
+      "name": "Le Parisien libéré, 1 y 2 de febrero de 1974 (transcripción de SCEAU)",
+      "name_en": "Le Parisien libéré, February 1 and 2, 1974 (SCEAU transcription)",
+      "url": "https://sceau-archives-ovni.org/fonds/fonds_psy/presse_france/1974_le_parisien_libere.pdf",
+      "note": "La versión más sensacionalista: el «objeto desconocido» y el lago Chad.",
+      "note_en": "The most sensational version: the \"unknown object\" and Lake Chad."
+    },
+    {
+      "name": "«Actuel 2», 4 de febrero de 1974, transcripción de RR0",
+      "name_en": "\"Actuel 2,\" February 4, 1974, transcript by RR0",
+      "url": "https://www.rr0.org/time/1/9/7/4/02/04/Actuel2/index.html",
+      "note": "Texto de la nota de Koutchmy tal como la leyó Guérin.",
+      "note_en": "Text of Koutchmy's note as read out by Guérin."
+    },
+    {
+      "name": "F. Lagarde, «A propos de la photo de “Concorde”», Lumières dans la nuit n.º 135 (1974), pp. 3-5",
+      "name_en": "F. Lagarde, \"A propos de la photo de 'Concorde,'\" Lumières dans la nuit no. 135 (1974), pp. 3-5",
+      "url": "https://archive.org/details/LDLN_lumieres_dans_la_nuit_pdf_collection",
+      "note": "Revista ufológica francesa. Resume la nota y da una altura de 2.000 m, que en la transcripción del programa es de unos 20.000.",
+      "note_en": "French UFO magazine. It summarizes the note and gives an altitude of 2,000 m, which in the program transcript is about 20,000."
+    },
+    {
+      "name": "Yves Herbo, «OVNIs : 1973-1974 : l'incident du Concorde» (2014)",
+      "url": "https://www.sciences-faits-histoires.com/blog/ovni-ufo/ovnis-1973-1974-l-incident-du-concorde.html",
+      "note": "Blog que transcribe L'Aurore del 31 de enero y del 1 y el 6 de febrero de 1974, de donde sale la entrevista a Turcat.",
+      "note_en": "Blog that transcribes L'Aurore of January 31 and February 1 and 6, 1974, the source of the Turcat interview."
+    },
+    {
+      "name": "J. Beckman, J. Begot y otros, «Eclipse Flight of Concorde 001», Nature 246, 72-74 (9 nov 1973)",
+      "name_en": "J. Beckman, J. Begot et al., \"Eclipse Flight of Concorde 001,\" Nature 246, 72-74 (Nov 9, 1973)",
+      "url": "https://www.nature.com/articles/246072a0",
+      "note": "Consultado el resumen: 74 minutos de totalidad y altura de vuelo de 16.200 a 17.700 m.",
+      "note_en": "Abstract consulted: 74 minutes of totality and a flight altitude of 16,200 to 17,700 m."
+    },
+    {
+      "name": "Mach 2 Concorde magazine, junio de 2018: recuerdos de Donald Liebenberg",
+      "name_en": "Mach 2 Concorde magazine, June 2018: Donald Liebenberg's recollections",
+      "url": "https://mach-2-magazine.co.uk/wp-content/uploads/2018/06/Mach-2-magazine-Jun-2018.pdf",
+      "note": "Científico a bordo. Despegue a las 10:08 y aterrizaje a las 12:56, hora universal.",
+      "note_en": "A scientist on board. Takeoff at 10:08 and landing at 12:56 Universal Time."
+    },
+    {
+      "name": "Larousse, Journal de l'année 1974, sección Ciencias",
+      "name_en": "Larousse, Journal de l'année 1974, Sciences section",
+      "url": "https://www.larousse.fr/archives/journaux_annee/1974/287/sciences",
+      "note": "Da la explicación del meteorito como oficial. En la página 283 describe la ruta y la salida de la sombra al norte de Yamena.",
+      "note_en": "It presents the meteorite explanation as official. Page 283 describes the route and the exit from the shadow north of N'Djamena."
+    },
+    {
+      "name": "«Not So Fast: A New Catalog of Meteor Persistent Trains», arXiv 2407.18344 (2024)",
+      "name_en": "\"Not So Fast: A New Catalog of Meteor Persistent Trains,\" arXiv 2407.18344 (2024)",
+      "url": "https://arxiv.org/html/2407.18344v1",
+      "note": "Sitúa las estelas persistentes de los meteoros a unos 90 km de altura.",
+      "note_en": "It places persistent meteor trains at around 90 km altitude."
+    },
+    {
+      "name": "Wikipedia, «Beta Taurids»",
+      "url": "https://en.wikipedia.org/wiki/Beta_Taurids",
+      "note": "Máximo hacia el 28 o 29 de junio, lluvia diurna y relación con el cometa Encke.",
+      "note_en": "Peak around June 28-29, daytime shower and link to Comet Encke."
+    }
+  ],
+  "classBasis": {
+    "es": "La clase la fija Serge Koutchmy, el astrofísico que examinó la foto: «un nuage stratosphérique ou mésosphérique créé par la désagrégation d'un météore» de las Beta Táuridas. En contra pesan la altura que él mismo había calculado, mucho menor que la habitual de esas estelas, y que no se conoce la comprobación que anunciaba.",
+    "en": "The class comes from Serge Koutchmy, the astrophysicist who examined the photo: \"un nuage stratosphérique ou mésosphérique créé par la désagrégation d'un météore\" (a cloud created by the breakup of a meteor) from the Beta Taurids. Against it stand the altitude he had estimated himself, far lower than is usual for such trains, and the lack of any known result from the check he announced.",
+    "source": "Nota de S. Koutchmy leída en «Actuel 2», 4 de febrero de 1974 (transcripción de RR0)",
+    "source_en": "Note by S. Koutchmy read on \"Actuel 2,\" February 4, 1974 (RR0 transcript)",
+    "url": "https://www.rr0.org/time/1/9/7/4/02/04/Actuel2/index.html"
+  },
+  "evidenceReviewed": "2027-01-01"
+}
