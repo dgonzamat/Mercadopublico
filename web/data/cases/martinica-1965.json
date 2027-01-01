@@ -53,6 +53,7 @@
     {
       "role": "documento",
       "src": "/pursue/martinica-1965-vientos.jpg",
+      "lead": false,
       "type": "image",
       "title": "Vientos medidos con los disparos de esa misma noche",
       "title_en": "Winds measured with that same night's firings",
