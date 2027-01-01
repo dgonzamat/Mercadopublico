@@ -3094,3 +3094,48 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mongolia-delta-2010 | cifra/hora | MEDIA: la hora de la caída sale de la órbita y no podía contarse además como confirmación | no |
 | mongolia-delta-2010 | cifra/hora | MEDIA: el GCAT da la reentrada un día después que las demás fuentes | no |
 | mongolia-delta-2010 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| madrid-f104-1968 | atribución | MEDIA: a las 11:00 detectaron dos escuadrones, pero a las 19:50 solo uno | no |
+| madrid-f104-1968 | cifra/hora | MEDIA: ABC habla de dos horas y APRO de una; el brillo calculado encaja con la segunda | no |
+| madrid-f104-1968 | omisión | MEDIA: la nota manuscrita del expediente sobre el globo que vio un Boeing de Lufthansa en Pamplona | no |
+| madrid-f104-1968 | atribución | BAJA: no consta que el piloto del F-104 del día 6 fuera otro | no |
+| madrid-f104-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ciampino-1954 | cifra/hora | MEDIA: la ficha de trámite no lleva fecha de evaluación; la que se citaba es la del impreso | no |
+| ciampino-1954 | atribución | BAJA: que no parecía una radiosonda lo dice el jefe del destacamento, no la torre | no |
+| ciampino-1954 | omisión | BAJA: desde la torre no se oyó nada, al contrario que Chinigo | no |
+| ciampino-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| orly-1956 | omisión | ALTA: Aimé Michel da otra versión sobre el radar de Le Bourget | no |
+| orly-1956 | atribución | MEDIA: los treinta segundos salen del informe de Desavoye citado por FSR | no |
+| orly-1956 | atribución | MEDIA: el bloqueo del radar lo contaron los técnicos, no el piloto | no |
+| orly-1956 | cifra/hora | MEDIA: 2.400 km/h es la cifra de casi toda la prensa; 3.600 sale de otro cálculo | no |
+| orly-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| perth-1980 | atribución | ALTA: el Macchi despegó tras los primeros avisos del aeropuerto, no tras los cuatro discos | no |
+| perth-1980 | atribución | ALTA: el diario anota lo que comunican el radar y la torre | no |
+| perth-1980 | cifra/hora | MEDIA: el sondeo de las 8 es de tres horas y media antes de los discos | no |
+| perth-1980 | omisión | MEDIA: el viento cambiaba mucho con la altura, y la de las cuatro señales no consta | no |
+| perth-1980 | cifra/hora | MEDIA: la familia recordaba gran velocidad y el radar dio 37 km/h | no |
+| perth-1980 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| caselle-1973 | cifra/hora | ALTA: Marano habló de veinte minutos; los siete u ocho son de la reconstrucción de Russo | no |
+| caselle-1973 | omisión | ALTA: Tracquilio sostuvo que el objeto se fue hacia Voghera y los Alpes | no |
+| caselle-1973 | atribución | ALTA: Fiorino acepta Venus solo en parte | no |
+| caselle-1973 | omisión | MEDIA: el radar de precisión estaba averiado y no pudo medir alturas | no |
+| caselle-1973 | atribución | MEDIA: Russo declara que no da una interpretación | no |
+| caselle-1973 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-petersburgo-1995 | omisión | ALTA: los controladores dijeron que no parecía un avión tradicional | no |
+| san-petersburgo-1995 | atribución | ALTA: que no debía haber aeronaves lo dijeron los militares | no |
+| san-petersburgo-1995 | cifra/hora | ALTA: la luz de Kronstadt tuvo dos apariciones, a las 19:10 y a las 19:30 | no |
+| san-petersburgo-1995 | atribución | MEDIA: el código 30378 salió al consultar el sistema, no era lo que mostraba la pantalla | no |
+| san-petersburgo-1995 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bogota-hk1273-1977 | omisión | MEDIA: la versión de Creighton describe un rumbo recto de oeste a este | no |
+| bogota-hk1273-1977 | cifra/hora | MEDIA: los siete minutos de vuelo salen de IUR | no |
+| bogota-hk1273-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| calama-f5-1978 | cifra/hora | ALTA: a la altura medida, el globo de Brasil habría pasado antes de las 15:15, no al anochecer | no |
+| calama-f5-1978 | omisión | ALTA: el resumen callaba que sus operadores dieron el vuelo por terminado el día 15 | no |
+| calama-f5-1978 | cifra/hora | MEDIA: la nota de 1979 solo dice diciembre; «finales» es del recopilador | no |
+| calama-f5-1978 | omisión | MEDIA: Muray da el nombre del general que confirmó los dos casos | no |
+| calama-f5-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| santiago-1985 | omisión | ALTA: el mapa del informe pone el objeto 2 junto a la costa a una hora que parece 18:50, contra el viento | no |
+| santiago-1985 | cifra/hora | MEDIA: el final del segundo vuelo francés lleva dudas en el catálogo | no |
+| santiago-1985 | atribución | MEDIA: un autor del informe dijo que se publicó a título personal | no |
+| santiago-1985 | omisión | MEDIA: Noel no vio los objetos ese día | no |
+| santiago-1985 | atribución | BAJA: los dos millones de testigos son de Huneeus, no del informe | no |
+| santiago-1985 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

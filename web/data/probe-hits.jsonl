@@ -165,3 +165,6 @@
 {"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/tessalit-1951.json"}
 {"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/tobago-cays-2011.json"}
 {"date":"2027-01-01","probe":"validate-schema","rule":"num duplicado N","where":"cases/yaunde-1954.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/bogota-hk1273-1977.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/calama-f5-1978.json"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/santiago-1985.json"}

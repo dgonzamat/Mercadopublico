@@ -518,6 +518,12 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "perth-1980": "el parte y los recortes están en la web de un investigador, con derechos; no se conoce foto de los discos (docs/registros.md, tanda 44, 1 ene 2027)",
+  "caselle-1973": "la foto de prensa y los croquis de Gente y Stampa Sera tienen derechos; no se conoce foto libre de la luz (docs/registros.md, tanda 44, 1 ene 2027)",
+  "san-petersburgo-1995": "los dibujos de los testigos están en IUR, con derechos (docs/registros.md, tanda 44, 1 ene 2027)",
+  "bogota-hk1273-1977": "solo hay prensa de 1977 y revistas con derechos, sin foto de la luz (docs/registros.md, tanda 44, 1 ene 2027)",
+  "calama-f5-1978": "no se ha publicado foto; los recortes de EFE y APRO tienen derechos (docs/registros.md, tanda 44, 1 ene 2027)",
+  "santiago-1985": "las imágenes de televisión, la foto de Cerro Calán y el mapa de MUFON tienen derechos (docs/registros.md, tanda 44, 1 ene 2027)",
   "islas-virgenes-ra-ii-1970": "no se conoce foto de la luz; las de la expedición tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
   "malvinas-falkland-avion-1961": "el expediente es texto sin fotos y el archivo no deja copiarlo desde aquí (docs/registros.md, tanda 42, 1 ene 2027)",
   "aland-bola-fuego-1946": "no se conoce foto; el diario francés y la revista tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",

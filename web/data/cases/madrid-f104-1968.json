@@ -1,0 +1,135 @@
+{
+ "id": "madrid-f104-1968",
+ "num": 1053,
+ "name": "Madrid · un objeto en el radar, dos pilotos y miles de testigos",
+ "name_en": "Madrid · object on radar, two pilots and thousands of witnesses",
+ "seoTitle": "Madrid 1968: el objeto que un F-104 no pudo alcanzar",
+ "seoTitle_en": "Madrid 1968: the object an F-104 could not reach",
+ "seoDescription": "El 5 de septiembre de 1968 dos radares y dos pilotos militares detectaron un objeto en la estratosfera. Por la tarde lo vio Madrid entero. Parece que fue un globo francés.",
+ "seoDescription_en": "On September 5, 1968, two radars and two military pilots picked up an object in the stratosphere. That evening all Madrid saw one. It points to a French balloon.",
+ "year_start": 1968,
+ "country": "ES",
+ "country_name": "España",
+ "flag": "🇪🇸",
+ "location": {
+  "lat": 40.42,
+  "lng": -3.7,
+  "place": "Cielo de Madrid y de Barahona (Soria)",
+  "place_en": "Sky over Madrid and Barahona (Soria province)",
+  "precision": "approx"
+ },
+ "tier": "S",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.92,
+  "humana_clasificada": 0.02,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.03
+ },
+ "probability": 5,
+ "summary": "La mañana del 5 de septiembre de 1968, dos radares militares españoles detectaron un objeto a unos 25.000 metros de altura sobre Barahona, en Soria. El piloto de un F-104 lo vio muy por encima y no pudo seguirlo; otro piloto lo describió como un tetraedro con tres bolas brillantes debajo. Al atardecer, miles de madrileños miraron un objeto luminoso que salió fotografiado en la prensa. El Ministerio del Aire habló de una sonda meteorológica y el Ejército del Aire concluyó en 1993 que eran globos franceses.",
+ "summary_en": "On the morning of September 5, 1968, two Spanish military radars picked up an object about 25,000 meters (82,000 ft) up over Barahona, in Soria province. An F-104 pilot saw it far above him and could not follow it; another pilot described a tetrahedron with three bright balls underneath. At dusk, thousands of people in Madrid watched a glowing object that was photographed for the newspapers. The Air Ministry suggested a weather probe, and in 1993 the Spanish Air Force concluded that the objects were French balloons.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/madrid-f104-1968-portada.jpg",
+   "type": "image",
+   "title": "La nota del Ministerio del Aire, 6 de septiembre de 1968",
+   "title_en": "The Air Ministry statement, September 6, 1968",
+   "description": "Cuenta las detecciones de radar y lo que vieron los dos pilotos.",
+   "description_en": "In Spanish. It sets out the radar detections and what the two pilots saw.",
+   "source": "Ejército del Aire (España), Biblioteca Central, expediente 6809VR, hoja 8",
+   "source_en": "Spanish Air Force, Central Library, file 6809VR, sheet 8",
+   "license": "CC BY 4.0",
+   "fallbackUrl": "https://archive.org/download/SpanishUFOFiles/1968-09-05-06_avistamiento_en_madrid-toledo-cuenca-pamplona.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/madrid-f104-1968-expediente.pdf",
+   "type": "pdf",
+   "title": "Extracto del expediente 6809VR",
+   "title_en": "Extract from file 6809VR (in Spanish)",
+   "description": "La nota a la prensa, los avisos recibidos el 5 y el 6 de septiembre de 1968, la descripción del globo francés recuperado y el análisis del oficial de inteligencia de 1993. Son las hojas 8 a 11, 16 y 2 a 5 del expediente, con los nombres ya tachados en la copia oficial.",
+   "description_en": "The press statement, the reports received on September 5 and 6, 1968, the description of the recovered French balloon and the intelligence officer's 1993 analysis. These are sheets 8 to 11, 16 and 2 to 5 of the file, with names already blanked out in the official copy.",
+   "source": "Ejército del Aire (España), Biblioteca Central, expediente 6809VR",
+   "source_en": "Spanish Air Force, Central Library, file 6809VR",
+   "license": "CC BY 4.0",
+   "fallbackUrl": "https://archive.org/download/SpanishUFOFiles/1968-09-05-06_avistamiento_en_madrid-toledo-cuenca-pamplona.pdf"
+  }
+ ],
+ "whatHappened": "El jueves 5 de septiembre de 1968, a las once de la mañana, la Fuerza Aérea española ensayaba una interceptación: un caza F-104 perseguía a otro avión militar que hacía de blanco. Durante el ejercicio, los radares de dos escuadrones de alerta y control, las unidades que vigilaban el cielo del país, detectaron un objeto sobre Barahona, un pueblo de Soria. Estaba a unos 25.000 metros y se movía del nordeste al suroeste.\n\nEl piloto del F-104 volaba a 17.000 metros y vio el objeto muy por encima de él. No pudo seguirlo porque le faltaba combustible. El piloto del avión que hacía de blanco, un reactor de entrenamiento T-33, iba a 12.000 metros y fue quien dio la forma: un tetraedro, una pirámide de base triangular, con tres bolas brillantes en la parte inferior.\n\nHacia las siete y media de la tarde, la gente que salía del trabajo en Madrid empezó a mirar al cielo. Un objeto luminoso parecía quieto sobre la ciudad. Según el diario ABC del día siguiente, lo observaron miles de personas durante dos horas; el boletín estadounidense APRO, dedicado a los ovnis, habló de una hora. Lo fotografiaron la agencia Cifra y la belga Belga. En la imagen más conocida se ve un triángulo blanco, más brillante por un lado que por el otro.\n\nA las 19:50, uno de los dos radares de la mañana volvió a detectar un objeto, esta vez entre 27.000 y 30.000 metros de altura. Lo siguió durante 20 minutos con rumbo suroeste y a unos 15 kilómetros por hora. A las 20:15 lo recuperó otros diez minutos. El control aéreo de Madrid anotó esa tarde dos señales separadas por más de 20 millas náuticas (37 kilómetros), a la altura de Toledo.\n\nLa explicación no salió a la primera. Según el boletín de APRO, el observatorio de Madrid supuso que era un satélite, la estación espacial estadounidense de Robledo lo negó y el servicio meteorológico español dijo que no era uno de sus globos. El 6 de septiembre, el Ministerio del Aire envió una nota a la prensa. Reconocía que carecía de datos fidedignos, pero creía que «podría tratarse de una sonda meteorológica».\n\nEse mismo día 6 llegaron más avisos. El piloto de un F-104 vio un cuerpo de caras planas con un vértice hacia arriba. La tripulación de un avión de Iberia que iba de Barcelona a Madrid pasó por debajo de un objeto redondo y pensó en un globo de grandes dimensiones, más flácido por abajo. A las dos de la tarde, el coronel jefe del aeródromo de Agoncillo, en Logroño, vio caer algo. La Guardia Civil recogió un aparato con etiquetas del CNES, la agencia espacial francesa, y de su centro de lanzamiento de globos en Aire-sur-l'Adour.",
+ "whatHappened_en": "At eleven in the morning on Thursday, September 5, 1968, the Spanish Air Force was practicing an interception: an F-104 fighter was chasing another military aircraft that played the target. During the exercise, the radars of two alert and control squadrons, the units that watched the country's skies, picked up an object over Barahona, a village in Soria province. It was about 25,000 meters (82,000 ft) up and moving from northeast to southwest.\n\nThe F-104 pilot was flying at 17,000 meters (56,000 ft) and saw the object far above him. He could not follow it because he was short of fuel. The pilot of the target aircraft, a T-33 jet trainer, was at 12,000 meters (39,000 ft), and he was the one who gave it a shape: a tetrahedron, a pyramid with a triangular base, with three bright balls on its lower part.\n\nAt about half past seven that evening, people leaving work in Madrid began looking up. A glowing object seemed to hang over the city. According to the next day's ABC newspaper, thousands of people watched it for two hours; the APRO Bulletin, an American UFO newsletter, said one hour. The Spanish agency Cifra and the Belgian agency Belga photographed it. The best-known picture shows a white triangle, brighter on one side than on the other.\n\nAt 7:50 p.m., one of the two radars from that morning again picked up an object, this time between 27,000 and 30,000 meters (89,000 to 98,000 ft). It followed it for 20 minutes, heading southwest at about 15 kilometers (9 miles) per hour. At 8:15 it found it again for another ten minutes. That afternoon or evening Madrid air traffic control also noted two radar targets more than 20 nautical miles (37 kilometers) apart, near Toledo.\n\nThe explanation did not come right away. According to the APRO Bulletin, the Madrid observatory assumed it was a satellite, the American space tracking station at Robledo denied that, and the Spanish weather service said it was not one of its balloons. On September 6, the Air Ministry sent the press a statement. It admitted that it had no reliable data, but thought the object \"could be a weather probe.\"\n\nMore reports came in that same day, September 6. An F-104 pilot saw a flat-sided body with one corner pointing up. The crew of an Iberia airliner on its way from Barcelona to Madrid passed beneath a round object and took it for a very large balloon, slacker at the bottom. At two in the afternoon, the colonel in charge of the Agoncillo airfield, in Logroño, saw something fall. The Civil Guard recovered a device with labels from CNES, the French space agency, and its balloon launch center at Aire-sur-l'Adour.",
+ "whyMatters": "Por la mañana, lo que marcaban dos radares coincidió con lo que dos pilotos tenían a la vista, y el Ministerio lo hizo público al día siguiente. Eso prueba que había un objeto real en la estratosfera, lento y muy por encima de los aviones. No prueba que fuera desconocido.\n\nLos datos de la mañana y de la tarde encajan entre sí. De Barahona a Madrid hay unos 133 kilómetros en dirección suroeste, el mismo rumbo que dio el radar. A 15 kilómetros por hora, un cuerpo que pasara por Barahona a las once llegaría a Madrid hacia las ocho menos diez, según un cálculo hecho para este caso con esas cifras. La gente empezó a verlo unos 20 minutos antes, cuando ya podía distinguirse a lo lejos.\n\nTambién encaja el brillo. Aquel día el Sol se puso en Madrid hacia las 19:40, pero a 27 o 30 kilómetros de altura siguió dando luz hasta cerca de las 20:10, según otro cálculo con la fecha y las alturas de la nota. Un globo de plástico a esa altura brillaría sobre una ciudad ya en penumbra y se apagaría poco después. Si se empezó a ver a las siete y media, eso se acerca a la hora de la que habló APRO, no a las dos horas de ABC.\n\nLa forma resultaba conocida. En mayo de ese año, otros objetos en forma de pirámide se habían visto sobre España, y el Ejército del Aire los atribuyó a globos del CNES. El análisis de aquel otro expediente, escrito en 1992, explica que los grandes globos franceses tenían forma de tetraedro regular y que se lanzaban unos 200 al año. Con ese antecedente, el oficial de inteligencia que revisó el caso de septiembre en enero de 1993 concluyó que también eran globos del CNES.\n\nEl análisis de 1993 tiene un punto débil. Se apoya en dos globos recuperados, y ninguno de los dos era el de Madrid. Uno ya estaba en el suelo en Tiermas, en la provincia de Zaragoza, la mañana del día 5. El otro cayó cerca de Logroño el 6, lejos del rumbo que llevaba el objeto. Además, según el boletín de APRO, los técnicos franceses dijeron que habían seguido su globo todo el tiempo y que no había pasado por Madrid.\n\nEl investigador español Vicente-Juan Ballester Olmos, que trabajó con el Ejército del Aire en la apertura de estos archivos, escribió en 2010 que el globo de Madrid era del CNES y que terminó su vuelo cerca de Elche, en Alicante, cinco días después. No citó el documento del que lo tomó. Si aparece el registro francés de ese vuelo, el caso quedaría cerrado del todo. Un año antes, otro objeto brillante e inalcanzable había hecho subir a los cazas españoles sobre Montánchez ([[montanchez-1967]]).",
+ "whyMatters_en": "That morning, what two radars were showing matched what two pilots could see, and the Ministry made it public the next day. That proves there was a real object in the stratosphere, slow and far above the aircraft. It does not prove it was unknown.\n\nThe morning and evening data fit together. Madrid is about 133 kilometers (83 miles) southwest of Barahona, the same direction the radar gave. At 15 kilometers per hour, something that passed over Barahona at eleven would reach Madrid at about ten to eight, by a calculation made for this case with those figures. People began to see it some 20 minutes earlier, when it could already be made out in the distance.\n\nThe glow fits too. The Sun set in Madrid at about 7:40 that evening, but at 27 to 30 kilometers up it kept shining until about 8:10, by another calculation using the date and the heights in the statement. A plastic balloon at that height would shine over a city already in twilight and fade soon afterward. If people first saw it at half past seven, that comes close to the one hour given by APRO, not the two hours in ABC.\n\nThe shape was familiar. In May of that year, other pyramid-shaped objects had been seen over Spain, and the Air Force put them down to CNES balloons. The analysis in that separate file, written in 1992, explains that the large French balloons were shaped like a regular tetrahedron and that about 200 were launched each year. With that precedent, the intelligence officer who reviewed the September case in January 1993 concluded that these were CNES balloons too.\n\nThe 1993 analysis has a weak point. It rests on two recovered balloons, and neither was the one over Madrid. One was already on the ground at Tiermas, in Zaragoza province, on the morning of September 5. The other came down near Logroño on September 6, far from the path the object was following. In addition, according to the APRO Bulletin, French technicians said they had tracked their balloon the whole time and that it had not drifted over Madrid.\n\nSpanish researcher Vicente-Juan Ballester Olmos, who worked with the Air Force on opening these archives, wrote in 2010 that the Madrid balloon belonged to CNES and ended its flight near Elche, in Alicante province, five days later. He did not cite the document he took that from. If the French record of that flight turns up, the case would be fully closed. A year earlier, another bright object out of reach had sent Spanish fighters climbing over Montánchez ([[montanchez-1967]]).",
+ "evidence": [
+  "Nota del Ministerio del Aire, 6 de septiembre de 1968: el objeto de las once «fué detectado por los radares de los Escuadrones de Alerta y Control núms. 1 y 2, sobre la vertical de Barahona y a una altura aproximada de 25.000 metros».",
+  "La misma nota sobre los pilotos: el del F-104, del 104 Escuadrón, «divisó dicho objeto a gran altura por encima de él»; el del avión blanco «lo describió como un tetraedro con tres bolas brillantes en su parte inferior». La nota llama E-15 a ese avión y el análisis de 1993, T-33: son la designación española y la estadounidense.",
+  "La misma nota sobre la tarde: a las 19:50 el Escuadrón núm. 2 siguió un eco durante 20 minutos, con rumbo 230 grados, y a las 20:15 otros diez. No dice sobre qué lugar estaba.",
+  "Avisos del día 6: un F-104 a 50.000 pies vio a las 11:45 «un cuerpo en forma de paralelepípedo, con un vértice hacia arriba»; dos sargentos meteorólogos de Cuenca, un objeto metálico con forma de campana que el radar de Aitana no localizó. A las 12:00, un avión de Lufthansa vio un globo sobre Pamplona, y una nota a mano añade: «Burdeos confirma se trata globos meteorológicos».",
+  "Parte de la Tercera Región Aérea, 7 de septiembre de 1968: el aparato caído en Murillo de Río Leza llevaba etiquetas del CNES con la leyenda «OPERACION LIMBUS nº 85». Era una caja octogonal de 1,30 metros por 1, rodeada en su base de esferas protectoras.",
+  "Análisis del Mando Operativo Aéreo, 20 de enero de 1993: la recuperación de los globos «confirma la hipótesis de que se trató de globos de análisis meteorológico lanzados por el CNES». Añade que lo visto el día 5 «podría tratarse del mismo objeto», con 190 kilómetros recorridos en nueve horas, a una media de 21 por hora. Su tabla cambia alturas respecto a la nota de 1968; aquí se siguen las de la nota.",
+  "Diario ABC, 6 de septiembre de 1968, titular: «Un objeto volador no identificado, en el cielo de Madrid. De forma campaniforme y sin movimiento aparente, fue observado durante dos horas por miles de personas». Según un resumen de su crónica, el objeto parecía ir despacio hacia el sureste, contra el viento, y no lo captaron los radares de Torrejón ni de Paracuellos. El expediente, en cambio, recoge dos señales anotadas en Paracuellos."
+ ],
+ "evidence_en": [
+  "Air Ministry statement, September 6, 1968: the eleven o'clock object was detected \"by the radars of Alert and Control Squadrons nos. 1 and 2, directly over Barahona and at an approximate height of 25,000 meters.\"",
+  "The same statement on the pilots: the F-104 pilot, from 104 Squadron, \"sighted the object at a great height above him\"; the pilot of the target aircraft \"described it as a tetrahedron with three bright balls on its lower part.\" The statement calls that aircraft an E-15 and the 1993 analysis a T-33: the Spanish and the American designations.",
+  "The same statement on the evening: at 7:50 p.m. Squadron no. 2 followed an echo for 20 minutes, on a heading of 230 degrees, and at 8:15 for another ten. It does not say where the echo was.",
+  "Reports from September 6: at 11:45 a.m. an F-104 at 50,000 ft saw \"a body shaped like a parallelepiped, with one corner pointing up\"; two weather service sergeants in Cuenca saw a bell-shaped metallic object that the Aitana radar did not find. At noon a Lufthansa airliner saw a balloon over Pamplona, and a handwritten note adds that Bordeaux confirmed these were weather balloons.",
+  "Report from the Third Air Region, September 7, 1968: the device that fell at Murillo de Río Leza carried CNES labels reading \"OPERACION LIMBUS nº 85.\" It was an octagonal box, 1.3 by 1 meters (4.3 by 3.3 ft), with protective spheres around its base.",
+  "Analysis by the Air Operations Command, January 20, 1993: the recovery of the balloons \"confirms the hypothesis that these were weather research balloons launched by CNES.\" It adds that the September 5 reports could be of a single object that covered 190 kilometers (118 miles) in nine hours, an average of 21 kilometers (13 miles) per hour. Its table gives different heights from the 1968 statement; the figures used here are those of the statement.",
+  "ABC newspaper, September 6, 1968, headline: \"An unidentified flying object in the sky over Madrid. Bell-shaped and with no apparent movement, it was watched for two hours by thousands of people.\" According to a summary of its story, the object seemed to drift slowly southeast, against the wind, and the radars at Torrejón and Paracuellos did not pick it up. The official file, however, records two targets noted at Paracuellos."
+ ],
+ "sources": [
+  {
+   "name": "Ejército del Aire (España), Biblioteca Central, expediente 6809VR, 5 y 6 de septiembre de 1968",
+   "name_en": "Spanish Air Force, Central Library, file 6809VR, September 5 and 6, 1968",
+   "url": "https://archive.org/download/SpanishUFOFiles/1968-09-05-06_avistamiento_en_madrid-toledo-cuenca-pamplona.pdf",
+   "note": "18 hojas, desclasificadas en septiembre de 1993. Hojas 2 a 5, análisis; 8 y 9, nota a la prensa; 10 y 11, avisos; 13, informe del comandante de Iberia; 15 a 18, globos recuperados.",
+   "note_en": "In Spanish. 18 sheets, declassified in September 1993. Sheets 2 to 5, analysis; 8 and 9, press statement; 10 and 11, reports; 13, the Iberia captain's report; 15 to 18, recovered balloons."
+  },
+  {
+   "name": "Ejército del Aire (España), expediente 680515, Madrid y Barcelona, 15 de mayo de 1968",
+   "name_en": "Spanish Air Force, file 680515, Madrid and Barcelona, May 15, 1968",
+   "url": "https://www.ufoscans.com/1968-05-15-avistamiento-en-madrid-barcelona/",
+   "note": "Hoja 3: forma, número anual y lanzamientos de los globos del CNES.",
+   "note_en": "In Spanish. Sheet 3: shape, yearly number and launches of the CNES balloons."
+  },
+  {
+   "name": "APRO Bulletin, septiembre-octubre de 1968, página 4",
+   "name_en": "APRO Bulletin, September-October 1968, page 4",
+   "url": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201968%2009%2000%20-%20September-October.pdf",
+   "note": "En inglés. Trae la foto del triángulo y las declaraciones del observatorio, de Robledo y de los técnicos franceses. Atribuye el tetraedro al piloto que subió a interceptarlo; la nota oficial, al del avión blanco.",
+   "note_en": "It carries the photo of the triangle and the statements from the observatory, Robledo and the French technicians. It credits the pyramid shape to the pilot who climbed after the object; the official statement credits the pilot of the target aircraft."
+  },
+  {
+   "name": "Vicente-Juan Ballester Olmos, blog de FOTOCAT, 30 de septiembre de 2010",
+   "name_en": "Vicente-Juan Ballester Olmos, FOTOCAT blog, September 30, 2010",
+   "url": "https://fotocat.blogspot.com/2010_09_30_archive.html",
+   "note": "Reproduce las fotos de Cifra y de Belga y dice que era un globo del CNES que acabó cerca de Elche.",
+   "note_en": "It reproduces the Cifra and Belga photos and says the object was a CNES balloon that came down near Elche."
+  },
+  {
+   "name": "La Exuberancia de Hades, «OVNI sobre Madrid de 1968» (2017)",
+   "name_en": "La Exuberancia de Hades, \"OVNI sobre Madrid de 1968\" (2017)",
+   "url": "https://laexuberanciadehades.wordpress.com/2017/10/04/ovni-sobre-madrid-de-1968/",
+   "note": "Reproduce el titular de ABC del 6 de septiembre y fotos de la época. Atribuye al caso otro expediente, el 681211A, que no es este.",
+   "note_en": "In Spanish. It reproduces the ABC headline of September 6 and photos from the time. It links the case to a different file, 681211A, which is not this one."
+  }
+ ],
+ "classBasis": {
+  "es": "El análisis del Mando Operativo Aéreo de 1993 dice que la recuperación de dos globos «confirma la hipótesis de que se trató de globos de análisis meteorológico lanzados por el CNES», y la nota de 1968 ya proponía una sonda meteorológica. Ballester Olmos identifica el de Madrid como un globo del CNES que bajó cerca de Elche. Se le opone que ninguno de los dos globos recuperados era el de Madrid y que, según APRO, los técnicos franceses negaron que el suyo hubiera pasado por allí.",
+  "en": "The 1993 analysis by the Air Operations Command says the recovery of two balloons \"confirms the hypothesis that these were weather research balloons launched by CNES,\" and the 1968 statement had already suggested a weather probe. Ballester Olmos identifies the Madrid object as a CNES balloon that came down near Elche. Against it, neither recovered balloon was the one over Madrid and, according to APRO, French technicians denied that theirs had drifted there.",
+  "source": "Expediente 6809VR, hojas 4 y 9; blog de FOTOCAT, 30 de septiembre de 2010",
+  "source_en": "File 6809VR, sheets 4 and 9; FOTOCAT blog, September 30, 2010",
+  "url": "https://archive.org/download/SpanishUFOFiles/1968-09-05-06_avistamiento_en_madrid-toledo-cuenca-pamplona.pdf"
+ },
+ "evidenceReviewed": "2027-01-01"
+}
