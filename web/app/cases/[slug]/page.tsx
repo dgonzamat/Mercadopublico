@@ -197,7 +197,7 @@ export async function CaseDetailPage(
 
   // Relacionados por lo que la ficha sí afirma: el mismo objeto concreto, o la
   // misma explicación ordinaria en el mismo país. El país y la época, solos, ya
-  // no bastan (nov 2026): en EE. UU. (147 casos) «mismo país, misma década» era
+  // no bastan (nov 2026): en EE. UU. (147 fichas) «mismo país, misma década» era
   // casi cualquier caso, y repetía lo que ya hace «Navegar por fecha» justo
   // debajo; 95 fichas mostraban solo tarjetas así. Compartir un patrón genérico (8h, 8e) enlazaba Núremberg 1561
   // con Campeche 2004; ya no cuenta. Tampoco la clase amplia sola con la época

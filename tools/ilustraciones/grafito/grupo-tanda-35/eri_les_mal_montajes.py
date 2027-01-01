@@ -185,4 +185,33 @@ def gustave():
             Y=oy+(xx-ox)*k_+j*13*s_+5*np.sin(xx/43+j*2+k_*20)+3*np.sin(xx/17+j)+(6 if s_>0 else -4);g=np.exp(-((yy-Y)/2.6)**2)*np.clip((xx-ox-j*50)/60,0,1)*np.exp(-(xx-ox)/650)*(d*0+1);g*=np.where(vis[None,:]*(np.abs(d)<45)*(d<2)>.3,0,1);f=np.clip(f*(1-.30*g*(.35+.65*(np.sin(xx/29+j*2.1+k_*30)>-.2)))+.12*np.roll(g,-5,0)*(s_),0,1)
     L=np.zeros((h,w));A=L.copy();L[y0:y0+hh,x0:x0+ww]=l;A[y0:y0+hh,x0:x0+ww]=al;f=f*(1-A)+np.clip(L*.95,0,1)*A
     guarda(f[215:880,70:1130],'gustave.png')
+def lukwata():
+    c=cv2.imread('../lu/a8.jpg');M=cv2.getRotationMatrix2D((0,357),math.degrees(math.atan2(11,960)),1.0);c=cv2.warpAffine(c,M,(960,720),borderMode=cv2.BORDER_REFLECT)
+    # fuera lanchas y basura de hoy: agua y orilla copiadas del tramo limpio (x 275-595)
+    m=np.zeros((720,960),'uint8')
+    for x,y,a,b in((728,680,16,24),(106,695,12,8),(206,692,12,8),(238,710,12,9),(578,691,12,9),(365,590,22,12),(290,632,18,8),(298,606,10,7),(275,549,10,8)):cv2.ellipse(m,(x,y),(a,b),0,0,360,255,-1)
+    c=cv2.inpaint(c,m,5,cv2.INPAINT_TELEA);f=cv2.cvtColor(c,cv2.COLOR_BGR2GRAY).astype(float)/255;g=f.copy();W=320
+    for x in range(960):
+        if x<275 or x>=595:
+            u=(x-275)%(2*W);u=u if u<W else 2*W-1-u;f[357:512,x]=g[357:512,275+u]
+    for x0,x1,d in((700,840,-250),(0,125,380)):      # red y pasto: se cubren con arena vecina
+        m_=np.zeros_like(f);m_[530:625,x0:x1]=1;m_=nd.gaussian_filter(m_,7);f=f*(1-m_)+np.roll(f,-d,1)*m_
+    h,w=860,1200;H=250    # horizonte
+    def banda(y0,y1,Y0,Y1):return cv2.resize(f[y0:y1],(w,Y1-Y0),interpolation=cv2.INTER_CUBIC)
+    F=np.vstack([banda(0,357,0,H),banda(357,478,H,H+42),banda(478,520,H+42,H+66),banda(520,715,H+66,h)])
+    yy,xx=np.mgrid[:h,:w].astype(float);r=np.random.default_rng(2)
+    F=F+np.clip((yy-H-60)/200,0,1)*(.016*ruido(h,w,3,5)+.022*ruido(h,w,40,6));F[:H]=np.clip(F[:H]*(.98-.14*yy[:H]/H)+.035*(humo(H,w,9,160)-.5),0,1)
+    F[H+66:]=nd.gaussian_filter(np.clip(F[H+66:]*1.2,0,.92),.8)
+    # hombres
+    L,A=capa(F,'bell.png',310,880,H+178)
+    for X,Y in((800,H+174),(965,H+150)):
+        F*=1-.55*np.exp(-(((xx-X-45)/70)**2+((yy-Y)/7)**2))
+    F=F*(1-A)+np.clip(.04+.90*np.clip(L,0,1)**.85,0,.93)*A
+    # tortuga: vista desde arriba; se aplasta para acercarla al punto de vista de la escena
+    t=cv2.imread('tortuga.png',-1).astype('float32');ys,xs=np.nonzero(t[...,3]>120);t=t[ys.min():ys.max()+1,xs.min():xs.max()+1]
+    W_=520;t=cv2.resize(t,(W_,round(t.shape[0]*W_/t.shape[1]*.66)),interpolation=cv2.INTER_CUBIC);l=gris(np.clip(t[...,2::-1],0,255)/255);a=np.clip(t[...,3]/255,0,1);hh,ww=l.shape
+    l=np.clip(l+.7*(l-nd.gaussian_filter(l,12)),0,1);l=np.clip(.03+1.25*l,0,1);x0,y0=250,h-hh-48
+    L=np.zeros((h,w));A=L.copy();L[y0:y0+hh,x0:x0+ww]=l;A[y0:y0+hh,x0:x0+ww]=a
+    so=nd.shift(nd.gaussian_filter(A,5),(13,13));F=F*(1-.6*np.clip(so,0,1));F=F*(1-A)+L*A
+    guarda(F[60:,95:1145],'lukwata.png')
 for n in sys.argv[1:]:globals()[n]()

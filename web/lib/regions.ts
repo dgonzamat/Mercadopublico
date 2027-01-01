@@ -58,7 +58,7 @@ const COUNTRY_REGION: Record<string, Region> = {
   UY: "latinoamerica", VE: "latinoamerica", PA: "latinoamerica", GT: "latinoamerica",
   CU: "latinoamerica", SV: "latinoamerica", NI: "latinoamerica", HN: "latinoamerica",
   HT: "latinoamerica", DO: "latinoamerica", TT: "latinoamerica", SR: "latinoamerica", GY: "latinoamerica", BS: "latinoamerica", BB: "latinoamerica", JM: "latinoamerica", BZ: "latinoamerica",
-  AG: "latinoamerica", DM: "latinoamerica", GD: "latinoamerica", KN: "latinoamerica", LC: "latinoamerica",
+  AG: "latinoamerica", DM: "latinoamerica", GD: "latinoamerica", KN: "latinoamerica", LC: "latinoamerica", VC: "latinoamerica",
   // Europa
   BE: "europa", CZ: "europa", ES: "europa", FR: "europa", GB: "europa", IT: "europa",
   NO: "europa", SE: "europa", DE: "europa", NL: "europa", PT: "europa", IE: "europa",
@@ -68,7 +68,7 @@ const COUNTRY_REGION: Record<string, Region> = {
   // Asia (incluye Rusia/Eurasia)
   RU: "asia", IN: "asia", NP: "asia", PK: "asia", PH: "asia", JP: "asia", CN: "asia", KR: "asia", ID: "asia",
   TH: "asia", SU: "asia", KZ: "asia", AF: "asia", VN: "asia", MY: "asia", KP: "asia", TW: "asia", LA: "asia",
-  MM: "asia", BN: "asia", HK: "asia", UZ: "asia", BD: "asia", GE: "asia", MN: "asia", KH: "asia", BT: "asia",
+  MM: "asia", BN: "asia", HK: "asia", UZ: "asia", BD: "asia", GE: "asia", MN: "asia", KH: "asia", BT: "asia", LK: "asia", MV: "asia",
   // Medio Oriente
   IR: "medio-oriente", TR: "medio-oriente", IL: "medio-oriente", SA: "medio-oriente",
   AE: "medio-oriente", EG: "medio-oriente", IQ: "medio-oriente", OM: "medio-oriente", YE: "medio-oriente",
@@ -78,11 +78,13 @@ const COUNTRY_REGION: Record<string, Region> = {
   CY: "medio-oriente",
   // Oceanía
   AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania", SB: "oceania", PW: "oceania",
-  WS: "oceania", TO: "oceania", TV: "oceania", VU: "oceania",
+  WS: "oceania", TO: "oceania", TV: "oceania", VU: "oceania", MH: "oceania",
   // África
-  DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa",
-  TZ: "africa", MG: "africa", SO: "africa", RW: "africa", UG: "africa", LS: "africa", ER: "africa", BI: "africa", SZ: "africa",
-  MW: "africa", MU: "africa", SC: "africa", SS: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa",
+  DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa",
+  NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa",
+  SL: "africa", ZM: "africa", NA: "africa", TZ: "africa", MG: "africa", SO: "africa", RW: "africa", UG: "africa", LS: "africa",
+  ER: "africa", BI: "africa", SZ: "africa", MW: "africa", MU: "africa", SC: "africa", SS: "africa", CF: "africa", GA: "africa",
+  BJ: "africa", KM: "africa", CI: "africa", MZ: "africa", GN: "africa", BW: "africa", ST: "africa", LR: "africa",
 };
 
 /** Región de un código ISO de país (o undefined si no está mapeado). */

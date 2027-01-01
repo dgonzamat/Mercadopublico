@@ -110,3 +110,31 @@ if 'jaula' in sys.argv:
     from bpy_extras.object_utils import world_to_camera_view as W
     for n,p in dict(izqf=(-5,-1,0),derf=(5,-1,0),izqt=(-5,1,0),dert=(5,1,0),cabra=(1.2,0,0),cab2=(1.2,0,.65)).items():
         v=W(bpy.context.scene,bpy.context.scene.camera,Vector(p));print('PT',n,round(v.x*1400),round((1-v.y)*800))
+if 'bell' in sys.argv:
+    # cámara a 1,1 m, a la altura de quien mira la tortuga tendida
+    limpia()
+    def loc_(P,rz,v):return tuple(Vector(P)+Matrix.Rotation(math.radians(rz),3,'Z')@Vector(v))
+    def viga(a,b,r1,r2,g):
+        a,b=Vector(a),Vector(b);d=b-a;bpy.ops.mesh.primitive_cone_add(radius1=r1,radius2=r2,depth=d.length,location=(a+b)/2,vertices=16);o=bpy.context.object;o.rotation_euler=d.to_track_quat('Z','Y').to_euler();o.data.materials.append(mat(g,.5))
+    P=(0,0,0);rz=-24
+    b,r,Q=pon('male_casualsuit03','short02',CAS,[(.95,.50),(.46,.42),(0,.10)],{**BR,'upperleg01.L':(-24,4,0),'lowerleg01.L':(10,0,0),'upperleg01.R':(15,-4,0),'lowerleg01.R':(20,0,0),'spine05':(4,0,0)},P,rz)
+    D,I=loc_(P,rz,(-.17,-.30,.98)),loc_(P,rz,(.20,-.36,1.16));alcanza(r,'R',D,(-1,.4,-.6),45);alcanza(r,'L',I,(1,.3,-.8),45);mira(r,(-.8,-3.5,.2),.8)
+    u=(Vector(I)-Vector(D)).normalized();D2=Vector(D)+Vector((0,-.05,.02));viga(D2-u*.33+Vector((0,0,-.05)),D2-u*.0,.040,.021,.12);viga(D2-u*.05,D2+u*.48,.021,.016,.14);viga(D2+u*.40,D2+u*.86,.012,.010,.05)
+    h=_cab(r,'head',True);f=(r.matrix_world.to_3x3()@Vector((0,-1,0))).normalized()
+    prof=[(0,.155),(.045,.150),(.085,.128),(.108,.09),(.118,.04),(.120,.012),(.150,-.004),(.178,-.030),(.176,-.036),(.115,-.006)]
+    c=torno(prof,(0,0,0),.50,False,.95);c.scale=(.9,1.1,.92);c.location=h+Vector((0,.012,-.085));c.rotation_euler=(math.radians(10),0,math.radians(rz))
+    # ayudante: kanzu, la túnica larga de Uganda
+    P=(1.35,2.3,0);rz=-38
+    b,r,Q=pon('male_casualsuit05','short01','middleage_african_male',[(0,.74)],{**BR,'upperleg01.L':(3,5,0),'upperleg01.R':(-4,-5,0),'spine05':(-5,0,0),'spine03':(-3,0,0)},P,rz)
+    alcanza(r,'R',loc_(P,rz,(-.08,-.27,1.22)),(-1,.1,-1),20);mira(r,(-1.2,-3.5,.2),.8)
+    vs=[];fs=[];N=120;R=50
+    for j in range(R+1):
+        t=j/R
+        for i in range(N):
+            a=2*math.pi*i/N;z=1.36-1.27*t;hx=.185+.09*t+.03*math.sin(math.pi*t);hy=.135+.085*t;p=1+(.06*math.sin(8*a+1+1.5*t)+.045*math.sin(5*a+2))*t**.8
+            vs.append((hx*p*math.cos(a),hy*p*math.sin(a)+.05*(1-t)+.01,z))
+    for j in range(R):
+        for i in range(N):fs.append((j*N+i,(j+1)*N+i,(j+1)*N+(i+1)%N,j*N+(i+1)%N))
+    me=bpy.data.meshes.new('k');me.from_pydata(vs,[],fs);o=bpy.data.objects.new('k',me);bpy.context.scene.collection.objects.link(o);me.materials.append(mat(.74,.95));o.location=P;o.rotation_euler=(0,0,math.radians(rz))
+    for p_ in me.polygons:p_.use_smooth=True
+    luz((48,0,-50),3.2,.45);camara((-.3,-10,1.1),(.7,0,.95),19);saca('bell.png',1100,900,64)

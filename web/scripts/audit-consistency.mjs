@@ -534,6 +534,11 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "funafuti-amanecer-1997": "un solo informe escrito, sin fotos ni dibujos (tanda 38, 1 ene 2027)",
   "sakteng-pelo-2022": "no se conoce foto publicada del pelo; las del viaje (Live Science, BBC) tienen derechos (tanda 38, 1 ene 2027)",
   "mondulkiri-drones-2023": "el único video es de Fresh News, con derechos (tanda 38, 1 ene 2027)",
+  "beira-1988": "foto del suceso no se conoce: el comandante dijo que nadie tenía cámara; el libro y el boletín de Hind y el mapa de Stratocat tienen derechos (1 ene 2027)",
+  "hewaheta-1971": "solo hay dibujos en revistas con derechos (APRO, Skylook, Just Cause) (1 ene 2027)",
+  "kudahuvadhoo-2014": "no se conoce una foto del avión; las imágenes de prensa son de la isla y tienen derechos (1 ene 2027)",
+  "soumankoi-2024": "las fotos del aparato son de vecinos y prensa, republicadas por StratoCat sin licencia libre (1 ene 2027)",
+  "tobago-cays-2011": "las fotos de la Guardia Costera salieron en iWitness News y Searchlight sin licencia libre (1 ene 2027)",
   "arun-huellas-yeti-1972": "la única foto hallada es la de McNeely en Oryx (Cambridge), con derechos (22 dic 2026)",
   "bluff-creek-huellas-1958": "la foto de Crew con el molde (Humboldt Times) y las de las huellas tienen derechos; barrido del 24 dic 2026",
   "bodmin-bestia-1995": "el informe del MAFF lleva logotipo y escudo excluidos de la licencia abierta, su figura 3 usa fotos con derechos y las del cráneo son de prensa (23 dic 2026)",
@@ -2426,6 +2431,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // su porqué; si la ficha gana imagen o pierde el dibujo, se sacan de aquí.
   const DIBUJO_CON_DOCUMENTO = {
     "granada-gairy-1975": "el acta de la ONU solo dice que vio un ovni; lo que vio lo contó después a la prensa",
+  "kwajalein-1973": "el extracto de Bell Labs trata de los ensayos del atolón y no nombra el caso (1 ene 2027)",
     "lakenheath-bentwaters-1956": "el escaneo del expediente es casi ilegible",
     "langley-drones-2023": "actas del Senado: la portada no nombra el caso",
     "kuwait-oil-fields-1978": "cable transcrito en texto plano, sin original escaneado",
@@ -2501,6 +2507,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "nandi-bear-1912": "la huella atribuida al animal",
     "orang-pendek-1924": "el cráneo del falso ejemplar",
     "pecari-del-chaco-1975": "el animal del caso, vivo",
+    "picogordo-santo-tome-1991": "el ave del caso, viva",
     "storsjon-proteccion-1986": "caricatura de prensa sobre el mismo monstruo",
     "takahe-1948": "fotos de la expedición de 1949",
     "tasmania-globster-1960": "micrografía del tejido, figura del estudio",

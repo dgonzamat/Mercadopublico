@@ -66,14 +66,17 @@
   ],
   "documents": [
     {
-      "src": "/pursue/lukwata-uganda-1907-portada.jpg",
+      "src": "/pursue/lukwata-uganda-1907-recreacion.webp",
       "type": "image",
-      "role": "documento",
-      "title": "El lukwata y el aviso del golfo Napoleón, en la revista de 1913",
-      "title_en": "The lukwata and the Napoleon Gulf report, in the 1913 journal",
-      "description": "Fragmento de la pág. 50 del artículo de Charles Hobley: los relatos de los baganda, la bestia que nadaba en el golfo Napoleón y el comienzo del encuentro de Clement Hill. No recoge el episodio de la tortuga, que Bell publicó en 1948.",
-      "description_en": "Detail of p. 50 of Charles Hobley's article: the Baganda stories, the beast swimming in Napoleon Gulf and the start of Clement Hill's encounter. It does not cover the turtle episode, which Bell published in 1948.",
-      "fallbackUrl": "https://archive.org/details/journalof345819121914east"
+      "role": "contexto",
+      "title": "Recreación · La tortuga en el banco de arena",
+      "title_en": "Recreation · The turtle on the sandbank",
+      "description": "Dibujo del relato que Bell publicó en 1948. Su diario atribuye la tortuga a un hombre llamado Burton. Son supuestos la ropa, las posturas y el tamaño exacto del animal. La playa es del lago Alberto, pero no el banco de arena del Semliki, y la tortuga es un ejemplar actual de Trionyx triunguis, la especie que propuso Heuvelmans.",
+      "description_en": "Drawing of the account Bell published in 1948. His diary credits the turtle to a man named Burton. The clothing, the poses and the exact size of the animal are assumed. The beach is on Lake Albert but is not the Semliki sandbank, and the turtle is a present-day Trionyx triunguis, the species Heuvelmans proposed.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Alfani Franck (playa, CC BY-SA 4.0) y otra de JohnBWilson, publicada por el U.S. Fish and Wildlife Service (tortuga, CC BY-SA 2.0), Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Alfani Franck (beach, CC BY-SA 4.0) and another by JohnBWilson, published by the U.S. Fish and Wildlife Service (turtle, CC BY-SA 2.0), Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Lac_Albert.jpg"
     },
     {
       "src": "/pursue/lukwata-uganda-1907-hobley-1913.pdf",
