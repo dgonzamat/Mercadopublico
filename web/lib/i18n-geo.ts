@@ -199,6 +199,16 @@ const COUNTRY_EN: Record<string, string> = {
   Nicaragua: "Nicaragua",
   Namibia: "Namibia",
   "Taiwán": "Taiwan",
+  "Costa de Marfil": "Ivory Coast",
+  "Mozambique": "Mozambique",
+  "San Vicente y las Granadinas": "St. Vincent and the Grenadines",
+  "Guinea": "Guinea",
+  "Maldivas": "Maldives",
+  "Santo Tomé y Príncipe": "São Tomé and Príncipe",
+  "Sri Lanka": "Sri Lanka",
+  "Islas Marshall": "Marshall Islands",
+  "Liberia": "Liberia",
+  "Botsuana": "Botswana",
 };
 
 /** Traduce un country_name del español al inglés; fallback al valor original. */
