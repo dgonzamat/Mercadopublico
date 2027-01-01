@@ -29,13 +29,13 @@ def gaza():
     fig(G,'f_video',1110,935,450,.55,.05);fig(G,'filma',1330,942,470,.50,.05,True);sale(G,'gaza')
 def vaticano():
     G=foto('tusc',(0,0,530,330));G=G*.92;h0=G.shape[0];m=cielo(G,.42,h0);m=np.maximum(m,nd.binary_closing(m>.5,iterations=12)*(rej(G)[0]<90))
-    c=np.tile(np.linspace(.50,.66,360)[:,None],(1,W));G=G*(1-m)+.66*m;G=np.concatenate([c,G]);y,x=rej(G)
+    c=np.tile(np.linspace(.30,.44,360)[:,None],(1,W));G=G*(1-m)+(.44+.26*(rej(G)[0]/h0))*m;G=np.concatenate([c,G]);y,x=rej(G)
     G[490:560,330:410]=G[490:560,230:310]
     D=np.zeros(G.shape);cx,cy=1010,250;rng=np.random.default_rng(5)
     for e in range(4):
         a=np.radians(e*90+12)
         for i in range(10):
-            d=14+i*19;r=np.hypot(x-(cx+d*np.cos(a)+rng.normal(0,1.5)),y-(cy+.72*d*np.sin(a)+rng.normal(0,1.5)));D=np.maximum(D,np.clip(6.2-r,0,1))
+            d=16+i*23;r=np.hypot(x-(cx+d*np.cos(a)+rng.normal(0,1.5)),y-(cy+.72*d*np.sin(a)+rng.normal(0,1.5)));D=np.maximum(D,np.clip(8.5-r,0,1))
     G=G*(1-D)+D
     im=Image.new('L',(W,G.shape[0]));d=ImageDraw.Draw(im)
     for _ in range(26):
