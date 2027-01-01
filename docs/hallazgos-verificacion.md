@@ -518,6 +518,53 @@ Conteo hecho a mano a partir de los informes de los verificadores (17-18 nov 202
 | megalonyx-jefferson-1797 | omisión | MEDIA: parte de los huesos los aportó un visitante de la cueva (Jefferson, p. 247) | no |
 | megalonyx-jefferson-1797 | atribución | MEDIA: «casi con seguridad» no lo dice la fuente sobre la cueva Haynes (Babcock, 2024) | no |
 | megalonyx-jefferson-1797 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| atsavan-1991 | atribución | MEDIA: el papel habla de «testigos», no de vecinos; la agencia de origen no consta como armenia; el título prudente es del mensaje, no de Interfax | no |
+| atsavan-1991 | clasificación | MEDIA: el classBasis decía más que su fuente; ahora cita lo que dijo Tretiak en 1990 | no |
+| atsavan-1991 | ausencia | BAJA: «todo lo que se sabe cabe en dos párrafos» pasa a «el único registro conocido» | no |
+| atsavan-1991 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mary-1990 | atribución | ALTA: Lebedev no presentó el traslado al Ártico como un misterio; son versiones posteriores las que lo unen a la destitución | no |
+| mary-1990 | cifra/hora | MEDIA: la biografía de Kurkchi se contradice sobre dónde sirvió entre 1984 y 1987 | no |
+| mary-1990 | atribución | MEDIA: la identidad del coronel se deduce de tres coincidencias, no la afirma ninguna fuente | no |
+| mary-1990 | omisión | MEDIA: el teniente coronel no pudo confirmar ni desmentir el artículo; lo que matizan Holm y el veterano sobre la unidad | no |
+| mary-1990 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| shaitan-mazar-1991 | omisión | MEDIA: el hijo de Svechkov dio a entender que hubo dos expediciones a sitios distintos; Subbotin discrepaba de quienes hablaban de invención | no |
+| shaitan-mazar-1991 | cifra/hora | MEDIA: hora del radar y altura del lugar varían según la versión | no |
+| shaitan-mazar-1991 | atribución | MEDIA: el papel de Bogatov, de Svechkov y de la mujer que acompañó a Bachurin | no |
+| shaitan-mazar-1991 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| balakan-kaptar-1959 | omisión | ALTA: hay una tercera versión de Porshnev (revista Prostor, 1968) con fecha y disparo; Koffmann estaba apostada cerca | no |
+| balakan-kaptar-1959 | omisión | ALTA: el profesor Vitt opinó que el nudo de la crin lo ató una persona; Koffmann anotó que ya no quedaban hienas | no |
+| balakan-kaptar-1959 | ausencia | MEDIA: «no hubo sangre ni huellas»: las versiones solo no lo mencionan | no |
+| balakan-kaptar-1959 | cifra/hora | BAJA: la luna salió poco después de la puesta del sol, no antes | no |
+| balakan-kaptar-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| pamir-hombre-nieves-1957 | atribución | MEDIA: los tres meses en el valle, el oso y el nombre «Ivanov» vienen de un relato de 2012, no del informe | no |
+| pamir-hombre-nieves-1957 | atribución | MEDIA: la cita de Nesmeyánov quitaba «en esta etapa» | no |
+| pamir-hombre-nieves-1957 | omisión | MEDIA: Pronin sí describió el lugar con detalle; llegaron declaraciones en contra que Porshnev no consideró prueba | no |
+| pamir-hombre-nieves-1957 | cifra/hora | BAJA: la comisión tuvo tres vicepresidentes | no |
+| pamir-hombre-nieves-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| barein-1979 | cifra/hora | MEDIA: la hora del lanzamiento era la de la separación; son las 11:10 GMT según la tabla de lanzamientos del GCAT | no |
+| barein-1979 | cifra/hora | MEDIA: el objeto se ve unos cinco minutos desde un lugar; el plano de la órbita pasa a las 23:30 | no |
+| barein-1979 | atribución | MEDIA: «pareció detenerse»; la prensa de 2017 no da hora | no |
+| barein-1979 | ausencia | MEDIA: los informes de las comisiones no se conocen, que no es lo mismo que no existir | no |
+| barein-1979 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| catar-1988 | atribución | ALTA: uno de los dos «profesores de la universidad» era maestro de ley islámica en la enseñanza pública | no |
+| catar-1988 | atribución | ALTA: ninguna fuente contiene la supuesta confusión de fechas de una versión francesa | no |
+| catar-1988 | cifra/hora | MEDIA: las llamadas fueron el lunes 8; lo visto, el domingo 7 | no |
+| catar-1988 | ausencia | MEDIA: «Al Raya» no se pudo consultar; las ausencias van en forma impersonal | no |
+| catar-1988 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| dubai-1978 | omisión | MEDIA: en 1989 la policía no confirmó ni negó la persecución | no |
+| dubai-1978 | atribución | MEDIA: según las versiones, el fotógrafo quería retratar las luces de la fiesta | no |
+| dubai-1978 | ausencia | MEDIA: el parte policial y el análisis de la foto no se conocen, sin afirmar que falten | no |
+| dubai-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| jafr-al-ghad-2010 | atribución | ALTA: el pánico lo afirman los funcionarios citados por la AP, no la agencia | no |
+| jafr-al-ghad-2010 | ausencia | MEDIA: «nadie vio nada» pasa a forma impersonal; no consta cuántos alumnos faltaron | no |
+| jafr-al-ghad-2010 | atribución | MEDIA: un solo bloguero, y su frase era condicional | no |
+| jafr-al-ghad-2010 | cifra/hora | BAJA: la nota original no da la hora del aterrizaje | no |
+| jafr-al-ghad-2010 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| singapur-bennet-1956 | atribución | ALTA: las frases de Bennet vienen de dos resúmenes de 1956; el original del Straits Times no se ha consultado | no |
+| singapur-bennet-1956 | atribución | ALTA: una revista dice que se publicaron «las fotos» y la otra que una sola | no |
+| singapur-bennet-1956 | omisión | MEDIA: las tres descripciones de la foto no coinciden | no |
+| singapur-bennet-1956 | cifra/hora | MEDIA: el punto del mapa caía unos 720 m al sur del barrio | no |
+| singapur-bennet-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 
 ## Revisión de las fichas 547–556 (19 nov 2026, decisión del dueño)
 
