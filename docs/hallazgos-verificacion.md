@@ -2606,3 +2606,74 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| proteo-valvasor-1689 | cifra/hora | MEDIA: el animal apareció a media hora del manantial, no junto a él | no |
+| proteo-valvasor-1689 | omisión | MEDIA: Valvasor contradice a Hofmann: hallado muerto, no atrapado | no |
+| proteo-valvasor-1689 | atribución | BAJA: el relato ocupa un párrafo de un capítulo sobre el manantial | no |
+| proteo-valvasor-1689 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| nondescript-waterton-1825 | ausencia | ALTA: el préstamo a Wakefield terminó y la colección está en Stonyhurst | no |
+| nondescript-waterton-1825 | cifra/hora | BAJA: los derechos que pagó eran adicionales | no |
+| nondescript-waterton-1825 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bocaranga-1952 | atribución | ALTA: lo de las siete personas en un camión es de Aimé Michel según un resumen de 1985, no de esa revista | no |
+| bocaranga-1952 | omisión | MEDIA: solo hablan dos de los seis viajeros; la noche era muy clara, lo que no ayuda al rayo en bola | no |
+| bocaranga-1952 | ausencia | BAJA: la nota de L'Astronomie no está perdida, solo sin consultar | no |
+| bocaranga-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| port-gentil-1952 | omisión | ALTA: el capitán dijo haber confirmado que no había aviones esa noche, y la ficha no lo decía | no |
+| port-gentil-1952 | atribución | MEDIA: las noticias atribuyen la doble vuelta al capitán; en el relato detallado es del primer oficial | no |
+| port-gentil-1952 | omisión | MEDIA: CENAP-Report atribuyó los avisos de junio de 1952 a meteoros y reactores | no |
+| port-gentil-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| djougou-1953 | clasificación | ALTA: CENAP-Report (1985) ya había propuesto un meteoro; pasa de «sin causa propuesta» a meteoro | no |
+| djougou-1953 | cifra/hora | MEDIA: un meteoro alemán del mismo informe era otro suceso, no el de Dinamarca | no |
+| djougou-1953 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| nemezis-1996 | cifra/hora | MEDIA: a la Luna le quedaban 50 minutos, no poco más de media hora | no |
+| nemezis-1996 | atribución | MEDIA: la hipótesis del guion de codornices sale de un comentario anónimo; baja a la nota de la fuente | no |
+| nemezis-1996 | ausencia | BAJA: la luz sí tuvo una causa propuesta (rayo globular); lo que falta es la identificación | no |
+| nemezis-1996 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ogre-letonia-1965 | omisión | ALTA: una frase de los testigos sobre el objeto «inmóvil en el espacio», y que un globo no explica la pérdida de vista en 25 minutos | no |
+| ogre-letonia-1965 | cifra/hora | MEDIA: el 90 % de Platov y Sokolov suma globos y cohetes; los globos solos son del 10 al 12 % | no |
+| ogre-letonia-1965 | atribución | MEDIA: la hipótesis del plasma es de «muchos especialistas», no del autor | no |
+| ogre-letonia-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tivat-dubrovnik-1975 | omisión | ALTA: la misma mañana se estrelló cerca de Praga un DC-9 que venía de Tivat, y el boletín no lo menciona | no |
+| tivat-dubrovnik-1975 | atribución | MEDIA: el boletín no dice desde dónde miraban los veinte testigos | no |
+| tivat-dubrovnik-1975 | omisión | MEDIA: el objeto del radar iba hacia Tivat, lo que permite que fuera la luz | no |
+| tivat-dubrovnik-1975 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| celacanto-anjouan-1952 | atribución | ALTA: el cable de Hunt estaba citado con otras palabras | no |
+| celacanto-anjouan-1952 | ausencia | MEDIA: las Comoras no resultaron el único hogar de los celacantos | no |
+| celacanto-anjouan-1952 | cifra/hora | MEDIA: los 160 metros franceses son de línea soltada, no de profundidad | no |
+| celacanto-anjouan-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gusano-mongol-andrews-1922 | omisión | MEDIA: Andrews no lo descartó del todo, y O'Shea también propuso una boa de las arenas | no |
+| gusano-mongol-andrews-1922 | atribución | MEDIA: no consta que Yefrémov hubiera leído a Andrews antes de su cuento | no |
+| gusano-mongol-andrews-1922 | ausencia | MEDIA: hubo un ejemplar en un frasco en 1983; «nunca hubo ejemplar» era falso | no |
+| gusano-mongol-andrews-1922 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| abiyan-1952 | atribución | MEDIA: el servicio meteorológico de Argelia habló antes del 7 de agosto; esa es la fecha del diario de Dakar (CIA 00-W-25291, p. 2) | no |
+| abiyan-1952 | cifra/hora | MEDIA: la luz se encogió y desapareció; la ficha decía que se apagó de golpe (CIA 00-W-24639, p. 4) | no |
+| abiyan-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| beira-1988 | omisión | ALTA: la tripulación siguió viendo las luces ya de noche (Hind, p. 117), lo que pesa contra el globo | no |
+| beira-1988 | cifra/hora | ALTA: el margen del cálculo del vuelo JACEE 8 va de las 13:30 a las 6:00 del día siguiente, no de las 17:30 a las 20:00 | no |
+| beira-1988 | clasificación | MEDIA: causa ordinaria de 0,92 a 0,88; ninguna fuente une el vuelo con el caso | no |
+| beira-1988 | omisión | MEDIA: la jefa de cabina dijo que la luz hería los ojos en tierra | no |
+| beira-1988 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tobago-cays-2011 | omisión | MEDIA: los turistas venían de Ucrania, según Searchlight | no |
+| tobago-cays-2011 | atribución | MEDIA: lo de satélite sin dueño es de Vice, no del visitante que lo contó | no |
+| tobago-cays-2011 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| soumankoi-2024 | atribución | ALTA: los dos niños de la pantalla estaban junto al aparato; la ficha los dejaba como un misterio (Guineenews) | no |
+| soumankoi-2024 | atribución | ALTA: ninguna fuente abierta dice que los dos británicos nieguen los cargos; es la prensa la que los llama infundados | no |
+| soumankoi-2024 | atribución | MEDIA: la NASA dijo que no volaba globos científicos en la zona, no que el globo no fuera suyo | no |
+| soumankoi-2024 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kudahuvadhoo-2014 | omisión | ALTA: Gibson dice que publicó el registro de vuelo y que un controlador lo confirmó (The Week, 11 dic 2016) | no |
+| kudahuvadhoo-2014 | omisión | ALTA: los radares de la capital no alcanzaban la isla, según Le Monde | no |
+| kudahuvadhoo-2014 | cifra/hora | MEDIA: el comunicado de la Fuerza de Defensa es del 18 de marzo, no del 19 | no |
+| kudahuvadhoo-2014 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| picogordo-santo-tome-1991 | atribución | ALTA: los de 2002 pensaron que podía ser rara de verdad, y Melo volvió en 2017 a la idea de las copas; la ficha daba la cuestión por resuelta | no |
+| picogordo-santo-tome-1991 | clasificación | MEDIA: tier A→B (relato publicado diez meses después, sin ejemplar ni foto) | no |
+| picogordo-santo-tome-1991 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| hewaheta-1971 | ausencia | ALTA: «ninguna fuente propone una causa» era falso; Just Cause (dic 1986) conjetura un avión furtivo | no |
+| hewaheta-1971 | clasificación | MEDIA: tier A→B (las entrevistas son de un solo periodista y se publicaron desde dos semanas después) | no |
+| hewaheta-1971 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kwajalein-1973 | cifra/hora | ALTA: hubo tres Minuteman en agosto, no dos (GCAT, 2, 9 y 24 de agosto) | no |
+| kwajalein-1973 | atribución | MEDIA: la confusión por restos consta solo para el radar de Meck, y ninguna fuente la propone para este caso | no |
+| kwajalein-1973 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| hipopotamo-pigmeo-1912 | omisión | ALTA: Johnston (1906, p. 716) ya citaba a europeos que lo habían visto vivo | no |
+| hipopotamo-pigmeo-1912 | omisión | ALTA: en su segundo relato, Schomburgk dice que en Monrovia lo daban por «muy dudoso», no por inexistente | no |
+| hipopotamo-pigmeo-1912 | ausencia | MEDIA: ninguna fuente dice que las fotos cerraran la discusión | no |
+| hipopotamo-pigmeo-1912 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kalahari-1989 | clasificación | MEDIA: `country` ZA→BW; las dos versiones del bulo sitúan la caída dentro de Botsuana (UFO Afrinews 3; UFO Times 7) | no |
