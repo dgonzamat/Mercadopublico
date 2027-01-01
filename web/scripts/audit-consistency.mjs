@@ -518,6 +518,19 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "islas-virgenes-ra-ii-1970": "no se conoce foto de la luz; las de la expedición tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "malvinas-falkland-avion-1961": "el expediente es texto sin fotos y el archivo no deja copiarlo desde aquí (docs/registros.md, tanda 42, 1 ene 2027)",
+  "aland-bola-fuego-1946": "no se conoce foto; el diario francés y la revista tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "gibraltar-drones-2025": "no se ha publicado imagen del dron; las fotos de prensa tienen derechos (docs/registros.md, tanda 42, 1 ene 2027)",
+  "monstruo-saint-pierre-1935": "ni el boletín ni el diario traen imagen del animal (docs/registros.md, tanda 42, 1 ene 2027)",
+  "autillo-mosquito-island-2007": "el informe no trae foto de las egagrópilas (docs/registros.md, tanda 42, 1 ene 2027)",
+  // Tanda 34, África occidental y central, 1 ene 2027 (detalle en docs/registros.md); las recreaciones no cuentan:
+  "tessalit-1951": "el único dibujo es la portada de Lumières dans la nuit, con derechos; no se conoce foto ni parte de vuelo de 1951",
+  "yaunde-1954": "solo quedan despachos de prensa de octubre de 1954, con derechos, y revistas ufológicas sin dibujo del caso; Commons solo tiene vistas de la ciudad",
+  "niamey-1968": "la única fuente es una página de Lumières dans la nuit, con derechos y sin dibujo; Commons solo tiene vistas de la ciudad",
+  "concorde-eclipse-1973": "la foto es del CNRS y de agencia, con derechos, igual que los recortes de prensa de 1974; Commons no tiene nada del vuelo del eclipse",
+  "lome-1974": "el único dibujo es el de Flying Saucer Review, con derechos; Commons solo tiene playas de Togo",
+  "gambo-1983": "no hubo foto ni muestra; los croquis de Burnham, BBC Wildlife y Shuker y las fotos de la expedición de 2006 tienen derechos",
   "gaza-ofek-13-2023": "no hay copia libre del video ni del lanzamiento (docs/registros.md, tanda 40, 1 ene 2027)",
   "sukhumi-2008": "Interfax no trae imagen y en la foto de celular solo salió un punto (docs/registros.md, tanda 40, 1 ene 2027)",
   "tiraspol-1990": "la grabación de Saidakov no aparece y el libro no trae imágenes (docs/registros.md, tanda 40, 1 ene 2027)",
@@ -2511,6 +2524,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // suceso, no genéricas»): ni el buque, ni el monumento, ni el retrato, ni la
   // causa probable. Una imagen `contexto` solo se admite si es del propio suceso.
   const CONTEXTO_DEL_SUCESO = {
+    "cacheu-cocodrilos-2015": "el árbol de ADN con las dos muestras del caso y el mapa del mismo estudio; van en contexto para que no abra un gráfico",
     "antigua-corredora-1965": "el animal del caso, vivo",
     "dominica-diablotin-2015": "el ave del caso, viva",
     "1998-ky26-2026": "el propio objeto a escala",

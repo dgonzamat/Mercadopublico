@@ -364,6 +364,24 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Macao**: no se halló un suceso en el propio territorio. El caso de 1959 (`macao-rb66-1959`) va con `country` CN porque la costa china queda a 77 km y Macao a 128.
 - **Sin ficha por falta de fuente seria**: Mayotte (solo el bólido de 2019, reconocido como meteoro), Wallis y Futuna (solo la explosión nuclear de la isla Johnston, 1958), Tokelau (el expediente de Blue Book de 1962 queda más cerca de Kiribati) y Pitcairn (caída de un Zenit, sin que nadie hablara de ovnis). Buscado en *Pacific Islands Monthly*, Blue Book, CIA, las revistas francesas y la web. Commons y Openverse limitaron parte de las consultas.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 42, territorios de Europa y el Atlántico (1 ene 2027)
+
+- **Ra II 1970** (`islas-virgenes-ra-ii-1970`): no se conoce foto de la luz; las de la expedición tienen derechos. Abre con recreación sobre la réplica de Tenerife.
+- **Cabo Pembroke 1961** (`malvinas-falkland-avion-1961`): el expediente TRN/AVI/3#12 del archivo Jane Cameron es texto; el sitio bloquea la descarga y solo se leyó por WebFetch. El faro sí tiene foto libre.
+- **Åland 1946** (`aland-bola-fuego-1946`): no apareció el anuncio original de Mariehamn ni un diario de las islas; solo el eco de Étoile-Soir traducido en *Flying Saucer Review*.
+- **Gibraltar 2025** (`gibraltar-drones-2025`): no se ha publicado foto, video ni registro de radar.
+- **Saint-Pierre 1935** (`monstruo-saint-pierre-1935`): ni el *Foyer Paroissial* ni *L'Ouest-Éclair* traen imagen. No apareció la nota del *Times* ni la respuesta de París.
+- **Isla Mosquito 2007** (`autillo-mosquito-island-2007`): el informe no trae foto de las muestras y no se localizó un análisis posterior.
+- **Con documento propio**: `turcas-caicos-tres-aviones-2024` (partes de la FAA), `snaefell-antena-2001` y `jersey-luz-carpa-1993` (Ministerio de Defensa británico; en Jersey, solo la copia DEFE 24/1964, porque la otra deja iniciales sin tachar), `sirena-suduroy-1670` (Debes) y `manati-santa-elena-1691` (Dampier).
+- **Ascensión y Tristán de Acuña** van dentro de Santa Elena (ISO SH); no se buscó un caso propio para cada una. Commons limitó parte de las consultas.
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 34, África occidental y central (1 ene 2027)
+
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `tessalit-1951`, `yaunde-1954`, `niamey-1968`, `concorde-eclipse-1973`, `lome-1974` y `gambo-1983`. Lo único que existe tiene derechos: la portada de LDLN 289-290, la prensa de octubre de 1954, el dibujo de FSR 22/4, la foto del Concorde (CNRS y agencia) y los croquis de Burnham. Commons solo dio vistas del lugar; varias categorías (F-WTSS, Kololi, Beaches in the Gambia) no respondieron por límite de consultas: no están agotadas.
+- **Con imagen propia**: `dakar-1952` (informe de la CIA), `tagant-cocodrilos-1993` (fotos de Brito y otros, 2011, CC BY 4.0), `cacheu-cocodrilos-2015` (figuras de Pizzigalli y otros, 2025, CC BY 4.0) y `lagarto-gigante-cabo-verde-2002` (lámina de 1883-85 y mapa CC BY).
+- **Fechas corregidas**: Yaundé fue el 10 de octubre de 1954, no el 28 de octubre ni el 1 de noviembre (la prensa del día 12 ya lo cuenta); los huesos de Santa Luzia son de hacia 2002, no de 2005.
+- **No abiertos**: BBC Wildlife de mayo de 1986 y *The Unknown* (Gambo); Behra (1994) y Lluch (2004) (Tagant); *Phénomènes Spatiaux* 47 en francés (Lomé); *Challenge to Science* completo (Yaundé); el artículo de Nature de 1973 (solo el resumen).
+- **Descartado para Mauritania**: Atar 1979, con solo tres líneas en *Lumières dans la nuit*.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
