@@ -624,6 +624,7 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   // Ficha nueva del 3 dic 2026 (detalle en docs/registros.md):
   "sabah-medusa-larga-marcha-2026": "los videos de Kota Kinabalu son de particulares en Threads y X, sin licencia; MYSA solo publicó en Facebook y mysa.gov.my no responde; la foto de la Armada filipina es de otro lugar y su licencia no está declarada; la foto del despegue es de CGTN (CMG) con copyright; Commons y archive.org secos",
   // Ficha nueva del 3 dic 2026 (detalle en docs/registros.md):
+  "tivat-dubrovnik-1975": "el único documento es el boletín de APRO, con derechos; no se conoce foto de la luz ni la cinta de la torre (1 ene 2027)",
   "zuiyo-maru-1977": "las cinco fotos y el dibujo de Michihiko Yano son de la tripulación y de la compañía Taiyo, sin licencia; el volumen de 1978 no está digitalizado y la figura de Tamura (1979) es de la revista Kagaku to Seibutsu, sin licencia libre; Commons, Openverse y archive.org sin nada del suceso con licencia",
   // Ficha nueva del 4 dic 2026 (detalle en docs/registros.md):
   "bluff-creek-patterson-gimlin-1967": "la película es de Patterson, que la registró en 1967, y sus derechos se disputaron después; los fotogramas de Commons están propuestos para borrado (12 nov 2026) por dudas sobre el dominio público, los ítems de archive.org no tienen licencia verificable y la foto del molde es del Museo Estatal de Arizona, sin licencia; Openverse dio 429",
@@ -2474,6 +2475,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     // Críptidos, desde el 1 ene 2027 (el dueño: «siguen fotos sin sentido»).
     "atacama-ata-2018": "figura del estudio del ejemplar",
     "blemios-ewaipanoma-1595": "grabado antiguo de la misma criatura",
+    "celacanto-anjouan-1952": "el mismo avión que trajo el ejemplar",
     "jackalope-shope-1933": "ejemplares de museo con la enfermedad del caso",
     "kellas-gato-negro-1984": "un ejemplar real de gato de Kellas",
     "kongamato-melland-1923": "mapa del libro donde se contó el caso",

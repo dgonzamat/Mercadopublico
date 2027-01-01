@@ -131,6 +131,9 @@
     { "id": "furia-infernal", "group": "invertebrados_misteriosos", "es": "Furia infernal (Furia infernalis)", "en": "Fury worm (Furia infernalis)" },
     { "id": "megalonyx", "group": "supervivientes_fosiles", "es": "Megalonyx de Jefferson", "en": "Jefferson's megalonyx" },
     { "id": "serpiente-buena-vista", "group": "serpientes_marinas", "es": "Serpiente marina de Buena Vista", "en": "Buena Vista sea serpent" },
-    { "id": "monstruo-segond", "group": "mantas_misteriosas", "es": "Monstruo del canal de Segond", "en": "Segond Channel monster" }
+    { "id": "monstruo-segond", "group": "mantas_misteriosas", "es": "Monstruo del canal de Segond", "en": "Segond Channel monster" },
+    { "id": "proteo-cria-dragon", "group": "descubiertos", "es": "Proteo (la «cría de dragón» de Carniola)", "en": "Olm (Carniola's \"baby dragon\")" },
+    { "id": "nondescript-waterton", "group": "hominidos", "es": "Nondescript de Waterton", "en": "Waterton's Nondescript" },
+    { "id": "gusano-mongol", "group": "invertebrados_misteriosos", "es": "Gusano de la muerte mongol (olgoi-jorjoi)", "en": "Mongolian death worm (olgoi-khorkhoi)" }
   ]
 }

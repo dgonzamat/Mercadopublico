@@ -1,0 +1,117 @@
+{
+ "id": "djougou-1953",
+ "num": 932,
+ "name": "Djougou · un pueblo ve pasar de noche un objeto luminoso",
+ "name_en": "Djougou · townspeople see a luminous object pass at night",
+ "seoTitle": "Djougou 1953: el objeto luminoso sobre Dahomey, hoy Benín",
+ "seoTitle_en": "Djougou 1953: the luminous object over Dahomey, now Benin",
+ "seoDescription": "Muchos vecinos de Djougou vieron un objeto luminoso alargado en octubre de 1953. Todo lo que se sabe cabe en una noticia breve que tradujo la CIA.",
+ "seoDescription_en": "Many residents of Djougou saw an oblong luminous object in October 1953. All that is known fits in a brief news item translated by the CIA.",
+ "year_start": 1953,
+ "country": "BJ",
+ "country_name": "Benín",
+ "flag": "🇧🇯",
+ "location": {
+  "lat": 9.71,
+  "lng": 1.67,
+  "place": "Djougou, noroeste de Benín",
+  "place_en": "Djougou, northwestern Benin",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "posterior": {
+  "mundano_natural": 0.82,
+  "humana_clasificada": 0.02,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.12
+ },
+ "probability": 15,
+ "summary": "El 11 de octubre de 1953, hacia las once y media de la noche, muchos vecinos de Djougou, en la colonia francesa de Dahomey, hoy Benín, vieron cruzar el cielo un objeto luminoso y alargado que iba hacia el norte a gran velocidad. Lo contó tres semanas después el diario Paris-Dakar, que lo presentó como el primer platillo volante visto en Dahomey. La CIA tradujo la noticia en 1954. Son dos frases y no dan nombres, duración, color ni explicación. Lo descrito es compatible con un meteoro brillante, pero no se conoce ninguna investigación y faltan datos para comprobarlo.",
+ "summary_en": "On October 11, 1953, at about half past eleven at night, many residents of Djougou, in the French colony of Dahomey, now Benin, saw an oblong luminous object cross the sky toward the north at high speed. The daily Paris-Dakar reported it three weeks later as the first flying saucer seen over Dahomey. The CIA translated the item in 1954. It is two sentences long and gives no names, duration, color or explanation. What it describes is consistent with a bright meteor, but there is no known investigation and not enough data to check.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/djougou-1953-portada.jpg",
+   "type": "image",
+   "title": "La noticia de Djougou, completa",
+   "title_en": "The Djougou item, in full",
+   "description": "La noticia entera, tal como la tradujo la CIA.",
+   "description_en": "The whole item as the CIA translated it.",
+   "source": "CIA, informe 00-W-29903 (20 de abril de 1954), vía archive.org, p. 2",
+   "source_en": "CIA, report 00-W-29903 (April 20, 1954), via archive.org, p. 2",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/download/CIAUFO/SightingsOfUnidentifiedFlyingObjectsDoc_0005516168.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/djougou-1953-cia.pdf",
+   "type": "pdf",
+   "title": "Informe 00-W-29903 de la CIA, completo (en inglés)",
+   "title_en": "CIA report 00-W-29903, complete",
+   "description": "Cuatro páginas distribuidas el 20 de abril de 1954. Djougou está en la página 2; en la 3 figura un gran meteoro visto sobre Dinamarca y descrito con forma de cigarro.",
+   "description_en": "Four pages distributed on April 20, 1954. Djougou is on page 2; page 3 has a large meteor seen over Denmark and described as cigar-shaped.",
+   "source": "CIA, informe 00-W-29903 (20 de abril de 1954), vía archive.org",
+   "source_en": "CIA, report 00-W-29903 (April 20, 1954), via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/download/CIAUFO/SightingsOfUnidentifiedFlyingObjectsDoc_0005516168.pdf"
+  }
+ ],
+ "whatHappened": "Djougou es una ciudad comercial del noroeste de Benín. En 1953, el país se llamaba Dahomey y era una de las colonias del África Occidental Francesa, gobernada desde Dakar. En esa ciudad se publicaba el diario Paris-Dakar, y por él se conoce lo que pasó.\n\nLa noche del 11 de octubre, hacia las 23:30, «muchos vecinos» vieron en el cielo un objeto luminoso de forma alargada. Volaba a gran velocidad hacia el norte, en horizontal, a unos 1.500 metros de altura. Eso es todo lo que se cuenta del suceso.\n\nLa noticia salió el 2 de noviembre, tres semanas después. Terminaba con una frase que explica por qué interesó: era el primer aviso de un platillo volante sobre Dahomey. El texto no dice quiénes eran los vecinos, cuántos eran ni quién los entrevistó. Tampoco da la duración, el color, si dejó una estela o si se oyó algo. No explica cómo se calculó la altura ni si el cielo estaba despejado.\n\nEn Estados Unidos, la CIA resumía en inglés lo que le interesaba de la prensa y la radio extranjeras. La noticia de Djougou entró en un informe de cuatro páginas titulado «Sightings of Unidentified Flying Objects», distribuido el 20 de abril de 1954, junto a noticias de Pakistán, Sudáfrica, Francia, Suecia, Dinamarca y Alemania Occidental. El nombre aparece escrito «Djogou». La agencia no añadió ningún comentario y advirtió en la portada de que se trataba de información sin evaluar.\n\nEl periódico original no se ha podido consultar, así que queda por ver si publicó algún detalle que el traductor dejó fuera. Tampoco se conoce un informe de las autoridades coloniales sobre aquella noche.",
+ "whatHappened_en": "Djougou is a trading town in northwestern Benin. In 1953 the country was called Dahomey and was one of the colonies of French West Africa, governed from Dakar. The daily Paris-Dakar was published there, and it is through that paper that the event is known.\n\nOn the night of October 11, at about 11:30, \"many residents\" saw a luminous, oblong-shaped object in the sky. It was flying north at high speed, on a horizontal plane, at an altitude of about 1,500 meters, or 5,000 ft. That is all we are told of the event itself.\n\nThe item appeared on November 2, three weeks later. It ended with a sentence that explains why it was news: this was the first report of a flying saucer over Dahomey. The text does not say who the residents were, how many there were or who interviewed them. Nor does it give the duration, the color, whether there was a trail or whether anything was heard. It does not explain how the altitude was worked out or whether the sky was clear.\n\nIn the United States, the CIA put into English whatever interested it in foreign newspapers and radio broadcasts. The Djougou item went into a four-page report titled \"Sightings of Unidentified Flying Objects,\" distributed on April 20, 1954, alongside stories from Pakistan, South Africa, France, Sweden, Denmark and West Germany. The town's name is spelled \"Djogou.\" The agency added no comment, and it warned on the cover sheet that the information was unevaluated.\n\nThe original newspaper could not be consulted, so it remains to be seen whether it printed details that the translator left out. Nor is there any known report by the colonial authorities about that night.",
+ "whyMatters": "Una luz alargada, rápida, en línea horizontal y vista por mucha gente a la vez es lo que se espera de un bólido, un meteoro muy brillante. El mismo informe de la CIA trae un ejemplo: el 5 de diciembre de 1953 se vio sobre gran parte de Dinamarca un meteoro con «un núcleo brillante en forma de cigarro» y una larga estela. En el bólido de Marruecos de septiembre de 1952 ([[marruecos-bolido-1952]]) también hubo quien describió un cigarro luminoso.\n\nEl dato que parece ir en contra es la altura, porque un meteoro arde a decenas de kilómetros. Pero 1.500 metros no es una medida. De noche, sin conocer el tamaño de una luz, nadie puede saber a qué distancia está. Paris-Dakar ya había publicado la misma cifra en julio de 1952, cuando el responsable técnico de una emisora vio cruzar Dakar un objeto de fuego durante cinco segundos. Aquel testigo admitió que era difícil juzgar la altura, y el redactor del periódico opinó que había sido un meteoro. Con Djougou, la parte traducida no trae ninguna opinión. En 1985, la revista escéptica alemana CENAP-Report volvió sobre la noticia y dio el meteoro por muy probable.\n\nLa forma de saberlo habría sido preguntar en otros pueblos. Según un cálculo geométrico hecho para este caso, un objeto a 1.500 metros deja de verse a unos 140 kilómetros, mientras que un bólido a 80 kilómetros de altura puede verse desde casi mil. Un aviso a cientos de kilómetros, en Nigeria o en Níger, habría bastado para distinguirlos. También la duración: un bólido se apaga en segundos, y una luz seguida durante varios minutos sería otra cosa. La noticia no da ninguno de los dos datos.\n\nSe puede descartar la Luna: esa noche era un creciente fino que se había puesto más de dos horas antes, según un cálculo de efemérides. Un avión sigue siendo posible, porque la noticia no habla de ruido ni de silencio. La etiqueta de platillo volante la puso un diario a más de 2.000 kilómetros, y la noticia no dice que los vecinos la usaran.",
+ "whyMatters_en": "An oblong light, fast, level and seen by many people at once is what one would expect of a fireball, a very bright meteor. The same CIA report contains an example: on December 5, 1953, a meteor with \"a brilliant cigar-shaped nucleus\" and a long trail was seen over much of Denmark. During the Moroccan fireball of September 1952 ([[marruecos-bolido-1952]]), some people also described a luminous cigar.\n\nThe detail that seems to argue against it is the altitude, because meteors burn tens of kilometers up. But 1,500 meters is not a measurement. At night, without knowing the size of a light, no one can tell how far away it is. Paris-Dakar had already printed the same figure in July 1952, when the technical manager of a radio station saw a fiery object cross Dakar for five seconds. That witness admitted that the altitude was hard to judge, and the newspaper's reporter thought it had been a meteor. For Djougou, the translated text carries no opinion. In 1985 the German skeptical magazine CENAP-Report went back to the item and judged a meteor very likely.\n\nThe way to find out would have been to ask in other towns. By a geometric calculation made for this case, an object at 1,500 meters drops out of sight at about 140 kilometers, while a fireball 80 kilometers up can be seen from almost a thousand. A report from hundreds of kilometers away, in Nigeria or Niger, would have been enough to tell them apart. So would the duration: a fireball burns out in seconds, and a light watched for several minutes would be something else. The item gives neither.\n\nThe moon can be ruled out: that night it was a thin crescent that had set more than two hours earlier, by an ephemeris calculation. An airplane remains possible, since the item mentions neither noise nor silence. The flying saucer label came from a daily more than 2,000 kilometers away, and the item does not say that the residents used it.",
+ "evidence": [
+  "Informe 00-W-29903 de la CIA (p. 2), distribuido el 20 de abril de 1954: traduce la noticia de Paris-Dakar del 2 de noviembre de 1953. Objeto luminoso «oblong-shaped», hacia el norte, a unos 1.500 metros y en horizontal, visto por «many residents» hacia las 23:30 del 11 de octubre.",
+  "La portada del informe advierte: «THIS IS UNEVALUATED INFORMATION». La noticia no nombra testigos ni da duración, color o sonido.",
+  "El mismo informe (p. 3) recoge, de Svenska Dagbladet, un meteoro visto el 5 de diciembre de 1953 desde Dinamarca, el sur de Suecia y la frontera alemana, con «a brilliant cigar-shaped nucleus». Ese día, diez minutos antes, en el norte de Alemania vieron un objeto alargado con una estela de fuego y le calcularon de 5.000 a 6.000 metros de altura (p. 4).",
+  "Informe 00-W-25291 de la CIA (p. 1): Paris-Dakar, 3 de julio de 1952; un testigo en Dakar, cinco segundos, unos 1.500 metros de altura, y la opinión del redactor de que fue un meteoro.",
+  "Cálculos hechos para este caso: horizonte de un objeto a 1,5 km de altura, 138 km; a 80 km de altura, unos 1.000 km. Con la hora local una por delante de la de Greenwich, la Luna, iluminada en un 14 %, se puso hacia las 21:04."
+ ],
+ "evidence_en": [
+  "CIA report 00-W-29903 (p. 2), distributed on April 20, 1954: it translates the Paris-Dakar item of November 2, 1953. An \"oblong-shaped, luminous object,\" heading north at about 1,500 meters on a horizontal plane, seen by \"many residents\" at about 11:30 p.m. on October 11.",
+  "The report's cover sheet warns: \"THIS IS UNEVALUATED INFORMATION.\" The item names no witnesses and gives no duration, color or sound.",
+  "The same report (p. 3) carries, from Svenska Dagbladet, a meteor seen on December 5, 1953, from Denmark, southern Sweden and the German border, with \"a brilliant cigar-shaped nucleus.\" That day, ten minutes earlier by the reports, people in northern Germany saw an elongated object with a trail of fire and put it at 5,000 to 6,000 meters (p. 4).",
+  "CIA report 00-W-25291 (p. 1): Paris-Dakar, July 3, 1952; one witness in Dakar, five seconds, about 1,500 meters up, and the reporter's opinion that it was a meteor.",
+  "Calculations made for this case: horizon of an object 1.5 km up, 138 km; 80 km up, about 1,000 km. With local time one hour ahead of Greenwich, the moon, 14% lit, set at about 9:04 p.m."
+ ],
+ "sources": [
+  {
+   "name": "CIA, informe 00-W-29903, «Sightings of Unidentified Flying Objects» (20 de abril de 1954)",
+   "name_en": "CIA, report 00-W-29903, \"Sightings of Unidentified Flying Objects\" (April 20, 1954)",
+   "url": "https://archive.org/download/CIAUFO/SightingsOfUnidentifiedFlyingObjectsDoc_0005516168.pdf",
+   "note": "Cuatro páginas. Djougou, p. 2; el meteoro de Dinamarca, p. 3. Es una traducción: no se ha consultado el periódico original.",
+   "note_en": "Four pages. Djougou, p. 2; the Danish meteor, p. 3. It is a translation; the original newspaper was not consulted."
+  },
+  {
+   "name": "CIA, informe 00-W-25291, «Reports of Unconventional Aircraft in French Africa, Corsica, and Western Europe» (9 de febrero de 1953)",
+   "name_en": "CIA, report 00-W-25291, \"Reports of Unconventional Aircraft in French Africa, Corsica, and Western Europe\" (February 9, 1953)",
+   "url": "https://archive.org/download/CIAUFO/ReportsOfUnconventionalAircraftInFrenchAfricaCorsicaAndWesternEuropeDoc_0005516157.pdf",
+   "note": "P. 1: el objeto de Dakar del 3 de julio de 1952 y la opinión de Paris-Dakar.",
+   "note_en": "P. 1: the Dakar object of July 3, 1952, and Paris-Dakar's opinion."
+  },
+  {
+   "name": "CENAP-Report, n.º 115 (1985), p. 32",
+   "name_en": "CENAP-Report, no. 115 (1985), p. 32",
+   "url": "https://archive.org/details/CENAP_Report_No_115",
+   "note": "En alemán. Revista escéptica de Mannheim. Traduce la noticia de Djougou y añade: «Ebenfalls besteht hier die große Wahrscheinlichkeit der meteorischen Erklärung» (también aquí es muy probable la explicación del meteoro).",
+   "note_en": "In German. A skeptical magazine from Mannheim. It translates the Djougou item and adds: \"Ebenfalls besteht hier die große Wahrscheinlichkeit der meteorischen Erklärung\" (here too there is a great probability of the meteor explanation)."
+  }
+ ],
+ "classBasis": {
+  "es": "La revista escéptica alemana CENAP-Report (n.º 115, 1985, p. 32) tradujo la noticia y vio una «gran probabilidad» de que fuera un meteoro. Lo descrito encaja, pero faltan datos para comprobarlo y un avión no queda excluido. Paris-Dakar lo llamó platillo volante y la CIA no lo evaluó (informe 00-W-29903, p. 2). La noticia no argumenta contra una causa ordinaria: no da maniobras, duración ni efectos, y la altura de 1.500 metros es una estimación a ojo. Son vecinos sin nombre en dos frases publicadas tres semanas después.",
+  "en": "The German skeptical magazine CENAP-Report (no. 115, 1985, p. 32) translated the item and saw a \"great probability\" that it was a meteor. The description fits, but there is not enough data to check, and an airplane is not excluded. Paris-Dakar called it a flying saucer and the CIA did not evaluate it (report 00-W-29903, p. 2). The item offers nothing against an ordinary cause: it gives no maneuvers, duration or effects, and the altitude of 1,500 meters is a guess by eye. These are unnamed residents in two sentences published three weeks later.",
+  "source": "CENAP-Report, n.º 115 (1985), p. 32; CIA, informe 00-W-29903, p. 2",
+  "source_en": "CENAP-Report, no. 115 (1985), p. 32; CIA, report 00-W-29903, p. 2",
+  "url": "https://archive.org/details/CENAP_Report_No_115"
+ },
+ "evidenceReviewed": "2027-01-01",
+ "misidSubtype": "astronomico",
+ "objectDetail": "meteoro"
+}
