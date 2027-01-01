@@ -76,7 +76,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/todmorden-godfrey-1980-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El objeto sobre Burnley Road, frente al patrullero de Godfrey",
+      "title_en": "Recreation · The object over Burnley Road, in front of Godfrey's patrol car",
+      "description": "El objeto sigue el primer informe de la investigación, de 1981: cúpula iluminada, hilera de ventanas oscuras y metro y medio de altura sobre el suelo, entre dos farolas. La calle y el auto son una suposición.",
+      "description_en": "The object follows the first report of the investigation, from 1981: a lit dome, a row of dark windows and a height of five feet above the ground, between two street lamps. The street and the car are a guess.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
+    },
+    {
       "role": "documento",
+      "lead": false,
       "src": "/pursue/todmorden-godfrey-1980-portada.jpg",
       "type": "image",
       "title": "El Ministerio de Defensa respondió en 2005 que no tenía el informe de Godfrey",

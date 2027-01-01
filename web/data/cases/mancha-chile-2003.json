@@ -67,6 +67,19 @@
   ],
   "documents": [
     {
+      "src": "/pursue/mancha-chile-2003-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El equipo mide la masa en la playa Pinuno, el 29 de junio de 2003",
+      "title_en": "Recreation · The team measures the mass on Pinuno beach, June 29, 2003",
+      "description": "Hecha a partir de una foto de Playa Pangal, otra playa de Maullín. La masa sigue las medidas del equipo: 12,40 metros de largo, 5,80 de ancho y 1,06 de alto.",
+      "description_en": "Based on a photo of Pangal beach, another beach in Maullín. The mass follows the team's measurements: 12.40 meters long, 5.80 wide and 1.06 high.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Jose Cardenas Vejar, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Jose Cardenas Vejar, Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Playa_Pangal_(184777885).jpeg"
+    },
+    {
       "role": "prueba",
       "src": "/pursue/mancha-chile-2003-pierce-2004.pdf",
       "type": "pdf",
@@ -79,7 +92,7 @@
       "description_en": "Extract of three of the nine pages of the article that identified the Pinuno mass as the decayed blubber of a sperm whale: the abstract (page 125), the electron micrographs of the Chilean tissue, showing collagen fibers and bacteria but no cells, with the amino acid table for the six masses compared (page 129), and the alignment of the Tampa DNA sequence with the sperm whale's (page 130). The full article is on archive.org."
     },
     {
-      "role": "prueba",
+      "role": "contexto",
       "type": "image",
       "src": "/pursue/mancha-chile-2003-micrografias.jpg",
       "title": "El tejido de la masa de Pinuno al microscopio electrónico (2004)",
