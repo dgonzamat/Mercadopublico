@@ -74,10 +74,12 @@ const COUNTRY_REGION: Record<string, Region> = {
   PL: "europa", CH: "europa", AT: "europa", DK: "europa", FI: "europa", GG: "europa",
   GR: "europa", RO: "europa", UA: "europa", IS: "europa", BG: "europa", HU: "europa", RS: "europa", MD: "europa", SI: "europa",
   LT: "europa", LV: "europa", ME: "europa", HR: "europa", LI: "europa", MC: "europa", SM: "europa",
+  AL: "europa", AD: "europa", BY: "europa", BA: "europa", SK: "europa", EE: "europa", LU: "europa", MK: "europa", MT: "europa",
   // Asia (incluye Rusia/Eurasia)
   RU: "asia", IN: "asia", NP: "asia", PK: "asia", PH: "asia", JP: "asia", CN: "asia", KR: "asia", ID: "asia",
   TH: "asia", SU: "asia", KZ: "asia", AF: "asia", VN: "asia", MY: "asia", KP: "asia", TW: "asia", LA: "asia",
   MM: "asia", BN: "asia", HK: "asia", UZ: "asia", BD: "asia", GE: "asia", MN: "asia", KH: "asia", BT: "asia", LK: "asia", MV: "asia",
+  AM: "asia", AZ: "asia", KG: "asia", SG: "asia", TJ: "asia", TM: "asia",
   // Medio Oriente
   IR: "medio-oriente", TR: "medio-oriente", IL: "medio-oriente", SA: "medio-oriente",
   AE: "medio-oriente", EG: "medio-oriente", IQ: "medio-oriente", OM: "medio-oriente", YE: "medio-oriente",
@@ -85,6 +87,7 @@ const COUNTRY_REGION: Record<string, Region> = {
   SY: "medio-oriente",
   LB: "medio-oriente",
   CY: "medio-oriente",
+  BH: "medio-oriente", QA: "medio-oriente", JO: "medio-oriente",
   // Oceanía
   AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania", SB: "oceania", PW: "oceania",
   WS: "oceania", TO: "oceania", TV: "oceania", VU: "oceania", MH: "oceania",
