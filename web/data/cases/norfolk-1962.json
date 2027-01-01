@@ -1,0 +1,144 @@
+{
+ "id": "norfolk-1962",
+ "num": 1054,
+ "name": "Isla Norfolk · varios testigos ven cilindros a gran altura",
+ "name_en": "Norfolk Island · several witnesses see cylinders high in the sky",
+ "seoTitle": "Isla Norfolk 1962: los cilindros que nadie identificó",
+ "seoTitle_en": "Norfolk Island 1962: the cylinders nobody identified",
+ "seoDescription": "Una carta de la Fuerza Aérea Australiana recoge el aviso de la radio de la isla Norfolk, en el Pacífico, sobre unos objetos cilíndricos vistos en pleno día.",
+ "seoDescription_en": "A Royal Australian Air Force letter passes on a report from the Norfolk Island radio station about cylindrical objects seen in broad daylight in 1962.",
+ "year_start": 1962,
+ "country": "NF",
+ "country_name": "Isla Norfolk",
+ "flag": "🇳🇫",
+ "location": {
+  "lat": -29.04,
+  "lng": 167.95,
+  "place": "Isla Norfolk, territorio australiano del Pacífico Sur",
+  "place_en": "Norfolk Island, an Australian territory in the South Pacific",
+  "precision": "exact"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.66,
+  "humana_clasificada": 0.05,
+  "adversaria": 0.02,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.24
+ },
+ "probability": 27,
+ "summary": "La mañana del 18 de diciembre de 1962, muchas personas avisaron de unos objetos desconocidos sobre la isla Norfolk, un territorio australiano del Pacífico. Parecían cilindros con dos salientes verticales, volaban muy alto y se vieron unos tres minutos. La estación de radio de la isla preguntó a Sídney si podían identificarlos. Control aéreo consultó y confirmó que no había aviones civiles ni militares en la zona. Aun así, una lista preparada en 1966 para el público anotó «avión» como causa posible, sin explicar por qué. No se conoce el nombre de ningún testigo.",
+ "summary_en": "On the morning of December 18, 1962, many people reported unknown objects over Norfolk Island, an Australian territory in the Pacific. They looked like cylinders with two vertical projections, flew very high and stayed in view for about three minutes. The island's radio station asked Sydney whether anyone could identify them. Air traffic control made inquiries and confirmed that no civil or military aircraft were in the area. Even so, a list drawn up for the public in 1966 gave \"Aircraft\" as the possible cause, without saying why. None of the witnesses is known by name.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/norfolk-1962-portada.jpg",
+   "type": "image",
+   "title": "El aviso de Norfolk, en la carta de la Fuerza Aérea Australiana",
+   "title_en": "The Norfolk report, in the Royal Australian Air Force letter",
+   "description": "Cilindros con dos salientes, muy altos, durante unos tres minutos.",
+   "description_en": "Cylinders with two projections, very high, for about three minutes.",
+   "source": "Archivos Nacionales de Australia, serie A703, 580/1/1 parte 3, folio 57",
+   "source_en": "National Archives of Australia, series A703, 580/1/1 part 3, folio 57",
+   "license": "Dominio público en Australia · documento del Gobierno con más de 50 años, derechos de la Corona vencidos",
+   "fallbackUrl": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%203_756666.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/norfolk-1962-carta.pdf",
+   "type": "pdf",
+   "title": "Carta del Mando Operacional del 21 de diciembre de 1962 (en inglés)",
+   "title_en": "Operational Command letter of December 21, 1962",
+   "description": "Una página con el mensaje de la radio de Norfolk y el resultado de la consulta a control aéreo. Es el folio 57 del expediente y la página 8 del archivo digital completo.",
+   "description_en": "One page with the message from Norfolk's radio station and the outcome of the inquiry to air traffic control. It is folio 57 of the file and page 8 of the complete digital copy.",
+   "source": "Archivos Nacionales de Australia, serie A703, 580/1/1 parte 3, folio 57",
+   "source_en": "National Archives of Australia, series A703, 580/1/1 part 3, folio 57",
+   "license": "Dominio público en Australia · documento del Gobierno con más de 50 años, derechos de la Corona vencidos",
+   "fallbackUrl": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%203_756666.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/norfolk-1962-resumen.pdf",
+   "type": "pdf",
+   "title": "Lista de avistamientos de 1966 y nota que duda de sus causas (en inglés)",
+   "title_en": "The 1966 list of sightings and a note questioning its causes",
+   "description": "Extracto de tres páginas: la primera de la lista, la que incluye Norfolk (última línea) y la nota manuscrita del 18 de mayo de 1966. En el archivo digital completo son las páginas 85, 87 y 84.",
+   "description_en": "Three-page extract: the first page of the list, the page that includes Norfolk (last entry) and the handwritten note of May 18, 1966. In the complete digital file they are pages 85, 87 and 84.",
+   "source": "Archivos Nacionales de Australia, serie A703, 554/1/30 parte 1, folios 95 y 96",
+   "source_en": "National Archives of Australia, series A703, 554/1/30 part 1, folios 95 and 96",
+   "license": "Dominio público en Australia · documento del Gobierno con más de 50 años, derechos de la Corona vencidos",
+   "fallbackUrl": "https://archive.org/download/AustralianUFOFiles/A703_554-1-30_Part%201_637518.pdf"
+  }
+ ],
+ "whatHappened": "Norfolk es una isla pequeña y apartada del Pacífico Sur, a unos 1.700 kilómetros de Sídney. En 1962 era un territorio de Australia con su propio administrador, y el censo del año anterior había contado 844 habitantes.\n\nEl martes 18 de diciembre, hacia las diez y diez de la mañana, varias personas vieron unos objetos que no supieron reconocer. Parecían cilindros, con dos salientes verticales en la parte de arriba. Iban muy alto, en la línea que une el nornoreste con el sursuroeste, y estuvieron a la vista unos tres minutos.\n\nLos avisos llegaron a la estación de radio aeronáutica de la isla, que se comunicaba con los aviones. La estación los reunió en un mensaje de pocas líneas para el centro de control aéreo de Sídney y terminó con una pregunta: «can you identify?», ¿pueden identificarlos? El mensaje habla de objetos, en plural, pero no dice cuántos eran. Tampoco da nombres, ni aclara si la gente los vio desde un mismo punto.\n\nSídney lo pasó al Mando Operacional de la Real Fuerza Aérea Australiana, en Penrith. Lo recibió el oficial de guardia casi dos días después del suceso. Para entonces, lo que se hubiera visto ya no estaba en el cielo y solo quedaba preguntar por los vuelos.\n\nEso fue lo que se hizo. El 21 de diciembre, el Mando escribió al Departamento del Aire, en Canberra, a la atención de su servicio de inteligencia. La carta reproduce el mensaje y añade el resultado de la consulta: el control de tráfico aéreo de Aviación Civil había preguntado «a todas las fuentes posibles» y confirmaba que no había aviones civiles ni militares en la zona a esa hora. No propone ninguna explicación ni menciona otras causas, como un globo. Entró en el registro del Departamento el 27 de diciembre.\n\nEl caso reapareció en 1966. El Departamento había preparado una lista de avistamientos desde 1960, pensada para entregarla al público, con una columna de «causa posible». Norfolk ocupa una línea: «Objeto cilíndrico, con 2 salientes verticales, que viajaba NNE/SSO sobre la isla Norfolk». Al lado pone «Aircraft», avión. La lista no cuenta cómo se llegó a esa causa ni menciona que control aéreo había dicho lo contrario. Además, los objetos habían pasado a ser uno solo.",
+ "whatHappened_en": "Norfolk is a small, remote island in the South Pacific, about 1,700 kilometers (1,040 miles) from Sydney. In 1962 it was an Australian territory with its own administrator, and the previous year's census had counted 844 people.\n\nOn Tuesday, December 18, at about ten past ten in the morning, a number of people saw objects they could not recognize. They looked like cylinders with two vertical projections on top. They were very high, moving along a line between north-northeast and south-southwest, and they were in sight for about three minutes.\n\nThe reports reached the island's aeronautical radio station, which handled communications with aircraft. The station boiled them down to a message of a few lines for the air traffic control center in Sydney and ended with a question: \"can you identify?\" The message speaks of objects, in the plural, but does not say how many. It gives no names, nor does it say whether people were watching from the same spot.\n\nSydney passed it to the Royal Australian Air Force's Operational Command in Penrith. The duty officer there received it almost two days after the event. By then whatever had been seen was long gone, and all anyone could do was ask about flights.\n\nThat is what was done. On December 21 the Command wrote to the Department of Air in Canberra, for the attention of its intelligence branch. The letter quotes the message and adds the result of the inquiry: civil aviation's air traffic control had asked \"all possible sources\" and confirmed that no civil or military aircraft were in the area at the time. It offers no explanation and mentions no other cause, such as a balloon. The Department's registry stamped it in on December 27.\n\nThe case resurfaced in 1966. The Department had put together a list of sightings since 1960, meant to be handed out to the public, with a column headed \"Possible Cause.\" Norfolk gets one line: \"Cylindrical object, with 2 vertical projections travelling NNE/SSW over Norfolk Island.\" Next to it is the word \"Aircraft.\" The list does not say how that cause was reached, or mention that air traffic control had said the opposite. The objects had also become a single object.",
+ "whyMatters": "Lo que hace interesante este caso es que la misma institución guardó dos respuestas que no encajan. En diciembre de 1962, una consulta hecha en los días siguientes dijo que no había aviones en la zona. En 1966, una lista para el público dijo que la causa posible era un avión. Ninguno de los documentos conocidos explica el cambio.\n\nYa entonces había dudas sobre las causas de esa lista. El 18 de mayo de 1966, un oficial de inteligencia pidió por escrito que no se repartiera. Temía que solo avivara el interés de las organizaciones que preguntaban por el tema, y añadió que, según creía, «the SAAB» cuestionaba algunas de las causas; la nota no explica esa sigla. Pidió que se comprobara. La nota no dice cuáles eran, así que no se puede saber si Norfolk estaba entre ellas.\n\nLa idea del avión no es absurda. Un avión grande que pasa muy alto puede verse como un tubo, y la cola o las alas pueden parecer salientes. Pero Norfolk tenía pocos vuelos regulares. Según los horarios que publicaba entonces la revista Pacific Islands Monthly, un DC-4 de la aerolínea Qantas llegaba de Sídney los sábados por la tarde, seguía a Auckland y volvía el domingo. El suceso fue un martes por la mañana, aunque la propia revista contaba que los horarios se alteraban a menudo. Quedaría un avión de paso que control aéreo no conociera, y eso nadie lo demostró.\n\nTambién ayuda la hora. Según un cálculo hecho para este caso con la fecha, la hora y el lugar, el Sol estaba a unos 62 grados de altura. Era pleno día, de modo que los testigos describieron una forma, no una luz en la oscuridad. Eso aleja las confusiones habituales con estrellas o meteoros nocturnos. A cambio, con objetos tan altos y sin nada al lado para comparar, la forma y la altura son solo impresiones.\n\nLa fecha puede confundir. La lista de 1966 dice 17 de diciembre porque la hora del mensaje es la de Greenwich: las 22:40 del día 17. En Norfolk, que entonces iba once horas y media por delante, ya era la mañana del 18.\n\nLo que falta pesa más que lo que hay. No se conocen declaraciones, dibujos ni fotos, y todo lo que se sabe de los objetos cabe en tres frases escritas por la estación de radio. Con eso se puede afirmar que mucha gente avisó y que la primera consulta no encontró aviones. No alcanza para decir qué cruzó el cielo.",
+ "whyMatters_en": "What makes this case interesting is that the same institution kept two answers that do not fit together. In December 1962, an inquiry made within days said there were no aircraft in the area. In 1966, a list for the public said the possible cause was an aircraft. None of the known documents explains the change.\n\nThere were already doubts about the causes on that list. On May 18, 1966, an intelligence officer asked in writing that it not be handed out. He feared it would only whet the appetites of the outside organizations asking about the subject, and added that he believed \"the SAAB\" challenged some of the causes; the note does not explain the abbreviation. He asked for this to be checked. The note does not say which ones, so there is no way to tell whether Norfolk was among them.\n\nThe aircraft idea is not absurd. A large plane passing very high can look like a tube, and its tail or wings can look like projections. But Norfolk had few scheduled flights. According to the timetables then printed in the magazine Pacific Islands Monthly, a Qantas DC-4 arrived from Sydney on Saturday afternoons, went on to Auckland and came back on Sunday. The sighting was on a Tuesday morning, although the magazine itself noted that schedules were often upset. That would leave a passing aircraft unknown to air traffic control, and nobody showed there was one.\n\nThe time of day helps too. By a calculation made for this case from the date, time and place, the sun was about 62 degrees up. It was broad daylight, so the witnesses were describing a shape, not a light in the dark. That makes the usual mix-ups with stars or nighttime meteors unlikely. On the other hand, with objects that high and nothing beside them for comparison, shape and altitude are only impressions.\n\nThe date can be confusing. The 1966 list says December 17 because the time in the message is Greenwich time: 10:40 p.m. on the 17th. On Norfolk, which was then eleven and a half hours ahead, it was already the morning of the 18th.\n\nWhat is missing outweighs what there is. There are no known statements, sketches or photographs, and everything we know about the objects fits into three sentences written by the radio station. That is enough to say that many people called in and that the first inquiry found no aircraft. It is not enough to say what crossed the sky.",
+ "evidence": [
+  "Carta 5/2/1/Air (13) del Mando Operacional, 21 de diciembre de 1962 (parte 3, folio 57): «Reports received from many sources of unidentified objects over Norfolk Island at 172240Z DEC». La copia del mensaje se recibió en Penrith a las 192207Z, 47 horas y 27 minutos después de la hora del avistamiento.",
+  "Mismo documento, descripción: «cylindrical in shape with two vertical projections above travelling very high in a NNE/SSW direction. In sight approximately 3 minutes».",
+  "Mismo documento, párrafo 2: el control de tráfico aéreo «has enquired into all possible sources and have confirmed that no civil or military aircraft were in the area at time of sighting».",
+  "«Summary of Unidentified Aerial Sightings Reported to Department of Air», p. 3 (554/1/30 parte 1, folio 95): «17 Dec 62 · Cylindrical object, with 2 vertical projections travelling NNE/SSW over Norfolk Island · Aircraft». La causa no cambió: una instrucción de agosto de 1972 mandaba a las bases entregar la lista a quien preguntara, y allí Norfolk sigue como «Aircraft», entre las «final assessment» del Departamento (serie PP959/1, 5/3/Air).",
+  "Nota del 18 de mayo de 1966 (folio 96), de un oficial por la Dirección de Inteligencia de la Fuerza Aérea: prefiere que la lista no llegue al público y dice «I now believe that the SAAB challenge some of the causes».",
+  "Según un cálculo hecho para este caso con la hora del mensaje, en Norfolk eran las 10:10 del martes 18 de diciembre; el Sol estaba a 62 grados de altura, hacia el este."
+ ],
+ "evidence_en": [
+  "Operational Command letter 5/2/1/Air (13), December 21, 1962 (part 3, folio 57): \"Reports received from many sources of unidentified objects over Norfolk Island at 172240Z DEC.\" The copy of the message was received in Penrith at 192207Z, 47 hours and 27 minutes after the time of the sighting.",
+  "Same document, description: \"cylindrical in shape with two vertical projections above travelling very high in a NNE/SSW direction. In sight approximately 3 minutes.\"",
+  "Same document, paragraph 2: air traffic control \"has enquired into all possible sources and have confirmed that no civil or military aircraft were in the area at time of sighting.\"",
+  "\"Summary of Unidentified Aerial Sightings Reported to Department of Air,\" p. 3 (554/1/30 part 1, folio 95): \"17 Dec 62 · Cylindrical object, with 2 vertical projections travelling NNE/SSW over Norfolk Island · Aircraft.\" The cause never changed: an instruction of August 1972 told bases to give the list to anyone who asked, and Norfolk is still \"Aircraft\" there, among the Department's \"final assessment\" entries (series PP959/1, 5/3/Air).",
+  "Note of May 18, 1966 (folio 96), by an officer writing for the Directorate of Air Force Intelligence: he would prefer that the list not go to the public and says \"I now believe that the SAAB challenge some of the causes.\"",
+  "By a calculation made for this case from the time in the message, it was 10:10 a.m. on Tuesday, December 18, on Norfolk; the sun was 62 degrees up, toward the east."
+ ],
+ "sources": [
+  {
+   "name": "Archivos Nacionales de Australia, serie A703, expediente 580/1/1 parte 3, «Reports on Flying Saucers and Other Aerial Objects»",
+   "name_en": "National Archives of Australia, series A703, file 580/1/1 part 3, \"Reports on Flying Saucers and Other Aerial Objects\"",
+   "url": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%203_756666.pdf",
+   "note": "En inglés. Página 8 del PDF: la carta del 21 de diciembre de 1962; página 9, el reverso con el sello de entrada del 27 de diciembre.",
+   "note_en": "PDF page 8: the letter of December 21, 1962; page 9, the back of it, with the December 27 entry stamp."
+  },
+  {
+   "name": "Archivos Nacionales de Australia, serie A703, expediente 554/1/30 parte 1",
+   "name_en": "National Archives of Australia, series A703, file 554/1/30 part 1",
+   "url": "https://archive.org/download/AustralianUFOFiles/A703_554-1-30_Part%201_637518.pdf",
+   "note": "En inglés. Páginas 84 a 93 del PDF: la nota del 18 de mayo de 1966, la lista de avistamientos y la nota de abril que la preparaba para el público.",
+   "note_en": "PDF pages 84 to 93: the note of May 18, 1966, the list of sightings and the April note preparing it for the public."
+  },
+  {
+   "name": "Archivos Nacionales de Australia, serie A703, expediente 580/1/1 parte 5",
+   "name_en": "National Archives of Australia, series A703, file 580/1/1 part 5",
+   "url": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%205_645646.pdf",
+   "note": "En inglés. Página 95 del PDF: otra copia de la lista, con la misma causa para Norfolk. La repite también la versión que en 1972 se entregaba al público (serie PP959/1, expediente 5/3/Air, página 12 del PDF).",
+   "note_en": "PDF page 95: another copy of the list, with the same cause for Norfolk. In 1972 the version handed out to the public repeated it (series PP959/1, file 5/3/Air, PDF page 12)."
+  },
+  {
+   "name": "Pacific Islands Monthly, mayo de 1962, censo de Norfolk",
+   "name_en": "Pacific Islands Monthly, May 1962, Norfolk census",
+   "url": "https://nla.gov.au/nla.obj-326526675",
+   "note": "En inglés. P. 123: 844 habitantes en el censo de junio de 1961.",
+   "note_en": "P. 123: 844 residents at the June 1961 census."
+  },
+  {
+   "name": "Pacific Islands Monthly, diciembre de 1962, horarios de aerolíneas",
+   "name_en": "Pacific Islands Monthly, December 1962, airline timetables",
+   "url": "https://nla.gov.au/nla.obj-324395331",
+   "note": "En inglés. Tablas 9 y 12: el vuelo semanal Sídney-Norfolk-Auckland. Los números de enero a marzo de 1963 repiten el horario, el de marzo habla de los retrasos y ninguno trae noticia del avistamiento.",
+   "note_en": "Tables 9 and 12: the weekly Sydney-Norfolk-Auckland flight. The January to March 1963 issues repeat the timetable, the March one mentions the delays, and none carries a report of the sighting."
+  }
+ ],
+ "classBasis": {
+  "es": "La única causa propuesta, «Aircraft» en la lista de 1966, choca con la consulta de 1962, según la cual no había aviones civiles ni militares en la zona. La lista no da razones, y en una nota interna del mismo año, un oficial creía que algunas de sus causas se cuestionaban y pedía comprobarlo. Que no haya causa firme no prueba nada extraordinario: no hay testigos con nombre ni más detalle que tres frases, y la mayoría de los avisos de este tipo acaba teniendo una explicación corriente, según decía el ministro del Aire en 1960.",
+  "en": "The only proposed cause, \"Aircraft\" on the 1966 list, clashes with the 1962 inquiry, which found no civil or military aircraft in the area. The list gives no reasons, and in an internal note from the same year an officer believed some of its causes were being challenged and asked for a check. The lack of a firm cause proves nothing extraordinary: there are no named witnesses and no more detail than three sentences, and most reports of this kind turn out to have an ordinary explanation, as the Minister for Air said in 1960.",
+  "source": "580/1/1 parte 3, folios 57 y 59 (páginas 8 y 5 del PDF); 554/1/30 parte 1, folios 95 y 96",
+  "source_en": "580/1/1 part 3, folios 57 and 59 (PDF pages 8 and 5); 554/1/30 part 1, folios 95 and 96",
+  "url": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%203_756666.pdf"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

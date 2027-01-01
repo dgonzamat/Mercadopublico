@@ -74,10 +74,10 @@ const COUNTRY_REGION: Record<string, Region> = {
   LB: "medio-oriente",
   CY: "medio-oriente",
   // Oceanía
-  AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania",
+  AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania", NC: "oceania", AS: "oceania", MP: "oceania", NF: "oceania", CX: "oceania", CC: "oceania",
   // África
   DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa",
-  TZ: "africa", MG: "africa", SO: "africa", RW: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa",
+  TZ: "africa", MG: "africa", SO: "africa", RW: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa", RE: "africa",
 };
 
 /** Región de un código ISO de país (o undefined si no está mapeado). */

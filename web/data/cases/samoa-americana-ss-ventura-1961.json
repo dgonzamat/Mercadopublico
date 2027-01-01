@@ -1,0 +1,163 @@
+{
+ "id": "samoa-americana-ss-ventura-1961",
+ "num": 1051,
+ "name": "SS Ventura · desde un barco ven cruzar una luz junto a Orión",
+ "name_en": "SS Ventura · a ship watches a bright light cross past Orion",
+ "seoTitle": "SS Ventura 1961: la luz que cruzó Orión y el satélite Echo 1",
+ "seoTitle_en": "SS Ventura 1961: the light past Orion and the Echo 1 satellite",
+ "seoDescription": "Un barco avisó en 1961, cerca de Samoa Americana, de una luz que iba de estrella en estrella. El recorrido coincide con el del satélite Echo 1.",
+ "seoDescription_en": "In 1961 a ship near American Samoa reported a light moving from star to star. Its path matches that of the Echo 1 satellite.",
+ "year_start": 1961,
+ "country": "AS",
+ "country_name": "Samoa Americana",
+ "flag": "🇦🇸",
+ "location": {
+  "lat": -16.083,
+  "lng": -171.5,
+  "place": "Pacífico Sur, 205 km al sur-suroeste de Tutuila, Samoa Americana",
+  "place_en": "South Pacific, 130 miles south-southwest of Tutuila, American Samoa",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "espacial",
+ "objectDetail": "satelite",
+ "posterior": {
+  "mundano_natural": 0.95,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.02
+ },
+ "probability": 3,
+ "summary": "Al anochecer del 5 de mayo de 1961, el barco estadounidense SS Ventura avisó por radio de un objeto blanco y brillante, con un tinte azul verdoso, que se movía entre las estrellas al sur de Samoa Americana. Partió del cinturón de Orión, pasó bajo Cástor y desapareció bajo Dubhe al cabo de 19 minutos. La Fuerza Aérea consultó a su servicio de seguimiento de satélites, que respondió que no había ninguno en la zona, y cerró el caso por falta de datos. Los elementos orbitales de esa semana dicen otra cosa: el Echo 1, un globo metalizado muy visible, hizo ese recorrido esa misma tarde.",
+ "summary_en": "At nightfall on May 5, 1961, the American ship SS Ventura radioed in a bright white object with a blue-green tint that was moving among the stars south of American Samoa. It started in Orion's belt, passed under Castor and disappeared under Dubhe 19 minutes later. The Air Force checked with its satellite tracking service, which said there were none in the area, and closed the case for lack of data. Orbital elements from that week say otherwise: Echo 1, a highly visible metallized balloon, followed that same path that evening.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/samoa-americana-ss-ventura-1961-portada.jpg",
+   "type": "image",
+   "title": "El aviso del SS Ventura, tal como llegó por teletipo",
+   "title_en": "The SS Ventura's report, as it came over the teletype",
+   "description": "«In Oregons belt»: la luz estaba en el cinturón de Orión.",
+   "description_en": "\"In Oregons belt\": the light was in Orion's belt.",
+   "source": "Project Blue Book, expediente 1961-05-8682157, p. 2, vía archive.org",
+   "source_en": "Project Blue Book, file 1961-05-8682157, p. 2, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1961-05-8682157-1605S17130W-SAMOA-"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/samoa-americana-ss-ventura-1961-bluebook.pdf",
+   "type": "pdf",
+   "title": "Expediente de Blue Book, completo (en inglés)",
+   "title_en": "Blue Book file, complete",
+   "description": "Tres páginas: la tarjeta del caso y el mensaje del barco, que termina en la tercera. Una línea del mensaje quedó cortada por la mitad entre dos hojas, pero se lee.",
+   "description_en": "Three pages: the record card and the ship's message, which ends on the third. One line of the message was cut in half between two sheets but is still legible.",
+   "source": "Project Blue Book, expediente 1961-05-8682157, vía archive.org",
+   "source_en": "Project Blue Book, file 1961-05-8682157, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1961-05-8682157-1605S17130W-SAMOA-"
+  }
+ ],
+ "whatHappened": "El 5 de mayo de 1961, el barco estadounidense SS Ventura navegaba por el Pacífico Sur, a unos 205 kilómetros al sur-suroeste de Tutuila, la isla principal de Samoa Americana. Este territorio de Estados Unidos era la costa más cercana. El barco era probablemente uno de los dos cargueros que la naviera Oceanic Steamship tuvo con ese nombre. El sol se había puesto cuarenta minutos antes y ya se veían las estrellas. A las 18:46, hora local, desde a bordo vieron un objeto blanco y brillante con un tinte azul verdoso. En Greenwich eran las 05:46 del día 6, y por eso los papeles del caso llevan dos fechas.\n\nEl barco lo describió con las estrellas como referencia. Estaba a unos 35 grados de altura, hacia el oeste-noroeste, «in Oregons belt»: en el cinturón de Orión, mal escrito por alguno de los operadores que copiaron el texto. Después pasó muy cerca y por debajo de Cástor, una de las dos estrellas principales de Géminis. Desapareció a las 19:05 bajo Dubhe, una estrella de la Osa Mayor, a unos 15 grados sobre el horizonte. Brillaba tanto como Rigel, la estrella más brillante de Orión. La visibilidad era buena y el viento, flojo.\n\nEl aviso salió como mensaje MERINT, el sistema con el que los barcos mercantes informaban por radio de posibles amenazas a Estados Unidos y Canadá. Los carteles de la Marina que se colgaban en los cuartos de radio pedían avisar de misiles, submarinos, aviones sospechosos y también de «Unidentified Flying Objects», objetos voladores no identificados. El mensaje no dice quién vio la luz ni cuántos eran.\n\nIba dirigido al mando de la Marina en Honolulu encargado de las aguas de Hawái, que unas seis horas después lo reenvió a la defensa aérea de las islas y a varios cuarteles. La Fuerza Aérea lo recibió en Washington y el 7 de mayo lo pasó a su centro de inteligencia técnica en Ohio, donde trabajaba el Proyecto Blue Book, encargado de estudiar los informes de ovnis.\n\nBlue Book preguntó a Space Track, el servicio militar que seguía los satélites. La respuesta fue que no había ninguno en la zona a esa hora. La tarjeta del caso apunta entonces que podía ser la luz anticolisión de un avión, pero añade que por el Pacífico volaban demasiados aviones militares y civiles para investigarlo. Concluyó: «Insufficient Data for Evaluation», datos insuficientes para evaluar.",
+ "whatHappened_en": "On May 5, 1961, the American ship SS Ventura was sailing the South Pacific about 130 miles south-southwest of Tutuila, the main island of American Samoa. That U.S. territory was the nearest land. The ship was probably one of the two freighters of that name owned by the Oceanic Steamship Company. The sun had set forty minutes earlier and the stars were already out. At 6:46 p.m. local time, those on board saw a bright white object with a blue-green tint. In Greenwich it was 05:46 on the 6th, which is why the case papers carry two dates.\n\nThe ship described it using the stars as signposts. It was about 35 degrees up, toward the west-northwest, \"in Oregons belt\": in Orion's belt, misspelled by one of the operators who copied the text. It then passed close under Castor, one of the two main stars of Gemini. It disappeared at 7:05 p.m. under Dubhe, a star in the Big Dipper, about 15 degrees above the horizon. It was as bright as Rigel, the brightest star in Orion. Visibility was good and the wind was light.\n\nThe report went out as a MERINT message, the system merchant ships used to radio in possible threats to the United States and Canada. Navy posters meant for ships' radio rooms asked crews to report missiles, submarines, suspicious aircraft and also \"Unidentified Flying Objects.\" The message does not say who saw the light or how many they were.\n\nIt was addressed to the Navy command in Honolulu responsible for Hawaiian waters, which forwarded it about six hours later to the islands' air defense and to several headquarters. The Air Force received it in Washington and on May 7 passed it to its technical intelligence center in Ohio, home of Project Blue Book, which studied UFO reports.\n\nBlue Book asked Space Track, the military service that followed satellites. The answer was that there were none in the area at that time. The record card then suggests the light could have been an aircraft's anti-collision light, but adds that too many military and civilian planes flew over the Pacific to look into it. It concluded: \"Insufficient Data for Evaluation.\"",
+ "whyMatters": "El mensaje del SS Ventura es breve, pero da algo poco común: una ruta por el cielo, estrella por estrella y con horas. Eso permite comprobarlo hoy. Un punto con brillo de estrella que va de Orión a la Osa Mayor en menos de veinte minutos se parece mucho a un satélite.\n\nEn 1961 había uno que se distinguía a simple vista sin esfuerzo. El Echo 1 era un globo de plástico metalizado de 30 metros de diámetro que la NASA había puesto en órbita en agosto de 1960. El astrónomo Jonathan McDowell conserva las medidas de su órbita, entre ellas las del 6 y el 10 de mayo de 1961. Según un cálculo hecho para este caso con esas medidas, el Echo 1 asomó por el suroeste hacia las 18:41, hora del barco, y se puso por el norte hacia las 19:06.\n\nEl recorrido es el mismo. A las 18:50 cruzó el cinturón de Orión, a 33 grados de altura. Llegó a 38 grados, pasó a unos dos grados de Cástor a las 18:55 y junto a Dubhe a las 19:02. Las horas no cuadran del todo: el barco anotó el principio cuatro minutos antes y el final tres después, así que contó 19 minutos para un tramo que el satélite hizo en 12. También difiere la altura final, porque a las 19:05 el satélite estaba a 3 grados y no a 15. Dubhe estaba entonces a 10.\n\nUn periódico de la época sirve de contraste. El 1 de mayo, The Press, de Christchurch, en Nueva Zelanda, avisó de que el Echo 1 se vería esa tarde del oeste, a las 18:33, al norte, a las 18:49. El mismo cálculo, aplicado a esa ciudad y ese día, da justo ese paso.\n\nNingún otro astro brillante explica el movimiento. Sirio estaba mucho más alta, a unos 54 grados, y Venus, Júpiter y la Luna se hallaban bajo el horizonte. Las estrellas, además, no cambian de constelación.\n\nQueda sin aclarar la respuesta de Space Track. El expediente no dice qué satélites revisó ni con qué posición. Seis meses antes había dado otra negativa ante una luz que también encaja con el Echo 1 ([[kyushu-t33-1960]]). Y el 21 de mayo, ante otra luz sobre el Pacífico que duró doce minutos, Blue Book ni siquiera pudo consultar los datos orbitales y aun así la dio por el Echo 1.",
+ "whyMatters_en": "The SS Ventura's message is short, but it offers something unusual: a route across the sky, star by star, with times. That makes it possible to check today. A point as bright as a star that goes from Orion to the Big Dipper in under twenty minutes looks very much like a satellite.\n\nIn 1961 there was one that anybody could pick out with the naked eye. Echo 1 was a metallized plastic balloon 100 feet across that NASA had put into orbit in August 1960. The astronomer Jonathan McDowell keeps the measurements of its orbit, including those for May 6 and May 10, 1961. By a calculation made for this case from those measurements, Echo 1 rose in the southwest at about 6:41 p.m., ship's time, and set in the north at about 7:06.\n\nThe route is the same. At 6:50 it crossed Orion's belt, 33 degrees up. It climbed to 38 degrees, passed about two degrees from Castor at 6:55 and was next to Dubhe at 7:02. The times do not match exactly: the ship put the start four minutes earlier and the end three minutes later, so it counted 19 minutes for a stretch the satellite covered in 12. The final height differs too: at 7:05 the satellite was 3 degrees up, not 15. Dubhe itself was at 10.\n\nA newspaper of the day provides a cross-check. On May 1, The Press of Christchurch, New Zealand, announced that Echo 1 would be visible that evening from the west, at 6:33, to the north, at 6:49. The same calculation, applied to that city and that day, yields exactly that pass.\n\nNo other bright object in the sky explains the movement. Sirius was much higher, at about 54 degrees, and Venus, Jupiter and the moon were below the horizon. Stars, besides, do not move from one constellation to another.\n\nSpace Track's answer remains unexplained. The file does not say which satellites it checked or what position it used. Six months earlier it had given another negative for a light that also fits Echo 1 ([[kyushu-t33-1960]]). And on May 21, faced with another light over the Pacific that lasted twelve minutes, Blue Book could not check the orbital data at all and still put it down to Echo 1.",
+ "evidence": [
+  "Mensaje del SS Ventura (pp. 2-3), con indicativo de radio KRUW: «SIGHTED BRIGHT WHITE OBJECT WITH BLUE GREEN CAST TO LEFT AND BEHIND», rumbo 292, 35 grados de altura, a las 05:46 GMT del día 6; pasó «close under Castor» y desapareció a las 06:05 GMT bajo Dubhe, a 15 grados; «same brightness as Riger [Rigel]»; viento del estenordeste, fuerza 2. Lleva la hora 06:45 GMT.",
+  "Tarjeta de Blue Book (p. 1): 5 de mayo, 18:46 hora local, 19 minutos, un objeto. Copia mal el rumbo, 202 en lugar de 292, y no menciona las estrellas. Comentario: «Space track reports that there was no satellites in this area at time».",
+  "Posición: el mensaje escribe «16R05S 171R30W» y alguien anotó un 4 a mano sobre cada R; la tarjeta lo lee como 16°05' S, 171°30' O. Detrás va «EST 0546GMT», que puede indicar que la posición o la hora eran estimadas. Desde ese punto, la costa más cercana es la de Tutuila, a unos 205 km; la de Samoa queda a 226 km.",
+  "Cálculo hecho para este caso con los elementos orbitales del Echo 1 del 6 de mayo de 1961 (modelo SGP4) y la posición de la tarjeta, en hora GMT: sale a las 05:41 por el rumbo 237; a las 05:50, rumbo 280 y 33 grados de altura, a 1 grado de la estrella central del cinturón de Orión; a las 05:51, rumbo 290 y 36 grados; a las 05:55, rumbo 333 y 35 grados, a 2 grados de Cástor; a las 06:02, rumbo 10 y 11 grados, a 1 grado de Dubhe; se pone a las 06:06. Recibió luz del Sol todo el tiempo. Con los elementos del 10 de mayo el resultado es el mismo.",
+  "Posición de los astros a las 05:46 GMT, según un cálculo con los datos del barco: cinturón de Orión, rumbo 280 y 34 grados de altura; Sirio, 264 y 54; Sol, 10 grados bajo el horizonte; Venus, Júpiter y la Luna, a más de 35 grados bajo él.",
+  "The Press, Christchurch, 1 de mayo de 1961, p. 20: «The satellite would cross the north-western sky from the west at 6.33 pm, to the north at 6.49 p.m.». El cálculo da, para esa ciudad y esas horas, los rumbos 254 y 3.",
+  "Brillo: el observador aficionado Pat Dyer anotó en Texas, entre el 12 y el 16 de agosto de 1960, magnitudes máximas de entre +0,4 y 0 para el Echo 1. Rigel tiene +0,1."
+ ],
+ "evidence_en": [
+  "Message from the SS Ventura (pp. 2-3), radio call sign KRUW: \"SIGHTED BRIGHT WHITE OBJECT WITH BLUE GREEN CAST TO LEFT AND BEHIND,\" bearing 292, 35 degrees up, at 05:46 GMT on the 6th; it passed \"close under Castor\" and disappeared at 06:05 GMT under Dubhe, at 15 degrees; \"same brightness as Riger [Rigel]\"; wind east-northeast, force 2. It is timed 06:45 GMT.",
+  "Blue Book record card (p. 1): May 5, 6:46 p.m. local time, 19 minutes, one object. It miscopies the bearing, 202 instead of 292, and does not mention the stars. Comment: \"Space track reports that there was no satellites in this area at time.\"",
+  "Position: the message reads \"16R05S 171R30W,\" and someone wrote a 4 by hand over each R; the card takes it as 16°05' S, 171°30' W. Next comes \"EST 0546GMT,\" which may mean that the position or the time was estimated. From that point the nearest coast is Tutuila's, about 205 km away; Samoa's is 226 km away.",
+  "Calculation made for this case from the orbital elements of Echo 1 for May 6, 1961 (SGP4 model) and the card's position, in GMT: it rises at 05:41 at bearing 237; at 05:50, bearing 280 and 33 degrees up, 1 degree from the middle star of Orion's belt; at 05:51, bearing 290 and 36 degrees; at 05:55, bearing 333 and 35 degrees, 2 degrees from Castor; at 06:02, bearing 10 and 11 degrees, 1 degree from Dubhe; it sets at 06:06. It was in sunlight throughout. The elements for May 10 give the same result.",
+  "Positions in the sky at 05:46 GMT, by a calculation from the ship's data: Orion's belt, bearing 280 and 34 degrees up; Sirius, 264 and 54; the sun, 10 degrees below the horizon; Venus, Jupiter and the moon, more than 35 degrees below it.",
+  "The Press, Christchurch, May 1, 1961, p. 20: \"The satellite would cross the north-western sky from the west at 6.33 pm, to the north at 6.49 p.m.\" For that city and those times the calculation gives bearings 254 and 3.",
+  "Brightness: in Texas, between August 12 and 16, 1960, the amateur observer Pat Dyer recorded peak magnitudes between +0.4 and 0 for Echo 1. Rigel's is +0.1."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente 1961-05-8682157, «1605S 17130W (Samoa)» (Archivos Nacionales de EE. UU.)",
+   "name_en": "Project Blue Book, file 1961-05-8682157, \"1605S 17130W (Samoa)\" (U.S. National Archives)",
+   "url": "https://archive.org/details/1961-05-8682157-1605S17130W-SAMOA-",
+   "note": "Tres páginas: tarjeta y mensaje.",
+   "note_en": "Three pages: record card and message."
+  },
+  {
+   "name": "Jonathan McDowell, elementos orbitales históricos del Echo 1 (S00049)",
+   "name_en": "Jonathan McDowell, historical orbital elements of Echo 1 (S00049)",
+   "url": "https://planet4589.org/space/elements/00000/S00049",
+   "note": "Conjuntos del 6 y del 10 de mayo de 1961, usados para calcular el paso.",
+   "note_en": "Element sets for May 6 and May 10, 1961, used to calculate the pass."
+  },
+  {
+   "name": "The Press (Christchurch), «Echo Sightings to End», 1 de mayo de 1961, p. 20",
+   "name_en": "The Press (Christchurch), \"Echo Sightings to End,\" May 1, 1961, p. 20",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19610501.2.209",
+   "note": "Declaraciones de C. S. L. Keay, profesor de la Universidad de Canterbury, con las horas del paso.",
+   "note_en": "Remarks by C. S. L. Keay, a lecturer at the University of Canterbury, with the times of the pass."
+  },
+  {
+   "name": "Project Blue Book, expediente 1961-05-8686064, «03.00N 117W (Pacific)»",
+   "name_en": "Project Blue Book, file 1961-05-8686064, \"03.00N 117W (Pacific)\"",
+   "url": "https://archive.org/details/1961-05-8686064-03-00N117W-PACIFIC-",
+   "note": "Tarjeta del 21 de mayo de 1961: «it is assumed that this was ECHO I».",
+   "note_en": "Card for May 21, 1961: \"it is assumed that this was ECHO I.\""
+  },
+  {
+   "name": "The U.F.O. Investigator (NICAP), vol. 2, n.º 1, julio-agosto de 1961",
+   "name_en": "The U.F.O. Investigator (NICAP), vol. 2, no. 1, July-August 1961",
+   "url": "https://archive.org/details/sim_u-f-o-investigator_july-august-1961_2_1",
+   "note": "Boletín de una asociación privada de estudio de los ovnis. Describe los carteles MERINT aprobados por la Marina y lo que pedían comunicar.",
+   "note_en": "Newsletter of a private UFO research group. It describes the Navy-approved MERINT posters and what they asked ships to report."
+  },
+  {
+   "name": "Servicio Hidrográfico de Canadá, avisos a los navegantes: procedimientos MERINT",
+   "name_en": "Canadian Notices to Mariners: MERINT reporting procedures",
+   "url": "https://notmar.gc.ca/publications/annual/section-f/f36-en",
+   "note": "Versión actual del mismo sistema de avisos.",
+   "note_en": "Current version of the same reporting system."
+  },
+  {
+   "name": "NASA, NSSDCA Master Catalog: Echo 1",
+   "name_en": "NASA, NSSDCA Master Catalog: Echo 1",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1960-009A",
+   "note": "Diámetro del globo y fecha de lanzamiento.",
+   "note_en": "Balloon diameter and launch date."
+  },
+  {
+   "name": "Ian E. Watts, flota de Matson y de Oceanic Steamship",
+   "name_en": "Ian E. Watts, Matson and Oceanic Steamship fleet list",
+   "url": "https://usmm.ianewatts.org/matson.html",
+   "note": "Recoge dos cargueros Ventura, comprados en 1947. El mensaje solo da el nombre y el indicativo del barco.",
+   "note_en": "It lists two freighters named Ventura, bought in 1947. The message gives only the ship's name and call sign."
+  },
+  {
+   "name": "Pat Dyer, «Echo I (1960-iota) sightings», cuaderno de observación",
+   "name_en": "Pat Dyer, \"Echo I (1960-iota) sightings,\" observing log",
+   "url": "https://www.qsl.net/pjdyer/echo-1.txt",
+   "note": "Brillo del Echo 1 en agosto de 1960.",
+   "note_en": "Brightness of Echo 1 in August 1960."
+  }
+ ],
+ "classBasis": {
+  "es": "La tarjeta de Blue Book menciona los satélites solo para descartarlos: «Space track reports that there was no satellites in this area at time». Los elementos orbitales de ese mismo día contradicen ese descarte: según un cálculo hecho para este caso, el Echo 1 cruzó el cinturón de Orión, pasó junto a Cástor y se puso cerca de Dubhe, el recorrido que describe el mensaje, con tres o cuatro minutos de diferencia. En contra: el barco contó 19 minutos y el satélite tardó 12; además, lo perdió a 15 grados de altura, y a esa hora el satélite estaba a 3. La tarjeta propone otra causa, la luz anticolisión de un avión, sin comprobarla.",
+  "en": "The Blue Book card mentions satellites only to rule them out: \"Space track reports that there was no satellites in this area at time.\" The orbital elements for that very day contradict it: by a calculation made for this case, Echo 1 crossed Orion's belt, passed next to Castor and set near Dubhe, the route the message describes, within three or four minutes. Against it: the ship counted 19 minutes and the satellite took 12; the ship also lost sight of the object 15 degrees up, and at that time the satellite was at 3. The card suggests another cause, an aircraft's anti-collision light, without checking it.",
+  "source": "Project Blue Book, expediente 1961-05-8682157, pp. 1-3 · J. McDowell, elementos orbitales del Echo 1",
+  "source_en": "Project Blue Book, file 1961-05-8682157, pp. 1-3 · J. McDowell, orbital elements of Echo 1",
+  "url": "https://archive.org/details/1961-05-8682157-1605S17130W-SAMOA-"
+ },
+ "evidenceReviewed": "2027-01-01"
+}
