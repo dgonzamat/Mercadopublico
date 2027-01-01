@@ -1,0 +1,162 @@
+{
+  "id": "mondulkiri-drones-2023",
+  "num": 955,
+  "name": "Mondulkiri · luces tomadas por drones movilizan al ejército",
+  "name_en": "Mondulkiri · lights taken for drones send troops to the border",
+  "seoTitle": "Camboya 2023: los drones que nadie identificó en la frontera",
+  "seoTitle_en": "Cambodia 2023: the border drones no one ever identified",
+  "seoDescription": "En junio de 2023, Camboya envió tropas a la frontera con Vietnam contra unos drones nocturnos sin dueño conocido. Ninguno fue derribado.",
+  "seoDescription_en": "In June 2023, Cambodia sent troops to its border with Vietnam to stop night-flying drones no one claimed. None was ever shot down.",
+  "year_start": 2023,
+  "country": "KH",
+  "country_name": "Camboya",
+  "flag": "🇰🇭",
+  "location": {
+    "lat": 13.06,
+    "lng": 107.01,
+    "place": "Distrito de Koh Nhek (Mondulkiri) y Ratanakiri, Camboya",
+    "place_en": "Koh Nhek District (Mondulkiri) and Ratanakiri, Cambodia",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "dron",
+  "posterior": {
+    "mundano_natural": 0.64,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.13,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.18
+  },
+  "probability": 20,
+  "classBasis": {
+    "es": "El Ministerio de Asuntos Exteriores de Camboya habló el 28 de junio de 2023 de «drones no identificados», y el gobernador de Ratanakiri dijo que eran aparatos no muy grandes, reconocibles por una luz roja, sin poder precisar si eran civiles o militares. El primer ministro Hun Sen los atribuyó a insurgentes de Vietnam y luego habló de otro país o de un barco. En contra: no se derribó ni se recuperó ninguno, no se conoce una prueba pública de quién los operaba el propio Hun Sen dijo el 29 de junio que la aeronave que circulaba en las redes era un avión comercial, y una organización de derechos humanos no halló información sobre ellos en las cuatro provincias.",
+    "en": "On June 28, 2023, Cambodia's Foreign Ministry spoke of \"unidentified drones,\" and the governor of Ratanakiri said they were not very large and could be recognized by a red light, though he could not tell whether they were civilian or military. Prime Minister Hun Sen attributed them to insurgents from Vietnam and then spoke of another country or a ship. Against it: none was shot down or recovered, there is no known public proof of who operated them, Hun Sen himself said on June 29 that the aircraft being shared on social media was a commercial plane, and a human rights group found no information about them in the four provinces.",
+    "source": "Comunicado del Ministerio de Asuntos Exteriores de Camboya, 28 de junio de 2023, recogido en el boletín n.º 117 de la embajada en Londres",
+    "source_en": "Statement by Cambodia's Ministry of Foreign Affairs, June 28, 2023, carried in newsletter no. 117 of the embassy in London",
+    "url": "https://www.cambodiaembassyuk.org/wp-content/uploads/2023/07/Issue-117-16-30-Jun-2023.pdf"
+  },
+  "summary": "A fines de junio de 2023, tropas de frontera de Camboya avisaron de drones sin identificar que volaban de noche en el noreste, junto a Vietnam. El primer ministro Hun Sen envió 500 soldados y 200 armas antiaéreas, y al saber que otros cinco habían pasado sobre el distrito de Koh Nhek sin que nadie disparara, ofreció una recompensa por derribar uno. Primero los atribuyó a insurgentes de Vietnam y al día siguiente, a otro país o a un barco; según él, Vietnam negó que fueran suyos. En julio se retiró la mayoría de las tropas: no se derribó ninguno y no se conoce su origen.",
+  "summary_en": "In late June 2023, Cambodian border troops reported unidentified drones flying at night over the northeast, next to Vietnam. Prime Minister Hun Sen sent 500 soldiers and 200 anti-aircraft weapons, and on learning that five more had crossed Koh Nhek District without a shot being fired, he offered a reward for bringing one down. He first blamed insurgents from Vietnam and a day later pointed to another country or a ship; Vietnam, he said, denied the drones were its own. Most of the troops pulled back in July: none was shot down, and where they came from is not known.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El 11 de junio de 2023, unos atacantes asaltaron las oficinas de dos comunas de Dak Lak, una provincia de Vietnam que limita con Camboya. Murieron nueve personas. Vietnam detuvo a decenas de sospechosos y Camboya vigiló su frontera para que no se refugiaran allí.\n\nDos semanas después llegaron los avisos. El gobernador de la provincia camboyana de Ratanakiri, Nhem Sam Oeun, contó el día 27, según el diario Khmer Times, que los drones habían empezado a aparecer el 25 de junio, entre las siete y las nueve de la noche. «Los identificamos por la luz roja que emitían», explicó. No eran muy grandes. Los soldados dispararon sin acertar y los aparatos volvieron hacia Vietnam. Las cámaras, aseguró, lo habían grabado todo, pero no podía decir si eran militares o civiles. Al repetirse al día siguiente, avisaron al jefe de gobierno.\n\nLas fechas no coinciden en todas las versiones. El mismo gobernador habló a la asociación de periodistas CamboJA de cuatro vuelos en la última semana. El primer ministro, Hun Sen, dijo que los drones cruzaban cada noche desde hacía una semana. El Ministerio de Asuntos Exteriores situó el inicio el 27 de junio.\n\nEse martes 27, Hun Sen ordenó derribarlos y mandó al noreste 500 soldados y 200 armas antiaéreas. Dijo que había preguntado a Vietnam y que Vietnam negó que fueran suyos. Concluyó que pertenecían a los autores del ataque de Dak Lak. En un segundo mensaje, esa misma jornada, reconoció que no se sabía de dónde venían, aunque dio por claro que buscaban contactar con fugitivos escondidos en Camboya.\n\nEsa noche, según Hun Sen, otros cinco pasaron sobre el distrito de Koh Nhek, en la provincia de Mondulkiri, y nadie disparó. «¿Por qué no disparan?», reprochó en público a los mandos el día 28. Anunció 10.000 soldados más y una recompensa para la unidad que derribara uno: 200.000 dólares según CamboJA y otros medios, 20.000 según Radio Free Asia. Quería saber de dónde salían. Dijo que creía que no venían de Vietnam, y sugirió que quizá los lanzaban desde otro país o desde un barco.\n\nEse mismo miércoles, el portal Fresh News, afín al gobierno, difundió un video de 22 segundos. Se ven luces rojas y blancas que parpadean y se mueven en el cielo nocturno, mientras alguien sin identificar las llama «dron». CamboJA señaló que el gobierno nunca aclaró a qué clase de aparato se refería.\n\nDespués, nada. Hun Sen dijo ya el 29 de junio que la noche anterior no había habido incursiones. El 3 de julio, el ministro de Defensa, Tea Banh, dijo que no se habían detectado más. Ese día, la portavoz de Exteriores de Vietnam, Pham Thu Hang, respondió a la prensa con una declaración sobre la cooperación en la frontera que no menciona los drones. El 12 de julio, mandos militares confirmaron a CamboJA que la mayoría de las tropas se había retirado. No habían derribado ninguno. Desde que llegó la unidad de guardaespaldas del primer ministro, enviada para derribarlos, no había entrado ni uno, dijo el portavoz militar Thong Solimo.",
+  "whatHappened_en": "On June 11, 2023, attackers stormed the offices of two communes in Dak Lak, a Vietnamese province that borders Cambodia. Nine people were killed. Vietnam detained dozens of suspects, and Cambodia watched its border to keep them from taking refuge there.\n\nTwo weeks later came the reports. The governor of Cambodia's Ratanakiri Province, Nhem Sam Oeun, said on June 27, according to the Khmer Times newspaper, that the drones had started appearing on June 25, between 7 and 9 p.m. \"We identified them from the red light being emitted,\" he said. They were not very big. Soldiers fired and missed, and the craft flew back toward Vietnam. Cameras had recorded it all, he claimed, but he could not say whether they were military or civilian. When it happened again the next day, they alerted the head of government.\n\nThe dates do not agree in every version. The same governor spoke to the journalists' association CamboJA of four flights in the past week. Prime Minister Hun Sen said the drones had been crossing every night for a week. The Foreign Ministry put the start on June 27.\n\nOn that Tuesday, June 27, Hun Sen ordered them shot down and sent 500 soldiers and 200 anti-aircraft weapons to the northeast. He said he had asked Vietnam, and that Vietnam denied they were its own. He concluded that they belonged to the group behind the Dak Lak attack. In a second message the same day he acknowledged that no one knew where they came from, though he called it clear that they were trying to contact fugitives hiding in Cambodia.\n\nThat night, according to Hun Sen, five more flew over Koh Nhek District, in Mondulkiri Province, and no one fired. \"Why don't you shoot?\" he scolded his commanders in public on June 28. He announced 10,000 more soldiers and a reward for the unit that brought one down: $200,000 according to CamboJA and other outlets, $20,000 according to Radio Free Asia. He wanted to know where they came from. He said he believed they were not from Vietnam. Perhaps, he suggested, they were being launched from another country or from a ship.\n\nThat same Wednesday, the pro-government website Fresh News released a 22-second video. It shows blinking red and white lights moving against the night sky while an unidentified person calls them a \"drone.\" CamboJA noted that the government never made clear what kind of aircraft it meant.\n\nAfter that, nothing. Hun Sen said as early as June 29 that there had been no incursions the night before. On July 3, Defense Minister Tea Banh said no more had been detected. That day, the spokeswoman of Vietnam's Foreign Ministry, Pham Thu Hang, answered reporters with a statement on border cooperation that did not mention the drones. On July 12, military officials confirmed to CamboJA that most of the troops had withdrawn. They had shot down none. Since the arrival of the prime minister's bodyguard unit, sent to shoot them down, not one had come in, military spokesman Thong Solimo said.",
+  "whyMatters": "Camboya movilizó a su ejército por unas luces nocturnas que nadie llegó a identificar. Que fueran drones es lo más sencillo: según el gobernador, no eran muy grandes, llevaban una luz roja y se alejaron cuando les dispararon. Pero todo se vio de noche, y nunca hubo un aparato en tierra que lo confirmara.\n\nLo demás son acusaciones sin una prueba publicada. Hun Sen culpó a insurgentes de Vietnam y al día siguiente añadió que los aparatos quizá salían de otro país o de un barco, sin mostrar en qué se basaba. La negativa de Vietnam tampoco se conoce por una declaración propia: la transmitieron Hun Sen y el gobernador. Una semana después, el analista camboyano Thong Mengdavid resumió que ni Camboya ni Vietnam podían confirmar el origen de los aparatos ni su intención.\n\nEl momento político alimentó las dudas. Faltaba menos de un mes para las elecciones del 23 de julio, y varios opositores sostuvieron, según Radio Free Asia, que Hun Sen usaba el episodio para asustar a los votantes. Es una sospecha, no una prueba de que los drones se inventaran. La organización de derechos humanos ADHOC, con personal en las cuatro provincias, dijo que no había encontrado información sobre ellos.\n\nLo que podría aclarar el caso son las grabaciones que mencionó el gobernador. No se conoce su publicación, ni un análisis del video de Fresh News, cuya autoría tampoco consta. Sin ellos no se puede descartar que algunas luces fueran aviones corrientes. El propio Hun Sen dijo el 29 de junio que la aeronave que circulaba en las redes sociales era un avión comercial, y al día siguiente pidió no confundirlos. No consta a qué imágenes se refería. En la ola de avisos de drones de Nueva Jersey, en 2024, el gobierno de Estados Unidos sostuvo que muchos eran aviones tripulados ([[mystery-drones-east-coast-2024]]).",
+  "whyMatters_en": "Cambodia mobilized its army over night lights that no one ever identified. That they were drones is the simplest reading: according to the governor, they were not very big, carried a red light and moved off when fired on. But everything was seen at night, and no aircraft was ever on the ground to confirm it.\n\nThe rest is accusation without published proof. Hun Sen blamed insurgents from Vietnam and a day later added that the craft might be coming from another country or a ship, without showing what he based it on. Nor is Vietnam's denial known from a statement of its own: it was relayed by Hun Sen and the governor. A week later, Cambodian analyst Thong Mengdavid summed up that neither Cambodia nor Vietnam could confirm where the craft came from or what they were for.\n\nThe political moment fed the doubts. The July 23 election was less than a month away, and opposition members argued, according to Radio Free Asia, that Hun Sen was using the episode to scare voters. That is a suspicion, not proof that the drones were made up. The human rights group ADHOC, with staff in all four provinces, said it had been unable to find any information about them.\n\nWhat could settle the case are the recordings the governor mentioned. They are not known to have been published, nor is there a known analysis of the Fresh News video, whose author is not given either. Without them, it cannot be ruled out that some of the lights were ordinary airplanes. Hun Sen himself said on June 29 that the aircraft being shared on social media was a commercial plane, and the next day he asked people not to confuse the two. Which images he meant is not clear. In the wave of drone reports over New Jersey in 2024, the U.S. government said many were crewed airplanes ([[mystery-drones-east-coast-2024]]).",
+  "evidence": [
+    "Khmer Times, 28 de junio de 2023: el gobernador Nhem Sam Oeun fecha los primeros drones el 25 de junio, entre las siete y las nueve de la noche; los soldados los vieron por su luz roja, dispararon y no acertaron.",
+    "Traducción al inglés, no oficial, publicada por el gobierno, del segundo mensaje de Hun Sen (27 de junio de 2023): habla de una serie de incursiones de aeronaves no tripuladas «that we do not know where they come from» y las considera un intento de terrorismo.",
+    "Comunicado del Ministerio de Asuntos Exteriores de Camboya (28 de junio de 2023): las autoridades y fuerzas de frontera, sobre todo en Ratanakiri y Mondulkiri, informaron de «frequent encroachments» de drones no identificados desde el 27 de junio.",
+    "CamboJA, 28 de junio de 2023: cinco drones sobre Koh Nhek, según Hun Sen, y un video de 22 segundos de Fresh News con luces rojas y blancas que parpadean.",
+    "Respuesta de la portavoz de Exteriores de Vietnam, Pham Thu Hang (3 de julio de 2023): habla de cooperación fronteriza y no menciona los drones.",
+    "CamboJA, 12 de julio de 2023: la mayoría de las tropas se ha retirado; el gobernador de Ratanakiri dice que no hay drones y que no se derribó ninguno."
+  ],
+  "evidence_en": [
+    "Khmer Times, June 28, 2023: Governor Nhem Sam Oeun dates the first drones to June 25, between 7 and 9 p.m.; soldiers saw them by their red light, fired and missed.",
+    "Unofficial English translation, published by the government, of Hun Sen's second message (June 27, 2023): it speaks of a series of violations by unmanned aircraft \"that we do not know where they come from\" and considers them an attempt at terrorism.",
+    "Statement by Cambodia's Foreign Ministry (June 28, 2023): authorities and border forces, particularly in Ratanakiri and Mondulkiri, reported \"frequent encroachments\" by unidentified drones from June 27.",
+    "CamboJA, June 28, 2023: five drones over Koh Nhek, according to Hun Sen, and a 22-second Fresh News video with blinking red and white lights.",
+    "Reply by the spokeswoman of Vietnam's Foreign Ministry, Pham Thu Hang (July 3, 2023): it speaks of border cooperation and does not mention the drones.",
+    "CamboJA, July 12, 2023: most of the troops have withdrawn; the governor of Ratanakiri says there are no drones and none was shot down."
+  ],
+  "sources": [
+    {
+      "name": "Oficina del Consejo de Ministros de Camboya, mensaje de audio de Hun Sen, traducción no oficial al inglés, 27 de junio de 2023",
+      "name_en": "Office of the Council of Ministers of Cambodia, audio message by Hun Sen, unofficial English translation, June 27, 2023",
+      "url": "https://pressocm.gov.kh/?p=83319",
+      "note": "Segundo mensaje del día, publicado por el propio gobierno.",
+      "note_en": "Second message of the day, published by the government itself."
+    },
+    {
+      "name": "Embajada de Camboya en el Reino Unido, boletín n.º 117, 16–30 de junio de 2023",
+      "name_en": "Royal Embassy of Cambodia in the United Kingdom, newsletter no. 117, June 16–30, 2023",
+      "url": "https://www.cambodiaembassyuk.org/wp-content/uploads/2023/07/Issue-117-16-30-Jun-2023.pdf",
+      "note": "Recoge el comunicado del Ministerio de Asuntos Exteriores del 28 de junio.",
+      "note_en": "Carries the Foreign Ministry's statement of June 28."
+    },
+    {
+      "name": "Khmer Times, «Shoot on sight order issued for mysterious drones in Ratanakiri», 28 de junio de 2023, reproducido en Cambodia Expats Online",
+      "name_en": "Khmer Times, \"Shoot on sight order issued for mysterious drones in Ratanakiri,\" June 28, 2023, reproduced at Cambodia Expats Online",
+      "url": "https://cambodiaexpatsonline.com/newsworthy/montagnards-out-says-t55322.html",
+      "note": "Declaraciones del gobernador de Ratanakiri. Consultado en la reproducción de este foro, que copia el pasaje y enlaza el original.",
+      "note_en": "Statements by the governor of Ratanakiri. Consulted in this forum's reproduction, which copies the passage and links to the original."
+    },
+    {
+      "name": "CamboJA, «Prime Minister Orders Armed Forces To Shoot Down Drones Along Vietnam Border», 27 de junio de 2023",
+      "name_en": "CamboJA, \"Prime Minister Orders Armed Forces To Shoot Down Drones Along Vietnam Border,\" June 27, 2023",
+      "url": "https://cambojanews.com/prime-minister-orders-armed-forces-to-shoot-down-drones-along-vietnam-border/"
+    },
+    {
+      "name": "CamboJA, «Hun Sen Ups Troop Deployment Against ‘Drone’ Incursions, Invokes Rainsy-Degar Deal», 28 de junio de 2023",
+      "name_en": "CamboJA, \"Hun Sen Ups Troop Deployment Against 'Drone' Incursions, Invokes Rainsy-Degar Deal,\" June 28, 2023",
+      "url": "https://cambojanews.com/hun-sen-ups-troop-deployment-against-drone-incursions-invokes-rainsy-degar-deal/",
+      "note": "Describe el video de Fresh News, los cinco drones de Koh Nhek y la recompensa de 200.000 dólares.",
+      "note_en": "Describes the Fresh News video, the five drones over Koh Nhek and the $200,000 reward."
+    },
+    {
+      "name": "CamboJA, «Troops Withdrawn From Vietnam Border, No Drones Shot Down», 12 de julio de 2023",
+      "name_en": "CamboJA, \"Troops Withdrawn From Vietnam Border, No Drones Shot Down,\" July 12, 2023",
+      "url": "https://cambojanews.com/troops-withdrawn-from-vietnam-border-no-drones-shot-down/"
+    },
+    {
+      "name": "Cambodianess, «PM Blames Military for Failing to Shoot Down Drones», junio de 2023",
+      "name_en": "Cambodianess, \"PM Blames Military for Failing to Shoot Down Drones,\" June 2023",
+      "url": "https://cambodianess.com/article/pm-blames-military-for-failing-to-shoot-down-drones",
+      "note": "Reproche de Hun Sen a los mandos el 28 de junio. También dijo que creía que los drones no venían de Vietnam.",
+      "note_en": "Hun Sen's scolding of his commanders on June 28. He also said he believed the drones were not from Vietnam."
+    },
+  {
+   "name": "EAC News, discurso de Hun Sen ante trabajadores en la provincia de Kandal, 29 de junio de 2023",
+   "name_en": "EAC News, Hun Sen's speech to workers in Kandal Province, June 29, 2023",
+   "url": "https://eacnews.asia/home/details/23492",
+   "note": "Dijo que la aeronave que circulaba en las redes sociales era un avión comercial y que la noche anterior no hubo incursiones.",
+   "note_en": "He said the aircraft shared on social media was a commercial plane and that there had been no incursions the night before."
+  },
+    {
+      "name": "Radio Free Asia, notas del 27 y el 28 de junio de 2023",
+      "name_en": "Radio Free Asia, reports of June 27 and 28, 2023",
+      "url": "https://www.rfa.org/english/news/cambodia/amnesty-foreign-meddling-06282023170314.html",
+      "note": "Da 20.000 dólares como recompensa y recoge la búsqueda sin resultado de ADHOC. Las críticas de la oposición están en la nota del día 27.",
+      "note_en": "Gives the reward as $20,000 and carries ADHOC's fruitless search. The opposition's criticism is in the June 27 report."
+    },
+    {
+      "name": "The Phnom Penh Post, «Cambodia, Vietnam vow border co-op», en Asia News Network, julio de 2023",
+      "name_en": "The Phnom Penh Post, \"Cambodia, Vietnam vow border co-op,\" on Asia News Network, July 2023",
+      "url": "https://asianews.network/cambodia-vietnam-vow-border-co-op/",
+      "note": "Recoge a Tea Banh y al analista Thong Mengdavid.",
+      "note_en": "Quotes Tea Banh and analyst Thong Mengdavid."
+    },
+    {
+      "name": "Báo Thế giới và Việt Nam (diario del Ministerio de Asuntos Exteriores de Vietnam), respuesta de Pham Thu Hang, 3 de julio de 2023",
+      "name_en": "Báo Thế giới và Việt Nam (newspaper of Vietnam's Foreign Ministry), reply by Pham Thu Hang, July 3, 2023",
+      "url": "https://baoquocte.vn/nguoi-phat-ngon-bo-ngoai-giao-binh-luan-viec-campuchia-cho-biet-xuat-hien-nhieu-may-bay-khong-nguoi-lai-o-tinh-ratanakiri-233233.html",
+      "note": "En vietnamita. Texto íntegro de la respuesta oficial.",
+      "note_en": "In Vietnamese. Full text of the official reply."
+    },
+    {
+      "name": "VOA en vietnamita, «Việt Nam muốn ‘biên giới hòa bình’ với Campuchia», julio de 2023",
+      "name_en": "VOA Vietnamese, \"Việt Nam muốn 'biên giới hòa bình' với Campuchia,\" July 2023",
+      "url": "https://www.voatiengviet.com/a/7168018.html",
+      "note": "Cita a Tea Banh el 3 de julio y sitúa el video en Koh Nhek, a unos 20–40 km de la frontera.",
+      "note_en": "Quotes Tea Banh on July 3 and places the video in Koh Nhek, some 20 to 40 km from the border."
+    }
+  ],
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/mondulkiri-drones-2023-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Cinco luces sobre Koh Nhek y unos soldados que no disparan",
+      "title_en": "Recreation · Five lights over Koh Nhek and soldiers who hold their fire",
+      "description": "Sigue lo que contó Hun Sen: cinco aparatos pasaron de noche sobre el distrito y nadie disparó. El número de soldados, su equipo, el paisaje y la posición de las luces son una suposición.",
+      "description_en": "It follows what Hun Sen said: five craft passed over the district at night and no one fired. The number of soldiers, their gear, the landscape and the position of the lights are a guess.",
+      "source": "Dibujo de UAP Codex",
+      "source_en": "UAP Codex drawing"
+    }
+  ]
+}

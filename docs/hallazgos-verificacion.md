@@ -2606,3 +2606,148 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| proteo-valvasor-1689 | cifra/hora | MEDIA: el animal apareció a media hora del manantial, no junto a él | no |
+| proteo-valvasor-1689 | omisión | MEDIA: Valvasor contradice a Hofmann: hallado muerto, no atrapado | no |
+| proteo-valvasor-1689 | atribución | BAJA: el relato ocupa un párrafo de un capítulo sobre el manantial | no |
+| proteo-valvasor-1689 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| nondescript-waterton-1825 | ausencia | ALTA: el préstamo a Wakefield terminó y la colección está en Stonyhurst | no |
+| nondescript-waterton-1825 | cifra/hora | BAJA: los derechos que pagó eran adicionales | no |
+| nondescript-waterton-1825 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bocaranga-1952 | atribución | ALTA: lo de las siete personas en un camión es de Aimé Michel según un resumen de 1985, no de esa revista | no |
+| bocaranga-1952 | omisión | MEDIA: solo hablan dos de los seis viajeros; la noche era muy clara, lo que no ayuda al rayo en bola | no |
+| bocaranga-1952 | ausencia | BAJA: la nota de L'Astronomie no está perdida, solo sin consultar | no |
+| bocaranga-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| port-gentil-1952 | omisión | ALTA: el capitán dijo haber confirmado que no había aviones esa noche, y la ficha no lo decía | no |
+| port-gentil-1952 | atribución | MEDIA: las noticias atribuyen la doble vuelta al capitán; en el relato detallado es del primer oficial | no |
+| port-gentil-1952 | omisión | MEDIA: CENAP-Report atribuyó los avisos de junio de 1952 a meteoros y reactores | no |
+| port-gentil-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| djougou-1953 | clasificación | ALTA: CENAP-Report (1985) ya había propuesto un meteoro; pasa de «sin causa propuesta» a meteoro | no |
+| djougou-1953 | cifra/hora | MEDIA: un meteoro alemán del mismo informe era otro suceso, no el de Dinamarca | no |
+| djougou-1953 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| nemezis-1996 | cifra/hora | MEDIA: a la Luna le quedaban 50 minutos, no poco más de media hora | no |
+| nemezis-1996 | atribución | MEDIA: la hipótesis del guion de codornices sale de un comentario anónimo; baja a la nota de la fuente | no |
+| nemezis-1996 | ausencia | BAJA: la luz sí tuvo una causa propuesta (rayo globular); lo que falta es la identificación | no |
+| nemezis-1996 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ogre-letonia-1965 | omisión | ALTA: una frase de los testigos sobre el objeto «inmóvil en el espacio», y que un globo no explica la pérdida de vista en 25 minutos | no |
+| ogre-letonia-1965 | cifra/hora | MEDIA: el 90 % de Platov y Sokolov suma globos y cohetes; los globos solos son del 10 al 12 % | no |
+| ogre-letonia-1965 | atribución | MEDIA: la hipótesis del plasma es de «muchos especialistas», no del autor | no |
+| ogre-letonia-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tivat-dubrovnik-1975 | omisión | ALTA: la misma mañana se estrelló cerca de Praga un DC-9 que venía de Tivat, y el boletín no lo menciona | no |
+| tivat-dubrovnik-1975 | atribución | MEDIA: el boletín no dice desde dónde miraban los veinte testigos | no |
+| tivat-dubrovnik-1975 | omisión | MEDIA: el objeto del radar iba hacia Tivat, lo que permite que fuera la luz | no |
+| tivat-dubrovnik-1975 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| celacanto-anjouan-1952 | atribución | ALTA: el cable de Hunt estaba citado con otras palabras | no |
+| celacanto-anjouan-1952 | ausencia | MEDIA: las Comoras no resultaron el único hogar de los celacantos | no |
+| celacanto-anjouan-1952 | cifra/hora | MEDIA: los 160 metros franceses son de línea soltada, no de profundidad | no |
+| celacanto-anjouan-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gusano-mongol-andrews-1922 | omisión | MEDIA: Andrews no lo descartó del todo, y O'Shea también propuso una boa de las arenas | no |
+| gusano-mongol-andrews-1922 | atribución | MEDIA: no consta que Yefrémov hubiera leído a Andrews antes de su cuento | no |
+| gusano-mongol-andrews-1922 | ausencia | MEDIA: hubo un ejemplar en un frasco en 1983; «nunca hubo ejemplar» era falso | no |
+| gusano-mongol-andrews-1922 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| antigua-corredora-1965 | cifra/hora | MEDIA: la serpiente había desaparecido de la isla grande, pero los vecinos la veían en islotes hasta los años setenta | no |
+| antigua-corredora-1965 | omisión | MEDIA: la caída a unas 400 se achaca sobre todo al cambio climático, según CEPF; la ficha no lo decía | no |
+| antigua-corredora-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| dominica-diablotin-2015 | clasificación | MEDIA: el informe no une ninguno de los ocho avistamientos a una señal de radar concreta; tier S a A (regla 1), propuesto por el verificador y comprobado por el orquestador | no |
+| dominica-diablotin-2015 | omisión | MEDIA: la empresa que analizó las grabaciones advirtió que el radar no identifica la especie por sí solo; la búsqueda de 2023 limita el tamaño de la población | no |
+| dominica-diablotin-2015 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| granada-gairy-1975 | omisión | ALTA: Gairy contó en 1978 un segundo avistamiento desde un hotel, y la prensa da la hora del primero | no |
+| granada-gairy-1975 | cifra/hora | MEDIA: la otra versión de la fecha (tres años antes de noviembre de 1978) lleva también a 1975 | no |
+| granada-gairy-1975 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| conyers-san-cristobal-2023 | atribución | ALTA: la policía recogió «items of evidential value», no piezas del objeto; afectaba al título | no |
+| conyers-san-cristobal-2023 | cifra/hora | MEDIA: nueve de las once caídas del catálogo no llevan hora ni lugar, así que no se descartan; faltaba el regreso de la etapa y la cofia del Falcon 9 | no |
+| conyers-san-cristobal-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| santa-lucia-la-cosa-1994 | omisión | ALTA: Stearns hablaba de una especie nueva y la clase lo callaba | no |
+| santa-lucia-la-cosa-1994 | atribución | MEDIA: los científicos solo llegaron a «anélido»; la familia la da Stearns | no |
+| santa-lucia-la-cosa-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mauren-ufo-2017 | ausencia | MEDIA: el diario no dice si alguien respondió o creyó la broma; la ficha lo daba por sabido | no |
+| mauren-ufo-2017 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| monaco-1954 | atribución | ALTA: «Visiaero» es casi seguro Vistaero, un hotel que existía desde 1920; la ficha decía que el nombre era posterior | no |
+| monaco-1954 | clasificación | MEDIA: lugar y rumbo no encajan con el meteoro; la causa ordinaria baja de 0,88 a 0,85, propuesto por el verificador y comprobado por el orquestador | no |
+| monaco-1954 | atribución | El verificador citó una guía de 1930 que no se pudo abrir; se sustituyó por la historia del hotel en Archistorm | no |
+| monaco-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-marino-2017 | omisión | MEDIA: la revista abre el reportaje con una imagen de discos sobre la torre sin decir que es un montaje; los organizadores también descartaban farolillos | no |
+| san-marino-2017 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| buena-vista-serpiente-marina-1935 | omisión | MEDIA: Paxton y Shine dudan de que la cultura moldee los testimonios, y los arcos son mucho más raros en ellos que en los dibujos | no |
+| buena-vista-serpiente-marina-1935 | atribución | MEDIA: Lee explicó como marsopas varios relatos escandinavos antiguos, no las serpientes marinas con jorobas en general | no |
+| buena-vista-serpiente-marina-1935 | omisión | MEDIA: el periodista del Helena dejó la identidad sin explicar, y «devil fish» también nombraba a los pulpos | no |
+| buena-vista-serpiente-marina-1935 | ausencia | BAJA: «No hubo foto» pasa a «No se conoce» | sí |
+| buena-vista-serpiente-marina-1935 | atribución | BAJA: la copia leída era la del Tuapeka Times, no la del Evening Post | no |
+| buena-vista-serpiente-marina-1935 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| segond-monstruo-lanchas-1957 | atribución | MEDIA: la revista reproduce un boletín anterior; no era la «única versión» | no |
+| segond-monstruo-lanchas-1957 | atribución | MEDIA: la raya se «sugirió» en la zona; la ficha decía que era la opinión local | no |
+| segond-monstruo-lanchas-1957 | omisión | MEDIA: el bote de Fiyi se soltó solo y nadie vio al animal | no |
+| segond-monstruo-lanchas-1957 | atribución | MEDIA: lo del barco que se mueve de forma misteriosa es de Holder, citado por Gill | no |
+| segond-monstruo-lanchas-1957 | cifra/hora | BAJA: lo que no cedía era la cadena, por la tensión | no |
+| segond-monstruo-lanchas-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| niuafoou-apolo-12-1969 | omisión | MEDIA: la NASA no había previsto seguir con radar ni aviones la separación del módulo de servicio | no |
+| niuafoou-apolo-12-1969 | atribución | BAJA: la revista no dice que Shearer residiera en Fiyi | no |
+| niuafoou-apolo-12-1969 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| funafuti-amanecer-1997 | omisión | ALTA: el testigo dedujo de lo contado en Niutao que el suceso fue local; la ficha usaba el dato solo a favor del bólido | no |
+| funafuti-amanecer-1997 | cifra/hora | MEDIA: un bólido dura pocos segundos; 15 no «encajan» | no |
+| funafuti-amanecer-1997 | atribución | MEDIA: citas textuales de una página leída solo a través de un resumidor; pasan a paráfrasis | no |
+| funafuti-amanecer-1997 | atribución | MEDIA: lo de que nada quedó por escrito es hasta donde el testigo sabe | no |
+| funafuti-amanecer-1997 | léxico/voz | MEDIA: frase inglesa de más de 50 palabras | no |
+| funafuti-amanecer-1997 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| palaos-humanos-diminutos-2008 | atribución | MEDIA: Gallagher no negó el parentesco con Flores; dijo que los huesos informan poco de él | no |
+| palaos-humanos-diminutos-2008 | atribución | MEDIA: la advertencia de los autores se refiere al cerebro y las proporciones | no |
+| palaos-humanos-diminutos-2008 | atribución | MEDIA: el primer artículo no daba por ausentes los mariscos; hablaba de restos de animales asociados | no |
+| palaos-humanos-diminutos-2008 | atribución | BAJA: la frase de los hobbits es el subtítulo del comentario | no |
+| palaos-humanos-diminutos-2008 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| punae-samoa-1984 | clasificación | ALTA: ninguna fuente nombra qué otra ave pudo ser; la clase pasa de ordinaria a sin determinar (segundo lector conforme tras releer Notornis y el informe de 2012) | no |
+| punae-samoa-1984 | atribución | MEDIA: solo uno de los dos observadores firma el artículo | no |
+| punae-samoa-1984 | atribución | MEDIA: el plumaje oscuro lo describen Hartlaub y Finsch, no Kubary | no |
+| punae-samoa-1984 | atribución | MEDIA: el informe de 2012 no atribuye a esas amenazas la desaparición de la puna'e | no |
+| punae-samoa-1984 | cifra/hora | MEDIA: las madrigueras medían tres o cuatro pies | no |
+| punae-samoa-1984 | ausencia | BAJA: «No hubo fotos» pasa a «No mencionaron fotos» | sí |
+| punae-samoa-1984 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| sakteng-pelo-2022 | omisión | MEDIA: faltaba que el pelo de 2001 se emparentó con un oso polar antiguo y que otros lo atribuyeron a un oso pardo | no |
+| sakteng-pelo-2022 | atribución | MEDIA: que el santuario se creó en parte para el migoi lo dice la prensa, no el texto oficial | no |
+| sakteng-pelo-2022 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mondulkiri-drones-2023 | omisión | ALTA: Hun Sen dijo que la aeronave de las redes sociales era un avión comercial | no |
+| mondulkiri-drones-2023 | omisión | ALTA: Hun Sen dijo que creía que los drones no venían de Vietnam | no |
+| mondulkiri-drones-2023 | omisión | MEDIA: dijo ya el 29 de junio que la noche anterior no hubo incursiones | no |
+| mondulkiri-drones-2023 | atribución | BAJA: la traducción del gobierno se declara «no oficial» | no |
+| mondulkiri-drones-2023 | cifra/hora | BAJA: se retiró la mayoría de las tropas, no todas | no |
+| mondulkiri-drones-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lukwata-uganda-1907 | cifra/hora | ALTA: el episodio es de 1907, no de «hacia 1908» (foto y diario de Bell, Universidad de Cambridge) | no |
+| lukwata-uganda-1907 | atribución | ALTA: el diario da la tortuga a un hombre llamado Burton; el libro de 1948 dice que disparó Bell | no |
+| lukwata-uganda-1907 | omisión | MEDIA: Wason escribió que «certainly» había una bestia extraña; la ficha solo decía que no vio nada | no |
+| lukwata-uganda-1907 | atribución | BAJA: el peligro de la mordedura es afirmación de Heuvelmans, no dato general | no |
+| lukwata-uganda-1907 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| leribe-lesoto-1995 | omisión | MEDIA: Van Greunen confesó, según Hind, que los papeles del Kalahari eran falsos | no |
+| leribe-lesoto-1995 | atribución | MEDIA: Hind escribió «quite sure he is behind»; la ficha decía que lo creía el autor | no |
+| leribe-lesoto-1995 | omisión | MEDIA: el teléfono de la inteligencia de Pretoria que daban los papeles era auténtico | no |
+| leribe-lesoto-1995 | cifra/hora | BAJA: el disco «parecía» intacto; los dos informes eran solo los primeros papeles | no |
+| leribe-lesoto-1995 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| saladare-asmara-1970 | omisión | MEDIA: Bastide admite rayo en bola con buen tiempo; Le Soleil rechazó el rayo en Baridiame | no |
+| saladare-asmara-1970 | omisión | MEDIA: el médico habla de «a strange natural phenomenon» | no |
+| saladare-asmara-1970 | atribución | MEDIA: una versión posterior depende del mismo médico, no de la carta; el ovni lo afirma Hynek, no los dos autores | no |
+| saladare-asmara-1970 | atribución | BAJA: ninguna fuente atribuye a una frase de Hynek la difusión del caso | no |
+| saladare-asmara-1970 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gustave-ruzizi-2002 | atribución | MEDIA: eran las autoridades, no los vecinos, quienes culpaban en cada serie a un cocodrilo enorme | no |
+| gustave-ruzizi-2002 | omisión | MEDIA: la foto de Faye a unos dos metros de la cola; McRae escribe que Gustave se mantuvo a distancia de la jaula | no |
+| gustave-ruzizi-2002 | cifra/hora | BAJA: el intento de Afrik.com fue a mediados de noviembre de 2004, para National Geographic | no |
+| gustave-ruzizi-2002 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bestia-dowa-malaui-2003 | cifra/hora | MEDIA: los cinco muertos de 2002 los da también AFP, no solo la BBC | no |
+| bestia-dowa-malaui-2003 | atribución | MEDIA: la objeción de los vecinos en la BBC es sobre el animal de 2002, no el de 2003 | no |
+| bestia-dowa-malaui-2003 | omisión | MEDIA: la BBC dijo que el animal de 2002 se identificó con rabia; la agencia africana, que murió de hambre | no |
+| bestia-dowa-malaui-2003 | omisión | BAJA: el disparo tras el que la bestia «se dividió en tres» fue de un policía y de cerca | no |
+| bestia-dowa-malaui-2003 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| touni-minwi-mauricio-1994 | atribución | MEDIA: asustar a los niños es recuerdo de un vecino, no costumbre actual | no |
+| touni-minwi-mauricio-1994 | omisión | MEDIA: Auld sitúa los avistamientos en barrios musulmanes y en un momento de tensión política | no |
+| touni-minwi-mauricio-1994 | omisión | BAJA: los autores advierten que sus entrevistas no permiten saber cuánta gente lo creyó | no |
+| touni-minwi-mauricio-1994 | cifra/hora | BAJA: el testigo tenía treinta y tantos años, no treinta | no |
+| touni-minwi-mauricio-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| coco-de-mer-praslin-1768 | cifra/hora | ALTA: «20 de noviembre» de 1768 no sale en ninguna fuente consultada | no |
+| coco-de-mer-praslin-1768 | omisión | MEDIA: Rochon imprime 1759 como año del hallazgo; una nota de 1903 corrige la lectura de Pausengi | no |
+| coco-de-mer-praslin-1768 | atribución | MEDIA: Rochon afirma el precio, no dice haberlo oído; el árbol con Garuda es un relato malayo, no de marineros | no |
+| coco-de-mer-praslin-1768 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| juba-globo-loon-2020 | clasificación | MEDIA: tier A→B: sin testigos identificados y con dos objetos que no se pueden emparejar con certeza con dos globos | no |
+| juba-globo-loon-2020 | cifra/hora | MEDIA: el LN-184 estuvo unas cinco horas en total y no casi seis; hubo horas sin globos cerca | no |
+| juba-globo-loon-2020 | atribución | MEDIA: el regulador dijo conocer las actividades de Google, no «lo confirmó» | no |
+| juba-globo-loon-2020 | cifra/hora | BAJA: el globo mide unos 21 metros de ancho; se ve casi nueve veces más pequeño que la Luna | no |
+| juba-globo-loon-2020 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| sheila-hayter-yibuti-1951 | omisión | MEDIA: el ritmo de las franjas en casi todos los relatos reunidos (una cada dos segundos o más rápido) no encaja con el de Hayter | no |
+| sheila-hayter-yibuti-1951 | omisión | MEDIA: Herring y Horsman no citan a Hayter y recogen unos pocos casos de barcos de vela | no |
+| sheila-hayter-yibuti-1951 | léxico/voz | BAJA: «una pista mejor» era juicio del redactor | no |
+| sheila-hayter-yibuti-1951 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

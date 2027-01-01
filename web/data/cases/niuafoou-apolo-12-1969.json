@@ -1,0 +1,160 @@
+{
+  "id": "niuafoou-apolo-12-1969",
+  "num": 950,
+  "name": "Niuafo'ou · bola de fuego que temieron fuera una erupción",
+  "name_en": "Niuafo'ou · a fireball islanders feared was an eruption",
+  "seoTitle": "Niuafo'ou 1969: la bola de fuego era el Apolo 12",
+  "seoTitle_en": "Niuafo'ou 1969: the fireball was Apollo 12",
+  "seoDescription": "En noviembre de 1969, los habitantes de una isla volcánica de Tonga vieron una bola de fuego y oyeron tres truenos. Era el Apolo 12, que volvía de la Luna.",
+  "seoDescription_en": "In November 1969, people on a volcanic island in Tonga saw a fireball and heard three thunderclaps. It was Apollo 12 on its way back from the Moon.",
+  "year_start": 1969,
+  "country": "TO",
+  "country_name": "Tonga",
+  "flag": "🇹🇴",
+  "location": {
+    "lat": -15.6,
+    "lng": -175.63,
+    "place": "Isla de Niuafo'ou, norte de Tonga",
+    "place_en": "Niuafo'ou Island, northern Tonga",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "reentrada",
+  "posterior": {
+    "mundano_natural": 0.96,
+    "humana_clasificada": 0.01,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0,
+    "indet": 0.03
+  },
+  "probability": 3,
+  "summary": "A fines de noviembre de 1969, una bola de fuego brillante apareció sobre las casas de Niuafo'ou, una isla volcánica del norte de Tonga, y desapareció con tres fuertes truenos. Muchos habitantes temieron una erupción como la que había obligado a evacuar la isla en 1946. Según la revista Pacific Islands Monthly, era la nave Apolo 12, que entraba en la atmósfera de regreso de la Luna. Los datos de la NASA lo respaldan: la ruta hacia el amerizaje, el 24 de noviembre, pasaba a unos 60 km al sur de la isla, según un cálculo hecho para este caso.",
+  "summary_en": "In late November 1969, a brilliant fireball appeared above the homes of Niuafo'ou, a volcanic island in northern Tonga, and disappeared with three loud thunderclaps. Many islanders feared an eruption like the one that had forced the evacuation of the island in 1946. According to the magazine Pacific Islands Monthly, it was the Apollo 12 spacecraft entering the atmosphere on its return from the Moon. NASA's data support that: the path to the splashdown, on November 24, passed about 60 km south of the island, by a calculation made for this case.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "src": "/pursue/niuafoou-apolo-12-1969-portada.jpg",
+      "type": "image",
+      "title": "El Apolo 12 baja al Pacífico, el 24 de noviembre de 1969",
+      "title_en": "Apollo 12 comes down to the Pacific, November 24, 1969",
+      "source": "NASA, fotografía S69-22728",
+      "source_en": "NASA, photograph S69-22728",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://images.nasa.gov/details/S69-22728"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/niuafoou-apolo-12-1969-informe-mision.pdf",
+      "type": "pdf",
+      "title": "Informe de la misión Apolo 12: la entrada en la atmósfera, 3 páginas",
+      "title_en": "Apollo 12 Mission Report: the entry into the atmosphere, 3 pages",
+      "description": "Tres páginas del informe de la NASA que fijan dónde y cuándo entró la nave. La 5-12 da el punto del amerizaje y cuenta lo que se supone que pasó con el módulo de servicio. La 5-14 da la hora, la posición y el rumbo al entrar en la atmósfera. La 11-4 recoge el primer contacto de radar del portaaviones Hornet.",
+      "description_en": "Three pages of the NASA report that fix where and when the spacecraft came in. Page 5-12 gives the splashdown point and explains what is thought to have happened to the service module. Page 5-14 gives the time, position and heading at entry. Page 11-4 records the first radar contact by the aircraft carrier Hornet.",
+      "source": "NASA, Apollo 12 Mission Report (MSC-01855), páginas 5-12, 5-14 y 11-4",
+      "source_en": "NASA, Apollo 12 Mission Report (MSC-01855), pages 5-12, 5-14 and 11-4",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://www.ibiblio.org/apollo/Documents/A12_MissionReport.pdf"
+    }
+  ],
+  "whatHappened": "Niuafo'ou es la isla más septentrional de Tonga y es un volcán. Los filatelistas la conocían como «Tin Can Island», la isla de la lata, porque sus nadadores llevaban el correo a los barcos dentro de una lata sellada.\n\nLa noche del 9 de septiembre de 1946, tras una serie de temblores, se abrieron cráteres junto a Angaha, el pueblo principal. El operador de radio, S. Malekamu, anotó en su diario un gran destello que corrió desde el mar y cómo la gente huía hacia el cerro. El fuego destruyó la estación de radio y los edificios del Gobierno. En diciembre, un barco evacuó a casi todos los habitantes. Solo en 1958 les permitieron volver, y a mediados de 1960 eran unos 300.\n\nOnce años después del permiso, a fines de noviembre de 1969, apareció sobre las casas de la isla una bola de fuego brillante. Desapareció con tres fuertes truenos. Muchos temieron que fuera una erupción parecida a las que habían obligado a dejar la isla.\n\nLo contó la revista Pacific Islands Monthly en enero de 1970, en un suelto de un solo párrafo titulado «Fears from space» («Temores del espacio»). Añadía que había resultado ser el Apolo 12, que volvía a entrar en la atmósfera después de su viaje a la Luna, y que los habitantes seguían hablando de ello. No nombra a ningún testigo ni da el día, la hora o el rumbo. Tampoco dice que alguien lo tomara por un ovni: el temor era el volcán.\n\nEl Apolo 12, la segunda misión que llevó astronautas a la superficie lunar, regresó el 24 de noviembre de 1969. Según el informe de la NASA, entró en la atmósfera a las 20:44 GMT, a 122 km de altura y a unos 11 km por segundo. Estaba entonces al noroeste de Fiyi e iba hacia el este. Cayó al mar a las 20:58 a unos 1.100 km al este de Niuafo'ou, cerca del portaaviones Hornet.\n\nCon esas dos posiciones se puede trazar la ruta. Según un cálculo hecho para este caso, la línea más corta entre ambas pasa a unos 60 km al sur de la isla, y la nave la recorrió allí hacia las 20:46 GMT. En Tonga eran las 9:46 de la mañana del martes 25 de noviembre, con el Sol ya a media altura. A esa misma hora, las 20:46, el radar del Hornet captó la cápsula por primera vez.\n\nNo venía sola. Quince minutos antes de entrar, la cápsula de los tres astronautas se había separado del módulo de servicio, el cilindro que llevaba el motor y las reservas. El plan era que ese módulo rebotara en la atmósfera y se alejara. El informe concluye que probablemente no lo logró y que también entró y cayó, sin que ningún radar lo detectara ni nadie de la tripulación o del rescate dijera haberlo visto.",
+  "whatHappened_en": "Niuafo'ou is the northernmost island of Tonga, and it is a volcano. Stamp collectors knew it as \"Tin Can Island,\" because its swimmers used to carry the mail out to passing ships in a sealed can.\n\nOn the night of September 9, 1946, after a series of tremors, craters opened beside Angaha, the main village. The radio operator, S. Malekamu, noted in his diary a \"big flash\" that ran in from the sea, and people running for the hill. The fire destroyed the radio station and the government buildings. In December a ship evacuated nearly all the inhabitants. Only in 1958 were they allowed to return, and by mid-1960 there were about 300 of them.\n\nEleven years after that permission, in late November 1969, a brilliant fireball appeared above the island's homes. It disappeared with \"three loud thunderclaps.\" Many feared it was an eruption like the ones that had forced them off the island.\n\nThe story was told in Pacific Islands Monthly in January 1970, in a one-paragraph item headed \"Fears from space.\" It added that the fireball had turned out to be Apollo 12, re-entering the atmosphere after its trip to the Moon, and that residents were still talking about it. It names no witness and gives no day, time or direction. Nor does it say that anyone took it for a UFO: what people feared was the volcano.\n\nApollo 12, the second mission to put astronauts on the lunar surface, came home on November 24, 1969. According to NASA's report, it entered the atmosphere at 20:44 GMT, at an altitude of 122 km and a speed of about 11 km per second. It was then northwest of Fiji and heading east. It came down in the sea at 20:58, some 1,100 km east of Niuafo'ou, near the aircraft carrier Hornet.\n\nThose two positions are enough to draw the path. By a calculation made for this case, the shortest line between them passes about 60 km south of the island, and the spacecraft was there at about 20:46 GMT. In Tonga it was 9:46 on the morning of Tuesday, November 25, with the Sun already well up. At that same minute, 20:46, the Hornet's radar picked up the capsule for the first time.\n\nIt was not alone. Fifteen minutes before entry, the capsule carrying the three astronauts had separated from the service module, the cylinder that held the engine and supplies. The plan was for that module to skip off the atmosphere and fly away. The report concludes that it probably failed to do so and that it also came in and fell, with no radar detecting it and no one in the crew or the recovery force reporting a sighting.",
+  "whyMatters": "El caso muestra cómo se interpreta un suceso que nadie esperaba. En otra isla, una bola de fuego con truenos podía ser un meteoro o un avión en llamas. En Niuafo'ou, donde las familias habían visto arder su pueblo, lo primero que temieron fue el volcán.\n\nLa explicación está bien apoyada, aunque le faltan piezas. La revista nombró el Apolo 12 en la primera crónica conocida, y la ruta que dan los datos de la NASA pasa muy cerca de la isla en los días que indica. No se conoce otro objeto que compita con ella. Pero la revista no dice quién hizo la identificación, y su párrafo no permite comprobar que la hora coincida.\n\nLos tres truenos tampoco se han estudiado, que se sepa. Una nave que entra a esa velocidad arrastra una onda de choque que en tierra se oye como un estampido. Con el Apolo 15, en 1971, la NASA puso barcos con micrófonos bajo la ruta de regreso y la registró incluso a 500 km del amerizaje, con la cápsula a unos 52 km de altura. Niuafo'ou estaba más lejos del punto de llegada, así que la comparación no es exacta. Queda por ver si los truenos vinieron de la cápsula, del módulo de servicio al romperse o de ambos.\n\nHay un antecedente cercano. El 26 de mayo de 1969, seis meses antes, el Apolo 10 había vuelto por la misma región antes del amanecer. Según Pacific Islands Monthly, miles de personas del Pacífico Sur vieron su entrada en llamas, desde Fiyi hasta Samoa, también en Tonga. A. G. Shearer la fotografió desde Fiyi: la revista publicó dos trazos paralelos, el de la cápsula y el del módulo de servicio, y el final ardiente de este último.\n\nAquellas fotos ayudan a imaginar lo que pasó sobre Niuafo'ou, con una diferencia: el Apolo 12 llegó de día. Que aun así se viera como una bola de fuego brillante da una idea de su intensidad. No se conoce ninguna fotografía tomada desde la isla.",
+  "whyMatters_en": "The case shows how people make sense of something no one was expecting. On another island, a fireball with thunderclaps might have been a meteor or a burning plane. On Niuafo'ou, where families had watched their village burn, the first thing they feared was the volcano.\n\nThe explanation is well supported, though pieces are missing. The magazine named Apollo 12 in the earliest known account, and the path given by NASA's data passes very close to the island within the dates it mentions. There is no known rival object. But the magazine does not say who made the identification, and its one paragraph offers no way to check that the time matches.\n\nNor is there any known study of the three thunderclaps. A craft entering at that speed drags a shock wave that is heard on the ground as a boom. For Apollo 15, in 1971, NASA placed ships with microphones under the return path and recorded it even 500 km from the splashdown, with the capsule about 52 km up. Niuafo'ou was farther from the landing point, so the comparison is not exact. It remains to be seen whether the claps came from the capsule, from the service module breaking up, or from both.\n\nThere is a close precedent. On May 26, 1969, six months earlier, Apollo 10 had returned through the same region before dawn. According to Pacific Islands Monthly, thousands of people in the South Pacific saw its flaming re-entry, from Fiji to Samoa, and in Tonga as well. A. G. Shearer photographed it in Fiji: the magazine printed two parallel streaks, one from the capsule and one from the service module, and the latter's fiery end.\n\nThose photographs help to picture what happened over Niuafo'ou, with one difference: Apollo 12 came in by daylight. That it was still seen as a brilliant fireball gives an idea of its intensity. There is no known photograph taken from the island.",
+  "evidence": [
+    "Pacific Islands Monthly, enero de 1970, p. 39: los habitantes «are still talking about the brilliant fireball which appeared above their homes at the end of November and disappeared with three loud thunderclaps. It turned out to be the Apollo 12 re-entering the earth's atmosphere».",
+    "El mismo párrafo: «but many feared it was an eruption similar to those which caused the island to be evacuated after the war».",
+    "Informe de la misión, tabla 5-IX: entrada a las 244 h 22 min 19,1 s de vuelo, a 13,80° S y 173,52° E, a 400.000 pies de altura, con un rumbo de 98,16° y a 36.116 pies por segundo.",
+    "Informe de la misión, p. 11-4: primer contacto del radar del Hornet a las 20:46 GMT del 24 de noviembre; amerizaje a las 20:58, a 15° 46,6′ S y 165° 9,0′ O.",
+    "Informe de la misión, p. 5-12: no se había previsto seguir con radar ni con aviones la separación del módulo de servicio. Tampoco hubo después contacto de radar ni avistamientos de la tripulación o del personal de rescate: «probably entered the atmosphere and impacted before detection».",
+    "Según un cálculo hecho para este caso con esas dos posiciones, la ruta más corta pasa a unos 60 km de Niuafo'ou (15,6° S, 175,6° O), a unos 1.180 km del punto de entrada. El Sol estaba allí a unos 51 grados de altura.",
+    "Pacific Islands Monthly, julio de 1969, p. 102: «people in Fiji, Tonga and the Samoas saw the service module and the spacecraft speeding towards earth», sobre el Apolo 10."
+  ],
+  "evidence_en": [
+    "Pacific Islands Monthly, January 1970, p. 39: residents \"are still talking about the brilliant fireball which appeared above their homes at the end of November and disappeared with three loud thunderclaps. It turned out to be the Apollo 12 re-entering the earth's atmosphere.\"",
+    "The same paragraph: \"but many feared it was an eruption similar to those which caused the island to be evacuated after the war.\"",
+    "Mission report, table 5-IX: entry at 244 h 22 min 19.1 s of flight, at 13.80° S and 173.52° E, at an altitude of 400,000 feet, on a heading of 98.16° and at 36,116 feet per second.",
+    "Mission report, p. 11-4: first radar contact by the Hornet at 20:46 GMT on November 24; splashdown at 20:58, at 15° 46.6′ S and 165° 9.0′ W.",
+    "Mission report, p. 5-12: no radar or aircraft coverage had been planned for the separation of the service module. Nor was there any later radar contact or sighting by the crew or recovery personnel: it \"probably entered the atmosphere and impacted before detection.\"",
+    "By a calculation made for this case from those two positions, the shortest path passes about 60 km from Niuafo'ou (15.6° S, 175.6° W), some 1,180 km from the entry point. The Sun there was about 51 degrees high.",
+    "Pacific Islands Monthly, July 1969, p. 102: \"people in Fiji, Tonga and the Samoas saw the service module and the spacecraft speeding towards earth,\" about Apollo 10."
+  ],
+  "sources": [
+    {
+      "name": "Pacific Islands Monthly, enero de 1970, p. 39, «Fears from space» (sección «Tropicalities»)",
+      "name_en": "Pacific Islands Monthly, January 1970, p. 39, \"Fears from space\" (\"Tropicalities\" section)",
+      "url": "https://pacificislandsmonthly.com/articles/1970-01-01-nla.obj-331795077/022-tropicalities.html",
+      "note": "Única crónica conocida de lo que se vio y se oyó en la isla.",
+      "note_en": "The only known account of what was seen and heard on the island."
+    },
+    {
+      "name": "NASA, Apollo 12 Mission Report (MSC-01855), marzo de 1970",
+      "name_en": "NASA, Apollo 12 Mission Report (MSC-01855), March 1970",
+      "url": "https://www.ibiblio.org/apollo/Documents/A12_MissionReport.pdf",
+      "note": "Hora, posición y rumbo de la entrada, amerizaje y módulo de servicio.",
+      "note_en": "Time, position and heading at entry, splashdown and service module."
+    },
+    {
+      "name": "NASA, Apollo by the Numbers (SP-4029), resúmenes del Apolo 12 y del Apolo 10",
+      "name_en": "NASA, Apollo by the Numbers (SP-4029), Apollo 12 and Apollo 10 summaries",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_12a_Summary.htm",
+      "note": "Confirma las horas en GMT de las dos misiones.",
+      "note_en": "Confirms the GMT times for both missions."
+    },
+    {
+      "name": "NASA, Sonic-boom ground-pressure measurements from Apollo 15 (1972)",
+      "name_en": "NASA, Sonic-boom ground-pressure measurements from Apollo 15 (1972)",
+      "url": "https://archive.org/details/NASA_NTRS_Archive_19720023246",
+      "note": "Mediciones con barcos del estampido que causó la cápsula al regresar.",
+      "note_en": "Shipboard measurements of the boom made by the returning capsule."
+    },
+    {
+      "name": "Pacific Islands Monthly, noviembre de 1946, p. 28: diario del operador de radio de Niuafo'ou",
+      "name_en": "Pacific Islands Monthly, November 1946, p. 28: diary of Niuafo'ou's radio operator",
+      "url": "https://pacificislandsmonthly.com/articles/1946-11-18-nla.obj-316133697/052-tongan-wireless-operator-s-story-of-the-eruption.html",
+      "note": "La erupción de septiembre de 1946, contada por S. Malekamu.",
+      "note_en": "The eruption of September 1946, as told by S. Malekamu."
+    },
+    {
+      "name": "Pacific Islands Monthly, enero de 1947, p. 12: «Last “Tin Can” Mail»",
+      "name_en": "Pacific Islands Monthly, January 1947, p. 12: \"Last 'Tin Can' Mail\"",
+      "url": "https://pacificislandsmonthly.com/articles/1947-01-20-nla.obj-316192657/032-lost-tin-con-moil.html",
+      "note": "La evacuación de diciembre de 1946.",
+      "note_en": "The evacuation of December 1946."
+    },
+    {
+      "name": "Pacific Islands Monthly, julio de 1960, p. 75: «Tin Can Island Out on a Limb»",
+      "name_en": "Pacific Islands Monthly, July 1960, p. 75: \"Tin Can Island Out on a Limb\"",
+      "url": "https://pacificislandsmonthly.com/articles/1960-07-01-nla.obj-370527519/039-tin-can-island.html",
+      "note": "El permiso de 1958 y el regreso de los habitantes.",
+      "note_en": "The 1958 permission and the return of the inhabitants."
+    },
+    {
+      "name": "Pacific Islands Monthly, junio de 1969, p. 38: «Pago welcomes astronauts»",
+      "name_en": "Pacific Islands Monthly, June 1969, p. 38: \"Pago welcomes astronauts\"",
+      "url": "https://pacificislandsmonthly.com/articles/1969-06-01-nla.obj-327813018/023-pago-welcomes.html",
+      "note": "La entrada del Apolo 10, vista por miles de personas.",
+      "note_en": "The re-entry of Apollo 10, seen by thousands of people."
+    },
+    {
+      "name": "Pacific Islands Monthly, julio de 1969, p. 102: «As the Islands saw return from the moon»",
+      "name_en": "Pacific Islands Monthly, July 1969, p. 102: \"As the Islands saw return from the moon\"",
+      "url": "https://pacificislandsmonthly.com/articles/1969-07-01-nla.obj-330239351/045-as-the-islands-saw-return-from-the-moon.html",
+      "note": "Las dos fotos del Apolo 10 tomadas por A. G. Shearer.",
+      "note_en": "A. G. Shearer's two photographs of Apollo 10."
+    }
+  ],
+  "classBasis": {
+    "es": "Pacific Islands Monthly lo identifica en la misma crónica que recoge el relato: «It turned out to be the Apollo 12 re-entering the earth's atmosphere». Los datos de la NASA concuerdan: la ruta entre el punto de entrada y el del amerizaje, el 24 de noviembre de 1969, pasa a unos 60 km de la isla. Queda sin comprobar la hora, que la revista no da, y quién hizo la identificación.",
+    "en": "Pacific Islands Monthly identifies it in the same item that carries the account: \"It turned out to be the Apollo 12 re-entering the earth's atmosphere.\" NASA's data agree: the path between the entry point and the splashdown, on November 24, 1969, passes about 60 km from the island. What remains unchecked is the time, which the magazine does not give, and who made the identification.",
+    "source": "Pacific Islands Monthly, enero de 1970, p. 39 · NASA, Apollo 12 Mission Report (MSC-01855), pp. 5-12, 5-14 y 11-4",
+    "source_en": "Pacific Islands Monthly, January 1970, p. 39 · NASA, Apollo 12 Mission Report (MSC-01855), pp. 5-12, 5-14 and 11-4",
+    "url": "https://pacificislandsmonthly.com/articles/1970-01-01-nla.obj-331795077/022-tropicalities.html"
+  },
+  "evidenceReviewed": "2027-01-01"
+}
