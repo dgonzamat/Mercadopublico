@@ -112,6 +112,7 @@
     { "id": "monstruo-fouke", "group": "hominidos", "es": "Monstruo de Fouke", "en": "Fouke Monster" },
     { "id": "tortuga-busco", "group": "lacustres", "es": "Bestia de Busco (Oscar)", "en": "Beast of Busco (Oscar)" },
     { "id": "vaca-marina-steller", "group": "extintos_recientes", "es": "Vaca marina de Steller", "en": "Steller's sea cow" },
+    { "id": "galliwasp-montserrat", "group": "lazaro", "es": "Galliwasp de Montserrat", "en": "Montserrat galliwasp" },
     { "id": "loro-nocturno", "group": "lazaro", "es": "Loro nocturno", "en": "Night Parrot" },
     { "id": "corredora-de-antigua", "group": "lazaro", "es": "Corredora de Antigua", "en": "Antiguan racer" },
     { "id": "diablotin", "group": "lazaro", "es": "Diablotín (petrel gorrinegro)", "en": "Diablotin (black-capped petrel)" },

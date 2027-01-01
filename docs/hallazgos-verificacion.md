@@ -2823,3 +2823,44 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | xemxija-1989 | omisión | MEDIA: Open Minds advirtió que la gaviota no encajaba con el testigo de 2012 | no |
 | xemxija-1989 | cifra/hora | MEDIA: la altura en la foto va de 18 a 46 grados | no |
 | xemxija-1989 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| aruba-1954 | cifra | ALTA: «hacia las diez o las once» se había leído como una duración de una hora | no |
+| aruba-1954 | atribución | ALTA: el objeto «parecía quieto»; las notas dicen que flotaba o volaba y un vecino, que se movía | no |
+| aruba-1954 | atribución | MEDIA: el puerto disponía de binoculares, pero la nota no dice que los usara | no |
+| aruba-1954 | cifra/hora | MEDIA: el 22 Venus estaba arriba y a la derecha de la Luna, no a un lado | no |
+| aruba-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| curazao-1956 | atribución | ALTA: la carta de Van Etten no dice nada del silencio ni sitúa el objeto en lo más alto de la atmósfera | no |
+| curazao-1956 | omisión | MEDIA: Van Etten admitía que, visto tan lejos, podía parecer que volaba bajo | no |
+| curazao-1956 | atribución | MEDIA: el título del diario era una pregunta, no una afirmación | no |
+| curazao-1956 | cifra/hora | MEDIA: el diario no da la hora de lo que el sargento vio el 30 de septiembre | no |
+| curazao-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-eustaquio-1954 | atribución | ALTA: la carta no dice que las luces estuvieran quietas ni sobre el mar | no |
+| san-eustaquio-1954 | omisión | ALTA: seis minutos son muchos para una bengala, y a 20 grados el buque tendría que haber estado muy cerca | no |
+| san-eustaquio-1954 | hechos | MEDIA: las tres islas del Caribe neerlandés no comparten administración | no |
+| san-eustaquio-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| philipsburg-1990 | omisión | MEDIA: faltaba el tamaño aparente que dio el testigo, que va contra Marte | no |
+| philipsburg-1990 | atribución | MEDIA: el autor solo duda de la nacionalidad del guardacostas, no de quién hablaba | no |
+| philipsburg-1990 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-martin-2023 | atribución | MEDIA: «el público fue aprendiendo»; el Daily Herald dice lo contrario | no |
+| san-martin-2023 | cifra/hora | MEDIA: las 19:13 eran hora de la isla y se leían como hora de Florida | no |
+| san-martin-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| guadalupe-1959 | clasificación | ALTA: la causa salía de un cálculo propio que ninguna fuente propone; pasa a `sin_propuesta` | no |
+| guadalupe-1959 | omisión | ALTA: otra fuente da al misil mil millas náuticas más de alcance, y con esa cifra no pudo ser | no |
+| guadalupe-1959 | cifra/hora | ALTA: el regreso calculado es a las 20:23, siete minutos antes de la hora de la carta | no |
+| guadalupe-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| martinica-1965 | omisión | ALTA: la esfera de las 2:15 iba hacia el nornoreste y el tiro más cercano salió después | no |
+| martinica-1965 | omisión | ALTA: Figuet vio detenerse la bola a 7 grados, demasiado bajo para la estela | no |
+| martinica-1965 | atribución | ALTA: los datos de los tiros los reunió antes Éric Maillot | no |
+| martinica-1965 | ausencia | MEDIA: «nadie en Martinica sabía del cañón» no lo dice ninguna fuente | no |
+| martinica-1965 | clasificación | MEDIA: tier A→B, testigos que vieron lo mismo juntos y papeles oficiales conocidos solo por cita | no |
+| martinica-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kourou-1977 | atribución | ALTA: el testigo del hotel sí vio bajar la cometa, y el resumen no dice que bajara en espiral | no |
+| kourou-1977 | ausencia | MEDIA: «no quedó ningún dato en contra»; solo se conoce un resumen | no |
+| kourou-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gran-caiman-1961 | atribución | MEDIA: el caso quedó sin datos porque no llegaron los pedidos, no por el oficio de los testigos | no |
+| gran-caiman-1961 | ausencia | MEDIA: el archivo no dice si alguien llamó a los testigos | no |
+| gran-caiman-1961 | hechos | MEDIA: las casillas dicen «UNK», no están en blanco | no |
+| gran-caiman-1961 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| galliwasp-montserrat-1998 | omisión | ALTA: Howes vio el primer animal en otro punto de la isla, al nivel del mar | no |
+| galliwasp-montserrat-1998 | hechos | MEDIA: Underwood lo comparó con las especies de las Antillas Mayores, no con las islas vecinas | no |
+| galliwasp-montserrat-1998 | ausencia | MEDIA: «nunca se había buscado a fondo» no consta; la búsqueda posterior apoya que es raro | no |
+| galliwasp-montserrat-1998 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

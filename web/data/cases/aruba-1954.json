@@ -1,0 +1,102 @@
+{
+  "id": "aruba-1954",
+  "num": 985,
+  "name": "Aruba · media Oranjestad mira un «platillo» encima de la Luna",
+  "name_en": "Aruba · half of Oranjestad stares at a \"saucer\" above the moon",
+  "seoTitle": "Aruba 1954: el platillo volador que estaba sobre la Luna",
+  "seoTitle_en": "Aruba 1954: the flying saucer above the morning moon",
+  "seoDescription": "Una mañana de diciembre de 1954 la gente de Oranjestad miró al cielo por un platillo volador. El puerto dijo que era un globo; un vecino, que era una estrella.",
+  "seoDescription_en": "One morning in December 1954 people in Oranjestad looked up at a flying saucer. The harbor office said it was a balloon; a bystander said it was a star.",
+  "year_start": 1954,
+  "country": "AW",
+  "country_name": "Aruba",
+  "flag": "🇦🇼",
+  "location": {
+    "lat": 12.52,
+    "lng": -70.04,
+    "place": "Oranjestad, Aruba (entonces Antillas Neerlandesas)",
+    "place_en": "Oranjestad, Aruba (then Netherlands Antilles)",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "planeta_estrella",
+  "posterior": {
+    "mundano_natural": 0.97,
+    "humana_clasificada": 0.01,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.01
+  },
+  "probability": 2,
+  "summary": "El 21 de diciembre de 1954, entre las diez y las once de la mañana, casi todo el mundo en Oranjestad, la capital de Aruba, miraba al cielo: se había corrido la voz de que había un platillo volador. El objeto flotaba o volaba, según el diario, un poco por encima de una Luna pequeña y pálida. La oficina del puerto, que tenía binoculares, dijo que era un globo meteorológico. En la calle, alguien dio otra respuesta: era una estrella. El planeta Venus estaba esa mañana justo encima de la Luna y en su época de mayor brillo.",
+  "summary_en": "On December 21, 1954, between ten and eleven in the morning, almost everyone in Oranjestad, the capital of Aruba, was looking at the sky: word had spread that a flying saucer was overhead. The object was floating or flying, the paper said, a little above a small, pale moon. The harbor office, which had binoculars, said it was a weather balloon. In the street, someone offered another answer: it was a star. That morning the planet Venus stood directly above the moon, at about its brightest.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/aruba-1954-portada.jpg",
+      "type": "image",
+      "title": "La noticia en la portada del Arubaanse Courant",
+      "title_en": "The story on the front page of the Arubaanse Courant",
+      "description": "«El platillo volador era un globo meteorológico», en neerlandés.",
+      "description_en": "\"Flying saucer was a weather balloon,\" in Dutch.",
+      "source": "Arubaanse Courant, 22 de diciembre de 1954, p. 1 (Biblioteca Nacional de Aruba, vía archive.org)",
+      "source_en": "Arubaanse Courant, December 22, 1954, p. 1 (National Library of Aruba, via archive.org)",
+      "license": "Dominio público · artículo de prensa sin firma publicado en 1954 (más de 70 años)",
+      "fallbackUrl": "https://archive.org/details/BNA-DIG-ARUBAANSECOURANT-1954-12-22"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/aruba-1954-papiamento.jpg",
+      "type": "image",
+      "title": "La segunda nota, en papiamento: era una estrella",
+      "title_en": "The second item, in Papiamento: it was a star",
+      "description": "Recoge lo que se decía en las calles de Oranjestad. Salió en la página 3 del mismo número.",
+      "description_en": "It records what people were saying in the streets of Oranjestad. It ran on page 3 of the same issue.",
+      "source": "Arubaanse Courant, 22 de diciembre de 1954, p. 3 (Biblioteca Nacional de Aruba, vía archive.org)",
+      "source_en": "Arubaanse Courant, December 22, 1954, p. 3 (National Library of Aruba, via archive.org)",
+      "license": "Dominio público · artículo de prensa sin firma publicado en 1954 (más de 70 años)",
+      "fallbackUrl": "https://archive.org/details/BNA-DIG-ARUBAANSECOURANT-1954-12-22"
+    }
+  ],
+  "whatHappened": "El 22 de diciembre de 1954, el diario Arubaanse Courant contó en su portada lo que había pasado la mañana anterior en Oranjestad. Hacia las diez o las once, «prácticamente todo el mundo» estaba mirando hacia arriba. La causa era un grito que había corrido por la ciudad: «Platillo volador sobre Aruba».\n\nEn el cielo, según el periódico, flotaba o volaba un objeto extraño. Parecía estar justo por encima de la Luna, que a esa hora se veía pequeña y débil. Circularon toda clase de suposiciones. El diario recordó que los platillos volantes estaban de moda y que la prensa de la vecina Venezuela publicaba muchas historias sobre ellos.\n\nLa noticia traía ya una respuesta. En la oficina del puerto, donde tenían «binoculares bastante buenos», dijeron que se trataba de un globo de algún instituto meteorológico. El artículo explicó a los lectores para qué sirven esos globos y lo dio por resuelto: su título decía que el platillo volador «era un globo meteorológico». No indicó de qué instituto venía ni quién lo había soltado.\n\nEn la página 3 del mismo número, el diario publicó una segunda nota, esta vez en papiamento, la lengua criolla de la isla. Recogía lo que se decía en las calles de Playa, como llaman los arubanos al centro de Oranjestad. «Yo veo una bola», dijo uno. «¿No ves que se mueve? No es una bola, es lo mismo que vieron en Venezuela, como escribieron en el periódico, es una cosa plana», contestó otro. «Estás loco, eso es la Luna». «No, no hablo de la Luna, sino de lo que tiene encima». «Ah, eso es una estrella que siempre está junto a la Luna». «No es verdad, porque las estrellas no son planas».\n\nEl autor de esa nota tomó partido por la estrella. Quien hubiera estado en la calle hacia las seis de la mañana, escribió, pudo ver que se trataba simplemente de la Luna con la estrella que suele acompañarla. Ese día parecía algo más grande de lo normal, pero se veía claramente que era una estrella; con la luz del Sol ya no se distinguía bien. Con la ansiedad que causaban tantas noticias de platillos, añadió, cualquier objeto raro hacía pensar en algo sobrehumano.",
+  "whatHappened_en": "On December 22, 1954, the daily Arubaanse Courant reported on its front page what had happened in Oranjestad the morning before. At around ten or eleven o'clock, \"practically everyone\" was looking up. The cause was a cry that had run through the town: \"Flying saucer over Aruba.\"\n\nIn the sky, the paper said, a strange object was floating or flying. It seemed to be just above the moon, which looked small and faint at that hour. All sorts of guesses went around. The paper noted that flying saucers were in fashion and that the press in neighboring Venezuela was printing many stories about them.\n\nThe story already came with an answer. At the harbor office, where they had \"fairly good binoculars,\" the staff said it was a balloon from some weather institute. The article explained to readers what such balloons are for and treated the matter as settled: its headline said the flying saucer \"was a weather balloon.\" It did not say which institute the balloon came from or who had released it.\n\nOn page 3 of the same issue the paper ran a second item, this time in Papiamento, the island's creole language. It recorded what people were saying in the streets of Playa, as Arubans call downtown Oranjestad. \"I see a ball,\" said one. \"Can't you see it's moving? It's not a ball, it's the same thing they saw in Venezuela, the way they wrote it in the paper, it's something flat,\" answered another. \"You're crazy, that's the moon.\" \"No, I don't mean the moon, I mean the thing above it.\" \"Oh, that's a star that is always with the moon.\" \"That's not true, because stars aren't flat.\"\n\nThe writer of that item sided with the star. Anyone who had been out in the street at around six in the morning, he wrote, could see that it was simply the moon with the star that usually goes with it. That day it looked a little bigger than normal, but you could clearly see that it was a star; in the sunlight it could no longer be made out well. With all the anxiety stirred up by so much flying saucer news, he added, any odd object made people think of something superhuman.",
+  "whyMatters": "Las dos notas del mismo diario dan dos explicaciones distintas, y la posición del objeto permite escoger entre ellas. Según un cálculo hecho para este caso con la fecha, la hora y el lugar, a las once de la mañana del 21 de diciembre la Luna era un creciente muy fino, iluminado en un 12 %. Venus estaba casi en la misma dirección, unos ocho grados más arriba: poco menos que el ancho de un puño con el brazo extendido. Es lo que describe el periódico, un objeto apenas por encima de una Luna débil.\n\nVenus se encontraba además en su época de mayor brillo, unas semanas después de pasar entre la Tierra y el Sol. En esas condiciones se ve a pleno día si uno sabe dónde buscarlo, y la Luna servía de guía. También encaja lo que contó la nota en papiamento: a las seis, antes de salir el Sol, Venus brillaba al lado de la Luna, a la misma altura sobre el sureste.\n\nLa respuesta de la oficina del puerto no se puede descartar del todo. Un globo muy alto también se ve como un punto blanco y quieto. Uno de los vecinos aseguraba, además, que el objeto se movía, aunque una luz fija también parece desplazarse cuando no hay nada cerca con qué compararla. Pero un globo se va con el viento, y el autor de la nota en papiamento recordaba la misma luz junto a la Luna hacia las seis, unas cuatro horas antes del alboroto. Ni el puerto ni el periódico dieron la procedencia del globo.\n\nQueda una duda menor sobre el día. La nota en neerlandés dice «ayer por la mañana» y la de papiamento, «esta mañana», aunque salieron juntas el 22. El 22 Venus estaba ya a unos trece grados de la Luna, hacia arriba y a la derecha, y a las once quedaba casi a su lado, así que la posición concuerda mejor con el 21.\n\nEl episodio muestra cómo crece un rumor. Lo más probable es que hubiera una luz real y corriente en el cielo: las noticias de Venezuela le dieron un nombre y la calle hizo el resto. La misma nota en papiamento terminaba con otra inquietud de esos días, el fin del mundo que un tal doctor Laughead anunciaba en Estados Unidos para 1955, y deseaba que Aruba se salvara.",
+  "whyMatters_en": "The two items in the same newspaper give two different explanations, and the object's position lets us choose between them. By a calculation made for this case from the date, time and place, at eleven o'clock on the morning of December 21 the moon was a very thin crescent, 12 percent lit. Venus lay in almost the same direction, about eight degrees higher: a little less than the width of a fist at arm's length. That is what the paper describes, an object just above a faint moon.\n\nVenus was also at about its brightest, a few weeks after passing between Earth and the sun. Under those conditions it can be seen in broad daylight by anyone who knows where to look, and the moon served as a guide. The Papiamento item fits too: at six o'clock, before sunrise, Venus was shining beside the moon, at the same height in the southeast.\n\nThe harbor office's answer cannot be ruled out entirely. A very high balloon also looks like a still white dot. One bystander also insisted that the object was moving, although a fixed light can seem to drift too when there is nothing nearby to compare it with. But a balloon goes with the wind, and the writer of the Papiamento item recalled the same light beside the moon at about six, some four hours before the commotion. Neither the harbor office nor the newspaper said where the balloon had come from.\n\nA small doubt remains about the day. The Dutch item says \"yesterday morning\" and the Papiamento one \"this morning,\" although they appeared together on December 22. By the 22nd Venus was about thirteen degrees from the moon, up and to the right, and by eleven it was almost level with it, so the position fits the 21st better.\n\nThe episode shows how a rumor grows. Most likely there was a real and ordinary light in the sky: the news from Venezuela gave it a name, and the street did the rest. The same Papiamento item ended with another worry of those days, the end of the world that a certain Dr. Laughead, in the United States, had announced for 1955, and hoped that Aruba would be spared.",
+  "evidence": [
+    "Arubaanse Courant, 22 de diciembre de 1954, p. 1, en neerlandés: «Vliegende schotel was een weerballon». Hacia las diez u once de la mañana anterior, «practisch iedereen» («prácticamente todo el mundo») miraba al cielo en Oranjestad.",
+    "Posición, según la misma nota: «schijnbaar even boven de zwak zichtbare kleine maan» («al parecer, justo encima de la pequeña Luna, apenas visible»).",
+    "La oficina del puerto (Havenkantoor), que disponía de binoculares «vrij goede» («bastante buenos»), lo identificó como un globo de «een of ander meteorologisch instituut» («algún instituto meteorológico»).",
+    "Arubaanse Courant, mismo número, p. 3, en papiamento: «Platillo volador na Aruba tambe?». El autor concluye que era «simplemente luna cu e strea» («simplemente la Luna con la estrella»).",
+    "Cálculo para este caso, con la hora de Aruba de entonces (4 horas y media menos que Greenwich): a las 11:00 del 21 de diciembre, Venus (magnitud −4,4) estaba a 54 grados de altura y la Luna a 47, con cinco grados de diferencia en dirección y 7,8 de separación. A las 10:00 estaban en la misma vertical, a 62 y 54 grados."
+  ],
+  "evidence_en": [
+    "Arubaanse Courant, December 22, 1954, p. 1, in Dutch: \"Vliegende schotel was een weerballon\" (\"Flying saucer was a weather balloon\"). At about ten or eleven the previous morning, \"practisch iedereen\" (\"practically everyone\") was looking at the sky in Oranjestad.",
+    "Position, according to the same item: \"schijnbaar even boven de zwak zichtbare kleine maan\" (\"apparently just above the faintly visible small moon\").",
+    "The harbor office (Havenkantoor), which had \"vrij goede\" (\"fairly good\") binoculars, identified it as a balloon from \"een of ander meteorologisch instituut\" (\"some weather institute or other\").",
+    "Arubaanse Courant, same issue, p. 3, in Papiamento: \"Platillo volador na Aruba tambe?\" (\"A flying saucer in Aruba too?\"). The writer concludes it was \"simplemente luna cu e strea\" (\"simply the moon with the star\").",
+    "Calculation for this case, using Aruba's time zone of the day (four and a half hours behind Greenwich): at 11:00 a.m. on December 21, Venus (magnitude −4.4) was 54 degrees high and the moon 47, five degrees apart in bearing and 7.8 degrees apart in all. At 10:00 a.m. they were on the same vertical line, at 62 and 54 degrees."
+  ],
+  "sources": [
+    {
+      "name": "«Vliegende schotel» was een weerballon, Arubaanse Courant, 22 de diciembre de 1954, pp. 1 y 3, en neerlandés y papiamento",
+      "name_en": "\"Vliegende schotel\" was een weerballon, Arubaanse Courant, December 22, 1954, pp. 1 and 3, in Dutch and Papiamento",
+      "url": "https://archive.org/details/BNA-DIG-ARUBAANSECOURANT-1954-12-22",
+      "note": "Las dos notas del caso, digitalizadas por la Biblioteca Nacional de Aruba.",
+      "note_en": "Both items on the case, digitized by the National Library of Aruba."
+    }
+  ],
+  "classBasis": {
+    "es": "La nota en papiamento del propio diario dice que era la estrella que acompaña a la Luna. Según un cálculo hecho para este caso, Venus, en su época de mayor brillo, estaba esa mañana unos ocho grados por encima de una Luna muy fina, la posición que describe la portada. Se le opone la oficina del puerto, que disponía de binoculares y habló de un globo meteorológico, sin decir de dónde venía.",
+    "en": "The paper's own Papiamento item says it was the star that goes with the moon. By a calculation made for this case, Venus, at about its brightest, stood some eight degrees above a very thin moon that morning, the position described on the front page. Against it stands the harbor office, which had binoculars and spoke of a weather balloon without saying where it came from.",
+    "source": "Arubaanse Courant, 22 dic 1954, pp. 1 y 3",
+    "source_en": "Arubaanse Courant, Dec 22, 1954, pp. 1 and 3"
+  },
+  "evidenceReviewed": "2027-01-01"
+}

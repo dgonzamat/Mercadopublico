@@ -329,6 +329,13 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Sin consultar, por si se abren**: *The Straits Times* de julio de 1956 (`eresources.nlb.gov.sg` no responde desde la nube); *Al Raya* de enero y febrero de 1988; *Vecherni Peterburg* de noviembre de 1991; los expedientes del Golfo en `qdl.qa` (bloqueo antibot, no se evade).
 - **Vía que funcionó**: diarios árabes de los años setenta y ochenta en archive.org con texto buscable (*Arab News*, *Arab Times*, *Al-Nadwah*, *Al-Madina*); la cita se lee en la imagen de la página, porque el OCR árabe falla.
 - **Pistas futuras**: Dubái, 23 de marzo de 1981 (coronel Dhahi Khalfan, *Khaleej Times*); Baréin, 9 de septiembre de 2004; Dubái, diciembre de 1989 (*Arab Times*, 21 dic. 1989, p. 1).
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 41, Caribe y Guayana (1 ene 2027)
+
+- **Sin fuente suficiente**: San Bartolomé (BL) y Anguila (AI). De Anguila solo hay un aviso anónimo de un minuto en NUFORC (19 oct 2001). Se miraron Blue Book, LDLN, FSR, APRO, MUFON, CNEOS, el volcado de NUFORC y la prensa local.
+- **Prensa de Aruba, Curazao y las Antillas Neerlandesas**: archive.org, colección `arubanewspapers` (Amigoe di Curaçao, Arubaanse Courant), con búsqueda de texto completo. El OCR leyó «10 september» donde la página dice «30 september» (`curazao-1956`): mirar siempre la imagen.
+- **Visuales**: `guadalupe-1959`, `kourou-1977`, `philipsburg-1990` y `san-martin-2023` no tienen imagen libre del suceso. Los dos primeros solo constan en una revista con derechos y en un resumen del GEIPAN (la web dio 503; falta abrir el expediente). De las fotos del halo de 2023 no se halló ninguna con licencia libre; Commons y Openverse respondieron con límite de consultas, así que esa búsqueda no está agotada.
+- **Martinica 1965**: la tabla de tiros del proyecto HARP está en DTIC AD0666744 (archive.org `DTIC_AD0666744`) y la gráfica de vientos de esa misma noche, en AD0645284, p. 33. Las fotos de estelas de esos escaneos son ilegibles.
+- **Guadalupe 1959**: la coincidencia con el misil Jupiter AM-32 (GCAT 1959-S267) es un cálculo propio; ninguna fuente publicada la propone, por eso la ficha queda en `sin_propuesta`.
 
 ## Fuentes rotas — vías de reparación agotadas
 
