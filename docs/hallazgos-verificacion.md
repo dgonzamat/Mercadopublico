@@ -2606,3 +2606,45 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| buena-vista-serpiente-marina-1935 | omisión | MEDIA: Paxton y Shine dudan de que la cultura moldee los testimonios, y los arcos son mucho más raros en ellos que en los dibujos | no |
+| buena-vista-serpiente-marina-1935 | atribución | MEDIA: Lee explicó como marsopas varios relatos escandinavos antiguos, no las serpientes marinas con jorobas en general | no |
+| buena-vista-serpiente-marina-1935 | omisión | MEDIA: el periodista del Helena dejó la identidad sin explicar, y «devil fish» también nombraba a los pulpos | no |
+| buena-vista-serpiente-marina-1935 | ausencia | BAJA: «No hubo foto» pasa a «No se conoce» | sí |
+| buena-vista-serpiente-marina-1935 | atribución | BAJA: la copia leída era la del Tuapeka Times, no la del Evening Post | no |
+| buena-vista-serpiente-marina-1935 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| segond-monstruo-lanchas-1957 | atribución | MEDIA: la revista reproduce un boletín anterior; no era la «única versión» | no |
+| segond-monstruo-lanchas-1957 | atribución | MEDIA: la raya se «sugirió» en la zona; la ficha decía que era la opinión local | no |
+| segond-monstruo-lanchas-1957 | omisión | MEDIA: el bote de Fiyi se soltó solo y nadie vio al animal | no |
+| segond-monstruo-lanchas-1957 | atribución | MEDIA: lo del barco que se mueve de forma misteriosa es de Holder, citado por Gill | no |
+| segond-monstruo-lanchas-1957 | cifra/hora | BAJA: lo que no cedía era la cadena, por la tensión | no |
+| segond-monstruo-lanchas-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| niuafoou-apolo-12-1969 | omisión | MEDIA: la NASA no había previsto seguir con radar ni aviones la separación del módulo de servicio | no |
+| niuafoou-apolo-12-1969 | atribución | BAJA: la revista no dice que Shearer residiera en Fiyi | no |
+| niuafoou-apolo-12-1969 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| funafuti-amanecer-1997 | omisión | ALTA: el testigo dedujo de lo contado en Niutao que el suceso fue local; la ficha usaba el dato solo a favor del bólido | no |
+| funafuti-amanecer-1997 | cifra/hora | MEDIA: un bólido dura pocos segundos; 15 no «encajan» | no |
+| funafuti-amanecer-1997 | atribución | MEDIA: citas textuales de una página leída solo a través de un resumidor; pasan a paráfrasis | no |
+| funafuti-amanecer-1997 | atribución | MEDIA: lo de que nada quedó por escrito es hasta donde el testigo sabe | no |
+| funafuti-amanecer-1997 | léxico/voz | MEDIA: frase inglesa de más de 50 palabras | no |
+| funafuti-amanecer-1997 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| palaos-humanos-diminutos-2008 | atribución | MEDIA: Gallagher no negó el parentesco con Flores; dijo que los huesos informan poco de él | no |
+| palaos-humanos-diminutos-2008 | atribución | MEDIA: la advertencia de los autores se refiere al cerebro y las proporciones | no |
+| palaos-humanos-diminutos-2008 | atribución | MEDIA: el primer artículo no daba por ausentes los mariscos; hablaba de restos de animales asociados | no |
+| palaos-humanos-diminutos-2008 | atribución | BAJA: la frase de los hobbits es el subtítulo del comentario | no |
+| palaos-humanos-diminutos-2008 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| punae-samoa-1984 | clasificación | ALTA: ninguna fuente nombra qué otra ave pudo ser; la clase pasa de ordinaria a sin determinar (segundo lector conforme tras releer Notornis y el informe de 2012) | no |
+| punae-samoa-1984 | atribución | MEDIA: solo uno de los dos observadores firma el artículo | no |
+| punae-samoa-1984 | atribución | MEDIA: el plumaje oscuro lo describen Hartlaub y Finsch, no Kubary | no |
+| punae-samoa-1984 | atribución | MEDIA: el informe de 2012 no atribuye a esas amenazas la desaparición de la puna'e | no |
+| punae-samoa-1984 | cifra/hora | MEDIA: las madrigueras medían tres o cuatro pies | no |
+| punae-samoa-1984 | ausencia | BAJA: «No hubo fotos» pasa a «No mencionaron fotos» | sí |
+| punae-samoa-1984 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| sakteng-pelo-2022 | omisión | MEDIA: faltaba que el pelo de 2001 se emparentó con un oso polar antiguo y que otros lo atribuyeron a un oso pardo | no |
+| sakteng-pelo-2022 | atribución | MEDIA: que el santuario se creó en parte para el migoi lo dice la prensa, no el texto oficial | no |
+| sakteng-pelo-2022 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mondulkiri-drones-2023 | omisión | ALTA: Hun Sen dijo que la aeronave de las redes sociales era un avión comercial | no |
+| mondulkiri-drones-2023 | omisión | ALTA: Hun Sen dijo que creía que los drones no venían de Vietnam | no |
+| mondulkiri-drones-2023 | omisión | MEDIA: dijo ya el 29 de junio que la noche anterior no hubo incursiones | no |
+| mondulkiri-drones-2023 | atribución | BAJA: la traducción del gobierno se declara «no oficial» | no |
+| mondulkiri-drones-2023 | cifra/hora | BAJA: se retiró la mayoría de las tropas, no todas | no |
+| mondulkiri-drones-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

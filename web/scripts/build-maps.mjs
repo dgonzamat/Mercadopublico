@@ -57,13 +57,13 @@ const near = (bbox, lat, lng, padDeg) => {
 const geoSrc = fs.readFileSync(path.join(ROOT, "lib/i18n-geo.ts"), "utf8");
 const EN_TO_ES = { "United States of America": "Estados Unidos", "Dem. Rep. Congo": "R. D. del Congo",
   // Vecinos sin ficha propia, que no están en i18n-geo y salían en inglés (31 dic 2026).
-  Jordan: "Jordania", Azerbaijan: "Azerbaiyán", Belarus: "Bielorrusia", Cameroon: "Camerún", Croatia: "Croacia", Slovenia: "Eslovenia", Slovakia: "Eslovaquia", Czechia: "Chequia", Lithuania: "Lituania", Latvia: "Letonia", Turkmenistan: "Turkmenistán", Tajikistan: "Tayikistán", Kyrgyzstan: "Kirguistán", Qatar: "Catar", "S. Sudan": "Sudán del Sur", "W. Sahara": "Sahara Occidental", "Bosnia and Herz.": "Bosnia y Herz.", "Dominican Rep.": "Rep. Dominicana", "Central African Rep.": "Rep. Centroafricana", "Côte d'Ivoire": "Costa de Marfil", "Eq. Guinea": "Guinea Ecuatorial", Gabon: "Gabón", Botswana: "Botsuana", Cambodia: "Camboya", Macedonia: "Macedonia del Norte" };
+  Jordan: "Jordania", Azerbaijan: "Azerbaiyán", Belarus: "Bielorrusia", Cameroon: "Camerún", Croatia: "Croacia", Slovenia: "Eslovenia", Slovakia: "Eslovaquia", Czechia: "Chequia", Lithuania: "Lituania", Latvia: "Letonia", Turkmenistan: "Turkmenistán", Tajikistan: "Tayikistán", Kyrgyzstan: "Kirguistán", Qatar: "Catar", "S. Sudan": "Sudán del Sur", "W. Sahara": "Sahara Occidental", "Bosnia and Herz.": "Bosnia y Herz.", "Dominican Rep.": "Rep. Dominicana", "Central African Rep.": "Rep. Centroafricana", "Côte d'Ivoire": "Costa de Marfil", "Eq. Guinea": "Guinea Ecuatorial", Gabon: "Gabón", Botswana: "Botsuana", Cambodia: "Camboya", Macedonia: "Macedonia del Norte", "Solomon Is.": "Islas Salomón" };
 for (const m of geoSrc.matchAll(/^\s*(?:"([^"]+)"|([\p{L} .]+)):\s*"([^"]+)",/gmu)) EN_TO_ES[m[3]] ??= m[1] ?? m[2];
 if (Object.keys(EN_TO_ES).length < 50) {
   console.error("build-maps: el diccionario de países de lib/i18n-geo.ts rindió menos de 50 entradas");
   process.exit(1);
 }
-const EN_NAME = { "United States of America": "United States", "Dem. Rep. Congo": "DR Congo" };
+const EN_NAME = { "United States of America": "United States", "Dem. Rep. Congo": "DR Congo", "Solomon Is.": "Solomon Islands" };
 
 const casesDir = path.join(ROOT, "data/cases");
 const cases = fs.readdirSync(casesDir).filter((f) => f.endsWith(".json"))

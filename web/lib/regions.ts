@@ -64,7 +64,7 @@ const COUNTRY_REGION: Record<string, Region> = {
   PL: "europa", CH: "europa", AT: "europa", DK: "europa", FI: "europa", GG: "europa",
   GR: "europa", RO: "europa", UA: "europa", IS: "europa", BG: "europa", HU: "europa", RS: "europa", MD: "europa",
   // Asia (incluye Rusia/Eurasia)
-  RU: "asia", IN: "asia", NP: "asia", PK: "asia", PH: "asia", JP: "asia", CN: "asia", KR: "asia", ID: "asia", TH: "asia",
+  RU: "asia", IN: "asia", NP: "asia", KH: "asia", BT: "asia", PK: "asia", PH: "asia", JP: "asia", CN: "asia", KR: "asia", ID: "asia", TH: "asia",
   SU: "asia", KZ: "asia", AF: "asia", VN: "asia", MY: "asia", KP: "asia", TW: "asia", LA: "asia", MM: "asia", BN: "asia", HK: "asia", UZ: "asia", BD: "asia", GE: "asia",
   // Medio Oriente
   IR: "medio-oriente", TR: "medio-oriente", IL: "medio-oriente", SA: "medio-oriente",
@@ -74,7 +74,8 @@ const COUNTRY_REGION: Record<string, Region> = {
   LB: "medio-oriente",
   CY: "medio-oriente",
   // Oceanía
-  AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania",
+  AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania", SB: "oceania", PW: "oceania",
+  WS: "oceania", TO: "oceania", TV: "oceania", VU: "oceania",
   // África
   DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa",
   TZ: "africa", MG: "africa", SO: "africa", RW: "africa",

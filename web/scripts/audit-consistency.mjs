@@ -518,6 +518,11 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "buena-vista-serpiente-marina-1935": "la revista no publicó imagen del animal; la ficha enlaza la carta (tanda 38, 1 ene 2027)",
+  "segond-monstruo-lanchas-1957": "nadie vio al animal y la revista no publicó imagen; la página tiene derechos (tanda 38, 1 ene 2027)",
+  "funafuti-amanecer-1997": "un solo informe escrito, sin fotos ni dibujos (tanda 38, 1 ene 2027)",
+  "sakteng-pelo-2022": "no se conoce foto publicada del pelo; las del viaje (Live Science, BBC) tienen derechos (tanda 38, 1 ene 2027)",
+  "mondulkiri-drones-2023": "el único video es de Fresh News, con derechos (tanda 38, 1 ene 2027)",
   "arun-huellas-yeti-1972": "la única foto hallada es la de McNeely en Oryx (Cambridge), con derechos (22 dic 2026)",
   "bluff-creek-huellas-1958": "la foto de Crew con el molde (Humboldt Times) y las de las huellas tienen derechos; barrido del 24 dic 2026",
   "bodmin-bestia-1995": "el informe del MAFF lleva logotipo y escudo excluidos de la licencia abierta, su figura 3 usa fotos con derechos y las del cráneo son de prensa (23 dic 2026)",
