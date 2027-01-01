@@ -2606,3 +2606,26 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| antigua-corredora-1965 | cifra/hora | MEDIA: la serpiente había desaparecido de la isla grande, pero los vecinos la veían en islotes hasta los años setenta | no |
+| antigua-corredora-1965 | omisión | MEDIA: la caída a unas 400 se achaca sobre todo al cambio climático, según CEPF; la ficha no lo decía | no |
+| antigua-corredora-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| dominica-diablotin-2015 | clasificación | MEDIA: el informe no une ninguno de los ocho avistamientos a una señal de radar concreta; tier S a A (regla 1), propuesto por el verificador y comprobado por el orquestador | no |
+| dominica-diablotin-2015 | omisión | MEDIA: la empresa que analizó las grabaciones advirtió que el radar no identifica la especie por sí solo; la búsqueda de 2023 limita el tamaño de la población | no |
+| dominica-diablotin-2015 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| granada-gairy-1975 | omisión | ALTA: Gairy contó en 1978 un segundo avistamiento desde un hotel, y la prensa da la hora del primero | no |
+| granada-gairy-1975 | cifra/hora | MEDIA: la otra versión de la fecha (tres años antes de noviembre de 1978) lleva también a 1975 | no |
+| granada-gairy-1975 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| conyers-san-cristobal-2023 | atribución | ALTA: la policía recogió «items of evidential value», no piezas del objeto; afectaba al título | no |
+| conyers-san-cristobal-2023 | cifra/hora | MEDIA: nueve de las once caídas del catálogo no llevan hora ni lugar, así que no se descartan; faltaba el regreso de la etapa y la cofia del Falcon 9 | no |
+| conyers-san-cristobal-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| santa-lucia-la-cosa-1994 | omisión | ALTA: Stearns hablaba de una especie nueva y la clase lo callaba | no |
+| santa-lucia-la-cosa-1994 | atribución | MEDIA: los científicos solo llegaron a «anélido»; la familia la da Stearns | no |
+| santa-lucia-la-cosa-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mauren-ufo-2017 | ausencia | MEDIA: el diario no dice si alguien respondió o creyó la broma; la ficha lo daba por sabido | no |
+| mauren-ufo-2017 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| monaco-1954 | atribución | ALTA: «Visiaero» es casi seguro Vistaero, un hotel que existía desde 1920; la ficha decía que el nombre era posterior | no |
+| monaco-1954 | clasificación | MEDIA: lugar y rumbo no encajan con el meteoro; la causa ordinaria baja de 0,88 a 0,85, propuesto por el verificador y comprobado por el orquestador | no |
+| monaco-1954 | atribución | El verificador citó una guía de 1930 que no se pudo abrir; se sustituyó por la historia del hotel en Archistorm | no |
+| monaco-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-marino-2017 | omisión | MEDIA: la revista abre el reportaje con una imagen de discos sobre la torre sin decir que es un montaje; los organizadores también descartaban farolillos | no |
+| san-marino-2017 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

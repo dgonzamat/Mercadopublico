@@ -212,6 +212,8 @@ Siguiendo la regla de que ningún documento tiene ficha propia, estos documentos
 
 40 candidatos: 35 en la tabla principal y 5 en la ampliación. Por categoría: homínido 10, criatura acuática/lacustre 9, cadáver/«globster» 5, felino fuera de rango 5, cuerpo o momia presentada como no humana 4, animal extinto supuestamente vivo 3, cánido/«chupacabras» 2, gigante/homínido 1, otra 1 (jenglot). Por tier estimado: S 6 (provisionales), A 21, B 13. Fuente verificada: sí 21, parcial 9, no 10. Descartados: 23 entradas (28 candidatos).
 
+**Tanda 39 (1 ene 2027)**: tres fichas de países sin ficha, fuera de la tabla: `antigua-corredora-1965` (1000, S), `dominica-diablotin-2015` (1001, A) y `santa-lucia-la-cosa-1994` (1004, B).
+
 ## Huecos
 
 - **Cánidos/«chupacabras»**: el hueco más grande. No se halló ningún documento oficial de Puerto Rico 1995 ni de Chile 2000; el ADN de Cuero 2007 existe pero su comunicado está caído.

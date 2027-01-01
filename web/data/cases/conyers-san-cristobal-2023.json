@@ -1,0 +1,125 @@
+{
+ "id": "conyers-san-cristobal-2023",
+ "num": 1003,
+ "name": "Conyers · la policía investiga un objeto caído del cielo",
+ "name_en": "Conyers · police investigate an object that fell from the sky",
+ "seoTitle": "Conyers, San Cristóbal (2023): el objeto caído del cielo",
+ "seoTitle_en": "Conyers, St. Kitts (2023): the object that fell from the sky",
+ "seoDescription": "El 15 de julio de 2023 cayó un objeto en Conyers, en la isla de San Cristóbal. La policía recogió indicios y no se conoce que dijera qué eran.",
+ "seoDescription_en": "On July 15, 2023, an object came down in Conyers, on the island of St. Kitts. Police collected items, and there is no known statement of what they were.",
+ "year_start": 2023,
+ "country": "KN",
+ "country_name": "San Cristóbal y Nieves",
+ "flag": "🇰🇳",
+ "location": {
+  "lat": 17.333,
+  "lng": -62.82,
+  "place": "Conyers, isla de San Cristóbal (San Cristóbal y Nieves)",
+  "place_en": "Conyers, island of St. Kitts (Saint Kitts and Nevis)",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.8,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.14
+ },
+ "probability": 16,
+ "summary": "Un objeto no identificado cayó del cielo la noche del 15 de julio de 2023, entre las 9 y las 11, en Conyers, un pueblo de la isla caribeña de San Cristóbal, según los avisos que recibió la policía. La unidad forense de la policía examinó el lugar y recogió posibles indicios. El comunicado oficial, publicado al día siguiente, no dice qué eran, cómo era el objeto ni quién lo vio, y prometió informar de los avances. No se conoce un resultado publicado. Ninguna caída con hora y posición en el catálogo de satélites consultado coincide con el suceso, y la lista de meteoros de la NASA tampoco recoge ninguno a esa hora.",
+ "summary_en": "An unidentified object fell from the sky on the night of July 15, 2023, between 9 and 11 p.m., in Conyers, a village on the Caribbean island of St. Kitts, according to reports that reached the police. The police crime scene unit examined the spot and took items away. The official statement, published the next day, does not say what they were, what the object looked like or who saw it, and it promised updates. No result is known to have been published. No re-entry with a time and position in the satellite catalog consulted matches the event, and NASA's meteor list shows none at that hour.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "Conyers es un pueblo de la costa oeste de San Cristóbal, la mayor de las dos islas de la Federación de San Cristóbal y Nieves. Está entre las localidades de Middle Island y Half Way Tree.\n\nEl sábado 15 de julio de 2023, entre las 9 y las 11 de la noche, algo cayó allí, según los avisos que recibió la policía. El comunicado oficial lo describe con una sola frase: «un objeto no identificado que cayó del cielo y aterrizó en Conyers». No dice si era grande o pequeño, si ardía, si hizo ruido o si dañó algo. Tampoco cuántas personas avisaron, ni si vieron la caída o encontraron después el objeto en el suelo.\n\nAcudió la unidad que examina las escenas de delitos de la Real Policía de San Cristóbal y Nieves. Según el mismo texto, los agentes investigaron el lugar y «recogieron algunos elementos de valor probatorio», la fórmula habitual para lo que puede servir como indicio. No se publicaron fotos ni una lista de lo recogido.\n\nEl servicio de información del Gobierno difundió la nota la tarde del domingo 16. Terminaba con una promesa: la investigación seguía abierta y se informaría al público «a medida que avance». La policía pidió además que llamara quien supiera algo, según la versión que publicaron varios medios.\n\nLa noticia corrió por el Caribe en dos días, sin añadir datos. El diario digital St Vincent Times repitió el comunicado el lunes 17. El beliceño Breaking Belize News lo hizo el martes 18 y, en el texto, situó por error la caída en Santa Lucía, otra isla; la ilustró con una foto genérica de nubes.\n\nDespués, silencio. Una búsqueda en la página del servicio de información, hecha en enero de 2027, solo devuelve la nota original. En las emisoras WINN FM y ZIZ, y en los periódicos St Kitts Nevis Observer y Times Caribbean, la misma búsqueda no encuentra ninguna noticia sobre el objeto. Queda por ver si la policía llegó a una conclusión y no la difundió, o si la dio por otra vía, como sus redes sociales.",
+ "whatHappened_en": "Conyers is a village on the west coast of St. Kitts, the larger of the two islands of the Federation of Saint Kitts and Nevis. It lies between the villages of Middle Island and Half Way Tree.\n\nOn Saturday, July 15, 2023, between 9 and 11 p.m., something came down there, according to the reports that reached the police. The official statement describes it in a single phrase: \"an unidentified object that fell from the sky and landed in Conyer's.\" It does not say whether it was large or small, whether it was burning, whether it made a noise or whether it damaged anything. Nor does it say how many people called, or whether they saw it fall or found it on the ground afterward.\n\nThe Crime Scene Unit of the Royal St. Christopher and Nevis Police Force went to the village. The officers, the same text says, \"investigated the scene and collected some items of evidential value,\" the usual wording for anything that may serve as evidence. No photographs were published, and no list of what was taken.\n\nThe government information service released the statement on the afternoon of Sunday, July 16. It ended with a promise: the investigation was ongoing and the public would be \"kept appropriately updated as it progresses.\" The police also asked anyone who knew something to call, according to the version carried by several news outlets.\n\nThe story traveled around the Caribbean in two days without gaining any facts. The St Vincent Times website repeated the statement on Monday, July 17. Breaking Belize News did so on Tuesday, July 18, and in its text mistakenly placed the fall in St. Lucia, a different island; it illustrated the story with a stock photo of clouds.\n\nThen, silence. A search of the information service's website in January 2027 returns only the original statement. On the websites of the broadcasters WINN FM and ZIZ, and of the newspapers St Kitts Nevis Observer and Times Caribbean, the same search finds no story about the object. It remains to be seen whether the police reached a conclusion and did not release it, or gave it through another channel, such as social media.",
+ "whyMatters": "Casi todos los avisos de objetos en el cielo dejan solo un relato. En Conyers la policía recogió algo en el lugar. No aclaró si era parte del objeto, pero saber qué era ayudaría mucho a cerrar el caso. Falta el resultado del examen. El comunicado tampoco da los detalles que permitirían suplirlo: el peso, el material, el color o el estado en que estaba lo que cayó.\n\nLo primero que se comprueba con un objeto caído es si venía del espacio. El catálogo del astrónomo Jonathan McDowell fecha el 15 y el 16 de julio de 2023 la caída de once objetos que estaban en órbita. De las dos que tienen hora y posición, ninguna sirve: un satélite Starlink y la etapa superior de un cohete Falcon 9 cayeron horas después en el sur del océano Índico. Las otras nueve son satélites pequeños, de 50 kilos como mucho, y fragmentos catalogados como basura espacial. Como no llevan hora, el catálogo no permite relacionarlas con la isla ni descartarlas del todo.\n\nEsa misma noche salió un cohete Falcon 9 de Cabo Cañaveral, en Florida, y es fácil pensar en él. Pero despegó a las 11:50 de la noche, hora de San Cristóbal, cincuenta minutos después del final del intervalo que dio la policía. La lista de bólidos, o meteoros muy brillantes, que la NASA elabora con los satélites meteorológicos no recoge ninguno entre las 9 y las 11 en toda la zona que vigilan, que incluye América. Uno menos brillante podría no figurar.\n\nQueda lo más corriente: un globo, un dron, una bengala, un cohete de fiesta o una pieza de avión. Ninguna fuente nombra una de esas causas, así que son solo posibilidades. El comunicado usa «no identificado» en su sentido literal, el de algo que la policía aún no sabía qué era al día siguiente, y no sugiere nada más.",
+ "whyMatters_en": "Most reports of objects in the sky leave only a story. In Conyers the police collected something at the scene. They did not say whether it was part of the object, but knowing what it was would go a long way toward closing the case. The result of the examination is missing. Nor does the statement give the details that could make up for it: the weight, the material, the color or the condition of whatever fell.\n\nThe first thing to check with a fallen object is whether it came from space. The catalog kept by the astronomer Jonathan McDowell lists eleven objects that fell from orbit on July 15 and 16, 2023. Of the two that carry a time and a position, neither works: a Starlink satellite and the upper stage of a Falcon 9 rocket came down hours later over the southern Indian Ocean. The other nine are small satellites, 110 pounds at most, and fragments cataloged as space debris. Because they carry no time, the catalog can neither link them to the island nor rule them out completely.\n\nA Falcon 9 rocket left Cape Canaveral, Florida, that same night, and it is an easy suspect. But it lifted off at 11:50 p.m. St. Kitts time, fifty minutes after the end of the interval given by the police. The list of bolides, or very bright meteors, that NASA compiles from weather satellites shows none between 9 and 11 p.m. anywhere in the area they watch, which includes the Americas. A fainter one might not be listed.\n\nThat leaves the most ordinary things: a balloon, a drone, a flare, a firework or a part from an airplane. No source names any of these causes, so they are only possibilities. The statement uses \"unidentified\" in its literal sense, something the police had not yet identified the next day, and it suggests nothing more.",
+ "evidence": [
+  "Comunicado del servicio de información del Gobierno, 16 de julio de 2023: avisos de «an unidentified object that fell from the sky» («un objeto no identificado que cayó del cielo») en Conyers, la noche anterior entre las 9 y las 11.",
+  "El mismo comunicado: la unidad forense de la policía examinó el lugar y recogió «some items of evidential value» («algunos elementos de valor probatorio»). No describe el objeto ni identifica a los testigos.",
+  "Catálogo general de objetos espaciales de Jonathan McDowell: once caídas desde la órbita fechadas el 15 y el 16 de julio de 2023; las dos con hora y posición, en el sur del océano Índico, a las 15:31 y hacia las 06:09 (hora universal) del día 16.",
+  "Registro de lanzamientos del mismo catálogo: el Falcon 9 de Cabo Cañaveral despegó a las 03:50, hora universal, del 16 de julio, las 11:50 de la noche del 15 en San Cristóbal.",
+  "Lista de bólidos de la NASA a partir de los satélites GOES: ninguno entre la 01:00 y las 03:00, hora universal, del 16 de julio, que es el intervalo del comunicado. El siguiente fue a las 04:18, frente a Brasil."
+ ],
+ "evidence_en": [
+  "Statement from the government information service, July 16, 2023: reports of \"an unidentified object that fell from the sky\" in Conyers the previous evening, between 9 and 11 p.m.",
+  "The same statement: the police Crime Scene Unit examined the spot and collected \"some items of evidential value.\" It does not describe the object or identify the witnesses.",
+  "Jonathan McDowell's General Catalog of Artificial Space Objects: eleven falls from orbit dated July 15 and 16, 2023; the two with a time and a position were over the southern Indian Ocean, at 15:31 and about 06:09 Universal Time on July 16.",
+  "The launch log of the same catalog: the Falcon 9 from Cape Canaveral lifted off at 03:50 Universal Time on July 16, which was 11:50 p.m. on July 15 in St. Kitts.",
+  "NASA's bolide list from the GOES satellites: none between 01:00 and 03:00 Universal Time on July 16, the interval in the statement. The next one came at 04:18, off Brazil."
+ ],
+ "sources": [
+  {
+   "name": "Servicio de Información de San Cristóbal y Nieves (SKNIS), «Police Investigate Unidentified Object Landing in Conyer's, St. Kitts» (16 jul 2023)",
+   "name_en": "St. Kitts and Nevis Information Service (SKNIS), \"Police Investigate Unidentified Object Landing in Conyer's, St. Kitts\" (Jul 16, 2023)",
+   "url": "https://www.sknis.gov.kn/2023/07/16/police-investigate-unidentified-object-landing-in-conyers-st-kitts/",
+   "note": "El comunicado oficial, única fuente directa del suceso.",
+   "note_en": "The official statement, the only direct source for the event."
+  },
+  {
+   "name": "St Vincent Times, «In St. Kitts, an unidentified item falls from the sky» (17 jul 2023)",
+   "name_en": "St Vincent Times, \"In St. Kitts, an unidentified item falls from the sky\" (Jul 17, 2023)",
+   "url": "https://www.stvincenttimes.com/in-st-kitts-an-unidentified-item-falls-from-the-sky/",
+   "note": "Repite el comunicado y añade los teléfonos de la policía.",
+   "note_en": "It repeats the statement and adds the police phone numbers."
+  },
+  {
+   "name": "Breaking Belize News, «Mysterious object falls from sky in St Kitts» (18 jul 2023)",
+   "name_en": "Breaking Belize News, \"Mysterious object falls from sky in St Kitts\" (Jul 18, 2023)",
+   "url": "https://www.breakingbelizenews.com/2023/07/18/mysterious-object-falls-from-sky-in-st-kitts/",
+   "note": "Sitúa por error la caída en Santa Lucía.",
+   "note_en": "It mistakenly places the fall in St. Lucia."
+  },
+  {
+   "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+   "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+   "note": "Catálogo principal, catálogo auxiliar y registro de lanzamientos, versión del 1 de enero de 2027.",
+   "note_en": "Main catalog, auxiliary catalog and launch log, version of January 1, 2027."
+  },
+  {
+   "name": "NASA, lista de bólidos detectados por los satélites GOES",
+   "name_en": "NASA, list of bolides detected by the GOES satellites",
+   "url": "https://neo-bolide.ndc.nasa.gov/",
+   "note": "Consultada el 1 de enero de 2027 para el 15 y el 16 de julio de 2023.",
+   "note_en": "Consulted on January 1, 2027, for July 15 and 16, 2023."
+  },
+  {
+   "name": "ZIZ, recorrido de la caminata por los pueblos de la costa oeste (21 ago 2017)",
+   "name_en": "ZIZ, route of a walk through the west coast villages (Aug 21, 2017)",
+   "url": "https://zizonline.com/august-edition-of-plppm-monthly-health-walk-moves-to-constituency-number-four/",
+   "note": "Da el orden de los pueblos y sitúa Conyers entre Half Way Tree y Middle Island.",
+   "note_en": "It lists the villages in order and places Conyers between Half Way Tree and Middle Island."
+  },
+  {
+   "name": "AARO, informe anual consolidado sobre UAP del año fiscal 2025",
+   "name_en": "AARO, Fiscal Year 2025 Consolidated Annual Report on UAP",
+   "url": "https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
+   "note": "Tasa base (p. 5): la oficina resolvió 114 de 319 informes, todos como objetos corrientes, y archivó 191 por falta de datos.",
+   "note_en": "Base rate (p. 5): the office resolved 114 of 319 reports, all as ordinary objects, and archived 191 for lack of data."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente propone una causa: el comunicado solo dice que la policía recogió posibles indicios y seguía investigando. Los casos parecidos que se resuelven dan objetos corrientes: la AARO explicó así los 114 que resolvió en su informe de 2025. El archivo de otros 191 por falta de datos recuerda el límite de este caso.",
+  "en": "No source proposes a cause: the statement says only that the police collected items and were still investigating. Similar cases that get resolved turn out to be ordinary objects: AARO explained all 114 that it resolved in its 2025 report that way. The 191 others it archived for lack of data are a reminder of this case's limits.",
+  "source": "SKNIS (16 jul 2023) · AARO, informe anual del año fiscal 2025, p. 5, tasa base",
+  "source_en": "SKNIS (Jul 16, 2023) · AARO, Fiscal Year 2025 annual report, p. 5, base rate"
+ },
+ "evidenceReviewed": "2027-01-01",
+ "documents": [
+  {
+   "src": "/pursue/conyers-san-cristobal-2023-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · los agentes revisan el lugar de Conyers donde avisaron que cayó el objeto",
+   "title_en": "Recreation · officers examine the spot in Conyers where the object was reported to have fallen",
+   "description": "La policía no publicó fotos ni describió lo que recogió, así que el objeto no se dibuja. El lugar, la hora de la inspección y los agentes son supuestos.",
+   "description_en": "The police released no photos and did not describe what they collected, so the object is not drawn. The setting, the time of the inspection and the officers are assumed.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
+}

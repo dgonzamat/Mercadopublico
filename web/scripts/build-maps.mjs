@@ -297,7 +297,11 @@ function wideMap(c, locale) {
   };
   const taken = [{ x0: W - 96, x1: W, y0: 0, y1: 96 }, { x0: 0, x1: 16 + barPx + 30, y0: H - 40, y1: H }];
   const title = locale === "es" ? region.name : region.name_en;
-  const [mx, my] = p.centroid(shapes.length ? fc : { type: "Point", coordinates: [lng, lat] });
+  const [cx, cy] = p.centroid(shapes.length ? fc : { type: "Point", coordinates: [lng, lat] });
+  // Una isla o un país diminuto queda debajo de su propio rótulo: se rodea y el nombre sube.
+  const [[bx0, by0], [bx1, by1]] = shapes.length ? p.bounds(fc) : [[0, 0], [W, H]];
+  const ring = Math.max(bx1 - bx0, by1 - by0) < 40 ? Math.max(bx1 - bx0, by1 - by0) / 2 + 12 : 0;
+  const [mx, my] = [cx, ring ? cy - ring - 12 : cy];
   taken.push(box(title, mx, my + 5, 15));
   const texts = [];
   const put = (f, name, size, min) => {
@@ -328,6 +332,7 @@ ${shapes.length ? `<path d="${compact(shapes.map((f) => coarsePath(proj, 1)(f)).
 <path d="${compact(bordD)}" fill="none" stroke="${C.muted}" stroke-width="0.6" stroke-dasharray="3 2"/>
 ${usa ? `<path d="${compact(p(usStateLines))}" fill="none" stroke="${C.muted}" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.8"/>` : ""}
 ${texts.map((l) => `<text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="middle" ${FONT} font-size="${l.size}" letter-spacing="1.2" fill="${C.muted}">${esc(l.name.toUpperCase())}</text>`).join("")}
+${ring ? `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${ring.toFixed(1)}" fill="none" stroke="${C.accent}" stroke-width="1.5" stroke-dasharray="4 3"/>` : ""}
 <text x="${mx.toFixed(1)}" y="${(my + 5).toFixed(1)}" text-anchor="middle" ${FONT} font-size="15" font-weight="600" fill="${C.text}" stroke="${C.bg}" stroke-width="3" paint-order="stroke">${esc(title)}</text>
 <g transform="translate(16 ${H - 22})" ${FONT} font-size="11" fill="${C.text}">
 <rect width="${barPx.toFixed(1)}" height="4" fill="${C.text}"/>

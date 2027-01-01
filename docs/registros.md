@@ -289,6 +289,16 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Greenwich 1882**: la p. 318 del artículo de Capron se añadió al extracto desde la copia de Zenodo (registro 1431163).
 - **Moha-moha 1890**: las cartas de *Land and Water* (1891), Gould y Heuvelmans no se han visto en original; se citan por France (2017).
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 39, Caribe y microestados (1 ene 2027)
+
+- **Conyers 2023**: el comunicado de SKNIS no lleva fotos; Breaking Belize News usó una genérica de nubes. Loop News no abre desde la nube y no se consultó. Ni CNEOS ni el GCAT de McDowell dan una caída con hora y lugar que coincida.
+- **La Cosa de Santa Lucía 1994**: las únicas fotos son de Walt Stearns, con derechos. Commons solo tiene *Eunice aphroditois* del Indo-Pacífico, que es otra especie.
+- **Mauren 2017**: la imagen está en eLiechtensteinensia (Volksblatt, 1 abr 2017, p. 2) sin licencia clara; no se aloja.
+- **Mónaco 1954**: la noticia de *Le Patriote* se conoce por la transcripción de Gross; no se vio el original. La guía *The Hand-Me-Down* (1930), que citaría el Vistaero, no abrió en Google Books.
+- **San Marino 2017**: las fotos de Balella y Tomasella están en *UFO International Magazine* 51, con derechos. No se hallaron los videos.
+- **Granada 1975**: las actas de la ONU se bajan con `https://documents.un.org/api/symbol/access?s=<signatura>&l=en&t=pdf`; `undocs.org` devuelve HTML.
+- **eLiechtensteinensia**: búsqueda con `POST /viewer/api/v1/index/query` y texto de cada página en `/records/{pi}/pages/{n}/text`.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
