@@ -1,0 +1,81 @@
+{
+ "xemxija-1989": {
+  "title": "Recreación · La mancha en forma de rombo sobre la bahía de Xemxija",
+  "title_en": "Recreation · The diamond-shaped mark over Xemxija Bay",
+  "description": "La foto original no se reproduce aquí. El lugar exacto y el tamaño de la mancha son aproximados; la foto de base es de 2017.",
+  "description_en": "The original photo is not reproduced here. The exact spot and the size of the mark are approximate; the base photo is from 2017.",
+  "base": {
+   "autor": "Continentaleurope",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Xemxija_and_Wardija_08.jpg"
+  },
+  "jpg": "xemxija-1989.jpg"
+ },
+ "andorra-enclar-1967": {
+  "title": "Recreación · El 20 de junio, con prismáticos y telescopio: la lámina y las cuatro bolas",
+  "title_en": "Recreation · 20 June, with binoculars and telescopes: the sheet and the four balls",
+  "description": "Junta lo que se veía a simple vista con el detalle que Ros describió por el telescopio. La foto de base es de 2012, desde otro punto de la ciudad.",
+  "description_en": "It combines the naked-eye scene with the detail Ros described through the telescope. The base photo is from 2012, taken from another point in the city.",
+  "base": {
+   "autor": "Tiia Monto",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Andorra_la_Vella_-_mountain.jpg"
+  },
+  "jpg": "andorra-enclar-1967.jpg"
+ },
+ "seman-2007": {
+  "title": "Recreación · Los dos guardacostas y la luz quieta sobre el mar",
+  "title_en": "Recreation · The two coast guards and the motionless light over the sea",
+  "description": "El mar y el cielo salen de una foto del sur del Adriático tomada en 2022. La playa y la ropa son una suposición.",
+  "description_en": "The sea and sky come from a 2022 photo of the southern Adriatic. The beach and the clothing are assumed.",
+  "base": {
+   "autor": "Calistemon",
+   "licencia": "CC BY-SA 4.0",
+   "file": "MSC_Fantasia_in_the_southern_Adriatic_Sea,_just_after_sunset,_September_2022_01.jpg"
+  },
+  "jpg": "seman-2007.jpg"
+ },
+ "karbinci-2012": {
+  "title": "Recreación · La figura del campo de Karbinci vista desde el parapente",
+  "title_en": "Recreation · The Karbinci field figure seen from the paramotor",
+  "description": "Hecha según el video de Saiti, que no se reproduce aquí. La foto de base muestra campos de Serbia en 2011.",
+  "description_en": "Based on Saiti’s video, which is not reproduced here. The base photo shows fields in Serbia in 2011.",
+  "base": {
+   "autor": "Hansueli Krapf",
+   "licencia": "CC BY-SA 3.0",
+   "file": "2011-08-17_13-24-50_Serbia_Popinci.jpg"
+  },
+  "jpg": "karbinci-2012.jpg"
+ },
+ "luxemburgo-1986": {
+  "title": "Recreación · Los techadores de Wiltz y el objeto con su fila de fragmentos",
+  "title_en": "Recreation · The Wiltz roofers and the object with its line of fragments",
+  "description": "El tejado es una suposición y solo aparecen tres de los seis techadores. La foto de base es de Wiltz en 2019.",
+  "description_en": "The roof is assumed, and only three of the six roofers appear. The base photo shows Wiltz in 2019.",
+  "base": {
+   "autor": "Smiley.toerist",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Wiltz_Station_2019_2.jpg"
+  },
+  "jpg": "luxemburgo-1986.jpg"
+ },
+ "gornji-lajici-2007": {
+  "title": "Recreación · La piedra en el patio, según el relato de Radivoje Lajić",
+  "title_en": "Recreation · The stone in the yard, as told by Radivoje Lajić",
+  "description": "La piedra se ve más grande de lo que era: pesaba unos 300 gramos. La casa es una suposición y la tormenta sale de una foto tomada en Alemania en 2010.",
+  "description_en": "The stone looks larger than it was: it weighed about 300 grams. The house is assumed, and the storm comes from a photo taken in Germany in 2010.",
+  "base": {
+   "autor": "Mathias Krumbholz",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Lightning_Pritzerbe_01_(MK).jpg"
+  },
+  "jpg": "gornji-lajici-2007.jpg"
+ },
+ "logoisk-2006": {
+  "title": "Recreación · Los vecinos de Sovdenevichi y los dos anillos de luces",
+  "title_en": "Recreation · Sovdenevichi residents and the two rings of lights",
+  "description": "Sigue los relatos que recogió Ufokom. Las casas y las personas son una suposición.",
+  "description_en": "It follows the accounts collected by Ufokom. The houses and the people are assumed.",
+  "jpg": "logoisk-2006.jpg"
+ }
+}

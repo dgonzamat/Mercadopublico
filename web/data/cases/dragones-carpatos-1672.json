@@ -1,0 +1,160 @@
+{
+  "id": "dragones-carpatos-1672",
+  "num": 980,
+  "name": "Dragones de los Cárpatos · un médico dio a conocer sus huesos",
+  "name_en": "Carpathian dragons · a physician made their bones known",
+  "seoTitle": "Dragones de los Cárpatos: eran osos de las cavernas",
+  "seoTitle_en": "The Carpathian dragons were cave bears",
+  "seoDescription": "En 1672 un médico describió huesos de dragón sacados de cuevas de la actual Eslovaquia. Rosenmüller y Cuvier mostraron que eran de oso de las cavernas.",
+  "seoDescription_en": "In 1672 a physician described dragon bones from caves in present-day Slovakia. Rosenmüller and Cuvier showed that they belonged to cave bears.",
+  "year_start": 1672,
+  "country": "SK",
+  "country_name": "Eslovaquia",
+  "flag": "🇸🇰",
+  "location": {
+    "lat": 49.3834,
+    "lng": 20.4493,
+    "place": "Cueva junto a Lechnica (hoy Aksamitka, Haligovce), Eslovaquia",
+    "place_en": "Cave near Lechnica (now Aksamitka, Haligovce), Slovakia",
+    "precision": "approx"
+  },
+  "tier": "S",
+  "probability": 2,
+  "posteriorCripto": {
+    "ordinaria": 0.98,
+    "fraude": 0,
+    "no_catalogada": 0.01,
+    "extraterrestre": 0,
+    "interdimensional": 0,
+    "indet": 0.01
+  },
+  "cryptidClass": "ordinaria",
+  "cryptid": "dragon-carpatos",
+  "classBasis": {
+    "es": "Georges Cuvier (1823) escribió que todos los huesos de estas cuevas representados por los autores son «del género del oso» y de la especie que llamó gran oso de las cavernas. En las láminas de Hain reconoció, entre otras piezas, húmeros y parte de un cráneo. Johann Christian Rosenmüller ya había visto en ellas, en 1795, al mismo animal de otras cuevas europeas, un oso. Los dos trabajaron sobre los grabados, no con los huesos. Las dos garras publicadas después por Vollgnad son, según Cuvier, de un gran felino. La clase cubre los huesos de las cuevas. De los dragones voladores de Transilvania, Vollgnad menciona una cabeza y un hueso, pero no se conoce ningún examen de esos restos.",
+    "en": "Georges Cuvier (1823) wrote that all the bones from these caves pictured by earlier authors belong to \"the genus of the bear\" and to the species he called the great cave bear. In Hain's plates he recognized, among other pieces, humeri and part of a skull. In 1795 Johann Christian Rosenmüller had already seen in them the same animal found in other European caves, a bear. Both worked from the engravings, not the bones. The two claws later published by Vollgnad belong, according to Cuvier, to a big cat. The classification covers the bones from the caves. Vollgnad mentions a head and a bone from the flying dragons of Transylvania, but there is no known examination of those remains.",
+    "source": "Georges Cuvier, «Recherches sur les ossemens fossiles», nueva ed., vol. 4, París, 1823, pp. 294 y 340-341",
+    "source_en": "Georges Cuvier, \"Recherches sur les ossemens fossiles,\" new ed., vol. 4, Paris, 1823, pp. 294 and 340-341",
+    "url": "https://archive.org/details/recherchessurle06cuvigoog"
+  },
+  "summary": "En 1672, el médico Johann Paterson Hain envió a Breslavia huesos que un campesino sacaba de una cueva cercana al río Dunajec, en la actual Eslovaquia. Estaba convencido de que eran de dragón. Una sociedad científica alemana publicó sus cartas con dos láminas de los huesos. Esos grabados permitieron corregirlo: en 1795 el anatomista Johann Christian Rosenmüller reconoció en ellos al oso que había estudiado en otras cuevas, y en 1823 Georges Cuvier lo confirmó. Eran restos del oso de las cavernas, una especie extinguida.",
+  "summary_en": "In 1672 the physician Johann Paterson Hain sent to Breslau bones that a peasant had been taking from a cave near the Dunajec River, in present-day Slovakia. He was convinced they came from dragons. A German scientific society published his letters with two plates of the bones. Those engravings made it possible to correct him: in 1795 the anatomist Johann Christian Rosenmüller recognized in them the bear he had studied from other caves, and in 1823 Georges Cuvier confirmed it. They were remains of the cave bear, an extinct species.",
+  "patterns": [],
+  "category": "cryptid",
+  "epistemicStatus": "documented",
+  "whatHappened": "Johann Paterson Hain ejercía la medicina en Eperjes, la actual Prešov, en el este de Eslovaquia, que entonces pertenecía al reino de Hungría. Se escribía con médicos de Breslavia, hoy Wrocław, que reunían observaciones curiosas para la Academia Naturae Curiosorum, una sociedad científica alemana. El 2 de diciembre de 1671 les aseguró que sobre la existencia de los dragones «no hay que dudar nada».\n\nSu prueba eran unos huesos. Un campesino los sacaba de una cueva «profundísima y larguísima», cerca de un monasterio de cartujos junto al río Dunajec. Los encontraba cubiertos de leche de luna, una pasta mineral blanca y blanda, y los vendía rotos como remedio contra la epilepsia. También había llevado a un conde un esqueleto entero, montado por él mismo. Cuando Hain preguntó por uno completo, pidió treinta táleros.\n\nHain compró lo que pudo y el 29 de enero de 1672 lo mandó en una caja a Breslavia: huesos de las patas, vértebras, dos mandíbulas y un cráneo. Por el desgaste de los dientes dedujo que los dragones trituraban huesos, y que cazaban de noche ovejas, cabras y hasta osos. Recogió además una leyenda que él mismo llamó fábula: un italiano había sacado a un dragón de su cueva con artes mágicas y se había ido volando sobre él.\n\nEn una segunda carta, del 18 de abril, describió dos cuevas. La primera la visitó a petición suya el padre Wenceslaus, rector de una escuela religiosa de Varsovia. Estaba más allá del pueblo de Lechnica y la gente la llamaba la cueva del dragón. Había tantos murciélagos que salieron en bandadas al ver la luz. Los guías rompieron el suelo con azadas y aparecieron huesos de varios tamaños. El sacerdote se quedó con un sacro, el hueso que une la columna con la pelvis.\n\nLa segunda cueva estaba en la región de Liptov, al sur de Sent Niclos, hoy Liptovský Mikuláš. Hain la conocía por un noble del lugar, que hablaba de esqueletos enteros bajo la misma pasta blanca. Un noble le escribió también que el año anterior se había visto un dragón vivo junto a un lago del condado de Ungvár, más al este. La carta no menciona ningún resto de ese animal.\n\nLas cartas salieron en el tomo de la academia correspondiente a 1672, impreso al año siguiente, con dos láminas grabadas a escala. En el tomo posterior, Heinrich Vollgnad, otro de los médicos de Breslavia, añadió el dibujo de un cráneo mayor que también le había dado Hain, dos garras y noticias de dragones voladores en Transilvania.\n\nEn 1719, el maestro y pastor Juraj Buchholtz el Joven buscó huesos en las cuevas de Demänová, en Liptov, y después repartió ejemplares y dibujos. Al recibir los dibujos, hechos en 1720, el erudito Mátyás Bél opinó que serían de un asno o de un camello salvaje. El médico alemán Franz Ernst Brückmann, que también visitó las cuevas, escribió en 1725 que eran de animales desconocidos, iguales a los que se vendían en Alemania como cuerno de unicornio fósil, y que los dientes se parecían mucho a los del oso.",
+  "whatHappened_en": "Johann Paterson Hain practiced medicine in Eperjes, now Prešov, in eastern Slovakia, which then belonged to the Kingdom of Hungary. He corresponded with physicians in Breslau, now Wrocław, who gathered curious observations for the Academia Naturae Curiosorum, a German scientific society. On December 2, 1671, he assured them that, as to the existence of dragons, there was \"nothing to doubt.\"\n\nHis proof was a set of bones. A peasant was taking them from a \"very deep and very long\" cave near a Carthusian monastery by the Dunajec River. He found them covered in moonmilk, a soft white mineral paste, and sold them in pieces as a remedy for epilepsy. He had also brought a count a whole skeleton that he had laid out himself. When Hain asked about a complete one, the peasant wanted thirty thalers.\n\nHain bought what he could and on January 29, 1672, sent it to Breslau in a box: leg bones, vertebrae, two jaws and a skull. From the wear on the teeth he deduced that dragons crushed bones, and that at night they hunted sheep, goats and even bears. He also recorded a legend that he himself called a fable: an Italian had drawn a dragon out of its cave by magic and flown away on its back.\n\nIn a second letter, dated April 18, he described two caves. The first was visited at his request by Father Wenceslaus, the rector of a religious school in Warsaw. It lay beyond the village of Lechnica, and people called it the dragon's cave. It held so many bats that they flew out in flocks at the sight of the light. The guides broke up the floor with hoes, and bones of various sizes appeared. The priest took a sacrum, the bone that joins the spine to the pelvis.\n\nThe second cave was in the Liptov region, south of Sent Niclos, now Liptovský Mikuláš. Hain knew of it through a local nobleman, who spoke of whole skeletons under the same white paste. A nobleman also wrote to him that a living dragon had been seen the year before by a lake in Ungvár County, farther east. The letter mentions no remains of that animal.\n\nThe letters appeared in the academy's volume for 1672, printed the following year, with two plates engraved to scale. In the next volume Heinrich Vollgnad, another of the Breslau physicians, added a drawing of a larger skull that Hain had also given him, two claws and reports of flying dragons in Transylvania.\n\nIn 1719 the schoolmaster and pastor Juraj Buchholtz the Younger searched for bones in the Demänová caves, in Liptov, and later sent out specimens and drawings. On receiving the drawings, made in 1720, the scholar Mátyás Bél thought the bones came from a donkey or a wild camel. The German physician Franz Ernst Brückmann, who also visited the caves, wrote in 1725 that they belonged to unknown animals, the same as those sold in Germany as fossil unicorn horn, and that the teeth were much like a bear's.",
+  "whyMatters": "Los dragones de Hain se resolvieron gracias a lo que él publicó. Se equivocó de animal, pero hizo grabar los huesos con una escala al lado. Cuvier consideró su artículo la primera descripción realmente anatómica de estos fósiles, pese a lo que llamó su «título extraño».\n\nJohann Christian Rosenmüller, anatomista de Leipzig, comparó esas láminas con huesos de otras cuevas europeas. En 1795 escribió que se veía «con bastante claridad» que eran del mismo animal, que incluyó entre los osos. Un año antes había dado nombre a la especie con un cráneo de una cueva alemana: Ursus spelaeus, el oso de las cavernas. Cuvier llegó a la misma conclusión y señaló una excepción: las garras de Vollgnad eran de un gran felino.\n\nLa lámina también rebaja el tamaño del monstruo. Hain hablaba de un fémur de vara y media, cerca de un metro, que no figura en su primera lámina. El hueso más largo de ese grabado, un húmero, mide unas 17 pulgadas con la escala impresa, algo más de 40 centímetros.\n\nLas dos cuevas se reconocen hoy. Una historia de la espeleología polaca identifica la primera con Aksamitka, en Haligovce, y la administración eslovaca de cuevas relaciona la segunda con la Cueva de Hielo de Demänová, que durante mucho tiempo se llamó Cueva del Dragón. En las dos se han hallado restos de oso de las cavernas, según un inventario del paleontólogo Martin Sabol, de 2001, que reúne más de sesenta localidades eslovacas.\n\nNo se conoce el paradero de los huesos que Hain envió. Algo parecido ocurrió en Estados Unidos un siglo después con el megalonyx [[megalonyx-jefferson-1797]]: Thomas Jefferson tomó unas garras de cueva por las de un león gigante aún vivo, y Cuvier mostró que eran de un perezoso extinguido.",
+  "whyMatters_en": "Hain's dragons were explained thanks to what he published. He got the animal wrong, but he had the bones engraved with a scale beside them. Cuvier regarded his article as the first truly anatomical description of these fossils, despite what he called its \"bizarre title.\"\n\nJohann Christian Rosenmüller, an anatomist in Leipzig, compared those plates with bones from other European caves. In 1795 he wrote that one could see \"clearly enough\" that they came from the same animal, which he placed among the bears. A year earlier he had named the species from a skull found in a German cave: Ursus spelaeus, the cave bear. Cuvier reached the same conclusion and noted one exception: Vollgnad's claws came from a big cat.\n\nThe plate also cuts the monster down to size. Hain spoke of a thigh bone one and a half ells long, about three feet, which is not shown in his first plate. The longest bone in that engraving, a humerus, measures about 17 inches by the printed scale, a little over 40 centimeters.\n\nBoth caves can be recognized today. A history of Polish caving identifies the first as Aksamitka, in Haligovce, and the Slovak cave administration links the second to the Demänová Ice Cave, which was long known as the Dragon's Cave. Cave bear remains have been found in both, according to a 2001 inventory by paleontologist Martin Sabol that covers more than sixty Slovak localities.\n\nWhat became of the bones Hain sent is unknown. Something similar happened in the United States a century later with the megalonyx [[megalonyx-jefferson-1797]]: Thomas Jefferson took claws from a cave for those of a giant lion that was still alive, and Cuvier showed that they belonged to an extinct sloth.",
+  "evidence": [
+    "Hain, observación 139, p. 258, carta del 2 de diciembre de 1671: «De veritate rei, quod concernit Dracones nihil dubitandum»",
+    "La misma observación, pp. 257-259: Hain comparó con las de oso tres garras que había enviado antes a Varsovia y las halló mucho mayores y más curvas; siguen la lista de los huesos enviados a Breslavia y la explicación de las diez figuras de la lámina, con dos escalas de 6 pulgadas",
+    "Hain, observación 194, pp. 366-370, carta del 18 de abril de 1672: una cueva en el condado de Spiš, más allá de Lechnica, y otra en Liptov, cerca de Sent Niclos; un hueso sacro, una tibia, dos caninos y tres molares entregados a los editores",
+    "Vollgnad, observación 170, pp. 214-216: el dibujo de un cráneo recibido de Hain, un canino y dos garras que se guardaban en la biblioteca del médico Philipp Jakob Sachs, destinatario de las cartas de Hain",
+    "Rosenmüller, 1795, pp. 24-29: las figuras de Hain coinciden por completo con los huesos del animal de otras cuevas. En la misma obra lo clasifica entre los osos. También atribuye a ese animal las garras de Vollgnad, que Cuvier separó después",
+    "Cuvier, 1823, pp. 294 y 340-341: los huesos representados son del gran oso de las cavernas, aunque en la p. 340 distingue húmeros «de dos especies»; las garras de Vollgnad «no son de oso» y pertenecen «al género de los tigres»; Brückmann fue, al parecer, el primero que los comparó con los del oso"
+  ],
+  "evidence_en": [
+    "Hain, observation 139, p. 258, letter of December 2, 1671: \"De veritate rei, quod concernit Dracones nihil dubitandum\" (as to the truth of the matter of dragons, nothing is to be doubted)",
+    "The same observation, pp. 257-259: Hain compared three claws he had earlier sent to Warsaw with a bear's and found them much larger and more curved; then come the list of the bones sent to Breslau and the key to the ten figures in the plate, which has two 6-inch scales",
+    "Hain, observation 194, pp. 366-370, letter of April 18, 1672: one cave in Spiš County, beyond Lechnica, and another in Liptov, near Sent Niclos; a sacrum, a tibia, two canines and three molars given to the editors",
+    "Vollgnad, observation 170, pp. 214-216: a drawing of a skull received from Hain, a canine and two claws kept in the library of the physician Philipp Jakob Sachs, to whom Hain had addressed his letters",
+    "Rosenmüller, 1795, pp. 24-29: Hain's figures agree completely with the bones of the animal from other caves. In the same work he places it among the bears. He also assigns Vollgnad's claws to that animal, which Cuvier later ruled out",
+    "Cuvier, 1823, pp. 294 and 340-341: the bones pictured are from the great cave bear, although on p. 340 he distinguishes humeri \"of two species\"; Vollgnad's claws \"are not from a bear\" and belong \"to the genus of the tigers\"; Brückmann was apparently the first to compare the bones with a bear's"
+  ],
+  "documents": [
+    {
+      "role": "prueba",
+      "lead": true,
+      "src": "/pursue/dragones-carpatos-1672-portada.jpg",
+      "type": "image",
+      "title": "Los «huesos de dragón» de Hain, en la lámina de 1672",
+      "title_en": "Hain's \"dragon bones\" in the 1672 plate",
+      "description": "Húmeros, media pelvis, mandíbula, parte de un cráneo, vértebras y huesos del pie. Cuvier reconoció en ellos un oso extinguido.",
+      "description_en": "Humeri, half a pelvis, a lower jaw, part of a skull, vertebrae and foot bones. Cuvier recognized an extinct bear in them.",
+      "source": "Miscellanea curiosa medico-physica, año III (1672), Leipzig y Fráncfort, 1673, lámina de la observación 139; en escala de grises",
+      "source_en": "Miscellanea curiosa medico-physica, year III (1672), Leipzig and Frankfurt, 1673, plate to observation 139; grayscale",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/miscellaneacurio31672acad"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/dragones-carpatos-1672-hain.pdf",
+      "type": "pdf",
+      "title": "Las cartas de Hain sobre los dragones y sus cuevas, 1672",
+      "title_en": "Hain's letters on the dragons and their caves, 1672",
+      "description": "Observaciones 139 y 194, en latín, con sus dos láminas: los huesos comprados al campesino y la descripción de las dos cuevas. Páginas 257 a 259 y 366 a 370.",
+      "description_en": "Observations 139 and 194, in Latin, with their two plates: the bones bought from the peasant and the description of the two caves. Pages 257 to 259 and 366 to 370.",
+      "source": "Miscellanea curiosa medico-physica, año III (1672), Leipzig y Fráncfort, 1673; extracto en escala de grises",
+      "source_en": "Miscellanea curiosa medico-physica, year III (1672), Leipzig and Frankfurt, 1673; grayscale excerpt",
+      "license": "Dominio público",
+      "fallbackUrl": "https://archive.org/details/miscellaneacurio31672acad"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Johann Paterson Hain, «De draconibus Carpathicis» y «De draconum Carpathicorum cavernis», Miscellanea curiosa medico-physica, año III (1672), 1673, obs. 139 y 194, pp. 257-259 y 366-370",
+      "name_en": "Johann Paterson Hain, \"De draconibus Carpathicis\" and \"De draconum Carpathicorum cavernis,\" Miscellanea curiosa medico-physica, year III (1672), 1673, obs. 139 and 194, pp. 257-259 and 366-370",
+      "url": "https://archive.org/details/miscellaneacurio31672acad",
+      "note": "Cartas originales en latín, con dos láminas.",
+      "note_en": "Original letters in Latin, with two plates."
+    },
+    {
+      "name": "Heinrich Vollgnad, «De draconibus Carpathicis et Transsylvanicis», Miscellanea curiosa medico-physica, año IV-V (1673-1674), obs. 170, pp. 214-216",
+      "name_en": "Heinrich Vollgnad, \"De draconibus Carpathicis et Transsylvanicis,\" Miscellanea curiosa medico-physica, years IV-V (1673-1674), obs. 170, pp. 214-216",
+      "url": "https://archive.org/details/s3id13414470",
+      "note": "El cráneo mayor, las garras y los dragones de Transilvania.",
+      "note_en": "The larger skull, the claws and the dragons of Transylvania."
+    },
+    {
+      "name": "Johann Christian Rosenmüller, «Beiträge zur Geschichte und nähern Kenntniss fossiler Knochen», Leipzig, 1795, pp. 24-29",
+      "name_en": "Johann Christian Rosenmüller, \"Beiträge zur Geschichte und nähern Kenntniss fossiler Knochen,\" Leipzig, 1795, pp. 24-29",
+      "url": "https://archive.org/details/10284499bsb",
+      "note": "Compara las láminas de Hain con los huesos de otras cuevas y cita el texto de Brückmann de 1725.",
+      "note_en": "Compares Hain's plates with bones from other caves and quotes Brückmann's 1725 text."
+    },
+    {
+      "name": "Georges Cuvier, «Recherches sur les ossemens fossiles», nueva ed., vol. 4, París, 1823, pp. 294 y 340-341",
+      "name_en": "Georges Cuvier, \"Recherches sur les ossemens fossiles,\" new ed., vol. 4, Paris, 1823, pp. 294 and 340-341",
+      "url": "https://archive.org/details/recherchessurle06cuvigoog",
+      "note": "Identifica los huesos pieza por pieza.",
+      "note_en": "Identifies the bones piece by piece."
+    },
+    {
+      "name": "Stephan Kempe y Doris Döppes, «Cave Bear, Cave Lion and Cave Hyena Skulls from the Public Collection at the Humboldt Museum in Berlin», Acta Carsologica 38/2-3, 2009, pp. 253-264",
+      "name_en": "Stephan Kempe and Doris Döppes, \"Cave Bear, Cave Lion and Cave Hyena Skulls from the Public Collection at the Humboldt Museum in Berlin,\" Acta Carsologica 38/2-3, 2009, pp. 253-264",
+      "url": "https://ojs.zrc-sazu.si/carsologica/article/download/126/116/244",
+      "note": "Considera de oso de las cavernas el material de Hain y cuenta cómo Rosenmüller nombró la especie en 1794.",
+      "note_en": "Treats Hain's material as cave bear and tells how Rosenmüller named the species in 1794."
+    },
+    {
+      "name": "Martin Sabol, «Geographical Distribution of Cave Bears in the Territory of Slovakia», Beiträge zur Paläontologie 26, 2001, pp. 133-137",
+      "name_en": "Martin Sabol, \"Geographical Distribution of Cave Bears in the Territory of Slovakia,\" Beiträge zur Paläontologie 26, 2001, pp. 133-137",
+      "url": "https://opac.geologie.ac.at/ais312/dokumente/Beitr-Palaeontologie_26_0133-0137.pdf",
+      "note": "Incluye Aksamitka y las cuevas de Demänová.",
+      "note_en": "Includes Aksamitka and the Demänová caves."
+    },
+    {
+      "name": "Ľubomír V. Prikryl, artículo sobre Juraj Buchholtz el Joven, Geografický časopis, 1988, n.º 4, pp. 379-385",
+      "name_en": "Ľubomír V. Prikryl, article on Juraj Buchholtz the Younger, Geografický časopis, 1988, no. 4, pp. 379-385",
+      "url": "https://www.sav.sk/journals/uploads/05130933GC_1988_4_6_Prikryl.pdf",
+      "note": "Las búsquedas de Buchholtz en 1719 y la opinión de Bél.",
+      "note_en": "Buchholtz's searches in 1719 and Bél's opinion."
+    },
+    {
+      "name": "Administración de Cuevas Eslovacas, «Demänovská Ice Cave»",
+      "name_en": "Slovak Caves Administration, \"Demänovská Ice Cave\"",
+      "url": "https://www.ssj.sk/en/jaskyna/5-demanovska-ice-cave",
+      "note": "Relaciona la segunda cueva de Hain con la Cueva de Hielo de Demänová.",
+      "note_en": "Links Hain's second cave to the Demänová Ice Cave."
+    },
+    {
+      "name": "«Jaskinie - The Caves», capítulo de historia de la exploración, p. 10",
+      "name_en": "\"Jaskinie - The Caves,\" chapter on the history of exploration, p. 10",
+      "url": "https://epimenides.sktj.pl/jaskinie/page10.html",
+      "note": "Identifica la primera cueva con Aksamitka. Dice que Hain la estudió en persona; el texto de 1672 atribuye la visita al padre Wenceslaus.",
+      "note_en": "Identifies the first cave as Aksamitka. It says Hain studied it in person; the 1672 text attributes the visit to Father Wenceslaus."
+    }
+  ],
+  "evidenceReviewed": "2027-01-01"
+}

@@ -2789,3 +2789,37 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | hipopotamo-pigmeo-1912 | ausencia | MEDIA: ninguna fuente dice que las fotos cerraran la discusión | no |
 | hipopotamo-pigmeo-1912 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | kalahari-1989 | clasificación | MEDIA: `country` ZA→BW; las dos versiones del bulo sitúan la caída dentro de Botsuana (UFO Afrinews 3; UFO Times 7) | no |
+| seman-2007 | atribución | MEDIA: el caso de Menzel y Boyd es parecido, no «casi gemelo»: hubo ecos de radar y aparentes acercamientos | no |
+| seman-2007 | omisión | MEDIA: los relatos no dan rumbo, pero «en el horizonte con el mar» apunta al lado del Adriático | no |
+| seman-2007 | atribución | BAJA: la Fuerza Aérea atribuyó el caso de Japón a Venus como causa probable | no |
+| seman-2007 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| andorra-enclar-1967 | omisión | ALTA: el artículo dice que la luz iba más despacio que un satélite, trazó un círculo y aceleró; contradice la lectura del satélite | no |
+| andorra-enclar-1967 | cifra/hora | MEDIA: a esa hora la explicación vale para Echo 1, no para los dos Echo | no |
+| andorra-enclar-1967 | atribución | MEDIA: la hora da una pista sobre los colores, no los explica; Ribera también dudaba del caso de septiembre | no |
+| andorra-enclar-1967 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| logoisk-2006 | omisión | ALTA: Ufokom dejó abiertas tres salidas en marzo de 2007 | no |
+| logoisk-2006 | omisión | MEDIA: desde 17 km la mancha de luz solo se vería a 30 grados con nubes muy altas, y los haces se perdían a uno o dos kilómetros | no |
+| logoisk-2006 | cifra/hora | MEDIA: las mujeres de Yanushkovichi eran tres; Ufokom habló con dos | no |
+| logoisk-2006 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gornji-lajici-2007 | atribución | MEDIA: las causas de Shallit son tres sin elegir; el montaje lo propuso Kalaš | no |
+| gornji-lajici-2007 | atribución | MEDIA: que los profesores lo visitaron y analizaron la piedra solo lo dice Lajić | no |
+| gornji-lajici-2007 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| hraschina-1751 | omisión | MEDIA: Krčelić explica que el acta debía acreditar el hierro ante el emperador y que el párroco ya había repartido parte | no |
+| hraschina-1751 | cifra/hora | BAJA: Szigetvár está a unos 120 km, no 110 | no |
+| hraschina-1751 | clasificación | MEDIA: baja de A a B, porque las actas se tomaron cinco semanas después | no |
+| hraschina-1751 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| dragones-carpatos-1672 | ausencia | MEDIA: Vollgnad sí menciona una cabeza y un hueso de los dragones de Transilvania | no |
+| dragones-carpatos-1672 | omisión | MEDIA: Rosenmüller atribuyó también al oso las garras que Cuvier separó | no |
+| dragones-carpatos-1672 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| merivalja-objeto-1964 | ausencia | MEDIA: «no se conoce» un relato de la época, en vez de «ningún relato se escribió» | no |
+| merivalja-objeto-1964 | atribución | MEDIA: el análisis de 2017 es de Pajusaar; el peso de la nave, no sus medidas, salió de las varillas | no |
+| merivalja-objeto-1964 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| luxemburgo-1986 | atribución | ALTA: lo del radar es la versión del aeropuerto, no un dato del Journal | no |
+| luxemburgo-1986 | cifra/hora | MEDIA: desde Luxemburgo se midieron 40 grados; la trayectoria calculada daba 32 | no |
+| luxemburgo-1986 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| karbinci-2012 | omisión | ALTA: la universidad negó haber hecho la figura y solo señaló el parecido | no |
+| karbinci-2012 | atribución | MEDIA: fuente del anuncio del 10 de julio mal identificada | no |
+| karbinci-2012 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| xemxija-1989 | omisión | MEDIA: Open Minds advirtió que la gaviota no encajaba con el testigo de 2012 | no |
+| xemxija-1989 | cifra/hora | MEDIA: la altura en la foto va de 18 a 46 grados | no |
+| xemxija-1989 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

@@ -287,6 +287,14 @@ Se miraron todas las imágenes alojadas y salieron 41 que no eran del caso en 38
 
 Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del suceso: Vins, Cressy, Ilkley (la foto del testigo tiene derechos), Todmorden, Pinuno (las fotos del CCC tienen derechos), Tasmania, Canarias 1976 y West Midlands. Tremonton abre con un detalle del video DVIDS 1023402 (segundo 32,67) en grises y con el contraste realzado, donde se ven los objetos; Washington 1952, con el diario del radar (D266, pág. 3 del extracto). Ata abre con el hallazgo entre ruinas salitreras (foto de Puelma; en Commons, La Noria solo tiene fotos de 1879 a 1910), en la versión del cuerpo desenterrado y sin dibujar los restos.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda de Europa (1 ene 2027)
+
+- **Sin imagen del suceso que se pueda alojar** (abren con recreación en grafito): `seman-2007` (ninguna foto mencionada; la noticia de 2007 no aparece, lo más antiguo es un repaso de *Standart* de oct 2010 copiado en un blog); `andorra-enclar-1967` (*Flying Saucer Review* 13-6, p. 25, sin dibujos); `logoisk-2006` (material de Ufokom, con derechos); `gornji-lajici-2007` (fotos de prensa); `luxemburgo-1986` (dibujos y mapa de Sauval en *Ciel et Terre* 102, con derechos); `karbinci-2012` (video de Mentor Saiti); `xemxija-1989` (foto en *The Times* de Malta, 27 oct 1989, y en *Hyphen*, 1991). En Commons, las consultas dieron límites (429) a ratos: se buscaron fotos del lugar, no del suceso.
+- **Con imagen o documento real**: `hraschina-1751` (Haidinger, 1859 y 1860), `dragones-carpatos-1672` (láminas de Hain, 1673) y `merivalja-objeto-1964` (pirita de la colección de Tallin, CC BY 4.0).
+- `merivalja-objeto-1964`: no se enlaza el artículo de Õhtuleht que identifica la casa, por sus residentes. `logoisk-2006`: una de las notas de Ufokom nombra a menores; la ficha no los nombra ni la enlaza.
+- **Prensa de Luxemburgo con texto completo**: `viewer.eluxemburgensia.lu/api/viewer2/search?query=…&startDate=…&endDate=…` responde desde la nube.
+- **Vistos y no elegidos**: Cërrik 1993 (Albania), Bergem 1980 (Luxemburgo), Minsk 2001 (Bielorrusia), Skopie 2004 y Kičevo 1990 (Macedonia del Norte): con menos fuentes que el caso elegido de su país.
+
 ### Registro (NO re-buscar) · fuentes de la tanda 31 (31 dic 2026)
 
 - **Palermo 1880**: el artículo de Riccò está en *L'Astronomie* VI (1887), pp. 66-68 (archive.org `lastronomierevu00flamgoog`). Sin resultados en *Il Naturalista Siciliano* IV-VI ni en el *Giornale di Scienze Naturali* XVII-XVIII; ADS pide verificación humana y no se consultó.
