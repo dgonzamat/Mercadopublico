@@ -95,30 +95,6 @@
       "source_en": "Archives New Zealand - Communicate New Zealand Collection, R24457491",
       "license": "CC BY 2.0",
       "fallbackUrl": "https://collections.archives.govt.nz/web/arena/search#/item/aims-archive/R24457491"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/takahe-1948-ave.jpg",
-      "type": "image",
-      "title": "Contexto · un takahē adulto (Porphyrio hochstetteri), fotografiado en 2011",
-      "title_en": "Context · an adult takahē (Porphyrio hochstetteri), photographed in 2011",
-      "description": "Un takahē adulto, con el plumaje azul y verde y el pico rojo de la especie. La foto es de 2011, no del redescubrimiento: las de 1948 están en la Biblioteca Alexander Turnbull, cuyo permiso hace falta para reproducirlas. Foto de Bernard Spragg en Wikimedia Commons, dedicada al dominio público (CC0).",
-      "description_en": "An adult takahē, with the species' blue and green plumage and red bill. The photo dates from 2011, not from the rediscovery: the 1948 photographs are held by the Alexander Turnbull Library, whose permission is needed to reproduce them. Photo by Bernard Spragg on Wikimedia Commons, dedicated to the public domain (CC0).",
-      "source": "South Island Takahe. (Porphyrio hochstetteri) (8177479445).jpg · Bernard Spragg · Wikimedia Commons",
-      "license": "CC0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:South_Island_Takahe._(Porphyrio_hochstetteri)_(8177479445).jpg"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/takahe-1948-murchison.jpg",
-      "type": "image",
-      "title": "Contexto · el lago Te Anau y, detrás, las montañas Murchison",
-      "title_en": "Context · Lake Te Anau with the Murchison Mountains behind",
-      "description": "El lago Te Anau desde el pueblo del mismo nombre, con las montañas Murchison nevadas al fondo; el valle del Takahē queda dentro de ese macizo, al otro lado del lago. Foto de Tim Burgess (2015) en Wikimedia Commons, con licencia CC BY-SA 4.0; se aloja recomprimida, sin otros cambios.",
-      "description_en": "Lake Te Anau seen from the town of the same name, with the snow-covered Murchison Mountains behind; Takahē Valley lies within that range, across the lake. Photo by Tim Burgess (2015) on Wikimedia Commons, under a CC BY-SA 4.0 license; hosted recompressed, with no other changes.",
-      "source": "Te Anau and Murchison Mountains.jpg · Tim Burgess · Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Te_Anau_and_Murchison_Mountains.jpg"
     }
   ],
   "sources": [

@@ -85,32 +85,6 @@
       "source_en": "Deutsches Kolonialblatt, 1903, and Sitzungsberichte der Gesellschaft naturforschender Freunde zu Berlin, 1903",
       "license": "Dominio público",
       "fallbackUrl": "https://archive.org/details/sitzungsberichte1903gese"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/gorila-montana-1902-sabinyo.jpg",
-      "title": "El volcán Sabinyo visto desde el nordeste, en 1907 o 1908",
-      "title_en": "The Sabinyo volcano from the northeast, in 1907 or 1908",
-      "description": "Fotografía de la expedición del duque Adolfo Federico de Mecklemburgo, publicada en su libro In the Heart of Africa (1910) con el pie «Sabinjo, from the North-East». Muestra las crestas y gargantas del volcán donde Beringe había abatido los simios unos cinco años antes. No es una imagen del suceso. Se ha enderezado, recortado y pasado a gris.",
-      "description_en": "Photograph from the expedition of Duke Adolf Friedrich of Mecklenburg, published in his book In the Heart of Africa (1910) with the caption \"Sabinjo, from the North-East.\" It shows the ridges and gorges of the volcano where Beringe had shot the apes about five years earlier. It is not an image of the event. It has been straightened, cropped and converted to grayscale.",
-      "source": "Adolf Friedrich, duque de Mecklemburgo, In the Heart of Africa, 1910",
-      "source_en": "Adolf Friedrich, Duke of Mecklenburg, In the Heart of Africa, 1910",
-      "license": "Dominio público en Estados Unidos (publicada en 1910)",
-      "fallbackUrl": "https://archive.org/details/inheartofafrica00adol"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/gorila-montana-1902-ejemplar-barns.jpg",
-      "title": "Cabeza de otro gorila de los volcanes, montado en Londres hacia 1920",
-      "title_en": "Head of another gorilla from the volcanoes, mounted in London around 1920",
-      "description": "No es el animal de Beringe, cuya piel se perdió. Es un gorila que T. Alexander Barns mató en la misma cadena volcánica y que montó el taller londinense Rowland Ward. La foto salió en el libro de Barns The Wonderland of the Eastern Congo (1922). La mirada y la boca son obra del taxidermista. Se ha girado, recortado y pasado a gris.",
-      "description_en": "This is not Beringe's animal, whose skin was lost. It is a gorilla that T. Alexander Barns killed in the same volcanic range and that the London firm of Rowland Ward mounted. The photo appeared in Barns's book The Wonderland of the Eastern Congo (1922). The eyes and mouth are the taxidermist's work. It has been rotated, cropped and converted to grayscale.",
-      "source": "T. Alexander Barns, The Wonderland of the Eastern Congo, 1922 (foto de los estudios Rowland Ward)",
-      "source_en": "T. Alexander Barns, The Wonderland of the Eastern Congo, 1922 (photo by Rowland Ward Studios)",
-      "license": "Dominio público en Estados Unidos (publicada en 1922)",
-      "fallbackUrl": "https://archive.org/details/wonderlandofeas00barn"
     }
   ],
   "sources": [

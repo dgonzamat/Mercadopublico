@@ -79,19 +79,6 @@
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Extremely_mossy_tarkine.JPG"
     },
     {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/tilacino-hobart-1936.jpg",
-      "title": "Contexto · Un tilacino en el zoológico de Hobart, 1936",
-      "title_en": "Context · A thylacine at Hobart Zoo, 1936",
-      "description": "No es el animal de Naarding: la foto es de 46 años antes. Muestra a un tilacino de costado, la postura que él describió, con las rayas del lomo y la cola gruesa en la base. La tomó Ben Sheppard en el zoológico de Hobart. Recortada y en gris.",
-      "description_en": "This is not Naarding's animal: the photo was taken 46 years earlier. It shows a thylacine side-on, the pose he described, with the stripes across its back and the tail thick at the base. Ben Sheppard took it at Hobart Zoo. Cropped, in grayscale.",
-      "source": "Archivos de Tasmania, NS4371-1-1063, vía Wikimedia Commons",
-      "source_en": "Tasmanian Archives, NS4371-1-1063, via Wikimedia Commons",
-      "license": "Dominio público (PD-Australia)",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Thylacine_at_Beaumaris_Zoo,_1936_(NS4371-1-1063).jpg"
-    },
-    {
       "role": "documento",
       "type": "link",
       "src": "https://museum-publications.australian.museum/aus-nat-hist-1984-v21-iss5/",

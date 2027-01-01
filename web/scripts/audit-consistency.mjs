@@ -518,6 +518,27 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "arun-huellas-yeti-1972": "la única foto hallada es la de McNeely en Oryx (Cambridge), con derechos (22 dic 2026)",
+  "bluff-creek-huellas-1958": "la foto de Crew con el molde (Humboldt Times) y las de las huellas tienen derechos; barrido del 24 dic 2026",
+  "bodmin-bestia-1995": "el informe del MAFF lleva logotipo y escudo excluidos de la licencia abierta, su figura 3 usa fotos con derechos y las del cráneo son de prensa (23 dic 2026)",
+  "champ-mansi-1977": "la foto es de Sandra Mansi, con derechos, igual que las revistas que la analizan (24 dic 2026)",
+  "colchane-chupacabras-2020": "las fotos de los animales son de prensa chilena, con derechos (22 dic 2026)",
+  "cuero-chupacabras-2007": "las fotos del ejemplar son de prensa, de la universidad o de particulares, sin licencia abierta (22 dic 2026)",
+  "dinagat-globster-2017": "las fotos son de vecinos (Facebook) y de prensa filipina, con derechos; Commons solo devuelve las de Trunko, otro caso (1 ene 2027)",
+  "kting-voar-1994": "las fotos de los cuernos tienen derechos y Commons solo tiene una estatua (31 dic 2026)",
+  "la-chimba-chupacabras-2008": "las fotos son de prensa chilena, con derechos (22 dic 2026)",
+  "loro-nocturno-1990": "las fotos y radiografías del ejemplar son del Museo Australiano, con derechos; Commons solo tiene láminas antiguas de la especie y mapas (1 ene 2027)",
+  "marozi-1931": "no se halló imagen libre de la piel del museo de Londres, y la lámina de The Spotted Lion (1937) no tiene estatus comprobado (24 dic 2026)",
+  "menlung-huellas-shipton-1951": "la foto de Shipton tiene derechos en el Reino Unido hasta 2048 y Commons la borró el 5 dic 2026; se enlaza el Alpine Journal",
+  "moa-craigieburn-1993": "la foto de Freaney tiene derechos; Commons sin resultados (1 ene 2027)",
+  "mokele-mbembe-agnagna-1983": "no se conoce foto del animal y las imágenes de la expedición salieron en Cryptozoology, con derechos; Commons sin resultados (1 ene 2027)",
+  "ness-foto-cirujano-1934": "la autoría que declara Commons contradice al hijo de Wetherell, así que los derechos no están claros (24 dic 2026)",
+  "ness-policia-1938": "la carta de Fraser es del archivo escocés, que solo permite uso educativo (21 dic 2026)",
+  "pangboche-dedo-yeti-2011": "las fotos del dedo son del museo y de prensa, con derechos; la de la mano en Commons (LIFE, 1961) se declara de dominio público por falta de renovación, sin prueba de ello (1 ene 2027)",
+  "puerto-rico-chupacabras-1995": "solo aparecieron fotos de prensa o de particulares, sin licencia abierta (22 dic 2026)",
+  "ri-nueva-irlanda-1985": "las fotos del animal salieron en Cryptozoology, con derechos; Commons sin resultados (1 ene 2027)",
+  "sirena-enjuin-2023": "las fotos y tomografías son de la Universidad de Artes y Ciencias de Kurashiki, con derechos; Commons sin resultados (1 ene 2027)",
+  "tilacino-naarding-1982": "no se conoce foto del avistamiento y las imágenes de Australian Natural History (1984) tienen derechos; Commons sin resultados (1 ene 2027)",
   "oregon-f15-2017": "las grabaciones y el radar de la FAA solo se hallaron en los videos de The War Zone, con derechos; archive.org sin resultados; Commons solo mostró fotos genéricas del 142.º Ala, que no son del suceso; Commons y Openverse no respondieron por límite de consultas (31 dic 2026)",
   "san-jose-valderas-1967": "las fotos salieron en la prensa y en el libro de Ribera y Farriols, con derechos; la copia de Commons figura como dominio público solo por «autor anónimo (1967)», motivo insuficiente; archive.org solo tiene Magonia 47, con derechos; Openverse no respondió por límite de consultas (31 dic 2026)",
   "alto-nanay-pelacaras-2023": "las fotos y videos son de RPP, Infonoti y vecinos, con derechos y con menores a la vista; el acta policial no se conoce publicada; Commons y Openverse no respondieron por límite de consultas (31 dic 2026)",
@@ -2436,12 +2457,30 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "colorado-springs-mach-triangle-2023": "representación del objeto hecha por el FBI",
     "dark-triangle-lights-2011": "representación del objeto hecha por el FBI",
     "eagle-river-1961": "la casa del testigo, fotografiada para el expediente",
-    "gemini4-mcdivitt-1965": "fotografía tomada en esa misión",
     "glenn-fireflies-1962": "cámara a bordo de ese vuelo",
     "loch-raven-1958": "el puente del suceso, fotografiado por la Fuerza Aérea para el expediente",
     "mainbrace-1952": "las maniobras del suceso, en esas fechas",
+    // Críptidos, desde el 1 ene 2027 (el dueño: «siguen fotos sin sentido»).
+    "atacama-ata-2018": "figura del estudio del ejemplar",
+    "blemios-ewaipanoma-1595": "grabado antiguo de la misma criatura",
+    "jackalope-shope-1933": "ejemplares de museo con la enfermedad del caso",
+    "kellas-gato-negro-1984": "un ejemplar real de gato de Kellas",
+    "kongamato-melland-1923": "mapa del libro donde se contó el caso",
+    "lhakpa-la-huellas-1921": "foto y mapa de la propia expedición",
+    "lovelock-gigantes-1911": "lámina del informe de la excavación",
+    "monje-marino-1546": "el animal propuesto, en el mismo libro del caso",
+    "nandi-bear-1912": "la huella atribuida al animal",
+    "orang-pendek-1924": "el cráneo del falso ejemplar",
+    "pecari-del-chaco-1975": "el animal del caso, vivo",
+    "storsjon-proteccion-1986": "caricatura de prensa sobre el mismo monstruo",
+    "takahe-1948": "fotos de la expedición de 1949",
+    "tigre-queensland-1871": "la huella dibujada por un testigo",
+    "tilacino-avisos-tasmania-2019": "el animal que describen los avisos, vivo",
+    "valhalla-serpiente-marina-1905": "el yate y un testigo, del libro del viaje",
+    "yeti-adn-2017": "figura del estudio",
+    "zana-genoma-2021": "figura del estudio",
   };
-  const genericas = uapCases.filter((c) => !CONTEXTO_DEL_SUCESO[c.id] && (c.primaryDocument?.role === "contexto" || c.featuredDoc?.role === "contexto"
+  const genericas = cases.filter((c) => !CONTEXTO_DEL_SUCESO[c.id] && (c.primaryDocument?.role === "contexto" || c.featuredDoc?.role === "contexto"
     || (c.documents || []).some((d) => d.type === "image" && d.role === "contexto" && !isDrawing(d))));
   if (genericas.length) record("ERROR", "data/cases", 0, `E53 foto genérica: ${genericas.length} ficha(s) — ${genericas.slice(0, 5).map((c) => c.id).join(", ")}${genericas.length > 5 ? "…" : ""}. Las imágenes deben ser del suceso: quítala, o añádela a CONTEXTO_DEL_SUCESO con su porqué si lo es.`);
   if (sobran.length) record("WARN", "scripts/audit-consistency.mjs", 0, `E53 DIBUJO_CON_DOCUMENTO: ${sobran.join(", ")} ya no necesita excepción; sácala de la lista.`);

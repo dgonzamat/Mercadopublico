@@ -77,19 +77,6 @@
       "source_en": "UAP Codex drawing based on a photo by Preston Keres (USDA), Wikimedia Commons",
       "license": "Dominio público",
       "fallbackUrl": "https://commons.wikimedia.org/wiki/File:20180317-OC-PJK-5331_TONED.jpg"
-    },
-    {
-      "role": "contexto",
-      "src": "/pursue/puerto-rico-chupacabras-1995-macaco-rhesus.jpg",
-      "type": "image",
-      "title": "Un macaco rhesus en el este de Puerto Rico: otro animal, no el de Yabucoa",
-      "title_en": "A rhesus macaque in eastern Puerto Rico: another animal, not the one from Yabucoa",
-      "description": "Macaco rhesus sentado en la hierba en Punta Santiago, en el municipio de Humacao, vecino de Yabucoa, fotografiado por Geoff Gallice el 19 de enero de 2012. No es el mono de 1995: se muestra porque, según un despacho de EFE publicado por El Tiempo el 8 de diciembre de 1995, en la búsqueda del chupacabras un policía mató en Yabucoa a un macaco de esta especie. La foto se publicó en Flickr con licencia CC BY 2.0 y se aloja reducida a 960 píxeles de ancho, sin otros cambios.",
-      "description_en": "A rhesus macaque sitting on the grass at Punta Santiago, in the municipality of Humacao, next to Yabucoa, photographed by Geoff Gallice on January 19, 2012. It is not the 1995 monkey: it is shown because, according to an EFE dispatch published by El Tiempo on December 8, 1995, a police officer hunting the chupacabras in Yabucoa shot a macaque of this species. The photo was posted on Flickr under a CC BY 2.0 license and is hosted reduced to 960 pixels wide, with no other changes.",
-      "source": "Geoff Gallice (Flickr), vía Wikimedia Commons, «File:Macaca mulatta, Puerto Rico.jpg»",
-      "source_en": "Geoff Gallice (Flickr), via Wikimedia Commons, \"File:Macaca mulatta, Puerto Rico.jpg\"",
-      "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Macaca_mulatta,_Puerto_Rico.jpg"
     }
   ],
   "sources": [

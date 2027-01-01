@@ -97,19 +97,6 @@
       "description_en": "The sentence on the Pangboche hand is on page 95.",
       "source": "Oryx, vol. 6, n.º 2",
       "source_en": "Oryx, vol. 6, no. 2"
-    },
-    {
-      "role": "contexto",
-      "type": "image",
-      "src": "/pursue/pangboche-dedo-yeti-2011-landsat-2000.jpg",
-      "title": "El valle de Pangboche visto por satélite",
-      "title_en": "The Pangboche valley from space",
-      "description": "El pueblo y su monasterio están hacia el centro de la imagen, en el valle que sube hacia el Everest. Imagen Landsat con fecha de 2000; sitúa el lugar y no muestra la reliquia.",
-      "description_en": "The village and its monastery are near the center of the image, in the valley that climbs toward Everest. Landsat image dated 2000; it shows where the place is, not the relic.",
-      "source": "NASA GIBS, compuesto anual Landsat WELD (NASA/USGS)",
-      "source_en": "NASA GIBS, Landsat WELD annual composite (NASA/USGS)",
-      "license": "Dominio público (gobierno de EE. UU.)",
-      "fallbackUrl": "https://nasa-gibs.github.io/gibs-api-docs/"
     }
   ],
   "sources": [

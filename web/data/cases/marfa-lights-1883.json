@@ -91,14 +91,16 @@
     {
       "role": "documento",
       "lead": true,
-      "src": "/pursue/marfa-lights-1883-portada.jpg",
+      "src": "/pursue/marfa-lights-1883-luces.jpg",
       "type": "image",
-      "title": "Puntos de luz en el horizonte desde el mirador de Marfa, 9 de mayo de 2009",
-      "title_en": "Points of light on the horizon from the Marfa viewing area, May 9, 2009",
-      "source": "Jon Hanson, Wikimedia Commons",
-      "source_en": "Jon Hanson, Wikimedia Commons",
+      "title": "Dos luces sobre el horizonte, desde el mirador de Marfa, 9 de mayo de 2009",
+      "title_en": "Two lights on the horizon, seen from the Marfa viewing area, May 9, 2009",
+      "source": "Jon Hanson, Wikimedia Commons (recorte ampliado)",
+      "source_en": "Jon Hanson, Wikimedia Commons (enlarged crop)",
       "license": "CC BY 2.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:The_Marfa_Mystery_Lights_(3525821502).jpg"
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Marfa_Mystery_Light_(cropped_twice).jpg",
+      "description": "Recorte ampliado de una foto tomada a las 22:35. La página de la foto llama «luz de Marfa» a la más brillante, pero no dice que se haya averiguado de dónde venía.",
+      "description_en": "Enlarged crop of a photo taken at 10:35 p.m. The photo’s page calls the brighter one a “Marfa light” but does not say its origin was ever established."
     },
     {
       "role": "documento",

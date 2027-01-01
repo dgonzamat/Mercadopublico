@@ -66,24 +66,11 @@
   ],
   "documents": [
     {
-      "src": "/pursue/kellas-gato-negro-1984-recreacion.webp",
-      "type": "image",
-      "role": "contexto",
-      "title": "Recreación · la pareja de gatos negros que vio Tomas Christie",
-      "title_en": "Recreation · the pair of black cats Tomas Christie saw",
-      "description": "El animal sale del gato de Kellas disecado de la Universidad de Aberdeen, hallado en 2002: no es el de Christie. El terreno es de una foto de Egor Plenkin en Rusia (CC BY 4.0, Wikimedia Commons), no la orilla del Lossie.",
-      "description_en": "The animal is based on the stuffed Kellas cat at the University of Aberdeen, found in 2002: it is not Christie’s. The ground comes from a photo by Egor Plenkin in Russia (CC BY 4.0, Wikimedia Commons), not the bank of the Lossie.",
-      "source": "Dibujo de UAP Codex a partir de una foto de Sagaciousphil, Wikimedia Commons",
-      "source_en": "UAP Codex drawing based on a photo by Sagaciousphil, Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Kellas_cat.JPG"
-    },
-    {
       "role": "contexto",
       "type": "image",
       "src": "/pursue/kellas-gato-negro-1984-aberdeen.jpg",
-      "title": "Contexto · Un gato de Kellas disecado, en la Universidad de Aberdeen",
-      "title_en": "Context · A stuffed Kellas cat at the University of Aberdeen",
+      "title": "Un gato de Kellas real, disecado en la Universidad de Aberdeen",
+      "title_en": "A real Kellas cat, stuffed, at the University of Aberdeen",
       "description": "Ejemplar hallado en 2002 en la zona de Insch, Aberdeenshire. No es el de Revack ni el que Tomas Christie mató en 1983, pero muestra el pelo negro, los pelos blancos sueltos y la mancha clara del pecho. La universidad lo cataloga como híbrido.",
       "description_en": "Specimen found in 2002 in the Insch area of Aberdeenshire. It is neither the Revack cat nor the one Tomas Christie shot in 1983, but it shows the black fur, scattered white hairs and pale chest patch. The university catalogs it as a hybrid.",
       "source": "Sagaciousphil, vía Wikimedia Commons",
