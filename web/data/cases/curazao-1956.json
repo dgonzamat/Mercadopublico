@@ -1,0 +1,108 @@
+{
+  "id": "curazao-1956",
+  "num": 1021,
+  "name": "Curazao · un infante de marina informa de una bola de fuego",
+  "name_en": "Curaçao · a marine sergeant major reports a ball of fire",
+  "seoTitle": "Curazao 1956: la bola de fuego del campamento de Suffisant",
+  "seoTitle_en": "Curaçao 1956: the fireball over the Suffisant marine camp",
+  "seoDescription": "Un infante de marina informó de una bola de fuego sobre Curazao en octubre de 1956. Un lector que la vio a la misma hora escribió al diario: era un meteoro.",
+  "seoDescription_en": "A marine sergeant major reported a ball of fire over Curaçao in October 1956. A reader who saw it at the same moment wrote to the paper: it was a meteor.",
+  "year_start": 1956,
+  "country": "CW",
+  "country_name": "Curazao",
+  "flag": "🇨🇼",
+  "location": {
+    "lat": 12.14,
+    "lng": -68.92,
+    "place": "Campamento de Suffisant, Curazao (entonces Antillas Neerlandesas)",
+    "place_en": "Suffisant marine camp, Curaçao (then Netherlands Antilles)",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "meteoro",
+  "posterior": {
+    "mundano_natural": 0.94,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.03
+  },
+  "probability": 4,
+  "summary": "A las 20:15 del 1 de octubre de 1956, un sargento mayor de la infantería de marina neerlandesa vio desde el campamento de Suffisant, en Curazao, una «bola de fuego» que cruzaba el cielo de este a oeste a gran velocidad. El diario Amigoe di Curaçao preguntó en su título si había otra vez un «platillo volador» sobre la isla y dijo que el militar había visto algo parecido la noche anterior. En los dos días siguientes escribieron dos lectores que también habían mirado al cielo esas noches. Ninguno creyó en el platillo: uno concluyó que era un meteoro y el otro pensó en un cometa.",
+  "summary_en": "At 8:15 p.m. on October 1, 1956, a sergeant major of the Dutch marines at the Suffisant camp in Curaçao saw a \"ball of fire\" cross the sky from east to west at great speed. The newspaper Amigoe di Curaçao asked in its headline whether there was a \"flying saucer\" over the island again and said he had seen something similar the night before. Over the next two days, two readers who had also been watching the sky on those nights wrote in. Neither believed in the saucer: one concluded it was a meteor, and the other thought of a comet.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/curazao-1956-portada.jpg",
+      "type": "image",
+      "title": "La noticia del Amigoe di Curaçao",
+      "title_en": "The story in the Amigoe di Curaçao",
+      "description": "Cuenta, en neerlandés, lo que vio el sargento mayor a las 20:15.",
+      "description_en": "It tells, in Dutch, what the sergeant major saw at 8:15 p.m.",
+      "source": "Amigoe di Curaçao, 2 de octubre de 1956, p. 6 (vía archive.org)",
+      "source_en": "Amigoe di Curaçao, October 2, 1956, p. 6 (via archive.org)",
+      "license": "Dominio público · artículo de prensa sin firma publicado en 1956 (más de 70 años)",
+      "fallbackUrl": "https://archive.org/details/AMIGOE-1956-10-02"
+    }
+  ],
+  "whatHappened": "En septiembre y octubre de 1956, Curazao hablaba de platillos volantes. El 11 de septiembre, hacia las diez de la mañana, se juntó una multitud en la plaza De Ruyter de Willemstad porque una persona decía haber visto algo que podía ser uno. Un policía de servicio no vio nada, y los demás, según el diario Amigoe di Curaçao, solo distinguieron «un cielo gris».\n\nEl 2 de octubre el mismo diario publicó otra noticia. Muchos isleños aseguraban haber visto objetos raros, escribió con ironía, y hasta un periodista local había dedicado un artículo a su propia observación. El caso más reciente era del lunes 1 de octubre por la noche. Un sargento mayor de la infantería de marina, del que no dio el nombre, había informado de una «bola de fuego» vista a las 20:15 desde el campamento de Suffisant.\n\nSegún el militar, estaba a unos cientos de metros de altura y avanzaba a una velocidad formidable de este a oeste. El 30 de septiembre, añadía la noticia, ya había visto algo parecido. Tiempo antes, varios oficiales y soldados habían observado además un fenómeno extraño que flotaba muy alto y que poco después se perdió de vista. El diario se preguntaba si aquello se podía tomar en serio «y, si es así, ¿cuál es su propósito?».\n\nUn lector contestó de inmediato. J. van Etten, que vivía en el barrio de Salinja, escribió que había visto lo mismo el 1 de octubre y a la misma hora. No era una bola de fuego, sino un objeto que daba una luz blanca y clara, seguido de una raya también blanca. Iba, en efecto, de este a oeste y a gran velocidad. Lo vio unos 15 segundos, en horizontal, muy lejos hacia el norte. La altura no se podía determinar, escribió, pero la creía muy grande, en la estratosfera; visto a esa distancia, admitió, podía dar la impresión de volar bajo. «Tengo que concluir que no era otra cosa que un meteoro», escribió.\n\nEl 4 de octubre apareció una segunda carta, firmada solo por «un suscriptor». Hablaba de otra noche, la del domingo 30 de septiembre a las 20:18. Nunca en su vida había presenciado algo así, decía. Había visto una bola de un blanco muy fuerte que iba hacia el oeste, bastante baja sobre el horizonte, tan grande como la Luna llena y seguida de «una columna de fuego». Duró tres segundos como mucho y le dio la impresión de un cometa. Llamarlo platillo volador, opinó, era conceder demasiado a la fantasía.",
+  "whatHappened_en": "In September and October 1956 Curaçao was talking about flying saucers. On September 11, at about ten in the morning, a crowd gathered in Willemstad's De Ruyter square because one person claimed to have seen something that might be one. A policeman on duty saw nothing, and the others, according to the newspaper Amigoe di Curaçao, could make out only \"a gray sky.\"\n\nOn October 2 the same paper ran another story. Many islanders swore they had seen strange objects, it wrote with some irony, and even a local journalist had devoted an article to his own sighting. The latest case was from the night of Monday, October 1. A sergeant major of the marines, whom it did not name, had reported a \"ball of fire\" seen at 8:15 p.m. from the Suffisant camp.\n\nBy his account it was a few hundred meters up and moving at tremendous speed from east to west. On September 30, the story added, he had already seen something similar. Some time earlier, several officers and men had also watched a strange phenomenon that hovered high in the air and soon afterward disappeared from view. The paper wondered whether such things could be taken seriously, \"and if so, what is their purpose?\"\n\nOne reader answered at once. J. van Etten, who lived in the Salinja neighborhood, wrote that he had seen the same thing on October 1 at the same time. It was not a ball of fire but an object giving off a clear white light, followed by a streak that was also white. It did travel from east to west, and very fast. He watched it for about 15 seconds, moving horizontally, far off to the north. The height could not be determined, he wrote, but he believed it was very great, in the stratosphere; seen from that far away, he granted, it could give the impression of flying low. \"I have to conclude that it was nothing other than a meteor,\" he wrote.\n\nOn October 4 a second letter appeared, signed only \"a subscriber.\" It spoke of a different night, Sunday, September 30, at 8:18 p.m. The writer had never witnessed anything like it. It was a very bright white ball heading west, fairly low over the horizon, as large as the full moon and followed by \"a column of fire.\" It lasted three seconds at most and gave the impression of a comet. To call it a flying saucer, the letter said, was to concede too much to fantasy.",
+  "whyMatters": "El valor de las cartas está en que corrigen al testigo sin desmentirlo. El sargento mayor y Van Etten coinciden en la noche, la hora y el rumbo, pero no en la distancia. El militar situó la bola a unos cientos de metros; el vecino admitió que no podía medirla y la estimó en la estratosfera, a más de diez kilómetros. De noche y sin nada con qué comparar, nadie puede calcular a qué distancia está una luz, y es habitual creer que un meteoro muy brillante ha pasado cerca cuando en realidad iba a decenas de kilómetros de altura.\n\nLo que describe Van Etten es un bólido, un meteoro más brillante que los planetas: luz blanca, estela, gran velocidad y trayectoria horizontal. Quince segundos son muchos para un meteoro, y él mismo lo advirtió. Los que entran casi en horizontal, como el que dibuja la carta, duran más que los otros. No podía ser un satélite que se desintegraba, porque el primero, el Sputnik, se lanzó un año después.\n\nLas dos noches plantean una duda que el periódico no aclaró. El sargento mayor dijo haber visto algo el 30 de septiembre, sin que el diario diera la hora, y otra vez el 1 de octubre a las 20:15. El suscriptor fecha lo suyo el 30 a las 20:18. Pudo ver lo mismo que el militar esa primera noche, y entonces fueron dos meteoros en noches seguidas, algo que no tiene nada de extraño; o bien uno de los testigos se equivocó de día.\n\nFalta lo que permitiría cerrar el caso. El diario no publicó el nombre del militar ni su informe, y no se conoce un registro de la marina. La observación anterior de los oficiales y soldados, algo que flotaba en lo alto y desapareció, no lleva fecha ni hora, y de ella no se puede decir nada.\n\nEl caso sirve también para ver el papel de la prensa. El mismo diario que preguntó en su título por un platillo volador abrió sus páginas a dos lectores que lo negaban, y en tres días la historia pasó de un propósito desconocido a un fenómeno natural.",
+  "whyMatters_en": "The letters matter because they correct the witness without contradicting him. The sergeant major and Van Etten agree on the night, the time and the heading, but not on the distance. The marine placed the ball a few hundred meters up; the civilian admitted that he could not measure the height and put it in the stratosphere, more than ten kilometers up. At night, with nothing to compare it to, no one can judge how far away a light is, and people often believe that a very bright meteor passed close by when it was really dozens of kilometers up.\n\nWhat Van Etten describes is a fireball, a meteor brighter than the planets: white light, a trail, great speed and a horizontal path. Fifteen seconds is long for a meteor, as he himself noted. Those that come in almost horizontally, like the one in his letter, last longer than others. It could not have been a satellite breaking up, because the first one, Sputnik, was launched a year later.\n\nThe two nights raise a question the newspaper did not clear up. The sergeant major said he had seen something on September 30, at an hour the paper did not give, and again on October 1 at 8:15 p.m. The subscriber dates his own sighting to the 30th at 8:18 p.m. He may have seen the same thing as the marine on that first night, which would mean two meteors on consecutive nights, nothing unusual; or one of the witnesses got the day wrong.\n\nWhat would settle the case is missing. The paper did not publish the marine's name or his report, and there is no known navy record. The earlier sighting by officers and men, something that hovered high up and vanished, has no date or time, and nothing can be said about it.\n\nThe case also shows the role of the press. The same newspaper whose headline asked about a flying saucer opened its pages to two readers who denied it, and in three days the story went from an unknown purpose to a natural phenomenon.",
+  "evidence": [
+    "Amigoe di Curaçao, 2 de octubre de 1956, p. 6, en neerlandés: el sargento mayor «beweerde te 20.15 uur een “vuurbol” op enige honderden meters in de lucht te hebben waargenomen» («afirmó haber visto a las 20:15 una “bola de fuego” a unos cientos de metros de altura»), de este a oeste. «Op 30 september heeft hij al iets dergelijks gezien» («el 30 de septiembre ya había visto algo parecido»).",
+    "Carta de J. van Etten, Amigoe, 3 de octubre de 1956, p. 2: objeto blanco con una raya blanca detrás, visible unos 15 segundos, en dirección norte, trayectoria horizontal y cielo casi sin nubes. Conclusión: «niets anders was dan een meteoor» («no era otra cosa que un meteoro»).",
+    "Carta de «un suscriptor», Amigoe, 4 de octubre de 1956, p. 2: el domingo 30 de septiembre a las 20:18, bola blanca del tamaño de la Luna llena, hacia el oeste, seguida de una columna de fuego; tres segundos como mucho.",
+    "Amigoe, 12 de septiembre de 1956, p. 2: aglomeración en la plaza De Ruyter la mañana anterior por un supuesto platillo volador que un policía de servicio no vio."
+  ],
+  "evidence_en": [
+    "Amigoe di Curaçao, October 2, 1956, p. 6, in Dutch: the sergeant major \"beweerde te 20.15 uur een 'vuurbol' op enige honderden meters in de lucht te hebben waargenomen\" (\"claimed to have seen at 8:15 p.m. a 'ball of fire' a few hundred meters up\"), moving from east to west. \"Op 30 september heeft hij al iets dergelijks gezien\" (\"on September 30 he had already seen something similar\").",
+    "Letter from J. van Etten, Amigoe, October 3, 1956, p. 2: a white object with a white streak behind it, visible for about 15 seconds, to the north, on a horizontal path under an almost cloudless sky. Conclusion: \"niets anders was dan een meteoor\" (\"was nothing other than a meteor\").",
+    "Letter from \"a subscriber,\" Amigoe, October 4, 1956, p. 2: on Sunday, September 30, at 8:18 p.m., a white ball the size of the full moon, heading west, followed by a column of fire; three seconds at most.",
+    "Amigoe, September 12, 1956, p. 2: a crowd in De Ruyter square the previous morning over a supposed flying saucer that a policeman on duty did not see."
+  ],
+  "sources": [
+    {
+      "name": "«\"Vliegende schotel\" weer boven Curaçao?», Amigoe di Curaçao, 2 de octubre de 1956, p. 6, en neerlandés",
+      "name_en": "\"'Vliegende schotel' weer boven Curaçao?\" Amigoe di Curaçao, October 2, 1956, p. 6, in Dutch",
+      "url": "https://archive.org/details/AMIGOE-1956-10-02",
+      "note": "La noticia del sargento mayor.",
+      "note_en": "The story about the sergeant major."
+    },
+    {
+      "name": "«Vliegende schotel of meteor?», carta de J. van Etten, Amigoe di Curaçao, 3 de octubre de 1956, p. 2, en neerlandés",
+      "name_en": "\"Vliegende schotel of meteor?\" letter from J. van Etten, Amigoe di Curaçao, October 3, 1956, p. 2, in Dutch",
+      "url": "https://archive.org/details/AMIGOE-1956-10-03",
+      "note": "Otro testigo de la misma hora; propone un meteoro.",
+      "note_en": "Another witness at the same time; he proposes a meteor."
+    },
+    {
+      "name": "«Nog iemand die het luchtverschijnsel zag», carta de un suscriptor, Amigoe di Curaçao, 4 de octubre de 1956, p. 2, en neerlandés",
+      "name_en": "\"Nog iemand die het luchtverschijnsel zag,\" letter from a subscriber, Amigoe di Curaçao, October 4, 1956, p. 2, in Dutch",
+      "url": "https://archive.org/details/AMIGOE-1956-10-04",
+      "note": "Observación de la noche anterior.",
+      "note_en": "A sighting from the night before."
+    },
+    {
+      "name": "«Vliegende schotel waargenomen?», Amigoe di Curaçao, 12 de septiembre de 1956, p. 2, en neerlandés",
+      "name_en": "\"Vliegende schotel waargenomen?\" Amigoe di Curaçao, September 12, 1956, p. 2, in Dutch",
+      "url": "https://archive.org/details/AMIGOE-1956-09-12",
+      "note": "La aglomeración de la plaza De Ruyter.",
+      "note_en": "The crowd in De Ruyter square."
+    }
+  ],
+  "classBasis": {
+    "es": "J. van Etten, que lo vio el mismo día y a la misma hora desde otro barrio, concluyó en su carta al diario que era un meteoro: una luz blanca con estela, rápida, recta y muy alta. El otro lector pensó en un cometa por la cola de fuego. Se le oponen la altura de unos cientos de metros que calculó el sargento mayor, que de noche no se puede medir a ojo, y los 15 segundos, largos pero posibles en un meteoro casi horizontal.",
+    "en": "J. van Etten, who saw it on the same day at the same time from another neighborhood, concluded in his letter to the paper that it was a meteor: a white light with a trail, fast, straight and very high. The other reader thought of a comet because of the fiery tail. Against it stand the sergeant major's estimate of a few hundred meters, which cannot be judged by eye at night, and the 15 seconds, long but possible for a nearly horizontal meteor.",
+    "source": "Amigoe di Curaçao, 2, 3 y 4 oct 1956",
+    "source_en": "Amigoe di Curaçao, Oct 2, 3 and 4, 1956"
+  },
+  "evidenceReviewed": "2027-01-01"
+}

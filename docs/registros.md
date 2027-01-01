@@ -315,6 +315,14 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Nauru, sin ficha**: el barrido de los 840 números solo da una raya rara pescada en 1941 (dic 1941, p. 9), reconocida como raya por quien la contó.
 - **Timor Oriental, sin ficha**: el buque holandés Tromp (26 feb 1942) navegaba probablemente frente a Australia Occidental ese día, según Keith Basterfield; no se halló otro caso con fuente.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 41, Caribe y Guayana (1 ene 2027)
+
+- **Sin fuente suficiente**: San Bartolomé (BL) y Anguila (AI). De Anguila solo hay un aviso anónimo de un minuto en NUFORC (19 oct 2001). Se miraron Blue Book, LDLN, FSR, APRO, MUFON, CNEOS, el volcado de NUFORC y la prensa local.
+- **Prensa de Aruba, Curazao y las Antillas Neerlandesas**: archive.org, colección `arubanewspapers` (Amigoe di Curaçao, Arubaanse Courant), con búsqueda de texto completo. El OCR leyó «10 september» donde la página dice «30 september» (`curazao-1956`): mirar siempre la imagen.
+- **Visuales**: `guadalupe-1959`, `kourou-1977`, `philipsburg-1990` y `san-martin-2023` no tienen imagen libre del suceso. Los dos primeros solo constan en una revista con derechos y en un resumen del GEIPAN (la web dio 503; falta abrir el expediente). De las fotos del halo de 2023 no se halló ninguna con licencia libre; Commons y Openverse respondieron con límite de consultas, así que esa búsqueda no está agotada.
+- **Martinica 1965**: la tabla de tiros del proyecto HARP está en DTIC AD0666744 (archive.org `DTIC_AD0666744`) y la gráfica de vientos de esa misma noche, en AD0645284, p. 33. Las fotos de estelas de esos escaneos son ilegibles.
+- **Guadalupe 1959**: la coincidencia con el misil Jupiter AM-32 (GCAT 1959-S267) es un cálculo propio; ninguna fuente publicada la propone, por eso la ficha queda en `sin_propuesta`.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».

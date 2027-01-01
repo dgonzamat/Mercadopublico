@@ -1,0 +1,104 @@
+{
+  "id": "gran-caiman-1961",
+  "num": 1031,
+  "name": "Gran Caimán · dos técnicos del tiempo ven un óvalo que da un giro",
+  "name_en": "Grand Cayman · two weather technicians see an oval make a loop",
+  "seoTitle": "Gran Caimán 1961: el óvalo con luces del Proyecto Blue Book",
+  "seoTitle_en": "Grand Cayman 1961: Project Blue Book's oval with lights",
+  "seoDescription": "En octubre de 1961 dos hombres de Gran Caimán vieron con binoculares un óvalo brillante rodeado de lucecitas. La Fuerza Aérea de EE. UU. lo cerró por falta de datos.",
+  "seoDescription_en": "In October 1961 two men on Grand Cayman watched a bright oval ringed by small lights through binoculars. The U.S. Air Force closed the case for lack of data.",
+  "year_start": 1961,
+  "country": "KY",
+  "country_name": "Islas Caimán",
+  "flag": "🇰🇾",
+  "location": {
+    "lat": 19.3,
+    "lng": -81.3,
+    "place": "Isla Gran Caimán, Islas Caimán (territorio británico)",
+    "place_en": "Grand Cayman, Cayman Islands (British territory)",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.72,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.19
+  },
+  "probability": 23,
+  "summary": "La noche del 19 al 20 de octubre de 1961, dos hombres de la isla de Gran Caimán vieron con binoculares un objeto ovalado, más brillante que Venus, con lucecitas que parecían girar a su alrededor. Dio una vuelta, se movió de forma irregular y se perdió detrás de unas nubes. La Fuerza Aérea de Estados Unidos lo supo 11 días después por el servicio meteorológico de Washington. El Proyecto Blue Book pensó en un globo, pero los testigos eran técnicos meteorológicos, que debían reconocerlos. Pidió más datos, no los consiguió y cerró el caso por información insuficiente.",
+  "summary_en": "On the night of October 19-20, 1961, two men on the island of Grand Cayman watched through binoculars an oval object, brighter than Venus, with small lights that seemed to circle around it. It made a loop, moved irregularly and was lost behind some clouds. The U.S. Air Force heard about it 11 days later from the weather service in Washington. Project Blue Book thought of a balloon, but the witnesses were weather technicians, who should have recognized one. It asked for more data, did not get it and closed the case for insufficient information.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/gran-caiman-1961-portada.jpg",
+      "type": "image",
+      "title": "Página 2 del mensaje de la Fuerza Aérea",
+      "title_en": "Page 2 of the Air Force message",
+      "description": "Describe el giro del objeto y lo compara con el satélite Echo.",
+      "description_en": "It describes the object's loop and compares it with the Echo satellite.",
+      "source": "Proyecto Blue Book, expediente 8693607 (Archivos Nacionales de EE. UU., vía archive.org)",
+      "source_en": "Project Blue Book, file 8693607 (U.S. National Archives, via archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1961-10-8693607-GrandCaymanIsland-WestIndies"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/gran-caiman-1961-expediente.pdf",
+      "type": "pdf",
+      "title": "Expediente completo del Proyecto Blue Book (en inglés)",
+      "title_en": "Complete Project Blue Book file",
+      "description": "Seis páginas: la tarjeta con la conclusión, el mensaje del 31 de octubre de 1961, la petición de datos del mayor Friend y la respuesta. Los nombres de los testigos están tachados.",
+      "description_en": "Six pages: the card with the conclusion, the message of October 31, 1961, Major Friend's request for data and the reply. The witnesses' names are blacked out.",
+      "source": "Proyecto Blue Book, expediente 8693607 (Archivos Nacionales de EE. UU., vía archive.org)",
+      "source_en": "Project Blue Book, file 8693607 (U.S. National Archives, via archive.org)",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/1961-10-8693607-GrandCaymanIsland-WestIndies"
+    }
+  ],
+  "whatHappened": "Gran Caimán es la mayor de las Islas Caimán, un territorio británico al sur de Cuba. En 1961 vivían allí pocos miles de personas. La noche del 19 al 20 de octubre, con un tiempo de tormentas intermitentes, dos hombres observaron desde tierra algo que no reconocieron.\n\nLo que se sabe está en un mensaje de tres páginas que la base aérea de Bolling, en Washington, envió el 31 de octubre de 1961 a varias oficinas de la Fuerza Aérea. Sigue un formulario fijo, con casillas numeradas. Forma: elíptica. Número: uno. Brillo: mayor que el de Venus. Era ovalado y «parecía tener pequeñas luces que se movían alrededor del objeto en el sentido de las agujas del reloj», y brillaba más por la parte de atrás. No dejaba estela ni hacía ruido.\n\nSu recorrido fue extraño: «Hizo un giro completo y movimientos erráticos e irregulares, y se observó que cambiaba de dirección cuando desapareció detrás de un banco de nubes». Era más brillante que el satélite Echo, un gran globo de plástico con cubierta metálica que en esos años se veía cruzar el cielo a simple vista, y se movía más rápido. Los testigos usaron binoculares.\n\nMuchas casillas dicen solo «UNK», desconocido: la dirección, la altura en el cielo, la duración. De la hora, el mensaje dice «noche». Los nombres de los dos hombres están tachados en la copia pública. Su oficio no aparece en la parte legible; es la tarjeta del archivo la que los llama técnicos meteorológicos. La información no venía directamente de ellos, sino de Arthur W. Youmans, administrador del programa de investigación de tormentas severas de la oficina meteorológica de Estados Unidos, que la transmitió desde Washington.\n\nEl 14 de noviembre, el mayor Robert Friend, jefe del Proyecto Blue Book, el programa de la Fuerza Aérea sobre ovnis, contestó que con eso no se podía llegar a una conclusión válida. Pidió una investigación. Quería saber el tamaño comparado del objeto, su altura y dirección al principio y al final, cuánto había durado, el estado del tiempo y si había otros testigos. La respuesta llegó en dos días y ocupa una frase: no había más información «porque el personal implicado no se encuentra cerca de esta base».",
+  "whatHappened_en": "Grand Cayman is the largest of the Cayman Islands, a British territory south of Cuba. In 1961 a few thousand people lived there. On the night of October 19-20, in intermittently stormy weather, two men on the ground saw something they did not recognize.\n\nWhat is known comes from a three-page message that Bolling Air Force Base, in Washington, sent to several Air Force offices on October 31, 1961. It follows a fixed form with numbered boxes. Shape: elliptical. Number: one. Brightness: greater than Venus. It was oval and \"appeared to have small lights that moved clockwise around object,\" and it was brighter at the back end. It left no trail and made no sound.\n\nIts path was odd: it \"made a loop and erratic and irregular movements and was observed to change directions when it disappeared behind cloud bank.\" It was brighter than the Echo satellite, a large metal-coated plastic balloon that in those years could be seen crossing the sky with the naked eye, and it moved faster. The witnesses used binoculars.\n\nMany boxes say only \"UNK,\" unknown: the direction, the height in the sky, the duration. As for the time, the message says \"night.\" The names of the two men are blacked out in the public copy. The legible part does not give their occupation; it is the file's record card that calls them meteorological technicians. The information did not come straight from them but from Arthur W. Youmans, business manager of the U.S. Weather Bureau's severe storms research program, who relayed it from Washington.\n\nOn November 14 Major Robert Friend, head of Project Blue Book, the Air Force's UFO program, replied that this was not enough to reach a valid conclusion. He asked for an investigation. He wanted to know the object's comparative size, its height and direction at the start and at the end, how long it had lasted, the weather and whether there were other witnesses. The answer came within two days and takes up one sentence: no further information was available \"since personnel involved are not located near this base.\"",
+  "whyMatters": "Lo que distingue este aviso es quién lo dio. La tarjeta de Blue Book dice que los testigos eran técnicos meteorológicos. Su trabajo incluía seguir globos en el cielo, algunos con una pequeña luz para verlos de noche. El analista escribió que el tiempo tormentoso llevaba a pensar en un globo, y que, sin embargo, unos técnicos así «deberían conocer» esas observaciones. Pidió más datos, no llegaron porque los testigos estaban lejos, y el caso quedó como de datos insuficientes.\n\nEl informe tiene debilidades claras. Es de segunda mano, se escribió 11 días después y no trae ni siquiera la hora. Un objeto más brillante que Venus visto entre nubes de tormenta pudo ser varias cosas: un avión con las luces de aterrizaje encendidas, un planeta que parece moverse cuando corren las nubes, relámpagos lejanos. Según un cálculo hecho para este caso, Venus no salió hasta las 4:40, y Júpiter, visible hasta medianoche, brilla menos que Venus. Ninguno da giros completos.\n\nEl mensaje compara el objeto con el Echo solo por el brillo y la rapidez, lo que sugiere que al menos uno de los dos hombres había visto el satélite. No dice a qué distancia estaba ni qué se distinguía sin binoculares. Sostenidos a pulso, estos hacen temblar y estirarse cualquier luz intensa, y eso puede dar forma y movimiento a lo que a simple vista es un punto.\n\nEl trámite retrata cómo trabajaba Blue Book en esos años. El mayor Friend hizo las preguntas correctas a las dos semanas, pero la base que debía investigar estaba en Washington, a más de 2.000 kilómetros de la isla. En el archivo no consta que alguien llamara a los testigos ni a Youmans, aunque el primer mensaje traía la dirección de unos y el teléfono del otro.\n\nNo se conoce otra fuente del suceso. Con lo que hay no se puede afirmar qué vieron, y tampoco que fuera algo extraordinario.",
+  "whyMatters_en": "What sets this report apart is who made it. The Blue Book card says the witnesses were weather technicians. Their job included following balloons across the sky, some of them carrying a small light so they could be seen at night. The analyst wrote that the stormy weather pointed to a balloon, and yet technicians like these \"should have knowledge\" of such observations. He asked for more data, which never came because the witnesses were far away, and the case was listed as insufficient data.\n\nThe report has clear weaknesses. It is secondhand, it was written 11 days later and it does not even give the time. An object brighter than Venus seen among storm clouds could have been several things: a plane with its landing lights on, a planet that seems to move when clouds race past, distant lightning. By a calculation made for this case, Venus did not rise until 4:40 a.m., and Jupiter, visible until midnight, is dimmer than Venus. Neither makes loops.\n\nThe message compares the object with Echo only for brightness and speed, which suggests that at least one of the two men had seen the satellite. It does not say how far away it was or what could be made out without binoculars. Hand-held, they make any intense light shake and stretch, and that can give shape and movement to what is a dot to the naked eye.\n\nThe paperwork shows how Blue Book worked in those years. Major Friend asked the right questions within two weeks, but the base that was supposed to investigate was in Washington, more than 2,000 kilometers from the island. The file shows no sign that anyone called the witnesses or Youmans, although the first message gave the address of the former and the phone number of the latter.\n\nThere is no other known source for the event. With what there is, no one can say what they saw, or that it was anything extraordinary.",
+  "evidence": [
+    "Mensaje AF IN 46615 de la base de Bolling, 31 de octubre de 1961: «OVAL IN SHAPE AND APPEARED TO HAVE SMALL LIGHTS THAT MOVED CLOCKWISE AROUND OBJECT AND BRIGHTER ON BACK END» («De forma ovalada; parecía tener pequeñas luces que se movían en el sentido de las agujas del reloj alrededor del objeto, y más brillante por detrás»).",
+    "Trayectoria, en el mismo mensaje: «MADE A LOOP AND ERRATIC AND IRREGULAR MOVEMENTS [...] BRIGHTER THAN ECHO SATELLITE AND MOVED MORE RAPIDLY» («Hizo un giro completo y movimientos erráticos e irregulares [...] Más brillante que el satélite Echo y más rápido»). Observación desde tierra, con binoculares.",
+    "Petición del mayor Robert J. Friend, 14 de noviembre de 1961: «YOUR REPORT DOES NOT CONTAIN SUFFICIENT INFO FOR A VALID CONCLUSION» («Su informe no contiene información suficiente para una conclusión válida»).",
+    "Respuesta de Bolling, 16 de noviembre de 1961: no hay más información «SINCE PERSONNEL INVOLVED ARE NOT LOCATED NEAR THIS BASE» («porque el personal implicado no se encuentra cerca de esta base»).",
+    "Tarjeta del Proyecto Blue Book: marcada «Insufficient Data for Evaluation» («datos insuficientes para evaluar»). Comentario: el tiempo tormentoso sugería un globo, «however witnesses were meteorological technicians» («sin embargo, los testigos eran técnicos meteorológicos»)."
+  ],
+  "evidence_en": [
+    "Message AF IN 46615 from Bolling Air Force Base, October 31, 1961: \"OVAL IN SHAPE AND APPEARED TO HAVE SMALL LIGHTS THAT MOVED CLOCKWISE AROUND OBJECT AND BRIGHTER ON BACK END.\"",
+    "Path, in the same message: \"MADE A LOOP AND ERRATIC AND IRREGULAR MOVEMENTS [...] BRIGHTER THAN ECHO SATELLITE AND MOVED MORE RAPIDLY.\" Ground observation, with binoculars.",
+    "Request from Major Robert J. Friend, November 14, 1961: \"YOUR REPORT DOES NOT CONTAIN SUFFICIENT INFO FOR A VALID CONCLUSION.\"",
+    "Reply from Bolling, November 16, 1961: no further information is available \"SINCE PERSONNEL INVOLVED ARE NOT LOCATED NEAR THIS BASE.\"",
+    "Project Blue Book card: marked \"Insufficient Data for Evaluation.\" Comment: the stormy weather suggested a balloon, \"however witnesses were meteorological technicians.\""
+  ],
+  "sources": [
+    {
+      "name": "Proyecto Blue Book, expediente 8693607, Gran Caimán, octubre de 1961 (6 páginas), en inglés",
+      "name_en": "Project Blue Book, file 8693607, Grand Cayman, October 1961 (6 pages)",
+      "url": "https://archive.org/details/1961-10-8693607-GrandCaymanIsland-WestIndies",
+      "note": "Tarjeta, mensaje del 31 de octubre, petición del 14 de noviembre y respuesta del 16.",
+      "note_en": "Card, message of October 31, request of November 14 and reply of the 16th."
+    },
+    {
+      "name": "AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+      "name_en": "AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+    }
+  ],
+  "classBasis": {
+    "es": "El analista de Blue Book pensó en un globo por el tiempo tormentoso, aunque anotó que los testigos eran técnicos meteorológicos que debían conocerlos; como no llegaron los datos pedidos, el caso se cerró por datos insuficientes. El informe es de segunda mano y no da hora, dirección ni duración. La tasa base apunta a causas corrientes: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales.",
+    "en": "The Blue Book analyst thought of a balloon because of the stormy weather though he noted that the witnesses were weather technicians who should have known one; since the data he asked for never came, the case was closed for insufficient data. The report is secondhand and gives no time, direction or duration. The base rate points to ordinary causes: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+    "source": "Proyecto Blue Book, expediente 8693607 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Project Blue Book, file 8693607 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+  },
+  "evidenceReviewed": "2027-01-01"
+}

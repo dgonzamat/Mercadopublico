@@ -1,0 +1,123 @@
+{
+  "id": "san-martin-2023",
+  "num": 1024,
+  "name": "San Martín · un halo enorme cruza el cielo al anochecer",
+  "name_en": "Saint Martin · a huge halo crosses the sky at nightfall",
+  "seoTitle": "San Martín 2023: el halo del cielo que era un cohete",
+  "seoTitle_en": "Saint Martin 2023: the halo in the sky was a rocket",
+  "seoDescription": "El 27 de febrero de 2023 vecinos de San Martín y otras islas filmaron un halo que crecía en el cielo. Era un cohete Falcon 9 lanzado minutos antes en Florida.",
+  "seoDescription_en": "On February 27, 2023, people in Saint Martin and other islands filmed a growing halo in the sky. It was a Falcon 9 rocket launched minutes earlier in Florida.",
+  "year_start": 2023,
+  "country": "MF",
+  "country_name": "San Martín (Francia)",
+  "flag": "🇲🇫",
+  "location": {
+    "lat": 18.07,
+    "lng": -63.08,
+    "place": "Marigot y otros puntos de San Martín (parte francesa)",
+    "place_en": "Marigot and elsewhere in Saint Martin, a French overseas collectivity",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "cohete_misil",
+  "posterior": {
+    "mundano_natural": 0.985,
+    "humana_clasificada": 0.005,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.005,
+    "indet": 0.005
+  },
+  "probability": 1,
+  "summary": "Al anochecer del 27 de febrero de 2023, muchos vecinos de San Martín, en el norte de las Antillas, vieron en el cielo una luz rodeada de un halo ancho y ovalado que parecía alejarse hacia el espacio. Varios la filmaron, y en las redes se preguntó si eran extraterrestres. También la vieron desde Puerto Rico, las Islas Vírgenes y Antigua. Al día siguiente la prensa de la isla dio la respuesta: era un cohete Falcon 9 de la empresa SpaceX, lanzado desde Cabo Cañaveral, en Florida, cuando en la isla eran las 19:13, con 21 satélites de la red Starlink.",
+  "summary_en": "At nightfall on February 27, 2023, many people in Saint Martin, in the northern Antilles, saw a light in the sky surrounded by a wide oval halo that seemed to be heading off into space. Several filmed it, and on social media people asked whether it was aliens. It was also seen from Puerto Rico, the Virgin Islands and Antigua. The next day the island's press gave the answer: it was a Falcon 9 rocket from the company SpaceX, launched from Cape Canaveral, Florida, when it was 7:13 p.m. on the island, with 21 satellites for the Starlink network.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "La isla de San Martín está dividida en dos: el norte es una colectividad francesa de ultramar y el sur, Sint Maarten, un país del Reino de los Países Bajos. El lunes 27 de febrero de 2023 ya era de noche cuando mucha gente de la parte francesa se detuvo a mirar hacia arriba.\n\nUn punto luminoso avanzaba por el cielo. A su alrededor se abría, según la emisora antillana RCI, «un ancho halo un poco ovalado que parecía extenderse hacia el espacio». Varias personas lo filmaron y las preguntas llenaron las redes sociales: «¿Qué era esa luz? ¿Se trataba de extraterrestres?». Según la emisora, la vieron sobre todo en San Martín y en Puerto Rico.\n\nLo mismo ocurrió en las islas vecinas. En Antigua, el sitio Antigua News publicó esa misma noche, a las 21:11, una nota que empezaba por preguntar a sus lectores si habían visto «una luz extraña» que parecía venir del sur del país. Un vecino había visto los rayos desde Friars Hill Road, y quienes estaban en Jolly Harbour la habían visto mejor. El sitio aún no sabía qué era, aunque recogía que algunos hablaban de satélites de SpaceX.\n\nUn lector que estaba en el balcón de un hotel de Antigua describió la escena con más detalle al día siguiente. Había visto un punto tenue, a unos 30 grados sobre el horizonte, que avanzaba más rápido que un avión y más lento que un meteoro. Luego pareció girar o desaparecer, y dejó una nube luminosa que tardó uno o dos minutos en borrarse.\n\nEl 28 de febrero, Le Pélican, el diario de la parte francesa, abrió su artículo con una respuesta: «No, los extraterrestres no cruzaron el cielo del Caribe a bordo de un platillo volador». Era un cohete Falcon 9, lanzado desde la base de Cabo Cañaveral para poner en órbita 21 satélites. Las fotos, añadía, daban la vuelta a las redes sociales. RCI publicó la misma explicación ese mediodía.",
+  "whatHappened_en": "The island of Saint Martin is divided in two: the north is a French overseas collectivity, and the south, Sint Maarten, is a country within the Kingdom of the Netherlands. On Monday, February 27, 2023, it was already dark when many people on the French side stopped to look up.\n\nA point of light was moving across the sky. Around it, according to the Antillean radio station RCI, there opened \"a wide, slightly oval halo that seemed to stretch out toward space.\" Several people filmed it, and questions filled social media: \"What was that light? Was it aliens?\" According to the station, it was seen mainly in Saint Martin and Puerto Rico.\n\nThe same thing happened on neighboring islands. In Antigua, the website Antigua News ran an item that very night, at 9:11 p.m., that began by asking readers whether they had seen \"a strange light\" that seemed to come from the south side of the country. One resident had seen the rays from Friars Hill Road, and people in Jolly Harbour had a better view. The site did not yet know what it was, although it noted that some were talking about SpaceX satellites.\n\nA reader who had been on a hotel balcony in Antigua described the scene in more detail the next day. He had seen a faint dot, about 30 degrees above the horizon, moving faster than a plane and slower than a meteor. It then seemed to turn or vanish, leaving a luminous cloud that took a minute or two to fade.\n\nOn February 28 Le Pélican, the newspaper on the French side, opened its story with an answer: \"No, aliens did not cross the Caribbean sky aboard a flying saucer.\" It was a Falcon 9 rocket, launched from Cape Canaveral to put 21 satellites into orbit. Photos of it, the paper added, were making the rounds on social media. RCI published the same explanation at midday.",
+  "whyMatters": "La hora del lanzamiento cierra el caso. El catálogo del astrofísico Jonathan McDowell lo registra a las 23:13:50 de Greenwich, que en San Martín eran las 19:13. El cohete salió hacia el sureste, y la isla queda en esa dirección, a unos 2.100 kilómetros de la rampa. A un Falcon 9 le bastan unos nueve minutos para alcanzar la órbita, de modo que llega a las inmediaciones de las islas todavía en pleno ascenso o recién terminado.\n\nEl halo se explica por la altura y por la hora. En San Martín el Sol se había puesto hacía algo más de una hora, pero muy arriba, hacia el noroeste, por donde venía el cohete, todavía daba de lleno. Allí arriba casi no hay aire que contenga los gases del motor, que se abren en una nube enorme. Iluminada por el Sol contra un cielo ya negro, esa nube parece un globo de luz con un punto en el centro.\n\nNo todas las luces de esa noche fueron el cohete. En las Islas Caimán, mucho más al oeste, las redes también hablaron de un «ovni». La sociedad astronómica local aclaró que el Falcon 9 pudo verse justo antes de la puesta del Sol. Otra luz, vista hacia las ocho de la noche, probablemente era el foco de un avión. Un suceso llamativo hace que la gente mire hacia arriba y encuentre otras cosas.\n\nLa prensa tardó menos de un día en resolverlo, pero la sorpresa se repitió. En marzo de 2024 el diario The Daily Herald, de la parte neerlandesa, describió un gran haz de luz que apareció por el noroeste y sobresaltó a muchos un domingo poco después de las siete. Era otro Falcon 9. Los cohetes que salen de Florida hacia el sureste pasan por delante de estas islas, y el efecto se repite cada vez que el lanzamiento coincide con el anochecer.\n\nLa comparación ayuda a leer casos antiguos, como el de Martinica en 1965 [[martinica-1965]], donde también hubo una luz con halo y una estela que quedó flotando. Entonces nadie publicó la hora del disparo al día siguiente, y la explicación tardó 45 años.",
+  "whyMatters_en": "The launch time settles the case. The catalog kept by astrophysicist Jonathan McDowell lists it at 23:13:50 Greenwich time, which was 7:13 p.m. in Saint Martin. The rocket headed southeast, and the island lies in that direction, about 2,100 kilometers from the pad. A Falcon 9 needs only some nine minutes to reach orbit, so it arrives in the vicinity of the islands while still climbing or just after it has finished.\n\nThe halo is explained by the height and the hour. In Saint Martin the sun had set a little over an hour earlier, but high up to the northwest, where the rocket was coming from, it was still shining in full. At that height there is almost no air to contain the engine's gases, which spread into an enormous cloud. Lit by the sun against an already black sky, that cloud looks like a globe of light with a dot at its center.\n\nNot every light that night was the rocket. In the Cayman Islands, much farther west, social media also talked of a \"UFO.\" The local astronomical society explained that the Falcon 9 may have been visible just before sunset. Another light, seen at around eight in the evening, was probably the search lamp of an aircraft. A striking event makes people look up and find other things.\n\nThe press took less than a day to solve it, but the surprise was repeated. In March 2024 The Daily Herald, a newspaper on the Dutch side, described a large beam of light that appeared in the northwest and startled many people one Sunday shortly after seven. It was another Falcon 9. Rockets leaving Florida toward the southeast pass in front of these islands, and the effect recurs whenever a launch coincides with nightfall.\n\nThe comparison helps in reading older cases such as the one in Martinique in 1965 [[martinica-1965]], which also involved a light with a halo and a trail that stayed floating. Back then nobody published the firing time the next day, and the explanation took 45 years.",
+  "evidence": [
+    "RCI, 28 de febrero de 2023, 12:35, en francés: los vecinos filmaron «un large halo un peu ovale qui semblait s'étendre vers l'espace» («un ancho halo un poco ovalado que parecía extenderse hacia el espacio»). «S'agissait-il d'extraterrestres ?» («¿Se trataba de extraterrestres?»).",
+    "Le Pélican, 28 de febrero de 2023, en francés: «de nombreux habitants ont aperçu un point lumineux dans le ciel» («muchos habitantes vieron un punto luminoso en el cielo»); era un Falcon 9 con 21 satélites, misión Starlink 6-1.",
+    "Catálogo GCAT de Jonathan McDowell (launch.tsv): lanzamiento 2023-026, Falcon 9, Starlink Group 6-1, rampa LC40 de Cabo Cañaveral, 27 de febrero de 2023 a las 23:13:50 de Greenwich.",
+    "Antigua News, 27 de febrero de 2023, 21:11: «strange light» («luz extraña») vista desde Friars Hill Road y Jolly Harbour; el origen aún no estaba claro.",
+    "Cayman Compass, 28 de febrero de 2023: la sociedad astronómica de las Islas Caimán separa el cohete, lanzado a las 18:13 de allí, de otra luz vista hacia las 20:00, y recoge que desde Puerto Rico hasta las Islas Vírgenes se vio un objeto ovalado blanquecino.",
+    "Cálculo para este caso: a las 19:20, hora de San Martín, el Sol estaba unos 15 grados por debajo del horizonte."
+  ],
+  "evidence_en": [
+    "RCI, February 28, 2023, 12:35 p.m., in French: residents filmed \"un large halo un peu ovale qui semblait s'étendre vers l'espace\" (\"a wide, slightly oval halo that seemed to stretch out toward space\"). \"S'agissait-il d'extraterrestres ?\" (\"Was it aliens?\").",
+    "Le Pélican, February 28, 2023, in French: \"de nombreux habitants ont aperçu un point lumineux dans le ciel\" (\"many residents saw a point of light in the sky\"); it was a Falcon 9 with 21 satellites, mission Starlink 6-1.",
+    "Jonathan McDowell's GCAT catalog (launch.tsv): launch 2023-026, Falcon 9, Starlink Group 6-1, pad LC40 at Cape Canaveral, February 27, 2023, at 23:13:50 Greenwich time.",
+    "Antigua News, February 27, 2023, 9:11 p.m.: a \"strange light\" seen from Friars Hill Road and Jolly Harbour; its origin was still unclear.",
+    "Cayman Compass, February 28, 2023: the Cayman Islands Astronomical Society separates the rocket, launched at 6:13 p.m. Cayman time, from another light seen at around 8 p.m., and reports that a whitish oval object was seen from Puerto Rico to the U.S. Virgin Islands.",
+    "Calculation for this case: at 7:20 p.m. in Saint Martin the sun was about 15 degrees below the horizon."
+  ],
+  "sources": [
+    {
+      "name": "«Une fusée Space X fait le show dans le ciel des Caraïbes», Le Pélican (28 de febrero de 2023), en francés",
+      "name_en": "\"Une fusée Space X fait le show dans le ciel des Caraïbes,\" Le Pélican (February 28, 2023), in French",
+      "url": "https://www.lepelican-journal.com/une-fusee-space-x-fait-le-show-dans-le-ciel-des-caraibes/",
+      "note": "Diario de la parte francesa; identifica el cohete.",
+      "note_en": "Newspaper on the French side; it identifies the rocket."
+    },
+    {
+      "name": "«La fusée Falcon 9 de Space X observée dans le ciel du nord de la Caraïbe», RCI (28 de febrero de 2023), en francés",
+      "name_en": "\"La fusée Falcon 9 de Space X observée dans le ciel du nord de la Caraïbe,\" RCI (February 28, 2023), in French",
+      "url": "https://rci.fm/deuxiles/infos/Insolite/La-fusee-Falcon-9-de-Space-X-observee-dans-le-ciel-du-nord-de-la-Caraibe",
+      "note": "Describe el halo y las preguntas en las redes.",
+      "note_en": "Describes the halo and the questions on social media."
+    },
+    {
+      "name": "«Did you see a strange light in the night sky?», Antigua News (27 de febrero de 2023), en inglés",
+      "name_en": "\"Did you see a strange light in the night sky?\" Antigua News (February 27, 2023)",
+      "url": "https://antigua.news/2023/02/27/did-you-see-a-strange-light-in-the-night-sky",
+      "note": "Publicada la misma noche, antes de conocerse la causa; el testimonio del hotel está en los comentarios.",
+      "note_en": "Published the same night, before the cause was known; the hotel account is in the comments."
+    },
+    {
+      "name": "«SpaceX Falcon 9 sparks UFO chatter», Cayman Compass (28 de febrero de 2023), en inglés",
+      "name_en": "\"SpaceX Falcon 9 sparks UFO chatter,\" Cayman Compass (February 28, 2023)",
+      "url": "https://www.caymancompass.com/2023/02/28/spacex-falcon-9-sparks-ufo-chatter/"
+    },
+    {
+      "name": "«Spectacular sight», The Daily Herald (11 de marzo de 2024), en inglés",
+      "name_en": "\"Spectacular sight,\" The Daily Herald (March 11, 2024)",
+      "url": "https://www.thedailyherald.sx/islands/spectacular-sight",
+      "note": "Otro Falcon 9 visto desde la isla.",
+      "note_en": "Another Falcon 9 seen from the island."
+    },
+    {
+      "name": "J. McDowell, GCAT, lista de lanzamientos (launch.tsv), en inglés",
+      "name_en": "J. McDowell, GCAT, launch list (launch.tsv)",
+      "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+      "note": "Hora del lanzamiento 2023-026.",
+      "note_en": "Time of launch 2023-026."
+    }
+  ],
+  "classBasis": {
+    "es": "Le Pélican y RCI lo identificaron al día siguiente como el Falcon 9 que puso en órbita 21 satélites Starlink. La hora del lanzamiento, las 19:13 en la isla, y el rumbo hacia el sureste coinciden, y el halo es el que forman los gases del motor a gran altura cuando aún les da el Sol. No se conoce ninguna objeción.",
+    "en": "Le Pélican and RCI identified it the next day as the Falcon 9 that put 21 Starlink satellites into orbit. The launch time, 7:13 p.m. on the island, and the southeasterly heading match, and the halo is the kind formed by engine gases at great height while the sun still reaches them. There are no known objections.",
+    "source": "Le Pélican, 28 feb 2023 · RCI, 28 feb 2023 · J. McDowell, GCAT (launch.tsv)",
+    "source_en": "Le Pélican, Feb 28, 2023 · RCI, Feb 28, 2023 · J. McDowell, GCAT (launch.tsv)"
+  },
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/san-martin-2023-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · el halo ovalado del cohete sobre San Martín",
+      "title_en": "Recreation · the rocket's oval halo over Saint Martin",
+      "description": "El halo sigue la descripción de la emisora RCI. La bahía es Great Bay, en la parte neerlandesa de la isla, en una foto de 2025; la dirección y el tamaño del halo son aproximados.",
+      "description_en": "The halo follows the description given by the radio station RCI. The bay is Great Bay, on the Dutch side of the island, in a 2025 photo; the direction and size of the halo are approximate.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Ymnes, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Ymnes, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Great_Bay_(Sint_Maarten)_2025_-_1.jpg"
+    }
+  ]
+}

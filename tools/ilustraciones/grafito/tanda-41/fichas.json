@@ -1,0 +1,62 @@
+{
+ "philipsburg-1990": {
+  "jpg": "ph.jpg",
+  "title": "Recreación · la luz difusa que revoloteaba delante de las colinas de Great Bay",
+  "title_en": "Recreation · the fuzzy light fluttering in front of the hills at Great Bay",
+  "description": "La bahía es la del relato, en una foto de 2025. El recorrido de la luz es aproximado.",
+  "description_en": "The bay is the one in the account, in a 2025 photo. The path of the light is approximate.",
+  "base": {
+   "autor": "Ymnes",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Great_Bay_(Sint_Maarten)_2025_-_1.jpg"
+  }
+ },
+ "guadalupe-1959": {
+  "jpg": "gp.jpg",
+  "title": "Recreación · las cuatro luces en fila y las dos bolas de fuego sobre Le Moule",
+  "title_en": "Recreation · the four lights in a row and the two fireballs over Le Moule",
+  "description": "La casa es de otra azucarera antigua de Le Moule, en una foto de 2023, no la de Gascon. La estrella sola de la izquierda es la polar.",
+  "description_en": "The house belongs to another old sugar estate in Le Moule, in a 2023 photo; it is not Gascon's. The lone star on the left is the North Star.",
+  "base": {
+   "autor": "Habitation Néron",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Ancienne_maison_du_gereur.jpg"
+  }
+ },
+ "martinica-1965": {
+  "jpg": "mq.jpg",
+  "title": "Recreación · la bola de luz, su estela y las dos vueltas que describió Figuet",
+  "title_en": "Recreation · the ball of light, its trail and the two loops Figuet described",
+  "description": "Fort-de-France desde la bahía, en una foto de 2009. Los marinos miraban en otra dirección, hacia el sureste.",
+  "description_en": "Fort-de-France from the bay, in a 2009 photo. The sailors were looking in another direction, toward the southeast.",
+  "base": {
+   "autor": "Jean-Louis Lascoux",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Fort-de-France-baie.jpg"
+  }
+ },
+ "kourou-1977": {
+  "jpg": "gf.jpg",
+  "title": "Recreación · el punto de luz que trazaba figuras y bajó en espiral sobre Kourou",
+  "title_en": "Recreation · the point of light that traced shapes and spiraled down over Kourou",
+  "description": "La plaza está dibujada a partir de una foto de 2013 y no es la del restaurante. El resumen no dice qué figuras eran; el trazo es supuesto.",
+  "description_en": "The square is drawn from a 2013 photo and is not where the restaurant was. The summary does not say what the shapes were; the line is assumed.",
+  "base": {
+   "autor": "Cayambe",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Kourou_centre_2013.jpg"
+  }
+ },
+ "san-martin-2023": {
+  "jpg": "mf.jpg",
+  "title": "Recreación · el halo ovalado del cohete sobre San Martín",
+  "title_en": "Recreation · the rocket's oval halo over Saint Martin",
+  "description": "El halo sigue la descripción de la emisora RCI. La bahía es Great Bay, en la parte neerlandesa de la isla, en una foto de 2025; la dirección y el tamaño del halo son aproximados.",
+  "description_en": "The halo follows the description given by the radio station RCI. The bay is Great Bay, on the Dutch side of the island, in a 2025 photo; the direction and size of the halo are approximate.",
+  "base": {
+   "autor": "Ymnes",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Great_Bay_(Sint_Maarten)_2025_-_1.jpg"
+  }
+ }
+}
