@@ -1,0 +1,133 @@
+{
+  "id": "luxemburgo-1986",
+  "num": 977,
+  "name": "Luxemburgo · luces en fila cruzan el cielo al amanecer",
+  "name_en": "Luxembourg · a string of lights crosses the sky at sunrise",
+  "seoTitle": "El ovni de Luxemburgo del 23 de septiembre de 1986",
+  "seoTitle_en": "The Luxembourg UFO of September 23, 1986",
+  "seoDescription": "El 23 de septiembre de 1986 una fila de luces cruzó el cielo de Luxemburgo al amanecer. Se habló de un cohete perdido y de chatarra espacial; era un meteoro.",
+  "seoDescription_en": "On September 23, 1986, a string of lights crossed Luxembourg's sky at sunrise. A stray missile and space junk were blamed; it was a meteor.",
+  "year_start": 1986,
+  "country": "LU",
+  "country_name": "Luxemburgo",
+  "flag": "🇱🇺",
+  "location": {
+    "lat": 49.85,
+    "lng": 6.05,
+    "place": "Wiltz, Ettelbrück y aeropuerto del Findel, Luxemburgo",
+    "place_en": "Wiltz, Ettelbruck and Findel airport, Luxembourg",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "astronomico",
+  "objectDetail": "meteoro",
+  "posterior": {
+    "mundano_natural": 0.97,
+    "humana_clasificada": 0,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0,
+    "indet": 0.03
+  },
+  "probability": 3,
+  "summary": "El 23 de septiembre de 1986, hacia las siete y media de la mañana, mucha gente vio en Luxemburgo un objeto azulado seguido de otros más pequeños. Seis techadores que empezaban la jornada en Wiltz dijeron que les había pasado por encima. En el aeropuerto del Findel se supuso que era un cohete perdido en unas maniobras militares, y desde Francia llegó la versión de que eran restos de cohetes soviéticos. El astrónomo belga Jacques Sauval reunió más de cien testimonios de seis países y concluyó que había sido un meteoro muy brillante, a unos 80 kilómetros de altura.",
+  "summary_en": "On September 23, 1986, at about 7:30 in the morning, many people in Luxembourg saw a bluish object followed by smaller ones. Six roofers in Wiltz said it had passed right over them. At Findel airport the guess was a missile lost during military maneuvers, and from France came word that it was debris from Soviet rockets. The Belgian astronomer Jacques Sauval gathered more than a hundred reports from six countries and concluded that it had been a very bright meteor, some 50 miles up.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El martes 23 de septiembre de 1986, poco antes de las siete y media de la mañana, seis techadores de la empresa Claude Küntsch se preparaban para empezar la jornada en Wiltz, en el norte de Luxemburgo. Algo pasó por encima de ellos, del lado de Kautenbach hacia el de Doncols, de este a oeste. Contaron al diario Tageblatt que era un objeto grande acompañado de varios cuerpos pequeños, más gruesos por delante y con una llama azulada detrás, como la de un soplete. Le calcularon unos 150 metros de altura. «Vimos la cosa unos cinco a ocho segundos», dijo uno de ellos, Zick Federspiel, y añadió que tardaron un rato en poder hablar.\n\nEn Ettelbrück, unos 18 kilómetros al sureste, había niebla alta. Una vecina avisó a la señora Colling, que llevaba a su hijo a la escuela, y ella alcanzó a mirar tres o cuatro segundos. Lo describió con forma de serpiente, azulado por delante y por detrás, y creyó que volaba por debajo de la niebla. El Letzeburger Journal, otro diario del país, habló de un objeto azulado con cola blanca y enumeró los lugares donde se había visto: la capital, Larochette, Junglinster, Dudelange, Esch y otros, casi de punta a punta del Gran Ducado.\n\nLa gente llamó por teléfono para preguntar qué era. En el Findel, el aeropuerto de la capital, se supuso que se trataba de «un cohete que se perdió en las maniobras militares que se realizan en estos momentos». El Journal recogió también, como versión del aeropuerto, que el objeto se había podido observar en la pantalla del radar y que «no pertenecía al tráfico aéreo normal». El semanario d'Letzeburger Land publicó lo contrario tres días después: según la información disponible, ningún radar lo había registrado, y los controladores del aeropuerto solo habían informado de contacto visual.\n\nLas luces se habían visto a la vez en Bélgica, los Países Bajos, Alemania y Francia. A las 11:33, la agencia France Presse las atribuyó a dos cohetes soviéticos cuya caída esperaba para mediados de mes NORAD, el mando norteamericano que vigila el espacio. El centro espacial francés consideraba probable esa explicación. En Alemania, el observatorio de Bochum habló de un meteorito de entre tres y cinco kilos. Por la noche, otro cable de la misma agencia, enviado desde Holanda, aseguraba que no eran restos de cohetes, sino meteoritos.\n\nEn Bruselas, uno de los testigos era Jacques Sauval, del Observatorio Real de Bélgica. Había visto desde su ventana, junto con su esposa, una mancha brillante seguida de cinco o seis más pequeñas, «como patitos detrás de su madre en un estanque». Durante un año pidió datos a colegas y aficionados, y publicó dos artículos en la revista Ciel et Terre. Situó el paso hacia las 7:32, apenas salido el sol, en dirección suroeste. En su mapa, la trayectoria cruza Bélgica y deja Luxemburgo al sur.",
+  "whatHappened_en": "On Tuesday, September 23, 1986, shortly before 7:30 in the morning, six roofers from the firm of Claude Küntsch were getting ready for work in Wiltz, in northern Luxembourg. Something passed over them, from the direction of Kautenbach toward Doncols, from east to west. They told the daily Tageblatt that it was a large object accompanied by several small bodies, thicker at the front and with a bluish flame behind, like that of a blowtorch. They put its height at about 150 meters (500 ft). \"We saw the thing for about five to eight seconds,\" said one of them, Zick Federspiel, adding that it took them a while to find words.\n\nIn Ettelbruck, about 18 km (11 miles) to the southeast, there was high fog. A neighbor alerted Mrs. Colling, who was taking her son to school, and she had three or four seconds to look. She described it as snake-shaped, bluish at the front and at the back, and believed it was flying below the fog. The Letzeburger Journal, another of the country's dailies, wrote of a bluish object with a white tail and listed the places where it had been seen: the capital, Larochette, Junglinster, Dudelange, Esch and others, almost from one end of the Grand Duchy to the other.\n\nPeople telephoned to ask what it was. At Findel, the capital's airport, the guess was \"a missile that got lost in the military maneuvers now taking place.\" The Journal also reported, as the airport's account, that the object had been visible on the radar screen and was \"not part of normal air traffic.\" The weekly d'Letzeburger Land reported the opposite three days later: according to the information available, no radar had recorded it, and the airport's controllers had reported only visual contact.\n\nThe lights had been seen at the same time in Belgium, the Netherlands, Germany and France. At 11:33 a.m. the news agency Agence France-Presse put them down to two Soviet rockets that NORAD, the North American command that watches space, expected to fall in the middle of the month. The French space agency considered that explanation likely. In Germany, the Bochum observatory spoke of a meteorite weighing three to five kilograms (7 to 11 pounds). That evening, another dispatch from the same agency, sent from Holland, said it had been meteorites and not rocket debris.\n\nIn Brussels, one of the witnesses was Jacques Sauval, of the Royal Observatory of Belgium. From his window he and his wife had seen a bright spot followed by five or six smaller ones, \"like ducklings following their mother on a pond.\" For a year he asked colleagues and amateurs for data, and he published two articles in the journal Ciel et Terre. He placed the passage at about 7:32, just after sunrise, heading southwest. On his map the path crosses Belgium and leaves Luxembourg to the south.",
+  "whyMatters": "Las luces eran un meteoro, un trozo de roca que entró en la atmósfera, se rompió y ardió en pedazos. Lo interesante es cómo se llegó a saberlo, porque esa mañana casi todos los indicios apuntaban a otra cosa. Los testigos de Wiltz creyeron verlo a 150 metros y la señora Colling, por debajo de la niebla. Un objeto tan bajo no se habría visto casi a la vez en París, en Bruselas y cerca de Praga. Con las alturas sobre el horizonte que le comunicaron desde distintas ciudades, entre ellas la de Luxemburgo, Sauval calculó una altura real de unos 80 kilómetros, con un margen de unos 10.\n\nLa explicación de los cohetes soviéticos se difundió mucho y era falsa. Sauval contó que él mismo la había aceptado sin comprobarla. El especialista belga en satélites Jacques Vercheval la descartó por el rumbo: casi todos los satélites giran de oeste a este, como la Tierra, y las luces iban en sentido contrario. Un boletín internacional de vehículos espaciales confirmó después que ese día no había caído ningún resto que se moviera en esa dirección. Los catálogos actuales aportan otra prueba: el cohete del satélite Molniya que mencionaba la agencia figura como caído el 27 de septiembre, cuatro días más tarde.\n\nEl radar del Findel es el dato que más podría alimentar un misterio, y también el más débil. Lo publicó un diario, que lo atribuyó al aeropuerto sin nombrar a nadie, y un semanario publicó lo contrario. En Bruselas, el radar del aeropuerto de Zaventem tampoco detectó nada, lo que desconcertó a los astrónomos mientras pensaron en un aparato que volaba bajo.\n\nQuedaron dudas menores. No se conoce ninguna foto del paso, y las medidas a ojo no permitieron saber si la roca se consumió o rozó la Tierra y siguió su camino, como ocurrió con un bólido visto de día en Estados Unidos en 1972. Su tamaño tampoco se conoce: según el método, salían desde 25 centímetros hasta varios metros. En 1987, Michel Bougard sostuvo en la revista belga de ovnis Inforespace que el caso seguía sin una explicación satisfactoria. Sauval respondió que una causa natural y conocida lo explicaba por completo.",
+  "whyMatters_en": "The lights were a meteor, a piece of rock that entered the atmosphere, broke up and burned in fragments. What is interesting is how that came to be known, because that morning almost every clue pointed elsewhere. The witnesses in Wiltz thought it was 150 meters up, and Mrs. Colling thought it was below the fog. An object that low would not have been seen almost simultaneously in Paris, in Brussels and near Prague. Using the angles above the horizon reported to him from various cities, Luxembourg among them, Sauval worked out a true height of about 80 km (50 miles), give or take 10 km.\n\nThe Soviet rocket explanation spread widely, and it was wrong. Sauval wrote that he himself had accepted it without checking. The Belgian satellite specialist Jacques Vercheval ruled it out because of the direction: nearly all satellites circle from west to east, as the Earth turns, and the lights were going the other way. An international bulletin on spacecraft later confirmed that no debris moving in that direction had fallen that day. Today's catalogs add further proof: the rocket of the Molniya satellite named by the agency is listed as having come down on September 27, four days later.\n\nThe Findel radar is the detail most likely to feed a mystery, and also the weakest. One daily published it, attributing it to the airport without naming anyone, and a weekly reported the opposite. In Brussels, the radar at Zaventem airport detected nothing either, which puzzled the astronomers for as long as they were thinking of a low-flying craft.\n\nSmaller doubts remained. There is no known photograph of the passage, and measurements made by eye could not show whether the rock burned up or grazed the Earth and went on its way, as a fireball seen in daylight over the United States did in 1972. Its size is unknown too: depending on the method, the results ran from 25 centimeters (10 inches) to several meters. In 1987 Michel Bougard argued in the Belgian UFO magazine Inforespace that the case still lacked a satisfactory explanation. Sauval replied that a familiar natural cause explained it completely.",
+  "evidence": [
+    "Tageblatt, 24 de septiembre de 1986, p. 28: seis obreros que trabajaban en Wiltz vieron pasar el objeto de Kautenbach hacia Doncols, a una altura que estimaron en unos 150 metros, durante cinco a ocho segundos; la señora Colling lo vio en Ettelbrück tres o cuatro segundos.",
+    "Letzeburger Journal, 24 de septiembre de 1986, p. 3: objeto azulado con cola blanca poco antes de las siete y media; en el Findel se supone un cohete perdido en maniobras; el diario recoge del aeropuerto que se pudo observar en el radar y añade que la agencia espacial europea no tenía aviso de ninguna caída de satélite.",
+    "d'Letzeburger Land, 26 de septiembre de 1986, p. 2: hasta donde se sabía, no hubo observaciones de radar; los controladores del aeropuerto de Luxemburgo solo comunicaron «contacto visual».",
+    "Jacques Sauval, Ciel et Terre 102 (1986), pp. 153-156: dibujos de testigos, mapa de la niebla y una primera altura de unos 70 kilómetros. Ningún testigo oyó ruido en el momento; uno declaró mucho después una detonación unos tres minutos más tarde.",
+    "Jacques Sauval, Ciel et Terre 103 (1987), pp. 149-153: más de cien testimonios agrupados; hora media, 5:32 en tiempo universal (7:32 en Luxemburgo); rumbo de noreste a suroeste; en Luxemburgo se vio a 40 grados sobre el horizonte norte, frente a los 32 que daba la trayectoria calculada. Casi un tercio de los testigos dio otras direcciones.",
+    "Catálogo GCAT de Jonathan McDowell: la etapa del cohete Molniya lanzada el 19 de junio de 1986 (1986-049B) figura como caída el 27 de septiembre. El Tageblatt había impreso «19 de septiembre» como fecha de ese lanzamiento."
+  ],
+  "evidence_en": [
+    "Tageblatt, September 24, 1986, p. 28: six workmen in Wiltz saw the object pass from Kautenbach toward Doncols, at a height they put at about 150 meters, for five to eight seconds; Mrs. Colling saw it in Ettelbruck for three or four seconds.",
+    "Letzeburger Journal, September 24, 1986, p. 3: bluish object with a white tail shortly before 7:30; at Findel the guess is a missile lost in maneuvers; the daily reports from the airport that it could be observed on radar, and adds that the European space agency had no notice of any satellite falling.",
+    "d'Letzeburger Land, September 26, 1986, p. 2: as far as was known, there were no radar observations; the controllers at Luxembourg airport reported only \"visual contact.\"",
+    "Jacques Sauval, Ciel et Terre 102 (1986), pp. 153-156: witness drawings, a map of the fog and a first height of about 70 km. No witness heard a noise at the time; one stated much later that there had been a detonation about three minutes afterward.",
+    "Jacques Sauval, Ciel et Terre 103 (1987), pp. 149-153: more than a hundred grouped reports; average time, 5:32 Universal Time (7:32 in Luxembourg); heading from northeast to southwest; in Luxembourg it was seen 40 degrees above the northern horizon, against the 32 given by the calculated path. Nearly a third of the witnesses gave other directions.",
+    "Jonathan McDowell's GCAT catalog: the Molniya rocket stage launched on June 19, 1986 (1986-049B) is listed as having come down on September 27. Tageblatt had printed \"September 19\" as the date of that launch."
+  ],
+  "sources": [
+    {
+      "name": "J. Sauval, «Le phénomène lumineux du 23 septembre 1986: un bolide qui a frôlé la Terre?», Ciel et Terre 102 (1986), pp. 153-156",
+      "name_en": "J. Sauval, \"Le phénomène lumineux du 23 septembre 1986: un bolide qui a frôlé la Terre?,\" Ciel et Terre 102 (1986), pp. 153-156",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1986C%26T...102..153S",
+      "note": "Cronología del día, escrita por un astrónomo que también fue testigo. En francés.",
+      "note_en": "Timeline of the day by an astronomer who was also a witness. In French."
+    },
+    {
+      "name": "J. Sauval, «Le brillant météore du 23 septembre 1986 (2e partie)», Ciel et Terre 103 (1987), pp. 149-153",
+      "name_en": "J. Sauval, \"Le brillant météore du 23 septembre 1986 (2e partie),\" Ciel et Terre 103 (1987), pp. 149-153",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1987C%26T...103..149S",
+      "note": "Trayectoria y altura, con el mapa de los observadores. En francés.",
+      "note_en": "Path and height, with the map of observers. In French."
+    },
+    {
+      "name": "Tageblatt (Esch-sur-Alzette), 24 de septiembre de 1986, pp. 1 y 28: «UFOs über Mitteleuropa», «Einige Zeugenaussagen» y «Raketentrümmer?»",
+      "name_en": "Tageblatt (Esch-sur-Alzette), September 24, 1986, pp. 1 and 28: \"UFOs über Mitteleuropa,\" \"Einige Zeugenaussagen\" and \"Raketentrümmer?\"",
+      "url": "https://persist.lu/ark:70795/3tkcdjs5bc",
+      "note": "Testimonios de Wiltz y Ettelbrück. En alemán, en la hemeroteca de la Biblioteca Nacional de Luxemburgo.",
+      "note_en": "Witness accounts from Wiltz and Ettelbruck. In German, in the National Library of Luxembourg's newspaper archive."
+    },
+    {
+      "name": "Letzeburger Journal, 24 de septiembre de 1986, p. 3: «UFO an unserem Himmelszelt»",
+      "name_en": "Letzeburger Journal, September 24, 1986, p. 3: \"UFO an unserem Himmelszelt\"",
+      "url": "https://persist.lu/ark:70795/d8qxzsppj0/articles/DIVL143",
+      "note": "Hipótesis del cohete perdido y mención del radar. En alemán.",
+      "note_en": "The lost missile hypothesis and the mention of radar. In German."
+    },
+    {
+      "name": "d'Letzeburger Land, 26 de septiembre de 1986, p. 2: «Panorama»",
+      "name_en": "d'Letzeburger Land, September 26, 1986, p. 2: \"Panorama\"",
+      "url": "https://persist.lu/ark:70795/qmwqn0/articles/DTL139",
+      "note": "Niega las observaciones de radar. En alemán.",
+      "note_en": "Denies the radar observations. In German."
+    },
+    {
+      "name": "Inforespace 72 (1987), pp. 29-32: «L'OVNI du 23 septembre 1986»",
+      "name_en": "Inforespace 72 (1987), pp. 29-32: \"L'OVNI du 23 septembre 1986\"",
+      "url": "https://archive.org/details/Inforespace_No_72_1987",
+      "note": "Revista belga de ovnis; recoge la objeción de Vercheval a los satélites y defiende que el caso sigue abierto.",
+      "note_en": "Belgian UFO magazine; it gives Vercheval's objection to the satellites and argues that the case remains open."
+    },
+    {
+      "name": "Jonathan McDowell, catálogo general de objetos espaciales (GCAT)",
+      "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "Objetos 1986-049A y 1986-049B: lanzamiento y caída del cohete del Molniya.",
+      "note_en": "Objects 1986-049A and 1986-049B: launch and fall of the Molniya rocket."
+    }
+  ],
+  "classBasis": {
+    "es": "Jacques Sauval, del Observatorio Real de Bélgica, lo identifica como un bólido, un meteoro muy brillante. Lo respaldan el paso casi simultáneo visto desde Francia hasta Checoslovaquia, los fragmentos en fila, una altura de unos 80 kilómetros y un rumbo de noreste a suroeste que excluye los restos de satélites propuestos ese día. La altura y el rumbo son aproximados, porque casi todas las medidas se hicieron a ojo. Michel Bougard, en la revista de ovnis Inforespace, no la consideró satisfactoria y no propuso otra.",
+    "en": "Jacques Sauval, of the Royal Observatory of Belgium, identifies it as a fireball, a very bright meteor. This is supported by the nearly simultaneous passage seen from France to Czechoslovakia, the fragments in a row, a height of about 80 km and a northeast-to-southwest heading that rules out the satellite debris proposed that day. Height and heading are approximate, because almost all the measurements were made by eye. Michel Bougard, in the UFO magazine Inforespace, did not find it satisfactory and offered no other.",
+    "source": "J. Sauval, «Le brillant météore du 23 septembre 1986 (2e partie)», Ciel et Terre 103 (1987), pp. 149-153",
+    "source_en": "J. Sauval, \"Le brillant météore du 23 septembre 1986 (2e partie),\" Ciel et Terre 103 (1987), pp. 149-153",
+    "url": "https://articles.adsabs.harvard.edu/pdf/1987C%26T...103..149S"
+  },
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/luxemburgo-1986-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Los techadores de Wiltz y el objeto con su fila de fragmentos",
+      "title_en": "Recreation · The Wiltz roofers and the object with its line of fragments",
+      "description": "El tejado es una suposición y solo aparecen tres de los seis techadores. La foto de base es de Wiltz en 2019.",
+      "description_en": "The roof is assumed, and only three of the six roofers appear. The base photo shows Wiltz in 2019.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Smiley.toerist, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Smiley.toerist, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Wiltz_Station_2019_2.jpg"
+    }
+  ]
+}
