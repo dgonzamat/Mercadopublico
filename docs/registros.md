@@ -291,6 +291,28 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Greenwich 1882**: la p. 318 del artículo de Capron se añadió al extracto desde la copia de Zenodo (registro 1431163).
 - **Moha-moha 1890**: las cartas de *Land and Water* (1891), Gould y Heuvelmans no se han visto en original; se citan por France (2017).
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 39, Caribe y microestados (1 ene 2027)
+
+- **Conyers 2023**: el comunicado de SKNIS no lleva fotos; Breaking Belize News usó una genérica de nubes. Loop News no abre desde la nube y no se consultó. Ni CNEOS ni el GCAT de McDowell dan una caída con hora y lugar que coincida.
+- **La Cosa de Santa Lucía 1994**: las únicas fotos son de Walt Stearns, con derechos. Commons solo tiene *Eunice aphroditois* del Indo-Pacífico, que es otra especie.
+- **Mauren 2017**: la imagen está en eLiechtensteinensia (Volksblatt, 1 abr 2017, p. 2) sin licencia clara; no se aloja.
+- **Mónaco 1954**: la noticia de *Le Patriote* se conoce por la transcripción de Gross; no se vio el original. La guía *The Hand-Me-Down* (1930), que citaría el Vistaero, no abrió en Google Books.
+- **San Marino 2017**: las fotos de Balella y Tomasella están en *UFO International Magazine* 51, con derechos. No se hallaron los videos.
+- **Granada 1975**: las actas de la ONU se bajan con `https://documents.un.org/api/symbol/access?s=<signatura>&l=en&t=pdf`; `undocs.org` devuelve HTML.
+- **eLiechtensteinensia**: búsqueda con `POST /viewer/api/v1/index/query` y texto de cada página en `/records/{pi}/pages/{n}/text`.
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 38, Oceanía y sudeste asiático (1 ene 2027)
+
+- **Pacific Islands Monthly, texto completo**: pacificislandsmonthly.com ofrece el OCR de 840 números (1930 en adelante). El buscador del sitio no es fiable; se barrió el texto entero en local. Los textos están en la carpeta del proyecto, `paises-sin-ficha/pim/`. Toda cita se comprobó en la página escaneada.
+- **Papers Past** responde con un muro antibot desde la nube; la API de DigitalNZ da los mismos textos, con cuota. NUFORC (Cloudflare) solo se leyó por WebFetch, así que de él no se citan frases literales en las notas nuevas.
+- **Buena Vista 1935, Segond 1957**: sin imagen del suceso; la revista no publicó ninguna del animal. Abren con recreación en grafito. El hermano, Jack, no dejó testimonio propio conocido.
+- **Helena 1892 (Florida, Salomón), en reserva**: crónica de J. D. Melvin para The Argus, con el capitán y la tripulación como testigos; hoy es contexto de la ficha de Buena Vista y sería un caso propio más fuerte.
+- **Niuafo'ou 1969**: foto de la NASA S69-22728 y tres páginas del informe de la misión (dominio público). No se conoce foto desde la isla.
+- **Funafuti 1997**: un solo informe (NUFORC 22588). Sin lanzamientos el 26 y 27 oct 1997 en el GCAT; un solo resto reentró (24844). CNEOS no tiene bólidos entre el 9 oct y el 7 nov.
+- **Palaos 2008, puna'e 1984**: abren con una figura de PLoS ONE (CC BY) y con la lámina de 1871 (dominio público).
+- **Sakteng 2022, Mondulkiri 2023**: no se conoce foto libre del pelo; el video de Fresh News tiene derechos. Abren con recreación en grafito. Live Science publica fotos del viaje, con derechos.
+- **Nauru, sin ficha**: el barrido de los 840 números solo da una raya rara pescada en 1941 (dic 1941, p. 9), reconocida como raya por quien la contó.
+- **Timor Oriental, sin ficha**: el buque holandés Tromp (26 feb 1942) navegaba probablemente frente a Australia Occidental ese día, según Keith Basterfield; no se halló otro caso con fuente.
+
 ## Fuentes rotas — vías de reparación agotadas
 
 **Registro (NO re-buscar) · Langenburg 1974, la cita del National Post (16 oct 2026)**: la entrada «Ukrainian Canadian / National Post — retrospectivas del caso Fuhr» apuntaba a la portada de la sección `nationalpost.com/news/canada` (404 desde oct 2026) y nunca identificó un artículo; la búsqueda no encuentra ninguno del National Post sobre Fuhr. Se retiró: la retrospectiva de Postmedia ya está citada en el Leader-Post («The farmer who saw and the mountie who believed», 200). Se descartó como sustituto la nota de CJWW sobre la moneda de 2024 porque repite sin fuente que el lugar quedó «extremely radioactive».
@@ -401,6 +423,9 @@ Sobre `belo-horizonte-1985`, con dos lectores Opus nuevos en cada versión y el 
 - **Pistas del segundo barrido sin fuente alcanzable (24 nov 2026)**: NewspaperSG (`eresources.nlb.gov.sg`, Straits Times de 1953 para Seria y Hong Kong) devuelve 202 vacío con curl y 403 de CloudFront con Chromium; ER Asmara 1950 (TNA FO 371/81093) sigue sin digitalizar; el SCMP de nov 1953 no tiene archivo abierto. Quedan como pistas para quien pueda consultar Kew o NewspaperSG desde fuera.
 
 ## Pistas descartadas
+
+- **Samoa, 1961 (Blue Book; descartada 1 ene 2027)**: la posición del expediente queda más cerca de Samoa Americana que de Samoa, así que no sirve para el país.
+- **Timor, Tromp 1942 (descartada 1 ene 2027)**: ver la tanda 38; el barco no estaba en el mar de Timor ese día, según la reconstrucción de Basterfield.
 
 - **Tombstone 1890, el «pájaro del trueno» (descartada 31 dic 2026: no cumple la regla de entrada)**: el *Tombstone Epitaph* del 26 abr 1890, p. 3 (loc.gov/resource/sn95060905/1890-04-26/ed-1/?sp=3) habla de dos rancheros sin nombre, y no se halló otro documento de la época.
 
