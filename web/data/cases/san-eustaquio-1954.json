@@ -1,0 +1,94 @@
+{
+  "id": "san-eustaquio-1954",
+  "num": 987,
+  "name": "San Eustaquio · cinco luces brillantes durante seis minutos",
+  "name_en": "Sint Eustatius · five bright lights in view for six minutes",
+  "seoTitle": "San Eustaquio 1954: las cinco luces del cielo del sur",
+  "seoTitle_en": "Sint Eustatius 1954: five lights in the southern sky",
+  "seoDescription": "En enero de 1954 cinco luces brillaron seis minutos al sur de San Eustaquio. Hubo quien habló de platillos volantes; un corresponsal, de bengalas de un buque.",
+  "seoDescription_en": "In January 1954 five lights shone for six minutes south of Sint Eustatius. Some spoke of flying saucers; a local correspondent thought of a warship's flares.",
+  "year_start": 1954,
+  "country": "BQ",
+  "country_name": "Bonaire, San Eustaquio y Saba",
+  "flag": "🇧🇶",
+  "location": {
+    "lat": 17.48,
+    "lng": -62.98,
+    "place": "San Eustaquio, Caribe neerlandés (entonces Antillas Neerlandesas)",
+    "place_en": "Sint Eustatius, Caribbean Netherlands (then Netherlands Antilles)",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "luces_tierra",
+  "objectDetail": "bengala",
+  "posterior": {
+    "mundano_natural": 0.9,
+    "humana_clasificada": 0.02,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.07
+  },
+  "probability": 8,
+  "summary": "La noche del miércoles 13 de enero de 1954, hacia las ocho menos cuarto, cinco luces brillantes aparecieron al sur de San Eustaquio, una isla de las Antillas Neerlandesas. Estaban a unos 20 grados sobre el horizonte y siguieron a la vista, sin variar, durante unos seis minutos. En la isla se habló de platillos volantes y de señales de un huracán. El corresponsal que lo contó en el diario Amigoe di Curaçao tenía otra idea: lo más probable era que un buque de guerra en maniobras hubiera lanzado bengalas con paracaídas.",
+  "summary_en": "On the night of Wednesday, January 13, 1954, at about a quarter to eight, five bright lights appeared south of Sint Eustatius, an island in the Netherlands Antilles. They were about 20 degrees above the horizon and stayed in view, unchanged, for some six minutes. People on the island talked of flying saucers and of omens of a hurricane. The correspondent who reported it in the newspaper Amigoe di Curaçao had another idea: most likely a warship on exercises had fired parachute flares.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/san-eustaquio-1954-portada.jpg",
+      "type": "image",
+      "title": "El párrafo de la «Carta desde San Eustaquio»",
+      "title_en": "The paragraph in the \"Letter from St. Eustatius\"",
+      "description": "Las cinco luces del 13 de enero y sus explicaciones, en neerlandés.",
+      "description_en": "The five lights of January 13 and the explanations offered, in Dutch.",
+      "source": "Amigoe di Curaçao, 27 de enero de 1954, p. 3 (vía archive.org)",
+      "source_en": "Amigoe di Curaçao, January 27, 1954, p. 3 (via archive.org)",
+      "license": "Dominio público · artículo de prensa sin firma publicado en 1954 (más de 70 años)",
+      "fallbackUrl": "https://archive.org/details/AMIGOE-1954-01-27"
+    }
+  ],
+  "whatHappened": "San Eustaquio es una isla volcánica de unos 21 kilómetros cuadrados, al sureste de Saba. En 1954 formaba parte de las Antillas Neerlandesas. El diario Amigoe di Curaçao, publicado en Willemstad, imprimió el 27 de enero una carta sin firma con el título «Carta desde San Eustaquio».\n\nCasi todo el texto trata de asuntos locales. Al final, después de contar una historia enredada sobre el alquiler de un huerto experimental, el corresponsal escribió que, ya que hablaba de misterios, quedaba algo más por decir: el miércoles 13 de enero por la noche algo había tenido ocupada a la gente.\n\nHacia las ocho menos cuarto aparecieron en dirección sur «cinco puntos de luz brillantes», a unos 20 grados sobre el horizonte. Es una altura modesta, como dos puños con el brazo extendido. Siguieron a la vista de manera constante unos seis minutos. La carta no dice que se movieran, ni de qué color eran, ni cómo estaban colocados, ni si se apagaron a la vez.\n\nEnseguida hubo explicaciones para todos los gustos. Unos hablaron de platillos volantes y otros de un presagio de huracán para ese año. Un bromista supuso que eran fuegos artificiales en honor de alguien que cumplía años. El corresponsal cerró el asunto en una frase: «Lo más lógico es que un buque de guerra en maniobras haya disparado bengalas con paracaídas».\n\nUn año después, Bonaire, otra de las islas que hoy forman el Caribe neerlandés, tuvo su propio sobresalto. El 19 de enero de 1955 el mismo diario contó desde Kralendijk que muchos vecinos se habían asombrado en esos días al ver una estrella encendida a las ocho y media de la mañana. Seguía allí, a pesar del Sol, poco antes del mediodía, hasta que la taparon unas nubes blancas. La nota llevaba por título «¿Platillo volador?» y añadía que era la segunda vez que se veía algo así.",
+  "whatHappened_en": "Sint Eustatius is a volcanic island of about 21 square kilometers, or 8 square miles, southeast of Saba. In 1954 it was part of the Netherlands Antilles. On January 27 the newspaper Amigoe di Curaçao, published in Willemstad, printed an unsigned letter under the title \"Letter from St. Eustatius.\"\n\nAlmost all of the text deals with local affairs. At the end, after telling a tangled story about the lease of an experimental garden, the correspondent wrote that, while on the subject of mysteries, there was one more thing to report: on the night of Wednesday, January 13, something had kept people busy.\n\nAt about a quarter to eight, \"five bright points of light\" appeared to the south, about 20 degrees above the horizon. That is a modest height, like two fists held at arm's length. They stayed constantly in view for some six minutes. The letter does not say that they moved, what color they were, how they were arranged or whether they went out together.\n\nExplanations of every kind followed at once. Some people spoke of flying saucers and others of an omen of a hurricane that year. A joker supposed they were fireworks in honor of somebody's birthday. The correspondent closed the matter in one sentence: \"The most obvious answer is that a warship on exercises fired parachute flares.\"\n\nA year later Bonaire, another of the islands that today make up the Caribbean Netherlands, had a scare of its own. On January 19, 1955, the same paper reported from Kralendijk that many residents had been amazed in recent days to see a star shining at half past eight in the morning. It was still there, in spite of the sun, shortly before noon, until white clouds covered it. The item was headed \"Flying saucer?\" and added that it was the second time such a thing had been seen.",
+  "whyMatters": "La explicación del corresponsal cuadra con parte de lo que se sabe. Una bengala con paracaídas es una carga luminosa que se dispara hacia arriba y baja despacio, colgada de una tela, para alumbrar el mar o pedir ayuda. Varias bengalas lanzadas seguidas parecen un grupo de luces que se encienden de golpe.\n\nNo es una prueba, y tiene puntos débiles. Seis minutos son muchos para una sola bengala, así que habría que suponer varias tandas, y la carta no dice que las luces bajaran. Además, a 20 grados de altura, una bengala a 500 metros sobre el mar estaría a menos de un kilómetro y medio: el buque tendría que haber estado muy cerca, y el autor no dice que se viera ninguno ni que alguien se lo confirmara. No se conoce un parte naval de esa noche.\n\nOtras causas encajan peor. Cinco estrellas o planetas no se encienden y se apagan en seis minutos, y según un cálculo hecho para este caso el único planeta brillante sobre el horizonte a esa hora era Júpiter, muy alto en el este. Una Luna bastante llena brillaba casi en lo más alto del cielo, así que no era una noche cerrada. Tampoco había satélites: el primero se lanzó en 1957.\n\nEl caso de Bonaire sí tiene una solución sencilla. Según un cálculo hecho para este caso, en esos días Venus estaba a unos 59 grados de altura a las ocho y media de la mañana y seguía a unos 40 poco antes del mediodía. Era muy brillante esas semanas, y de día se ve como un punto blanco. Algo parecido había ocurrido en Aruba un mes antes, cuando media Oranjestad se detuvo a mirar un «platillo» encima de la Luna [[aruba-1954]].\n\nLas dos noticias retratan a unas islas pequeñas donde el platillo volador ya formaba parte de la conversación en 1954. Aun así, quienes las escribieron no lo tomaron en serio. En San Eustaquio competía con los huracanes y con una broma de cumpleaños.",
+  "whyMatters_en": "The correspondent's explanation fits part of what is known. A parachute flare is a burning charge shot upward that comes down slowly under a small canopy, to light up the sea or call for help. Several flares fired in succession look like a group of lights that come on suddenly.\n\nIt is not proof, and it has weak points. Six minutes is long for a single flare, so there would have to have been several rounds, and the letter does not say that the lights came down. Besides, at 20 degrees, a flare 500 meters above the sea would be less than a mile away: the ship would have had to be very close, and the writer does not say that one was in sight or that anyone had confirmed the idea. There is no known naval report for that night.\n\nOther causes fit less well. Five stars or planets do not switch on and off within six minutes, and by a calculation made for this case the only bright planet above the horizon at that hour was Jupiter, very high in the east. A fairly full moon stood almost overhead, so it was not a dark night. Nor were there any satellites: the first was launched in 1957.\n\nThe Bonaire case does have a simple solution. By a calculation made for this case, Venus in those days stood about 59 degrees high at half past eight in the morning and was still at about 40 shortly before noon. It was very bright in those weeks, and by day it looks like a white dot. Something similar had happened in Aruba a month earlier, when half of Oranjestad stopped to stare at a \"saucer\" above the moon [[aruba-1954]].\n\nThe two stories portray small islands where the flying saucer was already part of everyday talk in 1954. Even so, the people who wrote them did not take it seriously. In Sint Eustatius it had to compete with hurricanes and a birthday joke.",
+  "evidence": [
+    "«Brief uit St. Eustatius», Amigoe di Curaçao, 27 de enero de 1954, p. 3, en neerlandés: «Te circa kwart voor 8 verschenen in Zuidelijke richting op ongeveer 20 graden boven de horizon een vijftal helle lichtpunten, welke constant gedurende circa zes minuten zichtbaar bleven» («Hacia las ocho menos cuarto aparecieron en dirección sur, a unos 20 grados sobre el horizonte, cinco puntos de luz brillantes que siguieron a la vista de manera constante unos seis minutos»). «Vijftal» puede significar también «unos cinco».",
+    "La explicación del corresponsal: «Het meest voor de hand liggend is, dat een oorlogschip op oefening lichtparachutes heeft afgeschoten» («Lo más lógico es que un buque de guerra en maniobras haya disparado bengalas con paracaídas»).",
+    "Bonaire, Amigoe di Curaçao, 19 de enero de 1955, p. 2: «Vliegende schotel?». Una estrella visible en Kralendijk hacia las ocho y media de la mañana y todavía poco antes del mediodía; «la segunda vez» que se veía.",
+    "Cálculo para este caso: el 13 de enero de 1954 a las 19:45, el Sol llevaba más de hora y media puesto, la Luna, iluminada en un 72 %, estaba casi en el cénit y Júpiter, a entre 61 y 68 grados sobre el este, según si la isla usaba 4 horas o 4 y media menos que Greenwich. Ningún planeta brillante estaba al sur."
+  ],
+  "evidence_en": [
+    "\"Brief uit St. Eustatius,\" Amigoe di Curaçao, January 27, 1954, p. 3, in Dutch: \"Te circa kwart voor 8 verschenen in Zuidelijke richting op ongeveer 20 graden boven de horizon een vijftal helle lichtpunten, welke constant gedurende circa zes minuten zichtbaar bleven\" (\"At about a quarter to eight, five bright points of light appeared to the south, about 20 degrees above the horizon, and stayed constantly visible for some six minutes\").",
+    "The correspondent's explanation: \"Het meest voor de hand liggend is, dat een oorlogschip op oefening lichtparachutes heeft afgeschoten\" (\"The most obvious answer is that a warship on exercises fired parachute flares\").",
+    "Bonaire, Amigoe di Curaçao, January 19, 1955, p. 2: \"Vliegende schotel?\" (\"Flying saucer?\"). A star visible in Kralendijk at about half past eight in the morning and still there shortly before noon; \"the second time\" it had been seen.",
+    "Calculation for this case: at 7:45 p.m. local time on January 13, 1954, the sun had been down for more than an hour and a half, the moon, 72 percent lit, was almost overhead, and Jupiter was 61 to 68 degrees high in the east, depending on whether the island kept four or four and a half hours behind Greenwich. No bright planet was to the south."
+  ],
+  "sources": [
+    {
+      "name": "«Brief uit St. Eustatius», Amigoe di Curaçao, 27 de enero de 1954, p. 3, en neerlandés",
+      "name_en": "\"Brief uit St. Eustatius,\" Amigoe di Curaçao, January 27, 1954, p. 3, in Dutch",
+      "url": "https://archive.org/details/AMIGOE-1954-01-27",
+      "note": "Única fuente conocida del suceso. Propone bengalas de un buque de guerra.",
+      "note_en": "The only known source for the event. It proposes flares from a warship."
+    },
+    {
+      "name": "«Vliegende schotel?», Amigoe di Curaçao, 19 de enero de 1955, p. 2, en neerlandés",
+      "name_en": "\"Vliegende schotel?\" Amigoe di Curaçao, January 19, 1955, p. 2, in Dutch",
+      "url": "https://archive.org/details/AMIGOE-1955-01-19",
+      "note": "La estrella diurna de Bonaire.",
+      "note_en": "The daytime star over Bonaire."
+    }
+  ],
+  "classBasis": {
+    "es": "El corresponsal de la isla consideró que lo más lógico eran bengalas con paracaídas lanzadas por un buque de guerra en maniobras. Encaja con luces que aparecen de pronto y a la vez. Se le opone que seis minutos son muchos para una sola bengala, que no cita ningún buque ni una confirmación, y que no se conoce un parte naval de esa noche.",
+    "en": "The island correspondent thought the most obvious answer was parachute flares fired by a warship on exercises. That fits lights that appear suddenly and together. Against it, six minutes is long for a single flare, he cites no ship and no confirmation, and there is no known naval report for that night.",
+    "source": "Amigoe di Curaçao, 27 ene 1954, p. 3",
+    "source_en": "Amigoe di Curaçao, Jan 27, 1954, p. 3"
+  },
+  "evidenceReviewed": "2027-01-01"
+}

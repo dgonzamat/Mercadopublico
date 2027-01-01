@@ -2653,6 +2653,34 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| cook-islands-1960 | omisión | MEDIA: faltaba otra reentrada en el GCAT, la etapa S00056 (23 sep, 13:45 UTC con duda), unas 20 horas antes | no |
+| kyrenia-1954 | cifra/hora | MEDIA: «al menos nueve años» entre el suceso y la tarjeta; son 8 años y 11 meses como mínimo | no |
+| kyrenia-1954 | atribución | BAJA: «semanas después»: solo consta la fecha del informe, no la del relato | no |
+| villa-cisneros-1968 | omisión | ALTA: Arturo estaba a menos de dos grados cuando el comandante vio la luz brillante (p. 9); bajó la parte convencional del reparto de 0,74 a 0,68 | no |
+| villa-cisneros-1968 | omisión | MEDIA: «sobre la vertical del avión» (p. 11), «siempre con la misma posición» (p. 9), y los colores y distancias de la p. 8 | no |
+| villa-cisneros-1968 | atribución | MEDIA: el capitán médico había hecho estudios de astronomía, no era «aficionado»; Borraz sí propuso estrellas para tierra | no |
+| vatican-cross-1954 | atribución | MEDIA: el artículo de FSR reproduce material del libro de 1957; «la mayoría» de los acompañantes eran «molte persone» | no |
+| vatican-cross-1954 | omisión | MEDIA: Russo no pudo subir a la terraza; faltaban las formaciones del día 12 y los 1.400 km/h sin referencia | no |
+| decani-fresco-1350 | omisión | MEDIA: origen de las franjas negras de la imagen y del crédito a BLAGO; la revista francesa Spoutnik | no |
+| gaza-ofek-13-2023 | cifra/hora | ALTA: la hora figuraba como punto abierto; el identificador del mensaje en X lo fecha a las 23:33 UTC, 23 minutos tras el despegue | no |
+| gaza-ofek-13-2023 | atribución | MEDIA: la ficha daba un motivo del «relativamente cierto» que Tahaqaq no da | no |
+| somaliland-explosions-1995 | ausencia | MEDIA: «nadie había buscado restos»: la comisión dijo que no tuvo medios ni tiempo de revisar todo el terreno (p. 10) | no |
+| somaliland-explosions-1995 | omisión | MEDIA: Egal sostuvo que las potencias lo sabían y callaban (p. 10); aviso de derechos de la última página | no |
+| sukhumi-2008 | atribución | MEDIA: «la pregunta que corría por la ciudad» no está en Interfax; la agencia Sputnik solo da el misil de 2017 como posible | no |
+| tskhinvali-1989 | nombre | MEDIA: Yuli Platov, no Yuri | no |
+| tskhinvali-1989 | omisión | MEDIA: cohete meteorológico desde Kapustin Yar el 12 jul, 16:28 UTC (GCAT 1989-W184) | no |
+| tiraspol-1990 | ausencia | MEDIA: «ninguna de las fuentes menciona a Venus» era falso: el libro la nombra en otros capítulos | no |
+| tiraspol-1990 | omisión | MEDIA: a Saidakov lo mataron en 1998; la calle 25 de Octubre es la dirección del objeto, no el lugar del testigo | no |
+| cook-islands-1960 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| kyrenia-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| villa-cisneros-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| vatican-cross-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| decani-fresco-1350 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| gaza-ofek-13-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| somaliland-explosions-1995 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| sukhumi-2008 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| tskhinvali-1989 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
+| tiraspol-1990 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa en los dos idiomas | no |
 | proteo-valvasor-1689 | cifra/hora | MEDIA: el animal apareció a media hora del manantial, no junto a él | no |
 | proteo-valvasor-1689 | omisión | MEDIA: Valvasor contradice a Hofmann: hallado muerto, no atrapado | no |
 | proteo-valvasor-1689 | atribución | BAJA: el relato ocupa un párrafo de un capítulo sobre el manantial | no |
@@ -2756,6 +2784,48 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | mondulkiri-drones-2023 | atribución | BAJA: la traducción del gobierno se declara «no oficial» | no |
 | mondulkiri-drones-2023 | cifra/hora | BAJA: se retiró la mayoría de las tropas, no todas | no |
 | mondulkiri-drones-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lukwata-uganda-1907 | cifra/hora | ALTA: el episodio es de 1907, no de «hacia 1908» (foto y diario de Bell, Universidad de Cambridge) | no |
+| lukwata-uganda-1907 | atribución | ALTA: el diario da la tortuga a un hombre llamado Burton; el libro de 1948 dice que disparó Bell | no |
+| lukwata-uganda-1907 | omisión | MEDIA: Wason escribió que «certainly» había una bestia extraña; la ficha solo decía que no vio nada | no |
+| lukwata-uganda-1907 | atribución | BAJA: el peligro de la mordedura es afirmación de Heuvelmans, no dato general | no |
+| lukwata-uganda-1907 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| leribe-lesoto-1995 | omisión | MEDIA: Van Greunen confesó, según Hind, que los papeles del Kalahari eran falsos | no |
+| leribe-lesoto-1995 | atribución | MEDIA: Hind escribió «quite sure he is behind»; la ficha decía que lo creía el autor | no |
+| leribe-lesoto-1995 | omisión | MEDIA: el teléfono de la inteligencia de Pretoria que daban los papeles era auténtico | no |
+| leribe-lesoto-1995 | cifra/hora | BAJA: el disco «parecía» intacto; los dos informes eran solo los primeros papeles | no |
+| leribe-lesoto-1995 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| saladare-asmara-1970 | omisión | MEDIA: Bastide admite rayo en bola con buen tiempo; Le Soleil rechazó el rayo en Baridiame | no |
+| saladare-asmara-1970 | omisión | MEDIA: el médico habla de «a strange natural phenomenon» | no |
+| saladare-asmara-1970 | atribución | MEDIA: una versión posterior depende del mismo médico, no de la carta; el ovni lo afirma Hynek, no los dos autores | no |
+| saladare-asmara-1970 | atribución | BAJA: ninguna fuente atribuye a una frase de Hynek la difusión del caso | no |
+| saladare-asmara-1970 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gustave-ruzizi-2002 | atribución | MEDIA: eran las autoridades, no los vecinos, quienes culpaban en cada serie a un cocodrilo enorme | no |
+| gustave-ruzizi-2002 | omisión | MEDIA: la foto de Faye a unos dos metros de la cola; McRae escribe que Gustave se mantuvo a distancia de la jaula | no |
+| gustave-ruzizi-2002 | cifra/hora | BAJA: el intento de Afrik.com fue a mediados de noviembre de 2004, para National Geographic | no |
+| gustave-ruzizi-2002 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bestia-dowa-malaui-2003 | cifra/hora | MEDIA: los cinco muertos de 2002 los da también AFP, no solo la BBC | no |
+| bestia-dowa-malaui-2003 | atribución | MEDIA: la objeción de los vecinos en la BBC es sobre el animal de 2002, no el de 2003 | no |
+| bestia-dowa-malaui-2003 | omisión | MEDIA: la BBC dijo que el animal de 2002 se identificó con rabia; la agencia africana, que murió de hambre | no |
+| bestia-dowa-malaui-2003 | omisión | BAJA: el disparo tras el que la bestia «se dividió en tres» fue de un policía y de cerca | no |
+| bestia-dowa-malaui-2003 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| touni-minwi-mauricio-1994 | atribución | MEDIA: asustar a los niños es recuerdo de un vecino, no costumbre actual | no |
+| touni-minwi-mauricio-1994 | omisión | MEDIA: Auld sitúa los avistamientos en barrios musulmanes y en un momento de tensión política | no |
+| touni-minwi-mauricio-1994 | omisión | BAJA: los autores advierten que sus entrevistas no permiten saber cuánta gente lo creyó | no |
+| touni-minwi-mauricio-1994 | cifra/hora | BAJA: el testigo tenía treinta y tantos años, no treinta | no |
+| touni-minwi-mauricio-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| coco-de-mer-praslin-1768 | cifra/hora | ALTA: «20 de noviembre» de 1768 no sale en ninguna fuente consultada | no |
+| coco-de-mer-praslin-1768 | omisión | MEDIA: Rochon imprime 1759 como año del hallazgo; una nota de 1903 corrige la lectura de Pausengi | no |
+| coco-de-mer-praslin-1768 | atribución | MEDIA: Rochon afirma el precio, no dice haberlo oído; el árbol con Garuda es un relato malayo, no de marineros | no |
+| coco-de-mer-praslin-1768 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| juba-globo-loon-2020 | clasificación | MEDIA: tier A→B: sin testigos identificados y con dos objetos que no se pueden emparejar con certeza con dos globos | no |
+| juba-globo-loon-2020 | cifra/hora | MEDIA: el LN-184 estuvo unas cinco horas en total y no casi seis; hubo horas sin globos cerca | no |
+| juba-globo-loon-2020 | atribución | MEDIA: el regulador dijo conocer las actividades de Google, no «lo confirmó» | no |
+| juba-globo-loon-2020 | cifra/hora | BAJA: el globo mide unos 21 metros de ancho; se ve casi nueve veces más pequeño que la Luna | no |
+| juba-globo-loon-2020 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| sheila-hayter-yibuti-1951 | omisión | MEDIA: el ritmo de las franjas en casi todos los relatos reunidos (una cada dos segundos o más rápido) no encaja con el de Hayter | no |
+| sheila-hayter-yibuti-1951 | omisión | MEDIA: Herring y Horsman no citan a Hayter y recogen unos pocos casos de barcos de vela | no |
+| sheila-hayter-yibuti-1951 | léxico/voz | BAJA: «una pista mejor» era juicio del redactor | no |
+| sheila-hayter-yibuti-1951 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | abiyan-1952 | atribución | MEDIA: el servicio meteorológico de Argelia habló antes del 7 de agosto; esa es la fecha del diario de Dakar (CIA 00-W-25291, p. 2) | no |
 | abiyan-1952 | cifra/hora | MEDIA: la luz se encogió y desapareció; la ficha decía que se apagó de golpe (CIA 00-W-24639, p. 4) | no |
 | abiyan-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
@@ -2859,3 +2929,73 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | gambo-1983 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | cacheu-cocodrilos-2015 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | lagarto-gigante-cabo-verde-2002 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| aruba-1954 | cifra | ALTA: «hacia las diez o las once» se había leído como una duración de una hora | no |
+| aruba-1954 | atribución | ALTA: el objeto «parecía quieto»; las notas dicen que flotaba o volaba y un vecino, que se movía | no |
+| aruba-1954 | atribución | MEDIA: el puerto disponía de binoculares, pero la nota no dice que los usara | no |
+| aruba-1954 | cifra/hora | MEDIA: el 22 Venus estaba arriba y a la derecha de la Luna, no a un lado | no |
+| aruba-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| curazao-1956 | atribución | ALTA: la carta de Van Etten no dice nada del silencio ni sitúa el objeto en lo más alto de la atmósfera | no |
+| curazao-1956 | omisión | MEDIA: Van Etten admitía que, visto tan lejos, podía parecer que volaba bajo | no |
+| curazao-1956 | atribución | MEDIA: el título del diario era una pregunta, no una afirmación | no |
+| curazao-1956 | cifra/hora | MEDIA: el diario no da la hora de lo que el sargento vio el 30 de septiembre | no |
+| curazao-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-eustaquio-1954 | atribución | ALTA: la carta no dice que las luces estuvieran quietas ni sobre el mar | no |
+| san-eustaquio-1954 | omisión | ALTA: seis minutos son muchos para una bengala, y a 20 grados el buque tendría que haber estado muy cerca | no |
+| san-eustaquio-1954 | hechos | MEDIA: las tres islas del Caribe neerlandés no comparten administración | no |
+| san-eustaquio-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| philipsburg-1990 | omisión | MEDIA: faltaba el tamaño aparente que dio el testigo, que va contra Marte | no |
+| philipsburg-1990 | atribución | MEDIA: el autor solo duda de la nacionalidad del guardacostas, no de quién hablaba | no |
+| philipsburg-1990 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-martin-2023 | atribución | MEDIA: «el público fue aprendiendo»; el Daily Herald dice lo contrario | no |
+| san-martin-2023 | cifra/hora | MEDIA: las 19:13 eran hora de la isla y se leían como hora de Florida | no |
+| san-martin-2023 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| guadalupe-1959 | clasificación | ALTA: la causa salía de un cálculo propio que ninguna fuente propone; pasa a `sin_propuesta` | no |
+| guadalupe-1959 | omisión | ALTA: otra fuente da al misil mil millas náuticas más de alcance, y con esa cifra no pudo ser | no |
+| guadalupe-1959 | cifra/hora | ALTA: el regreso calculado es a las 20:23, siete minutos antes de la hora de la carta | no |
+| guadalupe-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| martinica-1965 | omisión | ALTA: la esfera de las 2:15 iba hacia el nornoreste y el tiro más cercano salió después | no |
+| martinica-1965 | omisión | ALTA: Figuet vio detenerse la bola a 7 grados, demasiado bajo para la estela | no |
+| martinica-1965 | atribución | ALTA: los datos de los tiros los reunió antes Éric Maillot | no |
+| martinica-1965 | ausencia | MEDIA: «nadie en Martinica sabía del cañón» no lo dice ninguna fuente | no |
+| martinica-1965 | clasificación | MEDIA: tier A→B, testigos que vieron lo mismo juntos y papeles oficiales conocidos solo por cita | no |
+| martinica-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kourou-1977 | atribución | ALTA: el testigo del hotel sí vio bajar la cometa, y el resumen no dice que bajara en espiral | no |
+| kourou-1977 | ausencia | MEDIA: «no quedó ningún dato en contra»; solo se conoce un resumen | no |
+| kourou-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gran-caiman-1961 | atribución | MEDIA: el caso quedó sin datos porque no llegaron los pedidos, no por el oficio de los testigos | no |
+| gran-caiman-1961 | ausencia | MEDIA: el archivo no dice si alguien llamó a los testigos | no |
+| gran-caiman-1961 | hechos | MEDIA: las casillas dicen «UNK», no están en blanco | no |
+| gran-caiman-1961 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| galliwasp-montserrat-1998 | omisión | ALTA: Howes vio el primer animal en otro punto de la isla, al nivel del mar | no |
+| galliwasp-montserrat-1998 | hechos | MEDIA: Underwood lo comparó con las especies de las Antillas Mayores, no con las islas vecinas | no |
+| galliwasp-montserrat-1998 | ausencia | MEDIA: «nunca se había buscado a fondo» no consta; la búsqueda posterior apoya que es raro | no |
+| galliwasp-montserrat-1998 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| petite-ile-reunion-1975 | atribución | ALTA: Lagarde planteó un «produit du psi du témoin», y la ficha le atribuía otra lectura (LDLN 147) | no |
+| petite-ile-reunion-1975 | omisión | MEDIA: los «bip-bip» habían empezado en un sueño, la noche del 11 al 12 | no |
+| petite-ile-reunion-1975 | atribución | MEDIA: la medida de radiactividad fue de protección civil, no de los gendarmes | no |
+| petite-ile-reunion-1975 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| macao-rb66-1959 | omisión | MEDIA: el fotograma del radar lleva una hora 62 minutos posterior al avistamiento; con esa hora el avión ya estaría a unos 800 km | no |
+| macao-rb66-1959 | omisión | MEDIA: las nubes y las distancias de los encuentros de julio | no |
+| macao-rb66-1959 | ausencia | BAJA: no consta que se comprobara ninguna de las causas de la tarjeta | no |
+| macao-rb66-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| musarana-isla-navidad-1984 | cifra/hora | ALTA: las fuentes dan dos fechas para la hembra (1985 o 19 dic 1984); la ficha elegía 1985 y ahora cuenta las dos y usa la del registro del museo | no |
+| musarana-isla-navidad-1984 | atribución | MEDIA: el plan de 2004 da la enfermedad como «most likely»; el estudio de 2008 la ve improbable en una musaraña | no |
+| musarana-isla-navidad-1984 | omisión | MEDIA: los cuatro registros desde 1900 incluyen los dos de 1958, sin confirmar | no |
+| musarana-isla-navidad-1984 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| cocos-keeling-1970 | atribución | MEDIA: la ruta del barco sale de su historia oficial y del libro de a bordo, no de la nota | no |
+| cocos-keeling-1970 | atribución | BAJA: la sospecha del portaaviones es una nota de Hickey anterior a la respuesta de la inteligencia naval | no |
+| cocos-keeling-1970 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| sarramea-1957 | cifra/hora | MEDIA: la misma nota fecha el ciclón Gedeon el 5 y el 6 de enero | no |
+| sarramea-1957 | omisión | MEDIA: los objetos de 1955 se fueron a gran velocidad, y LDLN 96 trae otro caso con quemadura en La Foa | no |
+| sarramea-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| samoa-americana-ss-ventura-1961 | cifra/hora | ALTA: el barco contó 19 minutos y el satélite tardó 12 en el mismo tramo; la ficha no lo decía | no |
+| samoa-americana-ss-ventura-1961 | atribución | MEDIA: «sin detenerse» no está en el mensaje | no |
+| samoa-americana-ss-ventura-1961 | clasificación | MEDIA: tier A→B (regla 9: sin testigos identificados) | no |
+| samoa-americana-ss-ventura-1961 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| saipan-kobler-field-1955 | cifra/hora | MEDIA: en las dos primeras lecturas Venus queda a casi 3 grados del punto anotado | no |
+| saipan-kobler-field-1955 | omisión | MEDIA: dónde estaba Rigel con la hora de la tarjeta (44 grados, no 27) | no |
+| saipan-kobler-field-1955 | fuente | BAJA: una dirección de la bibliografía ya no respondía; sustituida | no |
+| saipan-kobler-field-1955 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| norfolk-1962 | omisión | MEDIA: la misma lista que da «Aircraft» fue objetada por un oficial en 1966 | no |
+| norfolk-1962 | atribución | MEDIA: el oficial solo creía que se cuestionaban algunas causas; «the SAAB» no se explica en la nota | no |
+| norfolk-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
