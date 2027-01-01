@@ -47,8 +47,17 @@ export const REGION_LABELS: Record<Region, { es: string; en: string }> = {
  *
  * Por eso la completitud ya no depende de acordarse: `audit-consistency.mjs`
  * E35 falla el build si un caso trae un país que esta tabla no conoce.
+ *
+ * Territorios en disputa sin código ISO: llevan uno propio del rango «X?» que la
+ * norma reserva a los usuarios, para no sumarlos al Estado vecino ni perderlos
+ * en /cobertura: XA Abjasia, XN Chipre del Norte, XO Osetia del Sur, XS
+ * Somalilandia, XT Transnistria (1 ene 2027). Van con globo, no con bandera. XK,
+ * de Kosovo, es de uso común y tiene bandera. El JSON-LD publica su nombre.
  */
 const COUNTRY_REGION: Record<string, Region> = {
+  // Países y territorios que no son miembros de la ONU (tanda 40)
+  VA: "europa", XK: "europa", XT: "europa", XA: "asia", XO: "asia", PS: "medio-oriente", XN: "medio-oriente",
+  CK: "oceania", EH: "africa", XS: "africa",
   // Norteamérica
   US: "norteamerica", CA: "norteamerica", MX: "norteamerica", PR: "norteamerica",
   GL: "norteamerica", BM: "norteamerica",
@@ -59,6 +68,7 @@ const COUNTRY_REGION: Record<string, Region> = {
   CU: "latinoamerica", SV: "latinoamerica", NI: "latinoamerica", HN: "latinoamerica",
   HT: "latinoamerica", DO: "latinoamerica", TT: "latinoamerica", SR: "latinoamerica", GY: "latinoamerica", BS: "latinoamerica", BB: "latinoamerica", JM: "latinoamerica", BZ: "latinoamerica",
   AG: "latinoamerica", DM: "latinoamerica", GD: "latinoamerica", KN: "latinoamerica", LC: "latinoamerica", VC: "latinoamerica",
+  AW: "latinoamerica", CW: "latinoamerica", BQ: "latinoamerica", SX: "latinoamerica", MF: "latinoamerica", GP: "latinoamerica", MQ: "latinoamerica", GF: "latinoamerica", MS: "latinoamerica", KY: "latinoamerica",
   // Europa
   BE: "europa", CZ: "europa", ES: "europa", FR: "europa", GB: "europa", IT: "europa",
   NO: "europa", SE: "europa", DE: "europa", NL: "europa", PT: "europa", IE: "europa",
@@ -81,10 +91,13 @@ const COUNTRY_REGION: Record<string, Region> = {
   BH: "medio-oriente", QA: "medio-oriente", JO: "medio-oriente",
   // Oceanía
   AU: "oceania", NZ: "oceania", PG: "oceania", FJ: "oceania", PF: "oceania", GU: "oceania", KI: "oceania", FM: "oceania", SB: "oceania", PW: "oceania",
-  WS: "oceania", TO: "oceania", TV: "oceania", VU: "oceania", MH: "oceania",
+  WS: "oceania", TO: "oceania", TV: "oceania", VU: "oceania", MH: "oceania", NC: "oceania", AS: "oceania", MP: "oceania", NF: "oceania", CX: "oceania", CC: "oceania",
   // África
-  DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa", NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa", SL: "africa", ZM: "africa", NA: "africa", CI: "africa", MZ: "africa", GN: "africa", BW: "africa", ST: "africa", LR: "africa",
-  TZ: "africa", MG: "africa", SO: "africa", RW: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa",
+  DZ: "africa", DJ: "africa", AO: "africa", CD: "africa", CG: "africa", SD: "africa", TN: "africa", ZW: "africa", ZA: "africa",
+  NG: "africa", NE: "africa", GH: "africa", GQ: "africa", KE: "africa", ET: "africa", MA: "africa", LY: "africa", BF: "africa",
+  SL: "africa", ZM: "africa", NA: "africa", CI: "africa", MZ: "africa", GN: "africa", BW: "africa", ST: "africa", LR: "africa",
+  TZ: "africa", MG: "africa", SO: "africa", RW: "africa", CF: "africa", GA: "africa", BJ: "africa", KM: "africa", RE: "africa",
+  UG: "africa", LS: "africa", ER: "africa", BI: "africa", SZ: "africa", MW: "africa", MU: "africa", SC: "africa", SS: "africa",
 };
 
 /** Región de un código ISO de país (o undefined si no está mapeado). */

@@ -1,0 +1,141 @@
+{
+ "id": "cook-islands-1960",
+ "num": 995,
+ "name": "Islas Cook · una luz de cuatro segundos vista desde varias islas",
+ "name_en": "Cook Islands · a four-second light seen from several islands",
+ "seoTitle": "Islas Cook 1960: el bólido que Blue Book archivó como meteoro",
+ "seoTitle_en": "Cook Islands 1960: the fireball Blue Book filed as a meteor",
+ "seoDescription": "En septiembre de 1960 una luz con cola roja y azul cruzó el cielo de las islas Cook. El cable a la Fuerza Aérea de EE. UU., los lanzamientos de esos días y la explicación.",
+ "seoDescription_en": "In September 1960 a light with a red and blue tail crossed the sky over the Cook Islands. The cable to the U.S. Air Force, the launches of those days and the explanation.",
+ "year_start": 1960,
+ "country": "CK",
+ "country_name": "Islas Cook",
+ "flag": "🇨🇰",
+ "location": {
+  "lat": -20.7,
+  "lng": -158.5,
+  "place": "Entre Rarotonga y Mauke, islas Cook",
+  "place_en": "Between Rarotonga and Mauke, Cook Islands",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "meteoro",
+ "posterior": {
+  "mundano_natural": 0.95,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.03
+ },
+ "probability": 3,
+ "summary": "La noche del 23 de septiembre de 1960, hacia las 23:30 en las islas Cook, mucha gente vio en el cielo una luz intensa. En la isla de Mauke contaron que duró unos cuatro segundos, a gran velocidad, con una cola de luces rojas y azules. En Rarotonga iluminó sobre todo el este, y desde un yate la vieron caer casi en vertical. La estación meteorológica lo describió como un meteorito o un cohete que ardía en la atmósfera. El aviso llegó a la Fuerza Aérea de EE. UU., que lo archivó como un probable meteoro.",
+ "summary_en": "On the night of September 23, 1960, at about 11:30 p.m. in the Cook Islands, many people saw an intense light in the sky. On the island of Mauke they said it lasted about four seconds, moving at high speed, with a tail of red and blue lights. On Rarotonga it lit up mostly the east, and from a yacht it was seen falling almost vertically. The weather station described it as a meteorite or a rocket burning up in the atmosphere. Word reached the U.S. Air Force, which filed it as a probable meteor.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/cook-islands-1960-portada.jpg",
+   "type": "image",
+   "title": "El cable que avisó de la luz sobre las islas Cook",
+   "title_en": "The cable that reported the light over the Cook Islands",
+   "description": "Cable del agregado aéreo de EE. UU. en Canberra, 30 de septiembre de 1960.",
+   "description_en": "Cable from the U.S. air attaché in Canberra, September 30, 1960.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU."
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/cook-islands-1960-bluebook.pdf",
+   "type": "pdf",
+   "title": "Los papeles del caso en Blue Book: la tarjeta y el cable",
+   "title_en": "The Blue Book papers on the case: the record card and the cable",
+   "description": "Las tres páginas que se conservan. La primera es la tarjeta de Blue Book, con fecha 23 de septiembre de 1960, hora 24/1000Z y la casilla «Probably Astronomical» con la palabra «Meteor». Las otras dos son el cable U-255, enviado el 30 de septiembre por el agregado aéreo de EE. UU. en Canberra al Estado Mayor de la Fuerza Aérea, al centro de inteligencia técnica de Wright-Patterson y al Proyecto Space Track. El nombre del yate ya venía tachado.",
+   "description_en": "The three surviving pages. The first is the Blue Book record card, dated September 23, 1960, with the time 24/1000Z and the \"Probably Astronomical\" box marked with the word \"Meteor.\" The other two are cable U-255, sent on September 30 by the U.S. air attaché in Canberra to Air Force headquarters, the technical intelligence center at Wright-Patterson and Project Space Track. The yacht's name was already blacked out.",
+   "source": "Project Blue Book (USAF), Archivos Nacionales de EE. UU., vía archive.org",
+   "source_en": "Project Blue Book (USAF), U.S. National Archives, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1960-09-8230644-CookIslands-SouthPacific"
+  }
+ ],
+ "whatHappened": "El viernes 23 de septiembre de 1960, hacia las 23:30, una luz muy intensa apareció en el cielo de las islas Cook, un archipiélago del Pacífico Sur que entonces administraba Nueva Zelanda. El mensaje que da la noticia fija la hora en torno a las 10:00 del día 24 en hora universal; las islas llevaban diez horas y media de atraso, y por eso allí era todavía la noche anterior.\n\nLo que se sabe viene de un aviso de la estación meteorológica de Rarotonga, la isla principal, a la oficina del servicio en Wellington. Dice que el fenómeno lo observó «mucha gente» («many people») y que hacía pensar en un meteorito o en un cohete «burning up in atmosphere», que ardía en la atmósfera.\n\nDespués resume tres puntos de vista. En Mauke, una isla pequeña situada a unos 280 kilómetros al este-noreste, los observadores hablaron de una luz brillante que duró unos cuatro segundos. Se movía a gran velocidad, con una cola de luces rojas y azules, y calcularon que iba de norte a sur. Alguien que navegaba en un yate, a veinte millas al sur de la isla de Atiu, vio algo parecido que caía en vertical, casi exactamente hacia el sur. En Rarotonga, muchos contaron una iluminación muy viva, sobre todo hacia el este.\n\nCon esos datos, la estación situó el origen de la luz entre Rarotonga y Mauke, más cerca de Mauke. El mensaje no da nombres de testigos, no dice cuántos eran ni menciona ruido, restos o fotografías.\n\nLa última frase explica por qué el aviso salió de las islas. En vista de un «abortive release», un lanzamiento fallido, ocurrido antes en Cabo Cañaveral, la estación sugería informar a la embajada de Estados Unidos. Un agregado militar en Nueva Zelanda pasó el texto al agregado aéreo en Canberra, y este lo envió el 30 de septiembre por cable a la Fuerza Aérea. Entre los destinatarios estaba el Proyecto Space Track, en la base de Hanscom, cerca de Boston, que seguía los satélites.\n\nEn la base de Wright-Patterson, en Ohio, el caso entró en el Proyecto Blue Book, el programa de la Fuerza Aérea sobre ovnis. La tarjeta lo resume en dos frases y lo cierra como probable meteoro: la velocidad, la cola, la duración y la descripción «are characteristic of a meteor», son características de un meteoro. Las tres páginas que quedan no muestran que se volviera a preguntar a los testigos.",
+ "whatHappened_en": "On Friday, September 23, 1960, at about 11:30 p.m., a very intense light appeared in the sky over the Cook Islands, a South Pacific archipelago then administered by New Zealand. The message that carried the news puts the time at around 10:00 on the 24th, universal time; the islands were ten and a half hours behind, so it was still the previous night there.\n\nWhat is known comes from a notice sent by the weather station on Rarotonga, the main island, to the service's office in Wellington. It says the phenomenon was \"observed by many people\" and suggested a meteorite or a rocket \"burning up in atmosphere.\"\n\nIt then sums up three points of view. On Mauke, a small island about 280 kilometers (175 miles) to the east-northeast, observers spoke of a brilliant light lasting about four seconds. It moved at high speed, with a tail of red and blue lights, and they estimated that it went from north to south. Someone aboard a yacht twenty miles south of the island of Atiu saw something similar falling vertically, almost due south. On Rarotonga, many people described a very bright illumination, mostly toward the east.\n\nFrom this, the station placed the source of the light between Rarotonga and Mauke, closer to Mauke. The message names no witnesses, does not say how many there were, and mentions no sound, debris or photographs.\n\nThe last sentence explains why the notice left the islands. In view of an earlier \"abortive release,\" a failed launch, at Cape Canaveral, the station suggested telling the American embassy. A U.S. military attaché in New Zealand passed the text to the air attaché in Canberra, who cabled it to the Air Force on September 30. One of the recipients was Project Space Track, at Hanscom Field near Boston, which kept track of satellites.\n\nAt Wright-Patterson Air Force Base, in Ohio, the case went to Project Blue Book, the Air Force's UFO program. The record card sums it up in two sentences and closes it as a probable meteor: the speed, tail, duration and description \"are characteristic of a meteor.\" The three surviving pages do not show that anyone went back to question the witnesses.",
+ "whyMatters": "Tres grupos de testigos separados por el mar describieron una luz parecida, y las dos direcciones que dieron desde Rarotonga y desde el yate encajan. Según un cálculo hecho para este caso con las posiciones del mensaje, quien mirara al este desde Rarotonga y quien mirara al sur desde el yate apuntaban a una misma zona. Está a unos 175 kilómetros de Rarotonga y a unos 140 de Mauke, de acuerdo con lo que dedujo la estación. Un meteoro brilla a decenas de kilómetros de altura, así que uno solo basta para iluminar el cielo de varias islas.\n\nEl mensaje tiene un error en la posición del yate. Lo pone al sur de Atiu, pero las coordenadas que añade, 19 grados sur y 158 grados 30 minutos oeste, caen al norte de esa isla. El cálculo anterior usa la descripción en palabras; con las coordenadas, el yate habría estado más lejos, aunque seguiría teniendo la luz hacia el sur.\n\nLa otra posibilidad del aviso, un cohete, se puede contrastar con el catálogo de lanzamientos del astrónomo Jonathan McDowell. El fracaso más conocido de esos días fue el de un Atlas-Able que debía poner una sonda en órbita de la Luna. Despegó de Cabo Cañaveral el 25 de septiembre a las 15:13, hora universal, unas 29 horas después de la luz, y según la NASA la sonda ardió en la atmósfera a los 17 minutos; dos de sus piezas aparecieron en Sudáfrica. No pudo ser lo que vieron en las islas.\n\nAntes de la luz, el catálogo anota dos fallos cerca del cabo: misiles Polaris lanzados desde un submarino el 22 y el 23 de septiembre, que no llegaron a volar lejos. Cualquiera de ellos pudo ser el «abortive release», y ninguno explica una luz a unos 10.000 kilómetros de Florida. El aviso de la estación no lleva fecha propia, así que tampoco se puede descartar que se escribiera ya con la noticia del Atlas-Able.\n\nHay una coincidencia que la tarjeta y el cable no mencionan. El mismo catálogo fecha el 24 de septiembre, sin hora, la caída de dos fragmentos de la primera nave soviética Korabl-Sputnik, lanzada en mayo de 1960. Su órbita pasaba sobre esas latitudes. Pero la chatarra espacial entra casi paralela al suelo y suele verse entre 20 y 90 segundos o más, según la corporación estadounidense Aerospace; un meteoro natural dura unos pocos segundos. Cuatro segundos y una caída casi vertical apuntan a lo segundo.\n\nLos colores tampoco son raros: la Sociedad Americana de Meteoros recoge bólidos del rojo al azul vivo, según la composición y la velocidad. La noche ayudó: eran las once y media y no había Luna en el cielo. Lo que el caso deja ver es la época. A tres años del primer satélite, una estación meteorológica del Pacífico ya pensaba en Cabo Cañaveral al ver arder algo en el cielo.",
+ "whyMatters_en": "Three groups of witnesses separated by sea described a similar light, and the two directions given from Rarotonga and from the yacht agree. By a calculation made for this case from the positions in the message, someone looking east from Rarotonga and someone looking south from the yacht were facing the same area. It lies about 175 kilometers (110 miles) from Rarotonga and about 140 (85 miles) from Mauke, in line with what the station worked out. A meteor shines tens of miles up, so a single one is enough to light the sky over several islands.\n\nThe message contains a mistake about the yacht's position. It places the yacht south of Atiu, but the coordinates it adds, 19 degrees south and 158 degrees 30 minutes west, fall north of that island. The calculation above uses the description in words; with the coordinates, the yacht would have been farther away but would still have had the light to its south.\n\nThe notice's other possibility, a rocket, can be checked against the launch catalog kept by astronomer Jonathan McDowell. The best-known failure of those days was an Atlas-Able meant to put a probe in orbit around the Moon. It lifted off from Cape Canaveral on September 25 at 15:13 universal time, about 29 hours after the light, and according to NASA the probe burned up in the atmosphere 17 minutes later; two of its pieces were found in South Africa. It cannot have been what people saw in the islands.\n\nBefore the light, the catalog lists two failures near the cape: Polaris missiles fired from a submarine on September 22 and 23, which did not get far. Either could have been the \"abortive release,\" and neither explains a light some 10,000 kilometers (6,200 miles) from Florida. The station's notice carries no date of its own, so it may also have been written once news of the Atlas-Able was out.\n\nThere is one coincidence that neither the card nor the cable mentions. The same catalog dates to September 24, with no hour, the fall of two fragments of the first Soviet Korabl-Sputnik spacecraft, launched in May 1960. Its orbit passed over those latitudes. But space debris comes in almost parallel to the ground and can usually be seen for 20 to 90 seconds or more, according to the U.S. Aerospace Corporation; a natural meteor lasts a few seconds. Four seconds and a nearly vertical fall point to the latter.\n\nNor are the colors unusual: the American Meteor Society records fireballs from red to bright blue, depending on composition and speed. The night helped too: it was half past eleven and there was no Moon in the sky. What the case does show is its time. Three years after the first satellite, a weather station in the Pacific already thought of Cape Canaveral when it saw something burn in the sky.",
+ "evidence": [
+  "Aviso de Rarotonga: fenómeno «observed by many people indicative of meteorite or rocket burning up in atmosphere» («observado por mucha gente, indicio de un meteorito o un cohete que ardía en la atmósfera»), hacia las 10:00 del 24 de septiembre, hora universal (cable U-255, p. 2).",
+  "Mauke: «brilliant light lasting about four seconds moving at high speed with tail of red and blue lights», con trayectoria estimada de norte a sur (p. 2).",
+  "Yate a veinte millas al sur de Atiu: fenómeno similar que caía «vertically almost due south» («en vertical, casi hacia el sur»; pp. 2 y 3). Las coordenadas que da el cable no corresponden a esa posición.",
+  "Rarotonga: «brilliant illumination predominantly to east» («iluminación brillante sobre todo al este»); la estación concluye que la fuente estaba entre Rarotonga y Mauke, más cerca de Mauke (p. 3).",
+  "Tarjeta de Blue Book: 23 de septiembre de 1960, un objeto, cuatro segundos, «Probably Astronomical», «Meteor» (p. 1).",
+  "Lanzamientos: el Atlas-Able 80D falló el 25 de septiembre a las 15:13, hora universal, después del suceso; dos Polaris lanzados desde un submarino fallaron el 22 y el 23 (catálogo GCAT).",
+  "Reentradas: el catálogo GCAT fecha el 24 de septiembre de 1960, sin hora, la caída de los objetos 39 y 40, fragmentos del Korabl-Sputnik, con órbitas inclinadas 64,9 grados. La última etapa del cohete del segundo Korabl-Sputnik, de 1.440 kilos, figura caída el 23 de septiembre hacia las 13:45, hora universal, con signo de duda: unas 20 horas antes de la luz."
+ ],
+ "evidence_en": [
+  "Rarotonga notice: phenomenon \"observed by many people indicative of meteorite or rocket burning up in atmosphere,\" at about 10:00 on September 24, universal time (cable U-255, p. 2).",
+  "Mauke: \"brilliant light lasting about four seconds moving at high speed with tail of red and blue lights,\" with an estimated track from north to south (p. 2).",
+  "Yacht twenty miles south of Atiu: a similar phenomenon falling \"vertically almost due south\" (pp. 2 and 3). The coordinates given in the cable do not match that position.",
+  "Rarotonga: \"brilliant illumination predominantly to east\"; the station concludes that the source lay between Rarotonga and Mauke, closer to Mauke (p. 3).",
+  "Blue Book card: September 23, 1960, one object, four seconds, \"Probably Astronomical,\" \"Meteor\" (p. 1).",
+  "Launches: Atlas-Able 80D failed on September 25 at 15:13 universal time, after the event; two Polaris missiles fired from a submarine failed on the 22nd and 23rd (GCAT catalog).",
+  "Reentries: the GCAT catalog dates to September 24, 1960, with no hour, the fall of objects 39 and 40, fragments of Korabl-Sputnik, in orbits inclined 64.9 degrees. The final rocket stage of the second Korabl-Sputnik, weighing 1,440 kilograms (3,200 pounds), is listed as falling on September 23 at about 13:45 universal time, marked as uncertain: some 20 hours before the light."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente 1960-09-8230644, «Cook Islands, South Pacific» (3 páginas)",
+   "name_en": "Project Blue Book, file 1960-09-8230644, \"Cook Islands, South Pacific\" (3 pages)",
+   "url": "https://archive.org/details/1960-09-8230644-CookIslands-SouthPacific",
+   "note": "Fuente primaria: la tarjeta y el cable U-255.",
+   "note_en": "Primary source: the record card and cable U-255."
+  },
+  {
+   "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), lista de lanzamientos",
+   "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), launch list",
+   "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+   "note": "Lanzamientos de septiembre de 1960.",
+   "note_en": "Launches in September 1960."
+  },
+  {
+   "name": "Jonathan McDowell, GCAT, catálogo de satélites",
+   "name_en": "Jonathan McDowell, GCAT, satellite catalog",
+   "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+   "note": "Fechas de caída de los objetos 39 y 40.",
+   "note_en": "Decay dates of objects 39 and 40."
+  },
+  {
+   "name": "NASA, «Able 5A (Pioneer P-30)»",
+   "name_en": "NASA, \"Able 5A (Pioneer P-30)\"",
+   "url": "https://science.nasa.gov/mission/pioneer-p-30-able-5a/",
+   "note": "El fallo del 25 de septiembre de 1960 y los restos hallados en Sudáfrica.",
+   "note_en": "The failure of September 25, 1960, and the pieces found in South Africa."
+  },
+  {
+   "name": "The Aerospace Corporation, «Did I See a Meteor or a Reentry?»",
+   "name_en": "The Aerospace Corporation, \"Did I See a Meteor or a Reentry?\"",
+   "url": "https://aerospace.org/node/44081",
+   "note": "Duración de un meteoro y de una reentrada.",
+   "note_en": "How long a meteor and a reentry last."
+  },
+  {
+   "name": "American Meteor Society, «Fireball FAQs»",
+   "name_en": "American Meteor Society, \"Fireball FAQs\"",
+   "url": "https://amsmeteors.org/fireballs/faq/",
+   "note": "Colores y altura de los bólidos.",
+   "note_en": "Colors and height of fireballs."
+  }
+ ],
+ "classBasis": {
+  "es": "La tarjeta del Proyecto Blue Book marca «Probably Astronomical» con la palabra «Meteor» y lo razona: la velocidad, la cola, la duración y la descripción «are characteristic of a meteor». La estación de Rarotonga ya había pensado en un meteorito o en un cohete. Cuatro segundos y una caída casi vertical encajan con un meteoro y no con chatarra espacial, que entra más despacio y dura más. Queda una reserva: el mensaje resume lo que contaron los testigos sin nombrarlos, y dos fragmentos de una nave soviética cayeron ese mismo día a una hora que no consta.",
+  "en": "The Project Blue Book card marks \"Probably Astronomical\" with the word \"Meteor\" and gives its reasons: the speed, tail, duration and description \"are characteristic of a meteor.\" The Rarotonga station had already thought of a meteorite or a rocket. Four seconds and a nearly vertical fall fit a meteor and not space debris, which comes in more slowly and lasts longer. One reservation remains: the message sums up what witnesses said without naming them, and two fragments of a Soviet spacecraft fell that same day at an unrecorded hour.",
+  "source": "Project Blue Book, expediente 1960-09-8230644, «Cook Islands, South Pacific» (3 páginas)",
+  "source_en": "Project Blue Book, file 1960-09-8230644, \"Cook Islands, South Pacific\" (3 pages)",
+  "url": "https://archive.org/details/1960-09-8230644-CookIslands-SouthPacific"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "saipan-kobler-field-1955",
+ "num": 1011,
+ "name": "Saipán · observadores del tiempo miden un objeto brillante de día",
+ "name_en": "Saipan · weather observers measure a bright daytime object",
+ "seoTitle": "Saipán 1955: el objeto del teodolito que no era Rigel",
+ "seoTitle_en": "Saipan 1955: the theodolite object that was not Rigel",
+ "seoDescription": "En febrero de 1955, un objeto brillante fue medido cuatro veces con teodolito en Kobler Field, Saipán. La Fuerza Aérea dijo Rigel; las cifras llevan a Venus.",
+ "seoDescription_en": "In February 1955 a bright object was measured four times by theodolite at Kobler Field, Saipan. The Air Force said Rigel; the figures point to Venus.",
+ "year_start": 1955,
+ "country": "MP",
+ "country_name": "Islas Marianas del Norte",
+ "flag": "🇲🇵",
+ "location": {
+  "lat": 15.12,
+  "lng": 145.7,
+  "place": "Kobler Field, sur de Saipán, Islas Marianas del Norte",
+  "place_en": "Kobler Field, southern Saipan, Northern Mariana Islands",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "planeta_estrella",
+ "posterior": {
+  "mundano_natural": 0.95,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.005,
+  "nohumano_abierto": 0.005,
+  "indet": 0.02
+ },
+ "probability": 3,
+ "summary": "En febrero de 1955, durante unas observaciones meteorológicas en Kobler Field, un aeródromo de la isla de Saipán, se siguió un objeto brillante durante una hora y 47 minutos. Con un teodolito, un anteojo que mide ángulos, se anotó cuatro veces su posición mientras bajaba por el suroeste. La Fuerza Aérea de EE. UU. concluyó que era la estrella Rigel, pero leyó como hora de Greenwich lo que era hora local. Era poco después del mediodía, con Rigel bajo el horizonte. Un cálculo con las cifras del mensaje muestra que el objeto siguió el camino de Venus, que puede verse de día.",
+ "summary_en": "In February 1955, during weather observations at Kobler Field, an airfield on the island of Saipan, a bright object was followed for an hour and 47 minutes. Its position was logged four times with a theodolite, a telescope that measures angles, as it sank in the southwest. The U.S. Air Force concluded it was the star Rigel, but it had read local time as Greenwich time. It was shortly after midday, and Rigel was below the horizon. A calculation from the figures in the message shows that the object followed the path of Venus, which can be seen by day.",
+ "patterns": [],
+ "category": "incident",
+ "documents": [
+  {
+   "role": "prueba",
+   "lead": true,
+   "src": "/pursue/saipan-kobler-field-1955-portada.jpg",
+   "type": "image",
+   "title": "El mensaje de Saipán con las medidas del teodolito",
+   "title_en": "The message from Saipan with the theodolite readings",
+   "description": "Cuatro posiciones, con la hora local marcada con una K.",
+   "description_en": "Four positions, with local time marked by a K.",
+   "source": "Project Blue Book, expediente 1955-02-6968941, p. 3",
+   "source_en": "Project Blue Book, file 1955-02-6968941, p. 3",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1955-02-6968941-KoblerField-Saipan"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/saipan-kobler-field-1955-bluebook.pdf",
+   "type": "pdf",
+   "title": "Expediente de Project Blue Book, completo (en inglés)",
+   "title_en": "Project Blue Book file, complete",
+   "description": "Cuatro páginas: la tarjeta con la conclusión «Rigel» y dos copias del mismo mensaje, recibidas en Ohio el 14 de febrero de 1955.",
+   "description_en": "Four pages: the card with the \"Rigel\" conclusion and two copies of the same message, received in Ohio on February 14, 1955.",
+   "source": "Project Blue Book, expediente 1955-02-6968941, vía archive.org",
+   "source_en": "Project Blue Book, file 1955-02-6968941, via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1955-02-6968941-KoblerField-Saipan"
+  }
+ ],
+ "whatHappened": "En 1955, Saipán formaba parte del Territorio en Fideicomiso de las Islas del Pacífico, que Estados Unidos administraba por encargo de la ONU. Desde enero de 1953, la isla estaba a cargo de la Marina estadounidense. En el sur quedaba Kobler Field, una pista construida durante la Segunda Guerra Mundial para bombarderos estadounidenses.\n\nAllí, durante unas observaciones meteorológicas, apareció a las 12:40 un objeto que nadie supo identificar. El aviso no da nombres ni dice cuántas personas lo vieron. Sí da algo poco común en estos casos: cuatro medidas hechas con un teodolito. Ese instrumento es un anteojo montado sobre círculos graduados, que los servicios del tiempo usan para seguir globos. Indica la altura de un objeto sobre el horizonte y su dirección, contada en grados desde el norte.\n\nLa primera medida lo situó a 26,8 grados de altura, en el suroeste (236,5 grados). A las 13:10 había bajado a 20,6 y a las 13:40, a 17,3. La última, poco antes de las 14:27, daba 7,3 grados de altura y 245,9 de dirección. El objeto descendía poco a poco y se corría hacia el oeste, como hacen el Sol, los planetas y las estrellas antes de ponerse.\n\nEn el último momento alguien repitió la medida con un teodolito de mano, colocado 72 pies y 9 pulgadas (22 metros) por delante del fijo. Leyó 7,02 grados, casi lo mismo. Un objeto cercano se habría visto algo más alto desde el punto adelantado, no más bajo.\n\nLa descripción ocupa una línea: brillante, por luz reflejada, y con una forma elíptica irregular. A las 14:27 se perdió de vista. La administración naval de la isla lo comunicó a las 15:08, hora local, del 13 de febrero al mando naval de las Marianas. El texto no indica el día de la observación. Si fue ese mismo día, el aviso salió 41 minutos después de perderse el objeto; la tarjeta del caso, en cambio, anota el 12.\n\nEl mensaje pasó por la Flota del Pacífico y el cuartel general de la Fuerza Aérea, en Washington, hasta el centro técnico de Ohio donde se estudiaban estos avisos. Llegó el 14 de febrero. La tarjeta marcó «Was Astronomical» y añadió un nombre: Rigel, la estrella más brillante de Orión. «Star Rigel in reported position», explica: estaba en la posición señalada. El comportamiento, según la nota, era el típico de un astro que se pone.",
+ "whatHappened_en": "In 1955 Saipan was part of the Trust Territory of the Pacific Islands, which the United States administered on behalf of the United Nations. Since January 1953 the island had been in the hands of the U.S. Navy. In the south lay Kobler Field, a runway built during World War II for American bombers.\n\nThere, at 12:40 p.m., during weather observations, an object appeared that no one could identify. The report gives no names and does not say how many people saw it. It does give something uncommon in such cases: four measurements made with a theodolite. This is a telescope mounted on graduated circles, which weather services use to track balloons. It shows an object's height above the horizon and its direction, counted in degrees from north.\n\nThe first reading placed it 26.8 degrees up, in the southwest (236.5 degrees). By 1:10 p.m. it had dropped to 20.6, and by 1:40 to 17.3. The last, shortly before 2:27, gave a height of 7.3 degrees and a direction of 245.9. The object was sinking slowly and sliding toward the west, as the sun, the planets and the stars do before they set.\n\nAt the last moment someone repeated the measurement with a hand theodolite, placed 72 feet 9 inches in front of the fixed one. It read 7.02 degrees, almost the same. A nearby object would have looked slightly higher from the forward position, not lower.\n\nThe description takes up one line: bright through reflected light, with an irregular elliptical shape. At 2:27 it was lost from sight. The island's naval administration reported it at 3:08 p.m. local time on February 13 to the naval command for the Marianas. The text does not state the day of the observation. If it was that same day, the report went out 41 minutes after the object was lost; the case card, however, gives the 12th.\n\nThe message traveled through the Pacific Fleet and Air Force headquarters in Washington to the technical center in Ohio where such reports were studied. It arrived on February 14. The card was marked \"Was Astronomical,\" with a name added: Rigel, the brightest star in Orion. \"Star Rigel in reported position,\" it explains. The behavior, the note says, was typical of a heavenly body setting.",
+ "whyMatters": "El caso tiene una solución oficial que acierta en lo general y falla en el astro. La tarjeta anota la hora como 12:40 de Greenwich, pero el mensaje dice «1240K». En el código militar, la letra K designa la zona horaria diez horas por delante de Greenwich, la de Saipán. Eran las 12:40 del mediodía, no las 22:40.\n\nA esa hora, Rigel estaba bajo el horizonte. Ni siquiera con la hora equivocada de la tarjeta encaja bien: habría estado a unos 44 grados de altura, no a 27. Tampoco sirve suponer otro error de reloj. Según un cálculo hecho para este caso, cuando Rigel baja a las alturas medidas queda entre 13 y 16 grados más al oeste de lo que marcó el teodolito.\n\nVenus sí pasa por allí. El cálculo usó las coordenadas del aeródromo y se comprobó con las efemérides del Laboratorio de Propulsión a Chorro de la NASA. En las cuatro alturas medidas, el camino de Venus queda a menos de medio grado de la dirección anotada, más o menos el ancho de la Luna llena. El resultado es casi el mismo el 12 y el 13 de febrero, así que la duda sobre el día no lo cambia.\n\nLas horas encajan peor. En las dos últimas medidas, Venus estaba a poco más de medio grado del punto anotado. En las dos primeras estaba a casi tres grados, y habría llegado a esa posición unos 13 minutos más tarde de lo que dice el mensaje. El propio texto muestra la irregularidad: el objeto baja seis grados en la primera media hora y solo tres en la segunda, algo que ningún astro hace. Quizá se anotó mal alguna hora, pero no se conoce el registro original.\n\nVer Venus a mediodía suena extraño, pero es posible con el cielo limpio y sabiendo dónde mirar: aparece como un punto blanco diminuto. Aquellos días brillaba mucho y estaba a unos 46 grados del Sol, lejos del resplandor. Solo tenía iluminado algo más de la mitad del disco, y eso podría explicar que en el anteojo no pareciera redondo. Se ponía hacia las tres de la tarde.\n\nAlgo parecido ocurrió en Perú dos años después, cuando [[sunchubamba-cajamarca-1957]] acabó también en Venus. En Saipán, las cuatro medidas bastan para corregir la conclusión oficial sin restar mérito a quienes las tomaron. Falta saber quiénes eran y qué día miraron.",
+ "whyMatters_en": "The case has an official solution that is right in general and wrong about the object. The card records the time as 12:40 Greenwich, but the message says \"1240K.\" In military code, the letter K stands for the time zone ten hours ahead of Greenwich, which is Saipan's. It was 12:40 in the afternoon, not 10:40 at night.\n\nAt that hour Rigel was below the horizon. Even with the card's mistaken time it does not fit well: it would have been about 44 degrees up, not 27. Nor does it help to assume some other clock error. By a calculation made for this case, when Rigel sinks to the measured heights it lies 13 to 16 degrees farther west than the theodolite showed.\n\nVenus does pass through there. The calculation used the airfield's coordinates and was checked against the ephemerides of NASA's Jet Propulsion Laboratory. At all four measured heights, the path of Venus runs within half a degree of the direction logged, about the width of the full moon. The result is almost the same for February 12 and 13, so the doubt over the day does not change it.\n\nThe times fit less well. At the last two readings, Venus was little more than half a degree from the point logged. At the first two it was almost three degrees away, and would have reached that position about 13 minutes later than the message says. The text itself shows the irregularity: the object drops six degrees in the first half hour and only three in the second, which no heavenly body does. A time may have been written down wrong, but the original log is not known to survive.\n\nSeeing Venus at midday sounds odd, but it can be done if the sky is clear and you know where to look: it appears as a tiny white dot. In those days it was very bright and about 46 degrees from the sun, well away from the glare. Only a little more than half of its disk was lit, which might explain why it did not look round in the telescope. It set at about three in the afternoon.\n\nSomething similar happened in Peru two years later, when [[sunchubamba-cajamarca-1957]] also turned out to be Venus. On Saipan, the four readings are enough to correct the official conclusion without taking anything away from the people who made them. Who they were, and which day they were looking, remains unknown.",
+ "evidence": [
+  "Mensaje de la administración naval de Saipán, 13 de febrero de 1955, 05:08 de Greenwich (p. 3): altura y dirección de 26,8 y 236,5 grados a las 12:40; 20,6 y 240,2 a las 13:10; 17,3 y 241,8 a las 13:40; 7,3 y 245,9 a las 14:26:30. Horas con la letra K.",
+  "Segunda lectura de altura a las 14:26:30 con un teodolito de mano situado 72 pies y 9 pulgadas delante del fijo: 7,02 grados (p. 3).",
+  "Tarjeta del caso (p. 1): 12 de febrero, «12/1240Z», una hora y 47 minutos, «Was Astronomical», Rigel. «Observation typical of astro body setting».",
+  "Cálculo hecho para este caso con PyEphem y comprobado con JPL Horizons. Venus el 13 de febrero: 29,4 y 235,2 grados a las 12:40; 23,3 y 239,1 a las 13:10; 17,0 y 242,3 a las 13:40; 7,0 y 246,4 a las 14:26:30. Magnitud −4,3; 59 % del disco iluminado.",
+  "Con esas mismas cuentas, en la hora que supuso la tarjeta (12:40 de Greenwich, las 22:40 de Saipán) Rigel estaba a 44,5 grados de altura y en la dirección 241,7; a las 14:26:30 de Greenwich, a 20,5 y 255. En hora local, a las 12:40 estaba unos 21 grados bajo el horizonte y salió por el este poco después de las 14:00. Sirio, la estrella más brillante, seguía todo ese tiempo bajo el horizonte."
+ ],
+ "evidence_en": [
+  "Message from the naval administration on Saipan, February 13, 1955, 05:08 Greenwich time (p. 3): height and direction of 26.8 and 236.5 degrees at 12:40; 20.6 and 240.2 at 13:10; 17.3 and 241.8 at 13:40; 7.3 and 245.9 at 14:26:30. Times carry the letter K.",
+  "Second height reading at 14:26:30 with a hand theodolite 72 feet 9 inches in front of the fixed one: 7.02 degrees (p. 3).",
+  "Case card (p. 1): February 12, \"12/1240Z,\" one hour 47 minutes, \"Was Astronomical,\" Rigel. \"Observation typical of astro body setting.\"",
+  "Calculation made for this case with PyEphem and checked against JPL Horizons. Venus on February 13: 29.4 and 235.2 degrees at 12:40; 23.3 and 239.1 at 13:10; 17.0 and 242.3 at 13:40; 7.0 and 246.4 at 14:26:30. Magnitude −4.3; 59% of the disk lit.",
+  "By the same calculation, at the time the card assumed (12:40 Greenwich, 10:40 p.m. on Saipan) Rigel was 44.5 degrees up in direction 241.7; at 14:26:30 Greenwich, 20.5 and 255. In local time, it was about 21 degrees below the horizon at 12:40 and rose in the east shortly after 2 p.m. Sirius, the brightest star, was below the horizon throughout."
+ ],
+ "sources": [
+  {
+   "name": "Project Blue Book, expediente 1955-02-6968941, «Kobler Field, Saipan»",
+   "name_en": "Project Blue Book, file 1955-02-6968941, \"Kobler Field, Saipan\"",
+   "url": "https://archive.org/details/1955-02-6968941-KoblerField-Saipan",
+   "note": "Cuatro páginas. Tarjeta en la p. 1; las medidas, en las pp. 3 y 4.",
+   "note_en": "Four pages. Card on p. 1; the readings on pp. 3 and 4."
+  },
+  {
+   "name": "NASA, Laboratorio de Propulsión a Chorro (JPL), sistema Horizons",
+   "name_en": "NASA, Jet Propulsion Laboratory (JPL), Horizons system",
+   "url": "https://ssd.jpl.nasa.gov/horizons/",
+   "note": "Efemérides de Venus para Saipán, 13 de febrero de 1955. No trata del caso.",
+   "note_en": "Ephemerides of Venus for Saipan, February 13, 1955. It does not discuss the case."
+  },
+  {
+   "name": "Orden Ejecutiva 10408 del presidente Truman (1952)",
+   "name_en": "President Truman's Executive Order 10408 (1952)",
+   "url": "https://www.trumanlibrary.gov/library/executive-orders/10408/executive-order-10408",
+   "note": "Traspasa Saipán y Tinian a la Marina desde el 1 de enero de 1953.",
+   "note_en": "Transfers Saipan and Tinian to the Navy as of January 1, 1953."
+  },
+  {
+   "name": "Time and Date, «K – Kilo Time Zone»",
+   "name_en": "Time and Date, \"K – Kilo Time Zone\"",
+   "url": "https://www.timeanddate.com/time/zones/k",
+   "note": "La letra K equivale a diez horas por delante de Greenwich.",
+   "note_en": "The letter K stands for ten hours ahead of Greenwich."
+  },
+  {
+   "name": "EarthSky, «How to see the brightest planet, Venus, in a blue daytime sky»",
+   "name_en": "EarthSky, \"How to see the brightest planet, Venus, in a blue daytime sky\"",
+   "url": "https://earthsky.org/space/how-to-see-the-brightest-planet-venus-in-a-blue-daytime-sky",
+   "note": "En inglés. Cómo se ve Venus de día. No trata del caso.",
+   "note_en": "How Venus looks by day. It does not discuss the case."
+  },
+  {
+   "name": "Scott Russell, «The Capitol Hill Complex: A Significant Cold War Site on Saipan, CNMI» (2025)",
+   "name_en": "Scott Russell, \"The Capitol Hill Complex: A Significant Cold War Site on Saipan, CNMI\" (2025)",
+   "url": "https://www.nmhcouncil.org/wp-content/uploads/Capitol-Hill-Final-Printed-Version.pdf",
+   "note": "P. 22: Kobler Field, una base menor de bombarderos junto a Isely Field. P. 50: la Marina asume la isla el 1 de enero de 1953. No trata del caso.",
+   "note_en": "P. 22: Kobler Field, a smaller bomber base next to Isely Field. P. 50: the Navy takes over the island on January 1, 1953. It does not discuss the case."
+  }
+ ],
+ "classBasis": {
+  "es": "La tarjeta de Project Blue Book clasifica el caso como astronómico, un astro que se ponía, y nombra a Rigel. La clase se sostiene, pero la estrella no: el mensaje da hora local y a esa hora Rigel estaba bajo el horizonte. Según un cálculo hecho para este caso con las cuatro medidas, el objeto siguió el camino de Venus con menos de medio grado de diferencia en la dirección. Queda sin explicar que las dos primeras horas vayan unos 13 minutos adelantadas.",
+  "en": "The Project Blue Book card classifies the case as astronomical, a heavenly body setting, and names Rigel. The class holds, but the star does not: the message gives local time, and at that hour Rigel was below the horizon. By a calculation made for this case from the four readings, the object followed the path of Venus with less than half a degree of difference in direction. It remains unexplained why the first two times are about 13 minutes early.",
+  "source": "Project Blue Book, expediente 1955-02-6968941, tarjeta (p. 1) y mensaje (p. 3); efemérides de JPL Horizons",
+  "source_en": "Project Blue Book, file 1955-02-6968941, card (p. 1) and message (p. 3); JPL Horizons ephemerides",
+  "url": "https://archive.org/details/1955-02-6968941-KoblerField-Saipan"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

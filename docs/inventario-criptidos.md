@@ -227,6 +227,8 @@ Siguiendo la regla de que ningún documento tiene ficha propia, estos documentos
 
 **Tanda 39 (1 ene 2027)**: tres fichas de países sin ficha, fuera de la tabla: `antigua-corredora-1965` (940, S), `dominica-diablotin-2015` (941, A) y `santa-lucia-la-cosa-1994` (944, B).
 
+**Tanda 35 (1 ene 2027)**: cinco fichas de países africanos sin ficha, fuera de la tabla: `lukwata-uganda-1907` (B), `gustave-ruzizi-2002` (A), `bestia-dowa-malaui-2003` (B), `touni-minwi-mauricio-1994` (B) y `coco-de-mer-praslin-1768` (S).
+
 ## Huecos
 
 - **Cánidos/«chupacabras»**: el hueco más grande. No se halló ningún documento oficial de Puerto Rico 1995 ni de Chile 2000; el ADN de Cuero 2007 existe pero su comunicado está caído.
