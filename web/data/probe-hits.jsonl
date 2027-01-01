@@ -149,3 +149,5 @@
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E57","where":"data/cases"}
 {"date":"2027-01-01","probe":"audit-consistency","rule":"E52","where":"data/cases"}
+{"date":"2027-01-01","probe":"audit-consistency","rule":"E53","where":"data/cases"}
+{"date":"2027-01-01","probe":"validate-schema","rule":"recreación: source y source_en deben decir de qué foto sale ","where":"cases/tivat-dubrovnik-1975.json"}

@@ -2606,13 +2606,41 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | kting-voar-1994 | omisión | ALTA: los Sutton dijeron que las piezas venían de animales cazados; Melville objeta que era «probablemente» | no |
 | kting-voar-1994 | cifra/hora | MEDIA: orden de los estudios de ADN de 2001 | no |
 | kting-voar-1994 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
-| baton-rouge-dunbar-1800 | pendiente | Verificación en curso | no |
-| arrey-moore-1949 | pendiente | Verificación en curso | no |
-| roerich-kukunor-1927 | pendiente | Verificación en curso | no |
-| mowing-devil-1678 | pendiente | Verificación en curso | no |
-| falcon9-california-2017 | pendiente | Verificación en curso | no |
-| hms-caroline-1893 | pendiente | Verificación en curso | no |
-| cottingley-hadas-1917 | pendiente | Verificación en curso | no |
-| luna-hombres-murcielago-1835 | pendiente | Verificación en curso | no |
-| proteo-valvasor-1689 | pendiente | Verificación en curso | no |
-| nondescript-waterton-1825 | pendiente | Verificación en curso | no |
+| proteo-valvasor-1689 | cifra/hora | MEDIA: el animal apareció a media hora del manantial, no junto a él | no |
+| proteo-valvasor-1689 | omisión | MEDIA: Valvasor contradice a Hofmann: hallado muerto, no atrapado | no |
+| proteo-valvasor-1689 | atribución | BAJA: el relato ocupa un párrafo de un capítulo sobre el manantial | no |
+| proteo-valvasor-1689 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| nondescript-waterton-1825 | ausencia | ALTA: el préstamo a Wakefield terminó y la colección está en Stonyhurst | no |
+| nondescript-waterton-1825 | cifra/hora | BAJA: los derechos que pagó eran adicionales | no |
+| nondescript-waterton-1825 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bocaranga-1952 | atribución | ALTA: lo de las siete personas en un camión es de Aimé Michel según un resumen de 1985, no de esa revista | no |
+| bocaranga-1952 | omisión | MEDIA: solo hablan dos de los seis viajeros; la noche era muy clara, lo que no ayuda al rayo en bola | no |
+| bocaranga-1952 | ausencia | BAJA: la nota de L'Astronomie no está perdida, solo sin consultar | no |
+| bocaranga-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| port-gentil-1952 | omisión | ALTA: el capitán dijo haber confirmado que no había aviones esa noche, y la ficha no lo decía | no |
+| port-gentil-1952 | atribución | MEDIA: las noticias atribuyen la doble vuelta al capitán; en el relato detallado es del primer oficial | no |
+| port-gentil-1952 | omisión | MEDIA: CENAP-Report atribuyó los avisos de junio de 1952 a meteoros y reactores | no |
+| port-gentil-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| djougou-1953 | clasificación | ALTA: CENAP-Report (1985) ya había propuesto un meteoro; pasa de «sin causa propuesta» a meteoro | no |
+| djougou-1953 | cifra/hora | MEDIA: un meteoro alemán del mismo informe era otro suceso, no el de Dinamarca | no |
+| djougou-1953 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| nemezis-1996 | cifra/hora | MEDIA: a la Luna le quedaban 50 minutos, no poco más de media hora | no |
+| nemezis-1996 | atribución | MEDIA: la hipótesis del guion de codornices sale de un comentario anónimo; baja a la nota de la fuente | no |
+| nemezis-1996 | ausencia | BAJA: la luz sí tuvo una causa propuesta (rayo globular); lo que falta es la identificación | no |
+| nemezis-1996 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ogre-letonia-1965 | omisión | ALTA: una frase de los testigos sobre el objeto «inmóvil en el espacio», y que un globo no explica la pérdida de vista en 25 minutos | no |
+| ogre-letonia-1965 | cifra/hora | MEDIA: el 90 % de Platov y Sokolov suma globos y cohetes; los globos solos son del 10 al 12 % | no |
+| ogre-letonia-1965 | atribución | MEDIA: la hipótesis del plasma es de «muchos especialistas», no del autor | no |
+| ogre-letonia-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tivat-dubrovnik-1975 | omisión | ALTA: la misma mañana se estrelló cerca de Praga un DC-9 que venía de Tivat, y el boletín no lo menciona | no |
+| tivat-dubrovnik-1975 | atribución | MEDIA: el boletín no dice desde dónde miraban los veinte testigos | no |
+| tivat-dubrovnik-1975 | omisión | MEDIA: el objeto del radar iba hacia Tivat, lo que permite que fuera la luz | no |
+| tivat-dubrovnik-1975 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| celacanto-anjouan-1952 | atribución | ALTA: el cable de Hunt estaba citado con otras palabras | no |
+| celacanto-anjouan-1952 | ausencia | MEDIA: las Comoras no resultaron el único hogar de los celacantos | no |
+| celacanto-anjouan-1952 | cifra/hora | MEDIA: los 160 metros franceses son de línea soltada, no de profundidad | no |
+| celacanto-anjouan-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gusano-mongol-andrews-1922 | omisión | MEDIA: Andrews no lo descartó del todo, y O'Shea también propuso una boa de las arenas | no |
+| gusano-mongol-andrews-1922 | atribución | MEDIA: no consta que Yefrémov hubiera leído a Andrews antes de su cuento | no |
+| gusano-mongol-andrews-1922 | ausencia | MEDIA: hubo un ejemplar en un frasco en 1983; «nunca hubo ejemplar» era falso | no |
+| gusano-mongol-andrews-1922 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
