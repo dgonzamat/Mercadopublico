@@ -1,0 +1,142 @@
+{
+  "id": "abiyan-1952",
+  "num": 940,
+  "name": "Abiyán · una familia ve una luz que gira y cambia de color",
+  "seoTitle": "Abiyán, 1952: la luz verde que llegó a la CIA por un diario",
+  "name_en": "Abidjan · a family sees a light that spins and changes color",
+  "seoTitle_en": "Abidjan, 1952: the green light the CIA read about in the press",
+  "year_start": 1952,
+  "country": "CI",
+  "country_name": "Costa de Marfil",
+  "flag": "🇨🇮",
+  "location": {
+    "lat": 5.32,
+    "lng": -4.02,
+    "place": "Abiyán, Costa de Marfil (entonces África Occidental Francesa)",
+    "place_en": "Abidjan, Ivory Coast (then French West Africa)",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.74,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.2
+  },
+  "probability": 23,
+  "summary": "Hacia la 1:30 de la madrugada del 3 de octubre de 1952, tres miembros de una familia de Abiyán vieron una luz verde que venía del este. Contaron que luego se detuvo, se puso de color rojo anaranjado, giró dentro de un anillo de fuego y subió en zigzag, sin ruido, hasta apagarse media hora después. Lo publicó un periódico local y la CIA lo tradujo en un informe que advertía que su contenido estaba sin evaluar. No hay nombres, fotos ni una causa propuesta. Lo que se conserva es un solo relato conjunto, de segunda mano y de dos párrafos.",
+  "summary_en": "At about 1:30 a.m. on October 3, 1952, three members of a family in Abidjan saw a green light coming from the east. They said it then stopped, turned orange red, spun inside a ring of fire and zigzagged upward without a sound until it went out half an hour later. A local newspaper printed the story, and the CIA translated it in a report that warned its contents were unevaluated. There are no names, no photos and no proposed cause. What survives is a single shared account, secondhand and two paragraphs long.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/abiyan-1952-portada.jpg",
+      "type": "image",
+      "title": "El relato de la familia, traducido por la CIA",
+      "title_en": "The family's account, as translated by the CIA",
+      "description": "Los dos párrafos sobre Abiyán. Es la traducción al inglés de una noticia del periódico La Côte d'Ivoire del 8 de octubre de 1952.",
+      "description_en": "The two paragraphs on Abidjan. They are the English translation of a story in the newspaper La Côte d'Ivoire of October 8, 1952.",
+      "source": "CIA, informe 00-W-24639, p. 4",
+      "source_en": "CIA, report 00-W-24639, p. 4",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0000015469"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/abiyan-1952-cia.pdf",
+      "type": "pdf",
+      "title": "Portada y página de Abiyán del informe de la CIA",
+      "title_en": "Cover and Abidjan page of the CIA report",
+      "description": "Dos de las cuatro páginas del informe, distribuido el 24 de noviembre de 1952. La portada advierte que es información sin evaluar y marca los destinatarios: Departamento de Estado, Marina, Ejército y Fuerza Aérea. Las franjas negras son tachaduras del original. Las páginas omitidas recogen casos de España, Marruecos, Argelia y Sudáfrica.",
+      "description_en": "Two of the four pages of the report, distributed on November 24, 1952. The cover warns that the information is unevaluated and marks who received it: the State Department, the Navy, the Army and the Air Force. The black bars are redactions in the original. The omitted pages cover cases in Spain, Morocco, Algeria and South Africa.",
+      "source": "CIA, informe 00-W-24639, pp. 1 y 4, vía archive.org",
+      "source_en": "CIA, report 00-W-24639, pp. 1 and 4, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/details/cia-readingroom-document-0005516155"
+    }
+  ],
+  "whatHappened": "En octubre de 1952 Abiyán era la capital de Costa de Marfil, un territorio del África Occidental Francesa. En la madrugada del viernes 3, poco después de la 1:30, tres miembros de una misma familia vieron una luz verde y brillante que cruzaba el cielo desde el este. Les pareció el escape de algún aparato.\n\nEl aparato, según contaron, se quedó quieto un momento y entonces se veía de color rojo anaranjado. Después giró sobre sí mismo dentro de un anillo de fuego y fue subiendo en zigzag, aunque sin salir de la misma zona del cielo. Mientras se movía parecía plano, luego redondo, luego ovalado. El color iba del púrpura al dorado.\n\nDio muchas vueltas rápidas y no hizo ruido. Al final se encogió, volvió a ponerse verde y desapareció. Eran cerca de las dos. Todo había durado, por tanto, una media hora.\n\nEl periódico La Côte d'Ivoire publicó la historia cinco días después, el 8 de octubre. Cerraba con una opinión sobre los testigos: los tres daban la impresión de ser gente sensata. La versión que se conserva no da sus nombres ni su parentesco. Tampoco dice desde dónde miraban, a qué altura estaba la luz, cómo estaba el cielo ni si alguien más la vio.\n\nEsa versión es una traducción al inglés hecha por la CIA. La agencia leía la prensa extranjera y reunía noticias en informes que llevaban en la portada un aviso: «This is unevaluated information», información sin evaluar. El de Abiyán salió el 24 de noviembre de 1952 con el asunto «Military - Unconventional aircraft» (militar, aeronaves no convencionales). Se envió al Departamento de Estado, a la Marina, al Ejército y a la Fuerza Aérea.\n\nLa noticia de Abiyán es la última de esa recopilación, que abarca de julio a octubre de 1952. Comparte página con la bola de fuego que medio Marruecos había visto doce días antes ([[marruecos-bolido-1952]]). Sobre aquella, el traductor recogió la opinión de un diario de Rabat: parecía un meteoro. Sobre la de Abiyán no hay ningún comentario.",
+  "whyMatters": "El relato junta dos cosas distintas. La primera, una luz verde que cruza el cielo, podría ser un meteoro: los muy brillantes pueden verse de ese color y suelen durar unos segundos. La segunda es una luz que se queda media hora en la misma zona, y ningún meteoro hace eso. La familia las contó como un solo objeto. La noticia no aclara si lo siguieron con la vista sin perderlo entre una y otra.\n\nPara la segunda parte hay una posibilidad que la noticia no menciona. Según un cálculo astronómico hecho para este caso con la fecha, la hora y las coordenadas de Abiyán, Sirio, la estrella más brillante de la noche, estaba al este-sureste. Entre la 1:30 y las 2:00 pasó de 17 a 24 grados de altura, es decir, subió poco a poco. Júpiter brillaba aún más, pero estaba muy alto, a unos 70 grados, y la Luna llena alumbraba por el oeste.\n\nEl Informe Condon, el estudio sobre ovnis que la Fuerza Aérea de Estados Unidos encargó a la Universidad de Colorado y que se terminó en 1968, describe los dos efectos que harían falta. Uno es que una luz aislada en un fondo oscuro pronto parece moverse, aunque esté quieta. El otro es que el aire agitado hace cambiar de brillo, de posición y de color a las luces lejanas.\n\nSirio no lo explica todo. Una estrella no se encoge ni desaparece con el cielo despejado, no forma un anillo de fuego y no llega cruzando el cielo. Una nube pudo taparla, pero la noticia no habla del tiempo. Sin la dirección en que miraba la familia, la coincidencia queda en una posibilidad sin confirmar.\n\nEse mismo año, la prensa de la región ya publicaba explicaciones para otros avisos. Según un diario de Dakar del 7 de agosto, el director del servicio meteorológico de Argelia había dicho que los platillos vistos sobre Argel eran globos sonda con un dispositivo luminoso, sacudidos por el viento. Al redactor de ese mismo diario, el objeto que un testigo había visto subir en julio le pareció un meteoro que bajaba. En Abiyán, si alguien preguntó al aeropuerto o al servicio meteorológico, la traducción no lo dice.\n\nQue el papel lleve el membrete de la CIA no le añade pruebas. En el verano de 1952, tras la oleada de avisos en Estados Unidos, la agencia había formado un grupo para estudiar el asunto, y le preocupaba que una avalancha de avisos confundiera a la defensa aérea. El informe muestra qué leía la agencia, no qué creía. Queda por ver si el ejemplar original del periódico, con el texto francés completo, trae los datos que faltan.",
+  "evidence": [
+    "La Côte d'Ivoire, Abiyán, 8 de octubre de 1952, en traducción de la CIA (p. 4): tres miembros de una familia, 3 de octubre, de poco después de la 1:30 a cerca de las 2:00. Luz verde desde el este; objeto rojo anaranjado, luego de púrpura a dorado; formas plana, redonda y ovalada; sin ruido.",
+    "La misma noticia, sobre los testigos: «The three observers gave the impression of being quite level-headed» (los tres observadores daban la impresión de ser bastante sensatos). No da nombres.",
+    "Portada del informe 00-W-24639: «This is unevaluated information»; fecha de distribución, 24 de noviembre de 1952; fuente, «Newspapers as indicated» (los periódicos que se indican). Hay cruces en las casillas de Estado, Marina, Ejército y Fuerza Aérea.",
+    "La CIA publicó el informe dos veces, con los números 0000015469 y 0005516155. Es el mismo documento, no dos fuentes.",
+    "Cálculo con las efemérides DE421 para Abiyán (5,32° N, 4,02° O), con la hora local igual a la universal: a la 1:30, Sirio a 17° de altura al este-sureste, Júpiter a 69° al noreste y la Luna llena a 61° al oeste; a las 2:00, Sirio a 24°, Júpiter a 75° y la Luna a 54°.",
+    "CIA, informe 00-W-25291 (p. 2): según Paris-Dakar del 7 de agosto de 1952, el director del servicio meteorológico argelino atribuyó los platillos de Argel a globos con un dispositivo luminoso que se soltaban cada noche entre las 20:00 y las 20:30."
+  ],
+  "evidence_en": [
+    "La Côte d'Ivoire, Abidjan, October 8, 1952, in CIA translation (p. 4): three members of a family, October 3, from shortly after 1:30 a.m. to about 2:00. Green light from the east; object orange red, then from purple to gold; flat, round and oval shapes; no noise.",
+    "The same story, on the witnesses: \"The three observers gave the impression of being quite level-headed.\" It gives no names.",
+    "Cover of report 00-W-24639: \"This is unevaluated information\"; distribution date, November 24, 1952; source, \"Newspapers as indicated.\" There are crosses in the boxes for State, Navy, Army and Air.",
+    "The CIA released the report twice, under the numbers 0000015469 and 0005516155. It is the same document, not two sources.",
+    "Calculation with the DE421 ephemeris for Abidjan (5.32° N, 4.02° W), where local time equals universal time: at 1:30 a.m., Sirius 17° up in the east-southeast, Jupiter 69° up in the northeast and the full moon 61° up in the west; at 2:00, Sirius at 24°, Jupiter at 75° and the moon at 54°.",
+    "CIA, report 00-W-25291 (p. 2): according to Paris-Dakar of August 7, 1952, the head of the Algerian weather bureau put the Algiers saucers down to balloons with a luminous device, released every evening between 8:00 and 8:30 p.m."
+  ],
+  "sources": [
+    {
+      "name": "CIA, informe 00-W-24639, «Sightings of Unidentified Flying Objects over Spain and Africa, July - October 1952» (24 de noviembre de 1952)",
+      "name_en": "CIA, report 00-W-24639, \"Sightings of Unidentified Flying Objects over Spain and Africa, July - October 1952\" (November 24, 1952)",
+      "url": "https://archive.org/details/cia-readingroom-document-0005516155",
+      "note": "Abiyán está en la p. 4. El ejemplar francés de La Côte d'Ivoire no se ha consultado.",
+      "note_en": "Abidjan is on p. 4. The French original of La Côte d'Ivoire was not consulted."
+    },
+    {
+      "name": "CIA, informe 00-W-25291, «Reports of Unconventional Aircraft in French Africa, Corsica, and Western Europe» (9 de febrero de 1953)",
+      "name_en": "CIA, report 00-W-25291, \"Reports of Unconventional Aircraft in French Africa, Corsica, and Western Europe\" (February 9, 1953)",
+      "url": "https://archive.org/download/CIAUFO/ReportsOfUnconventionalAircraftInFrenchAfricaCorsicaAndWesternEuropeDoc_0005516157.pdf",
+      "note": "El comentario del redactor de Paris-Dakar (p. 1) y los globos de Argel (p. 2).",
+      "note_en": "The Paris-Dakar reporter's comment (p. 1) and the Algiers balloons (p. 2)."
+    },
+    {
+      "name": "Michael Wertheimer, «Perceptual Problems», Informe Condon (1968), sección VI, cap. 1",
+      "name_en": "Michael Wertheimer, \"Perceptual Problems,\" Condon Report (1968), Section VI, ch. 1",
+      "url": "https://files.ncas.org/condon/text/s6chap01.htm",
+      "note": "El movimiento aparente de una luz aislada.",
+      "note_en": "The apparent movement of an isolated light."
+    },
+    {
+      "name": "William Viezee, «Optical Mirage», Informe Condon (1968), sección VI, cap. 4",
+      "name_en": "William Viezee, \"Optical Mirage,\" Condon Report (1968), Section VI, ch. 4",
+      "url": "https://files.ncas.org/condon/text/s6chap04.htm",
+      "note": "Los cambios de brillo, posición y color de una luz lejana por el aire agitado.",
+      "note_en": "How unsteady air changes the brightness, position and color of a distant light."
+    },
+    {
+      "name": "Gerald K. Haines, «CIA's Role in the Study of UFOs, 1947-90», Studies in Intelligence (1997)",
+      "name_en": "Gerald K. Haines, \"CIA's Role in the Study of UFOs, 1947-90,\" Studies in Intelligence (1997)",
+      "url": "https://sgp.fas.org/library/ciaufo.html",
+      "note": "El grupo de estudio de 1952 y sus preocupaciones.",
+      "note_en": "The 1952 study group and its concerns."
+    },
+    {
+      "name": "American Meteor Society, «Fireball FAQ»",
+      "name_en": "American Meteor Society, \"Fireball FAQ\"",
+      "url": "https://www.amsmeteors.org/fireballs/faqf/",
+      "note": "Color y duración de los meteoros muy brillantes.",
+      "note_en": "Color and duration of very bright meteors."
+    },
+    {
+      "name": "Archivos Nacionales de EE. UU., «Project BLUE BOOK - Unidentified Flying Objects»",
+      "name_en": "U.S. National Archives, \"Project BLUE BOOK - Unidentified Flying Objects\"",
+      "url": "https://www.archives.gov/research/military/air-force/ufos",
+      "note": "Tasa base: 12.618 avisos entre 1947 y 1969, de los que 701 quedaron sin identificar.",
+      "note_en": "Base rate: 12,618 reports from 1947 to 1969, of which 701 remained unidentified."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna de las fuentes consultadas propone una causa. Es el relato conjunto de tres personas sin nombre, conocido por la traducción de una noticia, sin instrumento ni datos de dirección o altura. Sirio estaba en el cielo y subía a esa hora, pero una estrella no explica la llegada desde el este ni el final. La tasa base apunta a una causa corriente: de 12.618 avisos que reunió Blue Book, 701 quedaron sin identificar.",
+    "en": "None of the sources consulted proposes a cause. It is the shared account of three unnamed people, known through the translation of a news story, with no instrument and no direction or height. Sirius was in the sky and climbing at that hour, but a star does not explain the arrival from the east or the ending. The base rate points to an ordinary cause: of 12,618 reports gathered by Blue Book, 701 remained unidentified.",
+    "source": "CIA, informe 00-W-24639, p. 4 · Archivos Nacionales de EE. UU., Project BLUE BOOK, tasa base",
+    "source_en": "CIA, report 00-W-24639, p. 4 · U.S. National Archives, Project BLUE BOOK, base rate"
+  },
+  "evidenceReviewed": "2027-01-01",
+  "whatHappened_en": "In October 1952 Abidjan was the capital of Ivory Coast, a territory in French West Africa. In the early hours of Friday the 3rd, shortly after 1:30, three members of the same family saw a bright green light cross the sky from the east. It looked to them like the exhaust of some craft.\n\nThe craft, they said, hung still for a moment, and at that point it looked orange red. Then it spun inside a ring of fire and zigzagged upward, though it never left the same part of the sky. As it moved it looked flat, then round, then oval. Its color ranged from purple to gold.\n\nIt made many quick turns and no noise. In the end it shrank, turned green again and disappeared. By then it was about two o'clock. The whole thing had lasted, then, about half an hour.\n\nThe newspaper La Côte d'Ivoire printed the story five days later, on October 8. It closed with an opinion of the witnesses: all three seemed to be sensible people. The version that survives does not give their names or how they were related. Nor does it say where they were watching from, how high the light was, what the sky was like or whether anyone else saw it.\n\nThat version is an English translation made by the CIA. The agency read the foreign press and gathered stories into reports that carried a warning on the cover: \"This is unevaluated information.\" The one with Abidjan went out on November 24, 1952, under the subject \"Military - Unconventional aircraft.\" It was sent to the State Department, the Navy, the Army and the Air Force.\n\nThe Abidjan story is the last in that collection, which runs from July to October 1952. It shares a page with the fireball that half of Morocco had seen twelve days earlier ([[marruecos-bolido-1952]]). On that one, the translator included the opinion of a newspaper in Rabat: it looked like a meteor. On Abidjan there is no comment at all.",
+  "whyMatters_en": "The account joins two different things. The first, a green light crossing the sky, could be a meteor: very bright ones can look that color, and they usually last a few seconds. The second is a light that stays in the same area for half an hour, and no meteor does that. The family described them as a single object. The story does not make clear whether they kept it in sight the whole time between one and the other.\n\nFor the second part there is a possibility the story does not mention. By an astronomical calculation made for this case from the date, the time and the coordinates of Abidjan, Sirius, the brightest star in the night sky, was in the east-southeast. Between 1:30 and 2:00 it went from 17 to 24 degrees above the horizon: it was slowly climbing. Jupiter was brighter still, but it was very high, about 70 degrees up, and a full moon was shining in the west.\n\nThe Condon Report, the UFO study that the U.S. Air Force commissioned from the University of Colorado and that was finished in 1968, describes the two effects that would be needed. One is that a lone light against a dark background soon seems to move, even if it is still. The other is that unsteady air makes distant lights change in brightness, position and color.\n\nSirius does not explain everything. A star does not shrink and disappear in a clear sky, does not form a ring of fire and does not arrive by crossing the sky. A cloud could have covered it, but the story says nothing about the weather. Without the direction in which the family was looking, the match remains an unconfirmed possibility.\n\nThat same year, newspapers in the region were already printing explanations for other reports. According to a Dakar newspaper of August 7, the head of Algeria's weather bureau had said that the saucers seen over Algiers were weather balloons with a luminous device, tossed about by the wind. To a reporter at the same newspaper, the object a witness had seen going up in July looked like a meteor coming down. In Abidjan, if anyone asked the airport or the weather service, the translation does not say so.\n\nThe CIA letterhead adds no evidence. In the summer of 1952, after the wave of reports in the United States, the agency had set up a group to study the matter, and it worried that a flood of reports might confuse air defense. The report shows what the agency was reading, not what it believed. It remains to be seen whether the original issue of the newspaper, with the full French text, has the missing details."
+}

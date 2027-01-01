@@ -1,0 +1,161 @@
+{
+  "id": "kudahuvadhoo-2014",
+  "num": 944,
+  "name": "Kudahuvadhoo · isleños ven un avión grande volar muy bajo",
+  "name_en": "Kudahuvadhoo · islanders see a large plane flying very low",
+  "seoTitle": "Kudahuvadhoo 2014: el avión misterioso de Maldivas",
+  "seoTitle_en": "Kudahuvadhoo 2014: the Maldives mystery aircraft",
+  "seoDescription": "El 8 de marzo de 2014, vecinos de una isla de Maldivas vieron un avión muy bajo que nadie supo identificar. Por qué no pudo ser el MH370 y qué vuelo se propuso.",
+  "seoDescription_en": "On March 8, 2014, people on a Maldives island saw a very low plane no one could identify. Why it could not have been MH370, and which flight was put forward.",
+  "year_start": 2014,
+  "country": "MV",
+  "country_name": "Maldivas",
+  "flag": "🇲🇻",
+  "location": {
+    "lat": 2.6712,
+    "lng": 72.8938,
+    "place": "Kudahuvadhoo, atolón Dhaalu, Maldivas",
+    "place_en": "Kudahuvadhoo, Dhaalu Atoll, Maldives",
+    "precision": "exact"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "avion",
+  "posterior": {
+    "mundano_natural": 0.9,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.07
+  },
+  "probability": 8,
+  "summary": "La mañana del 8 de marzo de 2014, varios vecinos de la isla de Kudahuvadhoo, en Maldivas, vieron pasar muy bajo un avión ruidoso, blanco y con franjas rojas, que no supieron identificar. Horas antes había desaparecido el vuelo MH370 de Malaysia Airlines, con 239 personas a bordo, y algunos creyeron que era él. Los datos de satélite y el combustible lo descartan. En 2015, la autoridad de aviación de Maldivas propuso otro avión: un vuelo nacional de 50 plazas que aterrizó en una isla cercana a las 6:33. Algunos testigos no lo aceptan.",
+  "summary_en": "On the morning of March 8, 2014, several people on the island of Kudahuvadhoo, in the Maldives, saw a noisy plane, white with red stripes, fly over very low, and could not identify it. Hours earlier Malaysia Airlines Flight MH370 had vanished with 239 people on board, and some believed this was it. Satellite data and fuel rule that out. In 2015 the Maldives aviation authority put forward another plane: a 50-seat domestic flight that landed on a nearby island at 6:33 a.m. Some witnesses do not accept it.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "Kudahuvadhoo es una isla pequeña del atolón Dhaalu, unos 180 kilómetros al sur de la capital, Malé. En 2014 no tenía aeropuerto. Aquel sábado era festivo y mucha gente se había vuelto a acostar después del primer rezo.\n\nEntre las seis y cuarto y las seis y media, un ruido fuerte hizo mirar al cielo a los que estaban despiertos. Adam Saeed, maestro de la escuela, salió de casa y vio «un avión que volaba muy bajo, con una línea roja recta en el centro». Iba del noroeste al sudeste, dijo a Minivan News, un diario digital de Maldivas. Ahmed Shiyaam, informático del centro de salud, lo vio mientras paseaba con su hija: muy grande y muy bajo. El pescador Abdu Rasheed Ibrahim lo vio venir hacia él sobre el agua y empezar a girar. Otro vecino aseguró que distinguía las puertas. Hubo quien dio horas más tardías, hasta las ocho.\n\nIbrahim dijo que entonces no sabía que faltaba un avión. El vuelo MH370, de Kuala Lumpur a Pekín, se había perdido esa madrugada con 239 personas a bordo. Ibrahim volvió a casa y contó que había visto «un avión extraño». Cuando se difundieron las fotos del aparato desaparecido, varios vecinos encontraron el parecido.\n\nEl diario Haveeru recibió los primeros avisos el 9 de marzo, pero no los creyó lo bastante sólidos y no publicó la historia hasta el 18. Minivan News tituló ese día que los isleños habían visto un «avión misterioso». También halló dudas. Un testigo que pidió no dar su nombre dijo que el avión existió, pero que «no era tan grande como dice la gente»; a esa hora había unas treinta personas pescando y nadie había hablado de ello.\n\nLa policía envió investigadores desde Malé y tomó declaraciones. La noche del 18 de marzo, la Fuerza de Defensa de Maldivas comunicó que ni sus radares ni los de los aeropuertos mostraban rastro del MH370. Al día siguiente, el ministro malasio Hishammuddin Hussein dijo que las autoridades maldivas habían confirmado que esos avisos «no son ciertos».\n\nEn abril de 2015, el diario The Australian entrevistó en la isla a seis testigos y llevó la historia a su portada. Una fuente cercana a la policía le dijo que los relatos se consideraban sinceros y coincidentes. «Si no era el avión desaparecido, ¿qué avión era?», preguntó.",
+  "whatHappened_en": "Kudahuvadhoo is a small island in Dhaalu Atoll, about 115 miles south of the capital, Malé. In 2014 it had no airport. That Saturday was a day off, and many people had gone back to bed after the first prayer.\n\nBetween a quarter past six and half past six, a loud noise made those who were awake look up. Adam Saeed, a teacher at the school, went outside and saw \"a flight flying very low and it had a red straight line in the middle of it.\" It was heading from northwest to southeast, he told Minivan News, a Maldivian news site. Ahmed Shiyaam, an IT manager at the health center, saw it while out with his daughter: very big and very low. Fisherman Abdu Rasheed Ibrahim saw it come toward him over the water and begin to turn. Another resident claimed to have made out the doors. Some gave later times, up to eight o'clock.\n\nIbrahim said he did not know then that a plane was missing. Flight MH370, from Kuala Lumpur to Beijing, had been lost in the early hours with 239 people on board. Ibrahim went home and said he had seen \"this strange plane.\" When photos of the missing aircraft circulated, several residents saw a likeness.\n\nThe newspaper Haveeru received the first reports on March 9, but doubted them and did not publish the story until March 18. That day Minivan News ran a headline saying islanders had spotted a \"mystery aircraft.\" It also found doubts. A witness who asked not to be named said there had been a plane but \"it wasn't that big, as big as people say\"; some thirty people were out fishing at that hour, and no one had talked about it.\n\nPolice sent investigators from Malé and took statements. On the night of March 18 the Maldives defense force announced that neither its radars nor those at the airports showed any trace of MH370. The next day, Malaysian minister Hishammuddin Hussein said the Maldivian authorities had confirmed that the reports \"are not true.\"\n\nIn April 2015 The Australian newspaper interviewed six witnesses on the island and put the story on its front page. A source familiar with the police inquiry told it that the accounts were regarded as truthful and consistent. \"If it was not the missing plane, then which plane was it?\" the source asked.",
+  "whyMatters": "Lo que vieron fue un avión. La cuestión es cuál, y el MH370 queda descartado por el reloj. El aparato siguió respondiendo a un satélite después de perderse del radar, y su última señal llegó a las 5:19, hora de Maldivas. Esas respuestas permiten calcular a qué distancia del satélite estaba. Según la página mh370map.com, el punto más cercano posible quedaba a unos 3.950 kilómetros de Kudahuvadhoo. Un Boeing 777 recorre menos de 900 en los 56 minutos que faltaban hasta las 6:15.\n\nHay más pruebas. La Oficina Australiana de Seguridad en el Transporte (ATSB), que dirigió la búsqueda, calcula que el combustible alcanzaba hasta las 5:12 aproximadamente. Los análisis de la señal indican que el avión volaba hacia el sur del océano Índico. Los restos aparecieron en islas del Índico y en la costa oriental de África. El rumbo tampoco ayuda: el MH370 habría llegado desde el este, y el avión de la isla venía del noroeste. Un sonido submarino que se citó a favor de la isla resultó, según los investigadores australianos que lo grabaron, de origen probablemente geológico.\n\nEl candidato lo publicó Le Monde en junio de 2015. Su corresponsal Florence de Changy halló en los registros de la aviación civil un vuelo de la aerolínea Maldivian, el DQA149. Era un DHC-8, un avión de hélice de 50 plazas, que había salido de Malé y aterrizó a las 6:33 en Thimarafushi. Esa isla está a unos 59 kilómetros de Kudahuvadhoo, al sudeste, justo hacia donde iba el avión. Su aeropuerto llevaba pocos meses abierto. Maldivian pinta sus aviones de blanco, rojo y azul. «Con toda probabilidad, el avión que vieron los isleños era ese vuelo», dijo el jefe de la autoridad de aviación civil, Ibrahim Faizal.\n\nLa explicación tiene puntos flojos. La ruta directa pasa unos 38 kilómetros al este de la isla, así que el piloto tuvo que desviarse. Un experto consultado por Le Monde lo veía posible, por el poco conocimiento de la ruta o el viento fuerte de aquel día; el rodeo habría sido de unos 18 kilómetros, según un cálculo con las coordenadas de las islas. Además, el maestro Saeed situó su avistamiento hacia las seis y media, y a esa hora el vuelo estaba a tres minutos de aterrizar en la otra isla. Tampoco encajan los que hablaron de las ocho. Las horas de los testigos son aproximadas y se recogieron diez días más tarde.\n\nAlgunos testigos sostienen que era un reactor grande. El estadounidense Blaine Gibson, que busca por su cuenta restos del MH370, afirma que publicó el registro de vuelos de aquella mañana, que ese vuelo «no existió» y que un controlador aéreo se lo confirmó. La entrevista que lo recoge, de 2016, no reproduce el documento. Su propia respuesta a qué vieron en la isla fue «un misterio». También se ha hablado de un 777 de la casa real saudí, sin un registro de vuelo que lo respalde.\n\nPara las familias de los 239 desaparecidos, cada pista de este tipo abrió una esperanza. Por eso importa contarla con sus límites: según la fuente cercana a la policía, los vecinos no buscaban atención, y es probable que describieran de buena fe un avión real. Nada de ello sitúa allí al avión perdido.",
+  "whyMatters_en": "What they saw was an airplane. The question is which one, and the clock rules out MH370. The jet kept answering a satellite after it was lost to radar, and its last signal came at 5:19 a.m. Maldives time. Those replies make it possible to work out how far it was from the satellite. According to the website mh370map.com, the nearest it could have been to Kudahuvadhoo was about 2,450 miles. A Boeing 777 covers less than 560 miles in the 56 minutes left until 6:15.\n\nThere is more. The Australian Transport Safety Bureau (ATSB), which led the search, estimates that the fuel would have lasted until about 5:12. Analysis of the signal shows the plane was flying toward the southern Indian Ocean. Wreckage turned up on Indian Ocean islands and on Africa's east coast. The heading does not help either: MH370 would have come from the east, and the plane over the island came from the northwest. An underwater sound cited in the island's favor was probably geological, according to the Australian researchers who recorded it.\n\nLe Monde published the candidate in June 2015. In the civil aviation records its correspondent Florence de Changy found a flight by the airline Maldivian, DQA149. It was a DHC-8, a 50-seat propeller plane, which had left Malé and landed at 6:33 a.m. on Thimarafushi. That island is about 36 miles southeast of Kudahuvadhoo, just where the plane was heading. Its airport had been open only a few months. Maldivian paints its planes white, red and blue. \"In all probability, the plane that the islanders saw was this domestic flight,\" said the head of the civil aviation authority, Ibrahim Faizal.\n\nThe explanation has weak points. The direct route passes about 24 miles east of the island, so the pilot would have had to stray. An expert consulted by Le Monde thought it possible, through unfamiliarity with the route or that day's strong wind; the detour would have been about 11 miles, by a calculation from the islands' coordinates. And Saeed, the teacher, put his sighting at about half past six, when the flight was three minutes from landing on the other island. Nor do the reports of eight o'clock fit. The witnesses' times are approximate and were collected ten days afterward.\n\nSome witnesses maintain that it was a large jet. Blaine Gibson, an American who searches for MH370 debris on his own, says he published the flight record for that morning, that the flight \"did not exist\" and that an air traffic controller confirmed it. The 2016 interview does not reproduce the document. Asked what the islanders saw, he answered \"Mystery.\" A Saudi royal 777 has also been mentioned, with no flight record to support it.\n\nFor the families of the 239 missing, every lead of this kind raised a hope. That is why its limits matter: according to the source familiar with the police inquiry, the residents were not seeking attention, and they probably described a real plane in good faith. None of it places the lost plane there.",
+  "evidence": [
+    "Minivan News (hoy Maldives Independent), 18 de marzo de 2014: testimonios de Adam Saeed, de un vecino llamado Hamzath y de un testigo anónimo que rebaja el tamaño; horas entre las 6:15 y las 8:00. En 2015, el pescador Ibrahim habló a The Australian de líneas rojas y azules, y otro testigo dijo a Le Monde que no vio ningún logotipo",
+    "Comunicado de la Fuerza de Defensa de Maldivas, 18 de marzo de 2014, citado al día siguiente por Malay Mail: sin intrusiones en el radar militar ni rastro del MH370 en los radares de los aeropuertos. Le Monde escribió en 2015 que los radares de la capital no alcanzan esa zona, así que ese silencio no prueba que no pasara un avión",
+    "Informe final de la búsqueda de la ATSB, 3 de octubre de 2017: última señal del MH370 a las 00:19:29 GMT; combustible hasta aproximadamente las 00:12 GMT",
+    "Registro de la aviación civil citado por Le Monde, 10 de junio de 2015: vuelo DQA149 de Maldivian, aterrizaje en Thimarafushi a las 6:33",
+    "Declaración de Ibrahim Faizal al programa Media Watch, 19 de junio de 2015: el DHC-8 encaja con lo que vieron los isleños, y nadie en la autoridad de aviación cree que fuera el MH370",
+    "Entrevista a Blaine Gibson en la revista The Week, 11 de diciembre de 2016: niega que volara allí un avión de hélice a esa hora y dice que no hay prueba de que fuera el MH370"
+  ],
+  "evidence_en": [
+    "Minivan News (now Maldives Independent), March 18, 2014: accounts by Adam Saeed, by a resident named Hamzath and by an anonymous witness who plays down the size; times between 6:15 and 8 a.m. In 2015 the fisherman Ibrahim told The Australian of red and blue lines, and another witness told Le Monde he saw no logo",
+    "Statement by the Maldives National Defence Force, March 18, 2014, quoted the next day by Malay Mail: no intrusion on military radar and no trace of MH370 on airport radars. Le Monde wrote in 2015 that the capital's radars do not reach that area, so their silence does not prove that no plane passed",
+    "ATSB final search report, October 3, 2017: last signal from MH370 at 00:19:29 GMT; fuel until approximately 00:12 GMT",
+    "Civil aviation record cited by Le Monde, June 10, 2015: Maldivian flight DQA149, landing at Thimarafushi at 6:33 a.m.",
+    "Ibrahim Faizal's statement to the program Media Watch, June 19, 2015: the DHC-8 fits what the islanders saw, and no one at the aviation authority thinks it was MH370",
+    "Interview with Blaine Gibson in the magazine The Week, December 11, 2016: he denies that a propeller plane was flying there at that time and says there is no proof it was MH370"
+  ],
+  "sources": [
+    {
+      "name": "Minivan News, «Kudahuvadhoo islanders spotted low-flying mystery aircraft in hours after MH370 disappearance», 18 de marzo de 2014, en Maldives Independent",
+      "name_en": "Minivan News, \"Kudahuvadhoo islanders spotted low-flying mystery aircraft in hours after MH370 disappearance,\" March 18, 2014, on Maldives Independent",
+      "url": "https://maldivesindependent.com/society/kudahuvadhoo-islanders-spotted-low-lying-mystery-aircraft-in-hours-after-mh370-disappearance-80268",
+      "note": "Primeros testimonios, dudas de un testigo y demora de Haveeru en publicar.",
+      "note_en": "First accounts, one witness's doubts and Haveeru's delay in publishing."
+    },
+    {
+      "name": "Minivan News, «MH370 sightings in Maldives are not true, reports Malaysian Defence Minister», 19 de marzo de 2014",
+      "name_en": "Minivan News, \"MH370 sightings in Maldives are not true, reports Malaysian Defence Minister,\" March 19, 2014",
+      "url": "https://minivannewsarchive.com/tag/kudahuvadhoo",
+      "note": "Envío de investigadores y desmentido oficial.",
+      "note_en": "Investigators sent, and the official denial."
+    },
+    {
+      "name": "Malay Mail, «Maldives defence says did not catch MH370 on radar», 19 de marzo de 2014",
+      "name_en": "Malay Mail, \"Maldives defence says did not catch MH370 on radar,\" March 19, 2014",
+      "url": "https://www.malaymail.com/news/malaysia/2014/03/19/maldives-defence-says-did-not-catch-mh370-on-radar/637965",
+      "note": "Comunicado de la Fuerza de Defensa.",
+      "note_en": "Statement by the defense force."
+    },
+    {
+      "name": "HuffPost UK, «MH370: Maldives Islanders Insist They Witnessed ‘Low Flying’ Missing Malaysia Airlines Flight», abril de 2015",
+      "name_en": "HuffPost UK, \"MH370: Maldives Islanders Insist They Witnessed 'Low Flying' Missing Malaysia Airlines Flight,\" April 2015",
+      "url": "https://huffingtonpost.co.uk/amp/entry/mh370-maldives-islanders-low-flying-missing-malaysia-airlines-flight_n_7003406",
+      "note": "Recoge los testimonios de la prensa australiana.",
+      "note_en": "Carries the accounts gathered by the Australian press."
+    },
+    {
+      "name": "Metabunk, «MH370: Report of Jet flying over Maldives Island Kudahuvadhoo», desde marzo de 2014",
+      "name_en": "Metabunk, \"MH370: Report of Jet flying over Maldives Island Kudahuvadhoo,\" from March 2014",
+      "url": "https://www.metabunk.org/threads/mh370-report-of-jet-flying-over-maldives-island-kudahuvadhoo.3314/page-2",
+      "note": "Transcribe el reportaje de The Australian de abril de 2015, con los nombres y la fuente cercana a la policía.",
+      "note_en": "Transcribes The Australian's April 2015 report, with the names and the source familiar with the police inquiry."
+    },
+    {
+      "name": "Florence de Changy, Le Monde, 10 de junio de 2015, traducción al inglés publicada por Media Watch (ABC)",
+      "name_en": "Florence de Changy, Le Monde, June 10, 2015, English translation published by Media Watch (ABC)",
+      "url": "http://www.abc.net.au/mediawatch/transcripts/1521_lemonde.pdf",
+      "note": "Vuelo DQA149, hora de aterrizaje, posible desvío y declaración de Ibrahim Faizal. Dice también que el informe de la policía nunca se hizo público.",
+      "note_en": "Flight DQA149, landing time, possible detour and Ibrahim Faizal's statement. It also says the police report was never made public."
+    },
+    {
+      "name": "Media Watch (ABC), «MH370 Maldives theory debunked», 22 de junio de 2015",
+      "name_en": "Media Watch (ABC), \"MH370 Maldives theory debunked,\" June 22, 2015",
+      "url": "https://www.abc.net.au/mediawatch/episodes/mh370-maldives-theory-debunked/9973218",
+      "note": "Objeciones de rumbo, combustible y distancia; colores del avión; declaraciones de Faizal. Según la autoridad de aviación, el vuelo directo pasaba cerca de la isla o sobre ella.",
+      "note_en": "Objections on heading, fuel and distance; the plane's colors; Faizal's statements. According to the aviation authority, the direct flight passed close to the island or over it."
+    },
+    {
+      "name": "ATSB, «The Operational Search for MH370», 3 de octubre de 2017",
+      "name_en": "ATSB, \"The Operational Search for MH370,\" October 3, 2017",
+      "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf",
+      "note": "Última señal, cálculo de los arcos y combustible.",
+      "note_en": "Last signal, calculation of the arcs, and fuel."
+    },
+    {
+      "name": "Joseph George, «MH370 Maldives Sighting: What Islanders Saw, Both Sides», mh370map.com",
+      "name_en": "Joseph George, \"MH370 Maldives Sighting: What Islanders Saw, Both Sides,\" mh370map.com",
+      "url": "https://mh370map.com/mh370-maldives",
+      "note": "Distancia mínima del MH370 a la isla en cada señal; menciona el 777 saudí propuesto por Richard Godfrey.",
+      "note_en": "Minimum distance from MH370 to the island at each signal; mentions the Saudi 777 proposed by Richard Godfrey."
+    },
+    {
+      "name": "Nature News Blog, «Indian Ocean signal was not crash of flight MH370», 5 de septiembre de 2014",
+      "name_en": "Nature News Blog, \"Indian Ocean signal was not crash of flight MH370,\" September 5, 2014",
+      "url": "https://blogs.nature.com/blog/indian-ocean-signal-was-not-crash-of-flight-mh370/",
+      "note": "Conclusión de la Universidad Curtin sobre el sonido submarino.",
+      "note_en": "Curtin University's conclusion on the underwater sound."
+    },
+    {
+      "name": "The Week (India), entrevista a Blaine Gibson sobre el MH370, 11 de diciembre de 2016",
+      "name_en": "The Week (India), interview with Blaine Gibson on MH370, December 11, 2016",
+      "url": "https://www.theweek.in/theweek/cover/blaine-gibson-mh370.html",
+      "note": "Objeciones al vuelo nacional.",
+      "note_en": "Objections to the domestic flight."
+    }
+  ],
+  "classBasis": {
+    "es": "Ibrahim Faizal, jefe de la autoridad de aviación civil de Maldivas, a Le Monde (10 de junio de 2015): «con toda probabilidad» era el vuelo DQA149, un DHC-8 de Maldivian que aterrizó a las 6:33 en Thimarafushi, a unos 59 kilómetros. A favor, la hora, el rumbo al sudeste y los colores. En contra, la ruta directa pasa unos 38 kilómetros al este, algunos testigos hablan de un reactor grande y Blaine Gibson niega que existiera ese vuelo: dice que publicó el registro y que un controlador lo confirmó, pero la entrevista no lo reproduce. Con otra identidad seguiría siendo un avión.",
+    "en": "Ibrahim Faizal, head of the Maldives civil aviation authority, to Le Monde (June 10, 2015): \"in all probability\" it was flight DQA149, a Maldivian DHC-8 that landed at 6:33 a.m. on Thimarafushi, about 36 miles away. In favor: the time, the southeasterly heading and the colors. Against: the direct route passes about 24 miles to the east, some witnesses speak of a large jet, and Blaine Gibson denies that the flight existed: he says he published the record and that a controller confirmed it, but the interview does not reproduce it. Under any other identity it would still be an airplane.",
+    "source": "Florence de Changy, Le Monde, 10 de junio de 2015, traducción al inglés publicada por Media Watch (ABC)",
+    "source_en": "Florence de Changy, Le Monde, June 10, 2015, English translation published by Media Watch (ABC)",
+    "url": "http://www.abc.net.au/mediawatch/transcripts/1521_lemonde.pdf"
+  },
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/kudahuvadhoo-2014-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El avión blanco, bajo sobre la isla, al amanecer del 8 de marzo de 2014",
+      "title_en": "Recreation · The white plane low over the island, early on March 8, 2014",
+      "description": "Dibujo hecho según los testigos, que no coinciden en el tamaño; el modelo del avión no se conoce. La foto de base es de Meedhoo, otra isla del mismo atolón, en 2021.",
+      "description_en": "Drawn from the witnesses' accounts, which disagree on the size; the model of the plane is not known. The base photo is of Meedhoo, another island in the same atoll, in 2021.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Izmaan.n, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Izmaan.n, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Dhaalu_Meedhoo_farms.jpg"
+    }
+  ]
+}

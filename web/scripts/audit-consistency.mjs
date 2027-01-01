@@ -2479,6 +2479,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
     "nandi-bear-1912": "la huella atribuida al animal",
     "orang-pendek-1924": "el cráneo del falso ejemplar",
     "pecari-del-chaco-1975": "el animal del caso, vivo",
+    "picogordo-santo-tome-1991": "el ave del caso, viva",
     "storsjon-proteccion-1986": "caricatura de prensa sobre el mismo monstruo",
     "takahe-1948": "fotos de la expedición de 1949",
     "tasmania-globster-1960": "micrografía del tejido, figura del estudio",

@@ -1,0 +1,153 @@
+{
+  "id": "kwajalein-1973",
+  "num": 947,
+  "name": "Kwajalein · el radar sigue un objeto junto a un misil en caída",
+  "name_en": "Kwajalein · radar tracks an object beside a falling missile",
+  "seoTitle": "Kwajalein 1973: el objeto que voló junto a un misil",
+  "seoTitle_en": "Kwajalein 1973: the object that flew beside a missile",
+  "seoDescription": "En agosto de 1973 los radares de Kwajalein siguieron un objeto junto a la punta de un misil Minuteman. Qué dijo el Ejército y qué pasó en los ensayos de ese mes.",
+  "seoDescription_en": "In August 1973 radars at Kwajalein tracked an object beside the nose cone of a Minuteman missile. What the Army said, and what happened in that month's tests.",
+  "year_start": 1973,
+  "country": "MH",
+  "country_name": "Islas Marshall",
+  "flag": "🇲🇭",
+  "location": {
+    "lat": 8.72,
+    "lng": 167.73,
+    "place": "Atolón de Kwajalein, Islas Marshall",
+    "place_en": "Kwajalein Atoll, Marshall Islands",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.72,
+    "humana_clasificada": 0.08,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.02,
+    "indet": 0.18
+  },
+  "probability": 20,
+  "classBasis": {
+    "es": "Ninguna fuente publicada propone una causa para este caso. La historia oficial del programa antimisiles cuenta, sin mencionarlo, que los tanques de los propios misiles se rompían al caer y confundían al radar, y que una prueba de ese trimestre falló porque el radar de Meck clasificó mal un tanque. En contra pesa que, según la prensa, los expertos del Ejército no reconocieron el objeto y uno dijo que volaba por sus medios.",
+    "en": "No published source proposes a cause for this case. The official history of the antimissile program says, without mentioning it, that the missiles' own tanks broke up as they fell and confused the radar, and that a test that quarter failed because the radar at Meck misclassified a tank. Against this, the press said that the Army's experts did not recognize the object and that one of them thought it flew under its own power.",
+    "source": "Bell Laboratories, ABM Research and Development: Project History (1975), pp. 5-13 y 5-32; The Mercury, 17 de junio de 1974",
+    "source_en": "Bell Laboratories, ABM Research and Development: Project History (1975), pp. 5-13 and 5-32; The Mercury, June 17, 1974",
+    "url": "https://www.srmsc.org/pdf/004438p0.pdf"
+  },
+  "evidenceReviewed": "2027-01-01",
+  "summary": "En agosto de 1973, durante un ensayo militar, dos radares del atolón de Kwajalein, en el Pacífico, siguieron un objeto junto a la punta de un misil Minuteman lanzado desde California. La prensa lo contó en junio de 1974: tendría forma de plato invertido, 12 metros de largo, y cruzó la trayectoria del misil antes de desaparecer. El mayor Dallas Van Hoose, portavoz del Ejército de EE. UU., confirmó solo «algunos fenómenos aéreos inexplicados». Los datos no se publicaron. Por esas fechas, los restos de los propios misiles confundían a uno de los radares del atolón. Es una explicación posible, aunque ninguna fuente la propone para este caso.",
+  "summary_en": "In August 1973, during a military test, two radars at Kwajalein Atoll, in the Pacific, tracked an object beside the nose cone of a Minuteman missile launched from California. The press reported it in June 1974: it was said to be shaped like an inverted saucer, 40 feet long, and to have crossed the missile's path before vanishing. Major Dallas Van Hoose, a U.S. Army spokesman, confirmed only \"some unexplained aerial phenomena.\" The data were never published. Around that time, debris from the missiles themselves was confusing one of the radars on the atoll. That is a possible explanation, though no known source proposes it for this case.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "src": "/pursue/kwajalein-1973-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Lo que mostraron los radares de Kwajalein junto a la punta del misil, agosto de 1973",
+      "title_en": "Recreation · What the Kwajalein radars showed beside the missile's nose cone, August 1973",
+      "description": "Nadie dijo haberlo visto a simple vista: el dibujo pone en el cielo lo que la prensa contó de los radares. El objeto y el edificio del radar no están a escala. La foto de base es de otro ensayo en Kwajalein, años después.",
+      "description_en": "Nobody said they saw it with the naked eye: the drawing puts in the sky what the press reported from the radars. The object and the radar building are not to scale. The base photo shows another test at Kwajalein, years later.",
+      "source": "Dibujo de UAP Codex a partir de una foto de David James Paquin, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by David James Paquin, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Peacekeeper-missile-testing.jpg"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/kwajalein-1973-bell-labs-extracto.pdf",
+      "type": "pdf",
+      "title": "Los ensayos de Kwajalein, en la historia del programa antimisiles (1975)",
+      "title_en": "The Kwajalein tests in the antimissile program's own history (1975)",
+      "description": "Seis páginas del informe que Bell Laboratories escribió para el Ejército sobre su defensa antimisiles. La 5-32 anota que la misión M2-20 falló por un «error de clasificación de tanque» del radar de Meck. La 5-33 la sitúa en el tercer trimestre de 1973. No menciona el objeto de la noticia.",
+      "description_en": "Six pages from the report Bell Laboratories wrote for the Army on its missile defense work. Page 5-32 notes that mission M2-20 failed because of an \"MSR tank-classification error,\" MSR being the radar at Meck. Page 5-33 places it in the third quarter of 1973. It does not mention the object in the news story.",
+      "source": "Bell Laboratories para el U.S. Army Ballistic Missile Defense Systems Command, octubre de 1975; copia de srmsc.org",
+      "source_en": "Bell Laboratories for the U.S. Army Ballistic Missile Defense Systems Command, October 1975; copy from srmsc.org",
+      "license": "Informe de un contratista (Bell Laboratories) para el Ejército de EE. UU., 1975 · sin aviso de derechos: dominio público probable, no garantizado",
+      "fallbackUrl": "https://www.srmsc.org/pdf/004438p0.pdf"
+    }
+  ],
+  "whatHappened": "En 1973 las Islas Marshall eran un territorio que administraba Estados Unidos. En el atolón de Kwajalein el Ejército tenía un campo de pruebas: la Fuerza Aérea lanzaba misiles desde la base de Vandenberg, en California, y los radares del atolón seguían su caída. Servía para ensayar la defensa antimisiles.\n\nDiez meses después de uno de esos ensayos, en junio de 1974, la prensa publicó una nota fechada en Huntsville, Alabama, donde el Ejército analizaba los resultados. El 17 de junio la llevó The Mercury, de Hobart, Australia. Decía que los expertos estaban perplejos por unos «barcos fantasma» que habían aparecido en los radares en agosto.\n\nSegún ese relato, la punta del misil caía de forma normal tras separarse de la tercera etapa. Los radares encontraron entonces otro objeto a su lado, con forma de plato invertido. Estaba arriba y a la derecha, cruzó la trayectoria de la punta y acabó abajo y a la izquierda, donde desapareció. Le calculaban 3 metros de alto y 12 de largo. Dos radares distintos lo vieron a la vez, y habría habido otros tres objetos iguales cerca.\n\nLas versiones no coinciden en la altura. La que publicó el Evening Standard de Londres, tomada de la agencia Reuters, habla de unos 400.000 pies, es decir, 120 kilómetros, donde casi no hay aire. La del Warrnambool Standard, un diario australiano, dice unos 20.000 metros, seis veces menos. Esta última es la única que nombra los radares: los de las islas Kwajalein y Meck, dentro del atolón. Las dos sitúan la escena al entrar la punta en la atmósfera. Para saber cuál acierta harían falta los datos, que no se publicaron.\n\nLa única persona con nombre es el mayor Dallas Van Hoose, portavoz del Ejército. Confirmó que durante el ejercicio se observaron «algunos fenómenos aéreos inexplicados», sin dar detalles. Lo demás procede de científicos que no quisieron identificarse. Uno dijo: «Nunca habíamos visto nada exactamente igual». Otro creía que el objeto «volaba por sus propios medios», aunque no sabía cuáles. Ninguno aceptaba que fuera un efecto del clima ni un eco corriente.\n\nAños después se pidieron los documentos con la ley de acceso a la información, según los investigadores Lawrence Fawcett y Barry Greenwood en su libro Clear Intent, de 1984. El Ejército negó tener registros del suceso. La base de Vandenberg contestó que los de sus lanzamientos de agosto de 1973 se habían destruido, conforme a las normas de archivo.",
+  "whatHappened_en": "In 1973 the Marshall Islands were a territory administered by the United States. At Kwajalein Atoll the Army had a test range: the Air Force launched missiles from Vandenberg, its base in California, and the radars on the atoll followed them down. The purpose was to try out missile defenses.\n\nTen months after one of those tests, in June 1974, the press carried a story datelined Huntsville, Alabama, where the Army analyzed the results. On June 17 it ran in The Mercury, of Hobart, Australia. It said that experts were puzzled by some \"ghost ships\" that had shown up on radar in August.\n\nBy that account, the missile's nose cone was falling normally after separating from the third stage. The radars then found another object beside it, shaped like an inverted saucer. It was above and to the right, crossed the path of the nose cone and ended up below and to the left, where it disappeared. It was put at 10 feet high and 40 feet long. Two separate radars saw it at the same time, and three other identical objects were said to have been nearby.\n\nThe versions disagree on the altitude. The one printed by London's Evening Standard, from the Reuters agency, gives about 400,000 feet, or 75 miles, where there is hardly any air. The one in the Warrnambool Standard, an Australian newspaper, says about 20,000 meters (65,000 feet), one-sixth as high. The latter is the only one that names the radars: those on Kwajalein and Meck islands, inside the atoll. Both set the scene as the nose cone was entering the atmosphere. Only the data could show which is right, and they were never published.\n\nThe only person named is Major Dallas Van Hoose, an Army spokesman. He confirmed that \"some unexplained aerial phenomena\" were observed during the exercise, and gave no details. Everything else comes from scientists who did not want to be identified. One said, \"We have never seen anything precisely like this before.\" Another believed the object \"flew under its own power,\" though he could not say what kind. None of them accepted that it was a weather effect or an ordinary radar echo.\n\nYears later the documents were requested under the Freedom of Information Act, according to the investigators Lawrence Fawcett and Barry Greenwood in their 1984 book Clear Intent. The Army denied having any records of the event. Vandenberg replied that its launch records for August 1973 had been destroyed, in line with filing rules.",
+  "whyMatters": "Un portavoz militar reconoció ante la prensa que algo quedó sin explicar en un ensayo con radares de primera línea. Eso distingue el caso de un simple rumor. Pero lo que se sabe del objeto, su forma, su tamaño y su movimiento, viene de fuentes anónimas a través de periodistas.\n\nEl radar veía más cosas que la ojiva. Al caer un misil, caen cerca de ella los tanques y las etapas ya vacías, que se rompen y dejan muchos ecos. La empresa que diseñó el sistema antimisiles, Bell Laboratories, lo contó en la historia que escribió para el Ejército en 1975. Esa rotura de los tanques era una de las dos posibles fuentes de confusión al seguir un objeto en la caída, y obligó a rediseñar parte del sistema.\n\nLa misma historia recoge un fallo muy cercano en el tiempo. En la prueba M2-20, el radar de Meck clasificó mal un tanque, y hubo que repetir el ensayo. El informe lo atribuye a una particularidad de esa misión, sin decir cuál. Un gráfico la sitúa en el tercer trimestre de 1973. El catálogo de lanzamientos del astrónomo Jonathan McDowell da el día: un Minuteman salió de Vandenberg hacia Kwajalein el 9 de agosto. Otro con el mismo destino salió el 24, con tres ojivas. Un tercero partió el día 2, y el catálogo no anota adónde iba. Las noticias conocidas no dan la fecha exacta, así que no se puede saber cuál de los tres era.\n\nLa coincidencia no demuestra que el objeto fuera un tanque. Bell Laboratories no menciona los «barcos fantasma» y no se conoce una fuente que una las dos historias. También hay un argumento en contra: quienes analizaban esos ensayos conocían bien los restos de misil, y aun así dijeron no haber visto nada igual.\n\nEl investigador Robert Hastings lo relaciona con el caso de Big Sur, en California, donde un militar contó que un objeto había derribado una ojiva de ensayo en 1964 [[big-sur-vandenberg-1964]]. Aquí nadie dijo que el misil sufriera daño ni que se desviara.",
+  "whyMatters_en": "A military spokesman acknowledged in the press that something went unexplained in a test with front-line radars. That sets the case apart from a mere rumor. But what is known about the object, its shape, size and movement, comes from anonymous sources by way of reporters.\n\nThe radar saw more than the warhead. When a missile comes down, the empty tanks and stages fall close to it, break up and leave many echoes. Bell Laboratories, the company that designed the antimissile system, said so in the history it wrote for the Army in 1975. That breakup of the tanks was one of two potential sources of confusion when tracking an object on its way down, and it forced a redesign of part of the system.\n\nThe same history records a failure very close in time. In test M2-20, the radar at Meck misclassified a tank, and the test had to be repeated. The report blames something peculiar to that mission, without saying what. A chart places it in the third quarter of 1973. The launch catalog kept by the astronomer Jonathan McDowell gives the day: a Minuteman left Vandenberg for Kwajalein on August 9. Another with the same destination left on August 24, carrying three warheads. A third left on August 2, and the catalog does not list where it was headed. The known news stories do not give the exact date, so there is no way to tell which of the three it was.\n\nThe coincidence does not prove that the object was a tank. Bell Laboratories does not mention the \"ghost ships,\" and there is no known source that connects the two stories. There is also an argument against it: the people who analyzed those tests knew missile debris well, and they still said they had never seen anything like it.\n\nThe investigator Robert Hastings links it to the Big Sur case in California, where an officer said that an object had brought down a test warhead in 1964 [[big-sur-vandenberg-1964]]. Here nobody said that the missile was damaged or knocked off course.",
+  "evidence": [
+    "Nota fechada en Huntsville y publicada por The Mercury, de Hobart, el 17 de junio de 1974: objeto de 3 por 12 metros junto a la punta de un Minuteman, visto por dos radares a la vez, y otros tres iguales cerca.",
+    "Declaración del mayor Dallas Van Hoose, portavoz del Ejército, en la misma nota: se observaron «algunos fenómenos aéreos inexplicados» en el ejercicio de agosto.",
+    "Versión de Reuters en el Evening Standard del 9 de julio de 1974, reproducida por Flying Saucer Review: el objeto apareció a unos 400.000 pies y la punta caía a 22.000 pies por segundo.",
+    "Versión del Warrnambool Standard del 31 de julio de 1974: unos 20.000 metros de altura, 6.000 metros por segundo y radares en las islas Kwajalein y Meck. Añade que los expertos llevaron sus datos a la agencia de inteligencia de misiles del Ejército, en Redstone.",
+    "Respuestas citadas en Clear Intent (1984), pp. 69-70: el Ejército negó tener registros, y Vandenberg dijo que los de sus lanzamientos de agosto de 1973 se habían destruido según el Manual 12-50 de la Fuerza Aérea.",
+    "Historia de Bell Laboratories para el Ejército (1975), pp. 5-32 y 5-33: la misión M2-20, del tercer trimestre de 1973, falló por un error del radar de Meck al clasificar un tanque y se repitió.",
+    "Catálogo GCAT de Jonathan McDowell: tres Minuteman salieron de Vandenberg en agosto de 1973, los días 2, 9 y 24. Los dos últimos tienen como destino Kwajalein, y el del 9 figura como blanco de la misión M2-20."
+  ],
+  "evidence_en": [
+    "Story datelined Huntsville and published by The Mercury, of Hobart, on June 17, 1974: an object 10 by 40 feet beside the nose cone of a Minuteman, seen by two radars at once, with three identical ones nearby.",
+    "Statement by Major Dallas Van Hoose, Army spokesman, in the same story: \"some unexplained aerial phenomena\" were observed during the August exercise.",
+    "Reuters version in the Evening Standard of July 9, 1974, reprinted by Flying Saucer Review: the object appeared at about 400,000 feet and the nose cone was falling at 22,000 feet per second.",
+    "Warrnambool Standard version of July 31, 1974: about 20,000 meters up, 6,000 meters per second, and radars on Kwajalein and Meck islands. It adds that the experts took their findings to the Army's missile intelligence agency, at Redstone.",
+    "Replies quoted in Clear Intent (1984), pp. 69-70: the Army denied having records, and Vandenberg said that its launch records for August 1973 had been destroyed under Air Force Manual 12-50.",
+    "Bell Laboratories' history for the Army (1975), pp. 5-32 and 5-33: mission M2-20, in the third quarter of 1973, failed because the radar at Meck misclassified a tank, and it was repeated.",
+    "Jonathan McDowell's GCAT catalog: three Minuteman missiles left Vandenberg in August 1973, on the 2nd, 9th and 24th. The last two are listed as bound for Kwajalein, and the one on the 9th as the target for mission M2-20."
+  ],
+  "sources": [
+    {
+      "name": "The Mercury (Hobart), 17 de junio de 1974, transcripción de Patrick Gross",
+      "name_en": "The Mercury (Hobart), June 17, 1974, transcribed by Patrick Gross",
+      "url": "https://ufology.patrickgross.org/press/hobartmercury17jun1974.htm",
+      "note": "La página lleva por error el año 1964 en el título. El mismo texto está en Clear Intent, p. 69.",
+      "note_en": "The page's heading wrongly gives the year as 1964. The same text is in Clear Intent, p. 69."
+    },
+    {
+      "name": "Flying Saucer Review, vol. 20, n.º 4 (1974, publicado en enero de 1975), «Missile-tracking radar detects UFO»",
+      "name_en": "Flying Saucer Review, Vol. 20, No. 4 (1974, published January 1975), \"Missile-tracking radar detects UFO\"",
+      "url": "https://archive.org/details/the-flying-saucer-review-ultimate-collection",
+      "note": "Reproduce la nota de Reuters del Evening Standard del 9 de julio de 1974. Archivo 115.FSR, página 33 del PDF.",
+      "note_en": "Reprints the Reuters story from the Evening Standard of July 9, 1974. File 115.FSR, PDF page 33."
+    },
+    {
+      "name": "Australian UFO Bulletin, noviembre de 1974, pp. 2-3, «Radar tracks \"ghosts\" in the Pacific»",
+      "name_en": "Australian UFO Bulletin, November 1974, pp. 2-3, \"Radar tracks 'ghosts' in the Pacific\"",
+      "url": "https://archive.org/details/Australian_UFO_Bulletin_1974_11_November",
+      "note": "Reproduce el Warrnambool Standard del 31 de julio de 1974. Sitúa por error el arsenal de Redstone en California; está en Huntsville, Alabama.",
+      "note_en": "Reprints the Warrnambool Standard of July 31, 1974. It wrongly places Redstone Arsenal in California; it is in Huntsville, Alabama."
+    },
+    {
+      "name": "Crónica (Buenos Aires), 25 de junio de 1974, p. 2, «Fantasmas espaciales confunden a expertos»",
+      "name_en": "Crónica (Buenos Aires), June 25, 1974, p. 2, \"Fantasmas espaciales confunden a expertos\"",
+      "url": "https://archive.org/details/DiarioCronicaBuenosAires19740625_5",
+      "note": "Versión en español de la agencia italiana ANSA, con la misma declaración de Van Hoose.",
+      "note_en": "Spanish-language version from the Italian agency ANSA, with the same statement by Van Hoose."
+    },
+    {
+      "name": "Lawrence Fawcett y Barry J. Greenwood, Clear Intent (Prentice-Hall, 1984), pp. 69-70",
+      "name_en": "Lawrence Fawcett and Barry J. Greenwood, Clear Intent (Prentice-Hall, 1984), pp. 69-70",
+      "url": "https://archive.org/details/clear-intent-the-government-coverup-of-the-ufo-experience",
+      "note": "Respuestas del Ejército y de Vandenberg a las solicitudes de documentos.",
+      "note_en": "Replies from the Army and Vandenberg to the document requests."
+    },
+    {
+      "name": "Bell Laboratories, ABM Research and Development at Bell Laboratories: Project History (octubre de 1975), capítulo 5",
+      "name_en": "Bell Laboratories, ABM Research and Development at Bell Laboratories: Project History (October 1975), Chapter 5",
+      "url": "https://www.srmsc.org/pdf/004438p0.pdf",
+      "note": "Rotura de tanques, pp. 5-13 y 5-43; fallo de la misión M2-20, p. 5-32; cronología, p. 5-33 (páginas 219, 249, 238 y 239 del PDF).",
+      "note_en": "Tank breakup, pp. 5-13 and 5-43; failure of mission M2-20, p. 5-32; timeline, p. 5-33 (PDF pages 219, 249, 238 and 239)."
+    },
+    {
+      "name": "Robert Hastings, «UFOs Are Stalking and Intercepting Dummy Nuclear Warheads During Test Flights»",
+      "name_en": "Robert Hastings, \"UFOs Are Stalking and Intercepting Dummy Nuclear Warheads During Test Flights\"",
+      "url": "https://ufohastings.com/articles/ufos-are-stalking-and-intercepting-dummy-nuclear-warheads-during-test-flights",
+      "note": "Artículo de un partidario del origen no humano. Reproduce la nota y la relaciona con Big Sur; duda de que un radar pudiera ver la forma de plato.",
+      "note_en": "Article by an advocate of a non-human origin. It reprints the story and links it to Big Sur; it doubts that a radar could make out the saucer shape."
+    },
+    {
+      "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), lista de lanzamientos",
+      "name_en": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), launch list",
+      "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+      "note": "Registros 1973-S264, 1973-S271 (SSTTP M2-20) y 1973-S283.",
+      "note_en": "Entries 1973-S264, 1973-S271 (SSTTP M2-20) and 1973-S283."
+    }
+  ]
+}
