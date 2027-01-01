@@ -1,0 +1,102 @@
+{
+ "id": "gibraltar-drones-2025",
+ "num": 1038,
+ "name": "Gibraltar · unos drones desvían un vuelo de la fuerza aérea",
+ "name_en": "Gibraltar · drones divert a Royal Air Force flight",
+ "seoTitle": "Gibraltar 2025: los drones que desviaron un vuelo",
+ "seoTitle_en": "Gibraltar 2025: the drones that diverted a flight",
+ "seoDescription": "El 22 de noviembre de 2025, siete avisos de drones cerca de la pista de Gibraltar desviaron un avión militar a Portugal. Dos policías buscaron sin hallar al operador.",
+ "seoDescription_en": "On November 22, 2025, seven drone sightings near the Gibraltar runway sent a military plane to Portugal. Two police forces looked for the operator in vain.",
+ "year_start": 2025,
+ "country": "GI",
+ "country_name": "Gibraltar",
+ "flag": "🇬🇮",
+ "location": {
+  "lat": 36.151,
+  "lng": -5.349,
+  "place": "Aeropuerto de Gibraltar",
+  "place_en": "Gibraltar Airport",
+  "precision": "exact"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "dron",
+ "posterior": {
+  "mundano_natural": 0.88,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.04,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.07
+ },
+ "probability": 7,
+ "summary": "El sábado 22 de noviembre de 2025, a las 20:48, el personal del aeropuerto de Gibraltar vio un dron que podía poner en riesgo a un avión que llegaba. Mientras el aparato, un vuelo de la fuerza aérea británica desde Londres, daba vueltas a la espera, hubo otros seis avisos. El piloto se desvió a Faro, en Portugal, y un vuelo comercial salió con retraso. La policía de Gibraltar y la Guardia Civil española buscaron a los dos lados de la frontera. No encontraron ni los drones ni a quien los manejaba.",
+ "summary_en": "On Saturday, November 22, 2025, at 8:48 p.m., staff at Gibraltar Airport saw a drone that could put an arriving plane at risk. While the aircraft, a Royal Air Force flight from London, circled and waited, there were six more sightings. The pilot diverted to Faro, in Portugal, and a commercial flight left late. The Gibraltar police and Spain's Guardia Civil searched on both sides of the border. They found neither the drones nor whoever was flying them.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "Gibraltar es un territorio británico en el extremo sur de la península ibérica, cuya soberanía reclama España. Su aeropuerto tiene una sola pista, encajada entre el Peñón y la ciudad española de La Línea. España también disputa el terreno sobre el que está construida.\n\nEl sábado 22 de noviembre de 2025 llegaba el vuelo RRR1259 de la fuerza aérea británica, desde la base de Northolt, en Londres. A las 20:48, personal de la base militar del aeropuerto vio un dron que, según un portavoz, «representaba un riesgo potencial para un avión que llegaba». El avión recibió la orden de esperar en el aire.\n\nMientras daba vueltas hubo otros seis avistamientos. La tripulación decidió irse a Faro, en el sur de Portugal. El vuelo de easyJet a Mánchester, previsto para las 21:25, esperó en tierra hasta las 22:20. La pista volvió a la normalidad poco después de las diez.\n\nNo fue la primera vez. El 18 de enero de ese año, otro aviso había obligado a un easyJet que venía de Mánchester a desviarse a Sevilla. En octubre pasó algo parecido con dos vuelos de la misma compañía. Y al día siguiente, el domingo 23 de noviembre, hubo otro retraso que también se atribuyó a un dron, aunque esa vez no hubo confirmación oficial.\n\nLa policía de Gibraltar abrió una investigación. Al otro lado de la frontera la asumió el equipo Pegaso de la Guardia Civil, especializado en drones. El 4 de diciembre, el diario Gibraltar Chronicle publicó el resultado: las dos pesquisas habían acabado en nada. Cuando los agentes llegaban, ya no había drones a la vista. La policía de Gibraltar dijo que no se había podido determinar el origen de los drones ni la posición del operador. Lo mismo había concluido en enero, tras pedir ayuda a sus colegas españoles.",
+ "whatHappened_en": "Gibraltar is a British territory at the southern tip of the Iberian Peninsula whose sovereignty is claimed by Spain. Its airport has a single runway, squeezed between the Rock and the Spanish town of La Línea. Spain also disputes the land the runway is built on.\n\nOn Saturday, November 22, 2025, Royal Air Force flight RRR1259 was arriving from the base at Northolt, in London. At 8:48 p.m., staff at the airport's military base saw a drone that, according to a spokesperson, \"presented a potential risk to an incoming aircraft.\" The plane was told to hold in the air.\n\nWhile it circled there were six more sightings. The crew chose to go to Faro, in southern Portugal. An easyJet flight to Manchester, due out at 9:25 p.m., waited on the ground until 10:20 p.m. The runway returned to normal shortly after ten.\n\nIt was not the first time. On January 18 that year, another report had forced an easyJet flight from Manchester to divert to Seville. In October something similar happened to two flights of the same airline. And the next day, Sunday, November 23, there was another delay that was also blamed on a drone, although that time there was no official confirmation.\n\nThe Gibraltar police opened an investigation. Across the border it was taken on by the Guardia Civil's Pegaso team, which specializes in drones. On December 4 the Gibraltar Chronicle published the result: both inquiries had drawn a blank. By the time officers arrived, no drones were in sight. The Gibraltar police said that the origin of the drones or the location of the operator \"could not be determined.\" It had reached the same conclusion in January, after asking its Spanish counterparts for help.",
+ "whyMatters": "Nadie dijo haber visto algo extraordinario. Los testigos eran personal de un aeropuerto militar y hablaron de drones desde el primer momento. Lo que quedó sin identificar fue el dueño. Por eso el caso se parece menos a un avistamiento clásico que a los avisos de drones que ese mismo otoño cerraron aeropuertos en Dinamarca, Noruega y Alemania ([[european-drone-incursions-2025]]).\n\nHay un límite en lo que se sabe. No se ha publicado una foto, un video ni un registro de radar o de radio de esa noche. Tampoco se explicó cómo se reconoció el dron a oscuras, ni si los siete avisos eran de uno o de varios aparatos. En otros episodios europeos, una parte de los avisos resultó ser de aviones, luces o estrellas. Aquí no consta que se haya hecho esa comprobación.\n\nLas hipótesis sobre el autor son locales. El Gibraltar Chronicle escribió que los aparatos parecían volar desde el lado español y que se los creía ligados al contrabando, muy activo en la zona. El diario Europa Sur citó a una fuente según la cual las bandas del tabaco usaban drones para llevar cigarrillos de Gibraltar a España. Fuentes de Gibraltar lo pusieron en duda, y también un policía español: con un dron «no se puede llevar mucho». Ninguna de las versiones se confirmó.\n\nEn otros países de Europa se habló ese año de Rusia. El Gibraltar Chronicle lo menciona solo como especulación sobre incidentes de otros lugares, y ninguna autoridad lo planteó para este.\n\nEl caso muestra un problema nuevo de los aeropuertos. Un aparato barato, o el simple aviso de que hay uno, basta para desviar un avión y dejar en tierra a otro. Cuando la policía llega, lo habitual es que ya no quede nada que ver. Sin un registro de radar o de radio hecho en el momento, ni siquiera se puede saber cuántos eran, a qué altura volaban o hacia dónde se fueron.",
+ "whyMatters_en": "Nobody claimed to have seen anything extraordinary. The witnesses were staff at a military airport, and they spoke of drones from the start. What went unidentified was the owner. That makes the case less like a classic sighting than like the drone reports that closed airports in Denmark, Norway and Germany that same fall ([[european-drone-incursions-2025]]).\n\nThere is a limit to what is known. No photo, video, radar or radio record from that night has been published. Nor was it explained how the drone was recognized in the dark, or whether the seven sightings were of one device or several. In other European episodes, some of the reports turned out to be planes, lights or stars. Here there is no sign that the check was made.\n\nThe theories about who did it are local. The Gibraltar Chronicle wrote that the devices appeared to fly from the Spanish side and were believed to be linked to smuggling, which is very active in the area. The newspaper Europa Sur quoted a source who said tobacco gangs used drones to carry cigarettes from Gibraltar into Spain. Sources in Gibraltar doubted it, and so did a Spanish law enforcement source: \"you can't carry much with a drone.\" None of these versions was confirmed.\n\nIn other European countries there was talk of Russia that year. The Gibraltar Chronicle mentions it only as speculation about incidents elsewhere, and no authority raised it for this one.\n\nThe case shows a new problem for airports. A cheap device, or the mere report of one, is enough to divert one plane and hold another on the ground. By the time police arrive, there is usually nothing left to see. Without a radar or radio record made at the moment, it is not even possible to know how many there were, how high they flew or which way they went.",
+ "evidence": [
+  "Portavoz del cuartel general de las fuerzas británicas en Gibraltar, en el Gibraltar Chronicle del 23 de noviembre de 2025: «A drone which presented a potential risk to an incoming aircraft was sighted at approximately 20.48»; después, «six further sightings were reported and the incoming flight elected to divert».",
+  "GBC, 22 de noviembre de 2025: vuelo militar RRR1259 desde Northolt, varias vueltas y desvío a Faro; normalidad poco después de las 22:00.",
+  "Gibraltar Chronicle, 4 de diciembre de 2025: las investigaciones de los dos lados de la frontera «drew a blank»; no se vio ningún dron cuando llegó la policía.",
+  "Antecedente del 18 de enero de 2025: un easyJet procedente de Mánchester se desvió a Sevilla por un aviso de dron.",
+  "No se conoce ninguna imagen ni registro de sensores publicado de la noche del 22 de noviembre."
+ ],
+ "evidence_en": [
+  "Spokesperson for the headquarters of British Forces Gibraltar, in the Gibraltar Chronicle of November 23, 2025: \"A drone which presented a potential risk to an incoming aircraft was sighted at approximately 20.48\"; then \"six further sightings were reported and the incoming flight elected to divert.\"",
+  "GBC, November 22, 2025: military flight RRR1259 from Northolt, several circuits and a diversion to Faro; normal operations shortly after 10 p.m.",
+  "Gibraltar Chronicle, December 4, 2025: the investigations on both sides of the border \"drew a blank\"; no drone was in sight when police arrived.",
+  "Earlier episode, January 18, 2025: an easyJet flight from Manchester diverted to Seville after a drone report.",
+  "No published image or sensor record from the night of November 22 is known."
+ ],
+ "sources": [
+  {
+   "name": "Gibraltar Chronicle, 23 de noviembre de 2025",
+   "name_en": "Gibraltar Chronicle, November 23, 2025",
+   "url": "https://www.chronicle.gi/unauthorised-drone-activity-causes-disruption-at-gibraltar-airport/",
+   "note": "Declaración del portavoz militar. Da las 20:20 como nueva hora de salida del easyJet, una errata; el mismo diario escribió después 22:20.",
+   "note_en": "Statement from the military spokesperson. It gives 20:20 as the easyJet's new departure time, a misprint; the same paper later wrote 22:20."
+  },
+  {
+   "name": "GBC News, 22 de noviembre de 2025",
+   "name_en": "GBC News, November 22, 2025",
+   "url": "https://www.gbc.gi/news/raf-flight-diverted-from-gibraltar-following-reported-drone-sighting",
+   "note": "Número de vuelo, origen y desvío a Faro.",
+   "note_en": "Flight number, origin and diversion to Faro."
+  },
+  {
+   "name": "Gibraltar Chronicle, 25 de noviembre de 2025",
+   "name_en": "Gibraltar Chronicle, November 25, 2025",
+   "url": "https://www.chronicle.gi/drones-disrupt-flights-on-two-consecutive-days/",
+   "note": "Segundo día de retrasos.",
+   "note_en": "Second day of delays."
+  },
+  {
+   "name": "Gibraltar Chronicle, 4 de diciembre de 2025",
+   "name_en": "Gibraltar Chronicle, December 4, 2025",
+   "url": "https://www.chronicle.gi/cross-border-probes-draw-blank-in-search-for-drones-disrupting-gibraltar-flights/",
+   "note": "Resultado de las dos investigaciones e hipótesis de los investigadores.",
+   "note_en": "Outcome of the two investigations and the investigators' theories."
+  },
+  {
+   "name": "Gibraltar Chronicle, 19 de enero de 2025",
+   "name_en": "Gibraltar Chronicle, January 19, 2025",
+   "url": "https://www.chronicle.gi/rgp-launches-investigation-after-drone-forces-plane-to-divert/",
+   "note": "Episodio anterior, con desvío a Sevilla.",
+   "note_en": "Earlier episode, with a diversion to Seville."
+  }
+ ],
+ "classBasis": {
+  "es": "El portavoz militar británico y las dos policías hablaron de drones, y el Gibraltar Chronicle recogió la sospecha de que volaran desde el lado español, ligados al contrabando. En contra: no se publicó ninguna imagen ni registro de sensores, no se halló ningún aparato y no se identificó a nadie.",
+  "en": "The British military spokesperson and both police forces spoke of drones, and the Gibraltar Chronicle reported the suspicion that they were flown from the Spanish side in connection with smuggling. Against it: no image or sensor record was published, no device was found and nobody was identified.",
+  "source": "Gibraltar Chronicle, 23 de noviembre y 4 de diciembre de 2025",
+  "source_en": "Gibraltar Chronicle, November 23 and December 4, 2025",
+  "url": "https://www.chronicle.gi/cross-border-probes-draw-blank-in-search-for-drones-disrupting-gibraltar-flights/"
+ },
+ "evidenceReviewed": "2027-01-01"
+}

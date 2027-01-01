@@ -24,7 +24,9 @@
     { "id": "animales_paradojicos", "es": "Animales paradójicos", "en": "Animalia Paradoxa", "origin": "Paradoxa (Linnaeus, Systema naturae, 1.ª ed., 1735, Regnum animale): la sección empieza por «HYDRA corpore anguino, pedibus duobus, collis septem» e incluye «BOROMETZ s. AGNUS SCYTHICUS plantis accensetur, & agno adsimilatur»; Animalia Paradoxa es el nombre moderno de esa lista (Wikipedia: Animalia Paradoxa)" },
     { "id": "ungulados_criptidos", "es": "Ungulados críptidos", "en": "Cryptid ungulates", "origin": "cryptid ungulates (Coleman, «Top Ten Cryptid Ungulates», Cryptomundo, 7 de julio de 2010, que recoge el «crypto-ungulates» de Shuker); Eberhart (Mysterious Creatures, 2002) reúne en su entrada de mamíferos con pezuñas 38 «mystery animals»" },
     { "id": "invertebrados_misteriosos", "es": "Invertebrados misteriosos", "en": "Mystery invertebrates", "origin": "mystery invertebrates (Shuker, etiqueta de ShukerNature aplicada a su artículo sobre la Furia infernalis, julio de 2016)" },
-    { "id": "mantas_misteriosas", "es": "Mantas misteriosas", "en": "Mystery mantas", "origin": "mystery manta (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" }
+    { "id": "mantas_misteriosas", "es": "Mantas misteriosas", "en": "Mystery mantas", "origin": "mystery manta (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" },
+    { "id": "sirenios_misteriosos", "es": "Sirenios misteriosos", "en": "Mystery sirenians", "origin": "mystery sirenian (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" },
+    { "id": "tiburones_gigantes", "es": "Tiburones gigantes", "en": "Giant sharks", "origin": "giant shark (Coleman y Huyghe, The Field Guide to Lake Monsters, Sea Serpents, and Other Mystery Denizens of the Deep, 2003: uno de los catorce tipos de su clasificación)" }
   ],
   "creatures": [
     { "id": "bigfoot", "group": "hominidos", "es": "Bigfoot", "en": "Bigfoot" },
@@ -139,6 +141,10 @@
     { "id": "serpiente-buena-vista", "group": "serpientes_marinas", "es": "Serpiente marina de Buena Vista", "en": "Buena Vista sea serpent" },
     { "id": "monstruo-segond", "group": "mantas_misteriosas", "es": "Monstruo del canal de Segond", "en": "Segond Channel monster" },
     { "id": "picogordo-santo-tome", "group": "lazaro", "es": "Picogordo de Santo Tomé", "en": "São Tomé grosbeak" },
-    { "id": "hipopotamo-pigmeo", "group": "descubiertos", "es": "Hipopótamo pigmeo", "en": "Pygmy hippopotamus" }
+    { "id": "hipopotamo-pigmeo", "group": "descubiertos", "es": "Hipopótamo pigmeo", "en": "Pygmy hippopotamus" },
+    { "id": "sirena-feroe", "group": "sirenas", "es": "Sirena de las Feroe", "en": "Faroese mermaid" },
+    { "id": "manati-santa-elena", "group": "sirenios_misteriosos", "es": "Manatí de Santa Elena", "en": "St. Helena manatee" },
+    { "id": "monstruo-saint-pierre", "group": "tiburones_gigantes", "es": "Monstruo de Saint-Pierre", "en": "Saint-Pierre monster" },
+    { "id": "autillo-islas-virgenes", "group": "extintos_recientes", "es": "Autillo de las Islas Vírgenes", "en": "Virgin Islands screech owl" }
   ]
 }

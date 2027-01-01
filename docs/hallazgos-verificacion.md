@@ -2742,3 +2742,14 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | hipopotamo-pigmeo-1912 | ausencia | MEDIA: ninguna fuente dice que las fotos cerraran la discusión | no |
 | hipopotamo-pigmeo-1912 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | kalahari-1989 | clasificación | MEDIA: `country` ZA→BW; las dos versiones del bulo sitúan la caída dentro de Botsuana (UFO Afrinews 3; UFO Times 7) | no |
+| aland-bola-fuego-1946 | pendiente | Verificación en curso | no |
+| autillo-mosquito-island-2007 | pendiente | Verificación en curso | no |
+| gibraltar-drones-2025 | pendiente | Verificación en curso | no |
+| islas-virgenes-ra-ii-1970 | pendiente | Verificación en curso | no |
+| jersey-luz-carpa-1993 | pendiente | Verificación en curso | no |
+| malvinas-falkland-avion-1961 | pendiente | Verificación en curso | no |
+| manati-santa-elena-1691 | pendiente | Verificación en curso | no |
+| monstruo-saint-pierre-1935 | pendiente | Verificación en curso | no |
+| sirena-suduroy-1670 | pendiente | Verificación en curso | no |
+| snaefell-antena-2001 | pendiente | Verificación en curso | no |
+| turcas-caicos-tres-aviones-2024 | pendiente | Verificación en curso | no |

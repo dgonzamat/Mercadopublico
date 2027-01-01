@@ -1,0 +1,74 @@
+{
+ "id": "malvinas-falkland-avion-1961",
+ "num": 1034,
+ "name": "Islas Malvinas (Falkland) · un avión que nadie esperaba",
+ "name_en": "Falkland Islands (Malvinas) · a plane nobody was expecting",
+ "seoTitle": "Malvinas (Falkland) 1961: el avión sin identificar",
+ "seoTitle_en": "Falklands (Malvinas) 1961: the unidentified plane",
+ "seoDescription": "El 11 de septiembre de 1961, un bimotor gris cruzó las islas a baja altura y lo vieron desde una docena de lugares. Qué recogió la policía y qué concluyó el gobernador.",
+ "seoDescription_en": "On September 11, 1961, a gray twin-engined plane crossed the islands at low altitude. What the police recorded, and what the governor concluded a week later.",
+ "year_start": 1961,
+ "country": "FK",
+ "country_name": "Islas Malvinas (Falkland)",
+ "flag": "🇫🇰",
+ "location": {
+  "lat": -51.682,
+  "lng": -57.718,
+  "place": "Cabo Pembroke, cerca de Stanley, Islas Malvinas (Falkland)",
+  "place_en": "Cape Pembroke, near Stanley, Falkland Islands (Malvinas)",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "avion",
+ "posterior": {
+  "mundano_natural": 0.93,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.04,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.02
+ },
+ "probability": 2,
+ "summary": "El 11 de septiembre de 1961, al mediodía, un avión de dos motores que nadie esperaba sobrevoló las Islas Malvinas (Falkland), administradas por el Reino Unido y reclamadas por Argentina. Lo vieron un policía y el farero del cabo Pembroke, y más tarde vecinos de granjas e islas apartadas, que avisaron por radio. No hubo contacto con él. Una semana después, el gobernador Edwin Arrowsmith escribió que se lo había identificado como un Lockheed Neptune, un avión de patrulla que usaba, entre otros, la Armada argentina.",
+ "summary_en": "At midday on September 11, 1961, a twin-engined plane nobody was expecting flew over the Falkland Islands (Malvinas), administered by the United Kingdom and claimed by Argentina. It was seen by a police officer and the lighthouse keeper at Cape Pembroke, and later by people on remote farms and islands, who reported it by radio. No contact was made with it. A week later the governor, Edwin Arrowsmith, wrote that it had been identified as a Lockheed Neptune, a patrol plane flown by the Argentine Navy, among others.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "En 1961 no había vuelos regulares a las Islas Malvinas (Falkland). Un avión desconocido en el cielo era una noticia, y además un asunto político. El Reino Unido administra el archipiélago y Argentina lo reclama, entonces como ahora.\n\nEl lunes 11 de septiembre, a las 12:58, una vecina de apellido Kiddle llamó a la policía. Había visto un avión sobre el monte Twelve O'Clock, y luego sobre Stanley, la capital. Hacia la una, el policía que atendió el aviso lo vio sobre el cabo Pembroke, al este de la ciudad. Era un bimotor con depósitos de combustible en las puntas de las alas. No alcanzó a leer las marcas.\n\nEl farero del cabo sí vio algo más. Describió una franja azul, otra blanca y otra azul, con un círculo amarillo en la blanca, y unas letras que solo leyó en parte. A las 13:47 llamó Clements, de Goose Green, un caserío al suroeste. El avión había pasado por allí unos diez minutos antes, y le recordó a un Wellington, un bombardero británico de la Segunda Guerra Mundial.\n\nEsa tarde y al día siguiente llegaron mensajes de radio desde las granjas y las islas del oeste. Betts, en la isla Keppel, lo vio a unas cinco millas, a unos 800 pies de altura, 240 metros, rumbo al este. Bertrand, en la isla Carcass, habló de un avión gris, de morro puntiagudo, que pasó bajo sobre la isla. En Green Patch, McPhee lo vio dar vueltas durante diez minutos. Un resumen de esos avisos menciona marcas azules y amarillas en la cola y unas siete figuras visibles a bordo.\n\nDos días después, el 13, Kenny avisó desde Salvador, en el norte, de otro paso de un bimotor. Le vio marcas azules y rojas en la cola y números en el fuselaje. Le pareció que alguien arrojaba algo al agua.\n\nEl gobierno de las islas reunió los mensajes y agradeció por carta a cada informante. El día 14, el gobernador Edwin Arrowsmith telegrafió al embajador británico en Buenos Aires. Quería saber si se habían reanudado los vuelos que tomaban muestras de aire.",
+ "whatHappened_en": "In 1961 there were no scheduled flights to the Falkland Islands (Malvinas). An unknown plane in the sky was news, and a political matter as well. The United Kingdom administers the islands and Argentina claims them, then as now.\n\nOn Monday, September 11, at 12:58 p.m., a resident named Mrs. Kiddle phoned the police. She had seen a plane over Twelve O'Clock Mountain and then over Stanley, the capital. At about one o'clock the officer who took the call saw it over Cape Pembroke, east of town. It was a twin-engined plane with fuel tanks on its wing tips. He could not read its markings.\n\nThe lighthouse keeper on the cape saw a little more. He described a blue band, a white one and another blue one, with a yellow circle on the white, and letters he could read only in part. At 1:47 p.m. a call came from Clements, at Goose Green, a settlement to the southwest. The plane had gone by about ten minutes earlier, and it reminded him of a Wellington, a British bomber from World War II.\n\nThat afternoon and the next day radio messages arrived from the farms and the western islands. Betts, on Keppel Island, saw it about five miles away, at about 800 feet, heading east. Bertrand, on Carcass Island, spoke of a gray plane with a pointed nose that passed low over the island. At Green Patch, McPhee watched it circle for ten minutes. A summary of those messages mentions blue and yellow markings on the tail and about seven figures visible on board.\n\nTwo days later, on the 13th, Kenny reported from Salvador, in the north, that a twin-engined plane had passed again. He saw blue and red markings on the tail and numbers on the fuselage. It seemed to him that someone threw something into the water.\n\nThe islands' government gathered the messages and wrote to thank each person who had sent one. On the 14th the governor, Edwin Arrowsmith, sent a telegram to the British ambassador in Buenos Aires. He wanted to know whether flights to collect air samples had started again.",
+ "whyMatters": "Este es un caso de «objeto volador no identificado» en el sentido literal de la época: un avión que nadie sabía de quién era. Los papeles lo tratan así. Ninguno de los testigos habla de otra cosa que un avión. El expediente del gobierno, que guarda el archivo nacional Jane Cameron de Stanley, se titula «Barcos y aviones sin identificar en las cercanías de las Islas Falkland».\n\nLa respuesta llegó pronto, aunque con menos certeza de la que parece. El 19 de septiembre, Arrowsmith escribió al embajador que el avión había sido visto otra vez y «identificado» como un Lockheed Neptune de reconocimiento marítimo, algunos de ellos en servicio en la Armada argentina. Le parecía probable que buscara un punto de referencia sobre las islas antes de seguir al sur. Lo relacionó con un lanzamiento de provisiones a la base argentina de la isla Decepción, en la Antártida, y señaló que nadie había pedido permiso para el sobrevuelo.\n\nLa carta no dice quién hizo la identificación ni con qué datos. El Neptune encaja con lo descrito. Era un bimotor de patrulla, con depósitos en las puntas de las alas y espacio para una tripulación numerosa. Lo que describió el farero, azul, blanco y azul con un círculo amarillo, recuerda a la bandera argentina con su sol, pero el documento no saca esa conclusión. Las letras quedaron a medias, y en Salvador el avión del día 13 llevaba marcas azules y rojas. En el legajo disponible no figura una respuesta de la Armada argentina sobre ese día.\n\nEl mismo legajo muestra que otras veces la explicación fue distinta. Los reactores que cruzaron el oeste de las islas el 5 y el 6 de octubre de 1961 resultaron ser de la Marina de Estados Unidos, del portaaviones Kitty Hawk, según un telegrama de noviembre. Un bimotor visto en agosto de 1964 quedó sin dueño.\n\nEl valor de estos papeles está en el método. En unas islas sin radar, el gobierno reconstruyó la ruta de un avión con una llamada telefónica, un faro y una docena de radios de granja.",
+ "whyMatters_en": "This is an \"unidentified flying object\" case in the literal sense of its day: a plane whose owner nobody knew. The papers treat it that way. No witness speaks of anything but an airplane. The government file, kept by the Jane Cameron National Archives in Stanley, is titled \"Unidentified ships and aircraft in the vicinity of the Falkland Islands.\"\n\nThe answer came soon, though with less certainty than it seems. On September 19 Arrowsmith wrote to the ambassador that the plane had been seen again and \"identified as a Lockheed Neptune Maritime Reconnaissance aircraft,\" some of them in service with the Argentine Navy. He thought it likely that it was fixing its position over the islands before flying on to the south. He linked it to an airdrop of supplies at the Argentine base on Deception Island, in Antarctica, and noted that nobody had asked permission for the overflight.\n\nThe letter does not say who made the identification or on what grounds. The Neptune fits what was described. It was a twin-engined patrol plane with tanks on its wing tips and room for a large crew. What the lighthouse keeper described, blue, white and blue with a yellow circle, recalls the Argentine flag with its sun, but the document does not draw that conclusion. The letters were only half read, and at Salvador the plane of the 13th carried blue and red markings. The available file contains no reply from the Argentine Navy about that day.\n\nThe same file shows that on other occasions the explanation was different. The jets that crossed the western islands on October 5 and 6, 1961, turned out to be from the U.S. Navy, from the aircraft carrier Kitty Hawk, according to a telegram in November. A twin-engined plane seen in August 1964 was never traced to an owner.\n\nWhat makes these papers useful is the method. On islands without radar, the government pieced together a plane's route from a phone call, a lighthouse and a dozen farm radios.",
+ "evidence": [
+  "Parte policial del 11 de septiembre de 1961: llamada de la señora Kiddle a las 12:58; hacia la 13:00 el policía ve sobre el cabo Pembroke «a twin engined type with wing-tip fuel tanks. I was not able to see its markings».",
+  "Mismo parte: el farero del cabo Pembroke describe «blue over white over blue with a yellow circle in the white section»; Clements, de Goose Green, lo compara con un Wellington.",
+  "Mensajes de las estaciones, 11 y 12 de septiembre: Betts (isla Keppel), a unas cinco millas, unos 800 pies y rumbo este; Bertrand (isla Carcass), gris y de morro puntiagudo; McPhee (Green Patch), dio vueltas durante diez minutos.",
+  "Telegrama del gobernador al embajador en Buenos Aires, 14 de septiembre: pregunta si se habían reanudado los vuelos de toma de muestras de aire.",
+  "Carta de Edwin Arrowsmith, 19 de septiembre: avión «identified as a Lockheed Neptune Maritime Reconnaissance aircraft», «some of which are in service with the Argentine Navy»; no dice quién lo identificó."
+ ],
+ "evidence_en": [
+  "Police report of September 11, 1961: call from Mrs. Kiddle at 12:58 p.m.; at about 1 p.m. the officer sees over Cape Pembroke \"a twin engined type with wing-tip fuel tanks. I was not able to see its markings.\"",
+  "Same report: the Cape Pembroke lighthouse keeper describes \"blue over white over blue with a yellow circle in the white section\"; Clements, of Goose Green, compares it to a Wellington.",
+  "Messages from the stations, September 11 and 12: Betts (Keppel Island), about five miles off, at about 800 feet, heading east; Bertrand (Carcass Island), gray with a pointed nose; McPhee (Green Patch), circled for ten minutes.",
+  "Telegram from the governor to the ambassador in Buenos Aires, September 14: it asks whether air sampling flights had resumed.",
+  "Letter from Edwin Arrowsmith, September 19: plane \"identified as a Lockheed Neptune Maritime Reconnaissance aircraft,\" \"some of which are in service with the Argentine Navy\"; it does not say who identified it."
+ ],
+ "sources": [
+  {
+   "name": "Archivo Nacional Jane Cameron (Stanley), TRN/AVI/3#12, «Unidentified ships and aircraft in the vicinity of the Falkland Islands»",
+   "name_en": "Jane Cameron National Archives (Stanley), TRN/AVI/3#12, \"Unidentified ships and aircraft in the vicinity of the Falkland Islands\"",
+   "url": "https://www.nationalarchives.gov.fk/jdownloads/Communications%20-%20Air/TRN-AVI-3-12.%20Unidentified%20ships%20and%20aircraft%20in%20the%20vicinity%20of%20the%20Falkland%20Islands.pdf",
+   "note": "Legajo digitalizado, leído en su versión de texto. Contiene el parte policial, los mensajes de las granjas, los telegramas y la carta del 19 de septiembre de 1961.",
+   "note_en": "Digitized file, read in its text version. It contains the police report, the farm messages, the telegrams and the letter of September 19, 1961."
+  }
+ ],
+ "classBasis": {
+  "es": "La carta del gobernador Edwin Arrowsmith del 19 de septiembre de 1961 da el avión por identificado como un Lockheed Neptune de reconocimiento marítimo. Todos los testigos describen un avión de dos motores. En contra: la carta no dice quién lo identificó ni cómo, y el expediente no conserva una confirmación de la Armada argentina sobre ese vuelo.",
+  "en": "Governor Edwin Arrowsmith's letter of September 19, 1961, gives the plane as identified: a Lockheed Neptune on maritime reconnaissance. Every witness describes a twin-engined airplane. Against it: the letter does not say who identified it or how, and the file holds no confirmation of that flight from the Argentine Navy.",
+  "source": "Archivo Nacional Jane Cameron, TRN/AVI/3#12, carta del 19 de septiembre de 1961",
+  "source_en": "Jane Cameron National Archives, TRN/AVI/3#12, letter of September 19, 1961",
+  "url": "https://www.nationalarchives.gov.fk/jdownloads/Communications%20-%20Air/TRN-AVI-3-12.%20Unidentified%20ships%20and%20aircraft%20in%20the%20vicinity%20of%20the%20Falkland%20Islands.pdf"
+ },
+ "evidenceReviewed": "2027-01-01"
+}
