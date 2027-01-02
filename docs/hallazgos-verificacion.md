@@ -3314,3 +3314,46 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | san-benedetto-1978 | atribución | La idea de la bengala la da un artículo de 2019, no la tripulación | no |
 | san-benedetto-1978 | omisión | Hay dos versiones de lo que hicieron las luces de Pallesca | no |
 | san-benedetto-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| goose-bay-2016 | atribución | El título unía los tres avisos a una luz giratoria; Lufthansa solo vio «algo» | no |
+| goose-bay-2016 | ausencia | «Ninguna fuerza aérea reconoció tener un avión allí» pasó a forma impersonal | no |
+| goose-bay-2016 | omisión | El registro oficial advierte que sus datos son preliminares | no |
+| goose-bay-2016 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| columbia-britanica-2016 | cifra/hora | El Sol se había puesto una hora antes, no «hacía poco» | no |
+| columbia-britanica-2016 | ausencia | Que nadie entrevistara a la tripulación vale solo para los documentos publicados | no |
+| columbia-britanica-2016 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lago-ontario-2016 | omisión | Unos correos que leyó CTV dicen que un radar militar pudo captar el objeto | no |
+| lago-ontario-2016 | ausencia | «Nadie recogió restos» pasó a forma impersonal | no |
+| lago-ontario-2016 | cifra/hora | Porter habló ese mismo día, no esa misma mañana; la autonomía de los drones no tenía fuente | no |
+| lago-ontario-2016 | clasificación | La causa ordinaria bajó de 0,92 a 0,88 por ser el globo una propuesta débil | no |
+| lago-ontario-2016 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| fort-macleod-1956 | atribución | Maccabee descartó el falso sol y el lago; el plasma solo le pareció difícil de sostener | no |
+| fort-macleod-1956 | cifra/hora | A las 19:20 el Sol estaba a unos 10 grados, no a veinte minutos de ponerse | no |
+| fort-macleod-1956 | cifra/hora | La luz duró al menos 45 segundos, no 45 segundos | no |
+| fort-macleod-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ramore-1953 | omisión | Los dos dentistas, no uno, dijeron ver la Luna aparte | no |
+| ramore-1953 | atribución | En el artículo de Ruppelt las cajas eran de botellas vacías y las halló el oficial de inteligencia | no |
+| ramore-1953 | omisión | Varios testigos señalaron el nordeste, no el este-sureste | no |
+| ramore-1953 | atribución | La ilusión por las nubes la propone el instructor; el capitán Savino no la aceptó | no |
+| ramore-1953 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| thunder-bay-737-1987 | atribución | La velocidad la dan las fuentes, no la pantalla | no |
+| thunder-bay-737-1987 | atribución | El caso no depende solo de la revista: el comandante habló con la prensa local | no |
+| thunder-bay-737-1987 | cifra/hora | El 6 de mayo puede ser la fecha del vuelo o la del diario | no |
+| thunder-bay-737-1987 | ausencia | El alcance de la pantalla no consta | no |
+| thunder-bay-737-1987 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| anglia-oriental-1984 | cifra/hora | La pista 27 se aproxima hacia el oeste, casi contra el viento: el globo encaja peor de lo escrito | no |
+| anglia-oriental-1984 | atribución | La frase de «caso creíble» es de David Clarke en AP, no de la prensa | no |
+| anglia-oriental-1984 | omisión | Los otros dos controladores dijeron primero al jefe que se equivocaba | no |
+| anglia-oriental-1984 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| leicestershire-1978 | omisión | Existe un informe local con 67 avisos, tres fotos y una película; la ficha se reescribió con él | no |
+| leicestershire-1978 | ausencia | Se negaban pruebas y respuestas del aeropuerto que el informe recoge | no |
+| leicestershire-1978 | atribución | Las luces perdían y ganaban intensidad; no bajaban y subían | no |
+| leicestershire-1978 | tier | B a A: decenas de testigos independientes y prensa con nombres a los dos días | no |
+| leicestershire-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| girdle-ness-thrift-1963 | cifra/hora | Flying Saucer Review lo publicó en marzo-abril de 1964, no en enero-febrero | no |
+| girdle-ness-thrift-1963 | cifra/hora | El capitán buscó casi tres horas; las ocho de retraso incluyen el mal tiempo | no |
+| girdle-ness-thrift-1963 | omisión | El viento del norte haría improbable una luz arrastrada hacia la popa | no |
+| girdle-ness-thrift-1963 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| silpho-1957 | omisión | La cubierta tenía un trozo fundido de metal y plástico | no |
+| silpho-1957 | atribución | Las altas temperaturas las descartó un metalúrgico, no el laboratorio de Manchester | no |
+| silpho-1957 | ausencia | «La única parte cuyo paradero se conoce» pasó a forma impersonal | no |
+| silpho-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

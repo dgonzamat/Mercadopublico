@@ -1,0 +1,99 @@
+{
+ "id": "columbia-britanica-2016",
+ "num": 1106,
+ "name": "Columbia Británica · una luz roja sobre un avión de pasajeros",
+ "name_en": "British Columbia · a red light above an airliner",
+ "seoTitle": "Columbia Británica 2016: una luz roja sobre el avión",
+ "seoTitle_en": "British Columbia 2016: a red light above the plane",
+ "seoDescription": "En septiembre de 2016, la tripulación de un Dash 8 vio luces rojas 900 metros por encima, sobre la costa de Columbia Británica. El radar no mostró nada.",
+ "seoDescription_en": "In September 2016, a Dash 8 crew saw red lights 3,000 feet above them over the British Columbia coast. Radar showed nothing.",
+ "year_start": 2016,
+ "country": "CA",
+ "country_name": "Canadá",
+ "flag": "🇨🇦",
+ "location": {
+  "lat": 53.083,
+  "lng": -128.75,
+  "place": "Costa norte de Columbia Británica, al sureste de Prince Rupert",
+  "place_en": "North coast of British Columbia, southeast of Prince Rupert",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.8,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.02,
+  "indet": 0.14
+ },
+ "probability": 16,
+ "summary": "La noche del 19 de septiembre de 2016, un avión de Jazz volaba de Prince Rupert a Vancouver sobre la costa deshabitada de Columbia Británica, en Canadá. Su tripulación dijo que estaba alcanzando a otro avión, con una luz roja fija, que iba unos 900 metros más arriba y en la misma dirección. El control aéreo no tenía a nadie allí. La fuerza aérea revisó el radar y tampoco encontró nada. Su bitácora habla de tres luces rojas, no de una. En menos de una hora había avisado al Gobierno por fax, y no se conoce ninguna investigación posterior.",
+ "summary_en": "On the night of September 19, 2016, a Jazz airliner was flying from Prince Rupert to Vancouver over the uninhabited coast of British Columbia, Canada. Its crew said they were overtaking another aircraft, with a steady red light, about 3,000 feet higher and heading the same way. Air traffic control had no one there. The air force checked its radar and found nothing either. Its logbook speaks of three red lights, not one. Within an hour it had faxed the government, and no later investigation is known.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "El avión era un Dash 8, un bimotor de hélice para unos cincuenta pasajeros. Lo operaba Jazz, la aerolínea regional que vuela para Air Canada. A las 20:40 del 19 de septiembre de 2016 iba a 25.000 pies, unos 7.600 metros, sobre la costa norte de Columbia Británica. Es una zona de fiordos y bosques casi sin habitantes. Era de noche: el Sol se había puesto una hora antes.\n\nLa tripulación llamó al control de Vancouver. Dijo que estaba alcanzando a otro avión con una luz roja fija, unos 3.000 pies más arriba (900 metros) y en la misma dirección. El controlador no tenía ningún otro vuelo conocido en la zona, y en el radar no se veía nada.\n\nVancouver pasó el aviso a la fuerza aérea. Poco después de medianoche, hora de Ontario, sonó el teléfono en la base de North Bay. Allí, el escuadrón 21 vigila el cielo canadiense para el NORAD, el mando de defensa aérea que Canadá comparte con Estados Unidos. Su bitácora, desclasificada a petición de la revista Motherboard, anotó el aviso como un avistamiento de interés para la inteligencia.\n\nEsa anotación no coincide del todo con la versión civil. Dice que el piloto vio «3 luces rojas, 3.000 pies por encima de él y más lentas». El registro del Ministerio de Transporte, en cambio, habla de una sola luz roja fija. Las dos versiones concuerdan en la altura y en que el avión iba más rápido que las luces.\n\nLos militares repasaron los datos del radar y no hallaron nada cerca del avión. En menos de una hora enviaron por fax dos informes: uno al Ministerio de Transporte y otro a la división de inteligencia y vigilancia de la fuerza aérea, en Winnipeg. En los documentos publicados no aparece ninguna gestión posterior.\n\nEl incidente entró en el registro público de la aviación canadiense el 6 de octubre. El texto ocupa unas pocas líneas y no dice cuánto duró la observación ni cómo terminó.",
+ "whatHappened_en": "The plane was a Dash 8, a twin propeller aircraft that carries about 50 passengers. It was operated by Jazz, the regional airline that flies for Air Canada. At 8:40 p.m. on September 19, 2016, it was at 25,000 feet over the north coast of British Columbia, a region of fjords and forest with almost no inhabitants. It was dark: the sun had set an hour earlier.\n\nThe crew called Vancouver control. They said they were overtaking another aircraft with a steady red light, about 3,000 feet above them and heading in the same direction. The controller knew of no other flight in the area, and nothing showed on radar.\n\nVancouver passed the report to the air force. Shortly after midnight, Ontario time, the phone rang at the North Bay base. There, 21 Squadron watches Canadian skies for NORAD, the air defense command that Canada shares with the United States. Its logbook, declassified at the request of the magazine Motherboard, recorded the call as a \"vital intelligence sighting.\"\n\nThat entry does not fully match the civilian version. It says the pilot saw \"3 red lights 3,000 feet above him and going slower.\" The Transport Canada record speaks instead of a single steady red light. The two versions agree on the height and on the plane being faster than the lights.\n\nThe military reviewed the radar data and found nothing near the plane. Within an hour they had faxed two reports: one to Transport Canada and the other to the air force's intelligence and surveillance division in Winnipeg. The published documents show no further step.\n\nThe incident entered Canada's public aviation register on October 6. The text runs to a few lines and does not say how long the sighting lasted or how it ended.",
+ "whyMatters": "Un piloto que ve una luz roja en la oscuridad no puede medir a qué distancia está. Sin una forma ni un tamaño conocido, los 900 metros son una impresión. La luz podía estar mucho más lejos, y entonces lo de ir alcanzándola sería también una apariencia.\n\nLos aviones llevan una luz roja fija en la punta del ala izquierda. Quien los sigue desde atrás ve sobre todo la luz blanca de la cola. Una o tres luces rojas, sin blanca ni destellos, no son lo que se espera ver al alcanzar a otro avión. Ese detalle hace menos evidente la explicación más sencilla, aunque no la descarta: los pilotos pudieron no mencionar las demás luces.\n\nQue el radar no mostrara nada pesa menos de lo que parece. En una costa de montañas altas, los radares de tierra no cubren todo, y los civiles dependen de que el avión responda con su transpondedor, el aparato que transmite su identidad. Uno averiado o apagado no aparecería en la pantalla del controlador. Los documentos publicados no aclaran qué radares revisó la fuerza aérea.\n\nJohn Williams, antiguo piloto de caza y después inspector de seguridad aérea, leyó los papeles para Motherboard. No discutió que los pilotos vieran la luz. Lo que criticó fue la respuesta: «No me impresiona el nivel de la investigación».\n\nSu queja se entiende al ver la secuencia. El aviso llegó a los militares en unos veinte minutos y a dos oficinas del Gobierno en menos de una hora. La maquinaria funcionó para transmitirlo, pero en los documentos publicados nada indica que alguien entrevistara después a la tripulación o aclarara si vio una luz o tres.\n\nNo es un aviso aislado. Las mismas bitácoras recogen otro de «3 luces rojas» en noviembre de 2018, esta vez quietas a la altura de una torre de telefonía cerca de High Prairie, en Alberta.",
+ "whyMatters_en": "A pilot who sees a red light in the dark cannot measure how far away it is. Without a shape or a known size, the 3,000 feet is an impression. The light could have been much farther off, and then the sense of overtaking it would be an appearance too.\n\nAircraft carry a steady red light on the left wingtip. Anyone following from behind sees mainly the white tail light. One or three red lights, with no white and no flashes, are not what a crew expects to see when overtaking another plane. That detail makes the simplest explanation less obvious, though it does not rule it out: the pilots may not have mentioned the other lights.\n\nThe empty radar counts for less than it seems. On a coast of high mountains, ground radar does not cover everything, and civilian controllers depend on an aircraft answering with its transponder, the device that transmits its identity. One that was broken or switched off would not appear on the controller's screen. The published documents do not say which radars the air force checked.\n\nJohn Williams, a former fighter pilot and later an aviation safety officer, read the papers for Motherboard. He did not dispute that the pilots saw the light. What he criticized was the response: \"I'm not impressed with the level of investigation.\"\n\nThe sequence explains his complaint. The report reached the military in about 20 minutes and two government offices within an hour. The machinery worked to pass it along, but nothing in the published documents shows that anyone later interviewed the crew or settled whether they saw one light or three.\n\nIt is not an isolated report. The same logbooks contain another of \"3 red lights\" in November 2018, this time hovering at the height of a cell phone tower near High Prairie, Alberta.",
+ "evidence": [
+  "Registro CADORS 2016P1783 del Ministerio de Transporte de Canadá: 20 de septiembre de 2016, 03:40 UTC (20:40 del día 19 en la costa del Pacífico); 53° 05' N, 128° 45' O; Jazz JZA8281, un DHC-8-301, de Prince Rupert a Vancouver.",
+  "El mismo registro: la tripulación dijo estar «overtaking another aircraft with a steady red light, approximately 3000ft above them heading in the same direction»; sin otro avión conocido ni visto en radar.",
+  "Bitácora del sector canadiense de defensa aérea, citada por Motherboard: «3 red lights 3,000 feet above him and going slower»; la revisión del radar no halló nada cerca.",
+  "La misma bitácora: avisos por fax en menos de una hora al Ministerio de Transporte y a la división de inteligencia de la fuerza aérea en Winnipeg."
+ ],
+ "evidence_en": [
+  "Transport Canada CADORS record 2016P1783: September 20, 2016, 03:40 UTC (8:40 p.m. on September 19 on the Pacific coast); 53° 05' N, 128° 45' W; Jazz JZA8281, a DHC-8-301, from Prince Rupert to Vancouver.",
+  "Same record: the crew said they were \"overtaking another aircraft with a steady red light, approximately 3000ft above them heading in the same direction\"; no other aircraft was known or seen on radar.",
+  "Canadian Air Defence Sector logbook, quoted by Motherboard: \"3 red lights 3,000 feet above him and going slower\"; the radar review found nothing nearby.",
+  "Same logbook: reports faxed within an hour to Transport Canada and to the air force intelligence division in Winnipeg."
+ ],
+ "sources": [
+  {
+   "name": "Ministerio de Transporte de Canadá, registro CADORS 2016P1783",
+   "name_en": "Transport Canada, CADORS record 2016P1783",
+   "url": "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/2/cadors-screaq/rd.aspx?cno=2016P1783&dtef=&dtet=2022-06-06&otp=-1&ftop=%3e%3d&ftno=0&ijop=%3e%3d&ijno=0&rt=QR&hypl=y&cnum=2016P1783",
+   "note": "Versión civil: una luz roja fija.",
+   "note_en": "Civilian version: one steady red light."
+  },
+  {
+   "name": "Motherboard (VICE), 29 de noviembre de 2021: las bitácoras de la fuerza aérea canadiense",
+   "name_en": "Motherboard (VICE), November 29, 2021: the Canadian air force logbooks",
+   "url": "https://www.vice.com/en/article/canada-military-rcaf-ufos-sightings",
+   "note": "Versión militar: tres luces rojas; comentario de John Williams.",
+   "note_en": "Military version: three red lights; comment by John Williams."
+  },
+  {
+   "name": "AARO, informe anual consolidado de 2024",
+   "name_en": "AARO, 2024 consolidated annual report",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base: qué resultaron ser los casos cerrados.",
+   "note_en": "Base rate: what the closed cases turned out to be."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente conocida propone una causa. La tripulación creyó ver otro avión, pero ni el control civil ni la fuerza aérea encontraron uno. Que falte una causa no prueba que no fuera ordinaria: la AARO, la oficina del Pentágono que estudia estos avisos, cerró 174 casos en su informe de 2024, todos como objetos corrientes.",
+  "en": "No known source proposes a cause. The crew thought they were seeing another airplane, but neither civilian control nor the air force found one. The lack of a cause does not prove it was not an ordinary one: AARO, the Pentagon office that studies these reports, closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "Registro CADORS 2016P1783 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+  "source_en": "CADORS record 2016P1783 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+  "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/columbia-britanica-2016-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La luz roja por encima del Dash 8",
+   "title_en": "Recreation · The red light above the Dash 8",
+   "description": "Se dibuja una sola luz, como dice el registro civil; la bitácora militar habla de tres. El avión sale de la foto de otro Dash 8 de Jazz.",
+   "description_en": "It shows a single light, as in the civilian record; the military logbook speaks of three. The plane comes from a photo of another Jazz Dash 8.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Biggerben, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Biggerben, Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:C-GTAG_landing_in_Vancouver.jpg"
+  }
+ ]
+}

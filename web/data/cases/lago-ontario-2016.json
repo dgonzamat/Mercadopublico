@@ -1,0 +1,117 @@
+{
+ "id": "lago-ontario-2016",
+ "num": 1107,
+ "name": "Lago Ontario · el objeto con forma de rosca que esquivó un avión",
+ "name_en": "Lake Ontario · the doughnut-shaped object an airliner dodged",
+ "seoTitle": "Lago Ontario 2016: la rosca que esquivó un Porter",
+ "seoTitle_en": "Lake Ontario 2016: the doughnut a Porter plane dodged",
+ "seoDescription": "El 14 de noviembre de 2016, un avión de Porter descendió de golpe para no chocar con un objeto en forma de rosca. Dos auxiliares de vuelo resultaron heridos.",
+ "seoDescription_en": "On November 14, 2016, a Porter plane dropped suddenly to avoid hitting a doughnut-shaped object. Two flight attendants were hurt.",
+ "year_start": 2016,
+ "country": "CA",
+ "country_name": "Canadá",
+ "flag": "🇨🇦",
+ "location": {
+  "lat": 43.68,
+  "lng": -78.73,
+  "place": "Lago Ontario, unos 54 km al este de Toronto, Canadá",
+  "place_en": "Lake Ontario, about 33 miles east of Toronto, Canada",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.88,
+  "humana_clasificada": 0.02,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.09
+ },
+ "probability": 10,
+ "summary": "La mañana del 14 de noviembre de 2016, un avión de Porter Airlines se acercaba a Toronto sobre el lago Ontario con 54 pasajeros. A unos 2.500 metros de altura, los pilotos vieron delante un objeto sólido, con forma de rosca de entre metro y medio y dos metros y medio. El capitán desconectó el piloto automático y bajó de golpe para pasar por debajo. Dos auxiliares de vuelo salieron despedidos y sufrieron heridas leves. La autoridad canadiense descartó un dron y cerró el caso sin identificar el objeto. La primera impresión de los pilotos fue la de un globo.",
+ "summary_en": "On the morning of November 14, 2016, a Porter Airlines plane was approaching Toronto over Lake Ontario with 54 passengers. At about 8,300 feet, the pilots saw a solid, doughnut-shaped object ahead, roughly five to eight feet across. The captain overrode the autopilot and dropped suddenly to pass beneath it. Two flight attendants were thrown and suffered minor injuries. Canadian investigators ruled out a drone and closed the case without identifying the object. The pilots' first impression had been of a balloon.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "El vuelo 204 de Porter había salido de Ottawa hacia el aeropuerto de la isla de Toronto. Era un Dash 8, un avión de hélice, con 54 pasajeros. A las 7:22 de la mañana descendía sobre el lago Ontario, a unos 54 kilómetros de su destino, y los dos auxiliares de vuelo preparaban la cabina para el aterrizaje.\n\nLos pilotos vieron algo delante, todavía lejos. Al acercarse comprendieron que estaba casi en su camino. El capitán desconectó el piloto automático y empujó el avión hacia abajo. El objeto pasó por encima y un poco a la derecha. No hubo choque.\n\nLa maniobra lanzó a los dos auxiliares contra la estructura de la cabina. Ningún pasajero resultó herido. El avión aterrizó con normalidad, y los auxiliares fueron al hospital con heridas leves y salieron el mismo día.\n\nLos investigadores de la junta canadiense de seguridad en el transporte tomaron la descripción de los pilotos. El objeto parecía sólido, medía entre cinco y ocho pies (de metro y medio a dos metros y medio) y tenía la forma de una rosca puesta de pie, como la cámara de un neumático. No parecía moverse respecto del avión.\n\nLas versiones sobre su naturaleza cambiaron en pocos días. Porter contó ese mismo día que los pilotos pensaron primero en un globo y que, al repasarlo después, vieron posible que fuera un dron. La primera nota del registro oficial decía lo contrario sobre el globo: «no es probable que fuera un globo». La versión ampliada, del 29 de noviembre, ya no lleva esa frase.\n\nLa junta cerró el asunto ese mismo mes. Su portavoz, Karine Eyamie, dijo que el tamaño y la descripción no correspondían a ningún dron conocido, ni comercial ni de aficionado. Además, estaba demasiado lejos de la orilla y demasiado alto. El caso quedó como una casi colisión con un objeto volador sin identificar.",
+ "whatHappened_en": "Porter Flight 204 had left Ottawa for Toronto's island airport. It was a Dash 8, a propeller plane, with 54 passengers. At 7:22 a.m. it was descending over Lake Ontario, about 33 miles from its destination, and the two flight attendants were securing the cabin for landing.\n\nThe pilots saw something ahead, still far off. As they got closer, they realized it was almost in their path. The captain overrode the autopilot and pushed the plane down. The object passed overhead and slightly to the right. There was no collision.\n\nThe maneuver threw both attendants against the cabin structure. No passenger was hurt. The plane landed normally, and the attendants went to the hospital with minor injuries and were released that day.\n\nInvestigators from Canada's Transportation Safety Board took down the pilots' description. The object appeared solid, measured about five to eight feet across and was shaped like an upright doughnut or inner tube. It did not seem to move relative to the plane.\n\nAccounts of what it was changed within days. Porter said that same day that the pilots had first thought of a balloon and that, after a debriefing, they considered a drone possible. The first note in the official register said the opposite about the balloon: \"not likely a balloon.\" The expanded version of November 29 no longer carries that phrase.\n\nThe board closed the matter that same month. Its spokesperson, Karine Eyamie, said the size and description matched no known drone, commercial or consumer. It was also too far from shore and too high. The case stayed on the books as a near collision with an unidentified airborne object.",
+ "whyMatters": "Las heridas dan a este episodio un peso que no tienen otros avisos de pilotos. El capitán creyó que iba a chocar y actuó en consecuencia, y dos personas acabaron en el hospital. Que hubiera algo delante del avión casi nadie lo discute.\n\nUn globo es lo que mejor encaja. Flota sin motor, así que puede aparecer lejos de la orilla y a cualquier altura. Visto desde un avión que se le echa encima, parece quieto. Hay globos metalizados con forma de número o de letra, y un cero visto de frente es justamente una rosca puesta de pie. Los hay de más de un metro, aunque el tamaño que dieron los pilotos es mayor que el habitual. También pudieron calcular mal: a esa velocidad se ve algo durante unos segundos y sin nada al lado para comparar.\n\nLa hipótesis tiene puntos débiles. La primera nota oficial la consideraba improbable, aunque no explicaba por qué. No se conoce que se recogiera ningún resto en el lago ni que alguien hubiera perdido un globo así. Donald Kavalench, piloto retirado de la fuerza aérea canadiense, dijo a la cadena CTV en 2022 que pudo ser un globo, pero que las pruebas no bastan para afirmarlo.\n\nEl dron, que llenó los titulares del primer día, tiene peores argumentos. En 2016, los aparatos de aficionado tenían poca autonomía y casi nunca se alejaban tanto. Este estaba sobre el agua, a decenas de kilómetros de Toronto y a 2.500 metros de altura, cuando la norma canadiense fijaba el límite en noventa metros.\n\nUn avión de pasajeros y un objeto pequeño compartieron el mismo aire sin que conste ningún aviso a los pilotos. Por eso el registro importa aunque el objeto fuera algo tan corriente como un globo de fiesta. La junta no publicó un informe completo. Quedan la anotación oficial, las declaraciones a la prensa y unos correos internos que CTV pudo leer.",
+ "whyMatters_en": "The injuries give this episode a weight that other pilot reports lack. The captain believed he was about to collide and acted on it, and two people ended up in the hospital. Almost no one disputes that there was something in front of the plane.\n\nA balloon fits best. It floats without an engine, so it can turn up far from shore and at any height. Seen from a plane bearing down on it, it looks motionless. There are foil balloons shaped like numbers and letters, and a zero seen face-on is exactly an upright doughnut. Some are more than three feet tall, though the size the pilots gave is larger than usual. They may also have misjudged it: at that speed an object is visible for a few seconds, with nothing beside it for comparison.\n\nThe idea has weak points. The first official note considered it unlikely, though it did not say why. No debris is known to have been recovered from the lake, and no one is known to have reported losing such a balloon. Donald Kavalench, a retired Canadian air force pilot, told CTV in 2022 that it may have been a balloon but that the evidence is not enough to say so firmly.\n\nThe drone, which filled the first day's headlines, has a weaker case. In 2016, hobby aircraft had short battery life and rarely went that far. This object was over water, dozens of miles from Toronto and 8,300 feet up, when Canadian guidance set the limit at 90 meters, about 300 feet.\n\nAn airliner and a small object shared the same air, and there is no record of any warning to the pilots. That is why the record matters even if the object was something as ordinary as a party balloon. The board published no full report. What remains is the official entry, the statements to the press and some internal emails that CTV was able to read.",
+ "evidence": [
+  "Registro CADORS 2016O2991 (junta de seguridad en el transporte, expediente A16O0158): 14 de noviembre de 2016, 12:22 UTC (7:22 en Toronto); Porter POE204, DHC-8-402, a 8.300 pies y unas 29 millas náuticas al este de Toronto.",
+  "El mismo registro: objeto de apariencia sólida, «approximately 5 to 8 feet in diameter and shaped like an upright doughnut or inner tube», sin movimiento relativo; el capitán desconectó el piloto automático para bajar y pasar por debajo.",
+  "La primera entrada del registro decía «not likely a balloon»; la ampliada se publicó el 29 de noviembre de 2016.",
+  "Porter Airlines, 14 de noviembre: «The pilots’ initial assessment was that it looked like a balloon. After debriefing, there is potential that the object was a drone».",
+  "La junta, por su portavoz Karine Eyamie: el objeto «does not match any known commercial or consumer available unmanned aerial vehicle». Según CTV News, correos internos de la junta indican que un radar militar pudo haber captado el objeto."
+ ],
+ "evidence_en": [
+  "CADORS record 2016O2991 (Transportation Safety Board file A16O0158): November 14, 2016, 12:22 UTC (7:22 a.m. in Toronto); Porter POE204, a DHC-8-402, at 8,300 feet and about 29 nautical miles east of Toronto.",
+  "Same record: an apparently solid object, \"approximately 5 to 8 feet in diameter and shaped like an upright doughnut or inner tube,\" with no relative motion; the captain overrode the autopilot to descend beneath it.",
+  "The register's first entry said \"not likely a balloon\"; the expanded one was published on November 29, 2016.",
+  "Porter Airlines, November 14: \"The pilots' initial assessment was that it looked like a balloon. After debriefing, there is potential that the object was a drone.\"",
+  "The board, through spokesperson Karine Eyamie: the object \"does not match any known commercial or consumer available unmanned aerial vehicle.\" According to CTV News, internal board emails show that military radar may have picked up the object."
+ ],
+ "sources": [
+  {
+   "name": "Ministerio de Transporte de Canadá, registro CADORS 2016O2991",
+   "name_en": "Transport Canada, CADORS record 2016O2991",
+   "url": "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/2/cadors-screaq/rd.aspx?cno=2016O2991&dtef=&dtet=2022-06-06&otp=-1&ftop=%3e%3d&ftno=0&ijop=%3e%3d&ijno=0&rt=QR&hypl=y&cnum=2016O2991",
+   "note": "Incluye la descripción recogida por la junta de seguridad en el transporte.",
+   "note_en": "Includes the description taken down by the Transportation Safety Board."
+  },
+  {
+   "name": "Global News, 14 de noviembre de 2016: dos heridos en un avión de Porter",
+   "name_en": "Global News, November 14, 2016: two hurt on a Porter plane",
+   "url": "https://globalnews.ca/news/3065891/2-injured-after-near-mid-air-collision-involving-toronto-porter-flight-possible-drone/",
+   "note": "Declaración de la aerolínea: primero un globo, después un posible dron.",
+   "note_en": "Airline statement: first a balloon, then a possible drone."
+  },
+  {
+   "name": "Global News, noviembre de 2016: la junta no puede identificar el objeto",
+   "name_en": "Global News, November 2016: the board cannot identify the object",
+   "url": "https://globalnews.ca/news/3083665/transportation-safety-board-cant-identify-object-after-near-mid-air-collision-of-porter-flight/",
+   "note": "Por qué la junta descartó el dron.",
+   "note_en": "Why the board ruled out a drone."
+  },
+  {
+   "name": "VICE World News, 2021: los avisos de pilotos canadienses",
+   "name_en": "VICE World News, 2021: Canadian pilots' reports",
+   "url": "https://www.vice.com/en/article/air-canada-westjet-porter-pilots-ufo-sightings/",
+   "note": "Compara las dos versiones del registro oficial.",
+   "note_en": "Compares the two versions of the official record."
+  },
+  {
+   "name": "CTV News, Daniel Otis, 31 de octubre de 2022",
+   "name_en": "CTV News, Daniel Otis, October 31, 2022",
+   "url": "https://www.ctvnews.ca/canada/article/ufos-canadian-air-force-responds-to-threats-with-cf-18-fighter-jets/",
+   "note": "Opinión de Donald Kavalench sobre un posible globo.",
+   "note_en": "Donald Kavalench's view on a possible balloon."
+  }
+ ],
+ "classBasis": {
+  "es": "La primera impresión de los pilotos, según Porter Airlines, fue la de un globo, y el piloto retirado Donald Kavalench también lo cree posible. La primera nota del registro oficial lo consideraba improbable, y no se conoce ningún resto. Es una propuesta débil, sin comprobar. La junta de seguridad solo descartó el dron.",
+  "en": "According to Porter Airlines, the pilots' first impression was of a balloon, and retired pilot Donald Kavalench also thinks it possible. The first note in the official register considered it unlikely, and no debris is known. It is a weak, unconfirmed proposal. The safety board ruled out only a drone.",
+  "source": "Porter Airlines, declaración a Global News, 14 de noviembre de 2016",
+  "source_en": "Porter Airlines, statement to Global News, November 14, 2016",
+  "url": "https://globalnews.ca/news/3065891/2-injured-after-near-mid-air-collision-involving-toronto-porter-flight-possible-drone/"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/lago-ontario-2016-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La rosca que pasó por encima del avión",
+   "title_en": "Recreation · The doughnut that passed above the plane",
+   "description": "La forma sigue la descripción de los pilotos; el color no consta y el tamaño está exagerado para que se vea. El avión sale de la foto de otro Dash 8, de Jazz.",
+   "description_en": "The shape follows the pilots' description; no color is recorded, and the size is exaggerated so it can be seen. The plane comes from a photo of another Dash 8, flown by Jazz.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Biggerben, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Biggerben, Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:C-GTAG_landing_in_Vancouver.jpg"
+  }
+ ]
+}
