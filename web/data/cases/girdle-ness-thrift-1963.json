@@ -1,0 +1,101 @@
+{
+ "id": "girdle-ness-thrift-1963",
+ "num": 1113,
+ "name": "Girdle Ness · la luz roja que un carbonero buscó en el mar",
+ "name_en": "Girdle Ness · the red light a coal ship searched for at sea",
+ "seoTitle": "Girdle Ness 1963: la luz roja que buscó el Thrift",
+ "seoTitle_en": "Girdle Ness 1963: the red light the Thrift searched for",
+ "seoDescription": "En noviembre de 1963, un carbonero, dos botes salvavidas y un avión buscaron frente a Aberdeen algo que había caído al mar. No hallaron nada.",
+ "seoDescription_en": "In November 1963, a coal ship, two lifeboats and a plane searched off Aberdeen for something that had fallen into the sea. They found nothing.",
+ "year_start": 1963,
+ "country": "GB",
+ "country_name": "Reino Unido",
+ "flag": "🇬🇧",
+ "location": {
+  "lat": 57.1,
+  "lng": -1.95,
+  "place": "Mar del Norte, frente a Girdle Ness, Aberdeen, Escocia",
+  "place_en": "North Sea, off Girdle Ness, Aberdeen, Scotland",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.82,
+  "humana_clasificada": 0.04,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.01,
+  "indet": 0.12
+ },
+ "probability": 13,
+ "summary": "Poco antes de las seis de la tarde del 20 de noviembre de 1963, cuatro hombres del carbonero Thrift vieron una luz roja intermitente pasar junto al barco, a pocos metros del mar, frente a Girdle Ness, en la costa de Aberdeen. No hacía ruido. Desapareció de golpe a unos cinco kilómetros por la popa. El capitán creyó que algo había caído al agua y dio la vuelta. En su radar aparecieron dos ecos que se borraron cuando el barco se acercaba. Dos botes salvavidas, un avión de la fuerza aérea británica y otro barco se sumaron a la búsqueda. No encontraron restos.",
+ "summary_en": "Shortly before 6 p.m. on November 20, 1963, four men aboard the coal ship Thrift saw a flashing red light pass by the ship, a few feet above the sea, off Girdle Ness on the Aberdeen coast. It made no noise. It vanished suddenly about three miles astern. The captain believed something had fallen into the water and turned back. Two echoes appeared on his radar and disappeared as the ship drew near. Two lifeboats, a Royal Air Force plane and another vessel joined the search. They found no wreckage.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "El Thrift era un barco de Aberdeen que transportaba carbón y navegaba hacia Blyth, en el noreste de Inglaterra. Poco antes de las seis de la tarde del miércoles 20 de noviembre de 1963, ya oscuro, pasaba frente a Girdle Ness, el cabo que cierra por el sur el puerto de Aberdeen.\n\nEl capitán, J. Murray, y otros tres tripulantes vieron una luz roja que destellaba. Se movía a entre cinco y nueve metros sobre el agua y pasó por babor, el lado izquierdo del barco, a poco más de un kilómetro. «Destellaba con mucho brillo hasta que desapareció», contó Murray al diario The Northern Echo. «No hizo ningún ruido». Se apagó de repente, a unos cinco kilómetros detrás del barco.\n\nMurray avisó por radio a la estación costera de Stonehaven, dio la vuelta y navegó hacia el punto donde se había perdido la luz. En la pantalla del radar aparecieron dos ecos. Cuando el Thrift llegó a unos 400 metros de ellos, se borraron.\n\nLa alarma movilizó a mucha gente. Salieron los botes salvavidas de Aberdeen y de Gourdon, un pueblo pesquero más al sur. Desde la base de Kinloss voló un Shackleton, un cuatrimotor de patrulla marítima, que lanzó bengalas para iluminar el agua. También ayudó un barco de la petrolera BP. El carbonero dio vueltas a la zona durante casi tres horas.\n\nNadie halló restos. A las 20:50, el Thrift abandonó la búsqueda y siguió hacia Blyth. El mal tiempo lo retrasó todavía más, y llegó al mediodía siguiente, ocho horas tarde.\n\nLa institución británica de salvamento marítimo anotó la salida del bote de Gourdon en la lista de noviembre de su revista, sin dar detalles. El relato del capitán se publicó el día 22, y la revista Flying Saucer Review lo reprodujo en su número de marzo y abril de 1964.",
+ "whatHappened_en": "The Thrift was an Aberdeen ship that carried coal and was heading for Blyth, in northeast England. Shortly before six in the evening on Wednesday, November 20, 1963, already dark, it was passing Girdle Ness, the headland on the south side of Aberdeen harbor.\n\nThe captain, J. Murray, and three other crew members saw a flashing red light. It was moving 15 to 30 feet above the water and passed on the port side, the ship's left, less than a mile off. It was \"flashing brilliantly until it disappeared,\" Murray told The Northern Echo. \"It made no noise at all.\" It went out suddenly, about three miles behind the ship.\n\nMurray radioed the coast station at Stonehaven, turned around and headed for the point where the light had been lost. Two echoes appeared on the radar screen. When the Thrift came within a quarter of a mile of them, they vanished.\n\nThe alarm brought out a lot of people. Lifeboats launched from Aberdeen and from Gourdon, a fishing village farther south. From the base at Kinloss came a Shackleton, a four-engine maritime patrol plane, which dropped flares to light up the water. A vessel of the oil company BP also helped. The coal ship circled the area for nearly three hours.\n\nNo one found any wreckage. At 8:50 p.m. the Thrift gave up the search and went on to Blyth. Bad weather delayed it further, and it arrived at noon the next day, eight hours late.\n\nBritain's lifeboat institution recorded the Gourdon launch in its journal's list for November, without details. The captain's account was published on the 22nd, and the magazine Flying Saucer Review reprinted it in its March-April 1964 issue.",
+ "whyMatters": "La primera idea del capitán fue la que tendría cualquier marino: un avión en apuros. Una luz roja que destella es la baliza de un avión, y una que vuela a pocos metros del mar y se apaga de golpe parece un accidente. Por eso salieron los botes. Un avión perdido, sin embargo, deja una denuncia, y ninguna de las fuentes conocidas habla de uno que faltara aquella noche.\n\nEl silencio también pesa. Murray dijo que la luz no hizo ningún ruido, mientras que al Shackleton se lo oía a kilómetros de distancia. Un avión a poco más de un kilómetro, sobre el mar, se oye.\n\nLos ecos del radar parecen la prueba más fuerte, pero prueban poco. Aparecieron después de que la luz se apagara, mientras el barco la buscaba. El capitán dedujo que lo que flotaba se había hundido antes de que él llegara. Un radar de barco capta también las olas, y esos ecos van y vienen. Las boyas, las aves posadas en el agua o un pequeño pesquero dan señales parecidas. El mal tiempo que retrasó después al Thrift hace más probable un mar movido.\n\nUna bengala roja o una luz de señales arrastrada por el viento explicarían la falta de ruido, pero una bengala cae y se consume en un minuto o poco más, y no destella. Un faro o una boya vistos desde un barco que avanza parecen quedarse atrás, aunque un marino que conoce la costa rara vez los confunde. El viento tampoco ayuda. Esa tarde, más al sur, en Whitby, soplaba un temporal del norte; si en Aberdeen venía del mismo lado, habría empujado la luz en el sentido del barco, no hacia la popa. No consta que ninguna autoridad investigara estas posibilidades.\n\nEl artículo no dice cuánto tardó la luz en pasar. Entre el momento en que estuvo junto al barco y el punto donde se apagó hay unos cinco kilómetros. Sin el tiempo no se puede saber si iba a la velocidad de un avión o a la del viento.\n\nLa distancia y la altura son apreciaciones hechas de noche, sobre una luz sin forma. Lo que no depende de ellas es la reacción. Un capitán interrumpió su viaje durante casi tres horas, y dos botes y un avión salieron al mar porque él estaba seguro: «Algo cayó al agua, de eso no hay duda».",
+ "whyMatters_en": "The captain's first thought was what any sailor's would be: an aircraft in trouble. A flashing red light is an airplane's beacon, and one flying a few feet above the sea that suddenly goes out looks like a crash. That is why the lifeboats went out. A lost plane, however, leaves a missing-aircraft report, and none of the known sources speaks of one that night.\n\nThe silence also counts. Murray said the light made no noise at all, while the Shackleton could be heard miles away. A plane less than a mile off, over the sea, can be heard.\n\nThe radar echoes look like the strongest evidence, but they prove little. They appeared after the light went out, while the ship was looking for it. The captain concluded that whatever was floating had sunk before he got there. A ship's radar also picks up waves, and those echoes come and go. Buoys, birds sitting on the water or a small fishing boat give similar signals. The bad weather that later delayed the Thrift makes a rough sea more likely.\n\nA red flare, or a signal light carried by the wind, would explain the lack of noise, but a flare falls and burns out in about a minute, and it does not flash. A lighthouse or buoy seen from a moving ship seems to drop behind, though a sailor who knows the coast rarely mistakes one. The wind does not help either. That afternoon a northerly gale was blowing farther south, at Whitby; if it came from the same side at Aberdeen, it would have pushed the light the way the ship was going, not astern. There is no record of any authority looking into these possibilities.\n\nThe article does not say how long the light took to pass. Between the moment it was beside the ship and the point where it went out lie about three miles. Without the time, there is no telling whether it moved at the speed of a plane or of the wind.\n\nThe distance and height are estimates made at night of a light with no shape. What does not depend on them is the response. A captain broke off his voyage for nearly three hours, and two lifeboats and a plane went to sea because he was sure: \"something definitely fell into the water.\"",
+ "evidence": [
+  "The Northern Echo, 22 de noviembre de 1963, reproducido en Flying Saucer Review: el carbonero Thrift, frente a Girdle Ness, poco antes de las 18:00 del miércoles; cuatro tripulantes, entre ellos el capitán J. Murray.",
+  "El mismo artículo: una luz roja intermitente a menos de una milla por babor, de 15 a 30 pies sobre el mar; desaparece tres millas por la popa.",
+  "El mismo artículo: «two radar contacts on her screens», que se borran a un cuarto de milla; búsqueda de tres horas, hasta las 20:50.",
+  "El mismo artículo, palabras de Murray: «It made no noise at all, yet we could hear the Shackleton when it was miles away»; «something definitely fell into the water».",
+  "The Life-boat, marzo de 1964: el bote de Gourdon figura entre los llamados el 20 de noviembre de 1963, sin detalles; el de Aberdeen no aparece en esa lista. Ese día, a las 13:30, en Whitby, unos 300 km al sur, soplaba un temporal del norte con mar gruesa."
+ ],
+ "evidence_en": [
+  "The Northern Echo, November 22, 1963, reprinted in Flying Saucer Review: the collier Thrift, off Girdle Ness, shortly before 6 p.m. on Wednesday; four crew members, including Captain J. Murray.",
+  "Same article: a flashing red light less than a mile to port, 15 to 30 feet above the sea; it disappears three miles astern.",
+  "Same article: \"two radar contacts on her screens,\" which vanish at a quarter of a mile; a three-hour search, until 8:50 p.m.",
+  "Same article, in Murray's words: \"It made no noise at all, yet we could hear the Shackleton when it was miles away\"; \"something definitely fell into the water.\"",
+  "The Life-boat, March 1964: the Gourdon boat is listed among those called out on November 20, 1963, without details; Aberdeen's does not appear in that list. At 1:30 p.m. that day, at Whitby, about 185 miles to the south, there was a strong northerly gale with a rough sea."
+ ],
+ "sources": [
+  {
+   "name": "Flying Saucer Review, vol. 10, n.º 2 (marzo-abril de 1964), que reproduce The Northern Echo del 22 de noviembre de 1963",
+   "name_en": "Flying Saucer Review, vol. 10, no. 2 (March-April 1964), reprinting The Northern Echo of November 22, 1963",
+   "url": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/58.FSR.pdf",
+   "note": "Relato del capitán dos días después.",
+   "note_en": "The captain's account two days later."
+  },
+  {
+   "name": "The Life-boat, revista de la institución británica de salvamento marítimo, n.º 407, marzo de 1964",
+   "name_en": "The Life-boat, journal of the Royal National Lifeboat Institution, no. 407, March 1964",
+   "url": "https://rnliarchive.blob.core.windows.net/media/1414/0407.pdf",
+   "note": "Lista de salidas de noviembre de 1963, con la de Gourdon.",
+   "note_en": "List of launches for November 1963, including Gourdon's."
+  },
+  {
+   "name": "AARO, informe anual consolidado de 2024",
+   "name_en": "AARO, 2024 consolidated annual report",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base: qué resultaron ser los casos cerrados.",
+   "note_en": "Base rate: what the closed cases turned out to be."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente conocida propone una causa. El capitán creyó que algo había caído al mar, pero la búsqueda no encontró nada. Que falte una causa no prueba que no fuera ordinaria: la AARO, la oficina del Pentágono que estudia estos avisos, cerró 174 casos en su informe de 2024, todos como objetos corrientes.",
+  "en": "No known source proposes a cause. The captain believed something had fallen into the sea, but the search found nothing. The lack of a cause does not prove it was not an ordinary one: AARO, the Pentagon office that studies these reports, closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "The Northern Echo, 22 de noviembre de 1963 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+  "source_en": "The Northern Echo, November 22, 1963 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+  "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/girdle-ness-thrift-1963-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La luz roja que pasa a babor del carbonero",
+   "title_en": "Recreation · The red light passing to port of the coal ship",
+   "description": "El barco es otro carbonero de la época, el Croydon, según un cuadro; no se conoce una foto libre del Thrift.",
+   "description_en": "The ship is another coal carrier of the time, the Croydon, after a painting; no free photo of the Thrift is known.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Southby Bramwell (cuadro), Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Southby Bramwell (cuadro), Wikimedia Commons",
+   "license": "Dominio público",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:The_diesel_collier_Croydon_at_sea_RMG_BHC3273.tiff"
+  }
+ ]
+}

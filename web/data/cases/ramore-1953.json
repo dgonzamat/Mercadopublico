@@ -1,0 +1,94 @@
+{
+ "id": "ramore-1953",
+ "num": 1109,
+ "name": "Ramore · la Luna naranja y el hombre de dos cabezas",
+ "name_en": "Ramore · the orange moon and the two-headed man",
+ "seoTitle": "Ramore 1953: el hombre de dos cabezas del expediente",
+ "seoTitle_en": "Ramore 1953: the two-headed man in the Air Force file",
+ "seoDescription": "En junio de 1953, al menos diez personas de una estación de radar de Ontario vieron un óvalo naranja. Una juró haber hablado con un hombre de dos cabezas.",
+ "seoDescription_en": "In June 1953, at least ten people at an Ontario radar station saw an orange oval. One swore he had talked with a two-headed man.",
+ "year_start": 1953,
+ "country": "CA",
+ "country_name": "Canadá",
+ "flag": "🇨🇦",
+ "location": {
+  "lat": 48.44,
+  "lng": -80.25,
+  "place": "Estación de radar de Ramore, Ontario, Canadá",
+  "place_en": "Ramore radar station, Ontario, Canada",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "astronomico",
+ "objectDetail": "luna",
+ "posterior": {
+  "mundano_natural": 0.94,
+  "humana_clasificada": 0.01,
+  "adversaria": 0,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.05
+ },
+ "probability": 5,
+ "summary": "La noche del 30 de junio de 1953, al menos diez personas de una estación de radar estadounidense en Ramore, Ontario, vieron un óvalo naranja en el cielo durante unos veinte minutos. Un soldado declaró bajo juramento que de él había bajado un hombre de dos cabezas, que hablaba inglés y decía venir de más allá de Plutón. Nadie más vio puertas ni personas. La Luna acababa de salir entre nubes rotas por el este-sureste; unos testigos situaron el objeto al este y otros al nordeste. Dos testigos concluyeron que eso era lo que habían visto, otros lo negaron y la fuerza aérea de Estados Unidos cerró el caso como la Luna.",
+ "summary_en": "On the night of June 30, 1953, at least ten people at a U.S. radar station in Ramore, Ontario, saw an orange oval in the sky for about 20 minutes. One airman swore under oath that a two-headed man had stepped down from it, spoke English and said he came from beyond Pluto. No one else saw doors or people. The moon had just risen behind broken clouds in the east-southeast; some witnesses placed the object to the east, others to the northeast. Two witnesses concluded that this was what they had seen, others denied it, and the U.S. Air Force closed the case as the moon.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "Estados Unidos tenía en Ramore, en el norte de Ontario, una de sus estaciones de radar contra un posible ataque soviético. La noche del 30 de junio de 1953, el radar se apagó por una avería en el generador. Hacia las 23:45, el soldado Dean McDonald salió a revisarlo y vio en el cielo, al norte, una línea delgada y luminosa. La línea se movió hacia el sureste mientras crecía hacia arriba, hasta parecer un huevo naranja. Allí se quedó quieta, y al final volvió hacia el norte y se deslizó entre las nubes.\n\nMcDonald avisó a otros dos. Uno de ellos, el soldado Smith, salió de la sala de teletipos y declaró después algo muy distinto. El óvalo flotaba a unos cinco metros del suelo, con una mancha oscura y una puerta. «La puerta se abrió y salió un hombre con dos cabezas», dice su declaración jurada. Una parecía joven y la otra vieja. Medía poco más de un metro, llevaba pantalones cortos y hablaba inglés por una sola boca. De la conversación, Smith solo recordaba que venían de más allá de Plutón.\n\nSmith llamó por teléfono a las viviendas de la estación, a unos cinco kilómetros, gritando que dieran la alarma. Al menos siete personas salieron a mirar y vieron algo naranja y ovalado. Entre ellas había dos dentistas militares, un empleado de una compañía eléctrica canadiense y un instructor técnico de la empresa Philco.\n\nEl instructor contó la noche con humor. Salió descalzo y vio un disco brillante del tamaño de un barreño que parecía alejarse. Cuando desapareció, se quedó mirando el mismo punto. Allí surgió un resplandor que fue creciendo hasta que comprendió que era la Luna.\n\nEl capitán Louis Savino reunió diez declaraciones y firmó su informe el 4 de julio. Anotó que a Smith lo habían hallado en estado de conmoción e histeria, que había bebido algo de cerveza esa tarde o esa noche y que no hubo un médico para examinarlo. También escribió que la Luna explicaba la forma del objeto, pero no todo: dos testigos decían haber visto la Luna y el objeto a la vez.",
+ "whatHappened_en": "At Ramore, in northern Ontario, the United States had one of its radar stations guarding against a possible Soviet attack. On the night of June 30, 1953, the radar went off because of a generator failure. At about 11:45 p.m., Airman Dean McDonald went out to check it and saw a thin, glowing line in the sky to the north. The line moved southeast as it grew upward, until it looked like an orange egg. It hovered there, then headed back north and slid into the clouds.\n\nMcDonald alerted two others. One of them, Airman Smith, came out of the teletype room and later stated something very different. The oval hovered about 15 feet off the ground, with a dark spot and a door. \"The door on lower part opened and a man with two heads stepped out,\" his affidavit says. One looked young and the other old. He stood about four feet tall, wore shorts and spoke English from only one mouth. Of the conversation, Smith recalled only that they came from beyond Pluto.\n\nSmith phoned the station's living quarters, about three miles away, screaming for them to sound an alert. At least seven people went out to look and saw something orange and oval. Among them were two Air Force dentists, an employee of a Canadian electrical company and a technical instructor from the Philco company.\n\nThe instructor told the story with humor. He ran out barefoot and saw a glowing disk the size of a dishpan that seemed to be moving away. When it disappeared, he kept looking at the same spot. A glow appeared there and grew until he realized it was the moon.\n\nCaptain Louis Savino gathered ten statements and signed his report on July 4. He noted that Smith had been found in a state of shock and hysteria, that he had drunk some beer that afternoon or evening and that no medical officer was available to examine him. He also wrote that the moon explained the object's shape but not everything: two witnesses said they had seen the moon and the object at the same time.",
+ "whyMatters": "La hora apunta a la Luna, y también la dirección que dieron varios testigos, aunque otros señalaron el nordeste. Según un cálculo hecho para este caso con las coordenadas de Ramore, salió a las 23:37 por el este-sureste, ocho minutos antes del primer aviso, y estaba iluminada en un 80 por ciento. A esa altura se ve naranja y aplastada, y con esa fase tiene forma de huevo. El borde que asoma primero detrás de una nube parece una línea, y crece a medida que la nube se aparta. Eso se parece mucho a lo que contó McDonald, salvo que él situó la línea al norte.\n\nEl movimiento fue, para el instructor de Philco, una ilusión creada por las nubes, que iban de oeste a este. Savino, en cambio, creía que no encajaba con la Luna. Al mirar un astro entre nubes que corren, el ojo suele atribuirle a él el desplazamiento.\n\nQuedan los testigos que negaron que fuera la Luna. Los dos dentistas firmaron certificados al día siguiente, y ambos afirmaron que habían visto la Luna al sur al mismo tiempo que el objeto. A esa hora la Luna no podía estar al sur: el cálculo la sitúa al este-sureste durante toda la observación. O los dos se equivocaron de dirección, o vieron dos claros entre las nubes. El sargento John Brudny razonó de otro modo. Dijo que antes de media hora vio la Luna al sur y muy por encima del horizonte, y le pareció imposible que hubiera recorrido tanto. El cálculo no le da la razón: a esa hora seguía baja y al este-sureste.\n\nEl relato de Smith no cuenta con ningún apoyo. McDonald, que lo llamó para que mirara, no vio puertas, ni ventanas, ni personas. Savino escribió que no había prueba que desmintiera la fiabilidad del grupo, aunque la observación de Smith le parecía «muy inusual».\n\nEl episodio se hizo conocido en una versión deformada. En el expediente hay un recorte de un artículo de Edward Ruppelt, el oficial que había dirigido la investigación de ovnis de la fuerza aérea. Allí el visitante pide un vaso de agua, y el oficial de inteligencia de la estación encuentra dos cajas de botellas de cerveza vacías y avisa de que hubo sanciones. El informe original no menciona ni el agua, ni las cajas, ni el castigo. Solo dice que varios habían bebido algo de cerveza, y que otros no habían probado el alcohol.",
+ "whyMatters_en": "The time points to the moon, and so does the direction several witnesses gave, although others pointed northeast. According to a calculation made for this case from Ramore's coordinates, it rose at 11:37 p.m. in the east-southeast, eight minutes before the first alert, and was 80 percent lit. That low it looks orange and flattened, and in that phase it is egg-shaped. The edge that first shows from behind a cloud looks like a line, and it grows as the cloud moves away. That is close to what McDonald described, except that he placed the line to the north.\n\nThe Philco instructor put the movement down to an illusion created by the clouds, which were moving from west to east. Savino, however, thought it did not fit the moon. When people watch a body in the sky through racing clouds, the eye tends to assign the motion to it.\n\nThat leaves the witnesses who denied it was the moon. The two dentists signed certificates the next day, and both said they had seen the moon to the south at the same time as the object. At that hour the moon could not have been to the south: the calculation puts it in the east-southeast throughout the sighting. Either they both had the direction wrong or they saw two gaps in the clouds. Sergeant John Brudny reasoned differently. He said that within half an hour he saw the moon to the south and far above the horizon, and he did not think it could have traveled that far. The calculation does not bear him out: at that time it was still low in the east-southeast.\n\nSmith's account has no support. McDonald, who called him out to look, saw no doors, no windows and no people. Savino wrote that there was no evidence disproving the reliability of the group as a whole, although he found Smith's observation \"quite unusual.\"\n\nThe episode became known in a distorted version. The file holds a clipping of an article by Edward Ruppelt, the officer who had run the Air Force's UFO investigation. In it the visitor asks for a drink of water, and the station's intelligence officer finds two cases of empty beer bottles and reports that disciplinary action was taken. The original report mentions neither the water, nor the cases, nor the punishment. It says only that several had drunk some beer, and that others had touched no alcohol.",
+ "evidence": [
+  "Informe de inteligencia AF 112 n.º 53-2, capitán Louis J. Savino, 4 de julio de 1953: al menos diez personas, unas 23:45, veinte minutos; radar parado por avería del generador; «all but one person reported no doors, no windows, no people».",
+  "Declaración jurada del soldado James L. Smith, 2 de julio de 1953: «a man with two heads stepped out»; «they came from beyond Pluto».",
+  "Declaración del soldado Dean F. McDonald: una línea delgada y luminosa al norte que fue creciendo en vertical hasta tomar forma de huevo; la Luna no estaba visible. El sargento Theodore Poutinen, que vio el objeto al nornordeste, declaró que no se parecía a la Luna al salir.",
+  "Declaración del instructor técnico de Philco, con el nombre tachado: «After several minutes I realized it was the moon».",
+  "El informe de Savino: la Luna explica la forma, pero choca con dos testigos que dijeron haber visto a la vez la Luna y el objeto y con el movimiento descrito. Añade que no había tráfico aéreo en la zona y que era el segundo aviso de ese tipo en la unidad.",
+  "Según un cálculo hecho con las coordenadas de Ramore: la Luna salió a las 23:37, estaba a 1 grado de altura a las 23:45 y a 7 grados a las 0:30, siempre al este-sureste.",
+  "Ficha del Proyecto Blue Book: «Astronomical (MOON)»; el resumen técnico decía «Possibly astronomical»."
+ ],
+ "evidence_en": [
+  "Intelligence report AF 112 no. 53-2, Captain Louis J. Savino, July 4, 1953: at least ten people, about 11:45 p.m., 20 minutes; radar down because of a generator failure; \"all but one person reported no doors, no windows, no people.\"",
+  "Affidavit of Airman James L. Smith, July 2, 1953: \"a man with two heads stepped out\"; \"they came from beyond Pluto.\"",
+  "Statement of Airman Dean F. McDonald: a thin glowing line to the north that grew vertically until it was egg-shaped; the moon was not visible. Sergeant Theodore Poutinen, who saw the object to the north-northeast, said it did not resemble the moon rising.",
+  "Statement of the Philco technical instructor, name blacked out: \"finally after several minutes I realized it was the moon.\"",
+  "Savino's report: the moon explains the shape but conflicts with two witnesses who said they saw the moon and the object at once, and with the movement described. It adds that there was no air traffic in the area and that this was the unit's second such sighting.",
+  "By a calculation from Ramore's coordinates: the moon rose at 11:37 p.m., stood 1 degree high at 11:45 p.m. and 7 degrees at 12:30 a.m., always in the east-southeast.",
+  "Project Blue Book card: \"Astronomical (MOON)\"; the technical summary said \"Possibly astronomical.\""
+ ],
+ "sources": [
+  {
+   "name": "Proyecto Blue Book, expediente de Ramore, Ontario, 30 de junio de 1953 (17 páginas)",
+   "name_en": "Project Blue Book, file on Ramore, Ontario, June 30, 1953 (17 pages)",
+   "url": "https://archive.org/details/1953-06-6385545-Ramore-Ontario-Canada",
+   "note": "Informe de Savino, diez declaraciones, teletipo, ficha y recorte del artículo de Ruppelt.",
+   "note_en": "Savino's report, ten statements, the teletype message, the record card and a clipping of Ruppelt's article."
+  }
+ ],
+ "classBasis": {
+  "es": "La ficha del Proyecto Blue Book dice «Astronomical (MOON)», y el instructor de Philco llegó a la misma conclusión desde el lugar. La Luna había salido minutos antes, casi llena, entre nubes rotas. En contra hay varias declaraciones: dos testigos dijeron haber visto la Luna aparte. El relato de los seres de dos cabezas es de una sola persona, hallada en estado de conmoción.",
+  "en": "The Project Blue Book card says \"Astronomical (MOON),\" and the Philco instructor reached the same conclusion on the spot. The moon had risen minutes earlier, nearly full, behind broken clouds. Against it are several statements: two witnesses said they saw the moon separately. The account of two-headed beings comes from one person, found in a state of shock.",
+  "source": "Proyecto Blue Book, expediente de Ramore (30 de junio de 1953), ficha y declaraciones",
+  "source_en": "Project Blue Book, Ramore file (June 30, 1953), record card and statements",
+  "url": "https://archive.org/details/1953-06-6385545-Ramore-Ontario-Canada"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/ramore-1953-portada.jpg",
+   "type": "image",
+   "title": "La declaración jurada sobre el hombre de dos cabezas",
+   "title_en": "The affidavit about the two-headed man",
+   "description": "En inglés, 2 de julio de 1953. Se omiten la firma y el número de servicio.",
+   "description_en": "July 2, 1953. The signature and service number are left out.",
+   "source": "Proyecto Blue Book (NARA), vía archive.org",
+   "source_en": "Project Blue Book (NARA), via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1953-06-6385545-Ramore-Ontario-Canada"
+  }
+ ]
+}

@@ -518,6 +518,10 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "essen-1943": "el relato está en revistas de BUFORA y del ACUFO, con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
+  "gesten-1957": "el dibujo y el relato están en revistas con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
+  "matosinhos-1965": "las fuentes son prensa y revistas con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
+  "backsjon-1999": "las fotos de la búsqueda y los dibujos de los testigos son de UFO-Sverige o de prensa, con derechos (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
   "nemuro-radar-1978": "la única fuente es una nota de IUR, con derechos y sin imagen; no se conoce foto de la pantalla (docs/registros.md, Asia y Yemen, 2 ene 2027)",
   "korat-1954": "el relato está en un boletín privado de 1955, sin licencia comprobada y sin imagen (docs/registros.md, Asia y Yemen, 2 ene 2027)",
   "al-mukalla-1974": "la única fuente es la traducción de FSR, con derechos; no se conoce foto del lugar ni de las huellas (docs/registros.md, Asia y Yemen, 2 ene 2027)",
@@ -528,6 +532,14 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "lago-qarun-1977": "la página de International UFO Reporter tiene derechos y no se conoce foto del suceso (docs/registros.md, tanda 47, 2 ene 2027)",
   "chortiatis-1981": "no se conoce foto libre de las luces ni facsímil de los diarios griegos (docs/registros.md, tanda 47, 2 ene 2027)",
   "maiquetia-1976": "el recorte de Mayoría solo está en un servicio de recortes con derechos (docs/registros.md, tanda 47, 2 ene 2027)",
+  "goose-bay-2016": "la bitácora militar está en la web de CTV, con derechos, y el registro civil es texto sin imagen (docs/registros.md, tanda 48, 2 ene 2027)",
+  "columbia-britanica-2016": "la bitácora militar está en la web de Motherboard, con derechos, y el registro civil es texto sin imagen (docs/registros.md, tanda 48, 2 ene 2027)",
+  "lago-ontario-2016": "no se conoce foto del objeto (docs/registros.md, tanda 48, 2 ene 2027)",
+  "fort-macleod-1956": "la diapositiva de Childerhose tiene derechos (docs/registros.md, tanda 48, 2 ene 2027)",
+  "thunder-bay-737-1987": "no se conoce foto de la pantalla (docs/registros.md, tanda 48, 2 ene 2027)",
+  "leicestershire-1978": "las fotos y la película son de particulares y los recortes tienen derechos (docs/registros.md, tanda 48, 2 ene 2027)",
+  "girdle-ness-thrift-1963": "no se conoce foto libre del Thrift ni de la búsqueda (docs/registros.md, tanda 48, 2 ene 2027)",
+  "silpho-1957": "las fotos del objeto y de los restos tienen derechos (docs/registros.md, tanda 48, 2 ene 2027)",
   "punta-medanos-1963": "el informe naval solo se conoce como texto extraído y no hay foto del objeto (docs/registros.md, tanda 49, 2 ene 2027)",
   "chascomus-teletransportacion-1968": "el afiche y las revistas de 1968 tienen derechos y el suceso no existió (docs/registros.md, tanda 49, 2 ene 2027)",
   "villa-carlos-paz-1968": "los dibujos de Flying Saucer Review tienen derechos; no se conoce foto (docs/registros.md, tanda 49, 2 ene 2027)",
