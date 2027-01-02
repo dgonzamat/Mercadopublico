@@ -20,7 +20,9 @@
  },
  "tier": "A",
  "epistemicStatus": "documented",
- "mundanoType": "sin_propuesta",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "avion",
  "posterior": {
   "mundano_natural": 0.56,
   "humana_clasificada": 0.2,
@@ -104,10 +106,10 @@
   }
  ],
  "classBasis": {
-  "es": "Ninguna fuente lo identifica ni propone con pruebas una causa. The War Zone recoge las ideas del contrabandista y del avión militar secreto, y ve problemas en las dos. Los pilotos describieron un avión blanco y grande, a la altura y casi a la velocidad de los de línea, sin transpondedor. No hubo radar mientras lo veían. La tasa base apunta a causas corrientes: la AARO cerró 174 casos en su informe de 2024, todos como objetos convencionales, aunque muchos otros siguen sin resolver. Un vuelo militar propio sigue siendo posible.",
-  "en": "No source identifies it or offers a cause with evidence. The War Zone reports the ideas of a smuggler and a secret military plane, and sees problems with both. The pilots described a large white airplane, at the height and close to the speed of airliners, with no transponder. There was no radar contact while they had it in sight. The base rate points to ordinary causes: AARO closed 174 cases in its 2024 report, all as ordinary objects, though many others remain unresolved. A U.S. military flight remains possible.",
-  "source": "The War Zone (nov 2017 y feb 2018) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
-  "source_en": "The War Zone (Nov 2017 and Feb 2018) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate"
+  "es": "No se sabe de quién era, pero los pilotos que lo vieron describieron un avión: blanco y grande, a la altura de los de línea y algo más rápido que un Boeing 737. El mando de defensa aérea NORAD también habló de un «avión blanco». Quedan sin explicar la falta de transpondedor, que el radar no lo mostrara mientras los pilotos lo veían, el giro brusco y la gran velocidad que describieron los controladores de Oakland al principio, y que los F-15 no lo encontraran. The War Zone recoge dos ideas sobre su dueño, un contrabandista y un aparato militar secreto, y ve problemas en las dos. Un vuelo militar propio sigue siendo posible.",
+  "en": "No one knows whose it was, but the pilots who saw it described an airplane: white and large, at airliner height and somewhat faster than a Boeing 737. The air defense command NORAD also spoke of a \"white aircraft.\" Still unexplained are the missing transponder, the lack of radar contact while the pilots had it in sight, the abrupt turn and high speed that Oakland controllers described at the start, and the F-15s' failure to find it. The War Zone reports two ideas about its owner, a smuggler and a secret military aircraft, and sees problems with both. A U.S. military flight remains possible.",
+  "source": "The War Zone (nov 2017 y feb 2018)",
+  "source_en": "The War Zone (Nov 2017 and Feb 2018)"
  },
- "evidenceReviewed": "2026-12-31"
+ "evidenceReviewed": "2027-01-02"
 }
