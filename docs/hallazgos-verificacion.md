@@ -3314,6 +3314,90 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | san-benedetto-1978 | atribución | La idea de la bengala la da un artículo de 2019, no la tripulación | no |
 | san-benedetto-1978 | omisión | Hay dos versiones de lo que hicieron las luces de Pallesca | no |
 | san-benedetto-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| goose-bay-2016 | atribución | El título unía los tres avisos a una luz giratoria; Lufthansa solo vio «algo» | no |
+| goose-bay-2016 | ausencia | «Ninguna fuerza aérea reconoció tener un avión allí» pasó a forma impersonal | no |
+| goose-bay-2016 | omisión | El registro oficial advierte que sus datos son preliminares | no |
+| goose-bay-2016 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| columbia-britanica-2016 | cifra/hora | El Sol se había puesto una hora antes, no «hacía poco» | no |
+| columbia-britanica-2016 | ausencia | Que nadie entrevistara a la tripulación vale solo para los documentos publicados | no |
+| columbia-britanica-2016 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lago-ontario-2016 | omisión | Unos correos que leyó CTV dicen que un radar militar pudo captar el objeto | no |
+| lago-ontario-2016 | ausencia | «Nadie recogió restos» pasó a forma impersonal | no |
+| lago-ontario-2016 | cifra/hora | Porter habló ese mismo día, no esa misma mañana; la autonomía de los drones no tenía fuente | no |
+| lago-ontario-2016 | clasificación | La causa ordinaria bajó de 0,92 a 0,88 por ser el globo una propuesta débil | no |
+| lago-ontario-2016 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| fort-macleod-1956 | atribución | Maccabee descartó el falso sol y el lago; el plasma solo le pareció difícil de sostener | no |
+| fort-macleod-1956 | cifra/hora | A las 19:20 el Sol estaba a unos 10 grados, no a veinte minutos de ponerse | no |
+| fort-macleod-1956 | cifra/hora | La luz duró al menos 45 segundos, no 45 segundos | no |
+| fort-macleod-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ramore-1953 | omisión | Los dos dentistas, no uno, dijeron ver la Luna aparte | no |
+| ramore-1953 | atribución | En el artículo de Ruppelt las cajas eran de botellas vacías y las halló el oficial de inteligencia | no |
+| ramore-1953 | omisión | Varios testigos señalaron el nordeste, no el este-sureste | no |
+| ramore-1953 | atribución | La ilusión por las nubes la propone el instructor; el capitán Savino no la aceptó | no |
+| ramore-1953 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| thunder-bay-737-1987 | atribución | La velocidad la dan las fuentes, no la pantalla | no |
+| thunder-bay-737-1987 | atribución | El caso no depende solo de la revista: el comandante habló con la prensa local | no |
+| thunder-bay-737-1987 | cifra/hora | El 6 de mayo puede ser la fecha del vuelo o la del diario | no |
+| thunder-bay-737-1987 | ausencia | El alcance de la pantalla no consta | no |
+| thunder-bay-737-1987 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| anglia-oriental-1984 | cifra/hora | La pista 27 se aproxima hacia el oeste, casi contra el viento: el globo encaja peor de lo escrito | no |
+| anglia-oriental-1984 | atribución | La frase de «caso creíble» es de David Clarke en AP, no de la prensa | no |
+| anglia-oriental-1984 | omisión | Los otros dos controladores dijeron primero al jefe que se equivocaba | no |
+| anglia-oriental-1984 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| leicestershire-1978 | omisión | Existe un informe local con 67 avisos, tres fotos y una película; la ficha se reescribió con él | no |
+| leicestershire-1978 | ausencia | Se negaban pruebas y respuestas del aeropuerto que el informe recoge | no |
+| leicestershire-1978 | atribución | Las luces perdían y ganaban intensidad; no bajaban y subían | no |
+| leicestershire-1978 | tier | B a A: decenas de testigos independientes y prensa con nombres a los dos días | no |
+| leicestershire-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| girdle-ness-thrift-1963 | cifra/hora | Flying Saucer Review lo publicó en marzo-abril de 1964, no en enero-febrero | no |
+| girdle-ness-thrift-1963 | cifra/hora | El capitán buscó casi tres horas; las ocho de retraso incluyen el mal tiempo | no |
+| girdle-ness-thrift-1963 | omisión | El viento del norte haría improbable una luz arrastrada hacia la popa | no |
+| girdle-ness-thrift-1963 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| silpho-1957 | omisión | La cubierta tenía un trozo fundido de metal y plástico | no |
+| silpho-1957 | atribución | Las altas temperaturas las descartó un metalúrgico, no el laboratorio de Manchester | no |
+| silpho-1957 | ausencia | «La única parte cuyo paradero se conoce» pasó a forma impersonal | no |
+| silpho-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| haselbach-1950 | atribución | ALTA: la declaración jurada solo se conoce por la prensa; el expediente de Blue Book no guarda copia | no |
+| haselbach-1950 | cifra/hora | La edad y los hijos de Linke venían de la prensa: tenía 49 años recién cumplidos y cuatro hijos en 1950 | no |
+| haselbach-1950 | omisión | Bloecher cuenta el viaje al revés y 25 minutos de observación; «sartén» era un calentador de cama | no |
+| haselbach-1950 | atribución | El parecido con Spitzbergen lo notó antes Loren Gross; Bloecher lo dio por auténtico, no solo por sincero | no |
+| haselbach-1950 | atribución | Lo dicho por Kevin Randle no tenía su fuente en la lista | no |
+| haselbach-1950 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| essen-1943 | atribución | ALTA: Cockcroft era piloto con nivel de instructor enviado a observar una técnica, no un alumno | no |
+| essen-1943 | atribución | Los reflectores y el humo no estaban en la carta | no |
+| essen-1943 | omisión | Dudaba del número de aberturas y de si había otra fila; un Ju 88 los atacó | no |
+| essen-1943 | cifra/hora | La fecha de la incursión, del 27 al 28 de mayo, no tenía fuente en la lista | no |
+| essen-1943 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ramstein-1962 | ausencia | ALTA: «el radar no aportó datos»: el mensaje no menciona ningún radar | no |
+| ramstein-1962 | atribución | ALTA: Lowery comparó el tamaño con el de un misil, no con el de un dardo | no |
+| ramstein-1962 | atribución | La tarjeta dice que debió comprobarse en la base, no que nadie lo comprobara | no |
+| ramstein-1962 | atribución | La tarjeta descarta también los misiles guiados por radar | no |
+| ramstein-1962 | cifra/hora | «Al mediodía» eran las 13:35 | no |
+| ramstein-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gesten-1957 | omisión | ALTA: Flying Saucer Review habla de seres dentro del objeto de Jordrup | no |
+| gesten-1957 | atribución | ALTA: el cruce del camino y la posible parada solo están en una de las dos versiones | no |
+| gesten-1957 | cifra/hora | El 21 de noviembre fue jueves, y choca con «no habló hasta el jueves» | no |
+| gesten-1957 | atribución | «Poco común entre los avisos daneses» no lo decía ninguna fuente | no |
+| gesten-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bergen-1959 | cifra/hora | «Cinco veces en media hora»: la noticia no da la duración total | no |
+| bergen-1959 | atribución | El apellido tomado del lugar era una suposición | no |
+| bergen-1959 | cifra/hora | Un paso de satélite por lo alto dura unos siete minutos; los rumbos del Sputnik 3 estaban mal dichos | no |
+| bergen-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| matosinhos-1965 | omisión | La testigo dijo que venía del mar, pero señaló al noreste, cerca de donde brillaba Júpiter | no |
+| matosinhos-1965 | omisión | En la versión de Associated Press el objeto está a bastante altura, no sobre los árboles | no |
+| matosinhos-1965 | atribución | La radio hizo un ruido fuerte, no un zumbido; la testigo se impresionó, no se asustó | no |
+| matosinhos-1965 | atribución | Ninguna fuente dice que la coincidencia con las Azores causara la difusión | no |
+| matosinhos-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| norrtalje-1960 | atribución | ALTA: las fotos conocidas se describen como manchas y discos con cúpula, no como puntos de luz | no |
+| norrtalje-1960 | atribución | «Muchos aficionados» buscando el satélite: ninguna fuente lo dice | no |
+| norrtalje-1960 | omisión | Esa noche seguían en órbita el Sputnik 3 y el Discoverer 8 | no |
+| norrtalje-1960 | atribución | «1960 Alpha» no consta como nombre provisional | no |
+| norrtalje-1960 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| backsjon-1999 | atribución | ALTA: Jansson confirmó las entrevistas y la búsqueda, no las versiones falsas | no |
+| backsjon-1999 | omisión | El testigo que cruzó en bote, la aerolínea que dudaba del hielo y el fondo que pudo ocultar el objeto | no |
+| backsjon-1999 | atribución | El blanco de ejercicios perdido no lo propone ninguna fuente | no |
+| backsjon-1999 | cifra/hora | La búsqueda empieza el 12 o el 13 de septiembre según la fuente | no |
+| backsjon-1999 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | hallett-1962 | omisión | MEDIA: los analistas de Blue Book echaban en falta la ruptura y los tonos rojos de una reentrada | no |
 | hallett-1962 | atribución | Sparks sugirió la reentrada y Molczan la incluye en una lista; la ficha decía «identifican» | no |
 | hallett-1962 | ausencia | «No tenía cómo saberlo»: un mensaje de junio de 1962 había desclasificado la correspondencia sobre el satélite | no |
