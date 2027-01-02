@@ -3228,3 +3228,28 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | cheliabinsk-l29-1989 | omisión | ALTA: Haines cambió de opinión sobre las microondas entre un artículo y otro | no |
 | cheliabinsk-l29-1989 | atribución | Ninguna fuente da horas de vuelo; solo años de experiencia | no |
 | murmansk-globo-1990 | visual | El orquestador preparó una recreación y E53 la frenó: había documento de la CIA; abre con un recorte de su relato | sí |
+| barbados-1984 | atribución | ALTA: «nadie vio los objetos, según el cable»; el cable no dice nada sobre testigos a simple vista | no |
+| barbados-1984 | cifra/hora | ALTA: «rumbo y velocidad coherentes durante dos horas»; el cable da la velocidad solo al principio y el grupo se divide | no |
+| barbados-1984 | atribución | El rechazo de las hipótesis es del primer ministro y del jefe del Estado Mayor; Keaney defendió lo que vio en el radar | no |
+| barbados-1984 | clasificación | La lectura de las estelas como efecto del radar era una inferencia dada como conclusión | no |
+| barbados-1984 | omisión | Un lector del blog dijo en 2011 haber visto luces; también había un portaaviones francés en la región | no |
+| la-paz-illimani-1973 | atribución | La confusión entre F-86 y F-100 por el nombre es una posibilidad, no un hecho | no |
+| la-paz-illimani-1973 | cifra/hora | Altura de Venus: entre 39 y 65 grados según la hora | no |
+| lago-qarun-1977 | omisión | ALTA: el GCAT anota tres caídas el 7 de marzo, no dos, y las dos etapas iban casi hacia el este | no |
+| lago-qarun-1977 | cifra/hora | La página impresa de IUR es la 2, no la 3; el punto del mapa estaba a 55 km del lago y no a 100 | no |
+| chortiatis-1981 | omisión | ALTA: algunos vecinos pensaron en un truco turco, ruso o estadounidense, y la ficha decía que solo hubo una explicación | no |
+| chortiatis-1981 | atribución | ALTA: el resumen decía que la policía no halló nada; varias patrullas dijeron ver las luces | no |
+| chortiatis-1981 | atribución | El título unía los ecos del radar y las luces, que la revista pide no dar por el mismo objeto | no |
+| chortiatis-1981 | cifra/hora | Édessa está a unos 90 km de la base, no a 75 | no |
+| lituania-vuelo-831-1976 | atribución | La fuente está tachada: no consta que fuera una persona ni cuándo se recogió el relato | no |
+| lituania-vuelo-831-1976 | omisión | El informe no da el huso; con la hora de Londres el Sol ya se había puesto | no |
+| maiquetia-1976 | atribución | El X-15 no desmiente a los expertos: la nota habla de lo que volaba en 1976 | no |
+| maiquetia-1976 | atribución | El Nacional solo se conoce a través de la agencia DPA, y el resumen no lo decía | no |
+| maiquetia-1976 | ausencia | La falta de estampido no prueba nada sin la altura, que el despacho no da | no |
+| maiquetia-1976 | cifra/hora | 5.000 km/h son casi 1,4 km por segundo; el servicio de recortes es un número doble, abril y mayo | no |
+| barbados-1984 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| la-paz-illimani-1973 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lago-qarun-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| chortiatis-1981 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| lituania-vuelo-831-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| maiquetia-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

@@ -1,0 +1,107 @@
+{
+  "id": "lituania-vuelo-831-1976",
+  "num": 1088,
+  "name": "Lituania · una luz cegadora junto al vuelo de Moscú a Londres",
+  "name_en": "Lithuania · a blinding light beside the Moscow-London flight",
+  "seoTitle": "Lituania 1976: la luz cegadora del vuelo 831",
+  "seoTitle_en": "Lithuania 1976: the blinding light of Flight 831",
+  "seoDescription": "El 10 de septiembre de 1976, desde un avión británico sobre la Lituania soviética se vio una luz inmóvil y cegadora. La CIA recogió el relato en un informe.",
+  "seoDescription_en": "On September 10, 1976, a motionless, blinding light was seen from a British airliner over Soviet Lithuania. The CIA recorded the account in a report.",
+  "year_start": 1976,
+  "country": "LT",
+  "country_name": "Lituania",
+  "flag": "🇱🇹",
+  "location": {
+    "lat": 55.2,
+    "lng": 23.9,
+    "place": "En vuelo sobre Lituania, entonces soviética (punto no precisado)",
+    "place_en": "In flight over Lithuania, then Soviet (exact point not given)",
+    "precision": "none",
+    "region": {
+      "name": "Lituania",
+      "name_en": "Lithuania",
+      "areas": [
+        "Lithuania"
+      ]
+    }
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.7,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.12,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.02,
+    "indet": 0.12
+  },
+  "probability": 15,
+  "summary": "El 10 de septiembre de 1976, entre las seis y las siete de la tarde, desde el vuelo británico 831, de Moscú a Londres, se vio una luz inmóvil y cegadora sobre la Lituania soviética. Estaba a la derecha del avión, más abajo, e iluminaba por entero la capa de nubes. El piloto dijo por los altavoces que había preguntado a las autoridades soviéticas qué era. No la identificaron y le dieron a entender que no hiciera preguntas. La luz quedó atrás al cabo de 10 o 15 minutos. La CIA recogió el relato en un informe de noviembre de ese año.",
+  "summary_en": "Between six and seven in the evening on September 10, 1976, a motionless, blinding light was seen from British Flight 831, from Moscow to London, over Soviet Lithuania. It was to the right of the plane, lower down, and it lit up the entire cloud layer. The pilot said over the intercom that he had asked the Soviet authorities what it was. They did not identify it and suggested he should not ask questions. The light fell behind after 10 to 15 minutes. The CIA recorded the account in a report that November.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/lituania-vuelo-831-1976-portada.jpg",
+      "type": "image",
+      "title": "El relato del vuelo 831 en el informe de la CIA",
+      "title_en": "The account of Flight 831 in the CIA report",
+      "description": "En inglés: una luz inmóvil y cegadora, parecida a una lámpara de sodio, que iluminaba las nubes; los soviéticos no la identificaron.",
+      "description_en": "A stationary, blinding light like a sodium vapor lamp that lit up the clouds; the Soviets did not identify it.",
+      "source": "CIA, informe 00-E-324/33601-76, 18 de noviembre de 1976",
+      "source_en": "CIA, report 00-E-324/33601-76, November 18, 1976",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/CIAUFO/AerialObservationOfIntenseSourceOfLightDoc_0005515703.pdf"
+    }
+  ],
+  "whatHappened": "El 10 de septiembre de 1976, un avión de pasajeros británico cubría el vuelo 831 de Moscú a Londres. Entre las 18:00 y las 19:00 volaba a unos 33.000 pies (unos 10.000 metros) y parecía haber cruzado ya el límite de Lituania, entonces una de las repúblicas de la Unión Soviética. A la derecha del avión apareció una luz.\n\nEra una sola fuente, inmóvil y de intensidad constante. Quien la describió calculó que estaba a entre 10 y 15 millas (16 a 24 km) de la ruta y unos 5.000 o 6.000 pies (1.500 a 1.800 metros) por debajo del avión, algo por encima de una capa de nubes. Se parecía a una lámpara de vapor de sodio, de las que se usan en las calles y dan una luz amarillenta. Era tan fuerte que no se podía mirar directamente, e iluminaba por completo la parte de arriba de las nubes, que resplandecían.\n\nAl piloto le llamó tanto la atención que habló por el sistema de altavoces del avión. Dijo que la luz le preocupaba un poco y que había pedido a las autoridades soviéticas que la identificaran. La respuesta fue que no la identificaban, con la sugerencia de que no hiciera preguntas.\n\nLa luz siguió a la vista entre 10 y 15 minutos, hasta que el avión la dejó atrás.\n\nEl relato está en un informe de la CIA de una página, distribuido el 18 de noviembre de 1976, más de dos meses después. Lo preparó la división que recogía información de personas dentro de Estados Unidos. Lleva impreso el aviso de que es información sin evaluar. El recuadro que describe a la fuente está tachado, de modo que no se sabe quién era ni si viajaba como pasajero.",
+  "whatHappened_en": "On September 10, 1976, a British airliner was operating Flight 831 from Moscow to London. Between 6:00 and 7:00 p.m. it was cruising at about 33,000 feet and seemed to have already crossed the border of Lithuania, then one of the republics of the Soviet Union. A light appeared to the right of the plane.\n\nIt was a single source, motionless and of constant intensity. The person who described it estimated that it was 10 to 15 miles (16 to 24 km) off the flight path and some 5,000 to 6,000 feet below the plane, somewhat above a layer of clouds. It resembled a sodium vapor lamp, the kind used in street lighting that gives a yellowish light. It was too strong to look at directly for any length of time, and it completely lit the top of the clouds, giving them a glow.\n\nThe pilot was struck enough by it to speak over the plane's intercom. He said he was somewhat concerned about the light and had asked the Soviet authorities to identify it. The reply was that they did not, along with a suggestion that he should not ask questions.\n\nThe light remained in view for 10 to 15 minutes, until the plane left it behind.\n\nThe account is in a one-page CIA report distributed on November 18, 1976, more than two months later. It was prepared by the division that gathered information from people inside the United States. It is stamped with a notice that the information is unevaluated. The box describing the source is blacked out, so it is not known who the person was or whether they were traveling as a passenger.",
+  "whyMatters": "La respuesta soviética es lo que distingue el caso. Según el informe, las autoridades contestaron que no identificaban la luz y a la vez insinuaron que era mejor no preguntar. Puede entenderse como que sabían algo y no querían decirlo, o como la reserva habitual con un avión extranjero en plena Guerra Fría. El informe no escoge entre las dos ni dice quién contestó desde tierra.\n\nEl documento tiene límites claros. Es un único relato, de fuente tachada, distribuido más de dos meses después, y la CIA advierte que no lo evaluó. No se conoce una declaración del piloto ni de otro pasajero. Hay además una imprecisión: el informe llama a la aerolínea British European Airways, un nombre que había dejado de usarse en 1974, cuando la empresa se integró en British Airways.\n\nAlgunas causas corrientes encajan solo a medias. El Sol, reflejado en las nubes o en cristales de hielo, puede dar una mancha cegadora por debajo de un avión. Si la hora del informe es la de Moscú, el Sol estaba entonces bajo, a entre 7 y 15 grados, hacia el oeste, según un cálculo con la fecha y el lugar. Pero el avión volaba también hacia el oeste. Ese reflejo habría quedado delante y se habría movido con él, mientras que esta luz estaba a la derecha y quedó atrás.\n\nUna instalación en tierra con focos muy potentes, un incendio o una llama industrial bajo las nubes podrían iluminarlas desde abajo. Sin embargo, el testigo situó la luz por encima de la capa. También es posible que errara la altura: de lejos y con una luz tan intensa, las distancias son difíciles de estimar. El propio relato lo sugiere: en 10 o 15 minutos un avión de pasajeros recorre más de 130 km, mucho para algo que estuviera a solo 16 o 24 km de la ruta. Tuvo que empezar a verse desde muy lejos.\n\nUna actividad militar soviética explicaría el lugar y la respuesta, pero nada en el documento la menciona. La CIA lo archivó como información sobre la Unión Soviética y no llama objeto a lo que se vio. Habla siempre de una luz.",
+  "whyMatters_en": "The Soviet reply is what sets the case apart. According to the report, the authorities answered that they did not identify the light and at the same time hinted that it was better not to ask. It can be read as meaning that they knew something and would not say, or as ordinary reticence toward a foreign plane in the middle of the Cold War. The report does not choose between the two or say who replied from the ground.\n\nThe document has clear limits. It is a single account from a blacked-out source, distributed more than two months later, and the CIA warns that it did not evaluate it. No statement by the pilot or another passenger is known. There is also an inaccuracy: the report calls the airline British European Airways, a name that had gone out of use in 1974, when the company became part of British Airways.\n\nSome ordinary causes fit only halfway. The sun reflected off clouds or ice crystals can produce a blinding patch below an airplane. If the time in the report is Moscow time, the sun was then low, between 7 and 15 degrees up, toward the west, by a calculation from the date and place. But the plane was also flying west. That reflection would have been ahead of it and moved along with it, while this light was to the right and fell behind.\n\nA ground installation with very powerful floodlights, a fire or an industrial flare beneath the clouds could light them from below. Yet the witness placed the light above the layer. The height may also have been misjudged: from far away, and with so intense a light, distances are hard to estimate. The account itself suggests as much: in 10 to 15 minutes an airliner covers more than 80 miles, a long way for something only 10 to 15 miles off the route. It must have come into view from very far away.\n\nSoviet military activity would account for the place and the reply, but nothing in the document mentions it. The CIA filed it as information about the Soviet Union and does not call what was seen an object. It speaks throughout of a light.",
+  "evidence": [
+    "CIA, informe 00-E-324/33601-76, párrafo 1: luz «cegadora», única, constante e inmóvil a la derecha del vuelo 831, a entre 10 y 15 millas y 5.000 o 6.000 pies más abajo.",
+    "Párrafo 1: color amarillento, como una lámpara de vapor de sodio; iluminaba por completo la parte superior de la capa de nubes.",
+    "Párrafo 2: el piloto lo comentó por los altavoces y preguntó a las autoridades soviéticas, que no la identificaron y sugirieron que no preguntara.",
+    "Encabezado: distribuido el 18 de noviembre de 1976; «información sin evaluar»; descripción de la fuente tachada. No dice a qué huso corresponde la hora: con la de Londres, el Sol ya se había puesto, según un cálculo con la fecha y el lugar."
+  ],
+  "evidence_en": [
+    "CIA, report 00-E-324/33601-76, paragraph 1: a \"blinding,\" single, constant and stationary light to the right of Flight 831, 10 to 15 miles away and 5,000 to 6,000 feet lower.",
+    "Paragraph 1: yellowish in color, like a sodium vapor lamp; it completely lit the top of the cloud layer.",
+    "Paragraph 2: the pilot mentioned it over the intercom and asked the Soviet authorities, who did not identify it and suggested he not ask questions.",
+    "Header: distributed on November 18, 1976; \"unevaluated information\"; description of the source blacked out. It does not give the time zone: on London time the sun had already set, by a calculation from the date and place."
+  ],
+  "sources": [
+    {
+      "name": "CIA, «Aerial Observation of Intense Source of Light», 18 de noviembre de 1976",
+      "name_en": "CIA, \"Aerial Observation of Intense Source of Light,\" November 18, 1976",
+      "url": "https://archive.org/download/CIAUFO/AerialObservationOfIntenseSourceOfLightDoc_0005515703.pdf",
+      "note": "En inglés. Informe de una página, aprobado para su publicación en noviembre de 1978.",
+      "note_en": "One-page report, approved for release in November 1978."
+    },
+    {
+      "name": "Wikipedia, «British European Airways»",
+      "name_en": "Wikipedia, \"British European Airways\"",
+      "url": "https://en.wikipedia.org/wiki/British_European_Airways",
+      "note": "En inglés. Para la integración de la aerolínea en British Airways en 1974.",
+      "note_en": "For the airline's merger into British Airways in 1974."
+    },
+    {
+      "name": "AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024)",
+      "name_en": "AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "En inglés. Tasa base: los 174 casos que dio por cerrados o listos para cerrar se atribuyeron a objetos corrientes (p. 3). No trata este caso.",
+      "note_en": "Base rate: the 174 cases it closed or marked for closure were attributed to ordinary objects (p. 3). It does not discuss this case."
+    }
+  ],
+  "classBasis": {
+    "es": "El informe de la CIA no propone ninguna causa y advierte que la información no fue evaluada. Un reflejo del Sol no encaja con una luz que quedó a la derecha y luego atrás. Una luz en tierra o una actividad militar soviética son posibles, pero nada las confirma. Que falte una causa no prueba que no fuera ordinaria: la AARO cerró 174 casos en su informe de 2024, todos como objetos corrientes.",
+    "en": "The CIA report proposes no cause and warns that the information was not evaluated. A reflection of the sun does not fit a light that stood to the right and then fell behind. A light on the ground or Soviet military activity are possible, but nothing confirms them. The lack of a cause does not prove it was not an ordinary one: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+    "source": "CIA, informe 00-E-324/33601-76 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "CIA, report 00-E-324/33601-76 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  },
+  "evidenceReviewed": "2027-01-02"
+}

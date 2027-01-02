@@ -1,0 +1,88 @@
+{
+  "id": "barbados-1984",
+  "num": 1084,
+  "name": "Barbados · unos ecos de radar ponen en alerta roja al ejército",
+  "name_en": "Barbados · radar echoes put the island's army on red alert",
+  "seoTitle": "Barbados 1984: alerta roja por unos ecos de radar",
+  "seoTitle_en": "Barbados 1984: a red alert over radar echoes",
+  "seoDescription": "El 12 de abril de 1984, el radar del aeropuerto de Barbados mostró objetos sin identificar y el Gobierno puso en alerta roja a toda su fuerza de defensa.",
+  "seoDescription_en": "On April 12, 1984, the Barbados airport radar showed unidentified objects and the government put its entire defense force on red alert.",
+  "year_start": 1984,
+  "country": "BB",
+  "country_name": "Barbados",
+  "flag": "🇧🇧",
+  "location": {
+    "lat": 13.07,
+    "lng": -59.49,
+    "place": "Aeropuerto Grantley Adams y mar al sudeste de Barbados",
+    "place_en": "Grantley Adams Airport and the sea southeast of Barbados",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "objectDetail": "optico",
+  "posterior": {
+    "mundano_natural": 0.9,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0.01,
+    "indet": 0.06
+  },
+  "probability": 7,
+  "summary": "Hacia las 2:10 de la madrugada del 12 de abril de 1984, el radar del aeropuerto de Barbados mostró varios objetos sin identificar que avanzaban despacio hacia la isla desde el sudeste. El primer ministro Tom Adams fue avisado y toda la fuerza de defensa pasó a alerta roja. Un avión y una patrullera salieron a buscarlos y no hallaron nada. Los ecos desaparecieron a las 4:10, rumbo a Martinica. La embajada de EE. UU. informó a Washington y propuso una inversión térmica o una falla del radar; las autoridades de la isla no aceptaron ninguna de las dos.",
+  "summary_en": "At about 2:10 a.m. on April 12, 1984, the radar at the Barbados airport showed several unidentified objects moving slowly toward the island from the southeast. Prime Minister Tom Adams was notified and the entire defense force went to red alert. An airplane and a patrol boat went out to look and found nothing. The echoes disappeared at 4:10, heading toward Martinique. The U.S. embassy reported to Washington and suggested a temperature inversion or a radar malfunction; the island's authorities accepted neither.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "La alarma empezó en el radar de control aéreo del aeropuerto Grantley Adams, en el sur de Barbados. Según los funcionarios de la isla, hacia las 2:10 del 12 de abril de 1984 la pantalla mostró una serie de objetos repartidos en cuatro formaciones, sueltas pero distinguibles. Estaban a unas 30 millas (48 km) al sudeste y avanzaban hacia el aeropuerto a entre 80 y 100 nudos, unos 150 a 185 km/h. El radar no podía medir su altura.\n\nEl aeropuerto avisó enseguida al primer ministro, Tom Adams, al jefe del Estado Mayor de la Fuerza de Defensa y al comisario de policía. A las 2:14 toda la fuerza estaba en alerta roja, incluidos los reservistas y los cadetes. Un minuto después, Adams llamó al encargado de negocios de la embajada de EE. UU. Quería saber si había aviones militares estadounidenses en la zona y si aquello podía tener relación con los buques soviéticos que navegaban por el Caribe.\n\nA las 2:20 los objetos estaban a unas 14 millas (23 km) y el grupo se dividió. Dos fueron hacia la costa oeste y dos hacia la este, mientras el resto seguía en tres formaciones. Llegaron a cuatro millas de la isla y giraron al norte.\n\nLos soldados llevaban uniforme de combate y armas cargadas. La policía vigilaba las playas donde podía haber un desembarco y un guardacostas protegía el puerto. Hacia las 3:30 despegó el Cessna 402 de la Fuerza de Defensa y salió la patrullera Trident, de 125 pies (38 m). Ninguno encontró nada.\n\nA las 4:00 el radar seguía nueve objetos sobre el norte de la isla. A las 4:10 desaparecieron en dirección a Martinica. La alerta terminó a las 7:00.\n\nEl agregado de defensa estadounidense, el teniente coronel Reiman, pasó tres horas en la sala de situación. Después habló con el mayor Robin Keaney, oficial retirado de la Real Fuerza Aérea británica y jefe del servicio aéreo de la Fuerza de Defensa. Keaney y el operador del radar habían visto en la pantalla estelas de hasta cinco millas de largo detrás de los objetos. Dos aviones comerciales que cruzaron sobre Barbados en ese lapso dejaron estelas parecidas en la misma pantalla. Aun así, Keaney estaba convencido de que lo que vio era coherente con su larga experiencia con el radar.\n\nEl Centro Nacional de Mando Militar de EE. UU. respondió que ninguno de sus mandos hacía ejercicios allí. Los franceses de Martinica dijeron lo mismo. Había maniobras navales soviéticas, pero cerca de la península de Yucatán, a miles de kilómetros.",
+  "whatHappened_en": "The alarm began on the air traffic control radar at Grantley Adams airport, in the south of Barbados. According to the island's officials, at about 2:10 a.m. on April 12, 1984, the screen showed a series of objects in four loose but distinct formations. They were about 30 miles (48 km) to the southeast and moving toward the airport at 80 to 100 knots, roughly 90 to 115 mph. The radar could not determine their altitude.\n\nThe airport immediately notified the prime minister, Tom Adams, the chief of staff of the Defence Force and the police commissioner. By 2:14 the whole force was on red alert, including reservists and cadets. A minute later Adams called the chargé d'affaires at the U.S. embassy. He wanted to know whether there were U.S. military aircraft in the area and whether this could be connected to the Soviet ships then in the Caribbean.\n\nAt 2:20 the objects were about 14 miles (23 km) out and the group split. Two went toward the west coast and two toward the east, while the rest stayed in three formations. They came within four miles of the island and then turned north.\n\nThe soldiers were in battle uniform with loaded weapons. Police guarded the beaches where a landing was possible and a coast guard vessel protected the harbor. At about 3:30 the Defence Force's Cessna 402 took off and the 125-foot patrol boat Trident put to sea. Neither found anything.\n\nAt 4:00 the radar was still tracking nine objects over the north of the island. At 4:10 they disappeared in the direction of Martinique. The alert ended at 7:00.\n\nThe U.S. defense attaché, Lieutenant Colonel Reiman, spent three hours in the situation room. He then spoke with Major Robin Keaney, a retired Royal Air Force officer who headed the Defence Force's air services. Keaney and the radar operator had seen tails up to five miles long behind the objects on the screen. Two commercial airplanes that crossed Barbados during that time left similar tails on the same screen. Even so, Keaney was convinced that what he saw was consistent with his long experience with radar.\n\nThe U.S. National Military Command Center replied that none of its commands were holding exercises there. The French on Martinique said the same. A Soviet naval exercise was under way, but near the Yucatán Peninsula, thousands of kilometers away.",
+  "whyMatters": "Un radar movilizó en cuatro minutos a todo el ejército de un país. El episodio se conoce con ese detalle porque la embajada estadounidense lo contó hora por hora en un cable confidencial del día siguiente, desclasificado en 2000.\n\nEl mismo cable ofrece dos explicaciones. La primera es una inversión térmica, una capa de aire cálido que dobla las ondas del radar y hace aparecer en la pantalla ecos de cosas lejanas o del propio mar. Una primera medición indicaba que esa madrugada hubo una sobre Barbados, entre 4.000 y 5.000 pies (1.200 y 1.500 metros). La segunda es una falla del equipo o de los operadores.\n\nHay indicios a favor de las dos. El cable no menciona a nadie que viera los objetos a simple vista. El avión y la patrullera no hallaron nada, aunque el tiempo estaba inusualmente despejado. Las estelas aparecían también detrás de dos aviones normales, lo que sugiere un efecto del propio radar. El cable no saca esa conclusión, y el dato también puede leerse al revés: los ecos se veían como los de aviones reales. En contra pesa que un oficial con experiencia defendió lo que vio en la pantalla, y que los ecos siguieron allí dos horas y se movieron en grupos.\n\nEl primer ministro y el jefe del Estado Mayor rechazaron las dos hipótesis, sin tener otra. El cable explica por qué se lo tomaron tan en serio. En 1976, un traficante de armas barbadense, Sidney Burnett-Alleyne, había sido detenido en Martinica en un barco cargado de armas, al parecer para tomar la isla. En 1980, la policía de Londres desbarató otro intento suyo de reclutar mercenarios. Unos ecos lentos que llegaban de noche desde el mar se parecían mucho a la invasión que temían.\n\nLa embajada recordó otro antecedente. El 22 de julio de 1977, el radar de Barbados había captado un avión de vuelo errático, sin marcas, que apagó las luces y esquivó a un avión de línea. Al día siguiente, la Marina estadounidense informó a la isla de que era un avión espía estadounidense y de que los barcos vistos debajo eran soviéticos.",
+  "whyMatters_en": "A radar screen mobilized a country's entire army in four minutes. The episode is known in such detail because the U.S. embassy told it hour by hour in a confidential cable the next day, declassified in 2000.\n\nThe same cable offers two explanations. The first is a temperature inversion, a layer of warm air that bends radar waves and puts echoes of distant things, or of the sea itself, on the screen. An initial reading showed there had been one over Barbados that morning, between 4,000 and 5,000 feet. The second is a malfunction of the equipment or an error by the operators.\n\nThere are signs in favor of both. The cable mentions no one who saw the objects with the naked eye. The airplane and the patrol boat found nothing, although the weather was unusually clear. The tails also appeared behind two ordinary airplanes, which suggests an effect of the radar itself. The cable does not draw that conclusion, and the detail can be read the other way: the echoes looked like those of real airplanes. Against them, an experienced officer stood by what he saw on the screen, and the echoes stayed there for two hours and moved in groups.\n\nThe prime minister and the chief of staff rejected both hypotheses, without having another. The cable explains why they took it so seriously. In 1976 a Barbadian gunrunner, Sidney Burnett-Alleyne, had been arrested on Martinique aboard a vessel loaded with arms, reportedly meant for taking over the island. In 1980 London police broke up another attempt of his to recruit mercenaries. Slow echoes coming in from the sea at night looked very much like the invasion they feared.\n\nThe embassy recalled another precedent. On July 22, 1977, the Barbados radar had picked up an unmarked airplane flying erratically, which switched off its lights and dodged an airliner. The next day the U.S. Navy told the island that it was an American spy plane and that the ships seen below it were Soviet.",
+  "evidence": [
+    "Cable Bridgetown 2728, 13 de abril de 1984, párrafo 3: cronología de la alerta, de las 2:10 a las 4:10; objetos a entre 80 y 100 nudos, sin altura conocida.",
+    "Párrafo 5: el agregado de defensa estuvo tres horas en la sala de situación; tiempo «inusualmente despejado y estable»; fin de la alerta a las 7:00.",
+    "Párrafo 6: el mayor Keaney y el operador vieron estelas de hasta cinco millas; dos aviones comerciales mostraban estelas similares en la misma pantalla. También anota en la región un crucero de pasajeros ruso y el portaaviones francés Jeanne d'Arc.",
+    "Párrafo 7: una primera medición indica una inversión térmica entre 4.000 y 5.000 pies la madrugada del 12 de abril.",
+    "Párrafo 8: la alternativa es una falla del radar o de los operadores; el primer ministro y el jefe del Estado Mayor no aceptan ninguna de las dos hipótesis."
+  ],
+  "evidence_en": [
+    "Cable Bridgetown 2728, April 13, 1984, paragraph 3: timeline of the alert, from 2:10 to 4:10 a.m.; objects at 80 to 100 knots, altitude unknown.",
+    "Paragraph 5: the defense attaché spent three hours in the situation room; weather \"unusually clear and stable\"; alert ended at 7:00 a.m.",
+    "Paragraph 6: Major Keaney and the operator saw tails up to five miles long; two commercial airplanes showed similar tails on the same screen. It also notes a Russian cruise ship and the French aircraft carrier Jeanne d'Arc in the region.",
+    "Paragraph 7: an initial reading indicates a weather inversion between 4,000 and 5,000 feet early on April 12.",
+    "Paragraph 8: the alternative is a malfunction of the radar or its operators; the prime minister and the chief of staff accept neither hypothesis."
+  ],
+  "sources": [
+    {
+      "name": "Embajada de EE. UU. en Bridgetown, cable 2728, 13 de abril de 1984",
+      "name_en": "U.S. Embassy Bridgetown, cable 2728, April 13, 1984",
+      "url": "https://notesfromthemargin.wordpress.com/2008/03/13/1984-ufos-place-barbados-defence-force-on-full-alert-this-really-happened/",
+      "note": "En inglés. Texto completo del cable confidencial, desclasificado por el Departamento de Estado el 7 de febrero de 2000 y transcrito en 2008 por el blog barbadense Notes From The Margin. En los comentarios del blog, un lector dijo en 2011 haber visto unas luces que asoció al suceso desde la carretera Spring Garden; no da la fecha. No se conoce una copia oficial en línea.",
+      "note_en": "Full text of the confidential cable, declassified by the State Department on February 7, 2000, and transcribed in 2008 by the Barbadian blog Notes From The Margin. In the blog's comments, a reader said in 2011 that he had seen lights he linked to the event from the Spring Garden Highway; he gives no date. There is no known official copy online."
+    }
+  ],
+  "classBasis": {
+    "es": "La embajada de EE. UU. propuso una inversión térmica u otra anomalía atmosférica y citó una medición que la situaba sobre Barbados esa madrugada. Ofreció como alternativa una falla del radar o de los operadores. Las dos son causas convencionales, y las estelas vistas también en dos aviones comerciales sugieren un efecto del radar. En contra: el primer ministro y el jefe del Estado Mayor no las aceptaron, el mayor Keaney defendió lo que vio en el radar y el cable dice que no había una explicación aceptada por todos.",
+    "en": "The U.S. embassy suggested a temperature inversion or another atmospheric anomaly and cited a reading that placed one over Barbados that morning. As an alternative it offered a malfunction of the radar or its operators. Both are conventional causes, and the tails also seen on two commercial airplanes suggest an effect of the radar. Against it: the prime minister and the chief of staff did not accept them, Major Keaney stood by what he saw on the radar, and the cable says there was no generally accepted explanation.",
+    "source": "Embajada de EE. UU. en Bridgetown, cable 2728, párrafos 6 a 8",
+    "source_en": "U.S. Embassy Bridgetown, cable 2728, paragraphs 6 to 8",
+    "url": "https://notesfromthemargin.wordpress.com/2008/03/13/1984-ufos-place-barbados-defence-force-on-full-alert-this-really-happened/"
+  },
+  "evidenceReviewed": "2027-01-02",
+  "documents": [
+    {
+      "src": "/pursue/barbados-1984-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Los ecos con estela frente a Barbados, en la pantalla del aeropuerto",
+      "title_en": "Recreation · The echoes with tails off Barbados, on the airport's screen",
+      "description": "Sigue el cable de la embajada: cuatro formaciones al sudeste, con estelas de hasta cinco millas. La consola sale de una foto de 1996 en un buque; no se conoce una imagen de la pantalla real.",
+      "description_en": "Follows the embassy cable: four formations to the southeast, with tails up to five miles long. The console comes from a 1996 photo aboard a ship; no image of the real screen is known.",
+      "source": "Dibujo de UAP Codex a partir de una foto de U.S. Department of Defense, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by U.S. Department of Defense, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:AirTrafficControlUSSWashington.jpg"
+    }
+  ]
+}
