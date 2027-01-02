@@ -383,6 +383,15 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **CA933**: la relación con el lanzamiento del Kosmos-1658 es un cálculo propio con el GCAT, con un margen de uno o dos minutos y unos cientos de kilómetros; no se halló publicación que la haga.
 - **En reserva por falta de fuentes**: Chongqing, 28 mar 1990 (E8472), cuatro líneas de un cable de la DIA que citan al *Wen Wei Po*, sin testigos; Lanzhou, 27 dic 1980 (E7712), dos obreros, solo en *IUR* 7/6, p. 13; y Universidad Tsinghua, ago 1980 (E7637), un párrafo sin nombres ni día exacto en la misma página.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 46, Brasil y Rusia de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `murmansk-globo-1990` (traducción de la CIA del artículo de *Krasnaya Zvezda* sobre el derribo, C05516678).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `roosevelt-rio-1956`, `paraiba-do-sul-1954`, `sao-sebastiao-1956`, `naviero-1967`, `paracuru-1960`, `via-anchieta-1961`, `cheliabinsk-l29-1989`, `konantsevo-1989` y `moscu-1980`. Lo que existe son boletines y revistas con derechos (FSR, APRO, SBEDV, IUR, *Vokrug Sveta*).
+- **Múrmansk 1990** era el globo sueco PIROG 5 (ficha de StratoCat, `stratocat.com.ar/fichas-e/1990/KRN-19900827.htm`). La cronología lo daba por globo meteorológico.
+- **Paracuru 1960**: el registro de lanzamientos del GCAT (`planet4589.org/space/gcat/tsv/launch/launch.tsv`) da un Titan I hacia Ascensión a las 21:25 UTC de ese día, 18:25 en Ceará. Una trayectoria balística con apogeo de 900 a 1.300 km pasa por el norte de Petrolina entre las 18:35 y las 18:52, todavía al sol; encaja con el informe del alcalde, no con el objeto bajo de Paracuru.
+- **São Sebastião 1956**: la cronología lo fecha el 16 de julio en Caraguatatuba; las fuentes brasileñas, el 16 de junio en São Sebastião. El enlace al SIAN que trae lleva a una página en mantenimiento; sirve la URL directa del PDF.
+- **Commons desde la nube**: con el límite de peticiones, la página `File:` responde por `curl` aunque la imagen dé 429.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 45, Argentina e India de la cronología de Eberhart (2 ene 2027)
 
 - **Con imagen propia**: `yacanto-1960` (la foto de Niotti, *UFO Press* 11), `punta-arenas-1968` (recorte de *La Razón* en los papeles de la DIA, archive.org `dia-e-ufo`, pp. 85-88) y `mendoza-1968` (foto de *Los Andes*, 16 ago 1968). Las fotos publicadas en Argentina en esos años son de dominio público allí (Ley 11.723, art. 34).

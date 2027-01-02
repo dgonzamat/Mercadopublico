@@ -168,11 +168,14 @@
 {"date":"2027-01-01","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/bogota-hk1273-1977.json"}
 {"date":"2027-01-01","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/calama-f5-1978.json"}
 {"date":"2027-01-01","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/santiago-1985.json"}
+{"date":"2027-01-02","probe":"audit-consistency","rule":"E7","where":"data/cases/naviero-1967.json"}
+{"date":"2027-01-02","probe":"audit-consistency","rule":"E63","where":"data/cases"}
+{"date":"2027-01-02","probe":"audit-consistency","rule":"E52","where":"data/cases"}
+{"date":"2027-01-02","probe":"audit-consistency","rule":"E57","where":"data/cases"}
+{"date":"2027-01-02","probe":"audit-consistency","rule":"E53","where":"data/cases"}
 {"date":"2027-01-02","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/jacinto-arauz-1962.json"}
 {"date":"2027-01-02","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/kadori-1954.json"}
 {"date":"2027-01-02","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/shillong-1967.json"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E7","where":"data/cases/kadori-1954.json"}
-{"date":"2027-01-02","probe":"audit-consistency","rule":"E63","where":"data/cases"}
-{"date":"2027-01-02","probe":"audit-consistency","rule":"E52","where":"data/cases"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E56","where":"data/cases"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E57","where":"data/cases"}
