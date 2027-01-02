@@ -1,0 +1,113 @@
+{
+  "id": "ca933-mongolia-interior-1985",
+  "num": 1072,
+  "name": "Vuelo CA933 · un anillo de luz crece ante un avión de pasajeros",
+  "name_en": "Flight CA933 · a ring of light grows in front of an airliner",
+  "seoTitle": "Vuelo CA933 (1985): el ovni gigante que vio un avión chino",
+  "seoTitle_en": "Flight CA933 (1985): the giant UFO seen by a Chinese airliner",
+  "seoDescription": "El 11 de junio de 1985, la tripulación de un Boeing 747 chino vio un anillo de luz enorme. Quince minutos antes había despegado un cohete soviético.",
+  "seoDescription_en": "On June 11, 1985, the crew of a Chinese Boeing 747 saw a huge ring of light. A Soviet rocket had lifted off fifteen minutes earlier.",
+  "year_start": 1985,
+  "country": "CN",
+  "country_name": "China",
+  "flag": "🇨🇳",
+  "location": {
+    "lat": 39.5,
+    "lng": 103.5,
+    "place": "Al este de Yabulai, Mongolia Interior, China",
+    "place_en": "East of Yabulai, Inner Mongolia, China",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.92,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0,
+    "indet": 0.05
+  },
+  "probability": 5,
+  "summary": "La noche del 11 de junio de 1985, el vuelo CA933, un Boeing 747 chino que iba de Pekín a París, se acercaba al desierto de Mongolia Interior cuando la tripulación vio un punto muy brillante rodeado por un anillo azulado que crecía. Calcularon que medía decenas de kilómetros y se prepararon para un descenso de emergencia. A los dos minutos se había apagado. La prensa lo presentó como un ovni gigante. Las noticias consultadas no mencionan que un cohete soviético había despegado unos quince minutos antes. Según un cálculo, su trayectoria pasaba cerca de allí.",
+  "summary_en": "On the night of June 11, 1985, flight CA933, a Chinese Boeing 747 on its way from Beijing to Paris, was nearing the desert of Inner Mongolia when its crew saw a very bright point surrounded by a growing bluish ring. They judged it to be tens of kilometers across and prepared for an emergency descent. Within two minutes it had faded. The press presented it as a giant UFO. The news reports consulted do not mention that a Soviet rocket had lifted off about fifteen minutes earlier. By a calculation, its path ran close to that area.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El martes 11 de junio de 1985, el vuelo CA933 de la aerolínea estatal china cubría de noche la ruta de Pekín a París. Lo mandaba el capitán Wang Shuting. El avión, un Boeing 747, volaba hacia el oeste a unos 10.000 metros de altura, sobre una región de desiertos y montañas del norte de China.\n\nLo que pasó se conoce por la edición para el exterior del Diario del Pueblo, el periódico del Partido Comunista, que lo contó casi un mes después. El diario Guangzhou Daily reprodujo un cable de agencia más largo, con las palabras de Wang. A las 22:43, hora de Pekín, la tripulación vio un objeto amarillo muy brillante, más que las estrellas, a la derecha y por delante del avión. Parecía del tamaño de una nuez.\n\nA los 20 segundos se formó a su alrededor un anillo elíptico de color blanco azulado. El borde que daba al avión se veía más nítido que el otro. Mientras se acercaban, el punto central creció hasta parecer el puño de un adulto, y calcularon que el anillo tenía entre 40 y 50 kilómetros de diámetro. Avisaron al control aéreo y se prepararon para un descenso de emergencia.\n\nNo hizo falta. El anillo siguió abriéndose y se fue apagando. Luego desapareció también el punto. Treinta segundos después, el cielo estaba como siempre. Wang consultó a la Fuerza Aérea, que respondió que no había aviones en la zona, y concluyó que era un ovni.\n\nLa agencia Associated Press resumió la noticia para el resto del mundo con otros detalles: las 22:40, un brillo que se extendía de 40 a 50 kilómetros, unos 10 de ancho, y un objeto que iba «extremely fast», rapidísimo, hacia el sur durante unos dos minutos. El periodista británico Timothy Good añadió dos años más tarde las coordenadas, en pleno desierto de Mongolia Interior, y el dato de que ningún pasajero avisó de haberlo visto.",
+  "whatHappened_en": "On Tuesday, June 11, 1985, flight CA933 of China's state airline was covering the Beijing to Paris route at night. Captain Wang Shuting was in command. The aircraft, a Boeing 747, was flying west at about 33,000 feet (10,000 meters) over a region of deserts and mountains in northern China.\n\nWhat happened is known from the overseas edition of the People's Daily, the newspaper of the Communist Party, which told the story almost a month later. The Guangzhou Daily ran a longer agency dispatch with Wang's own words. At 10:43 p.m. Beijing time, the crew saw a very bright yellow object, brighter than the stars, to the right and ahead of the plane. It looked the size of a walnut.\n\nAfter 20 seconds, an elliptical bluish-white ring formed around it. The edge facing the plane was sharper than the far one. As they drew closer, the central point grew until it looked like an adult's fist, and they judged the ring to be 40 to 50 kilometers (25 to 30 miles) across. They told air traffic control and prepared for an emergency descent.\n\nThere was no need. The ring kept opening and grew dimmer. Then the point vanished too. Thirty seconds later, the sky was back to normal. Wang checked with the Air Force, which said there were no aircraft in the area, and concluded that it was a UFO.\n\nThe Associated Press summed up the story for the rest of the world with other details: 10:40 p.m., a brilliance stretching 40 to 50 kilometers, about 10 kilometers wide, and an object traveling \"extremely fast\" toward the south for about two minutes. Two years later, British journalist Timothy Good added the coordinates, in the middle of the Inner Mongolian desert, and the detail that no passenger had reported seeing it.",
+  "whyMatters": "Un anillo que se abre, un punto brillante en el centro, dos minutos de duración y un final sin ruido: es el aspecto que puede tener un cohete cuando suelta gases fuera de la atmósfera. Los gases se expanden sin nada que los frene y, si el Sol todavía alumbra a esa altura, brillan sobre un cielo ya oscuro. A distancia, una nube así puede medir de verdad decenas de kilómetros.\n\nEsa noche había uno en camino. El catálogo de objetos espaciales del astrofísico Jonathan McDowell registra el lanzamiento del satélite militar soviético Kosmos-1658 desde Plesetsk, en el norte de Rusia, a las 22:26:57, hora de Pekín. Unos ocho minutos después ya estaba en una órbita baja que lo llevaba hacia el sureste, por encima de Siberia y Mongolia.\n\nSegún un cálculo hecho para este caso con los datos de esa órbita, el cohete habría pasado sobre Mongolia Interior hacia las 22:42, a unos 225 kilómetros de altura. Desde el avión habría aparecido al noroeste, a la derecha y por delante, y se habría acercado durante unos tres minutos. Poco antes de alcanzar el avión entró en la sombra de la Tierra. Eso encaja con que se apagara, pero no con que lo vieran seguir hacia el sur. El cálculo es aproximado: puede errar uno o dos minutos y unos cientos de kilómetros, y no dice qué produjo el anillo.\n\nDentro de ese margen coinciden la hora, la región y el lado del cielo. El rumbo solo coincide a medias, porque el cohete iba hacia el sureste. No se conoce, además, ninguna publicación que haya relacionado el vuelo CA933 con ese lanzamiento, y los horarios de la prensa difieren entre sí en tres minutos. El boletín del Center for UFO Studies, que publicó la traducción, solo llegó a preguntarse si habría sido un meteoro. Un meteoro rara vez dura tanto.\n\nNo consta que los pilotos supieran del lanzamiento. La Fuerza Aérea solo les respondió que no había aviones en la zona. En China, los anillos y espirales de luz se volvieron noticia en los años ochenta; otra tripulación civil y varios pilotos militares habían visto algo parecido tres años antes sobre el norte del país [[norte-de-china-1982]].",
+  "whyMatters_en": "A ring that opens, a bright point in the middle, a couple of minutes and a silent end: that is how a rocket can look when it releases gases outside the atmosphere. The gases expand with nothing to slow them, and if the Sun still shines at that height, they glow against a sky that is already dark. Seen from afar, such a cloud really can be tens of kilometers wide.\n\nThat night one was on its way. The catalog of space objects kept by astrophysicist Jonathan McDowell lists the launch of the Soviet military satellite Kosmos 1658 from Plesetsk, in northern Russia, at 10:26:57 p.m. Beijing time. About eight minutes later it was already in a low orbit that carried it southeast, over Siberia and Mongolia.\n\nBy a calculation made for this case from the data on that orbit, the rocket would have passed over Inner Mongolia at about 10:42 p.m., some 225 kilometers (140 miles) up. From the plane it would have appeared in the northwest, to the right and ahead, and drawn closer for about three minutes. Shortly before reaching the plane it entered the Earth's shadow. That fits with its fading out, but not with the crew watching it continue south. The calculation is approximate: it could be off by a minute or two and a few hundred kilometers, and it does not say what produced the ring.\n\nWithin that margin, the time, the region and the side of the sky match. The direction matches only in part, because the rocket was heading southeast. Nor is any publication known to have connected flight CA933 with that launch, and the times given in the press differ by three minutes. The newsletter of the Center for UFO Studies, which published the translation, only went as far as asking whether it was a meteor. A meteor rarely lasts that long.\n\nThere is no sign that the pilots knew of the launch. The Air Force told them only that there were no aircraft in the area. In China, rings and spirals of light became news in the 1980s; another airliner crew and several military pilots had seen something similar three years earlier over the north of the country [[norte-de-china-1982]].",
+  "evidence": [
+    "Traducción del Guangzhou Daily en el boletín del Center for UFO Studies, junio-julio de 1985: 22:43, hora de Pekín, a 37 kilómetros de Yabulai; «320 degrees on the right in front of the airplane»; anillo azul y blanco a los 20 segundos.",
+    "Associated Press, julio de 1985, que cita el Diario del Pueblo: 22:40, sobre Lanzhou, la capital de Gansu, a 10.000 metros; el objeto viajó «extremely fast, pacing the aircraft in a southerly direction for about two minutes».",
+    "Timothy Good, Above Top Secret, p. 218: el objeto, a 39° 30′ norte y 103° 30′ este, a unos 380 kilómetros de Lanzhou, sobre la que sitúa el avión; «three horizontal rows of bluish-white lights» (tres filas de luces) en el borde; ningún pasajero informó del avistamiento.",
+    "Catálogo GCAT: cohete Molniya 8K78M con el Kosmos-1658, lanzado desde Plesetsk el 11 de junio de 1985 a las 14:26:57 de Greenwich, las 22:26:57 en Pekín.",
+    "El mismo catálogo: la tercera etapa, que puso el conjunto en órbita, se separó hacia las 14:35 de Greenwich. Su órbita, medida un mes después, era de 214 por 444 kilómetros, inclinada 62,8 grados.",
+    "Cálculo con esa órbita: el cohete habría pasado a entre 100 y 400 kilómetros del punto que da Good, entre las 22:41 y las 22:43. No se conoce ningún motor encendido a esa hora: la siguiente separación que anota el catálogo es de las 15:27 de Greenwich, 45 minutos después."
+  ],
+  "evidence_en": [
+    "Translation of the Guangzhou Daily in the newsletter of the Center for UFO Studies, June-July 1985: 10:43 p.m. Beijing time, 37 kilometers from Yabulai; \"320 degrees on the right in front of the airplane\"; a blue and white ring after 20 seconds.",
+    "Associated Press, July 1985, citing the People's Daily: 10:40 p.m., over Lanzhou, the capital of Gansu, at 10,000 meters; the object traveled \"extremely fast, pacing the aircraft in a southerly direction for about two minutes.\"",
+    "Timothy Good, Above Top Secret, p. 218: the object at 39°30′ north, 103°30′ east, about 380 kilometers from Lanzhou, where he places the plane; \"three horizontal rows of bluish-white lights\" on its edge; no passengers reported the sighting.",
+    "GCAT catalog: a Molniya 8K78M rocket with Kosmos 1658, launched from Plesetsk on June 11, 1985, at 14:26:57 Greenwich time, 10:26:57 p.m. in Beijing.",
+    "The same catalog: the third stage, which put the assembly in orbit, separated at about 14:35 Greenwich time. Its orbit, measured a month later, was 214 by 444 kilometers, tilted 62.8 degrees.",
+    "Calculation from that orbit: the rocket would have passed 100 to 400 kilometers from the point given by Good, between 10:41 and 10:43 p.m. No engine is known to have been firing: the next separation listed in the catalog is at 15:27 Greenwich time, 45 minutes later."
+  ],
+  "sources": [
+    {
+      "name": "Center for UFO Studies, Associate Newsletter, vol. 6, n.º 3, junio-julio de 1985, p. 6",
+      "name_en": "Center for UFO Studies, Associate Newsletter, vol. 6, no. 3, June-July 1985, p. 6",
+      "url": "https://cufos.org/PDFs/CUFOS_Associate_Newsletter/AN6_3.pdf",
+      "note": "En inglés. Traducción de la noticia del Guangzhou Daily, hecha en la Universidad Jinan. Da al capitán el nombre de Wang Wei Ting.",
+      "note_en": "Translation of the Guangzhou Daily story, done at Jinan University. It gives the captain's name as Wang Wei Ting."
+    },
+    {
+      "name": "Associated Press, «China Air Crew Sees Huge UFO», en UFO Newsclipping Service n.º 193, agosto de 1985",
+      "name_en": "Associated Press, \"China Air Crew Sees Huge UFO,\" in UFO Newsclipping Service no. 193, August 1985",
+      "note": "En inglés. Cita la edición para el exterior del Diario del Pueblo.",
+      "note_en": "Cites the overseas edition of the People's Daily."
+    },
+    {
+      "name": "Timothy Good, Above Top Secret, 1987, p. 218",
+      "note": "En inglés. Coordenadas, nombre del capitán y ausencia de avisos de los pasajeros.",
+      "note_en": "Coordinates, the captain's name and the absence of reports from passengers."
+    },
+    {
+      "name": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "En inglés. Objetos S15808 a S15811, lanzamiento 1985-045.",
+      "note_en": "Objects S15808 to S15811, launch 1985-045."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (p. 3): la AARO resolvió 118 casos en el periodo del informe y cerró después otros 174, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3): AARO resolved 118 cases in the reporting period and later closed another 174, all to prosaic objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "No se conoce ninguna fuente que identifique el objeto, así que queda como causa ordinaria probable, sin identificar. A favor de un cohete: el lanzamiento soviético del Kosmos-1658, unos 15 minutos antes, pasaba por esa zona a esa hora, según un cálculo con los datos del catálogo GCAT, y podría explicar el lado del cielo y el final, al entrar en la sombra de la Tierra. En contra: el cálculo es aproximado, el rumbo no es exactamente el que dio la prensa, no consta ningún motor encendido a esa hora y no se conoce ninguna publicación que haga esa relación.",
+    "en": "No known source identifies the object, so it stays as a probable ordinary cause, unidentified. In favor of a rocket: the Soviet launch of Kosmos 1658, about 15 minutes earlier, passed through that area at that time, by a calculation from the GCAT catalog data, and it could account for the side of the sky and for the ending, as it entered the Earth's shadow. Against it: the calculation is approximate, the direction is not exactly the one the press gave, no engine is known to have been firing at that time, and no publication is known to make that connection.",
+    "source": "GCAT, lanzamiento 1985-045 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), p. 3, tasa base",
+    "source_en": "GCAT, launch 1985-045 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv"
+  },
+  "evidenceReviewed": "2027-01-01",
+  "documents": [
+    {
+      "src": "/pursue/ca933-mongolia-interior-1985-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El anillo de luz delante del Boeing 747",
+      "title_en": "Recreation · The ring of light ahead of the Boeing 747",
+      "description": "El avión sale de una foto de 2008 de un Boeing 747 más moderno que el del caso. El anillo sigue el relato del capitán; su tamaño es aproximado.",
+      "description_en": "The plane comes from a 2008 photo of a Boeing 747 newer than the one in the case. The ring follows the captain's account; its size is approximate.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Dtom, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Dtom, Wikimedia Commons",
+      "license": "Dominio público",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:B-747_Air_China.jpg"
+    }
+  ]
+}

@@ -3169,3 +3169,27 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | shillong-1967 | atribución | MEDIA: el ministro habló de un fenómeno meteorológico, sin decir remolino | no |
 | shillong-1967 | omisión | MEDIA: el objeto habría rondado media hora, dato que no favorece al remolino | no |
 | shillong-1967 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mackay-dc3-1953 | ausencia | ALTA: la ficha decía que el caso no estaba en los expedientes de la Fuerza Aérea; está en el informe de Turner de 1954 (A703 554/1/30 parte 1) | no |
+| mackay-dc3-1953 | clasificación | ALTA: el classBasis decía que ninguna fuente propone causa; Turner consideró un reflejo y lo descartó | no |
+| mackay-dc3-1953 | atribución | MEDIA: los cinco minutos salen del archivo oficial, no de resúmenes posteriores | no |
+| mackay-dc3-1953 | cifra/hora | MEDIA: alturas de Venus, Júpiter y Marte mal descritas | no |
+| mackay-dc3-1953 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| zanthus-1968 | ausencia | ALTA: se afirmaba que la Fuerza Aérea no entrevistó a los pilotos; Gardin dijo en 2011 que sí | no |
+| zanthus-1968 | omisión | MEDIA: Shough reconoce que el caso está lejos de explicarse con facilidad como espejismo | no |
+| zanthus-1968 | omisión | MEDIA: el informe de Smith concluye que eran aeronaves; la prensa le atribuye lo contrario | no |
+| zanthus-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| canberra-aeropuerto-1965 | ausencia | ALTA: se decía que los documentos no hablan del avión militar; la Fuerza Aérea lo negó por carta en 1970 | no |
+| canberra-aeropuerto-1965 | omisión | ALTA: Lindeman precisó que no era un simple punto, dato contrario a Venus | no |
+| canberra-aeropuerto-1965 | cifra/hora | ALTA: la estación no debía captar la señal hasta las 11:35 | no |
+| canberra-aeropuerto-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| burkes-flat-1966 | omisión | ALTA: Sullivan escribió que avisó a la policía y al diario antes del accidente | no |
+| burkes-flat-1966 | omisión | ALTA: Sullivan dijo que no había rastros de animales junto a la huella | no |
+| burkes-flat-1966 | atribución | MEDIA: es un hermano quien cree que la testigo confundió la torre con un ovni | no |
+| burkes-flat-1966 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ca933-mongolia-interior-1985 | cifra/hora | ALTA: el cálculo del cohete se daba por más exacto de lo que es; el rumbo solo coincide a medias | no |
+| ca933-mongolia-interior-1985 | omisión | MEDIA: AP y Good sitúan el avión sobre Lanzhou, a 380 km de las coordenadas | no |
+| ca933-mongolia-interior-1985 | atribución | MEDIA: la traducción no es del CUFOS, y quien dijo que no había aviones fue la Fuerza Aérea | no |
+| ca933-mongolia-interior-1985 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| changping-1980 | omisión | ALTA: según una versión el objeto desapareció a los 40 minutos, con Venus todavía a la vista | no |
+| changping-1980 | atribución | BAJA: lo de primera foto lo decía el diario, no consta que fuera el titular | no |
+| changping-1980 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

@@ -1,0 +1,147 @@
+{
+  "id": "zanthus-1968",
+  "num": 1069,
+  "name": "Zanthus · dos pilotos ven un objeto oscuro con seis menores",
+  "name_en": "Zanthus · two pilots see a dark object with six smaller ones",
+  "seoTitle": "Zanthus 1968: el ovni que acompañó a una avioneta en Australia",
+  "seoTitle_en": "Zanthus 1968: the UFO that paced a plane in Australia",
+  "seoDescription": "El 22 de agosto de 1968, dos pilotos vieron sobre el oeste de Australia una formación oscura mientras la radio fallaba. ¿Pudo ser un espejismo?",
+  "seoDescription_en": "On August 22, 1968, two pilots over Western Australia saw a dark formation while their radio failed. Could it have been a mirage?",
+  "year_start": 1968,
+  "country": "AU",
+  "country_name": "Australia",
+  "flag": "🇦🇺",
+  "location": {
+    "lat": -31.03,
+    "lng": 123.57,
+    "place": "Cerca de Zanthus, Australia Occidental",
+    "place_en": "Near Zanthus, Western Australia",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "objectDetail": "optico",
+  "posterior": {
+    "mundano_natural": 0.58,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.07,
+    "indet": 0.3
+  },
+  "probability": 39,
+  "summary": "La tarde del 22 de agosto de 1968, los pilotos Gordon Smith y Walter Gardin volaban un bimotor sin pasajeros de Adelaida a Perth. Cerca de Zanthus, un punto del ferrocarril que cruza el desierto australiano, vieron un objeto oscuro rodeado de cuatro a seis más pequeños que parecían ir y volver. Avisaron por radio a Kalgoorlie, donde no tenían noticia de otros aviones, y luego perdieron la comunicación unos diez minutos, hasta que el conjunto se marchó. El expediente de la Fuerza Aérea no recoge ninguna entrevista con ellos. Un estudioso propone un espejismo.",
+  "summary_en": "On the afternoon of August 22, 1968, pilots Gordon Smith and Walter Gardin were flying an empty twin-engine plane from Adelaide to Perth. Near Zanthus, a stop on the railroad that crosses the Australian desert, they saw a dark object surrounded by four to six smaller ones that seemed to go out and come back. They radioed Kalgoorlie, which knew of no other traffic, and then lost contact for about ten minutes, until the group left. The Air Force file contains no interview with them. One researcher has proposed a mirage.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "role": "documento",
+      "lead": true,
+      "src": "/pursue/zanthus-1968-portada.jpg",
+      "type": "image",
+      "title": "El informe del capitán Smith",
+      "title_en": "Captain Smith's report",
+      "description": "En inglés. Cuenta que su compañero lo despertó y lo que vieron desde la cabina.",
+      "description_en": "He tells how his colleague woke him and what they saw from the cockpit.",
+      "source": "Archivos Nacionales de Australia, serie A703, 580/1/1 parte 10",
+      "source_en": "National Archives of Australia, series A703, 580/1/1 part 10",
+      "license": "Dominio público en Australia · documento del Gobierno con más de 50 años, derechos de la Corona vencidos",
+      "fallbackUrl": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%2010_646556.pdf"
+    },
+    {
+      "role": "documento",
+      "src": "/pursue/zanthus-1968-informe.pdf",
+      "type": "pdf",
+      "title": "Informe del piloto y cartas de la Fuerza Aérea (en inglés)",
+      "title_en": "The pilot's report and Air Force correspondence",
+      "description": "El informe de Smith, la carta con que la base de Pearce lo envió a Canberra, la pregunta de inteligencia y la respuesta de la aviación civil de Kalgoorlie. Son las páginas 222, 223, 221, 160 y 145 del archivo digital completo.",
+      "description_en": "Smith's report, the letter with which the Pearce base sent it to Canberra, the question from intelligence and the reply from civil aviation in Kalgoorlie. They are pages 222, 223, 221, 160 and 145 of the complete digital file.",
+      "source": "Archivos Nacionales de Australia, serie A703, 580/1/1 parte 10",
+      "source_en": "National Archives of Australia, series A703, 580/1/1 part 10",
+      "license": "Dominio público en Australia · documento del Gobierno con más de 50 años, derechos de la Corona vencidos",
+      "fallbackUrl": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%2010_646556.pdf"
+    }
+  ],
+  "whatHappened": "Gordon Smith y Walter Gardin eran capitanes de Murchison Air Services. El jueves 22 de agosto de 1968 volaban de Adelaida a Perth sin pasajeros en un Piper Navajo, un bimotor de ocho plazas. Iban hacia el oeste a 8.000 pies (2.400 metros), a unos 355 kilómetros por hora. Gardin llevaba los mandos. Smith dormía atrás, en los asientos de pasajeros.\n\nA las 17:40, hora del oeste de Australia, Gardin lo despertó muy agitado y le pidió que fuera adelante. Smith tardó medio minuto en ver algo. Luego lo vio: a la misma altura que ellos y unos 50 grados a la derecha había lo que llamó una formación de aeronaves, una grande en el centro y cuatro o cinco pequeñas alrededor. Se mantenían siempre en la misma posición respecto del avión.\n\nSmith llamó por radio a Kalgoorlie, la ciudad minera que tenían delante, a unos 240 kilómetros. Preguntó qué tráfico había en la zona. Ninguno, le contestaron. Entonces informó de lo que veía, y Kalgoorlie avisó a los vuelos que iban hacia el este. Poco después la comunicación se cortó. Recibían la señal de Kalgoorlie, pero sin voz, solo ruido. Entre los dos llamaron una docena de veces en diez minutos, sin resultado.\n\nMientras tanto, el objeto principal se dividía en dos y volvía a juntarse. Cambiaba un poco de forma, de redondo a algo alargado, siempre entre gris oscuro y negro. Los pequeños, ya unos seis, tenían forma de cigarro. Salían a izquierda y derecha y regresaban, según Smith, sin dar la vuelta como lo haría un avión.\n\nA las 17:50 todo se reunió «as if at a single command», como si obedeciera una sola orden, y se alejó a una velocidad tremenda. En tres o cuatro segundos se hizo pequeño y dejó de verse. La radio volvió en ese momento. Los pilotos aterrizaron en Kalgoorlie a las 18:38, confirmaron allí su aviso y, antes de seguir a Perth, recibieron el consejo de informar a la base aérea de Pearce.\n\nEl informe de Smith, de dos páginas, llegó a Pearce el 11 de noviembre. Smith explicó la demora por el exceso de trabajo. El oficial que lo remitió a Canberra preguntó si hacía falta entrevistar a los pilotos. Inteligencia pidió entonces comprobar si los pilotos habían avisado a la aviación civil. La oficina de Perth no tenía ningún informe. La de Kalgoorlie confirmó en diciembre la llamada por radio: un ovni «in company with six small disc like objects», a unas diez millas al norte de la ruta. Hablaba de discos, donde el informe de Smith dice cigarros. Ahí termina el rastro en el expediente.",
+  "whatHappened_en": "Gordon Smith and Walter Gardin were captains with Murchison Air Services. On Thursday, August 22, 1968, they were flying from Adelaide to Perth without passengers in a Piper Navajo, an eight-seat twin-engine plane. They were heading west at 8,000 feet (2,400 meters), at about 220 miles per hour. Gardin was at the controls. Smith was asleep in the back, in the passenger seats.\n\nAt 5:40 p.m., Western Australian time, Gardin woke him in great excitement and asked him to come up front. It took Smith half a minute to see anything. Then he did: level with them, and about 50 degrees to the right, was what he called a formation of aircraft, a large one in the middle with four or five small ones around it. They held the same position relative to the plane the whole time.\n\nSmith radioed Kalgoorlie, the mining town ahead of them, about 150 miles (240 kilometers) away. He asked what traffic was in the area. None, came the answer. He then reported what they were seeing, and Kalgoorlie warned eastbound flights. Shortly afterward, communications broke down. They could receive Kalgoorlie's signal, but without any voice, only noise. Between them they called about a dozen times in ten minutes, with no result.\n\nMeanwhile, the main object kept splitting in two and joining up again. Its shape changed slightly, from round to somewhat elongated, but it was always dark gray to black. The small ones, now about six, were cigar-shaped. They went out to the left and right and came back, Smith said, without turning the way an airplane would.\n\nAt 5:50 everything came together \"as if at a single command\" and departed at tremendous speed. In three or four seconds it shrank and was out of sight. The radio came back at that moment. The pilots landed at Kalgoorlie at 6:38, confirmed their report there and, before going on to Perth, were advised to inform the air base at Pearce.\n\nSmith's two-page report reached Pearce on November 11. Smith blamed the delay on pressure of work. The officer who sent it on to Canberra asked whether the pilots needed to be interviewed. Intelligence then asked for a check on whether the pilots had reported to civil aviation. The Perth office had no report. In December, the Kalgoorlie office confirmed the radio call: a UFO \"in company with six small disc like objects,\" about ten miles north of the route. It spoke of discs where Smith's report says cigars. There the trail in the file ends.",
+  "whyMatters": "Lo que distingue a este caso es que no depende solo de la memoria: los pilotos hablaron del objeto con una estación de tierra mientras lo tenían delante, y esa estación lo confirmó meses después. Aun así, los dos miraban desde la misma cabina, y todo lo que se sabe del aspecto del objeto viene de ellos.\n\nEl investigador británico Martin Shough, que estudia casos de aviación, propone un espejismo. Cuando una capa de aire caliente descansa sobre otra fría, puede curvar la luz y mostrar, deformadas y partidas, siluetas de cerros o nubes que están mucho más lejos. Eso daría manchas oscuras, a la altura del avión, que acompañan su marcha sin acercarse. La misma capa puede desviar las ondas de radio, y por eso ve posible que imagen y comunicación volvieran casi a la vez. Shough incluye el caso en una lista de episodios parecidos al del avión británico que vio un objeto oscuro con otros pequeños sobre Labrador en 1954: [[boac-centaurus-1954]].\n\nKeith Basterfield, el investigador australiano que halló los documentos, no lo acepta. Entrevistó a Gardin en 2011, y el piloto recordaba objetos que se apartaban 30 grados del principal y una salida hacia arriba, a 45 grados, algo que un espejismo no explica. Shough lo admite, pero responde que son recuerdos de 43 años después y que el informe de 1968 no los menciona. Reconoce también que el caso está lejos de explicarse con facilidad como un espejismo. Gardin también recordaba el Sol sobre el horizonte, y los cálculos dicen que ya se había puesto.\n\nLos diarios complican más el cuadro. Al día siguiente, The Daily News contó que Gardin llevaba unos diez minutos siguiendo el objeto cuando llamó a Smith, y que al principio parecía un resplandor blanco. Eso daría unos 20 minutos en total, aunque el informe de Smith solo habla de diez. El sábado 24, The West Australian describía un gran objeto blanco en rumbo de colisión. El informe dice gris oscuro o negro y una posición fija. Venus brillaba en el oeste, pero mucho más cerca de la ruta del avión que los objetos, y no es oscuro ni se divide.\n\nEn 2011, Gardin recordó que la Fuerza Aérea sí habló con ellos, pero en el expediente no hay rastro de esa conversación. Tampoco figuran la temperatura del aire a esa altura, el registro de radio de Kalgoorlie ni un relato propio de Gardin. Basterfield buscó décadas después los datos del globo meteorológico de ese día y no los encontró. Sin ellos, el espejismo es una idea razonable que no se puede comprobar.",
+  "whyMatters_en": "What sets this case apart is that it does not rest on memory alone: the pilots talked about the object with a ground station while it was in front of them, and that station confirmed it months later. Even so, both men were looking from the same cockpit, and everything known about the object's appearance comes from them.\n\nBritish researcher Martin Shough, who studies aviation cases, proposes a mirage. When a layer of warm air lies over a cold one, it can bend light and show, distorted and broken up, the outlines of hills or clouds that are much farther away. That would produce dark patches, level with the plane, that keep pace with it without getting closer. The same layer can deflect radio waves, which is why he thinks image and communications could have returned to normal almost together. Shough lists the case among episodes similar to that of the British airliner that saw a dark object with smaller ones over Labrador in 1954: [[boac-centaurus-1954]].\n\nKeith Basterfield, the Australian researcher who found the documents, does not accept it. He interviewed Gardin in 2011, and the pilot remembered objects that moved 30 degrees away from the main one and a departure upward, at 45 degrees, something a mirage does not explain. Shough concedes this but replies that these are memories from 43 years later and that the 1968 report does not mention them. He also acknowledges that the case is far from easily explained as a mirage. Gardin also remembered the Sun above the horizon, and calculations show it had already set.\n\nThe newspapers complicate the picture further. The next day, The Daily News said Gardin had been following the object for about ten minutes when he called Smith, and that it first looked like a white glow. That would make about 20 minutes in all, although Smith's report speaks only of ten. On Saturday the 24th, The West Australian described a big white object on a collision course. The report says dark gray or black and a fixed position. Venus was shining in the west, but much closer to the plane's route than the objects were, and it is neither dark nor does it split.\n\nIn 2011, Gardin recalled that the Air Force did speak to them, but the file holds no trace of that conversation. Also missing are the air temperature at that height, the Kalgoorlie radio log and an account by Gardin himself. Decades later, Basterfield looked for that day's weather balloon data and did not find it. Without it, the mirage is a reasonable idea that cannot be tested.",
+  "evidence": [
+    "Informe de Gordon W. Smith (580/1/1 parte 10, páginas 222 y 223 del PDF): desde las 09:40 hasta las 09:50 de Greenwich, a 130 millas náuticas al este de Kalgoorlie, una formación «maintaining station with us», de color «dark grey to black».",
+    "El mismo informe: perdieron la voz por radio, con «only a hash and static», y la recuperaron justo después de la marcha de los objetos. Los pilotos descartaron globos, gases y trucos de luz, y concluyeron que eran aeronaves. El objeto principal se veía del tamaño de un Boeing 707 a unas diez millas.",
+    "Mensaje del 12 de diciembre de 1968 (folio 29): la aviación civil de Kalgoorlie confirma que el VH-RTO preguntó por el tráfico hacia las 09:40 de Greenwich y dio aviso de un ovni con seis objetos pequeños «approximately ten miles north of track».",
+    "Memorando del 9 de diciembre de 1968 (folio 26): señala que una carta del 24 de agosto ya mencionaba el caso, aunque el informe no llegó hasta el 11 de noviembre. Ese mismo 24 de agosto, el caso ya estaba en los diarios.",
+    "The West Australian, 24 de agosto de 1968, p. 13: Smith estaba seguro de que no era un avión ni un satélite, al revés de lo que concluyó en su informe, y «retained an open mind».",
+    "Entrevista de Keith Basterfield a Walter Gardin, 15 de septiembre de 2011: al principio creyó que era un globo; dijo que los objetos pequeños se unieron al grande por debajo.",
+    "Posiciones calculadas para las 09:40 de Greenwich: el Sol, unos 4 grados bajo el horizonte; Venus, a 12 grados de altura hacia el oeste."
+  ],
+  "evidence_en": [
+    "Report by Gordon W. Smith (580/1/1 part 10, PDF pages 222 and 223): from 09:40 to 09:50 Greenwich time, 130 nautical miles east of Kalgoorlie, a formation \"maintaining station with us,\" \"dark grey to black\" in color.",
+    "The same report: they lost voice radio, with \"only a hash and static,\" and got it back right after the objects left. The pilots ruled out balloons, gases and tricks of light and concluded that the objects were aircraft. The main one looked the size of a Boeing 707 about ten miles away.",
+    "Message of December 12, 1968 (folio 29): civil aviation in Kalgoorlie confirms that VH-RTO asked about traffic at about 09:40 Greenwich time and reported a UFO with six small objects \"approximately ten miles north of track.\"",
+    "Memo of December 9, 1968 (folio 26): it notes that a letter dated August 24 had already mentioned the case, although the report did not arrive until November 11. By August 24, the case was already in the newspapers.",
+    "The West Australian, August 24, 1968, p. 13: Smith was sure it was not an aircraft or a satellite, the opposite of what his report concluded, and \"retained an open mind.\"",
+    "Keith Basterfield's interview with Walter Gardin, September 15, 2011: at first he thought it was a balloon; he said the small objects merged with the large one from below.",
+    "Positions calculated for 09:40 Greenwich time: the Sun, about 4 degrees below the horizon; Venus, 12 degrees up in the west."
+  ],
+  "sources": [
+    {
+      "name": "Archivos Nacionales de Australia, serie A703, expediente 580/1/1 parte 10",
+      "name_en": "National Archives of Australia, series A703, file 580/1/1 part 10",
+      "url": "https://archive.org/download/AustralianUFOFiles/A703_580-1-1_Part%2010_646556.pdf",
+      "note": "En inglés. Páginas 145, 160 y 218 a 223 del PDF: el informe de Smith y la correspondencia entre la base de Pearce y el Departamento del Aire.",
+      "note_en": "PDF pages 145, 160 and 218 to 223: Smith's report and the correspondence between the Pearce base and the Department of Air."
+    },
+    {
+      "name": "Martin Shough y Wim van Utrecht, Caelestia, «The Dark Blob Catalogue», caso 14",
+      "name_en": "Martin Shough and Wim van Utrecht, Caelestia, \"The Dark Blob Catalogue,\" case 14",
+      "url": "https://www.caelestia.be/darkblob14.html",
+      "note": "En inglés. La hipótesis del espejismo y la respuesta a Basterfield.",
+      "note_en": "The mirage hypothesis and the reply to Basterfield."
+    },
+    {
+      "name": "Keith Basterfield, «Cold case: Zanthus 22 August 1968, Part three», 13 de septiembre de 2011",
+      "name_en": "Keith Basterfield, \"Cold case: Zanthus 22 August 1968, Part three,\" September 13, 2011",
+      "url": "https://ufos-scientificresearch.blogspot.com/2011/09/cold-case-zanthus-22-august-1968-part_2303.html",
+      "note": "En inglés. Qué hizo la Fuerza Aérea y la posición de los astros.",
+      "note_en": "What the Air Force did and the positions of the Sun, Moon and planets."
+    },
+    {
+      "name": "Keith Basterfield, entrevista con Walter Gardin, septiembre de 2011",
+      "name_en": "Keith Basterfield, interview with Walter Gardin, September 2011",
+      "url": "https://ufos-scientificresearch.blogspot.com/2011/09/one-of-witnesses-to-22-aug-1968-zanthus.html",
+      "note": "En inglés. Hecha por teléfono el 15 de septiembre, 43 años después.",
+      "note_en": "Conducted by phone on September 15, 43 years later."
+    },
+    {
+      "name": "The West Australian, «Check on sighting», 24 de agosto de 1968, p. 13, transcrito por Keith Basterfield",
+      "name_en": "The West Australian, \"Check on sighting,\" August 24, 1968, p. 13, transcribed by Keith Basterfield",
+      "url": "https://ufos-scientificresearch.blogspot.com/2011/09/zanthus-sighting-newspaper-article.html",
+      "note": "En inglés.",
+      "note_en": "Full text of the story."
+    },
+    {
+      "name": "The Daily News (Perth), «Pilot tells of strange UFO», 23 de agosto de 1968, reproducido en la revista Panorama",
+      "name_en": "The Daily News (Perth), \"Pilot tells of strange UFO,\" August 23, 1968, reprinted in the magazine Panorama",
+      "note": "En inglés. Consultado en la transcripción de Keith Basterfield, que no se enlaza porque trae los domicilios de los pilotos.",
+      "note_en": "Consulted in Keith Basterfield's transcription, which is not linked because it includes the pilots' home addresses."
+    },
+    {
+      "name": "APRO Bulletin, enero-febrero de 1969, pp. 1 y 4",
+      "name_en": "APRO Bulletin, January-February 1969, pp. 1 and 4",
+      "url": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201969%2001%2000%20-%20January-February.pdf",
+      "note": "En inglés. Resume el informe de Smith y cita parte de él, cinco meses después del suceso.",
+      "note_en": "Summarizes Smith's report and quotes part of it, five months after the event."
+    }
+  ],
+  "classBasis": {
+    "es": "Martin Shough propone un espejismo: siluetas lejanas deformadas por una capa de aire caliente, que también podría explicar el corte de la radio. Es una causa discutida, no refutada, y el propio Shough dice que el caso está lejos de explicarse con facilidad así. Se le oponen los movimientos a los lados, la partida en pocos segundos y el recuerdo de Gardin, en 2011, de desplazamientos de 30 grados y una salida hacia arriba, que Shough considera poco fiable por tardío. No se conocen datos del aire de ese día que permitan comprobarlo.",
+    "en": "Martin Shough proposes a mirage: distant outlines distorted by a layer of warm air, which could also account for the radio loss. The cause is disputed, not refuted, and Shough himself says the case is far from easily explained this way. Against it are the sideways movements, the departure within seconds and Gardin's recollection, in 2011, of 30-degree excursions and an upward exit, which Shough considers unreliable because it came so late. There are no known atmospheric data from that day to test it.",
+    "source": "Caelestia, «The Dark Blob Catalogue», caso 14",
+    "source_en": "Caelestia, \"The Dark Blob Catalogue,\" case 14",
+    "url": "https://www.caelestia.be/darkblob14.html"
+  },
+  "evidenceReviewed": "2027-01-01"
+}
