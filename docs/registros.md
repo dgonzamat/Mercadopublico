@@ -403,6 +403,14 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Silverton 1965**: no se conoce el resultado del análisis del CSIR. **Rosmead 1972**: no se localizó el informe del laboratorio de la policía; lo citan Cynthia Hind (*UFO Afrinews* 1, 1988) y el *Daily Maverick* (2021).
 - **Commons desde la nube**: la API de búsqueda no responde; sirven las categorías y los archivos enlazados en los artículos de Wikipedia, con reintentos cada pocos segundos.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 49, Argentina y Brasil de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `rally-bahia-blanca-1978` (última hoja del memorando policial de Pedro Luro, fotografiada por Visión OVNI), `viedma-1976` (recorte de *Clarín*), `represa-funil-1970` y `pirassununga-1969` (papeles del SIOANI, Fuerza Aérea Brasileña). El archivo completo del cuestionario de Funil no se aloja: trae la dirección, el teléfono y datos de salud de la familia del testigo.
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `punta-medanos-1963` (el informe naval solo se leyó como texto extraído en academia.edu), `chascomus-teletransportacion-1968` (el afiche y las revistas tienen derechos), `villa-carlos-paz-1968`, `duas-pontes-1962`, `duque-de-caxias-1966` y `pratinha-sacramento-1971` (solo páginas de *Flying Saucer Review*, boletines de la SBEDV, la APRO y el NICAP, con derechos). El buscador de Commons no respondió ese día por límite de uso: no está agotado, solo sin consultar.
+- **Lecturas sin segunda fuente**: el informe naval de Punta Médanos (hora, posición y 25° a estribor) y los originales de la prensa brasileña, que se citan por las revistas que los reproducen.
+- **Pendiente de hallar**: el expediente policial 291/68 de Villa Carlos Paz. Si aparece, la ficha podría pasar de B a A.
+- **Erratas de las fuentes**: la luz de Duque de Caxias fue a las 0:40, no a las 10:40; el encuentro de Pirassununga fue el 6 de febrero de 1969, no el 7.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 47, países poco cubiertos de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `lituania-vuelo-831-1976` (informe de la CIA de una página, archive.org `CIAUFO`).

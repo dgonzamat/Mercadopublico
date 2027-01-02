@@ -1,0 +1,44 @@
+{
+ "punta-medanos-1963": {
+  "jpg": "medanos.jpg",
+  "title": "Recreación · El objeto sin luces y la brújula girada del buque",
+  "title_en": "Recreation · The unlit object and the ship's compass turned aside",
+  "description": "Sigue lo que se publicó del parte naval; la forma del objeto no se describió con detalle.",
+  "description_en": "It follows what was published of the Navy report; the object's shape was not described in detail."
+ },
+ "chascomus-teletransportacion-1968": {
+  "jpg": "chascomus.jpg",
+  "title": "Recreación · El Peugeot 403 entra en la niebla de la ruta, la escena del relato inventado",
+  "title_en": "Recreation · The Peugeot 403 enters the fog on the road, the scene of the invented story",
+  "description": "El matrimonio nunca existió: la historia se inventó para promocionar una película.",
+  "description_en": "The couple never existed: the story was made up to promote a film."
+ },
+ "villa-carlos-paz-1968": {
+  "jpg": "carlospaz.jpg",
+  "title": "Recreación · El hombre de la esfera en el comedor del motel, según María Elodia Pretzel",
+  "title_en": "Recreation · The man with the sphere in the motel dining room, as María Elodia Pretzel told it",
+  "description": "Sigue el relato de la joven; los rasgos del hombre y del comedor no se conocen con detalle.",
+  "description_en": "It follows the young woman's account; the man's features and the dining room are not known in detail."
+ },
+ "duas-pontes-1962": {
+  "jpg": "duaspontes.jpg",
+  "title": "Recreación · Las dos esferas ante la casa, según el niño Raimundo",
+  "title_en": "Recreation · The two balls in front of the house, as the boy Raimundo told it",
+  "description": "Muestra el momento anterior al polvo amarillo que describió el niño; la casa no se conoce en detalle.",
+  "description_en": "It shows the moment before the yellow dust the boy described; the house is not known in detail."
+ },
+ "duque-de-caxias-1966": {
+  "jpg": "caxias.jpg",
+  "title": "Recreación · El óvalo blanco sobre la refinería, de madrugada",
+  "title_en": "Recreation · The white oval over the refinery before dawn",
+  "description": "La planta es una composición; la forma del objeto sigue lo que contaron los testigos.",
+  "description_en": "The plant is a composite; the object's shape follows what the witnesses said."
+ },
+ "pratinha-sacramento-1971": {
+  "jpg": "pratinha.jpg",
+  "title": "Recreación · Los dos objetos en forma de palangana junto a la avioneta",
+  "title_en": "Recreation · The two basin-shaped objects beside the small plane",
+  "description": "El modelo de la avioneta no se conoce.",
+  "description_en": "The model of the plane is not known."
+ }
+}
