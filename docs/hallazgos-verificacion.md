@@ -3203,3 +3203,4 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | cheliabinsk-l29-1989 | omisión | ALTA: Haines anotó que el tamaño aparente daba un objeto demasiado grande | no |
 | cheliabinsk-l29-1989 | omisión | ALTA: Haines cambió de opinión sobre las microondas entre un artículo y otro | no |
 | cheliabinsk-l29-1989 | atribución | Ninguna fuente da horas de vuelo; solo años de experiencia | no |
+| murmansk-globo-1990 | visual | El orquestador preparó una recreación y E53 la frenó: había documento de la CIA; abre con un recorte de su relato | sí |

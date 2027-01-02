@@ -58,18 +58,6 @@
   "description": "Sigue el relato de Kuzmin; el objeto aparece más cerca de lo que él calculó.",
   "description_en": "Follows Kuzmin's account; the object is drawn closer than he estimated."
  },
- "murmansk-globo-1990": {
-  "jpg": "murmansk.jpg",
-  "title": "Recreación · El globo iluminado por el sol sobre Múrmansk",
-  "title_en": "Recreation · The sunlit balloon over Murmansk",
-  "description": "La ciudad sale de una foto de abril de 2010; el globo está agrandado.",
-  "description_en": "The city comes from a photo taken in April 2010; the balloon is enlarged.",
-  "base": {
-   "autor": "kallerna",
-   "licencia": "CC BY-SA 3.0",
-   "file": "Panorama_of_Murmansk_from_Omni_Hotel_Murmansk_edit.jpg"
-  }
- },
  "konantsevo-1989": {
   "jpg": "konantsevo.jpg",
   "title": "Recreación · La bola abierta y la figura sin cabeza de Konantsevo",

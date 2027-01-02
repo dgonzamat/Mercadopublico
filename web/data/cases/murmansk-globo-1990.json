@@ -94,21 +94,21 @@
  "evidenceReviewed": "2027-01-02",
  "documents": [
   {
-   "src": "/pursue/murmansk-globo-1990-recreacion.webp",
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/murmansk-globo-1990-portada.jpg",
    "type": "image",
-   "role": "contexto",
-   "title": "Recreación · El globo iluminado por el sol sobre Múrmansk",
-   "title_en": "Recreation · The sunlit balloon over Murmansk",
-   "description": "La ciudad sale de una foto de abril de 2010; el globo está agrandado.",
-   "description_en": "The city comes from a photo taken in April 2010; the balloon is enlarged.",
-   "source": "Dibujo de UAP Codex a partir de una foto de kallerna, Wikimedia Commons",
-   "source_en": "UAP Codex drawing based on a photo by kallerna, Wikimedia Commons",
-   "license": "CC BY-SA 3.0",
-   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_Murmansk_from_Omni_Hotel_Murmansk_edit.jpg"
+   "title": "El derribo, en la traducción estadounidense del diario del ejército",
+   "title_en": "The shootdown, in the U.S. translation of the army newspaper",
+   "description": "En inglés: el objeto estuvo sobre Múrmansk a 29.000 metros; era un globo y lo derribaron a las 8:06.",
+   "description_en": "The object was over Murmansk at 29,000 meters; it was a balloon and was shot down at 8:06 a.m.",
+   "source": "CIA, FBIS, documento C00174870, desclasificado en 2010",
+   "source_en": "CIA, FBIS, document C00174870, released in 2010",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://documents2.theblackvault.com/documents/cia/ufos/C05516678.pdf"
   },
   {
    "role": "documento",
-   "lead": false,
    "src": "/pursue/murmansk-globo-1990-cia.pdf",
    "type": "pdf",
    "title": "«Las fuerzas de defensa aérea derriban un globo sobre Kola» (en inglés)",

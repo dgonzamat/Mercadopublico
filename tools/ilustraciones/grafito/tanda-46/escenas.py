@@ -33,16 +33,6 @@ def roosevelt():
                 if abs(u)<1:luz(G,cx+a*np.sin(u*1.45),cy+dy+13*np.cos(u*1.45),4.2,1,5)
     luz(G,1385,226,15,1,9)
     guarda(G,'roosevelt.png')
-def murmansk():
-    G=base(C+'murm.jpg')[60:];H,W=G.shape
-    fila=np.linspace(.16,.5,900)[:,None]*np.ones((1,W));T=np.clip((G-.1)*.55,0,1)
-    b=G.shape[0];m=np.clip((np.arange(H)-75)/60,0,1)[:,None]
-    T=T*m+.5*(1-m);G=np.concatenate([fila,T]);z=slice(880,920);G[z]=n(G[z],(8,0));estrellas(G,380,3,60)
-    r=np.random.default_rng(4)
-    for _ in range(90):luz(G,r.uniform(80,1860),900+r.uniform(150,235),1.5,.9,5)
-    t,A=pinta(lambda p:suma(elip(p,(.82,.82,.82),(0,.15,0)),cono(p,-1.05,.05,-.35,.5),.25),250,1.15,L=(.9,-.1,-.5),amb=.5,dif=.45,bri=.3);pega(G,np.clip(t,0,1),A,1210,360)
-    Y,X=np.mgrid[:G.shape[0],:G.shape[1]];d=np.hypot(X-1210,Y-345);G+=(1-G)*.32*np.exp(-np.maximum(d-95,0)/90)*(1-0)
-    guarda(G,'murmansk.png')
 F=os.path.join(os.environ.get('FIGS','/mnt/project-files/diseno/grafito-tanda-1/codigo/figuras'),'')
 def ruido(h,w,ex,ey,k,oct=4):   # textura de ruido: ex, ey = tamaño del grano en px
     r=np.random.default_rng(k);N=np.zeros((h,w));a=1.
