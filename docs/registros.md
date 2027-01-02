@@ -374,6 +374,15 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Isla Mosquito 2007** (`autillo-mosquito-island-2007`): el informe no trae foto de las muestras y no se localizó un análisis posterior.
 - **Con documento propio**: `turcas-caicos-tres-aviones-2024` (partes de la FAA), `snaefell-antena-2001` y `jersey-luz-carpa-1993` (Ministerio de Defensa británico; en Jersey, solo la copia DEFE 24/1964, porque la otra deja iniciales sin tachar), `sirena-suduroy-1670` (Debes) y `manati-santa-elena-1691` (Dampier).
 - **Ascensión y Tristán de Acuña** van dentro de Santa Elena (ISO SH); no se buscó un caso propio para cada una. Commons limitó parte de las consultas.
+### Registro (NO re-buscar) · visuales y fuentes de Australia y China de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `mackay-dc3-1953`, `zanthus-1968` y `canberra-aeropuerto-1965`, con páginas de los expedientes de la Fuerza Aérea Australiana (Archivos Nacionales, serie A703). Los PDF enteros, con texto, están en archive.org `AustralianUFOFiles`.
+- **Informe de H. Turner, 1954** (A703 554/1/30 parte 1, pp. 260-276 del PDF): trae una tabla con decenas de avisos australianos de 1950 a 1954 y su comentario. Consultarla antes de escribir que un caso de esos años no está en los archivos; el OCR confunde los nombres («Maokay»).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `burkes-flat-1966` (recortes y croquis con derechos), `ca933-mongolia-interior-1985` (no se conoce foto) y `changping-1980` (la foto del *Beijing Wanbao* de 1980 circula en copias de revistas, con derechos).
+- **Burkes Flat**: no se alojan ni se citan el nombre del joven que murió ni las señas de los testigos.
+- **CA933**: la relación con el lanzamiento del Kosmos-1658 es un cálculo propio con el GCAT, con un margen de uno o dos minutos y unos cientos de kilómetros; no se halló publicación que la haga.
+- **En reserva por falta de fuentes**: Chongqing, 28 mar 1990 (E8472), cuatro líneas de un cable de la DIA que citan al *Wen Wei Po*, sin testigos; Lanzhou, 27 dic 1980 (E7712), dos obreros, solo en *IUR* 7/6, p. 13; y Universidad Tsinghua, ago 1980 (E7637), un párrafo sin nombres ni día exacto en la misma página.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 46, Brasil y Rusia de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `murmansk-globo-1990` (traducción de la CIA del artículo de *Krasnaya Zvezda* sobre el derribo, C05516678).
