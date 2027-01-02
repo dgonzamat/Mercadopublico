@@ -18,13 +18,15 @@
   },
   "tier": "A",
   "epistemicStatus": "documented",
-  "mundanoType": "sin_propuesta",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "globo",
   "classBasis": {
-    "es": "Hay dos causas propuestas y ninguna está demostrada. En 1949, el capitán Charles C. Robinson pensó en un cartón o una pieza ligera de metal levantados por el viento; una nota manuscrita responde que las corrientes de la zona no bastaban. En 2021, Tim Printy propuso en SUNlite un posible globo, porque el objeto se fue con el viento, pero no cita el registro de ninguno y la duración no le encaja del todo. La tarjeta dice «Unidentified». La tasa base apunta a una causa corriente: los 174 casos que AARO resolvió en su informe de 2024 fueron todos objetos convencionales, aunque muchos otros siguen abiertos.",
-    "en": "Two causes have been proposed and neither is proven. In 1949 Captain Charles C. Robinson thought of a piece of cardboard or light metal lifted by the wind; a handwritten note answers that updrafts in the area were not strong enough. In 2021 Tim Printy suggested in SUNlite a possible balloon, because the object left with the wind, but he cites no record of one and the duration does not quite fit. The card reads \"Unidentified.\" The base rate points to an ordinary cause: the 174 cases AARO resolved in its 2024 report were all conventional objects, although many others remain open.",
-    "source": "Archivo 319.1 «Flying Discs 1949» (342_HS1-416511228), p. 91 · Project Blue Book, expediente 1949-01-6792163, pp. 1 y 15 · SUNlite 13-1 (2021) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), tasa base",
-    "source_en": "File 319.1 \"Flying Discs 1949\" (342_HS1-416511228), p. 91 · Project Blue Book, file 1949-01-6792163, pp. 1 and 15 · SUNlite 13-1 (2021) · AARO — Fiscal Year 2024 Consolidated Annual Report on UAP (Nov 14, 2024), base rate",
-    "url": "https://archive.org/download/pursue-uap-documents-2026/Release_01/342_HS1-416511228_box186_319.1-Flying-Discs-1949.pdf"
+    "es": "Tim Printy propuso en SUNlite (2021) un posible globo: el objeto subió balanceándose y se alejó más o menos a favor del viento. No está demostrado. No cita el registro de ningún globo, y él mismo señala que con ese viento no debió verse más de 10 o 15 minutos, cuando el expediente da 15 en un lugar y 28 en otro. La otra idea, un cartón o una pieza ligera de metal levantados por el viento (capitán Charles C. Robinson, 1949), la contesta una nota a mano del mismo expediente: las corrientes de la zona no bastaban. La tarjeta dice «Unidentified».",
+    "en": "Tim Printy proposed in SUNlite (2021) a possible balloon: the object rose while rocking and drifted off roughly with the wind. It is not proven. He cites no record of any balloon, and he notes himself that with that wind it should not have been visible for more than 10 or 15 minutes, while the file gives 15 in one place and 28 in another. The other idea, a piece of cardboard or light metal lifted by the wind (Captain Charles C. Robinson, 1949), is answered by a handwritten note in the same file: updrafts in the area were not strong enough. The card reads \"Unidentified.\"",
+    "source": "SUNlite 13-1 (2021) · Archivo 319.1 «Flying Discs 1949» (342_HS1-416511228), p. 91 · Project Blue Book, expediente 1949-01-6792163, pp. 1 y 15",
+    "source_en": "SUNlite 13-1 (2021) · File 319.1 \"Flying Discs 1949\" (342_HS1-416511228), p. 91 · Project Blue Book, file 1949-01-6792163, pp. 1 and 15",
+    "url": "http://www.astronomyufo.com/UFO/SUNlite13_1.pdf"
   },
   "posterior": {
     "mundano_natural": 0.62,
@@ -118,6 +120,7 @@
     {
       "name": "Tim Printy, «The 701 Club: Case 275 January 4, 1949 Hickam Field, Hawaii», SUNlite, vol. 13, n.º 1 (enero-febrero de 2021), pp. 5 y 6",
       "name_en": "Tim Printy, \"The 701 Club: Case 275 January 4, 1949 Hickam Field, Hawaii,\" SUNlite, vol. 13, no. 1 (January-February 2021), pp. 5-6",
+      "url": "http://www.astronomyufo.com/UFO/SUNlite13_1.pdf",
       "note": "Propone «a possible balloon» (un posible globo) a partir de los datos de viento.",
       "note_en": "Proposes \"a possible balloon\" based on wind data."
     },
@@ -129,5 +132,5 @@
       "note_en": "Base rate: the 174 cases AARO resolved were all resolved as prosaic objects, although many others remain unresolved."
     }
   ],
-  "evidenceReviewed": "2026-12-23"
+  "evidenceReviewed": "2027-01-02"
 }

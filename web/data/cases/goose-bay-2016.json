@@ -20,7 +20,9 @@
  },
  "tier": "A",
  "epistemicStatus": "documented",
- "mundanoType": "sin_propuesta",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "avion",
  "posterior": {
   "mundano_natural": 0.74,
   "humana_clasificada": 0.04,
@@ -78,11 +80,11 @@
   }
  ],
  "classBasis": {
-  "es": "Ninguna fuente conocida dice qué era. Las luces descritas son las de un avión, pero el registro canadiense y la bitácora militar no lo identifican. Que falte una causa no prueba que no fuera ordinaria: la AARO, la oficina del Pentágono que estudia estos avisos, cerró 174 casos en su informe de 2024, todos como objetos corrientes.",
-  "en": "No known source says what it was. The lights described are those of an airplane, but the Canadian record and the military logbook do not identify it. The lack of a cause does not prove it was not an ordinary one: AARO, the Pentagon office that studies these reports, closed 174 cases in its 2024 report, all as ordinary objects.",
-  "source": "Registro CADORS 2016A1096 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
-  "source_en": "CADORS record 2016A1096 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
-  "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  "es": "No se sabe qué avión era, pero la primera tripulación avisó de un posible avión, y las luces que describieron dos de las tres, una blanca y una baliza que gira o destella, son las de un avión. En contra: no había datos de radar que confirmaran otro aparato, el registro canadiense no lo identifica y los dos cazas CF-18 no localizaron nada. Un avión militar con el transpondedor apagado encajaría, pero ningún documento publicado lo propone.",
+  "en": "No one knows which airplane it was, but the first crew reported a possible aircraft, and the lights that two of the three described, a white one and a rotating or flashing beacon, are those of an airplane. Against it: there was no radar data to confirm another aircraft, the Canadian record does not identify it, and the CF-18 fighters located nothing. A military airplane with its transponder off would fit, but no published document proposes it.",
+  "source": "Registro CADORS 2016A1096 · CTV News, Daniel Otis (31 de octubre de 2022)",
+  "source_en": "CADORS record 2016A1096 · CTV News, Daniel Otis (October 31, 2022)",
+  "url": "https://www.ctvnews.ca/canada/article/ufos-canadian-air-force-responds-to-threats-with-cf-18-fighter-jets/"
  },
  "evidenceReviewed": "2027-01-02",
  "documents": [

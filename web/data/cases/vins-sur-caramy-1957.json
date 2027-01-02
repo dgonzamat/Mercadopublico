@@ -20,7 +20,9 @@
   },
   "tier": "A",
   "epistemicStatus": "documented",
-  "mundanoType": "sin_propuesta",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "helicoptero",
   "posterior": {
     "mundano_natural": 0.62,
     "humana_clasificada": 0.12,
@@ -136,11 +138,11 @@
     }
   ],
   "classBasis": {
-    "es": "Ninguna fuente demuestra qué era. La tarjeta estadounidense dice «Unreliable report», que juzga el informe y no nombra una causa, y «hoax» (engaño) quedó tachado. Un suboficial de la gendarmería propuso un aparato teledirigido de la isla del Levante, sin pruebas. Éric Maillot propone un helicóptero Djinn (1998 y 2024), pero no halló registro de ninguno allí y el aparato era mayor que el cono. La tasa base apunta a una causa corriente: el GEIPAN, la oficina oficial francesa, solo deja sin identificar tras investigar el 3,3 %. En contra: dos relatos separados y unas huellas que vio la policía, conocidos casi solo por Guieu.",
-    "en": "No source shows what it was. The American card says \"Unreliable report,\" which judges the report and names no cause, and \"hoax\" was crossed out. A gendarmerie NCO proposed a remote-controlled machine from the Île du Levant, without proof. Éric Maillot proposes a Djinn helicopter (1998 and 2024), but found no record of one there, and the craft was larger than the cone. The base rate points to an ordinary cause: GEIPAN, the official French office, leaves only 3.3% unidentified after investigation. Against: two separate accounts and marks seen by the police, known almost only through Guieu.",
-    "source": "CNES, página del GEIPAN; Éric Maillot (2024); Project Blue Book, tarjeta del caso (p. 1 del extracto)",
-    "source_en": "CNES, GEIPAN page; Éric Maillot (2024); Project Blue Book, case card (p. 1 of the extract)",
+    "es": "Éric Maillot propone un helicóptero Djinn (1998 y 2024): visto de frente, la cabina parece un cono, y el aire del rotor pudo barrer la tierra y sacudir las señales. No está demostrado. No halló registro de un Djinn allí, el aparato era mayor que el cono y nadie habló de un piloto. Un suboficial de la gendarmería pensó en un aparato teledirigido de la isla del Levante, sin pruebas. La tarjeta estadounidense dice «Unreliable report», que juzga el informe y no nombra una causa, y «hoax» (engaño) quedó tachado. El GEIPAN, la oficina oficial francesa, solo deja sin identificar tras investigar el 3,3 % de los casos.",
+    "en": "Éric Maillot proposes a Djinn helicopter (1998 and 2024): seen head-on, its cabin looks like a cone, and the rotor wash could have swept the ground and shaken the signs. It is not proven. He found no record of a Djinn there, the machine was larger than the cone and nobody mentioned a pilot. A gendarmerie NCO thought of a remote-controlled machine from the Île du Levant, without proof. The American card says \"Unreliable report,\" which judges the report and names no cause, and \"hoax\" was crossed out. GEIPAN, the official French office, leaves only 3.3% of cases unidentified after investigation.",
+    "source": "Éric Maillot (2024); Project Blue Book, tarjeta del caso (p. 1 del extracto); CNES, página del GEIPAN",
+    "source_en": "Éric Maillot (2024); Project Blue Book, case card (p. 1 of the extract); CNES, GEIPAN page",
     "url": "https://cnes.fr/projets/geipan"
   },
-  "evidenceReviewed": "2026-12-25"
+  "evidenceReviewed": "2027-01-02"
 }

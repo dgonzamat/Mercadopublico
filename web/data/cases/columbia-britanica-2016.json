@@ -20,7 +20,9 @@
  },
  "tier": "A",
  "epistemicStatus": "documented",
- "mundanoType": "sin_propuesta",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "avion",
  "posterior": {
   "mundano_natural": 0.8,
   "humana_clasificada": 0.03,
@@ -74,11 +76,11 @@
   }
  ],
  "classBasis": {
-  "es": "Ninguna fuente conocida propone una causa. La tripulación creyó ver otro avión, pero ni el control civil ni la fuerza aérea encontraron uno. Que falte una causa no prueba que no fuera ordinaria: la AARO, la oficina del Pentágono que estudia estos avisos, cerró 174 casos en su informe de 2024, todos como objetos corrientes.",
-  "en": "No known source proposes a cause. The crew thought they were seeing another airplane, but neither civilian control nor the air force found one. The lack of a cause does not prove it was not an ordinary one: AARO, the Pentagon office that studies these reports, closed 174 cases in its 2024 report, all as ordinary objects.",
-  "source": "Registro CADORS 2016P1783 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
-  "source_en": "CADORS record 2016P1783 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
-  "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  "es": "La tripulación informó de que estaba alcanzando a otro avión, y así consta en el registro oficial canadiense. Nadie lo confirmó: ni el control civil ni la fuerza aérea encontraron un aparato allí. En contra pesa también la luz: una o tres luces rojas fijas, sin blanca ni destellos, no son lo que se espera ver al alcanzar a otro avión. Un avión con el transpondedor averiado o apagado no aparecería en la pantalla del controlador, pero nadie lo comprobó.",
+  "en": "The crew reported that they were overtaking another aircraft, and the official Canadian record says so. No one confirmed it: neither civilian control nor the air force found an aircraft there. The light also counts against it: one or three steady red lights, with no white light or flashes, are not what you expect to see when overtaking another airplane. An airplane with a faulty or switched-off transponder would not show on the controller's screen, but no one checked.",
+  "source": "Registro CADORS 2016P1783 · Motherboard (VICE), 29 de noviembre de 2021",
+  "source_en": "CADORS record 2016P1783 · Motherboard (VICE), November 29, 2021",
+  "url": "https://www.vice.com/en/article/canada-military-rcaf-ufos-sightings"
  },
  "evidenceReviewed": "2027-01-02",
  "documents": [

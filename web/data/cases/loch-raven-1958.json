@@ -18,7 +18,9 @@
   },
   "tier": "A",
   "epistemicStatus": "documented",
-  "mundanoType": "sin_propuesta",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "objectDetail": "globo",
   "posterior": {
     "mundano_natural": 0.59,
     "humana_clasificada": 0.04,
@@ -163,11 +165,11 @@
     }
   ],
   "classBasis": {
-    "es": "La única causa propuesta es débil: en 1973, Alan Sharp sugirió en el Merseyside UFO Bulletin un globo que soltó su carga, sin un registro que lo sitúe allí, y Roy Dutton la rechazó en el número siguiente. En el expediente, Lakehurst negó que hubiera dirigibles y mencionó dos globos publicitarios sueltos, sin fecha (p. 22). Staples descartó un avión por la altura y los gases por el ruido (p. 16), aunque el estampido le recordó al de un avión supersónico (p. 15). No hallar la causa no prueba que no fuera ordinaria: en 2024 la AARO del Pentágono dio por resueltos 174 casos, todos como objetos convencionales, aunque «muchos otros casos siguen sin resolver».",
-    "en": "The only proposed cause is weak: in 1973 Alan Sharp suggested in the Merseyside UFO Bulletin a balloon that released its payload, with no record placing one there, and Roy Dutton rejected it in the next issue. In the file, Lakehurst denied there were blimps and mentioned two loose advertising balloons, undated (p. 22). Staples ruled out an aircraft because of the height and gases because of the noise (p. 16), though the boom reminded him of a supersonic aircraft (p. 15). Failing to find a cause does not prove it was not ordinary: in 2024 the Pentagon's AARO resolved \"all 174 cases\" to \"prosaic objects,\" though \"many other cases remain unresolved.\"",
-    "source": "Merseyside UFO Bulletin, vol. 6, n.º 1 y 2 (1973) · Project Blue Book, expediente 1958-10-7201675 (pp. 15, 16 y 22) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
-    "source_en": "Merseyside UFO Bulletin, vol. 6, nos. 1 and 2 (1973) · Project Blue Book, file 1958-10-7201675 (pp. 15, 16 and 22) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
-    "url": "https://archive.org/details/1958-10-7201675-NOfBaltimore-Md"
+    "es": "Alan Sharp propuso en 1973, en el Merseyside UFO Bulletin, un globo grande y medio desinflado que soltó su carga con un explosivo y subió aligerado. No está demostrado: no presentó ningún registro que lo sitúe allí, y Roy Dutton lo rechazó en el número siguiente, porque soltar una carga no pide una explosión así. En el expediente, la base de Lakehurst negó que hubiera dirigibles y mencionó dos globos publicitarios sueltos, sin fecha (p. 22). Staples descartó un avión por la altura y los gases por el ruido (p. 16), aunque el estampido le recordó al de un avión supersónico (p. 15). La Fuerza Aérea lo dejó sin identificar.",
+    "en": "Alan Sharp proposed in 1973, in the Merseyside UFO Bulletin, a large, half-deflated balloon that released its payload with an explosive charge and rose once lighter. It is not proven: he offered no record placing one there, and Roy Dutton rejected it in the next issue, because releasing a payload does not take such an explosion. In the file, the Lakehurst base denied there were blimps and mentioned two loose advertising balloons, undated (p. 22). Staples ruled out an aircraft because of the height and gases because of the noise (p. 16), though the boom reminded him of a supersonic aircraft (p. 15). The Air Force left it unidentified.",
+    "source": "Merseyside UFO Bulletin, vol. 6, n.º 1 y 2 (1973) · Project Blue Book, expediente 1958-10-7201675 (pp. 15, 16 y 22)",
+    "source_en": "Merseyside UFO Bulletin, vol. 6, nos. 1 and 2 (1973) · Project Blue Book, file 1958-10-7201675 (pp. 15, 16 and 22)",
+    "url": "https://archive.org/details/Merseyside_UFO_Bulletin_Vol_6_No_1_1973"
   },
-  "evidenceReviewed": "2026-12-21"
+  "evidenceReviewed": "2027-01-02"
 }

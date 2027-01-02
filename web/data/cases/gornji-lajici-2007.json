@@ -21,7 +21,7 @@
  },
  "tier": "B",
  "epistemicStatus": "documented",
- "mundanoType": "sin_propuesta",
+ "mundanoType": "fraude",
  "posterior": {
   "mundano_natural": 0.98,
   "humana_clasificada": 0,
@@ -58,13 +58,13 @@
   "In a public copy of the world meteorite database, with more than 45,000 entries and data up to 2013, Bosnia has two: Zavid (fell in 1897) and Ozren (found in 1952)."
  ],
  "classBasis": {
-  "es": "No se conoce ningún análisis publicado de las piedras. Sara Russell, del Museo de Historia Natural de Londres, dijo que en las fotos no parecían meteoritos de verdad, sin proponer otra identificación. El astrónomo Korado Korlević habló de invenciones y el divulgador checo Václav Kalaš, de un probable montaje. Jeffrey Shallit barajó tres causas sin elegir una: la confusión, el engaño o la broma de un vecino. Ninguno examinó las piedras y las propuestas no coinciden, así que queda como causa ordinaria sin identificar. En contra de un origen espacial pesan el catálogo, sin caídas en Bosnia en esos años, y un relato que cambia entre 2008 y 2010.",
-  "en": "There is no known published analysis of the stones. Sara Russell of London's Natural History Museum said that in the photos they did not look like real meteorites, without proposing another identification. The astronomer Korado Korlević spoke of inventions, and the Czech astronomy writer Václav Kalaš of a probable hoax. Jeffrey Shallit weighed three causes without choosing one: confusion, a hoax or a neighbor's prank. None of them examined the stones and their proposals do not agree, so it stays as an ordinary cause, unidentified. Against a space origin stand the catalog, with no falls in Bosnia in those years, and an account that changes between 2008 and 2010.",
-  "source": "Geoscientist (Sociedad Geológica de Londres), 21 de julio de 2010",
-  "source_en": "Geoscientist (Geological Society of London), July 21, 2010",
-  "url": "https://www.geolsoc.org.uk/Geoscientist/Archive/July-2010/Bosnian-bombardment"
+  "es": "Tres autores apuntan a un engaño o una broma, y no todos dicen quién estaría detrás: el divulgador checo Václav Kalaš habla de un probable montaje, el astrónomo Korado Korlević, de invenciones para llamar la atención, y Jeffrey Shallit, de un probable engaño o una broma de un vecino, aunque también deja abierta la confusión. No está demostrado: ninguno examinó las piedras y nada prueba que Lajić mintiera. Sara Russell, del Museo de Historia Natural de Londres, dijo que en las fotos no parecían meteoritos de verdad. El catálogo no anota caídas en Bosnia en esos años, y el relato cambia entre 2008 y 2010.",
+  "en": "Three authors point to a hoax or a prank, and not all of them say who would have been behind it: the Czech astronomy writer Václav Kalaš speaks of a probable hoax, the astronomer Korado Korlević of inventions to get attention, and Jeffrey Shallit of a probable hoax or a neighbor's prank, though he also leaves confusion open. It is not proven: none of them examined the stones, and nothing shows that Lajić lied. Sara Russell of London's Natural History Museum said that in the photos they did not look like real meteorites. The catalog lists no falls in Bosnia in those years, and the account changes between 2008 and 2010.",
+  "source": "Jeffrey Shallit (16 de agosto de 2014); Václav Kalaš, Astro.cz (9 de agosto de 2010); tportal (25 de febrero de 2013); Geoscientist (21 de julio de 2010)",
+  "source_en": "Jeffrey Shallit (August 16, 2014); Václav Kalaš, Astro.cz (August 9, 2010); tportal (February 25, 2013); Geoscientist (July 21, 2010)",
+  "url": "https://recursed.blogspot.com/2014/08/a-probable-meteorite-hoax-or-prank.html"
  },
- "evidenceReviewed": "2027-01-01",
+ "evidenceReviewed": "2027-01-02",
  "sources": [
   {
    "name": "Václav Kalaš, Astro.cz, 9 de agosto de 2010 (en checo)",
