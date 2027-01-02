@@ -1,5 +1,5 @@
 id,pais,prioridad_en_el_pais,tanda,fecha,lugar,pagina_pdf,fuente,enlace,estado,ficha_relacionada,nota
-E3284,Afganistán,1,6,24 ene 1955,"Takala, Baghlan",378,Blue Book,https://archive.org/details/1956-01-7340421-Afghanistan/page/n2/mode/1up,sin ficha,,
+E3284,Afganistán,1,6,24 ene 1956,"Takala, Baghlan",378,Blue Book,https://archive.org/details/1956-01-7340421-Afghanistan/page/n2/mode/1up,con ficha,takala-1956,tanda Asia y Yemen
 E1958,Alemania,1,8,17 jun 1950,"Haselbach, Turingia",224,Journal of UFO History,https://files.afu.se/Downloads/Magazines/United%20States/Journal%20of%20UFO%20History%20%28Richard%20Hall%29/Journal%20of%20UFO%20History%20-%20Vol%202%20No%203.pdf,sin ficha,,
 E872,Alemania,2,8,26 may 1943,Cerca de Essen,108,BUFORA,https://www.bufora.org.uk/_files/ugd/4719c2_2550d9d953ee4167b9a7d714644511db.pdf,sin ficha,,
 E4429,Alemania,3,8,26 mar 1962,Base de Ramstein,518,"documento oficial, Black Vault",https://www.theblackvault.com/documentarchive/project-blue-book-ramstein-air-force-base-ufo-encounter-march-26-1962-unidentified/,sin ficha,,
@@ -327,9 +327,9 @@ E5835,Colombia,2,,4 jul 1969,"Anolaima, Colombia",703,APRO Bulletin,https://file
 E6612,Colombia,3,,1976,"El Banco, Magdalena, Colombia",813,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/129.FSR.pdf,sin ficha,,
 E5577,Colombia,4,,12 feb 1968,"Orocué, Colombia",670,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201968%2003%2000%20-%20March-April.pdf,sin ficha,,
 E7414,Colombia,5,,9 may 1979,"Choconta, Colombia",911,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%204%20No.%202%20Aug.%201979.pdf,sin ficha,,
-E2209,Corea del Norte,1,6,23 feb o 24 1952,Sinuiju,254,Archivos Nacionales de EE. UU.,https://catalog.archives.gov/id/28940625?objectPage=7,sin ficha,,
-E2756,Corea del Sur,1,6,19 abr 1953,Frente occidental de Corea,318,documentos en NICAP,http://www.nicap.org/docs/530419korea.pdf,sin ficha,,
-E2313,Corea del Sur,2,6,6 jun 1952,"Base de Kimpo, Seúl",265,documentos en NICAP,http://www.nicap.org/docs/1952_06_05_KOR_KR-11_Kimpo-AFB_BB_Smith.pdf,sin ficha,,
+E2209,Corea del Norte,1,6,23 feb o 24 1952,Sinuiju,254,Archivos Nacionales de EE. UU.,https://catalog.archives.gov/id/28940625?objectPage=7,con ficha,sinuiju-b29-1952,tanda Asia y Yemen
+E2756,Corea del Sur,1,6,19 abr 1953,Frente occidental de Corea,318,documentos en NICAP,http://www.nicap.org/docs/530419korea.pdf,con ficha,pork-chop-delta-1953,tanda Asia y Yemen
+E2313,Corea del Sur,2,6,6 jun 1952,"Base de Kimpo, Seúl",265,documentos en NICAP,http://www.nicap.org/docs/1952_06_05_KOR_KR-11_Kimpo-AFB_BB_Smith.pdf,con ficha,kimpo-disco-1952,tanda Asia y Yemen
 E384,Costa de Marfil,1,,28 oct 1902,the North Atlantic,52,paperspast.natlib.govt.nz,https://paperspast.natlib.govt.nz/newspapers/ST19030107.2.35,sin ficha,,
 E7008,Costa Rica,1,,20 oct 1977,"San José, Costa Rica",861,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%202%20No.%2012%20Dec.%201977.pdf,sin ficha,,
 E3973,Cuba,1,,sep o oct 1958,"Guantanamo Bay Naval Base, Cuba",466,documentos en NICAP,https://www.nicap.org/reports/58XXXXacc_fdr_rep.htm,sin ficha,,
@@ -473,9 +473,9 @@ E7146,Italia,32,,10 may 1978,"Clavarazza, Genoa, Italy",878,IUR,https://cufos.or
 E7328,Italia,33,,12 dic 1978,Ancona,899,Notiziario UFO,https://files.afu.se/Downloads/Magazines/Italy/Notiziario%20UFO%20%28CUN%29/Notiziario%20UFO%20-%201979%2012%20-%20Vol%202%20No%2012.pdf,sin ficha,,
 E8948,Italia,34,,14 dic 1997,"Terni, Umbria, Italy",1111,Strange Daze,https://files.afu.se/Downloads/Magazines/United%20Kingdom/Strange%20Daze%20%28Dixon%29/Strange%20Daze%20-%20number%2015.pdf,sin ficha,,
 E7298,Italia,35,,25 oct 1978,"San Donato di Tagliacozzo, Abruzzo, Italy",895,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%204%20No.%203-4%20Sept.-Oct.%201979.pdf,sin ficha,,
-E7223,Japón,1,6,17 ago 1978,"Nemuro, Hokkaido",886,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%203%20No.%209%20Sept.%201978.pdf,sin ficha,,
-E1298,Japón,2,6,1 jul 1947,"Base de Chitose, Hokkaido",149,documentos en NICAP,http://www.nicap.org/docs/26sept1947letter.pdf,sin ficha,,
-E2579,Japón,3,6,28 sep 1952,Isla de Tsushima,296,documentos en NICAP,http://www.nicap.org/docs2/1952-09-28%20TsuShima-Japan-min.pdf,sin ficha,,
+E7223,Japón,1,6,17 ago 1978,"Nemuro, Hokkaido",886,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%203%20No.%209%20Sept.%201978.pdf,con ficha,nemuro-radar-1978,tanda Asia y Yemen
+E1298,Japón,2,6,1 jul 1947,"Base de Chitose, Hokkaido",149,documentos en NICAP,http://www.nicap.org/docs/26sept1947letter.pdf,con ficha,chitose-radar-1947,tanda Asia y Yemen
+E2579,Japón,3,6,28 sep 1952,Isla de Tsushima,296,documentos en NICAP,http://www.nicap.org/docs2/1952-09-28%20TsuShima-Japan-min.pdf,con ficha,tsushima-radar-1952,tanda Asia y Yemen
 E2259,Japón,4,,22 abr 1952,"Naha Air Base on Okinawa, Japan",259,documentos en NICAP,https://www.nicap.org/docs/MAXW-PBB10-154-160.pdf,sin ficha,,
 E4791,Japón,5,,18 mar (or 21) 1965,"Hiroshima, Japan",565,UFO Investigator,https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/025%20MAR-APR%201965.pdf,sin ficha,,
 E8384,Japón,6,,6 jul 1989,"Hakui, Ishikawa Prefecture, Japan",1035,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2015%20No.%203%20May-June%201990.pdf,sin ficha,,
@@ -746,7 +746,7 @@ E4002,Suecia,21,,20 dic 1958,"Helsingborg, Sweden",469,APRO Bulletin,https://fil
 E4845,Suiza,1,,3 ago 1965,"Vignelz, Canton Bern, Switzerland",574,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/153.FSR.pdf,sin ficha,,
 E8515,Suiza,2,,14 oct 1990,"Zürich, Switzerland",1052,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2016%20No.%203%20May-June%201991.pdf,sin ficha,,
 E7905,Suiza,3,,21 dic 1982,"Orbe, Vaud, Switzerland",973,CUFOS,https://cufos.org/PDFs/CUFOS_Associate_Newsletter/AN4_4.pdf,sin ficha,,
-E2987,Tailandia,1,6,may 1954,Base de Korat,345,CRIFO Orbit,"https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20%28CRIFO,%20Leonard%20Stringfield%29/Orbit%20-%20Vol%202%20-%201955-1956.pdf",sin ficha,,
+E2987,Tailandia,1,6,may 1954,Base de Korat,345,CRIFO Orbit,"https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20%28CRIFO,%20Leonard%20Stringfield%29/Orbit%20-%20Vol%202%20-%201955-1956.pdf",con ficha,korat-1954,tanda Asia y Yemen
 E501,Tailandia,2,,24 ago 1911,the Gulf of Thailand,66,eresources.nlb.gov.sg,https://eresources.nlb.gov.sg/newspapers/digitised/article/straitstimes19110905-1.2.43,sin ficha,,
 E5791,Tailandia,3,,14 mar 1969,Thailand,697,UFO Investigator,https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/047%20MAY%201969.pdf,sin ficha,,
 E7764,Taiwán,1,,12 jun 1981,lugar sin extraer,957,CUFOS,https://cufos.org/PDFs/CUFOS_Associate_Newsletter/AN2_7.pdf,sin ficha,,
@@ -783,8 +783,8 @@ E4909,Venezuela,14,,8 ene 1966,"Valencia, Venezuela",584,APRO Bulletin,https://f
 E4919,Venezuela,15,,19 ene 1966,"Acarigua, Venezuela",585,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201966%2003%2000%20-%20March-April.pdf,sin ficha,,
 E5384,Venezuela,16,,3 ago 1967,"Caracas, Venezuela",646,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201967%2009%2000%20-%20September-October.pdf,sin ficha,,
 E5998,Venezuela,17,,7 jul 1971,San Juan,724,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/108.FSR.pdf,sin ficha,,
-E5287,Vietnam,1,6,17 abr 1967,Saigón,633,documentos en NICAP,http://www.nicap.org/docs2/670417Saigon_docs.pdf,sin ficha,,
-E6341,Yemen,1,6,8 feb 1974,Al Mukalla,774,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/114.FSR.pdf,sin ficha,,
+E5287,Vietnam,1,6,17 abr 1967,Saigón,633,documentos en NICAP,http://www.nicap.org/docs2/670417Saigon_docs.pdf,con ficha,saigon-1967,tanda Asia y Yemen
+E6341,Yemen,1,6,8 feb 1974,Al Mukalla,774,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/114.FSR.pdf,con ficha,al-mukalla-1974,tanda Asia y Yemen
 E7788,Zimbabue,1,,15 ago 1981,"Mutare, Zimbabwe",960,MUFON UFO Journal,https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1983_05.pdf,sin ficha,,
 E6537,Zimbabue,2,,15–16 jul 1975,"Bulawayo, Zimbabwe",801,MUFON UFO Journal,https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1975_10.pdf,sin ficha,,
 E4257,En el mar,1,,25 sep 1960,lugar sin extraer,499,documentos en NICAP,https://www.nicap.org/docs2/1960_09_25_Midway_Islands.pdf,sin ficha,,

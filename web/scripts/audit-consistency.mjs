@@ -518,6 +518,9 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "nemuro-radar-1978": "la única fuente es una nota de IUR, con derechos y sin imagen; no se conoce foto de la pantalla (docs/registros.md, Asia y Yemen, 2 ene 2027)",
+  "korat-1954": "el relato está en un boletín privado de 1955, sin licencia comprobada y sin imagen (docs/registros.md, Asia y Yemen, 2 ene 2027)",
+  "al-mukalla-1974": "la única fuente es la traducción de FSR, con derechos; no se conoce foto del lugar ni de las huellas (docs/registros.md, Asia y Yemen, 2 ene 2027)",
   "burkes-flat-1966": "los recortes y croquis tienen derechos; no se conoce foto libre de las luces ni de la huella (docs/registros.md, Australia y China, 2 ene 2027)",
   "ca933-mongolia-interior-1985": "no se conoce foto del anillo; solo hay noticias y un libro con derechos (docs/registros.md, Australia y China, 2 ene 2027)",
   "changping-1980": "la foto de 1980 solo circula en copias de revistas, con derechos (docs/registros.md, Australia y China, 2 ene 2027)",
@@ -2494,6 +2497,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // alojado del que sacar una página (`<id>-portada.jpg`). Las excepciones llevan
   // su porqué; si la ficha gana imagen o pierde el dibujo, se sacan de aquí.
   const DIBUJO_CON_DOCUMENTO = {
+    "pork-chop-delta-1953": "el expediente trata de los objetos del radar y no nombra el objeto blanco que vieron los aviadores",
     "martinica-1965": "el documento es la gráfica de vientos de esa noche: no muestra la luz ni cuenta el suceso",
     "granada-gairy-1975": "el acta de la ONU solo dice que vio un ovni; lo que vio lo contó después a la prensa",
   "kwajalein-1973": "el extracto de Bell Labs trata de los ensayos del atolón y no nombra el caso (1 ene 2027)",

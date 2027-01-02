@@ -374,6 +374,16 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Isla Mosquito 2007** (`autillo-mosquito-island-2007`): el informe no trae foto de las muestras y no se localizó un análisis posterior.
 - **Con documento propio**: `turcas-caicos-tres-aviones-2024` (partes de la FAA), `snaefell-antena-2001` y `jersey-luz-carpa-1993` (Ministerio de Defensa británico; en Jersey, solo la copia DEFE 24/1964, porque la otra deja iniciales sin tachar), `sirena-suduroy-1670` (Debes) y `manati-santa-elena-1691` (Dampier).
 - **Ascensión y Tristán de Acuña** van dentro de Santa Elena (ISO SH); no se buscó un caso propio para cada una. Commons limitó parte de las consultas.
+### Registro (NO re-buscar) · visuales y fuentes de Asia y Yemen de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `takala-1956`, `sinuiju-b29-1952` y `tsushima-radar-1952` (Blue Book en archive.org), `kimpo-disco-1952`, `chitose-radar-1947` y `saigon-1967` (copias de NICAP). En Tsushima se alojan cuatro páginas con los números de servicio de los operadores tapados; el original de archive.org los deja leer.
+- **Sin imagen libre del suceso** (abren con recreación en grafito): `nemuro-radar-1978` (una nota de *IUR*), `korat-1954` (*CRIFO Orbit*), `al-mukalla-1974` (*FSR*) y `pork-chop-delta-1953`, que lleva además el expediente del radar; los recortes de prensa de Associated Press tienen derechos. Commons, 2 ene: sin resultados para Nemuro, Pork Chop, Al Mukalla y el nombre del capitán Uthai; la búsqueda por la base de Korat y Openverse no respondieron por el límite de peticiones.
+- **Pork Chop 1953**: el expediente `1953-03-6384252` trata de los objetos a 800 mph que contó un oficial anónimo, no del objeto en delta. Este solo está en la prensa (`nicap.org/docs/530419korea.pdf` y los recortes de Project 1947).
+- **Takala 1956**: la cronología lo fecha en 1955 por el cuerpo del cable; el registro, la tarjeta y el otro cable son de 1956.
+- **Sinuiju 1952**: los primeros cables dicen 24 de febrero; el interrogatorio, 23.
+- **Al Mukalla 1974**: no se consultó el original alemán de Wolfgang Appel (*Das Neue Zeitalter*, n.º 28/1974); solo la traducción de *FSR* 20/3.
+- **Saigón 1967**: no se halló la clasificación final de Blue Book. Las caídas de los cuatro objetos anotados a mano se comprobaron en el GCAT.
+
 ### Registro (NO re-buscar) · visuales y fuentes de Australia y China de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `mackay-dc3-1953`, `zanthus-1968` y `canberra-aeropuerto-1965`, con páginas de los expedientes de la Fuerza Aérea Australiana (Archivos Nacionales, serie A703). Los PDF enteros, con texto, están en archive.org `AustralianUFOFiles`.
