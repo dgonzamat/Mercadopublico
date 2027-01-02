@@ -393,6 +393,16 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **CA933**: la relación con el lanzamiento del Kosmos-1658 es un cálculo propio con el GCAT, con un margen de uno o dos minutos y unos cientos de kilómetros; no se halló publicación que la haga.
 - **En reserva por falta de fuentes**: Chongqing, 28 mar 1990 (E8472), cuatro líneas de un cable de la DIA que citan al *Wen Wei Po*, sin testigos; Lanzhou, 27 dic 1980 (E7712), dos obreros, solo en *IUR* 7/6, p. 13; y Universidad Tsinghua, ago 1980 (E7637), un párrafo sin nombres ni día exacto en la misma página.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 10 de la cronología de Eberhart: Antártida, Australia, Haití y Sudáfrica (2 ene 2027)
+
+- **Con documento propio**: `hallett-1962` (expediente de Blue Book 8677677, seis páginas) y `kalgoorlie-1976` (Oficina de Meteorología de Australia, PP956/1, 45/38, págs. 180 a 182).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `epsom-hotel-retreat-1965`, `wonthaggi-1963`, `darling-downs-1969`, `haiti-pan-am-440-1980`, `groendal-1978`, `silverton-bronkhorstspruit-1965` y `rosmead-1972`. Lo que existe son recortes de prensa de 1963 a 1972 y páginas de *FSR*, *APRO Bulletin*, *MUFON UFO Journal* e *IUR*, con derechos.
+- **En reserva por falta de fuentes**: campo petrolero Arjuna, mar de Java, 10 mar 1977 (E6844): un solo párrafo en *IUR* 3/2, feb 1978, p. 2, que resume un aviso de J. Salatun (LAPAN). El libro de Salatun de 1979 y las webs indonesias consultadas tratan otro caso del mismo campo, el de la foto de Tony Hartono Rusman, no este.
+- **Hallett**: la cronología trae la luz del 7 de junio de 1962 (Júpiter); la ficha es del 7 de julio, tres luces que coinciden con la caída del satélite Corona 9037, y cuenta la de junio. No se localizó la foto de la cámara de auroras.
+- **Darling Downs**: la cronología lo fecha el 31 de agosto de 1969, que es la fecha de un periódico de Perth; el suceso fue el viernes 29. En el texto digital de los expedientes australianos no salen Kyogle, Millmerran ni McCormack.
+- **Silverton 1965**: no se conoce el resultado del análisis del CSIR. **Rosmead 1972**: no se localizó el informe del laboratorio de la policía; lo citan Cynthia Hind (*UFO Afrinews* 1, 1988) y el *Daily Maverick* (2021).
+- **Commons desde la nube**: la API de búsqueda no responde; sirven las categorías y los archivos enlazados en los artículos de Wikipedia, con reintentos cada pocos segundos.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 47, países poco cubiertos de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `lituania-vuelo-831-1976` (informe de la CIA de una página, archive.org `CIAUFO`).
@@ -400,6 +410,16 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **En reserva por falta de fuentes**: Islandia, 18 dic 1976 (E6770), un párrafo en *International UFO Reporter* de marzo de 1977: el radar de un avión de Flugfélag Íslands capta un eco sobre Mælifell, sin contacto visual. El original es la contraportada de *Morgunblaðið* del 23 dic 1976, «Glófaxi mætti furðuhlut á 8000 km hraða yfir landinu», en timarit.is, que pide una comprobación de navegador y no abre desde la nube. Las velocidades no coinciden (3.600 millas por hora frente a 8.000 km/h). Con esa página leída se puede redactar.
 - **Búsquedas sin resultado**: texto completo de archive.org para Salomón e Illimani 1973, Maiquetía 1976 y Chortiatis 1981; no aparecen los originales de *La Nueva Provincia*, *El Nacional*, *Mesimvrini* ni *Vradyni*.
 - **Lago Qarun 1977**: el catálogo GCAT no anota ninguna caída la noche del 8 al 9 de marzo; las tres del 7 de marzo (1976-044A, 1973-013B y 1969-045B) no encajan por fecha ni por rumbo.
+### Registro (NO re-buscar) · visuales y fuentes de Alemania, Escandinavia y Portugal de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `haselbach-1950`, `bergen-1959` y `norrtalje-1960` (notas de prensa traducidas por la CIA) y `ramstein-1962` (expediente de Blue Book, en gris). En archive.org están en la colección `CIAUFO`.
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `essen-1943`, `gesten-1957`, `matosinhos-1965` y `backsjon-1999`. Lo que existe son revistas, prensa y fotos de UFO-Sverige con derechos.
+- **Essen 1943**: la cronología da el 26 de mayo; la única incursión sobre Essen de esos días es la del 27 al 28. El avión y la tripulación no se identificaron con un registro del escuadrón.
+- **Matosinhos 1965**: la cronología y las revistas dan el 12 de julio, pero la prensa de ese mismo día ya lo contaba; es el 10. Los relojes detenidos pertenecen a otro caso, el de la isla de Santa María (Azores), del 9 de julio. No se vieron los originales del *Diário Popular* ni de *O Século*.
+- **Norrtälje 1960**: no se vio el original del *Dagens Nyheter* del 8 de marzo ni se conocen los negativos de Jansson; la foto que publicó el diario solo se conoce descrita.
+- **Bergen 1959**: no se vio el original del *Aftenposten* del 16 de marzo; la traducción de la CIA es completa.
+- **Haselbach 1950**: no se conoce copia de la declaración jurada de Linke; el expediente de Blue Book ya no la tenía en 1980.
+
 ### Registro (NO re-buscar) · visuales y fuentes de Europa y Turquía de la cronología de Eberhart (2 ene 2027)
 
 - **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `checoslovaquia-aerodromo-1959`, `lisboa-tap-1976`, `maastricht-swissair-1977`, `elmas-1977` y `san-benedetto-1978`. Lo que existe tiene derechos: el dibujo de los pilotos de la TAP (Douwe J. Bosga, en el blog de FOTOCAT) y las fotos del *Notiziario UFO*.
@@ -600,3 +620,11 @@ Sobre `belo-horizonte-1985`, con dos lectores Opus nuevos en cada versión y el 
 **Registro (NO re-buscar) · visual de Santo Domingo 1978 (29 dic 2026)**: `santo-domingo-los-rios-1978` no aloja material del suceso. Las únicas publicaciones conocidas (*Stendek* 38, dic 1979; *The APRO Bulletin* 30-1, ene 1982; *International UFO Reporter* 4-2, ago 1979; Robiou Lamarche, 1979) tienen derechos. No se conoce foto, parte policial ni prensa del día. Archive.org sin resultados propios del caso; Commons y Openverse no respondieron por límite de consultas. Abre con dibujo. El recorte que cita la literatura (UFO Newsclipping Service, ene 1979, p. 11) no apareció en el OCR.
 
 **Registro (NO re-buscar) · visuales de la tanda 30 (31 dic 2026)**: `kting-voar-1994` no aloja fotos de los cuernos: Commons solo tiene una estatua de Otres (Camboya), GBIF y el museo de Kansas no dan imagen, las de Dioli tienen derechos y los artículos de Kansas no llevan licencia libre; Openverse no respondió por límite de consultas. Abre con la página de la enciclopedia *San Cai Tu Hui* (1607). `luz-colon-1492`: el manuscrito de Las Casas está en la Biblioteca Digital Hispánica (403 desde la nube); abre con la edición de 1571 de las *Historie*. `mochila-propulsora-los-angeles-2020`: las fotos del globo son de la policía de Los Ángeles y el video, de una particular, sin licencia libre; abre con el documento del FBI.
+
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 48, Canadá y Reino Unido (2 ene 2027)
+
+- **Con documento propio**: `ramore-1953` (declaración jurada del expediente de Blue Book, sin firma ni número de servicio) y `anglia-oriental-1984` (formulario de 1984 en DEFE 31/173, p. 280 del PDF de The Black Vault, sin la cabecera, que lleva el nombre de quien lo envió).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `goose-bay-2016`, `columbia-britanica-2016`, `lago-ontario-2016`, `fort-macleod-1956`, `thunder-bay-737-1987`, `leicestershire-1978`, `girdle-ness-thrift-1963` y `silpho-1957`. La diapositiva de Childerhose está en el artículo de Maccabee (*Journal of Scientific Exploration*, 1999); las fotos de los restos de Silpho, en la web del Museo de la Ciencia y de David Clarke; todas con derechos.
+- **Anglia Oriental 1984**: no se identifica el aeropuerto ni a los testigos, que pidieron reserva. No se alojan la cabecera del formulario ni la página de recortes de APCIC de Leicestershire, que lleva un domicilio.
+- **Leicestershire 1978**: el informe local con 67 avisos está en `lufoinregister.angelfire.com/C2.htm`; no abre con `curl`, sí con un lector web. No se conocen los registros militares de vuelo.
+- **Commons desde la nube**: las cabinas de un Boeing 737-200 y de un Dash 8 que salen en Wikipedia solo tienen licencia GFDL 1.2, que no se admite.

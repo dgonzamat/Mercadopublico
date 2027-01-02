@@ -1,0 +1,126 @@
+{
+  "id": "norrtalje-1960",
+  "num": 1121,
+  "name": "Norrtälje · un fotógrafo capta dos luces que dan la vuelta",
+  "name_en": "Norrtälje · a photographer catches two lights that turn back",
+  "seoTitle": "Norrtälje 1960: las fotos de las dos luces que dieron la vuelta",
+  "seoTitle_en": "Norrtälje 1960: photos of two lights that turned back",
+  "seoDescription": "El 6 de marzo de 1960, el fotógrafo Esse Jansson esperaba un satélite en un campo de Suecia y fotografió dos luces que cambiaron de rumbo y se volvieron al norte.",
+  "seoDescription_en": "On March 6, 1960, photographer Esse Jansson was waiting for a satellite in a Swedish field when he photographed two lights that reversed course and went back north.",
+  "year_start": 1960,
+  "country": "SE",
+  "country_name": "Suecia",
+  "flag": "🇸🇪",
+  "location": {
+    "lat": 59.76,
+    "lng": 18.7,
+    "place": "Cerca de Norrtälje, Suecia",
+    "place_en": "Near Norrtälje, Sweden",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.9,
+    "humana_clasificada": 0.01,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.06
+  },
+  "probability": 8,
+  "summary": "Antes del amanecer del 6 de marzo de 1960, el fotógrafo Esse Jansson salió a un campo cerca de Norrtälje, en Suecia, para retratar un satélite sin identificar del que hablaba la prensa. En su lugar vio dos luces que venían del norte, avanzaban hacia el sureste y de pronto volvieron por donde habían llegado. Tomó varias fotos, y en una aparece una tercera luz. El diario Dagens Nyheter publicó una imagen dos días después, y la CIA tradujo el artículo. El periódico no pudo decidir si se trataba de una ilusión óptica.",
+  "summary_en": "Before dawn on March 6, 1960, the photographer Esse Jansson went out to a field near Norrtälje, Sweden, to photograph an unidentified satellite that was in the news. Instead he saw two lights that came from the north, moved southeast and suddenly went back the way they had come. He took several photos, and one of them shows a third light. The daily Dagens Nyheter printed an image two days later, and the CIA translated the article. The newspaper could not decide whether it was an optical illusion.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "En febrero de 1960, Estados Unidos anunció que había detectado un satélite silencioso de origen desconocido. La prensa lo llamó «satélite fantasma» y dio a entender que podía ser soviético. Aunque a fines de mes el Departamento de Defensa explicó que era la cápsula extraviada de uno de sus propios lanzamientos, el Discoverer 5, a principios de marzo la prensa sueca seguía hablando del satélite sin identificar.\n\nEsse Jansson era un fotógrafo de Norrtälje, una ciudad al noreste de Estocolmo. La madrugada del domingo 6 de marzo llevó su cámara a un campo. Esperaba que el satélite pasara hacia el sur a eso de las 5:25. Entre las 5:15 y las 5:27 vio dos objetos luminosos que venían del norte y se movían hacia el sureste. Iban despacio y, al principio, no se diferenciaban mucho de los satélites que había visto otras veces.\n\nDe pronto cambiaron de dirección y volvieron hacia el lugar del que habían venido. Jansson los fotografió. En una de las placas apareció además un tercer objeto luminoso del mismo tipo. Según revistas de aficionados publicadas después, tomó seis imágenes.\n\nEl 8 de marzo, el diario Dagens Nyheter, de Estocolmo, publicó la foto de los dos objetos junto a un artículo sobre otros avisos del mismo día. Un vecino de Bromma, Thorsten Haakansson, había visto con binoculares, entre las 5:28 y las 5:43, una luz que se movía en horizontal por el nor-noroeste y que luego bajó en línea recta. Poco después de las 20:00, los pilotos de un avión de la aerolínea Linjeflyg camino de Sundsvall vieron otra luz con rumbo noroeste. El astrónomo Gunnar Larsson-Leander la alcanzó a ver desde el observatorio de Saltsjöbaden justo antes de que se ocultara y la tomó por un satélite.",
+  "whatHappened_en": "In February 1960 the United States announced that it had detected a silent satellite of unknown origin. The press called it a \"phantom satellite\" and hinted that it might be Soviet. Although at the end of the month the Department of Defense explained that it was the stray capsule from one of its own launches, Discoverer 5, in early March the Swedish press was still writing about the unidentified satellite.\n\nEsse Jansson was a photographer from Norrtälje, a town northeast of Stockholm. In the early hours of Sunday, March 6, he took his camera out to a field. He expected the satellite to pass southward at about 5:25 a.m. Between 5:15 and 5:27 he saw two luminous objects that came from the north and moved southeast. They were slow and, at first, not very different from the satellites he had seen before.\n\nSuddenly they changed direction and went back toward where they had come from. Jansson photographed them. On one of the plates a third luminous object of the same kind also appeared. According to enthusiasts' magazines published later, he took six pictures.\n\nOn March 8 the Stockholm daily Dagens Nyheter printed the photo of the two objects with an article about other reports from the same day. Thorsten Haakansson, a resident of Bromma, had watched through binoculars, between 5:28 and 5:43 a.m., a light that moved horizontally in the north-northwest and then dropped straight down. Shortly after 8 p.m., the pilots of a Linjeflyg airliner on its way to Sundsvall saw another light on a northwesterly course. The astronomer Gunnar Larsson-Leander caught sight of it from the Saltsjöbaden observatory just before it set and took it for a satellite.",
+  "whyMatters": "El artículo resume así el hallazgo del fotógrafo: «No ha sido posible determinar si la observación es puramente una ilusión óptica o no». El titular, «Luz en el cielo, nuevo satélite, creen los expertos», se refiere a la luz que vieron los pilotos por la noche, no a los objetos de Jansson. La CIA tradujo el texto completo, salvo el último párrafo, el 17 de marzo.\n\nUn satélite no puede ser la respuesta para lo que Jansson describió, porque ninguno frena, da la vuelta y regresa por donde vino. Lo que sí puede engañar es un punto de luz visto sin referencias en el cielo: el ojo le atribuye movimientos que no tiene. Una foto fija tampoco demuestra un cambio de rumbo; para eso haría falta la serie completa con las horas de cada toma y la duración de la exposición, y esos datos no se conocen. A esa hora Júpiter brillaba muy bajo al sur-sureste y Saturno asomaba un poco a su izquierda, según un cálculo hecho para este caso con la hora y el lugar. No se sabe hacia dónde apuntaba la cámara ni si alguno de los dos planetas aparece en las placas.\n\nLas fotos se interpretaron de maneras muy distintas. El diario vio dos objetos luminosos. La revista suiza Weltraumbote, que tenía copias de dos, escribió en 1961 que en una había manchas blancas borrosas y en la otra dos discos inclinados con cúpula, parecidos a sombreros de paja, y añadió que no eran muy adecuadas para reproducirlas. La danesa UFO-Nyt afirmó el mismo año que, muy ampliadas, mostraban la típica forma de platillo. No consta que un laboratorio examinara los negativos.\n\nEl episodio muestra cómo se miraba el cielo a comienzos de la era espacial, cuando cada luz móvil podía ser un satélite sin anunciar. Un año antes, un vecino de la costa noruega había contado algo similar cerca de Bergen [[bergen-1959]]. La cápsula que Jansson buscaba siguió en órbita hasta febrero de 1961.",
+  "whyMatters_en": "The article sums up the photographer's find this way: \"It has not been possible to determine whether the observation is purely an optical illusion or not.\" The headline, \"Light in Sky New Satellite, Experts Believe,\" refers to the light the pilots saw that evening, not to Jansson's objects. The CIA translated the full text, except for the last paragraph, on March 17.\n\nA satellite cannot be the answer to what Jansson described, because none of them stops, turns around and comes back the way it came. What can deceive is a point of light seen in the sky without reference marks: the eye gives it movements it does not have. Nor does a still photo prove a change of course; that would take the whole series, with the time of each shot and the length of the exposure, and those data are not known. At that hour Jupiter was shining very low in the south-southeast, with Saturn just above the horizon to its left, by a calculation made for this case from the time and place. No source says where the camera was pointing or whether either planet appears on the plates.\n\nThe photos were read in very different ways. The newspaper saw two luminous objects. The Swiss magazine Weltraumbote, which had copies of two, wrote in 1961 that one showed blurred white blobs and the other two tilted discs with domes, like straw hats, and added that they were not very suitable for printing. The Danish UFO-Nyt claimed the same year that, greatly enlarged, they showed the typical saucer shape. There is no sign that a laboratory ever examined the negatives.\n\nThe episode shows how people watched the sky at the start of the space age, when any moving light could be an unannounced satellite. A year earlier a resident of the Norwegian coast had told a similar story, near Bergen [[bergen-1959]]. The capsule Jansson was looking for stayed in orbit until February 1961.",
+  "evidence": [
+    "Nota 1107 de la CIA, 17 de marzo de 1960: traducción del artículo de las páginas 1 y 8 de Dagens Nyheter del 8 de marzo, que iba acompañado de la foto de dos objetos.",
+    "Hora y movimiento según Jansson: entre las 5:15 y las 5:27, del norte hacia el sureste y después de vuelta por el mismo camino; en una placa hay un tercer objeto.",
+    "Weltraumbote, números 60-61, 1961: seis tomas cerca de Norrtälje; los editores tenían dos, una borrosa y otra más nítida.",
+    "El Discoverer 5 explica el «satélite fantasma» de la prensa: Time contó el 7 de marzo de 1960 que era la cápsula perdida en agosto de 1959. El 6 de marzo seguían en órbita el Sputnik 3 y el Discoverer 8, que subían hasta la latitud de Suecia; el segundo cayó dos días después.",
+    "El diario llamó «1960 Alpha» a ese satélite; en el catálogo, esa designación corresponde a la sonda Pioneer 5, lanzada después, el 11 de marzo."
+  ],
+  "evidence_en": [
+    "CIA Note 1107, March 17, 1960: a translation of the article on pages 1 and 8 of Dagens Nyheter of March 8, which ran with the photo of two objects.",
+    "Time and motion according to Jansson: between 5:15 and 5:27 a.m., from the north toward the southeast and then back the same way; one plate shows a third object.",
+    "Weltraumbote, issue 60-61, 1961: six shots near Norrtälje; the editors had two, one blurred and one sharper.",
+    "Discoverer 5 explains the \"phantom satellite\" in the press: Time reported on March 7, 1960, that it was the capsule lost in August 1959. On March 6, Sputnik 3 and Discoverer 8, whose orbits reached the latitude of Sweden, were still up; the latter came down two days later.",
+    "The newspaper called that satellite \"1960 Alpha\"; in the catalog that designation belongs to the Pioneer 5 probe, launched later, on March 11."
+  ],
+  "sources": [
+    {
+      "name": "CIA — FDD Note 1107, «UFO's Sighted, Photographed in Sweden; Unidentified Satellite Seen», 17 de marzo de 1960, traducción de Dagens Nyheter (espejo en archive.org)",
+      "name_en": "CIA — FDD Note 1107, \"UFO's Sighted, Photographed in Sweden; Unidentified Satellite Seen,\" March 17, 1960, translation from Dagens Nyheter (archive.org mirror)",
+      "url": "https://archive.org/download/CIAUFO/UfosSightedPhotographedInSwedenUnidentifiedSatelliteSeenDoc_0005516088.pdf"
+    },
+    {
+      "name": "Weltraumbote, n.º 60-61, 1961, pp. 19-20",
+      "name_en": "Weltraumbote, no. 60-61, 1961, pp. 19-20",
+      "url": "https://files.afu.se/Downloads/Magazines/Switzerland/Weltraumbote/Weltraumbote%20-%20No%2060-61%20-%201961.pdf"
+    },
+    {
+      "name": "UFO-Nyt, junio de 1961, p. 112",
+      "name_en": "UFO-Nyt, June 1961, p. 112",
+      "url": "https://files.afu.se/Downloads/Magazines/Denmark/UFO%20Nyt%20(SUFOI)/1961/UFO%20Nyt%20-%20Juni%201961.pdf"
+    },
+    {
+      "name": "Time — «Science: Space Watch's First Catch», 7 de marzo de 1960",
+      "name_en": "Time — \"Science: Space Watch's First Catch,\" March 7, 1960",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,894745-1,00.html"
+    },
+    {
+      "name": "Jonathan McDowell — General Catalog of Artificial Space Objects (GCAT), catálogo de satélites",
+      "name_en": "Jonathan McDowell — General Catalog of Artificial Space Objects (GCAT), satellite catalog",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "De aquí salen las órbitas y las fechas de caída de los objetos en el espacio en marzo de 1959 y marzo de 1960.",
+      "note_en": "Source of the orbits and decay dates of the objects in space in March 1959 and March 1960."
+    },
+    {
+      "name": "Fuerza Aérea de EE. UU. — hoja informativa sobre el Proyecto Blue Book (Archivos Nacionales)",
+      "name_en": "U.S. Air Force — Project Blue Book fact sheet (National Archives)",
+      "url": "https://www.archives.gov/research/military/air-force/ufos",
+      "note": "Tasa base: 12.618 avisos, 701 sin identificar.",
+      "note_en": "Base rate: 12,618 reports, 701 unidentified."
+    }
+  ],
+  "classBasis": {
+    "es": "El diario que publicó la foto solo planteó, sin resolverlo, que pudiera tratarse de una ilusión óptica. Los satélites no dan la vuelta. Las revistas que describieron las fotos hablan de manchas borrosas y de discos con cúpula, y no se conoce un análisis técnico. De los 12.618 avisos que reunió Blue Book entre 1947 y 1969, 701 quedaron sin identificar.",
+    "en": "The newspaper that printed the photo only raised, without settling it, the possibility of an optical illusion. Satellites do not turn back. The magazines that described the photos speak of blurred blobs and of discs with domes, and there is no known technical analysis. Of the 12,618 reports Blue Book collected between 1947 and 1969, 701 remained unidentified.",
+    "source": "CIA — FDD Note 1107, «UFO's Sighted, Photographed in Sweden; Unidentified Satellite Seen», 17 de marzo de 1960, traducción de Dagens Nyheter (espejo en archive.org)",
+    "source_en": "CIA — FDD Note 1107, \"UFO's Sighted, Photographed in Sweden; Unidentified Satellite Seen,\" March 17, 1960, translation from Dagens Nyheter (archive.org mirror)",
+    "url": "https://archive.org/download/CIAUFO/UfosSightedPhotographedInSwedenUnidentifiedSatelliteSeenDoc_0005516088.pdf"
+  },
+  "evidenceReviewed": "2027-01-02",
+  "documents": [
+    {
+      "src": "/pursue/norrtalje-1960-portada.jpg",
+      "type": "image",
+      "role": "documento",
+      "lead": true,
+      "title": "El relato de Jansson en la traducción de la CIA (en inglés)",
+      "title_en": "Jansson's account in the CIA translation",
+      "source": "CIA, vía archive.org",
+      "source_en": "CIA, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/CIAUFO/UfosSightedPhotographedInSwedenUnidentifiedSatelliteSeenDoc_0005516088.pdf"
+    },
+    {
+      "src": "/pursue/cia-norrtalje-1960.pdf",
+      "type": "pdf",
+      "role": "documento",
+      "title": "Nota de la CIA sobre los avistamientos en Suecia (en inglés)",
+      "title_en": "CIA note on the sightings in Sweden",
+      "description": "Tres páginas. Traduce dos artículos de Dagens Nyheter, del 7 y el 8 de marzo de 1960; la foto de Jansson no está incluida.",
+      "description_en": "Three pages. It translates two Dagens Nyheter articles, of March 7 and 8, 1960; Jansson's photo is not included.",
+      "source": "CIA, vía archive.org",
+      "source_en": "CIA, via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/CIAUFO/UfosSightedPhotographedInSwedenUnidentifiedSatelliteSeenDoc_0005516088.pdf"
+    }
+  ]
+}

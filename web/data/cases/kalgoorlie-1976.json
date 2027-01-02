@@ -1,0 +1,120 @@
+{
+  "id": "kalgoorlie-1976",
+  "num": 1126,
+  "name": "Kalgoorlie · un meteorólogo ve cruzar dos veces un óvalo blanco",
+  "name_en": "Kalgoorlie · a weather observer twice sees a white oval cross",
+  "seoTitle": "Kalgoorlie 1976: el óvalo blanco del meteorólogo",
+  "seoTitle_en": "Kalgoorlie 1976: the weather observer's white oval",
+  "seoDescription": "El 16 de diciembre de 1976, un observador del tiempo vio cruzar dos veces un óvalo blanco sobre Kalgoorlie, Australia. Esto escribió en su informe.",
+  "seoDescription_en": "On December 16, 1976, a weather observer twice saw a white oval cross the sky over Kalgoorlie, Australia. This is what his report says.",
+  "year_start": 1976,
+  "country": "AU",
+  "country_name": "Australia",
+  "flag": "🇦🇺",
+  "location": {
+    "lat": -30.785,
+    "lng": 121.455,
+    "place": "Aeropuerto de Kalgoorlie, Australia Occidental",
+    "place_en": "Kalgoorlie Airport, Western Australia",
+    "precision": "exact"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.62,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.04,
+    "indet": 0.29
+  },
+  "probability": 34,
+  "summary": "El 16 de diciembre de 1976, Michael Winterbourne, observador de la oficina meteorológica de Kalgoorlie, en el oeste de Australia, vio un óvalo blanco y difuso cruzar el cielo del mediodía en unos 12 segundos. Dos horas y veinte minutos después vio otro igual. Entre uno y otro llamaron de una mina cercana por un objeto casi inmóvil, que él halló más tarde con su teodolito y tomó por un globo de investigación. Para los dos rápidos no encontró explicación. Al día siguiente lo puso por escrito en un informe a su jefe, que se conserva.",
+  "summary_en": "On December 16, 1976, Michael Winterbourne, an observer at the weather office in Kalgoorlie, Western Australia, saw a fuzzy white oval cross the midday sky in about 12 seconds. Two hours and twenty minutes later he saw another like it. In between, a nearby mine called about an object that was barely moving, which he later found with his theodolite and took for a research balloon. For the two fast ones he found no explanation. The next day he set it all down in a report to his superior, which survives.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "src": "/pursue/kalgoorlie-1976-portada.jpg",
+      "type": "image",
+      "role": "documento",
+      "lead": true,
+      "title": "Informe de Michael Winterbourne, 17 de diciembre de 1976",
+      "title_en": "Michael Winterbourne's report, December 17, 1976",
+      "source": "Oficina de Meteorología de Australia, expediente PP956/1, 45/38",
+      "source_en": "Australian Bureau of Meteorology, file PP956/1, 45/38",
+      "license": "Dominio público en Australia · documento del Gobierno con más de 50 años, derechos de la Corona vencidos",
+      "fallbackUrl": "https://archive.org/download/AustralianUFOFiles/PP956-1_45-38_1854167.pdf"
+    },
+    {
+      "src": "/pursue/kalgoorlie-1976-informe.pdf",
+      "type": "pdf",
+      "role": "documento",
+      "title": "El informe completo y la carta a la Fuerza Aérea (3 páginas)",
+      "title_en": "The full report and the letter to the Air Force (3 pages)",
+      "description": "Incluye la nota a mano de G. McDonald y el envío a la base aérea de Pearce.",
+      "description_en": "Includes the handwritten note by G. McDonald and the cover letter to Pearce air base.",
+      "source": "Oficina de Meteorología de Australia, expediente PP956/1, 45/38",
+      "source_en": "Australian Bureau of Meteorology, file PP956/1, 45/38",
+      "license": "Dominio público en Australia · documento del Gobierno con más de 50 años, derechos de la Corona vencidos",
+      "fallbackUrl": "https://archive.org/download/AustralianUFOFiles/PP956-1_45-38_1854167.pdf"
+    }
+  ],
+  "whatHappened": "Michael Winterbourne vivía de mirar el cielo. Era observador de la oficina meteorológica de Kalgoorlie, una ciudad minera del desierto australiano, y seguía con un teodolito los globos que medían el viento. El jueves 16 de diciembre de 1976, según el Sunday Times de Perth, acababa de terminar una de esas mediciones cuando vio pasar algo.\n\nEran las 12:25, con el Sol casi en lo más alto. El objeto venía del noreste, pasó un poco al sur de la vertical e iba hacia el suroeste. Era blanco, brillante, de bordes difusos, y latía levemente. Tenía forma de balón de rugby y parecía la mitad de grande que una moneda de cinco centavos sostenida con el brazo extendido. Tardó de 10 a 12 segundos. A unos 50 grados de altura pareció detenerse durante cinco segundos y luego se disolvió en el mismo lugar.\n\nA las 13:30 sonó el teléfono. Dave Bower, de la mina de níquel Scotia, al norte de la ciudad, tenía a la vista un objeto extraño que apenas se movía. Le dio la dirección, pero Winterbourne no lo encontró.\n\nA las 14:45 salió a hacer la observación de las tres. Otro óvalo como el primero cruzó de este a oeste. Se fue achicando y lo perdió antes de que llegara al horizonte. Calculó 12 segundos.\n\nHubo una segunda llamada de la mina. Esta vez, a las 16:30, Winterbourne dio con el objeto lento en el teodolito. Derivaba hacia el oeste. Se veía unas cinco veces mayor que uno de sus globos a gran altura. Pensó que podía ser uno de los globos de investigación estadounidenses que daban la vuelta al mundo.\n\n«Esto fue decepcionante para mí, porque dejó mis dos avistamientos rápidos sin la confirmación de otro testigo», escribió al día siguiente al director regional. El jefe en funciones de la oficina, G. McDonald, añadió a mano que el asunto había recibido una publicidad local «algo injustificada» y que nadie había hecho comentarios oficiales a la prensa. El 23 de diciembre, el director envió copia a la base aérea de Pearce.",
+  "whatHappened_en": "Michael Winterbourne watched the sky for a living. He was an observer at the weather office in Kalgoorlie, a mining town in the Australian desert, and used a theodolite to follow the balloons that measured the wind. On Thursday, December 16, 1976, according to the Sunday Times of Perth, he had just finished one of those readings when he saw something go by.\n\nIt was 12:25 p.m., with the Sun nearly at its highest. The object came from the northeast, passed just south of overhead and was heading southwest. It was white, glowing, fuzzy at the edges and pulsating slightly. It was shaped like a rugby ball and looked half the size of a five-cent coin held at arm's length. It took 10 to 12 seconds. About 50 degrees up it seemed to stop for five seconds, and then it dissolved in the same spot.\n\nAt 1:30 the telephone rang. Dave Bower, at the Scotia nickel mine north of town, had a strange object in view that was hardly moving. He gave the bearings, but Winterbourne could not find it.\n\nAt 2:45 he went out to make the three o'clock observation. Another oval like the first crossed from east to west. It grew smaller and he lost it before it reached the horizon. He put the time at 12 seconds.\n\nThere was a second call from the mine. This time, at 4:30, Winterbourne found the slow object in his theodolite. It was drifting west. It looked about five times as large as one of his own balloons at high altitude. He thought it could be one of the American research balloons that circled the world.\n\n\"This was disapointing for me as it left my two high speed sightings unconfirmed by another witness,\" he wrote the next day to the regional director. The acting head of the office, G. McDonald, added by hand that the matter had received \"somewhat unwarrented local publicity\" and that no official comments had been made to the media. On December 23, the director sent a copy to the air base at Pearce.",
+  "whyMatters": "Un observador que trabaja siguiendo globos parece el testigo ideal. Conocía los objetos que se ven en el cielo de día, sabía estimar alturas y tenía costumbre de anotar la hora. Además fue prudente: separó el objeto lento, que creía saber qué era, de los dos rápidos, que no supo explicar.\n\nSu cálculo más llamativo, en cambio, no se sostiene solo. Dividió 80 kilómetros «de horizonte a horizonte» entre 12 segundos y obtuvo 24.000 kilómetros por hora, cifra que la prensa repitió. Pero esa distancia depende de la altura del objeto, que nadie midió. Según un cálculo hecho para este caso con los mismos 12 segundos, algo que pasa a 200 metros de altura y se sigue hasta unos 10 grados del horizonte recorre poco más de dos kilómetros, a unos 680 kilómetros por hora; a 50 metros, bastan 170. Un objeto pequeño y cercano, arrastrado por el viento o en vuelo, parecería cruzar todo el cielo igual de rápido.\n\nEl Sunday Times contó algo distinto de lo que dice el informe. Según el diario, el primer objeto desapareció por el noroeste, no por el suroeste, y los dos pasos se midieron con cronómetro y de horizonte a horizonte. En el informe no se menciona un cronómetro, el primer objeto se esfumó a media altura y el segundo se perdió antes del horizonte.\n\nNo se conoce otro testigo de los óvalos, y el propio Winterbourne lo lamentó. El informe no propone una causa, y en el expediente no consta que la oficina meteorológica ni la Fuerza Aérea hicieran averiguaciones. También quedó sin comprobar el globo: no se conoce un registro que sitúe uno de esos aparatos sobre Kalgoorlie ese día.",
+  "whyMatters_en": "An observer whose job is to follow balloons seems the ideal witness. He knew what can be seen in the daytime sky, could estimate elevations and was used to noting the time. He was also careful: he separated the slow object, which he thought he recognized, from the two fast ones, which he could not explain.\n\nHis most striking calculation, however, does not stand on its own. He divided 80 kilometers \"horizon to horizon\" by 12 seconds and got 24,000 kilometers (15,000 miles) per hour, a figure the press repeated. But that distance depends on the object's height, which no one measured. By a calculation made for this case from the same 12 seconds, something that passes 200 meters up and is followed down to about 10 degrees above the horizon covers just over two kilometers, at some 420 miles per hour (680 kilometers); at 50 meters, 105 miles per hour (170 kilometers) is enough. A small, nearby object, carried by the wind or in flight, would seem to cross the whole sky just as fast.\n\nThe Sunday Times told a story somewhat different from the report. According to the newspaper, the first object disappeared in the northwest, not the southwest, and both passes were timed with a stopwatch from horizon to horizon. The report mentions no stopwatch, the first object vanished partway down the sky and the second was lost before the horizon.\n\nThere is no other known witness to the ovals, which Winterbourne himself regretted. The report proposes no cause, and the file shows no inquiries by the weather office or the Air Force. The balloon also went unchecked: there is no known record that places one of those craft over Kalgoorlie that day.",
+  "evidence": [
+    "Informe de Michael Winterbourne, observador de segundo grado, al director regional de la Oficina de Meteorología, 17 de diciembre de 1976, dos páginas: primer paso a las 12:25 y segundo a las 14:45.",
+    "Nota manuscrita de G. McDonald en el mismo informe, 17 de diciembre: publicidad local «algo injustificada» y ningún comentario oficial a la prensa.",
+    "Carta del director regional, R. L. Southern, a la base aérea de Pearce, 23 de diciembre de 1976, con copia del informe.",
+    "Sunday Times de Perth, 19 de diciembre de 1976, por Brian Pash: uso de cronómetro, 24.000 kilómetros por hora y objeto de la mina a unos 100.000 pies (30 kilómetros).",
+    "En el mismo artículo, Winterbourne asegura que los objetos rápidos no eran globos y que prefería no adivinar qué eran."
+  ],
+  "evidence_en": [
+    "Report by Michael Winterbourne, observer grade 2, to the regional director of the Bureau of Meteorology, December 17, 1976, two pages: first pass at 12:25 p.m. and second at 2:45 p.m.",
+    "Handwritten note by G. McDonald on the same report, December 17: \"somewhat unwarrented local publicity\" and no official comments to the media.",
+    "Letter from the regional director, R. L. Southern, to the air base at Pearce, December 23, 1976, with a copy of the report.",
+    "Sunday Times, Perth, December 19, 1976, by Brian Pash: use of a stopwatch, 24,000 kilometers per hour and the mine's object at about 100,000 feet (30 kilometers).",
+    "In the same article, Winterbourne says the fast objects were not balloons and that he would rather not guess what they were."
+  ],
+  "sources": [
+    {
+      "name": "Oficina de Meteorología de Australia, expediente PP956/1, 45/38, págs. 180 a 182 del PDF",
+      "name_en": "Australian Bureau of Meteorology, file PP956/1, 45/38, PDF pages 180-182",
+      "url": "https://archive.org/download/AustralianUFOFiles/PP956-1_45-38_1854167.pdf",
+      "note": "Carta a la Fuerza Aérea e informe de Winterbourne.",
+      "note_en": "Letter to the Air Force and Winterbourne's report."
+    },
+    {
+      "name": "Sunday Times (Perth), 19 de diciembre de 1976, en UFO Newsclipping Service, n.º 94-95, pág. 31",
+      "name_en": "Sunday Times (Perth), December 19, 1976, in UFO Newsclipping Service, no. 94-95, p. 31",
+      "url": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201977%2002-03%20-%20no%2094-95.pdf",
+      "note": "Artículo de Brian Pash.",
+      "note_en": "Article by Brian Pash."
+    },
+    {
+      "name": "Keith Basterfield, resumen del expediente meteorológico, marzo de 2013",
+      "name_en": "Keith Basterfield, summary of the meteorological file, March 2013",
+      "url": "https://ufos-scientificresearch.blogspot.com/2013/03/digitised-bureau-of-meteorology-file.html",
+      "note": "Describe el contenido del expediente digitalizado.",
+      "note_en": "Describes the contents of the digitized file."
+    },
+    {
+      "name": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (14 nov 2024)",
+      "name_en": "All-domain Anomaly Resolution Office (AARO), Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (Nov 14, 2024)",
+      "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "note": "Tasa base (pág. 3 del PDF): la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+      "note_en": "Base rate (p. 3 of the PDF): AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+    }
+  ],
+  "classBasis": {
+    "es": "Winterbourne no halló explicación para los dos objetos rápidos, y ninguna otra fuente la propone; solo el objeto lento de la mina recibió una, un globo de investigación. Un testigo único y una altura sin medir dejan abiertas muchas causas corrientes. Que falte una identificación no prueba que no la hubiera: la AARO cerró 174 casos en su informe de 2024, todos como objetos corrientes.",
+    "en": "Winterbourne found no explanation for the two fast objects, and no other source proposes one; only the slow object at the mine was given one, a research balloon. A single witness and an unmeasured height leave many ordinary causes open. The lack of an identification does not prove there was none: AARO closed 174 cases in its 2024 report, all as ordinary objects.",
+    "source": "Oficina de Meteorología, PP956/1, 45/38 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+    "source_en": "Bureau of Meteorology, PP956/1, 45/38 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+    "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+  },
+  "evidenceReviewed": "2027-01-02"
+}
