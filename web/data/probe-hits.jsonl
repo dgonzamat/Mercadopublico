@@ -175,3 +175,4 @@
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E63","where":"data/cases"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E52","where":"data/cases"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E56","where":"data/cases"}
+{"date":"2027-01-02","probe":"audit-consistency","rule":"E57","where":"data/cases"}
