@@ -1,0 +1,124 @@
+{
+ "id": "murmansk-globo-1990",
+ "num": 1081,
+ "name": "Múrmansk · el «OVNI» derribado era un globo con un telescopio",
+ "name_en": "Murmansk · the downed “UFO” was a balloon carrying a telescope",
+ "seoTitle": "Múrmansk 1990: el «OVNI» que derribó un caza soviético",
+ "seoTitle_en": "Murmansk 1990: the “UFO” a Soviet fighter shot down",
+ "seoDescription": "En septiembre de 1990, un caza soviético derribó una esfera luminosa sobre la península de Kola. Era un globo sueco de astronomía que no había podido bajar.",
+ "seoDescription_en": "In September 1990 a Soviet fighter shot down a glowing sphere over the Kola Peninsula. It was a Swedish astronomy balloon that had failed to come down.",
+ "year_start": 1990,
+ "country": "RU",
+ "country_name": "Unión Soviética",
+ "flag": "🇷🇺",
+ "location": {
+  "lat": 68.97,
+  "lng": 33.08,
+  "place": "Múrmansk y península de Kola (Rusia)",
+  "place_en": "Murmansk and Kola Peninsula (Russia)",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.93,
+  "humana_clasificada": 0,
+  "adversaria": 0.04,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.03
+ },
+ "probability": 3,
+ "summary": "La noche del 2 de septiembre de 1990, los vecinos de Múrmansk vieron una gran bola iluminada sobre la ciudad. La defensa aérea soviética la siguió a unos 25 kilómetros de altura y a la mañana siguiente un caza la derribó cerca de Kovdor. El diario del ejército contó que era un globo enorme fabricado en el extranjero. Coincide con el PIROG 5, un globo sueco con un telescopio infrarrojo lanzado el 27 de agosto, cuyo mecanismo para bajar había fallado.",
+ "summary_en": "On the night of September 2, 1990, residents of Murmansk saw a large illuminated ball over the city. Soviet air defense tracked it at about 25 kilometers and the next morning a fighter shot it down near Kovdor. The army newspaper reported that it was an enormous balloon made abroad. It matches PIROG 5, a Swedish balloon with an infrared telescope launched on August 27, whose mechanism for coming down had failed.",
+ "patterns": [
+  "8e"
+ ],
+ "category": "incident",
+ "whatHappened": "El domingo 2 de septiembre de 1990, mientras los habitantes de Múrmansk, en el Ártico soviético, veían el noticiero «Vremya», una gran bola iluminada apareció sobre la ciudad. Venía del mar y avanzaba despacio hacia el interior de la península de Kola. La agencia estatal TASS envió la noticia esa misma noche.\n\nEl Estado Mayor de la Defensa Aérea le dijo al corresponsal que el objeto se parecía a un gran dirigible, que volaba a 25 kilómetros de altura y que los soldados lo mantenían bajo observación. El diario del ejército, Krasnaya Zvezda, lo publicó el 4 de septiembre con el título «OVNI sobre Múrmansk».\n\nDos días después, el mismo diario contó cómo terminó. El objeto había entrado en el alcance de los misiles antiaéreos, pero no se podía disparar sobre una zona muy poblada. Estuvo sobre Múrmansk y Severomorsk, la base de la Flota del Norte, a una altura de hasta 29.000 metros y sin emitir señales de radio.\n\nEn la mañana del 3, cuando ya se había internado en la península, el jefe de escuadrón I. Zdatchenko recibió la orden de destruirlo. Lo derribó a las 8:06 al norte de la ciudad de Kovdor, cerca de Finlandia. Según el piloto era un globo de hasta 40 o 50 metros de diámetro, demasiado grande para ser un globo meteorológico corriente.\n\nLos contenedores que llevaba bajaron en paracaídas. Los guardias de frontera los recogieron y los entregaron a un instituto científico. Por entonces se sabía una sola cosa, escribió el diario: «el “OVNI” fue fabricado en el extranjero».\n\nEl catálogo de globos científicos StratoCat identifica el aparato. Era el PIROG 5, lanzado el 27 de agosto desde la base de Esrange, en el norte de Suecia, con un telescopio para estudiar el gas que hay entre las estrellas. Al terminar el trabajo, la orden de soltar la carga no funcionó, tampoco la de reserva, y el globo se fue a la deriva hacia el océano Ártico. Unos días después giró hacia Múrmansk. El vuelo, previsto para unas horas, dio a los astrónomos el doble de datos de lo planeado.",
+ "whatHappened_en": "On Sunday, September 2, 1990, while the people of Murmansk, in the Soviet Arctic, were watching the \"Vremya\" news program, a large illuminated ball appeared above the city. It came from the sea and moved slowly inland over the Kola Peninsula. The state news agency TASS sent out the story that same night.\n\nThe Air Defense Staff told the correspondent that the object resembled a large airship, was flying at an altitude of 25 kilometers and was being kept under observation. The army newspaper, Krasnaya Zvezda, ran it on September 4 under the headline \"UFO Over Murmansk.\"\n\nTwo days later the same paper told how it ended. The object had come within range of surface-to-air missiles, but they could not be fired over a heavily populated area. It hovered over Murmansk and Severomorsk, the home base of the Northern Fleet, at up to 29,000 meters, giving off no radio signals.\n\nOn the morning of the 3rd, when it had already moved deep into the peninsula, squadron commander I. Zdatchenko was ordered to destroy it. He brought it down at 8:06 a.m. north of the town of Kovdor, near Finland. According to the pilot it was a balloon up to 40 or 50 meters across, too large to be an ordinary weather balloon.\n\nThe containers it carried came down by parachute. Border guards collected them and passed them to a scientific institute. Only one thing was known so far, the paper wrote: \"The 'UFO' was produced abroad.\"\n\nThe scientific balloon catalog StratoCat identifies it. It was PIROG 5, launched on August 27 from the Esrange base in northern Sweden with a telescope to study the gas between the stars. When its work was done, the command to release the payload failed, the backup failed too, and the balloon drifted away toward the Arctic Ocean. A few days later it turned toward Murmansk. The flight, planned to last hours, gave the astronomers twice the data they had expected.",
+ "whyMatters": "El caso muestra por qué un globo de gran altura confunde a tanta gente. A 25 kilómetros, el sol sigue iluminando un objeto bastante después de haberse puesto para quien está en el suelo. Una esfera de plástico de decenas de metros se ve entonces como una bola brillante, quieta o muy lenta, sobre un cielo que ya oscurece. Algo parecido pasó en 2023 con el globo que siguió la Fuerza Aérea Colombiana [[colombia-globo-2023]].\n\nAquí la respuesta llegó por el camino más corto: un piloto se acercó al objeto, vio que era un globo y lo derribó. La prensa militar soviética pasó en dos días de «OVNI» a «globo», con la altura, la hora, el lugar y el nombre del piloto. La CIA archivó la traducción de las dos notas, y por eso el suceso circula como un documento sobre OVNIs.\n\nEl dueño del globo se discutió más tiempo. Un artículo de 2016 del semanario militar ruso NVO admite que al principio se lo tomó por un PIROG sueco y que la carga se devolvió a Suecia, pero añade que los especialistas militares supusieron después que vigilaba los lanzamientos de misiles desde Plesetsk. Dice que lo dedujeron de las características y la ruta del globo, sin dar los datos. StratoCat cuenta que la góndola apareció casi intacta en un bosque y volvió a la empresa espacial sueca meses más tarde, tras gestiones diplomáticas; hoy se exhibe en Esrange.\n\nLas fechas no encajan del todo. StratoCat dice que, después de pasar por Múrmansk, el globo derivó unos días más hacia el sur; según el diario militar, lo derribaron a la mañana siguiente. Aun así, el catálogo enlaza el documento de la CIA sobre Múrmansk. También coinciden el derribo cerca de Finlandia y la devolución de la carga a Suecia, que el artículo ruso menciona por su lado.",
+ "whyMatters_en": "The case shows why a high-altitude balloon confuses so many people. At 25 kilometers, the sun keeps lighting an object well after it has set for someone on the ground. A plastic sphere tens of meters across then looks like a bright ball, still or very slow, against a sky that is already darkening. Something similar happened in 2023 with the balloon the Colombian Air Force tracked [[colombia-globo-2023]].\n\nHere the answer came by the shortest route: a pilot went up to the object, saw that it was a balloon and shot it down. In two days the Soviet military press went from \"UFO\" to \"balloon,\" with the altitude, the time, the place and the pilot's name. The CIA filed the translation of both stories, which is why the event circulates as a UFO document.\n\nThe balloon's ownership was argued over for longer. A 2016 article in the Russian military weekly NVO admits that it was at first taken for a Swedish PIROG and that the payload was returned to Sweden, but adds that military specialists later surmised it was watching missile launches from Plesetsk. It says they inferred this from the balloon's characteristics and route, without giving the data. StratoCat says the gondola was found almost intact in a wood and went back to the Swedish space company months later, after diplomatic negotiations; it is now on display at Esrange.\n\nThe dates do not fully agree. StratoCat says that after passing Murmansk the balloon drifted south for a few more days; according to the army newspaper, it was shot down the next morning. Even so, the catalog links to the CIA document on Murmansk. The shootdown near Finland also matches, as does the return of the payload to Sweden, which the Russian article reports separately.",
+ "evidence": [
+  "Krasnaya Zvezda, 4 de septiembre de 1990: bola iluminada sobre Múrmansk; la Defensa Aérea la sigue a 25 kilómetros de altura.",
+  "Krasnaya Zvezda, 6 de septiembre de 1990: globo de hasta 40 o 50 metros, derribado a las 8:06 del día 3 al norte de Kovdor; la carga bajó en paracaídas.",
+  "StratoCat: el globo sueco PIROG 5 salió de Esrange el 27 de agosto, no pudo soltar la carga y derivó hacia Múrmansk, donde lo derribaron.",
+  "NVO, 2016: los radares soviéticos lo detectaron a 29 kilómetros junto a la isla Kildin; la carga se devolvió a Suecia. El artículo añade, sin lugar ni fecha, que ese mismo año los pilotos Derevianchenko y Shirochenko derribaron un globo de reconocimiento."
+ ],
+ "evidence_en": [
+  "Krasnaya Zvezda, September 4, 1990: illuminated ball over Murmansk; Air Defense tracks it at an altitude of 25 kilometers.",
+  "Krasnaya Zvezda, September 6, 1990: balloon up to 40 or 50 meters across, shot down at 8:06 a.m. on the 3rd north of Kovdor; the payload came down by parachute.",
+  "StratoCat: the Swedish balloon PIROG 5 left Esrange on August 27, could not release its payload and drifted toward Murmansk, where it was shot down.",
+  "NVO, 2016: Soviet radars detected it at 29 kilometers near Kildin Island; the payload was returned to Sweden. The article adds, with no place or date, that pilots Derevyanchenko and Shirochenko shot down a reconnaissance balloon that same year."
+ ],
+ "sources": [
+  {
+   "name": "CIA / FBIS — C00175444, «Airship-Like UFO Sighted Over Murmansk» (Krasnaya Zvezda, 4 sep 1990)",
+   "name_en": "CIA / FBIS — C00175444, “Airship-Like UFO Sighted Over Murmansk” (Krasnaya Zvezda, September 4, 1990)",
+   "url": "https://archive.org/download/CIAUFO/Airship-likeUfoSightedOverMurmanskDoc_0005516711.pdf",
+   "note": "Traducción de la nota de TASS enviada la noche del avistamiento.",
+   "note_en": "Translation of the TASS story sent on the night of the sighting."
+  },
+  {
+   "name": "CIA / FBIS — C00174870, «Air Defense Forces Shoot Down Balloon Over Kola» (Krasnaya Zvezda, 6 sep 1990)",
+   "name_en": "CIA / FBIS — C00174870, “Air Defense Forces Shoot Down Balloon Over Kola” (Krasnaya Zvezda, September 6, 1990)",
+   "url": "https://documents2.theblackvault.com/documents/cia/ufos/C05516678.pdf",
+   "note": "Traducción del artículo sobre el derribo: altura, hora, lugar, piloto y restos.",
+   "note_en": "Translation of the article on the shootdown: altitude, time, place, pilot and wreckage."
+  },
+  {
+   "name": "StratoCat — PIROG 5, lanzado el 27 de agosto de 1990 desde Esrange",
+   "name_en": "StratoCat — PIROG 5, launched August 27, 1990, from Esrange",
+   "url": "https://stratocat.com.ar/fichas-e/1990/KRN-19900827.htm",
+   "note": "Ficha del vuelo en el catálogo de globos científicos de Luis E. Pacheco: el fallo, la deriva, el derribo por dos cazas Sukhoi y la devolución. Dice que tras Múrmansk siguió unos días hacia el sur. La versión inglesa da el 27 de agosto como fin del vuelo; la española deja la fecha en blanco.",
+   "note_en": "Flight record in Luis E. Pacheco's catalog of scientific balloons: the failure, the drift, the shootdown by two Sukhoi fighters and the return. It says the balloon drifted south for a few days after Murmansk. The English version gives August 27 as the end of the flight; the Spanish one leaves the date blank."
+  },
+  {
+   "name": "NVO / Nezavisimaya Gazeta — artículo sobre globos en el cielo soviético (23 dic 2016, en ruso)",
+   "name_en": "NVO / Nezavisimaya Gazeta — article on balloons in Soviet skies (December 23, 2016, in Russian)",
+   "url": "https://nvo.ng.ru/history/2016-12-23/1_931_ussr.html",
+   "note": "Da la ruta por radar y el avión, un Su-15TM; recoge la identificación sueca y la sospecha posterior de espionaje.",
+   "note_en": "Gives the radar track and the aircraft, a Su-15TM; records the Swedish identification and the later suspicion of spying."
+  }
+ ],
+ "classBasis": {
+  "es": "StratoCat identifica el objeto como el globo científico sueco PIROG 5: falló la orden de bajarlo, derivó hacia la zona de Múrmansk y los cazas soviéticos lo derribaron. El diario militar Krasnaya Zvezda ya había informado el 6 de septiembre de 1990 de que «en realidad no era un OVNI, sino un globo».",
+  "en": "StratoCat identifies the object as the Swedish scientific balloon PIROG 5: the command to bring it down failed, it drifted over the Murmansk area and Soviet fighters shot it down. The military newspaper Krasnaya Zvezda had already reported on September 6, 1990, that \"in actual fact, it was not a UFO at all but a balloon.\"",
+  "source": "StratoCat, PIROG 5 (27 ago 1990) · CIA / FBIS C00174870",
+  "source_en": "StratoCat, PIROG 5 (August 27, 1990) · CIA / FBIS C00174870",
+  "url": "https://stratocat.com.ar/fichas-e/1990/KRN-19900827.htm"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/murmansk-globo-1990-portada.jpg",
+   "type": "image",
+   "title": "El derribo, en la traducción estadounidense del diario del ejército",
+   "title_en": "The shootdown, in the U.S. translation of the army newspaper",
+   "description": "En inglés: el objeto estuvo sobre Múrmansk a 29.000 metros; era un globo y lo derribaron a las 8:06.",
+   "description_en": "The object was over Murmansk at 29,000 meters; it was a balloon and was shot down at 8:06 a.m.",
+   "source": "CIA, FBIS, documento C00174870, desclasificado en 2010",
+   "source_en": "CIA, FBIS, document C00174870, released in 2010",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://documents2.theblackvault.com/documents/cia/ufos/C05516678.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/murmansk-globo-1990-cia.pdf",
+   "type": "pdf",
+   "title": "«Las fuerzas de defensa aérea derriban un globo sobre Kola» (en inglés)",
+   "title_en": "“Air Defense Forces Shoot Down Balloon Over Kola”",
+   "description": "Traducción de la CIA del artículo del diario militar Krasnaya Zvezda del 6 de septiembre de 1990: la altura, la hora del derribo, el tamaño que dio el piloto y la carga que bajó en paracaídas.",
+   "description_en": "CIA translation of the September 6, 1990, article in the military newspaper Krasnaya Zvezda: the altitude, the time of the shootdown, the size the pilot gave and the payload that came down by parachute.",
+   "source": "CIA, FBIS, documento C00174870, desclasificado en 2010",
+   "source_en": "CIA, FBIS, document C00174870, released in 2010",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://documents2.theblackvault.com/documents/cia/ufos/C05516678.pdf"
+  }
+ ]
+}

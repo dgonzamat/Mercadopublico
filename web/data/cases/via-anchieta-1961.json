@@ -1,0 +1,93 @@
+{
+ "id": "via-anchieta-1961",
+ "num": 1079,
+ "name": "Vía Anchieta · policías detienen veinte autos para ver un objeto",
+ "name_en": "Via Anchieta · police stop twenty cars to watch an object",
+ "seoTitle": "Vía Anchieta 1961: la luz que detuvo el tránsito a Santos",
+ "seoTitle_en": "Via Anchieta 1961: the light that stopped traffic to Santos",
+ "seoDescription": "En junio de 1961, dos policías de la carretera São Paulo-Santos pararon unos veinte autos para tener testigos de una luz. La base aérea la atribuyó a una casa.",
+ "seoDescription_en": "In June 1961 two policemen on the São Paulo-Santos highway stopped some twenty cars to have witnesses to a light. The air base put it down to a house.",
+ "year_start": 1961,
+ "country": "BR",
+ "country_name": "Brasil",
+ "flag": "🇧🇷",
+ "location": {
+  "lat": -23.87,
+  "lng": -46.48,
+  "place": "Vía Anchieta, km 48, sierra del Mar, São Paulo (Brasil)",
+  "place_en": "Via Anchieta, km 48, Serra do Mar, São Paulo (Brazil)",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "luces_tierra",
+ "posterior": {
+  "mundano_natural": 0.8,
+  "humana_clasificada": 0.02,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.02,
+  "indet": 0.14
+ },
+ "probability": 17,
+ "summary": "Una madrugada de comienzos de junio de 1961, dos policías de carretera vieron un objeto luminoso junto a la Vía Anchieta, la autopista entre São Paulo y Santos, y detuvieron unos veinte autos para tener testigos. Acudieron tres comisarios y uno llegó a apuntarle con su arma. La base aérea dijo a la prensa que eran las luces de las ventanas de una casa cercana; el dueño respondió que las había tenido cerradas toda la noche.",
+ "summary_en": "Before dawn one day in early June 1961, two highway policemen saw a glowing object beside the Via Anchieta, the highway between São Paulo and Santos, and stopped some twenty cars to have witnesses. Three police chiefs came, and one went so far as to aim his gun at it. The air base told the press it was light from the windows of a nearby house; the owner replied that they had been shut all night.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "La Vía Anchieta baja de São Paulo al puerto de Santos por la sierra del Mar, entre curvas, túneles y bosque. Una madrugada de comienzos de junio de 1961, los policías Jaime de Miranda y Astrogildo Medeiros vieron un objeto luminoso en el kilómetro 48, cerca del túnel de bajada. Eran las 2:15 o las 2:30, según el diario que lo cuente.\n\nPara no quedarse solos con la historia, pararon a los autos que pasaban, unos veinte, e hicieron bajar a la gente a mirar. Entre los que miraron estaban Aldo Soiciliani, de la Policía Marítima, y los inspectores Danton Neves da Silva, José Adauto Conrado y Antonio Faria da Silva, además de otras 16 personas. También avisaron por teléfono a Santos y a Cubatão.\n\nLos policías hicieron señales con una linterna. El Correio Paulistano del 7 de junio, resumido por la sociedad brasileña SBEDV, dice que el objeto respondió a las señales, aunque se mantuvo lejos. El relato de O Globo del 6 de junio, que publicó en inglés el boletín de la organización estadounidense APRO, es más agitado: con luz blanca no pasó nada, pero con una luz roja el objeto se acercó de golpe, como si fuera a chocar con la patrulla, y el policía y el conductor echaron a correr.\n\nLlegaron los comisarios Zair Dornaika y Paulo Furquim, de Santos, y José Otavio Goudinho, de Cubatão. El primero lo llamó «fenómeno»; el segundo, «disco volador». Goudinho sacó su arma, según APRO una Winchester 44, y sus colegas no lo dejaron disparar.\n\nEl objeto fue perdiendo brillo y dejó de verse en el cielo hacia las 5:30, unas tres horas después de la primera señal. Con binoculares todavía lo distinguían, y dijeron que lo vieron posarse junto a un árbol, lejos de la carretera.\n\nLas autoridades de la base aérea dieron su explicación a los periodistas: todo venía de confundir las luces de las ventanas de una choza cercana. El dueño de la casa contestó que las ventanas habían estado cerradas toda la noche.",
+ "whatHappened_en": "The Via Anchieta runs down from São Paulo to the port of Santos through the Serra do Mar, among bends, tunnels and forest. Before dawn one day in early June 1961, policemen Jaime de Miranda and Astrogildo Medeiros saw a glowing object at kilometer 48, near the tunnel on the descent. It was 2:15 or 2:30 a.m., depending on the newspaper.\n\nSo as not to be left alone with the story, they stopped passing cars, some twenty of them, and had people get out and look. Among those who did were Aldo Soiciliani, of the Maritime Police, and the inspectors Danton Neves da Silva, José Adauto Conrado and Antonio Faria da Silva, along with 16 others. They also phoned Santos and Cubatão.\n\nThe policemen signaled with a flashlight. The Correio Paulistano of June 7, summarized by the Brazilian society SBEDV, says the object answered the signals, though it kept its distance. The account in O Globo of June 6, printed in English by the bulletin of the American organization APRO, is livelier: with a white light nothing happened, but with a red one the object rushed toward them as if to hit the patrol car, and the policeman and the driver ran.\n\nPolice chiefs Zair Dornaika and Paulo Furquim, from Santos, and José Otavio Goudinho, from Cubatão, arrived. The first called it a \"phenomenon,\" the second a \"flying saucer.\" Goudinho drew his weapon, a Winchester 44 according to APRO, and his colleagues kept him from firing.\n\nThe object gradually dimmed and was lost from the sky at about 5:30 a.m., some three hours after the first signal. Through binoculars they could still make it out, and they said they watched it settle near a tree, far from the road.\n\nThe air base authorities gave reporters their explanation: it had all come from mistaking the lights in the windows of a nearby shack. The owner of the house replied that the windows had been shut all night.",
+ "whyMatters": "Pocos relatos de la época tienen tantos testigos con nombre y cargo, y la noticia salió en dos diarios el 6 y el 7 de junio. Eso hace poco probable un invento. Deja abierta la otra pregunta, qué luz era, porque todos miraban lo mismo desde el mismo tramo de carretera.\n\nLa explicación de la base tiene a favor parte de lo que describen los testigos: una luz que dura tres horas junto al mismo tramo de carretera y termina al nivel del suelo, junto a un árbol. Así podría verse una luz fija en la ladera. También es común que una luz quieta en la oscuridad parezca moverse o acercarse, sobre todo si se la mira con ansiedad.\n\nEn contra está el dueño de la casa, que negó haber tenido luz a la vista, y los episodios de la linterna y del acercamiento. O Globo, según APRO, dice además que el objeto maniobró durante tres horas. El acercamiento aparece solo en la versión de O Globo; el Correio Paulistano dice lo contrario, que el objeto no llegó a aproximarse. No se conoce que la base midiera la dirección de la casa ni que encendiera sus luces otra noche para comparar.\n\nVenus salió hacia las 3:20 de esa madrugada, muy brillante y por el este, según el cálculo astronómico, y pudo sumarse a la escena a mitad de la noche. No explica el comienzo, una hora antes. Las fuentes no dicen hacia dónde miraban los testigos, y sin ese dato ninguna luz del cielo o de la ladera se puede confirmar ni descartar.\n\nLos dos diarios se conocen aquí por resúmenes en inglés, y los datos bailan de uno a otro: la hora, la forma de escribir los nombres, la cercanía del objeto. APRO llama José Otavio Leite al comisario de Cubatão y la SBEDV, Goudinho. Un parte de la policía de carreteras o los ejemplares originales de junio de 1961 ayudarían a saber qué declaró cada uno.",
+ "whyMatters_en": "Few accounts from the period have so many witnesses with names and posts, and the story was in two newspapers on June 6 and 7. That makes an invention unlikely. It leaves the other question open, what light it was, because everyone was looking at the same thing from the same stretch of road.\n\nThe air base's explanation has in its favor part of what the witnesses describe: a light that lasts three hours beside the same stretch of road and ends up at ground level, beside a tree. A fixed light on the hillside could look like that. It is also common for a still light in the dark to seem to move or come closer, especially when watched anxiously.\n\nAgainst it stand the owner of the house, who denied any light could be seen, and the episodes of the flashlight and the approach. O Globo, according to APRO, also says the object maneuvered for three hours. The approach appears only in the O Globo version; the Correio Paulistano says the opposite, that the object never came close. The base is not known to have measured the direction of the house or to have switched its lights on another night to compare.\n\nVenus rose at about 3:20 that morning, very bright and in the east, by astronomical calculation, and may have joined the scene halfway through the night. It does not explain the start, an hour earlier. The sources do not say which way the witnesses were looking, and without that no light in the sky or on the hillside can be confirmed or ruled out.\n\nThe two newspapers are known here through summaries in English, and the details shift from one to the other: the time, the spelling of the names, how close the object came. APRO calls the police chief from Cubatão José Otavio Leite and SBEDV calls him Goudinho. A highway police report or the original issues of June 1961 would help establish what each person stated.",
+ "evidence": [
+  "O Globo del 6 de junio de 1961, resumido en inglés por el APRO Bulletin de julio: unas tres horas de observación y más de veinte autos detenidos.",
+  "Correio Paulistano del 7 de junio, resumido por la SBEDV: nombres de dos guardias, cuatro testigos más y tres comisarios.",
+  "La base aérea lo atribuyó a la luz de las ventanas de una choza cercana.",
+  "El dueño de la casa dijo que las ventanas habían estado cerradas toda la noche.",
+  "Las dos versiones se contradicen: en una el objeto se lanzó hacia la patrulla; en la otra se mantuvo lejos. Según APRO, además, los dos policías acudieron porque alguien avisó a la patrulla; según la SBEDV, lo vieron ellos."
+ ],
+ "evidence_en": [
+  "O Globo of June 6, 1961, summarized in English by the July APRO Bulletin: about three hours of observation and more than twenty cars stopped.",
+  "Correio Paulistano of June 7, summarized by SBEDV: names of two guards, four more witnesses and three police chiefs.",
+  "The air base attributed it to light from the windows of a nearby shack.",
+  "The owner of the house said the windows had been shut all night.",
+  "The two versions contradict each other: in one the object rushed at the patrol car; in the other it kept its distance. APRO also says the two policemen came because the patrol had been called; SBEDV says they saw it themselves."
+ ],
+ "sources": [
+  {
+   "name": "SBEDV — Boletim n.º 22-23 (1961), p. 11, n.º 20",
+   "name_en": "SBEDV — Bulletin no. 22-23 (1961), p. 11, no. 20",
+   "url": "https://files.afu.se/Downloads/Magazines/Brazil/SBEDV/SBEDV%20-%20No%20022-23%20-%201961.pdf",
+   "note": "Resume el Correio Paulistano del 7 de junio de 1961. Es la única fuente reunida que da la explicación de la base aérea y la respuesta del dueño de la casa.",
+   "note_en": "Summarizes the Correio Paulistano of June 7, 1961. The only source gathered here that gives the air base's explanation and the homeowner's reply."
+  },
+  {
+   "name": "APRO Bulletin, julio de 1961, p. 5 — «Object Dives On Highway Patrolman»",
+   "name_en": "APRO Bulletin, July 1961, p. 5 — “Object Dives On Highway Patrolman”",
+   "url": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201961%2007%2000%20-%20July.pdf",
+   "note": "Resume O Globo del 6 de junio de 1961, con la luz roja, el acercamiento y el final junto a un árbol.",
+   "note_en": "Summarizes O Globo of June 6, 1961, with the red light, the approach and the ending near a tree."
+  }
+ ],
+ "classBasis": {
+  "es": "Las autoridades de la base aérea dijeron a los periodistas que todo venía de «la confusión con las luces de las ventanas de una choza cercana», según resume la SBEDV del Correio Paulistano. Es una explicación discutida: el dueño de la casa dijo que las ventanas habían estado cerradas toda la noche.",
+  "en": "The air base authorities told reporters that \"all came from the confusion with the lights of the windows\" of a nearby shack, as SBEDV summarizes the Correio Paulistano. The explanation is disputed: the owner of the house said the windows had been shut all night.",
+  "source": "SBEDV, Boletim n.º 22-23 (1961), p. 11, sobre el Correio Paulistano del 7 de junio de 1961",
+  "source_en": "SBEDV, Bulletin no. 22-23 (1961), p. 11, on the Correio Paulistano of June 7, 1961",
+  "url": "https://files.afu.se/Downloads/Magazines/Brazil/SBEDV/SBEDV%20-%20No%20022-23%20-%201961.pdf"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/via-anchieta-1961-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La luz junto al árbol, vista desde la Vía Anchieta",
+   "title_en": "Recreation · The light beside the tree, seen from the Via Anchieta",
+   "description": "Sigue lo que contaron los policías; el paisaje es imaginario.",
+   "description_en": "Follows what the police officers described; the landscape is imaginary.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "roosevelt-rio-1956": {
+  "jpg": "roosevelt.jpg",
+  "title": "Recreación · Los dos objetos que Leon Treadwell dijo haber visto desde el Roosevelt",
+  "title_en": "Recreation · The two objects Leon Treadwell said he saw from the Roosevelt",
+  "description": "El buque sale de una foto del 6 de junio de 1956 en Estados Unidos, siete semanas antes; los objetos y la bola de fuego siguen la carta de Treadwell de 1992.",
+  "description_en": "The ship comes from a photo taken on June 6, 1956, in the United States, seven weeks earlier; the objects and the fireball follow Treadwell's 1992 letter.",
+  "base": {
+   "autor": "U.S. Navy Bureau of Ships",
+   "licencia": "Dominio público",
+   "file": "USS_Franklin_D._Roosevelt_(CVA-42)_in_June_1956.jpg"
+  }
+ },
+ "paraiba-do-sul-1954": {
+  "jpg": "paraiba.jpg",
+  "title": "Recreación · La formación de quince objetos bajo el avión de la Nacional",
+  "title_en": "Recreation · The formation of fifteen objects below the Nacional airliner",
+  "description": "El avión sale de una foto de un DC-3 sobre Estocolmo en 1989; la fuente solo dice que era un Douglas. Las distancias están reducidas para que quepa la formación.",
+  "description_en": "The plane comes from a photo of a DC-3 over Stockholm in 1989; the source says only that it was a Douglas. Distances are shortened so that the formation fits.",
+  "base": {
+   "autor": "Towpilot",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Douglas_DC-3,_SE-CFP.jpg"
+  }
+ },
+ "sao-sebastiao-1956": {
+  "jpg": "saosebastiao.jpg",
+  "title": "Recreación · El encuentro en la playa, según Guimarães",
+  "title_en": "Recreation · The meeting on the beach, as Guimarães told it",
+  "description": "Sigue el relato de Guimarães; la forma exacta del aparato no se conoce.",
+  "description_en": "Follows Guimarães's account; the exact shape of the craft is not known."
+ },
+ "naviero-1967": {
+  "jpg": "naviero.jpg",
+  "title": "Recreación · El cuerpo luminoso junto al carguero Naviero",
+  "title_en": "Recreation · The glowing body beside the freighter Naviero",
+  "description": "Sigue el relato del capitán Ardanza; el carguero es un buque de tipo Liberty simplificado.",
+  "description_en": "Follows Captain Ardanza's account; the freighter is a simplified Liberty-type ship."
+ },
+ "paracuru-1960": {
+  "jpg": "paracuru.jpg",
+  "title": "Recreación · El objeto detenido cerca de la iglesia de Paracuru",
+  "title_en": "Recreation · The object hovering near the church in Paracuru",
+  "description": "Sigue la descripción de los diarios; la iglesia y las casas son imaginarias.",
+  "description_en": "Follows the newspaper description; the church and the houses are imaginary."
+ },
+ "via-anchieta-1961": {
+  "jpg": "anchieta.jpg",
+  "title": "Recreación · La luz junto al árbol, vista desde la Vía Anchieta",
+  "title_en": "Recreation · The light beside the tree, seen from the Via Anchieta",
+  "description": "Sigue lo que contaron los policías; el paisaje es imaginario.",
+  "description_en": "Follows what the police officers described; the landscape is imaginary."
+ },
+ "cheliabinsk-l29-1989": {
+  "jpg": "cheliabinsk.jpg",
+  "title": "Recreación · El L-29 de Kuzmin y el objeto en forma de cigarro",
+  "title_en": "Recreation · Kuzmin's L-29 and the cigar-shaped object",
+  "description": "Sigue el relato de Kuzmin; el objeto aparece más cerca de lo que él calculó.",
+  "description_en": "Follows Kuzmin's account; the object is drawn closer than he estimated."
+ },
+ "konantsevo-1989": {
+  "jpg": "konantsevo.jpg",
+  "title": "Recreación · La bola abierta y la figura sin cabeza de Konantsevo",
+  "title_en": "Recreation · The opened ball and the headless figure of Konantsevo",
+  "description": "Sigue el relato de los niños. Las líneas eléctricas son las que describió la revista Vokrug Sveta.",
+  "description_en": "Follows the children's account. The power lines are those described by the magazine Vokrug Sveta."
+ },
+ "moscu-1980": {
+  "jpg": "moscu.jpg",
+  "title": "Recreación · La media luna rojiza sobre los edificios de Moscú",
+  "title_en": "Recreation · The reddish crescent over the apartment blocks of Moscow",
+  "description": "Sigue la descripción de los testigos; los edificios son imaginarios.",
+  "description_en": "Follows the witnesses' description; the buildings are imaginary."
+ }
+}
