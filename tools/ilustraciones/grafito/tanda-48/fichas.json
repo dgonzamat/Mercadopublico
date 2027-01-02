@@ -1,0 +1,98 @@
+{
+ "goose-bay-2016": {
+  "jpg": "goose.jpg",
+  "title": "Recreación · La luz giratoria detrás y debajo del ala izquierda",
+  "title_en": "Recreation · The rotating light behind and below the left wing",
+  "description": "La distancia de la luz es supuesta. El ala es la de un Airbus A340, no la del Boeing 777 del vuelo 107.",
+  "description_en": "The light's distance is assumed. The wing is that of an Airbus A340, not of Flight 107's Boeing 777.",
+  "base": {
+   "autor": "Mgw89",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Cloud_over_A340_wing.JPG"
+  }
+ },
+ "columbia-britanica-2016": {
+  "jpg": "columbia.jpg",
+  "title": "Recreación · La luz roja por encima del Dash 8",
+  "title_en": "Recreation · The red light above the Dash 8",
+  "description": "Se dibuja una sola luz, como dice el registro civil; la bitácora militar habla de tres. El avión sale de la foto de otro Dash 8 de Jazz.",
+  "description_en": "It shows a single light, as in the civilian record; the military logbook speaks of three. The plane comes from a photo of another Jazz Dash 8.",
+  "base": {
+   "autor": "Biggerben",
+   "licencia": "CC BY-SA 3.0",
+   "file": "C-GTAG_landing_in_Vancouver.jpg"
+  }
+ },
+ "lago-ontario-2016": {
+  "jpg": "ontario.jpg",
+  "title": "Recreación · La rosca que pasó por encima del avión",
+  "title_en": "Recreation · The doughnut that passed above the plane",
+  "description": "La forma sigue la descripción de los pilotos; el color no consta y el tamaño está exagerado para que se vea. El avión sale de la foto de otro Dash 8, de Jazz.",
+  "description_en": "The shape follows the pilots' description; no color is recorded, and the size is exaggerated so it can be seen. The plane comes from a photo of another Dash 8, flown by Jazz.",
+  "base": {
+   "autor": "Biggerben",
+   "licencia": "CC BY-SA 3.0",
+   "file": "C-GTAG_landing_in_Vancouver.jpg"
+  }
+ },
+ "fort-macleod-1956": {
+  "jpg": "macleod.jpg",
+  "title": "Recreación · El disco junto a la tormenta y el Sabre que abría la formación",
+  "title_en": "Recreation · The disk beside the storm and the Sabre leading the formation",
+  "description": "La foto original tiene derechos y se puede ver en el artículo de Maccabee. Las nubes son de una foto tomada sobre Brasil, y el Sabre, de una foto de la Fuerza Aérea de EE. UU. de 1953.",
+  "description_en": "The original photo is under copyright and can be seen in Maccabee's paper. The clouds come from a photo taken over Brazil, and the Sabre from a 1953 U.S. Air Force photo.",
+  "base": {
+   "autor": "Carlos Teixidor Cadenas",
+   "licencia": "CC BY 4.0",
+   "file": "Cumulonimbo_con_pileus._Volando_a_11.000_metros_sobre_Brasil.jpg"
+  }
+ },
+ "thunder-bay-737-1987": {
+  "jpg": "thunder.jpg",
+  "title": "Recreación · El eco con alas en la pantalla del radar meteorológico",
+  "title_en": "Recreation · The echo with wings on the weather radar screen",
+  "description": "La pantalla está agrandada. La cabina es la de un Boeing 707 de museo, no la del 737 del vuelo 157.",
+  "description_en": "The screen is enlarged. The cockpit is that of a museum Boeing 707, not of Flight 157's 737.",
+  "base": {
+   "autor": "Wilfredo Rodríguez (Wilfredor)",
+   "licencia": "CC0",
+   "file": "Boeing_707-123B_cockpit,_Deutsches_Museum.jpg"
+  }
+ },
+ "leicestershire-1978": {
+  "jpg": "leic.jpg",
+  "title": "Recreación · El triángulo de tres luces sobre los tejados",
+  "title_en": "Recreation · The triangle of three lights over the rooftops",
+  "description": "La forma entre las luces sigue a la mayoría de los testigos. Las casas son de Macclesfield, otra ciudad inglesa.",
+  "description_en": "The shape between the lights follows most witnesses. The houses are in Macclesfield, another English town.",
+  "base": {
+   "autor": "Daniel Case",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Houses_on_N_end_of_Newton_St,_Macclesfield.jpg"
+  }
+ },
+ "girdle-ness-thrift-1963": {
+  "jpg": "girdle.jpg",
+  "title": "Recreación · La luz roja que pasa a babor del carbonero",
+  "title_en": "Recreation · The red light passing to port of the coal ship",
+  "description": "El barco es otro carbonero de la época, el Croydon, según un cuadro; no se conoce una foto libre del Thrift.",
+  "description_en": "The ship is another coal carrier of the time, the Croydon, after a painting; no free photo of the Thrift is known.",
+  "base": {
+   "autor": "Southby Bramwell (cuadro)",
+   "licencia": "Dominio público",
+   "file": "The_diesel_collier_Croydon_at_sea_RMG_BHC3273.tiff"
+  }
+ },
+ "silpho-1957": {
+  "jpg": "silpho.jpg",
+  "title": "Recreación · El platillo en el suelo del bosque de Broxa",
+  "title_en": "Recreation · The saucer on the ground in Broxa Forest",
+  "description": "La forma sigue las descripciones de 1957 y 1958. El terreno sale de una foto de 2013 del mismo bosque.",
+  "description_en": "The shape follows the descriptions of 1957 and 1958. The ground comes from a 2013 photo of the same forest.",
+  "base": {
+   "autor": "T Eyre",
+   "licencia": "CC BY-SA 2.0",
+   "file": "Broxa_Forest_-_geograph.org.uk_-_3543128.jpg"
+  }
+ }
+}

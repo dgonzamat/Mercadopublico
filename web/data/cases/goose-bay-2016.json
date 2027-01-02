@@ -1,0 +1,103 @@
+{
+ "id": "goose-bay-2016",
+ "num": 1105,
+ "name": "Goose Bay · cazas en busca de algo que vieron tres aviones",
+ "name_en": "Goose Bay · fighters sent after something three airliners saw",
+ "seoTitle": "Goose Bay 2016: cazas CF-18 tras un avión fantasma",
+ "seoTitle_en": "Goose Bay 2016: CF-18s after a phantom aircraft",
+ "seoDescription": "En diciembre de 2016, tres aviones de pasajeros vieron algo al sur de Goose Bay. Canadá envió cazas CF-18, que volvieron sin encontrar nada.",
+ "seoDescription_en": "In December 2016, three airliners saw something south of Goose Bay. Canada sent up CF-18 fighters, which came back without finding anything.",
+ "year_start": 2016,
+ "country": "CA",
+ "country_name": "Canadá",
+ "flag": "🇨🇦",
+ "location": {
+  "lat": 50.3,
+  "lng": -60.4,
+  "place": "Unos 330 km al sur de Goose Bay, este de Canadá",
+  "place_en": "About 205 miles south of Goose Bay, eastern Canada",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.74,
+  "humana_clasificada": 0.04,
+  "adversaria": 0.03,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0.02,
+  "indet": 0.17
+ },
+ "probability": 19,
+ "summary": "La noche del 22 de diciembre de 2016, un avión de American Airlines que iba de Londres a Nueva York avisó de un posible avión a su izquierda y por debajo, al sur de Goose Bay, en el este de Canadá. Ni el control aéreo ni la defensa aérea tenían datos de radar que lo confirmaran. Otros dos aviones de pasajeros, de Lufthansa y de Swiss, también vieron algo en la zona. La fuerza aérea canadiense hizo despegar cazas CF-18, que volvieron a su base tras una hora y media sin localizar nada.",
+ "summary_en": "On the night of December 22, 2016, an American Airlines plane flying from London to New York reported a possible aircraft to its left and below, south of Goose Bay in eastern Canada. Neither air traffic control nor air defense had radar data to confirm it. Two other airliners, from Lufthansa and Swiss, also saw something in the area. The Canadian air force launched CF-18 fighters, which returned to base after an hour and a half without locating anything.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "El vuelo 107 de American Airlines, un Boeing 777, había salido de Londres hacia Nueva York. A las 19:10, hora del Atlántico, ya de noche, volaba a unos 330 kilómetros al sur de Goose Bay, una base y aeropuerto de Labrador. Su tripulación avisó al control aéreo de un posible avión a la izquierda y por debajo.\n\nEl aviso consta en el registro público de incidentes aéreos del Ministerio de Transporte de Canadá. Dice que ni el control aéreo ni el NORAD, el mando conjunto de defensa aérea de Estados Unidos y Canadá, tenían datos de radar que lo confirmaran. También dice que otros dos aviones informaron de un posible objeto en las cercanías.\n\nLa bitácora de la fuerza aérea canadiense, que fue secreta y que la cadena CTV publicó en 2022, cuenta más. Según ella, el avión hizo una maniobra evasiva. Los datos de radar eran «no concluyentes», y se ordenó el despegue de cazas CF-18 desde Bagotville, en Quebec. El objeto recibió un nombre de trabajo: «Track of Interest 2», traza de interés número dos.\n\nEntonces los controladores militares hicieron una prueba. Dos aparatos que vuelan muy juntos pueden aparecer en el radar como uno solo, así que le pidieron al avión que girara noventa grados a la derecha para separarse de lo que hubiera al lado. El piloto lo hizo, y detrás de él se detectó un solo punto en el radar. Al volver a su ruta, la tripulación dijo que veía un avión con una luz blanca giratoria, a la izquierda y detrás.\n\nCerca del golfo de San Lorenzo, un vuelo de Lufthansa vio algo un poco más abajo y a la izquierda. Uno de Swiss vio una luz blanca y una baliza giratoria. El centro de control de Boston pidió a todos los aviones de la zona que estuvieran atentos a cualquier actividad extraña.\n\nLos pilotos de los cazas no encontraron la traza y regresaron a Bagotville después de cerca de una hora y media en el aire. El avión de American salió del espacio aéreo canadiense de Moncton a las 20:20, hora del Atlántico, y el registro no menciona ningún otro incidente a bordo.",
+ "whatHappened_en": "American Airlines Flight 107, a Boeing 777, had left London for New York. At 7:10 p.m. Atlantic time, after dark, it was flying about 205 miles south of Goose Bay, an air base and airport in Labrador. Its crew told air traffic control about a possible aircraft to the left and below.\n\nThe report is in Transport Canada's public register of aviation incidents. It says that neither air traffic control nor NORAD, the joint U.S.-Canadian air defense command, had radar data to confirm it. It also says that two other aircraft reported a possible target in the vicinity.\n\nThe Canadian air force's logbook, once secret and published by CTV in 2022, tells more. According to it, the airliner took evasive action. Radar data was \"inconclusive,\" and CF-18 fighters were ordered up from Bagotville, Quebec. The object was given a working name: \"Track of Interest 2.\"\n\nThen the military controllers ran a test. Two aircraft flying very close together can appear on radar as one, so they asked the airliner to turn 90 degrees to the right to separate it from whatever was alongside. The pilot did so, and a single radar hit was detected behind him. Back on course, the crew said they could see an aircraft with a rotating white light, to the left and behind.\n\nNear the Gulf of St. Lawrence, a Lufthansa flight saw something slightly below and to the left. A Swiss flight saw a white light and a rotating beacon. Boston's control center asked all aircraft in the area to watch for unusual activity.\n\nThe fighter pilots did not find the track and returned to Bagotville after about an hour and a half in the air. The American flight left Moncton's airspace at 8:20 p.m. Atlantic time, and the register mentions no further incident on board.",
+ "whyMatters": "Lo que describen las tripulaciones se parece a un avión. Una luz blanca y una baliza que gira o destella son el equipo normal de cualquier aparato que vuela de noche. Las tripulaciones de American y de Swiss las mencionan, y nadie habla de una forma extraña ni de una velocidad imposible.\n\nEl enigma es qué avión era. Los aviones comerciales emiten su identidad por radio, y los controladores saben quién pasa y a qué altura. Aquella noche no tenían datos de radar que confirmaran otro aparato en ese punto. Un avión militar con el transpondedor apagado, el aparato que responde al radar con la identidad del vuelo, encajaría con las luces y con el silencio. Pero no se conoce que ninguna fuerza aérea reconociera tener uno allí, y los documentos publicados no lo proponen.\n\nEl punto que apareció detrás del avión tampoco aclara mucho. Pudo ser el otro aparato. También pudo ser el propio 777, que tras el giro dejaba en la pantalla la marca de su posición anterior. La bitácora no lo interpreta, y antes había calificado los datos de «no concluyentes».\n\nDonald Kavalench, que voló para la fuerza aérea canadiense y después para la vigilancia aérea del Ministerio de Transporte, comentó los documentos para CTV. Este caso le pareció especialmente interesante porque había varios testigos. Que los cazas no vieran nada no le sorprendió: «es un cielo muy, muy grande». Un CF-18 tarda en llegar desde Bagotville, a cientos de kilómetros, y busca de noche algo que ya no está donde se vio.\n\nEste suceso deja ver cómo responde Canadá a un aviso así. El registro público lo resume en un párrafo, sin decir que hubo cazas ni maniobra evasiva. Eso solo se supo casi seis años después, cuando un periodista obtuvo la bitácora militar. No se conoce un informe final que diga qué vieron las tres tripulaciones.",
+ "whyMatters_en": "What the crews describe sounds like an airplane. A white light and a beacon that rotates or flashes are standard equipment on any aircraft flying at night. The American and Swiss crews mention them, and no one speaks of a strange shape or an impossible speed.\n\nThe puzzle is which airplane it was. Airliners broadcast their identity, and controllers know who is passing and at what altitude. That night they had no radar data confirming another aircraft at that point. A military aircraft with its transponder off, the device that answers radar with a flight's identity, would fit both the lights and the silence. But no air force is known to have acknowledged having one there, and the published documents do not suggest it.\n\nThe radar hit that appeared behind the airliner does not settle much either. It may have been the other aircraft. It may also have been the 777 itself, whose turn left the mark of its earlier position on the screen. The logbook does not interpret it, and had earlier called the data \"inconclusive.\"\n\nDonald Kavalench, who flew for the Canadian air force and later as a Transport Canada surveillance pilot, reviewed the documents for CTV. He found this one particularly interesting because of its multiple witnesses. That the fighters saw nothing did not surprise him: \"it's a big, big sky.\" A CF-18 needs time to arrive from Bagotville, hundreds of miles away, and it is searching at night for something no longer where it was seen.\n\nThe episode shows how Canada responds to such a report. The public register sums it up in a paragraph, without mentioning fighters or evasive action. That came out only almost six years later, when a journalist obtained the military logbook. There is no known final report saying what the three crews saw.",
+ "evidence": [
+  "Registro CADORS 2016A1096 del Ministerio de Transporte de Canadá: 22 de diciembre de 2016, 23:10 UTC, de noche, a 180 millas náuticas al sur de Goose Bay; vuelo AAL107, un Boeing 777, de Londres a Nueva York.",
+  "El mismo registro: la tripulación «reported a possible aircraft off its left side and below»; control aéreo y NORAD «did not observe any radar data to confirm»; otros dos aviones informaron de un posible objeto.",
+  "Bitácora de la fuerza aérea canadiense, citada por CTV News: maniobra evasiva, datos de radar «inconclusive» y despegue de cazas CF-18 por la traza «TOI #2».",
+  "La misma bitácora: tras un giro de noventa grados a la derecha, «only a single radar hit was detected behind him»; después la tripulación vio «an aircraft with a rotating white light on his left side and behind him».",
+  "La misma bitácora: Lufthansa «saw something slightly below them to the left» y Swiss «saw white light and rotating beacon».",
+  "El registro público lleva fecha de entrada del 17 de enero de 2017 y advierte que sus datos son preliminares. El ingeniero Robert Powell, de la Scientific Coalition for UAP Studies, dijo a CTV que los datos eran algo contradictorios."
+ ],
+ "evidence_en": [
+  "Transport Canada CADORS record 2016A1096: December 22, 2016, 23:10 UTC, at night, 180 nautical miles south of Goose Bay; flight AAL107, a Boeing 777 from London to New York.",
+  "Same record: the crew \"reported a possible aircraft off its left side and below\"; air traffic control and NORAD \"did not observe any radar data to confirm\"; two other aircraft reported a possible target.",
+  "Canadian air force logbook, quoted by CTV News: evasive action, \"inconclusive\" radar data and CF-18 fighters scrambled for the track \"TOI #2.\"",
+  "Same logbook: after a 90-degree right turn, \"only a single radar hit was detected behind him\"; the crew then saw \"an aircraft with a rotating white light on his left side and behind him.\"",
+  "Same logbook: Lufthansa \"saw something slightly below them to the left\" and Swiss \"saw white light and rotating beacon.\"",
+  "The public record was entered on January 17, 2017, and warns that its data is preliminary. Engineer Robert Powell, of the Scientific Coalition for UAP Studies, considered the data somewhat contradictory, CTV reported."
+ ],
+ "sources": [
+  {
+   "name": "Ministerio de Transporte de Canadá, registro CADORS 2016A1096",
+   "name_en": "Transport Canada, CADORS record 2016A1096",
+   "url": "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/2/cadors-screaq/rd.aspx?cno=2016A1096&dtef=&dtet=2022-06-06&otp=-1&ftop=%3e%3d&ftno=0&ijop=%3e%3d&ijno=0&rt=QR&hypl=y&cnum=2016A1096",
+   "note": "Registro oficial del incidente; no menciona a los cazas.",
+   "note_en": "Official record of the incident; it does not mention the fighters."
+  },
+  {
+   "name": "CTV News, Daniel Otis, 31 de octubre de 2022: los cazas canadienses ante objetos sin identificar",
+   "name_en": "CTV News, Daniel Otis, October 31, 2022: Canadian fighters and unidentified objects",
+   "url": "https://www.ctvnews.ca/canada/article/ufos-canadian-air-force-responds-to-threats-with-cf-18-fighter-jets/",
+   "note": "Cita la bitácora antes secreta de la fuerza aérea canadiense y la comenta con pilotos retirados.",
+   "note_en": "Quotes the formerly secret Canadian air force logbook and discusses it with retired pilots."
+  },
+  {
+   "name": "AARO, informe anual consolidado de 2024",
+   "name_en": "AARO, 2024 consolidated annual report",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base: qué resultaron ser los casos cerrados.",
+   "note_en": "Base rate: what the closed cases turned out to be."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente conocida dice qué era. Las luces descritas son las de un avión, pero el registro canadiense y la bitácora militar no lo identifican. Que falte una causa no prueba que no fuera ordinaria: la AARO, la oficina del Pentágono que estudia estos avisos, cerró 174 casos en su informe de 2024, todos como objetos corrientes.",
+  "en": "No known source says what it was. The lights described are those of an airplane, but the Canadian record and the military logbook do not identify it. The lack of a cause does not prove it was not an ordinary one: AARO, the Pentagon office that studies these reports, closed 174 cases in its 2024 report, all as ordinary objects.",
+  "source": "Registro CADORS 2016A1096 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (14 nov 2024), pág. 3, tasa base",
+  "source_en": "CADORS record 2016A1096 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
+  "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/goose-bay-2016-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La luz giratoria detrás y debajo del ala izquierda",
+   "title_en": "Recreation · The rotating light behind and below the left wing",
+   "description": "La distancia de la luz es supuesta. El ala es la de un Airbus A340, no la del Boeing 777 del vuelo 107.",
+   "description_en": "The light's distance is assumed. The wing is that of an Airbus A340, not of Flight 107's Boeing 777.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Mgw89, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Mgw89, Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Cloud_over_A340_wing.JPG"
+  }
+ ]
+}

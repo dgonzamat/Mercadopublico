@@ -183,3 +183,7 @@
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E48","where":"data/cases/lituania-vuelo-831-1976.json"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E48","where":"data/cases/maiquetia-1976.json"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}
+{"date":"2027-01-02","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/backsjon-1999.json"}
+{"date":"2027-01-02","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/essen-1943.json"}
+{"date":"2027-01-02","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/gesten-1957.json"}
+{"date":"2027-01-02","probe":"validate-schema","rule":"clave duplicada en el JSON (gana la última): documents","where":"cases/matosinhos-1965.json"}
