@@ -1,0 +1,99 @@
+{
+ "id": "nemuro-radar-1978",
+ "num": 1099,
+ "name": "Nemuro · el radar sigue un objeto que los cazas no encuentran",
+ "name_en": "Nemuro · radar follows an object that fighters cannot find",
+ "seoTitle": "Nemuro 1978: el objeto lento que buscaron los Phantom",
+ "seoTitle_en": "Nemuro 1978: the slow object the Phantoms looked for",
+ "seoDescription": "En agosto de 1978, los radares del norte de Japón siguieron un objeto lento junto a las islas Kuriles. Tres veces salieron cazas y ninguna lo encontraron.",
+ "seoDescription_en": "In August 1978, radars in northern Japan followed a slow object near the Kuril Islands. Fighters went up three times and never found it.",
+ "year_start": 1978,
+ "country": "JP",
+ "country_name": "Japón",
+ "flag": "🇯🇵",
+ "location": {
+  "lat": 43.6,
+  "lng": 145.5,
+  "place": "Canal de Nemuro, al este de Hokkaido, Japón",
+  "place_en": "Nemuro Strait, off eastern Hokkaido, Japan",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "misid",
+ "misidSubtype": "aeronave",
+ "objectDetail": "globo",
+ "posterior": {
+  "mundano_natural": 0.8,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.05,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.1
+ },
+ "probability": 12,
+ "summary": "La noche del 17 de agosto de 1978, un radar de la fuerza aérea japonesa en Nemuro, en el extremo este de Hokkaido, captó un objeto que avanzaba a unos 65 km/h sobre el canal que separa Japón de Kunashir, isla en manos soviéticas. Dos cazas Phantom salieron a buscarlo y no hallaron rastro de él en sus radares. El objeto siguió en las pantallas de tierra. Los radares lo captaron dos veces más esa noche, pero la señal se desvanecía al acercarse los cazas. Las autoridades japonesas pensaron en un globo procedente de la Unión Soviética o de China.",
+ "summary_en": "On the night of August 17, 1978, a Japanese air force radar at Nemuro, at the eastern tip of Hokkaido, picked up an object moving at about 40 mph over the strait between Japan and Soviet-held Kunashir Island. Two Phantom fighters went looking for it and found no sign of it on their own radar. The object stayed on the ground screens. Radar picked it up twice more that night, but the signal vanished as the fighters closed in. Japanese authorities suspected a balloon from the Soviet Union or China.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "A las 22:30 del 17 de agosto de 1978, los operadores del radar de Nemuro vieron en la pantalla algo que venía del norte. Nemuro está en el extremo oriental de Hokkaido, la isla más septentrional de las cuatro grandes de Japón. Enfrente, al otro lado de un canal estrecho, queda Kunashir, que la Unión Soviética ocupaba desde 1945 y que Japón reclama.\n\nEl objeto volaba hacia el sur-suroeste, sobre el canal. Iba a unas 40 millas por hora (65 km/h) y a una altura de entre media milla y una milla (de 800 a 1.600 metros). Era demasiado lento para ser un avión a reacción, pero se acercaba a la costa japonesa desde territorio soviético, y eso bastaba para ponerse en guardia.\n\nPoco después lo captó también el radar del cabo Erimo, en la costa sur de la isla. Dos cazas F-4EJ Phantom salieron de la base de Chitose y fueron guiados hasta la zona de Nakashibetsu, a unos 55 kilómetros de Nemuro. Era una noche de luna, pero los pilotos no hallaron rastro del objeto en las pantallas de a bordo. El resumen del caso no dice si lo buscaron también a simple vista.\n\nLos cazas volvieron con las manos vacías. En las pantallas de tierra, en cambio, el objeto seguía allí, moviéndose hacia el sur, en dirección a la ciudad de Kushiro.\n\nHubo otras dos salidas, con un final distinto. A las 23:23 y a las 0:45, los radares volvieron a captar la señal y los cazas volvieron a despegar. Cada vez que se acercaban, la imagen se desvanecía.\n\nLo anunció el estado mayor de la fuerza aérea de la agencia de defensa japonesa, que entonces hacía las veces de ministerio. Sus responsables especularon con que fuera un globo llegado de la Unión Soviética o de China. El resumen en inglés salió en septiembre de 1978 en la revista estadounidense International UFO Reporter, que dirigía el astrónomo J. Allen Hynek. Cita como fuente a Jun-Ichi Takanashi, de una asociación japonesa de vuelo espacial con sede en Osaka. No se conoce el comunicado original japonés ni el nombre de ningún operador o piloto.",
+ "whatHappened_en": "At 10:30 p.m. on August 17, 1978, the operators of the Nemuro radar saw something on their screen coming from the north. Nemuro is at the eastern tip of Hokkaido, the northernmost of Japan's four main islands. Across a narrow strait lies Kunashir, which the Soviet Union had occupied since 1945 and which Japan claims.\n\nThe object was flying south-southwest, over the strait. It was moving at about 40 miles per hour (65 km/h), between half a mile and a mile up (800 to 1,600 meters). That was too slow for a jet, but it was approaching the Japanese coast from Soviet territory, and that was enough to raise the alarm.\n\nSoon afterward the radar at Cape Erimo, on the island's southern coast, picked it up as well. Two F-4EJ Phantom fighters took off from Chitose air base and were guided to the area of Nakashibetsu, some 55 kilometers from Nemuro. It was a moonlit night, but the pilots found no sign of the object on their onboard screens. The summary of the case does not say whether they also searched by eye.\n\nThe fighters came back empty-handed. On the ground screens, though, the object was still there, moving south toward the city of Kushiro.\n\nTwo more scrambles followed, and they ended differently. At 11:23 p.m. and 12:45 a.m., the radars picked up the signal again and the fighters took off again. Each time they got close, the image vanished.\n\nThe announcement came from the air staff of Japan's Defense Agency, which then did the work of a ministry. Its officials speculated that it was a balloon from the Soviet Union or China. The English summary appeared in September 1978 in the U.S. magazine International UFO Reporter, edited by astronomer J. Allen Hynek. It credits Jun-Ichi Takanashi, of a Japanese space flight association in Osaka. There is no known copy of the original Japanese announcement, nor the name of any operator or pilot.",
+ "whyMatters": "La hipótesis del globo encaja con casi todo. Un globo viaja a la velocidad del viento, y 65 km/h es una cifra normal a esa altura. De noche, sin luces, es casi invisible. Y un caza que pasa a cientos de kilómetros por hora tiene muy poco tiempo para encontrar algo pequeño y casi inmóvil, que además devuelve una señal débil a su radar.\n\nLo que peor encaja es que, en las dos últimas salidas, la señal desapareciera justo cuando se acercaban los aviones. En la primera había seguido en pantalla. Hay una razón posible: los radares de vigilancia suelen filtrar lo que se mueve despacio, y un objeto lento puede entrar y salir de la pantalla según el rumbo que lleve respecto de la antena. También pueden producir señales así las bandadas de aves o ciertas capas de aire sobre un mar frío. La nota de la revista no da datos para elegir entre esas causas.\n\nEl detalle del cabo Erimo muestra hasta dónde llega lo que se sabe. Está a unos 250 kilómetros de Nemuro, y a esa distancia la curvatura de la Tierra deja por debajo del alcance del radar cualquier cosa que vuele a un kilómetro y medio de altura, salvo que la antena esté en un punto alto o que el aire desvíe el haz. La nota dice que Erimo lo captó después: tal vez el objeto ya había avanzado al sur, o tal vez lo que vio no era lo mismo.\n\nLa zona tenía un precedente reciente. Dos años antes, en septiembre de 1976, el piloto soviético Víktor Belenko había aterrizado por sorpresa con su MiG-25 en Hakodate, en el sur de la misma isla, después de que los radares lo perdieran a baja altura. La nota de la revista no relaciona los dos episodios, pero aquel aterrizaje había mostrado que un avión podía llegar a Hokkaido sin que nadie lo detuviera.",
+ "whyMatters_en": "The balloon idea fits almost everything. A balloon travels at the speed of the wind, and 40 mph is an ordinary figure at that height. At night, without lights, it is nearly invisible. And a fighter passing at hundreds of miles per hour has very little time to find something small and almost stationary that also gives its radar only a weak signal.\n\nWhat fits least is that, on the last two flights, the signal vanished just as the planes closed in. On the first it had stayed on the screen. There is a possible reason: surveillance radars often filter out whatever moves slowly, and a slow object can drop on and off the screen depending on its course relative to the antenna. Flocks of birds, or certain layers of air over a cold sea, can also produce signals like these. The magazine's note gives no data for choosing among those causes.\n\nThe detail about Cape Erimo shows the limits of what is known. It is some 250 kilometers from Nemuro, and at that distance the curve of the Earth hides from radar anything flying at a mile up, unless the antenna stands on high ground or the air bends the beam. The note says Erimo picked it up later: perhaps the object had already moved south, or perhaps what Erimo saw was not the same thing.\n\nThe area had a recent precedent. Two years earlier, in September 1976, Soviet pilot Viktor Belenko had made a surprise landing with his MiG-25 at Hakodate, in the south of the same island, after radars lost him at low altitude. The magazine's note does not connect the two episodes, but that landing had shown that a plane could reach Hokkaido without being stopped.",
+ "evidence": [
+  "International UFO Reporter, vol. 3, n.º 9, septiembre de 1978, p. 2, nota que cita como fuente a Jun-Ichi Takanashi: detección a las 22:30 del 17 de agosto, de norte a sur-suroeste, unas 40 millas por hora, entre media milla y una milla de altura, sobre el canal de Nemuro, al sur de Kunashir.",
+  "La misma nota: después la captaron los radares de Erimo; unos diez minutos más tarde salieron de Chitose dos F-4EJ Phantom, que, guiados cerca de Nakashibetsu, no hallaron nada en sus radares en una noche de luna.",
+  "La misma nota: nuevas detecciones a las 23:23 y a las 0:45 y dos salidas más; «Whenever they approached, however, the images would vanish».",
+  "La misma nota: las autoridades «speculated about the prospects of a balloon from the Soviet Union or China».",
+  "Distancias calculadas: de Nemuro a Nakashibetsu, 55 km; a Kushiro, 105 km; al cabo Erimo, 246 km."
+ ],
+ "evidence_en": [
+  "International UFO Reporter, vol. 3, no. 9, September 1978, p. 2, note crediting Jun-Ichi Takanashi: detection at 10:30 p.m. on August 17, north to south-southwest, about 40 miles per hour, half a mile to a mile up, over the Nemuro channel, south of Kunashir.",
+  "Same note: it was later picked up by radars at Erimo; about 10 minutes later two F-4EJ Phantoms took off from Chitose and, guided to the vicinity of Nakashibetsu, found nothing on their radars on a moonlit night.",
+  "Same note: new detections at 11:23 p.m. and 12:45 a.m. and two more scrambles; \"Whenever they approached, however, the images would vanish.\"",
+  "Same note: the authorities \"speculated about the prospects of a balloon from the Soviet Union or China.\"",
+  "Calculated distances: from Nemuro to Nakashibetsu, 55 km; to Kushiro, 105 km; to Cape Erimo, 246 km."
+ ],
+ "sources": [
+  {
+   "name": "International UFO Reporter, vol. 3, n.º 9 (septiembre de 1978), p. 2, «Foreign Forum»: Japón (fuente citada: Jun-Ichi Takanashi)",
+   "name_en": "International UFO Reporter, vol. 3, no. 9 (September 1978), p. 2, \"Foreign Forum\": Japan (source credited: Jun-Ichi Takanashi)",
+   "url": "https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%203%20No.%209%20Sept.%201978.pdf",
+   "note": "Resumen en inglés de un anuncio oficial japonés; es la única fuente conocida del caso.",
+   "note_en": "English summary of an official Japanese announcement; it is the only known source for the case."
+  },
+  {
+   "name": "The Aviationist — la huida a Japón del piloto soviético Víktor Belenko con un MiG-25, 6 de septiembre de 1976",
+   "name_en": "The Aviationist — Soviet pilot Viktor Belenko's defection to Japan with a MiG-25, September 6, 1976",
+   "url": "https://theaviationist.com/2016/09/06/the-story-of-the-soviet-pilot-who-defected-to-japan-with-a-secretive-mig-25-foxbat-40-years-ago-today/",
+   "note": "Contexto: el aterrizaje en Hakodate dos años antes.",
+   "note_en": "Context: the landing at Hakodate two years earlier."
+  },
+  {
+   "name": "The Japan Times, 7 de enero de 1999: historia de la fuerza de defensa japonesa, con el caso Belenko",
+   "name_en": "The Japan Times, January 7, 1999: history of Japan's defense force, including the Belenko case",
+   "url": "https://www.japantimes.co.jp/news/1999/01/07/national/century-of-change-sdf-shackled-by-constitutional-roots"
+  }
+ ],
+ "classBasis": {
+  "es": "La causa la nombra la propia autoridad, aunque como conjetura: según la nota de International UFO Reporter, los responsables del estado mayor aéreo «speculated about the prospects of a balloon from the Soviet Union or China». La velocidad de unas 40 millas por hora es la de algo que lleva el viento. En contra, en las dos últimas salidas la señal se desvaneció al acercarse los cazas, y no consta que nadie viera ni recuperara un globo. Es una propuesta débil, no comprobada.",
+  "en": "The cause is named by the authorities themselves, though as conjecture: according to the note in International UFO Reporter, air staff officials \"speculated about the prospects of a balloon from the Soviet Union or China.\" A speed of about 40 miles per hour is that of something carried by the wind. Against it, on the last two flights the signal vanished as the fighters approached, and there is no record of anyone seeing or recovering a balloon. It is a weak, unconfirmed proposal.",
+  "source": "International UFO Reporter, vol. 3, n.º 9 (septiembre de 1978), p. 2",
+  "source_en": "International UFO Reporter, vol. 3, no. 9 (September 1978), p. 2",
+  "url": "https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%203%20No.%209%20Sept.%201978.pdf"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/nemuro-radar-1978-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · El objeto lento en la pantalla del radar de Nemuro",
+   "title_en": "Recreation · The slow object on the Nemuro radar screen",
+   "description": "La sala, el equipo y la costa en la pantalla son supuestos: la fuente solo da la hora, el rumbo y la velocidad.",
+   "description_en": "The room, the equipment and the coast on the screen are assumed: the source gives only the time, course and speed.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
+}

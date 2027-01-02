@@ -1,0 +1,108 @@
+{
+ "id": "chitose-radar-1947",
+ "num": 1100,
+ "name": "Chitose · el radar ve algo que da media vuelta y se divide",
+ "name_en": "Chitose · radar shows something that turns back and splits",
+ "seoTitle": "Chitose 1947: la señal que se partió en dos",
+ "seoTitle_en": "Chitose 1947: the radar signal that split in two",
+ "seoDescription": "En julio de 1947, el radar de la base de Chitose, en Japón, siguió algo a más de 800 km/h que dio media vuelta y se dividió en dos. Washington sospechó de la URSS.",
+ "seoDescription_en": "In July 1947, radar at Chitose air base in Japan tracked something doing over 500 mph that turned back and split in two. Washington looked to the Soviet Union.",
+ "year_start": 1947,
+ "country": "JP",
+ "country_name": "Japón",
+ "flag": "🇯🇵",
+ "location": {
+  "lat": 42.79,
+  "lng": 141.67,
+  "place": "Base aérea de Chitose, Hokkaido, Japón",
+  "place_en": "Chitose air base, Hokkaido, Japan",
+  "precision": "exact"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.62,
+  "humana_clasificada": 0.03,
+  "adversaria": 0.12,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.21
+ },
+ "probability": 23,
+ "summary": "El 1 de julio de 1947, el radar de aterrizaje de la base estadounidense de Chitose, en el norte de Japón, captó algo que se acercaba a más de 500 millas por hora (800 km/h). Según un memorando secreto de la inteligencia aérea, dio media vuelta justo cuando el radar llamó por radio a la torre, se dividió en dos señales y se volvió a unir antes de alejarse. El documento, de septiembre de 1947, lo reunió con otros dos casos de Japón, consideró la posibilidad de un vuelo soviético de reconocimiento y concluyó, de forma preliminar, que no eran fenómenos naturales.",
+ "summary_en": "On July 1, 1947, the landing radar at the U.S. base of Chitose, in northern Japan, picked up something approaching at more than 500 miles per hour. According to a secret air intelligence memo, it turned back just as the radar crew radioed the tower, split into two signals and merged again before moving away. The document, from September 1947, grouped it with two other cases in Japan, considered the possibility of a Soviet reconnaissance flight and reached the preliminary conclusion that they were not natural phenomena.",
+ "patterns": [
+  "8s"
+ ],
+ "category": "incident",
+ "whatHappened": "El 1 de julio de 1947, la base aérea de Chitose, en la isla japonesa de Hokkaido, estaba en manos de las fuerzas de ocupación de Estados Unidos. Tenía un radar de control de aproximación, el equipo que guía a los aviones hasta la pista cuando no hay visibilidad. Ese día mostró algo a 16 millas al norte que venía directo hacia la base.\n\nIba a más de 500 millas por hora (800 km/h) y a 9.000 pies (2.700 metros) o más. Los operadores llamaron enseguida a la torre para preguntar si había aviones volando al norte del campo. En el momento de esa transmisión de radio, lo que veían en la pantalla invirtió el rumbo y empezó a alejarse.\n\nLa señal era grande, como la que habrían dado cuatro cazas P-51 juntos. Al dar la vuelta se partió en dos, y después se volvió a unir en una sola mientras se iba hacia el norte. El radar la siguió hasta 28 millas de la base. Allí giró al suroeste, recorrió seis millas, dio otra vez media vuelta y regresó al mismo punto. Luego tomó de nuevo rumbo norte y salió del alcance.\n\nCasi tres meses más tarde, el 26 de septiembre, el coronel James F. Olive Jr., jefe de la división de inteligencia aérea en Washington, reunió este caso con otros dos en un memorando secreto. Los otros venían del radar de Fukuoka, en el sur de Japón. El 28 de agosto, algo que volaba a 1.500 pies dio vueltas y se alejó subiendo a unos 400 nudos (740 km/h). El 16 de septiembre, otra señal se acercó a entre 840 y 900 millas por hora (de 1.350 a 1.450 km/h), más rápido que el sonido.\n\nEl memorando señala que no constaba ningún avión estadounidense en las zonas donde aparecieron las señales. Para Chitose, recuerda que la base soviética más cercana al norte era Otomari, en el sur de la isla de Sajalín, a 234 millas náuticas (433 km). El documento no nombra a los operadores, no da la hora del suceso ni el estado del tiempo y no dice si alguien miró al cielo para buscar el objeto.",
+ "whatHappened_en": "On July 1, 1947, the air base at Chitose, on the Japanese island of Hokkaido, was held by the U.S. occupation forces. It had a ground-controlled approach radar, the equipment that talks planes down to the runway when visibility is poor. That day it showed something 16 miles to the north, coming straight toward the base.\n\nIt was doing more than 500 miles per hour (800 km/h) at 9,000 feet (2,700 meters) or higher. The operators immediately called the tower to ask whether any aircraft were flying north of the field. At the instant of that radio transmission, what they saw on the screen reversed course and began to move away.\n\nThe signal was large, like the one four P-51 fighters would have given together. As it turned it broke in two, and then it merged again into one while heading north. The radar followed it out to 28 miles from the base. There it turned southwest, covered six miles, reversed once more and came back to the same point. Then it headed north again and went out of range.\n\nAlmost three months later, on September 26, Colonel James F. Olive Jr., chief of the Air Intelligence Division in Washington, grouped this case with two others in a secret memo. The others came from the radar at Fukuoka, in southern Japan. On August 28, something flying at 1,500 feet circled and then climbed away at about 400 knots (460 mph). On September 16, another signal came in at between 840 and 900 miles per hour, faster than sound.\n\nThe memo notes that no U.S. aircraft were reported in the areas where the signals appeared. For Chitose, it points out that the nearest Soviet base to the north was Otomari, in the south of Sakhalin Island, 234 nautical miles (433 km) away. The document does not name the operators, does not give the time of day or the weather and does not say whether anyone looked up to search for the object.",
+ "whyMatters": "En julio de 1947, Estados Unidos hablaba de «platillos volantes» desde hacía una semana, por el relato del piloto Kenneth Arnold: [[kenneth-arnold-1947]]. En Chitose la preocupación era otra. Hokkaido era la frontera con la Unión Soviética, y lo que temía la inteligencia aérea eran aviones a reacción enemigos. El memorando no menciona platillos: describe bases, pistas y depósitos de combustible.\n\nEl documento llega hasta donde le permiten los datos. Sobre Chitose dice que el recorrido, «si era un avión», podía indicar una misión fotográfica. Su conclusión es doble: la información no permitía afirmar que todos los objetos fueran aviones o misiles, pero sí respaldaba que no eran fenómenos naturales. La razón que da es la pericia de los operadores, en la que insistía quien envió los avisos. Sabrían reconocer una tormenta, y el reflejo de un meteoro dura demasiado poco para seguirlo.\n\nEse razonamiento dejó fuera otras causas posibles. Cuando hay capas de aire a distinta temperatura, el haz del radar se curva y muestra en la pantalla cosas que están en otro sitio, o que no existen. Un transmisor cercano también puede causar interferencias. Que la señal cambiara de rumbo en el mismo instante en que se usó la radio puede leerse como una reacción del objeto, pero también como un efecto del propio equipo. No se conoce ningún documento que indique si se comprobó una cosa o la otra.\n\nEl memorando resume avisos cuyo original no se conoce. Faltan el parte de la base, el estado del tiempo de ese día y el mapa que acompañaba al texto. Sin ellos no hay forma de saber cuántas veces se midió la velocidad ni de comparar la ruta con las condiciones del aire de ese día.",
+ "whyMatters_en": "In July 1947, the United States had been talking about \"flying saucers\" for a week, because of pilot Kenneth Arnold's account: [[kenneth-arnold-1947]]. At Chitose the worry was different. Hokkaido was the border with the Soviet Union, and what air intelligence feared was enemy jets. The memo does not mention saucers: it describes bases, runways and fuel tanks.\n\nThe document goes as far as its data allow. Of Chitose it says that the track, \"if aircraft,\" could indicate a photographic mission. Its conclusion has two parts: the information did not allow anyone to say that all the objects were aircraft or missiles, but it did support the view that they were not natural phenomena. The reason it gives is the skill of the operators, which those who sent in the reports had stressed. They would have known a storm when they saw one, and a meteor's reflection is too brief to track.\n\nThat reasoning left out other possible causes. When layers of air have different temperatures, the radar beam bends and puts on the screen things that are somewhere else, or that do not exist. A nearby transmitter can also cause interference. That the signal changed course at the very instant the radio was used can be read as a reaction by the object, but also as an effect of the equipment itself. There is no known document showing that either was checked.\n\nThe memo summarizes reports whose originals are not known to survive. The base's message, that day's weather and the map that went with the text are all missing. Without them there is no way to know how many times the speed was measured or to compare the track with the state of the air that day.",
+ "evidence": [
+  "Memorando secreto del coronel James F. Olive Jr., jefe de la división de inteligencia aérea, 26 de septiembre de 1947, «Radar Pick-ups of High Speed Targets in the Far East» (3 páginas).",
+  "Chitose, 1 de julio de 1947: más de 500 mph (435 nudos), 9.000 pies o más; 16 millas al norte con rumbo 180°; inversión a 360° hasta 28 millas; rumbo 240° durante 6 millas; regreso con rumbo 060° y salida con rumbo 360°.",
+  "El mismo memorando: la inversión ocurrió «at the instant of this radio transmission» a la torre.",
+  "El mismo memorando: se indicó que era más de un objeto («it was indicated as being more than one object»); tamaño comparable al de cuatro P-51; al invertir el rumbo «it broke up into two responses and then again merged into one large response».",
+  "Conclusión: «Present information does not permit a definite evaluation that all objects reported were either aircraft or airborne missiles but does support the conclusion that they were not natural phenomena».",
+  "Otros dos casos del memorando: Fukuoka, 28 de agosto (390-415 nudos, «probably a jet-propelled aircraft») y 16 de septiembre de 1947 (840-900 mph)."
+ ],
+ "evidence_en": [
+  "Secret memo by Colonel James F. Olive Jr., chief of the Air Intelligence Division, September 26, 1947, \"Radar Pick-ups of High Speed Targets in the Far East\" (3 pages).",
+  "Chitose, July 1, 1947: more than 500 mph (435 knots), 9,000 feet or higher; 16 miles north on a course of 180°; reversal to 360° out to 28 miles; 240° for 6 miles; return on 060° and departure on 360°.",
+  "Same memo: the reversal came \"at the instant of this radio transmission\" to the tower.",
+  "Same memo: \"it was indicated as being more than one object\"; size comparable to four P-51s; on reversing course \"it broke up into two responses and then again merged into one large response.\"",
+  "Conclusion: \"Present information does not permit a definite evaluation that all objects reported were either aircraft or airborne missiles but does support the conclusion that they were not natural phenomena.\"",
+  "The memo's other two cases: Fukuoka, August 28 (390–415 knots, \"probably a jet-propelled aircraft\") and September 16, 1947 (840–900 mph)."
+ ],
+ "sources": [
+  {
+   "name": "Cuartel General de las Fuerzas Aéreas del Ejército — memorando «Radar Pick-ups of High Speed Targets in the Far East», 26 de septiembre de 1947 (3 págs.), copia de NICAP",
+   "name_en": "Headquarters, Army Air Forces — memo \"Radar Pick-ups of High Speed Targets in the Far East,\" September 26, 1947 (3 pp.), NICAP copy",
+   "url": "http://www.nicap.org/docs/26sept1947letter.pdf"
+  },
+  {
+   "name": "AARO — informe anual consolidado sobre fenómenos anómalos no identificados, ejercicio 2024 (p. 3)",
+   "name_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (p. 3)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base: la AARO resolvió 118 casos en el periodo y cerró otros 174 antes de publicar el informe, todos como objetos convencionales; muchos otros siguen sin resolver.",
+   "note_en": "Base rate: AARO resolved 118 cases during the period and closed another 174 before the report came out, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "La fuente no elige una causa. El memorando de 1947 considera un avión en misión fotográfica, recuerda la base soviética de Otomari y concluye que la información «does not permit a definite evaluation». También rechaza los fenómenos naturales, pero solo por la pericia de los operadores; no consta que se estudiaran las capas de aire que curvan el haz ni una interferencia de la radio, aunque la señal dio la vuelta al transmitir. La tasa base apunta a causas corrientes: según el informe de la AARO de 2024, los 118 casos resueltos en el período y otros 174 cerrados después resultaron ser objetos corrientes, aunque muchos otros siguen sin resolver.",
+  "en": "The source does not settle on a cause. The 1947 memo considers an aircraft on a photographic mission, points to the Soviet base at Otomari and concludes that the information \"does not permit a definite evaluation.\" It also rejects natural phenomena, but only on the strength of the operators' skill; there is no record that beam-bending layers of air or radio interference were studied, even though the signal turned back during a transmission. The base rate points to ordinary causes: in AARO's 2024 report, the 118 cases resolved in the period and another 174 closed afterward turned out to be ordinary objects, although many others remain unresolved.",
+  "source": "AARO — informe anual consolidado sobre fenómenos anómalos no identificados, ejercicio 2024 (p. 3)",
+  "source_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (p. 3)",
+  "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/chitose-radar-1947-portada.jpg",
+   "type": "image",
+   "title": "El caso de Chitose en el memorando del 26 de septiembre de 1947 (en inglés)",
+   "title_en": "The Chitose case in the memo of September 26, 1947",
+   "source": "Gobierno de EE. UU., copia de NICAP",
+   "source_en": "U.S. government, NICAP copy",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "http://www.nicap.org/docs/26sept1947letter.pdf"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/chitose-radar-1947-memorando.pdf",
+   "type": "pdf",
+   "title": "Memorando secreto de la inteligencia aérea de EE. UU. (en inglés)",
+   "title_en": "Secret U.S. air intelligence memo",
+   "description": "Tres páginas firmadas por el coronel James F. Olive Jr., con los casos de Chitose y Fukuoka y una conclusión preliminar. Falta el mapa que lo acompañaba.",
+   "description_en": "Three pages signed by Colonel James F. Olive Jr., with the Chitose and Fukuoka cases and a preliminary conclusion. The map that went with it is missing.",
+   "source": "Gobierno de EE. UU., copia de NICAP",
+   "source_en": "U.S. government, NICAP copy",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "http://www.nicap.org/docs/26sept1947letter.pdf"
+  }
+ ]
+}

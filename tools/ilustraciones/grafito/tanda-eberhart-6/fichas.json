@@ -1,0 +1,30 @@
+{
+ "pork-chop-delta-1953": {
+  "jpg": "porkchop.jpg",
+  "title": "Recreación · El objeto blanco y las dos avionetas del Ejército",
+  "title_en": "Recreation · The white object and the two Army light planes",
+  "description": "El modelo de las avionetas y la distancia son supuestos: la fuente no los da.",
+  "description_en": "The model of the light planes and the distance are assumed: the source does not give them."
+ },
+ "nemuro-radar-1978": {
+  "jpg": "nemuro.jpg",
+  "title": "Recreación · El objeto lento en la pantalla del radar de Nemuro",
+  "title_en": "Recreation · The slow object on the Nemuro radar screen",
+  "description": "La sala, el equipo y la costa en la pantalla son supuestos: la fuente solo da la hora, el rumbo y la velocidad.",
+  "description_en": "The room, the equipment and the coast on the screen are assumed: the source gives only the time, course and speed."
+ },
+ "korat-1954": {
+  "jpg": "korat.jpg",
+  "title": "Recreación · Las dos bolas de fuego detrás del T-6",
+  "title_en": "Recreation · The two fireballs behind the T-6",
+  "description": "Las distancias están reducidas y las bolas, ampliadas, para que se vean.",
+  "description_en": "Distances are shortened and the balls enlarged so that they can be seen."
+ },
+ "al-mukalla-1974": {
+  "jpg": "mukalla.jpg",
+  "title": "Recreación · Los tres discos vistos desde la azotea de la mezquita",
+  "title_en": "Recreation · The three discs seen from the roof of the mosque",
+  "description": "La ciudad y la costa son supuestas: la fuente no las describe.",
+  "description_en": "The city and the coast are assumed: the source does not describe them."
+ }
+}

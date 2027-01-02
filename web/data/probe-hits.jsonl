@@ -182,3 +182,4 @@
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E48","where":"data/cases/la-paz-illimani-1973.json"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E48","where":"data/cases/lituania-vuelo-831-1976.json"}
 {"date":"2027-01-02","probe":"audit-consistency","rule":"E48","where":"data/cases/maiquetia-1976.json"}
+{"date":"2027-01-02","probe":"audit-consistency","rule":"E45","where":"data/retired-nums.json"}

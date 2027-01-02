@@ -1,0 +1,94 @@
+{
+ "id": "al-mukalla-1974",
+ "num": 1104,
+ "name": "Al Mukalla · tres discos blancos bajan hacia el desierto",
+ "name_en": "Al Mukalla · three white discs descend toward the desert",
+ "seoTitle": "Al Mukalla 1974: los tres discos y las huellas del valle",
+ "seoTitle_en": "Al Mukalla 1974: three discs and the tracks in the valley",
+ "seoDescription": "En febrero de 1974, tres vecinos de Al Mukalla, en Yemen, dijeron ver bajar tres discos blancos. Un autor alemán afirmó haber hallado huellas en un valle.",
+ "seoDescription_en": "In February 1974, three men in Al Mukalla, Yemen, said they saw three white discs come down. A German writer claimed to have found tracks in a valley.",
+ "year_start": 1974,
+ "country": "YE",
+ "country_name": "Yemen",
+ "flag": "🇾🇪",
+ "location": {
+  "lat": 14.76,
+  "lng": 49.57,
+  "place": "Al este de Al Mukalla, Hadramaut, Yemen",
+  "place_en": "East of Al Mukalla, Hadhramaut, Yemen",
+  "precision": "approx"
+ },
+ "tier": "B",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.9,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.06
+ },
+ "probability": 8,
+ "summary": "El 8 de febrero de 1974, tres vecinos de Al Mukalla, puerto del sur de Yemen, dijeron haber visto desde la azotea de una mezquita tres grandes discos blancos que bajaban hacia el este al ponerse el Sol. Según el autor alemán Wolfgang Appel, salieron en camello a buscarlos, vieron un resplandor al alba y dieron con un valle donde él halló, diez días después, huellas, roca fundida y matorral quemado. Su artículo en una revista alemana es la única fuente. No se conocen fotos, muestras ni una investigación independiente.",
+ "summary_en": "On February 8, 1974, three men in Al Mukalla, a port in southern Yemen, said they had watched from the roof of a mosque as three large white discs came down toward the east at sunset. According to German writer Wolfgang Appel, they set out on camels to find them, saw a glow at dawn and reached a valley where he found, ten days later, tracks, melted rock and burnt scrub. His article in a German magazine is the only source. There are no known photos, samples or independent investigation.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "Al anochecer del 8 de febrero de 1974, tres amigos estaban en la azotea de la mezquita Al-Hud de Al Mukalla, un puerto de la costa sur de Yemen. Eran Umar Siddiq, el ulema de la mezquita, que había sido guerrillero poco antes; Ibrahim Khaleb, comerciante; y Muhammad Watif, médico. El Sol se ponía a sus espaldas y por el este asomaban las primeras estrellas.\n\nDe pronto vieron tres grandes discos blancos que bajaban despacio, como deslizándose, hacia la tierra. Habían oído hablar de los viajes espaciales y pensaron que eran cápsulas, aunque no sabían si rusas o estadounidenses. Calcularon que habían caído en el Wadi Jawlan, un valle seco y deshabitado a unos 50 kilómetros al este.\n\nCargaron provisiones, alquilaron tres camellos y salieron; el médico llevó su instrumental. Al amanecer se detuvieron a rezar. Aún no había salido el Sol cuando el cielo del sureste, sobre el valle, se iluminó unos segundos como si fuera mediodía. La luz, blanca amarillenta, salía de tres haces que apuntaban hacia arriba y se abrían en abanico. Los haces tardaron un poco más en borrarse con la claridad del día.\n\nEl relato lo recogió Wolfgang Appel, que dice haber visitado el lugar con Umar Siddiq diez días más tarde. Describe un valle triangular rodeado de cerros empinados, al que solo se baja por escalones estrechos tallados en la roca. Un vehículo, asegura, no podría entrar ni por tierra ni por mar. Y sin embargo la arena estaba cubierta de huellas de orugas, como las de un tractor, tan pesadas que habían aplastado piedras.\n\nAppel cuenta que encontró además tres marcas de 85 centímetros de ancho dispuestas en triángulo. En el centro, la roca parecía haberse fundido, y a lo largo del triángulo la hierba y los arbustos estaban quemados. Pasó tres días en el valle sin hallar ningún objeto. Escribió a la NASA y no tuvo respuesta.",
+ "whatHappened_en": "At nightfall on February 8, 1974, three friends were on the roof of the Al-Hud mosque in Al Mukalla, a port on the southern coast of Yemen. They were Umar Siddiq, the mosque's mullah, who had been a guerrilla fighter not long before; Ibrahim Khaleb, a merchant; and Muhammad Watif, a physician. The Sun was setting behind them and the first stars were coming out in the east.\n\nSuddenly they saw three large white discs gliding slowly down toward the ground. They had heard about space travel and took them for capsules, though they were unsure whether Russian or American. They reckoned the discs had come down in the Wadi Jawlan, a dry, uninhabited valley some 50 kilometers to the east.\n\nThey packed provisions, hired three camels and set out; the doctor brought his instruments. At dawn they stopped to pray. The Sun was not yet up when the sky to the southeast, over the valley, lit up for a few seconds as if it were noon. The light, yellowish white, came from three beams that pointed upward and fanned out. The beams took a little longer to fade into the daylight.\n\nThe story was gathered by Wolfgang Appel, who says he visited the place with Umar Siddiq ten days later. He describes a triangular valley ringed by steep hills, reached only by narrow steps cut into the rock. A vehicle, he insists, would have no way in by land or by sea. And yet the sand was covered with caterpillar tracks, like those of a tractor, so heavy that they had crushed stones.\n\nAppel says he also found three marks, each 85 centimeters wide, set in a triangle. At the center the rock seemed to have melted, and all along the triangle the grass and bushes were burnt. He spent three days in the valley without finding any object. He wrote to NASA and got no answer.",
+ "whyMatters": "Si hubo huellas, roca fundida y plantas quemadas, este era un caso que se podía comprobar: bastaban una foto, una piedra o un segundo visitante. No se conoce nada de eso, ni consta que alguien más fuera al valle. Todo depende de un artículo que Appel publicó ese año en Das Neue Zeitalter, una revista alemana. Al inglés lo tradujo Gordon Creighton para la británica Flying Saucer Review, y es la versión que circula.\n\nEl texto tiene además un fallo interno. Dice que las tres marcas estaban «todas a unos 100 metros» unas de otras y, en la misma frase, que formaban un triángulo de 5,3 metros de lado. Tal como está escrito no encaja, salvo que hubiera un triángulo en cada uno de tres sitios, y el traductor no lo aclaró en sus notas. Tampoco cuadra el viaje: cinco horas para unos 50 kilómetros en camello, de noche y cruzando barrancos, es demasiado rápido.\n\nLa fecha, en cambio, es coherente. El 8 de febrero de 1974 corresponde, con un día de margen, al 16 de muharram de 1394 que da el artículo, y la Luna, casi llena, salió por el este alrededor de una hora y media después de ponerse el Sol, según un cálculo hecho para este caso. Eso la descarta como explicación de unos discos vistos justo al ocaso, y de todos modos eran tres.\n\nLos discos pudieron ser paracaídas, bengalas u otra actividad militar. Yemen del Sur, aliado de la Unión Soviética, apoyaba entonces a una guerrilla al otro lado de su frontera con Omán, y Appel descarta los helicópteros solo porque le parece absurdo que llevaran allí un vehículo. Es una posibilidad razonable, pero nadie la investigó. Creighton escribió que de los países árabes llegaban muy pocos relatos de ovnis, por la censura y la falta de noticias; por eso mismo, este no se pudo contrastar con ningún otro.",
+ "whyMatters_en": "If there were tracks, melted rock and burnt plants, this was a case that could be checked: a photo, a stone or a second visitor would have been enough. Nothing of the kind is known, nor is there any record of anyone else going to the valley. Everything rests on an article Appel published that year in Das Neue Zeitalter, a German magazine. Gordon Creighton translated it into English for Britain's Flying Saucer Review, and that is the version in circulation.\n\nThe text also has an internal flaw. It says the three marks were \"all about 100 metres apart\" and, in the same sentence, that they formed a triangle with sides 5.3 meters long. As written, the two do not fit, unless there was a triangle at each of three spots, and the translator did not clear it up in his notes. The journey does not add up either: five hours for some 50 kilometers by camel, at night and across ravines, is too fast.\n\nThe date, on the other hand, is consistent. February 8, 1974, corresponds, within a day, to the 16 Muharram 1394 given in the article, and the Moon, nearly full, rose in the east about an hour and a half after sunset, by a calculation made for this case. That rules it out as an explanation for discs seen right at sunset, and in any case there were three of them.\n\nThe discs may have been parachutes, flares or some other military activity. South Yemen, an ally of the Soviet Union, was then backing a guerrilla war across its border with Oman, and Appel dismisses helicopters only because it strikes him as absurd that they would take a vehicle there. It is a reasonable possibility, but no one looked into it. Creighton wrote that very few UFO reports came out of Arab countries, because of censorship and a lack of news; for that very reason, there was nothing to compare this one with.",
+ "evidence": [
+  "Gordon Creighton, «An Arabian Landing?», Flying Saucer Review, vol. 20, n.º 3 (1974): traducción de un artículo de Wolfgang Appel en Das Neue Zeitalter, n.º 28/1974, cuyo título daba por hecho un aterrizaje: «The Extraterrestrials landed in the Hadhramaut».",
+  "Testigos según Appel: Umar Siddiq, ulema de la mezquita Al-Hud; Ibrahim Khaleb, comerciante; Muhammad Watif, médico. Fecha: 8 de febrero de 1974, 16 de muharram de 1394.",
+  "El artículo: «three large white discs gliding slowly down towards the Earth»; al alba, luz blanca amarillenta de tres haces, «for a few seconds». Los tres hombres «soon descended into the Wadi Jawlan», pero el artículo no cuenta qué encontraron ese día.",
+  "Visita de Appel diez días después: huellas de orugas, rocas aplastadas, tres marcas de 85 cm, roca fundida y matorral quemado.",
+  "El artículo sitúa las marcas «all about 100 metres apart» y a la vez en un triángulo «with sides some 5.3 metres long».",
+  "Appel envió un informe a la NASA: «I have so far had no answer from them»."
+ ],
+ "evidence_en": [
+  "Gordon Creighton, \"An Arabian Landing?\", Flying Saucer Review, vol. 20, no. 3 (1974): translation of an article by Wolfgang Appel in Das Neue Zeitalter, no. 28/1974, whose title took a landing for granted: \"The Extraterrestrials landed in the Hadhramaut.\"",
+  "Witnesses according to Appel: Umar Siddiq, mullah of the Al-Hud mosque; Ibrahim Khaleb, merchant; Muhammad Watif, physician. Date: February 8, 1974, 16 Muharram 1394.",
+  "The article: \"three large white discs gliding slowly down towards the Earth\"; at dawn, a yellowish-white light from three beams, \"for a few seconds.\" The three men \"soon descended into the Wadi Jawlan,\" but the article does not say what they found that day.",
+  "Appel's visit ten days later: caterpillar tracks, crushed rocks, three marks 85 cm wide, melted rock and burnt scrub.",
+  "The article places the marks \"all about 100 metres apart\" and also in a triangle \"with sides some 5.3 metres long.\"",
+  "Appel sent a report to NASA: \"I have so far had no answer from them.\""
+ ],
+ "sources": [
+  {
+   "name": "Flying Saucer Review, vol. 20, n.º 3 (1974): Gordon Creighton, «An Arabian Landing?», copia en archive.org",
+   "name_en": "Flying Saucer Review, vol. 20, no. 3 (1974): Gordon Creighton, \"An Arabian Landing?\", archive.org copy",
+   "url": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/114.FSR.pdf",
+   "note": "Única fuente conocida; traduce un artículo alemán de Wolfgang Appel que no se ha podido consultar.",
+   "note_en": "The only known source; it translates a German article by Wolfgang Appel that was not available for consultation."
+  },
+  {
+   "name": "AARO — informe anual consolidado sobre fenómenos anómalos no identificados, ejercicio 2024 (p. 3)",
+   "name_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (p. 3)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base (p. 3): la AARO resolvió 118 casos en el período y cerró otros 174 antes de publicar el informe, todos como objetos corrientes; muchos otros siguen sin resolver.",
+   "note_en": "Base rate (p. 3): AARO resolved 118 cases in the period and closed another 174 before the report was published, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "Ninguna fuente propone una causa convencional: Appel solo admite un helicóptero para descartarlo enseguida. Todo procede de su artículo, sin fotos, muestras ni otra visita al lugar, y sus medidas no encajan tal como están escritas («about 100 metres apart» y «sides some 5.3 metres long»). Según el informe de la AARO de 2024, los 118 casos resueltos en el período y otros 174 cerrados después resultaron ser objetos corrientes; muchos otros siguen sin resolver.",
+  "en": "No source proposes a conventional cause: Appel allows for a helicopter only to dismiss it at once. Everything comes from his article, with no photos, samples or other visit to the site, and its measurements do not fit together as written (\"about 100 metres apart\" and \"sides some 5.3 metres long\"). According to AARO's 2024 report, the 118 cases resolved in the period and another 174 closed afterward turned out to be ordinary objects; many others remain unresolved.",
+  "source": "AARO — informe anual consolidado sobre fenómenos anómalos no identificados, ejercicio 2024 (p. 3)",
+  "source_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (p. 3)",
+  "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/al-mukalla-1974-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · Los tres discos vistos desde la azotea de la mezquita",
+   "title_en": "Recreation · The three discs seen from the roof of the mosque",
+   "description": "La ciudad y la costa son supuestas: la fuente no las describe.",
+   "description_en": "The city and the coast are assumed: the source does not describe them.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
+}

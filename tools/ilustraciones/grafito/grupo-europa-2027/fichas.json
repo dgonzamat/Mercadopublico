@@ -1,0 +1,62 @@
+{
+ "checoslovaquia-aerodromo-1959": {
+  "jpg": "checoslovaquia.jpg",
+  "title": "Recreación · El disco quieto sobre la pista",
+  "title_en": "Recreation · The disc motionless over the runway",
+  "description": "El MiG-15 checoslovaco sale de una foto de 2018 en un aeródromo de Canadá; el relato no dice qué aviones estaban de guardia. El disco y su banda brillante siguen la descripción publicada en 1960.",
+  "description_en": "The Czechoslovak MiG-15 comes from a 2018 photo at an aerodrome in Canada; the account does not say which aircraft were on alert. The disc and its bright band follow the description published in 1960.",
+  "base": {
+   "autor": "The Cosmonaut",
+   "licencia": "CC BY-SA 2.5",
+   "file": "MiG-15bis_-_Edenvale_Aerodrome.jpg"
+  }
+ },
+ "lisboa-tap-1976": {
+  "jpg": "lisboa.jpg",
+  "title": "Recreación · Las luces frente a la cabina del 707",
+  "title_en": "Recreation · The lights ahead of the 707 cockpit",
+  "description": "La cabina sale de una foto de un Boeing 707 expuesto en un museo de Múnich; las luces siguen el dibujo de los pilotos.",
+  "description_en": "The cockpit comes from a photo of a Boeing 707 on display at a museum in Munich; the lights follow the drawing made by the pilots.",
+  "base": {
+   "autor": "Wilfredo Rodríguez",
+   "licencia": "CC0",
+   "file": "Boeing_707-123B_cockpit,_Deutsches_Museum.jpg"
+  }
+ },
+ "maastricht-swissair-1977": {
+  "jpg": "maastricht.jpg",
+  "title": "Recreación · El tercer destello, justo delante del avión",
+  "title_en": "Recreation · The third flash, right in front of the aircraft",
+  "description": "El DC-9 de Swissair sale de una foto tomada en París; la revista no dice qué modelo hacía el vuelo.",
+  "description_en": "The Swissair DC-9 comes from a photo taken in Paris; the magazine does not say which model made the flight.",
+  "base": {
+   "autor": "Michel Gilliand",
+   "licencia": "CC0",
+   "file": "McDonnell_Douglas_DC-9-32,_Swissair_AN1396109.jpg"
+  }
+ },
+ "elmas-1977": {
+  "jpg": "elmas.jpg",
+  "title": "Recreación · El círculo de luz delante de los helicópteros",
+  "title_en": "Recreation · The circle of light ahead of the helicopters",
+  "description": "El helicóptero del Ejército italiano sale de una foto tomada en Lugo di Romagna, no en Cerdeña; no es el que pilotaba Zoppi.",
+  "description_en": "The Italian Army helicopter comes from a photo taken at Lugo di Romagna, not in Sardinia; it is not the one Zoppi was flying.",
+  "base": {
+   "autor": "Aldo Bidini",
+   "licencia": "CC0",
+   "file": "Agusta-Bell_AB-205A-1,_Italy_-_Army_JP6364490.jpg"
+  }
+ },
+ "san-benedetto-1978": {
+  "jpg": "sanbenedetto.jpg",
+  "title": "Recreación · La luz que salió del mar ante un pesquero",
+  "title_en": "Recreation · The light that rose from the sea before a fishing boat",
+  "description": "El pesquero sale de una foto de 2025 en Siracusa, Sicilia; no es el «Exodus». La luz sigue lo que contó Flaviano Mattiucci del 8 de noviembre de 1978.",
+  "description_en": "The fishing boat comes from a 2025 photo taken in Syracuse, Sicily; it is not the \"Exodus\". The light follows what Flaviano Mattiucci described on November 8, 1978.",
+  "base": {
+   "autor": "Stiopa",
+   "licencia": "CC BY 4.0",
+   "file": "Stiopa-MP_Stella_Marina.jpg"
+  }
+ }
+}
