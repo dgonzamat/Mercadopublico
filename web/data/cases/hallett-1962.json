@@ -1,0 +1,140 @@
+{
+  "id": "hallett-1962",
+  "num": 1123,
+  "name": "Base Hallett · tres luces cruzan la noche antártica",
+  "name_en": "Hallett Station · three lights cross the Antarctic night",
+  "seoTitle": "Base Hallett 1962: tres luces sobre la Antártida",
+  "seoTitle_en": "Hallett Station 1962: three lights over Antarctica",
+  "seoDescription": "El 7 de julio de 1962, varios hombres de una base antártica vieron cruzar tres luces y una cámara las registró. Ese día caía un satélite espía.",
+  "seoDescription_en": "On July 7, 1962, several men at an Antarctic base saw three lights cross the sky and a camera recorded them. A spy satellite was falling that day.",
+  "year_start": 1962,
+  "country": "NZ",
+  "country_name": "Antártida · Base Hallett (EE. UU. y Nueva Zelanda)",
+  "flag": "🇦🇶",
+  "location": {
+    "lat": -72.319,
+    "lng": 170.211,
+    "place": "Base Hallett, cabo Hallett (Antártida)",
+    "place_en": "Hallett Station, Cape Hallett (Antarctica)",
+    "precision": "exact"
+  },
+  "tier": "S",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "espacial",
+  "objectDetail": "reentrada",
+  "posterior": {
+    "mundano_natural": 0.96,
+    "humana_clasificada": 0.01,
+    "adversaria": 0,
+    "nohumano_encubierto": 0,
+    "nohumano_abierto": 0,
+    "indet": 0.03
+  },
+  "probability": 3,
+  "summary": "La noche del 7 de julio de 1962, un hombre que estaba en el techo de la base Hallett, en la Antártida, creyó que alguien había disparado una bengala. Era una luz intensa que cruzó el cielo seguida de otras dos más débiles y de una estela blanca. La vieron varias personas, entre ellas el jefe de la base y el líder científico, y la cámara que fotografiaba las auroras registró su rastro. La Fuerza Aérea de Estados Unidos concluyó que fue un meteoro. Ese mismo día se quemó en la atmósfera un satélite espía cuya órbita pasaba por allí, y esa es hoy la explicación más firme.",
+  "summary_en": "On the night of July 7, 1962, a man on the roof at Hallett Station, in Antarctica, thought someone had fired a flare. It was an intense light that crossed the sky, followed by two fainter ones and a white trail. Several people saw it, among them the officer in charge and the scientific leader, and the camera that photographed auroras recorded its track. The U.S. Air Force concluded it was a meteor. That same day a spy satellite whose orbit passed over the area burned up in the atmosphere, and that is the strongest explanation today.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "src": "/pursue/hallett-1962-portada.jpg",
+      "type": "image",
+      "role": "documento",
+      "lead": true,
+      "title": "Mensaje naval de la base Hallett, 7 de julio de 1962",
+      "title_en": "Naval message from Hallett Station, July 7, 1962",
+      "source": "Proyecto Blue Book, expediente 8677677",
+      "source_en": "Project Blue Book, file 8677677",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://www.ufoscans.com/raw/1962/1962-07-8677677-HallettStation-Antarctica.pdf"
+    },
+    {
+      "src": "/pursue/hallett-1962-expediente.pdf",
+      "type": "pdf",
+      "role": "documento",
+      "title": "Expediente de Blue Book: tarjeta, mensaje, análisis y carta (6 páginas)",
+      "title_en": "Blue Book file: card, message, analysis and letter (6 pages)",
+      "description": "La última página cuenta también la luz del 7 de junio, atribuida a Júpiter.",
+      "description_en": "The last page also covers the June 7 light, attributed to Jupiter.",
+      "source": "Proyecto Blue Book, expediente 8677677",
+      "source_en": "Project Blue Book, file 8677677",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://www.ufoscans.com/raw/1962/1962-07-8677677-HallettStation-Antarctica.pdf"
+    }
+  ],
+  "whatHappened": "En 1962, Estados Unidos y Nueva Zelanda compartían la base Hallett, un puñado de edificios en la costa antártica. En pleno invierno el Sol no salía y no volaban aviones. Dirigía el personal el teniente Paul E. Tyler, médico de la Marina estadounidense, y a los científicos, el neozelandés C. B. Taylor.\n\nEl 7 de julio, a las 11:15 de la noche en Nueva Zelanda, un hombre estaba en el techo del edificio de meteorología. El cielo estaba despejado. La luz que apareció era tan fuerte que creyó que alguien había disparado una bengala en el campamento. Dijo que parecía grande «como un balón de baloncesto».\n\nAl pasar sobre la base se vio que eran tres. Detrás de la principal, una a cada lado, iban dos luces más débiles. Las seguía una estela blanca de vapor. Viajaban del oeste-suroeste al este-noreste y guardaban siempre la misma distancia entre sí. Para entonces ya miraban varias personas, entre ellas Tyler y Taylor.\n\nCuando estaban bajas, a entre 7 y 10 grados sobre el horizonte, hubo un destello brillante. Las luces siguieron visibles y desaparecieron en el horizonte. Hallett lo comunicó por radio 45 minutos después. El mensaje terminaba con una esperanza: que la cámara de cielo completo, instalada para fotografiar auroras, las hubiera registrado. La película se revelaría cuanto antes.\n\nEl diario The Press, de Christchurch, lo publicó el 11 de julio con datos que el mensaje no traía. El paso había durado de tres a cuatro minutos y lo habían visto siete de los 18 hombres de la base. Taylor lo consideraba demasiado lento para un meteorito y demasiado rápido para un satélite. La cámara sí lo había captado.\n\nEn Estados Unidos, el mensaje llegó al Proyecto Blue Book, la oficina de la Fuerza Aérea que investigaba ovnis. Alguien lo remitió con una nota a mano: «Here's one for your files. Real weird» («Aquí va uno para tus archivos. De verdad extraño»). El 3 de agosto, la Fuerza Aérea respondió que había sido probablemente un bólido, un meteoro muy brillante.",
+  "whatHappened_en": "In 1962, the United States and New Zealand shared Hallett Station, a cluster of buildings on the Antarctic coast. In midwinter the Sun did not rise and no planes flew. Lieutenant Paul E. Tyler, a U.S. Navy doctor, was in charge of the base, and a New Zealander, C. B. Taylor, led the scientists.\n\nOn July 7, at 11:15 p.m. New Zealand time, a man was on the roof of the weather building. The sky was clear. The light that appeared was so strong that he thought someone had fired a flare in camp. He said it looked as large as a \"basketball.\"\n\nAs it passed over the station, it could be seen that there were three. Behind the main light, one on each side, came two fainter ones. A white vapor trail followed them. They traveled from west-southwest to east-northeast and always kept the same distance from one another. By then several people were watching, among them Tyler and Taylor.\n\nWhen they were low, 7 to 10 degrees above the horizon, there was a brilliant flash. The lights remained visible and disappeared at the horizon. Hallett reported it by radio 45 minutes later. The message ended on a hopeful note: that the all-sky camera, installed to photograph auroras, had recorded them. The film would be developed as soon as possible.\n\nThe Press, a Christchurch newspaper, ran the story on July 11 with details the message did not include. The passage had lasted three to four minutes, and seven of the 18 men at the base had seen it. Taylor considered it too slow for a meteorite and too fast for a satellite. The camera had indeed captured it.\n\nIn the United States, the message reached Project Blue Book, the Air Force office that investigated UFOs. Someone forwarded it with a handwritten note: \"Here's one for your files. Real weird.\" On August 3, the Air Force replied that it had probably been a bolide, a very bright meteor.",
+  "whyMatters": "La Fuerza Aérea estuvo cerca de otra respuesta. Su carta menciona «la posibilidad muy remota» de que fuera la caída del satélite estadounidense Alpha-Beta 1, que había vuelto a la atmósfera ese mismo día, en algún momento entre las 11 de la noche y las 11 de la mañana siguiente, hora de Nueva Zelanda. Si cayó durante su vuelta 234, podía haber producido algo parecido a lo que describieron en Hallett. La descartó por tres razones: esa vuelta era la más temprana de las posibles, el satélite habría ido más bien del suroeste al noreste y la descripción se parecía más a un bólido.\n\nLos analistas habían anotado además lo que les faltaba: «lo más importante sería la duración». Un meteoro así, escribieron, duraría como mucho 30 segundos. No sabían que el diario de Christchurch ya hablaba de tres a cuatro minutos y de una marcha del suroeste al noreste. Con esos dos datos, el meteoro deja de encajar y el satélite encaja bien. Según un cálculo hecho para este caso con una altura de 100 kilómetros, un satélite que se quema tarda hasta cinco minutos en ir de horizonte a horizonte.\n\nEl catálogo de satélites del astrónomo Jonathan McDowell identifica hoy aquel objeto: era el Corona 9037, un satélite fotográfico de la CIA lanzado el 23 de junio, unido a la etapa de su cohete. Los dos cayeron el 7 de julio. Brad Sparks, especialista en los archivos de Blue Book, sugirió que las luces de Hallett podían ser esa reentrada. Ted Molczan, observador de satélites, las incluye en su lista de reentradas vistas desde tierra. Varias piezas que se separan y viajan juntas, con estela y un destello final, son propias de una caída así. Un caso parecido es [[hawai-reentrada-1966]].\n\nQueda un cabo suelto. En febrero de 1963, el científico M. Gadsden dijo a la prensa neozelandesa que una foto de larga exposición mostraba el rastro, que no era un meteoro y que no había informes de un satélite quemándose allí. «Nos tiene intrigados», añadió. El programa Corona era secreto, y no consta que Gadsden supiera de la caída del satélite aquel día. Tampoco se conoce una publicación de esa foto, que permitiría medir la velocidad.\n\nUn mes antes, el 7 de junio, la base ya había avisado de una luz dorada, inmóvil durante cinco minutos entre dos montañas. La Fuerza Aérea la atribuyó a Júpiter, que brillaba en esa dirección, aunque mucho más bajo de lo que calcularon los testigos.",
+  "whyMatters_en": "The Air Force came close to another answer. Its letter mentions \"the very remote possibility\" that this was the fall of the U.S. satellite Alpha-Beta 1, which had reentered the atmosphere that same day, some time between 11 p.m. and 11 a.m. the next morning, New Zealand time. If it fell during its 234th orbit, it could have produced a display similar to the one described at Hallett. The Air Force set the idea aside for three reasons: that orbit was the earliest of the possible ones, the satellite would have moved more from southwest to northeast, and the description was closer to a bolide.\n\nThe analysts had also noted what was missing: \"Most important would be the duration.\" A meteor of this type, they wrote, would last 30 seconds at most. They did not know that the Christchurch paper had already reported three to four minutes and a path from southwest to northeast. With those two facts, the meteor no longer fits and the satellite fits well. By a calculation made for this case from a height of 100 kilometers, a satellite that is burning up takes up to five minutes to go from horizon to horizon.\n\nThe satellite catalog kept by astronomer Jonathan McDowell now identifies that object: it was Corona 9037, a CIA photographic satellite launched on June 23, still attached to its rocket stage. Both came down on July 7. Brad Sparks, a specialist in the Blue Book files, suggested that the Hallett lights may have been that reentry. Ted Molczan, a satellite observer, includes them in his list of reentries seen from the ground. Several pieces that separate and travel together, with a trail and a final flash, are typical of such a fall. A similar case is [[hawai-reentrada-1966]].\n\nOne loose end remains. In February 1963, the scientist M. Gadsden told the New Zealand press that a long-exposure photograph showed the trail, that it was not a meteor and that there were no reports of a satellite burning up there. \"We are puzzled by it,\" he added. The Corona program was secret, and nothing shows that Gadsden knew of the satellite's fall that day. Nor is that photograph known to have been published; it would make it possible to measure the speed.\n\nA month earlier, on June 7, the base had already reported a golden light that hung motionless for five minutes between two mountains. The Air Force attributed it to Jupiter, which was shining in that direction, though much lower than the witnesses had estimated.",
+  "evidence": [
+    "Mensaje naval de Hallett del 7 de julio de 1962, 12:00 en hora universal: tres luces con estela blanca, del oeste-suroeste al este-noreste, a las 11:15; destello a entre 7 y 10 grados de altura; testigos, el líder científico, el oficial al mando y otros.",
+    "The Press (Christchurch), 11 de julio de 1962, página 12: tres luces blanco amarillentas, la central más brillante, de tres a cuatro minutos, siete de 18 hombres; una cámara automática de auroras las fotografió. Sitúa el paso entre las 11:10 y las 11:13, unos minutos antes que el mensaje, y su punto más alto al noroeste, a unos 35 grados del cenit.",
+    "Tarjeta de Blue Book: «Was Astronomical: Meteor» («Era astronómico: meteoro»). En el apartado de fotos dice que las hay, pero que no se recibieron. El análisis previo objetaba a la reentrada que el mensaje no mencionara ni trozos que se desprendían ni un predominio de rojos.",
+    "Carta de la Fuerza Aérea del 3 de agosto de 1962, firmada por Robert J. Friend en nombre del coronel Edward H. Wynn: bólido probable; reentrada del satélite Alpha-Beta 1, posibilidad «muy remota». Añade que no se conocía ninguna actividad estadounidense o extranjera que explicara los avisos.",
+    "Catálogo GCAT: el satélite 1962 Alpha Beta (misión 9037 del programa Corona) y su etapa Agena B cayeron el 7 de julio de 1962, desde una órbita inclinada 75 grados.",
+    "Declaración del científico M. Gadsden, reproducida en 1963: la foto de larga exposición de la cámara de cielo completo mostraba el rastro.",
+    "Aviso del 7 de junio, 01:05 en hora universal: luz dorada a 250 grados de rumbo y 30 de altura, que luego se movió despacio hacia el sur, como Júpiter, y se ocultó tras un pico. Según un cálculo hecho para este caso con la hora y el lugar, Júpiter estaba a 260 grados y a unos 5 de altura."
+  ],
+  "evidence_en": [
+    "Naval message from Hallett dated July 7, 1962, 1200 universal time: three lights with a white trail, from west-southwest to east-northeast, at 1115; flash at 7 to 10 degrees of elevation; witnesses were the scientific leader, the officer in charge and others.",
+    "The Press (Christchurch), July 11, 1962, page 12: three yellowish-white lights, the middle one brighter, three to four minutes, seven of 18 men; an automatic auroral camera photographed them. It puts the passage between 11:10 and 11:13, a few minutes earlier than the message, and its highest point to the northwest, about 35 degrees from the zenith.",
+    "Blue Book card: \"Was Astronomical: Meteor.\" Under photos it says there were some, but they were not received. The preliminary analysis objected to a reentry because the message mentioned neither pieces breaking off nor a predominance of reds.",
+    "Air Force letter of August 3, 1962, signed by Robert J. Friend for Colonel Edward H. Wynn: probable bolide; reentry of the satellite Alpha-Beta 1 a \"very remote possibility.\" It adds that no U.S. or foreign activity was known that could account for the reports.",
+    "GCAT catalog: satellite 1962 Alpha Beta (mission 9037 of the Corona program) and its Agena B stage came down on July 7, 1962, from an orbit inclined 75 degrees.",
+    "Statement by the scientist M. Gadsden, reprinted in 1963: the long-exposure photograph from the all-sky camera showed the trail.",
+    "Report of June 7, 0105 universal time: golden light at a bearing of 250 degrees and 30 degrees up, which then moved slowly south, as Jupiter did, and passed behind a peak. By a calculation made for this case from the time and place, Jupiter was at 260 degrees and about 5 degrees up."
+  ],
+  "sources": [
+    {
+      "name": "Proyecto Blue Book, expediente 8677677, base Hallett, 7 de julio de 1962",
+      "name_en": "Project Blue Book, file 8677677, Hallett Station, July 7, 1962",
+      "url": "https://www.ufoscans.com/raw/1962/1962-07-8677677-HallettStation-Antarctica.pdf",
+      "note": "Tarjeta, mensaje naval, análisis preliminar y carta del 3 de agosto.",
+      "note_en": "Card, naval message, preliminary analysis and the August 3 letter."
+    },
+    {
+      "name": "Proyecto Blue Book, expediente 8672050, junio de 1962",
+      "name_en": "Project Blue Book, file 8672050, June 1962",
+      "url": "https://www.ufoscans.com/raw/1962/1962-06-8672050-HalletStation-Antarcticia.pdf",
+      "note": "Aviso del 22 de junio del Destacamento Alfa y la misma carta, que también trata el del 7 de junio.",
+      "note_en": "The June 22 report from Detachment Alpha and the same letter, which also covers the June 7 one."
+    },
+    {
+      "name": "The Press (Christchurch), 11 de julio de 1962, pág. 12",
+      "name_en": "The Press (Christchurch), July 11, 1962, p. 12",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19620711.2.83",
+      "note": "Duración, número de testigos y opinión de Taylor.",
+      "note_en": "Duration, number of witnesses and Taylor's opinion."
+    },
+    {
+      "name": "Flying Saucer Review, mayo-junio de 1963, pág. 23, con texto del Auckland Star",
+      "name_en": "Flying Saucer Review, May-June 1963, p. 23, with text from the Auckland Star",
+      "url": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/53.FSR.pdf",
+      "note": "Declaraciones de M. Gadsden sobre la foto. Fecha el suceso por error en junio.",
+      "note_en": "M. Gadsden's statements about the photograph. It wrongly dates the event to June."
+    },
+    {
+      "name": "Keith Basterfield, sobre Paul E. Tyler, agosto de 2022",
+      "name_en": "Keith Basterfield, on Paul E. Tyler, August 2022",
+      "url": "https://ufos-scientificresearch.blogspot.com/2022/08/dr-paul-e-tylers-interest-in-uap.html",
+      "note": "Recoge lo que proponen Brad Sparks y Ted Molczan, y el resumen de una charla de Tyler en 1993 que añade un seguimiento por radar. El mensaje de 1962 no lo menciona.",
+      "note_en": "Gives what Brad Sparks and Ted Molczan proposed, and the summary of a 1993 talk in which Tyler added that radar tracked the lights. The 1962 message does not mention it."
+    },
+    {
+      "name": "Jonathan McDowell, catálogo GCAT, objeto 1962 Alpha Beta",
+      "name_en": "Jonathan McDowell, GCAT catalog, object 1962 Alpha Beta",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "Satélite y etapa, con fecha de caída.",
+      "note_en": "Satellite and stage, with reentry date."
+    }
+  ],
+  "classBasis": {
+    "es": "Ted Molczan incluye las luces en su lista de reentradas observadas, como la del satélite Corona 9037 (1962 Alpha Beta), y Brad Sparks sugirió lo mismo. El catálogo GCAT da el satélite por caído ese día. La duración de tres a cuatro minutos y la marcha del suroeste al noreste que publicó la prensa encajan. En contra: la Fuerza Aérea consideró muy remota esa posibilidad y prefirió un bólido, sin conocer la duración; sus analistas echaban en falta la ruptura y los tonos rojos de una reentrada. La hora exacta de la caída no se sabe.",
+    "en": "Ted Molczan includes the lights in his list of observed reentries, as that of the Corona 9037 satellite (1962 Alpha Beta), and Brad Sparks suggested the same. The GCAT catalog lists the satellite as having come down that day. The duration of three to four minutes and the path from southwest to northeast reported in the press fit. Against it: the Air Force considered that possibility very remote and preferred a bolide, without knowing the duration; its analysts noted that neither the breakup nor the reds of a reentry had been reported. The exact time of the fall is not known.",
+    "source": "K. Basterfield (2022), con las conclusiones de Sparks y Molczan · J. McDowell, GCAT, 1962 Alpha Beta",
+    "source_en": "K. Basterfield (2022), with the conclusions of Sparks and Molczan · J. McDowell, GCAT, 1962 Alpha Beta",
+    "url": "https://ufos-scientificresearch.blogspot.com/2022/08/dr-paul-e-tylers-interest-in-uap.html"
+  },
+  "evidenceReviewed": "2027-01-02"
+}

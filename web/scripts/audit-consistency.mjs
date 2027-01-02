@@ -518,6 +518,13 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "epsom-hotel-retreat-1965": "los recortes de 1965 y el croquis de Panorama tienen derechos, y las fotos en color no se conocen publicadas (docs/registros.md, tanda Eberhart 10, 2 ene 2027)",
+  "wonthaggi-1963": "los recortes de The Express tienen derechos y no se conoce foto de la bola (docs/registros.md, tanda Eberhart 10, 2 ene 2027)",
+  "darling-downs-1969": "el recorte del Mirror tiene derechos y no se conoce foto del globo (docs/registros.md, tanda Eberhart 10, 2 ene 2027)",
+  "haiti-pan-am-440-1980": "la única fuente es International UFO Reporter, con derechos (docs/registros.md, tanda Eberhart 10, 2 ene 2027)",
+  "groendal-1978": "las fotos y el plano de la marca son de MUFON UFO Journal, con derechos (docs/registros.md, tanda Eberhart 10, 2 ene 2027)",
+  "silverton-bronkhorstspruit-1965": "el dibujo y la foto de la mancha son de Die Vaderland y FSR, con derechos (docs/registros.md, tanda Eberhart 10, 2 ene 2027)",
+  "rosmead-1972": "las fotos de la cancha son de Rapport y FSR, con derechos (docs/registros.md, tanda Eberhart 10, 2 ene 2027)",
   "essen-1943": "el relato está en revistas de BUFORA y del ACUFO, con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
   "gesten-1957": "el dibujo y el relato están en revistas con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
   "matosinhos-1965": "las fuentes son prensa y revistas con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
