@@ -3149,3 +3149,27 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | murmansk-globo-1990 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | konantsevo-1989 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | moscu-1980 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| roosevelt-rio-1956 | omisión | ALTA: la búsqueda en los libros del buque es general, no de julio de 1956, y Grusinski sostiene que los incidentes se quitaron | no |
+| roosevelt-rio-1956 | omisión | La propia página presenta los dos relatos como sucesos distintos, y Treadwell escribe que el contacto por radar fue casi imposible | no |
+| paraiba-do-sul-1954 | cifra/hora | La ficha exageraba los cambios de una versión a otra y fechaba mal la noticia de Keyhoe: la supo el mismo 21 de noviembre | no |
+| paraiba-do-sul-1954 | atribución | La carta de Fontes se conoce en extracto y no dice si habló con los tripulantes | no |
+| naviero-1967 | omisión | Los testigos descartaron una ballena y un submarino corriente | no |
+| naviero-1967 | ausencia | El diario de navegación: la fuente no lo cita, no dice que no se publicara | no |
+| sao-sebastiao-1956 | omisión | ALTA: faltaba O Globo del 17 de agosto de 1957, con cazas y tres militares en la playa y un hotelero que vio el aparato | no |
+| sao-sebastiao-1956 | omisión | ALTA: Guimarães también dio conferencias; la ficha decía que era distinto de los demás | no |
+| sao-sebastiao-1956 | atribución | La frase de Time solo se conoce por la cita de la SBEDV | no |
+| paracuru-1960 | cifra/hora | ALTA: eran 18 kilómetros, no 8; la perforación de la página tapaba el 1 | no |
+| paracuru-1960 | omisión | ALTA: a la misma hora se vieron luces en ciudades muy alejadas; el orquestador halló además un Titan I lanzado hacia Ascensión 35 minutos antes | no |
+| paracuru-1960 | atribución | Más de cien vecinos confirmaron el suceso a la Folha, que no los nombra; Fontes cita una fuente confidencial | no |
+| via-anchieta-1961 | omisión | ALTA: O Globo dice que el objeto maniobró tres horas, y a las 5:30 todavía era de noche | no |
+| via-anchieta-1961 | léxico/voz | Los «fiscais» son inspectores, no fiscales | no |
+| murmansk-globo-1990 | omisión | ALTA: StratoCat dice que el globo siguió unos días hacia el sur después de Múrmansk, y no encaja con el derribo del día siguiente | no |
+| murmansk-globo-1990 | atribución | La hipótesis de la vigilancia de Plesetsk se dedujo de las características del globo, según NVO | no |
+| moscu-1980 | ausencia | ALTA: «la prensa soviética no publicó nada» no lo dice ninguna fuente, y en 1977 sí publicó | no |
+| moscu-1980 | cifra/hora | La estimación previa de Oberg era de 65 grados y la del satélite, 62,8; el artículo es de enero de 1983 | no |
+| konantsevo-1989 | atribución | ALTA: la hipnosis la hizo el equipo de Milkhiker, no el grupo de Yaroslavl | no |
+| konantsevo-1989 | omisión | ALTA: el boletín de Yaroslavl concluyó que los sucesos ocurrieron; la ficha solo contaba su duda | no |
+| konantsevo-1989 | atribución | La sospecha del cine fue de otro periodista, no del autor de la crónica | no |
+| cheliabinsk-l29-1989 | omisión | ALTA: Haines anotó que el tamaño aparente daba un objeto demasiado grande | no |
+| cheliabinsk-l29-1989 | omisión | ALTA: Haines cambió de opinión sobre las microondas entre un artículo y otro | no |
+| cheliabinsk-l29-1989 | atribución | Ninguna fuente da horas de vuelo; solo años de experiencia | no |
