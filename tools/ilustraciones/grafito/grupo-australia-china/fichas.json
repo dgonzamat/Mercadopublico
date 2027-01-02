@@ -1,0 +1,26 @@
+{
+ "burkes-flat-1966": {
+  "jpg": "burkes.jpg",
+  "title": "Recreación · Los faros se tuercen hacia las luces del campo",
+  "title_en": "Recreation · The headlights bend toward the lights in the field",
+  "description": "La arboleda sale de una foto de 2015 de otra carretera de Victoria. La forma de las luces sigue la carta de Ronald Sullivan.",
+  "description_en": "The trees come from a 2015 photo of another road in Victoria. The shape of the lights follows Ronald Sullivan's letter.",
+  "base": {"autor": "Mattinbgn", "licencia": "CC BY 3.0", "file": "Manangatang_Mallee_Highway_002.JPG"}
+ },
+ "ca933-mongolia-interior-1985": {
+  "jpg": "ca933.jpg",
+  "title": "Recreación · El anillo de luz delante del Boeing 747",
+  "title_en": "Recreation · The ring of light ahead of the Boeing 747",
+  "description": "El avión sale de una foto de 2008 de un Boeing 747 más moderno que el del caso. El anillo sigue el relato del capitán; su tamaño es aproximado.",
+  "description_en": "The plane comes from a 2008 photo of a Boeing 747 newer than the one in the case. The ring follows the captain's account; its size is approximate.",
+  "base": {"autor": "Dtom", "licencia": "Dominio público", "file": "B-747_Air_China.jpg"}
+ },
+ "changping-1980": {
+  "jpg": "changping.jpg",
+  "title": "Recreación · La luz asoma tras la montaña de Changping",
+  "title_en": "Recreation · The light comes out from behind the mountain in Changping",
+  "description": "La montaña sale de una foto de 2019 del mismo distrito; no se conoce el valle exacto. No es la foto que publicó el diario.",
+  "description_en": "The mountain comes from a 2019 photo of the same district; the exact valley is not known. This is not the photo the newspaper published.",
+  "base": {"autor": "Charlie fong", "licencia": "CC BY-SA 4.0", "file": "MingTombsReservoir.jpg"}
+ }
+}

@@ -518,6 +518,9 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "burkes-flat-1966": "los recortes y croquis tienen derechos; no se conoce foto libre de las luces ni de la huella (docs/registros.md, Australia y China, 2 ene 2027)",
+  "ca933-mongolia-interior-1985": "no se conoce foto del anillo; solo hay noticias y un libro con derechos (docs/registros.md, Australia y China, 2 ene 2027)",
+  "changping-1980": "la foto de 1980 solo circula en copias de revistas, con derechos (docs/registros.md, Australia y China, 2 ene 2027)",
   "perth-1980": "el parte y los recortes están en la web de un investigador, con derechos; no se conoce foto de los discos (docs/registros.md, tanda 44, 1 ene 2027)",
   "caselle-1973": "la foto de prensa y los croquis de Gente y Stampa Sera tienen derechos; no se conoce foto libre de la luz (docs/registros.md, tanda 44, 1 ene 2027)",
   "san-petersburgo-1995": "los dibujos de los testigos están en IUR, con derechos (docs/registros.md, tanda 44, 1 ene 2027)",
