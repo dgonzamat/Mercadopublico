@@ -1,0 +1,85 @@
+{
+  "id": "chortiatis-1981",
+  "num": 1087,
+  "name": "Salónica · el radar capta objetos y seis cazas salen a buscarlos",
+  "name_en": "Thessaloniki · radar picks up objects and six jets go after them",
+  "seoTitle": "Salónica 1981: seis cazas tras unos ecos de radar",
+  "seoTitle_en": "Thessaloniki 1981: six jets after radar echoes",
+  "seoDescription": "El 12 de noviembre de 1981, la prensa griega contó que un radar de la OTAN captó objetos cerca de Salónica, que seis cazas salieron y que vecinos de varios pueblos vieron luces rojas.",
+  "seoDescription_en": "On November 12, 1981, the Greek press reported that a NATO radar picked up objects near Thessaloniki, six jets took off and people in several towns saw red lights.",
+  "year_start": 1981,
+  "country": "GR",
+  "country_name": "Grecia",
+  "flag": "🇬🇷",
+  "location": {
+    "lat": 40.6,
+    "lng": 23.1,
+    "place": "Monte Chortiatis, cerca de Salónica, y Édessa, Grecia",
+    "place_en": "Mount Chortiatis, near Thessaloniki, and Edessa, Greece",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "natural",
+  "posterior": {
+    "mundano_natural": 0.84,
+    "humana_clasificada": 0.04,
+    "adversaria": 0.03,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.07
+  },
+  "probability": 9,
+  "summary": "El 12 de noviembre de 1981, hacia las seis de la tarde, los controladores de una base de radar de la OTAN en el monte Chortiatis, junto a Salónica, vieron en sus pantallas objetos sin identificar, según el diario griego Mesimvrini. Seis cazas despegaron y los objetos desaparecieron al acercarse los aviones. A las 18:45, en Édessa, la gente vio durante media hora unas luces que parecían paracaídas de fuego. Hubo avisos de varios pueblos y varias patrullas de policía dijeron ver lo mismo, sin identificarlo. El director de un planetario lo atribuyó al tiempo.",
+  "summary_en": "At about six in the evening on November 12, 1981, controllers at a NATO radar base on Mount Chortiatis, near Thessaloniki, saw unidentified objects on their screens, according to the Greek newspaper Mesimvrini. Six jets took off and the objects disappeared as the planes drew near. At 6:45, in Edessa, people watched lights that looked like parachutes of fire for half an hour. Reports came in from several towns and several police cars reported the same sight but could not identify it. The director of a planetarium put it down to the weather.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "Según el diario Mesimvrini del 13 de noviembre de 1981, todo empezó la víspera en la base greco-estadounidense de la OTAN en el monte Chortiatis, que domina la ciudad de Salónica, en el norte de Grecia. A las seis de la tarde, los controladores aéreos quedaron desconcertados al ver en el radar unos objetos que no reconocían. La base confirmó enseguida que estaban allí y seis cazas despegaron. En tierra, varios vehículos oficiales recorrieron los alrededores. Nadie encontró nada: los objetos desaparecieron en cuanto los aviones se acercaron.\n\nA las 18:45 aparecieron unas luces muy intensas sobre Édessa, a unos 90 km al oeste de la base. El diario las comparó con paracaídas hechos de llamas. Estuvieron a la vista media hora y buena parte de la ciudad salió a la calle a mirarlas, algunos con binoculares.\n\nTambién llamaron a la policía vecinos de Kalochori, Michaniona y Giannitsa. Hablaban de cuatro o cinco objetos que emitían luces de muchos colores y cambiaban de forma, de triángulos a polígonos. Otros lectores telefonearon al diario. La mayoría decía que eran rojos y parecían peras pequeñas.\n\nUn vecino de Skydra los miró unos diez minutos e incluso llevó a su hija pequeña a la ventana. Le parecieron «joyas de Navidad», casi esféricas, que brillaban como vino tinto. En las afueras de Ptolemaida, una mujer citada por sus iniciales, D. S., se asustó. Contó que sintió un calor extraño por la ventana abierta y vio una pera enorme, a unos 500 metros de la casa y 100 del suelo.\n\nLa policía de Salónica ordenó a todas sus patrullas que buscaran los objetos. Durante dos horas, varios autos informaron que veían lo mismo que los vecinos, sin poder seguirlo ni identificarlo. Otro diario, Vradyni, añadió que el jefe de policía de Macedonia Central, de apellido Roustis, fue uno de los testigos del episodio principal, de unos diez minutos. También dijo que los aviones habían salido por segundo día, sin suerte.",
+  "whatHappened_en": "According to the newspaper Mesimvrini of November 13, 1981, it all began the day before at the Greek-American NATO base on Mount Chortiatis, which overlooks the city of Thessaloniki in northern Greece. At six in the evening the air controllers were baffled to see objects on the radar that they did not recognize. The base immediately confirmed that they were there and six jets took off. On the ground, official vehicles searched the surrounding area. Nobody found anything: the objects disappeared as soon as the planes came close.\n\nAt 6:45 p.m. very strong lights appeared over Edessa, about 90 km west of the base. The newspaper compared them to parachutes made of flames. They were in view for half an hour and much of the town went out into the streets to watch them, some with binoculars.\n\nPeople from Kalochori, Michaniona and Giannitsa also called the police. They spoke of four or five objects that gave off lights of many colors and changed shape, from triangles to polygons. Other readers telephoned the newspaper. Most said the objects were red and looked like small pears.\n\nA man from Skydra watched them for about ten minutes and even took his young daughter to the window. To him they were \"Christmas jewels,\" almost spherical, shining like red wine. On the outskirts of Ptolemaida, a woman identified by her initials, D.S., was frightened. She said she felt a strange heat through the open window and saw a huge pear about 500 meters from the house and 100 meters above the ground.\n\nThessaloniki police ordered all their patrol cars to look for the objects. For two hours several cars reported seeing the same thing as the residents, without being able to track or identify it. Another newspaper, Vradyni, added that the police chief of Central Macedonia, whose surname was Roustis, was one of the witnesses to the main episode, which lasted about ten minutes. It also said that planes had gone up for a second day, without luck.",
+  "whyMatters": "El suceso reúne un radar militar, seis cazas, patrullas de policía y testigos en varios pueblos. Pero la parte militar se conoce solo por la prensa. No se conoce un parte de la base de Chortiatis ni de la Fuerza Aérea griega, y los diarios no citan a ningún controlador ni piloto por su nombre.\n\nTampoco está claro que todos vieran lo mismo. El radar captó algo a las seis, cerca de Salónica. Las luces de Édessa aparecieron tres cuartos de hora después, a unos 90 km de la base. La revista estadounidense que tradujo las notas, International UFO Reporter, ya avisó en enero de 1982 de que no había motivo para dar por hecho que eran los mismos objetos.\n\nEl único experto que opinó entonces fue el director del planetario, Simopoulos. Dijo que las condiciones del tiempo en esa estación podían haber causado el fenómeno, sin precisar cuáles. La revista respondió con ironía: quería saber qué tiempo produce joyas de Navidad del color del vino.\n\nDos datos ayudan a pensar en causas corrientes. Según un cálculo con la fecha y el lugar, Venus estaba esa tarde muy brillante y bajo al sudoeste, a unos 15 grados a las seis y a 9 a las 18:45. Un astro tan cerca del horizonte puede verse rojizo y cambiar de color y de forma, sobre todo con binoculares. Eso explicaría parte de las llamadas, no varias luces a la vez.\n\nLa otra pista está en las propias palabras de los testigos. Unas luces como paracaídas hechos de llamas, según el diario, u objetos rojos con forma de pera, según los lectores, recuerdan a las bengalas que los militares lanzan con paracaídas. Era una zona con una base y con cazas en vuelo. Ninguna de las notas traducidas menciona bengalas, así que es solo una semejanza.",
+  "whyMatters_en": "The event brings together a military radar, six jets, police patrols and witnesses in several towns. But the military side is known only through the press. There is no known report by the Chortiatis base or the Greek Air Force, and the newspapers do not name a single controller or pilot.\n\nNor is it clear that everyone saw the same thing. The radar picked something up at six, near Thessaloniki. The lights at Edessa appeared three quarters of an hour later, about 90 km from the base. The American magazine that translated the stories, International UFO Reporter, warned as early as January 1982 that there was no reason to assume they were the same objects.\n\nThe only expert to comment at the time was the planetarium director, Simopoulos. He said the weather conditions at that time of year could have caused the phenomenon, without saying which. The magazine answered with irony: it wanted to know what weather produces Christmas jewels the color of wine.\n\nTwo facts help in thinking about ordinary causes. By a calculation from the date and place, Venus was very bright that evening and low in the southwest, about 15 degrees up at six o'clock and 9 degrees at 6:45. An object that close to the horizon can look reddish and change color and shape, especially through binoculars. That would account for some of the calls, but not for several lights at once.\n\nThe other clue is in the witnesses' own words. Lights like parachutes made of flames, in the newspaper's words, or red, pear-shaped objects, in its readers', recall the flares the military drops on parachutes. This was an area with a base and with jets in the air. None of the translated stories mentions flares, so it is only a resemblance.",
+  "evidence": [
+    "Mesimvrini, 13 de noviembre de 1981: controladores de la base de Chortiatis ven objetos en el radar a las seis de la tarde del día 12; salen seis cazas y la búsqueda da negativo.",
+    "Mismo diario: a las 18:45, media hora de luces sobre Édessa, «como paracaídas hechos de llamas»; avisos desde Kalochori, Michaniona, Giannitsa, Skydra y Ptolemaida. Algunos vecinos pensaban en un truco turco, ruso o incluso estadounidense.",
+    "Mismo diario: la policía de Salónica moviliza sus patrullas; en dos horas varias ven las luces y ninguna las identifica.",
+    "Vradyni: el jefe de policía de Macedonia Central, Roustis, fue testigo; aviones en vuelo por segundo día; el director del planetario, Simopoulos, lo atribuye al tiempo."
+  ],
+  "evidence_en": [
+    "Mesimvrini, November 13, 1981: controllers at the Chortiatis base see objects on radar at six in the evening on November 12; six jets take off and the search is negative.",
+    "Same newspaper: at 6:45 p.m., half an hour of lights over Edessa, like \"parachutes made out of flames\"; reports from Kalochori, Michaniona, Giannitsa, Skydra and Ptolemaida. Some villagers suspected a Turkish, Russian or even American trick.",
+    "Same newspaper: Thessaloniki police send out their patrol cars; over two hours several see the lights and none identifies them.",
+    "Vradyni: the police chief of Central Macedonia, Roustis, was a witness; planes up for a second day; the planetarium director, Simopoulos, puts it down to the weather."
+  ],
+  "sources": [
+    {
+      "name": "International UFO Reporter, vol. 7, n.º 1, enero de 1982, pp. 11-12",
+      "name_en": "International UFO Reporter, vol. 7, no. 1, January 1982, pp. 11-12",
+      "url": "https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%207%20No.%201%20Jan.%201982.pdf",
+      "note": "En inglés. Traducción editada de la nota de Mesimvrini y resumen de dos de Vradyni, por J. Margaritis, estudiante de posgrado de la Universidad Northwestern.",
+      "note_en": "Edited translation of the Mesimvrini story and summary of two from Vradyni, by J. Margaritis, a graduate student at Northwestern University."
+    }
+  ],
+  "classBasis": {
+    "es": "El director del planetario, Simopoulos, atribuyó las luces a las condiciones del tiempo en esa época del año. Es la única causa natural propuesta entonces y es débil: no dice qué fenómeno sería ni explica los ecos del radar o la forma de pera. Venus, baja y brillante, pudo sumar avisos, y la descripción recuerda a unas bengalas con paracaídas, pero ninguna fuente de la época propone una cosa ni la otra.",
+    "en": "The planetarium director, Simopoulos, attributed the lights to weather conditions at that time of year. It is the only natural cause proposed at the time and it is weak: he does not say what phenomenon it would be or explain the radar echoes or the pear shape. Venus, low and bright, may have added reports, and the description recalls parachute flares, but no source from the time proposes either one.",
+    "source": "International UFO Reporter, enero de 1982, p. 12",
+    "source_en": "International UFO Reporter, January 1982, p. 12",
+    "url": "https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%207%20No.%201%20Jan.%201982.pdf"
+  },
+  "evidenceReviewed": "2027-01-02",
+  "documents": [
+    {
+      "src": "/pursue/chortiatis-1981-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · Las luces como peras de fuego que describieron los vecinos",
+      "title_en": "Recreation · The pear-shaped lights of fire the townspeople described",
+      "description": "El paisaje es el golfo de Salónica visto desde el monte Chortiatis, en una foto de 2013. Las luces reúnen lo que contaron vecinos de varios pueblos.",
+      "description_en": "The landscape is the Gulf of Thessaloniki seen from Mount Chortiatis, in a 2013 photo. The lights bring together what people in several towns described.",
+      "source": "Dibujo de UAP Codex a partir de una foto de konstantinos kolimpa…, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by konstantinos kolimpa…, Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:From_the_top_of_chortiati_-_panoramio.jpg"
+    }
+  ]
+}

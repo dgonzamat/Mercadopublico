@@ -383,6 +383,14 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **CA933**: la relación con el lanzamiento del Kosmos-1658 es un cálculo propio con el GCAT, con un margen de uno o dos minutos y unos cientos de kilómetros; no se halló publicación que la haga.
 - **En reserva por falta de fuentes**: Chongqing, 28 mar 1990 (E8472), cuatro líneas de un cable de la DIA que citan al *Wen Wei Po*, sin testigos; Lanzhou, 27 dic 1980 (E7712), dos obreros, solo en *IUR* 7/6, p. 13; y Universidad Tsinghua, ago 1980 (E7637), un párrafo sin nombres ni día exacto en la misma página.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 47, países poco cubiertos de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `lituania-vuelo-831-1976` (informe de la CIA de una página, archive.org `CIAUFO`).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `barbados-1984` (el cable solo se conoce transcrito en un blog, sin facsímil), `la-paz-illimani-1973`, `lago-qarun-1977`, `chortiatis-1981` y `maiquetia-1976`. Lo que existe son páginas de *Skylook*, *International UFO Reporter* y *UFO Newsclipping Service*, con derechos.
+- **En reserva por falta de fuentes**: Islandia, 18 dic 1976 (E6770), un párrafo en *International UFO Reporter* de marzo de 1977: el radar de un avión de Flugfélag Íslands capta un eco sobre Mælifell, sin contacto visual. El original es la contraportada de *Morgunblaðið* del 23 dic 1976, «Glófaxi mætti furðuhlut á 8000 km hraða yfir landinu», en timarit.is, que pide una comprobación de navegador y no abre desde la nube. Las velocidades no coinciden (3.600 millas por hora frente a 8.000 km/h). Con esa página leída se puede redactar.
+- **Búsquedas sin resultado**: texto completo de archive.org para Salomón e Illimani 1973, Maiquetía 1976 y Chortiatis 1981; no aparecen los originales de *La Nueva Provincia*, *El Nacional*, *Mesimvrini* ni *Vradyni*.
+- **Lago Qarun 1977**: el catálogo GCAT no anota ninguna caída la noche del 8 al 9 de marzo; las tres del 7 de marzo (1976-044A, 1973-013B y 1969-045B) no encajan por fecha ni por rumbo.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 46, Brasil y Rusia de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `murmansk-globo-1990` (traducción de la CIA del artículo de *Krasnaya Zvezda* sobre el derribo, C05516678).

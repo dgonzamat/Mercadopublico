@@ -520,6 +520,11 @@ const hasVisualAsset = (c) =>
 const VISUAL_CERRADO_POR_LICENCIA = {
   "burkes-flat-1966": "los recortes y croquis tienen derechos; no se conoce foto libre de las luces ni de la huella (docs/registros.md, Australia y China, 2 ene 2027)",
   "ca933-mongolia-interior-1985": "no se conoce foto del anillo; solo hay noticias y un libro con derechos (docs/registros.md, Australia y China, 2 ene 2027)",
+  "barbados-1984": "el cable solo se conoce transcrito, sin facsímil (docs/registros.md, tanda 47, 2 ene 2027)",
+  "la-paz-illimani-1973": "la página de Skylook tiene derechos y no se conoce foto del suceso (docs/registros.md, tanda 47, 2 ene 2027)",
+  "lago-qarun-1977": "la página de International UFO Reporter tiene derechos y no se conoce foto del suceso (docs/registros.md, tanda 47, 2 ene 2027)",
+  "chortiatis-1981": "no se conoce foto libre de las luces ni facsímil de los diarios griegos (docs/registros.md, tanda 47, 2 ene 2027)",
+  "maiquetia-1976": "el recorte de Mayoría solo está en un servicio de recortes con derechos (docs/registros.md, tanda 47, 2 ene 2027)",
   "changping-1980": "la foto de 1980 solo circula en copias de revistas, con derechos (docs/registros.md, Australia y China, 2 ene 2027)",
   "perth-1980": "el parte y los recortes están en la web de un investigador, con derechos; no se conoce foto de los discos (docs/registros.md, tanda 44, 1 ene 2027)",
   "caselle-1973": "la foto de prensa y los croquis de Gente y Stampa Sera tienen derechos; no se conoce foto libre de la luz (docs/registros.md, tanda 44, 1 ene 2027)",
