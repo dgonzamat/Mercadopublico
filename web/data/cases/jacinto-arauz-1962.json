@@ -1,0 +1,138 @@
+{
+  "id": "jacinto-arauz-1962",
+  "num": 1063,
+  "name": "Ruta 35 · el «tren» de luces que se elevó ante los camioneros",
+  "name_en": "Route 35 · the \"train\" of lights that rose before the truckers",
+  "seoTitle": "Ruta 35, 1962: camioneros y una hilera de luces",
+  "seoTitle_en": "Route 35, 1962: truckers and a row of lights",
+  "seoDescription": "En mayo de 1962, camioneros que iban de Bahía Blanca a La Pampa vieron una hilera de luces levantarse del campo, cruzar la ruta y partirse en dos.",
+  "seoDescription_en": "In May 1962, truckers driving from Bahía Blanca to La Pampa saw a row of lights rise from a field, cross the road and split in two.",
+  "year_start": 1962,
+  "country": "AR",
+  "country_name": "Argentina",
+  "flag": "🇦🇷",
+  "location": {
+    "lat": -38.37,
+    "lng": -62.9,
+    "place": "Ruta nacional 35, km 72, entre Bahía Blanca y Jacinto Aráuz, Argentina",
+    "place_en": "National Route 35, km 72, between Bahía Blanca and Jacinto Aráuz, Argentina",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "sin_propuesta",
+  "posterior": {
+    "mundano_natural": 0.84,
+    "humana_clasificada": 0.03,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.03,
+    "indet": 0.08
+  },
+  "probability": 12,
+  "summary": "En la madrugada del 13 de mayo de 1962, un grupo de camioneros que iba de Bahía Blanca hacia La Pampa vio en el campo una hilera de luces parecida a las ventanillas de un tren. Según Gauro Tomassini, que manejaba el primer camión, el objeto se elevó, cruzó la ruta a pocos metros de altura y se dividió en dos. Por la tarde hallaron marcas en la tierra. Una universidad analizó el polvo del lugar y encontró sobre todo carbonato de calcio, sin radiactividad. La Marina investigó el caso; no se conoce su informe.",
+  "summary_en": "Before dawn on May 13, 1962, a group of truckers heading from Bahía Blanca to La Pampa saw a row of lights in a field that looked like the windows of a train. According to Gauro Tomassini, who was driving the first truck, the object rose, crossed the road a few meters up and split in two. That afternoon they found marks in the soil. A university tested powder from the spot and found mostly calcium carbonate, with no radioactivity. The Navy looked into the case; its report is not known.",
+  "patterns": [],
+  "category": "incident",
+  "documents": [
+    {
+      "src": "/pursue/jacinto-arauz-1962-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · La hilera de luces cruza la ruta 35",
+      "title_en": "Recreation · The row of lights crosses Route 35",
+      "description": "La ruta sale de una foto de 2011 de la misma ruta 35, mucho más al norte, cerca de Santa Rosa. Las luces siguen el relato de Gauro Tomassini.",
+      "description_en": "The road comes from a 2011 photo of the same Route 35, much farther north, near Santa Rosa. The lights follow Gauro Tomassini's account.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Dario Alpern, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Dario Alpern, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:RN_35_en_el_Bajo_Giuliani,_La_Pampa.jpg"
+    }
+  ],
+  "whatHappened": "Entre las cuatro y las cuatro y media de la madrugada del domingo 13 de mayo de 1962, varios camiones de una misma empresa iban por la ruta nacional 35 desde Bahía Blanca hacia Jacinto Aráuz, en La Pampa. Gauro Tomassini, de 31 años y dueño de un taller de motos, manejaba el primero junto a su hermano Valentino. Detrás venía Humberto Zenobi y, según una de las versiones, un tercer chofer de apellido Martínez.\n\nCerca del kilómetro 72, los hermanos notaron a unos 200 metros una luz blanca que se encendía y apagaba, como la de una linterna. Pensaron que alguien hacía señas y bajaron la velocidad. Entonces apareció en el campo, a la derecha, una hilera de luces. Gauro creyó que venía un tren; Valentino, que conocía mejor el camino, le respondió que por allí no pasaba ninguna vía.\n\nCuando estaban a 70 u 80 metros, las luces empezaron a subir muy despacio. Tomassini encendió los faros altos y, según contó, la hilera brilló con más fuerza y se prendieron dos luces verdes. El conjunto cruzó la ruta a cuatro o cinco metros de altura. Al otro lado soltó por debajo una llamarada corta, como la de un escape de auto, con algo de humo. El objeto se dividió entonces en dos partes, que se alejaron en direcciones distintas.\n\nEsa misma tarde, al regresar por la ruta, Tomassini y Zenobi se detuvieron a buscar el sitio. El ufólogo Oscar Uriondo, que reproduce el testimonio de Gauro, habla de una zona de dos metros en que la tierra arada parecía «como soplada», de marcas separadas unos 20 metros y de manchas grises húmedas. Un boletín brasileño de la época, que resumía la prensa, da una escena mucho mayor: pasto chamuscado en un radio de 60 metros e insectos carbonizados.\n\nLa Universidad Nacional del Sur analizó muestras del suelo. El resultado que cita Uriondo es un polvo blanquecino con mucho carbonato de calcio y algo de carbonato de potasio, sin material radiactivo. El capitán de fragata Luis Sánchez Moreno, jefe de informaciones de la base naval de Puerto Belgrano, se ocupó del caso. Dijo que otras cuatro personas habían visto desde un auto, a la misma hora y cerca de allí, tres objetos muy luminosos, y que a una de ellas la luz le había herido la retina.",
+  "whatHappened_en": "Between four and four thirty in the morning on Sunday, May 13, 1962, several trucks from the same company were traveling along National Route 35 from Bahía Blanca toward Jacinto Aráuz, in La Pampa. Gauro Tomassini, 31, who owned a motorcycle repair shop, was driving the first with his brother Valentino. Behind them came Humberto Zenobi and, in one version, a third driver named Martínez.\n\nNear kilometer 72, the brothers noticed a white light about 200 meters away that went on and off like a flashlight. They thought someone was signaling and slowed down. Then a row of lights appeared in the field on the right. Gauro thought a train was coming; Valentino, who knew the road better, answered that there were no tracks there.\n\nWhen they were 70 or 80 meters away, the lights began to rise very slowly. Tomassini switched on his high beams and, he said, the row shone more strongly and two green lights came on. The whole thing crossed the road four or five meters up. On the other side it let out a short flame from below, like a car exhaust, with a little smoke. The object then split into two parts, which went off in different directions.\n\nThat same afternoon, on their way back along the road, Tomassini and Zenobi stopped to find the spot. UFO researcher Oscar Uriondo, who reproduces Gauro's testimony, describes an area two meters across where the plowed soil looked \"as if blown,\" marks about 20 meters apart and damp gray stains. A Brazilian newsletter of the time, summing up press reports, gives a much bigger scene: grass scorched over a radius of 60 meters and charred insects.\n\nThe Universidad Nacional del Sur, a university in Bahía Blanca, analyzed soil samples. The result Uriondo cites is a whitish powder with a great deal of calcium carbonate and some potassium carbonate, and no radioactive material. Commander Luis Sánchez Moreno, head of intelligence at the Puerto Belgrano naval base, took up the case. He said that four other people in a car had seen three very bright objects nearby at the same hour, and that the light had injured the retina of one of them.",
+  "whyMatters": "El relato central es firme en lo básico: gente que trabajaba en esa ruta, con nombre y apellido, contó en lo esencial la misma historia en todas las versiones. Todos viajaban juntos, así que forman un solo testimonio. El segundo grupo, el del auto, solo se conoce por las declaraciones del oficial de Puerto Belgrano.\n\nLos detalles cambian de una fuente a otra. La hora va de las 4:00 a las 4:30, algunos recuentos dan el día 12 y el número de camiones es de dos o tres. La diferencia entre un sector de dos metros y un campo quemado de 60 metros de radio muestra cuánto pudo crecer la historia en los diarios. Uriondo, que trabajó sobre todo con fuentes de prensa, da la cifra menor.\n\nEl análisis del suelo tampoco señala nada extraño. El carbonato de calcio es el componente de la tosca, la costra blanquecina muy común en los campos del sur de la región pampeana. El estudio original no está publicado, de modo que no se sabe cuánta muestra se tomó ni si se comparó con tierra de otro punto.\n\nEsa madrugada hubo muchos otros avisos en Argentina. Gente de varias provincias vio cruzar luces por el cielo, y una nota de la época las atribuyó a un gran meteoro, como se cuenta en el caso de San Juan [[san-juan-fragmento-1962]]. En Banderaló, un pueblo bonaerense, también se dijo que el objeto se partió en dos. Un meteoro puede fragmentarse, pero no se queda quieto en un campo ni cruza una ruta despacio. El catálogo general de objetos espaciales, que reúne los satélites y restos conocidos, no registra reentradas entre el 12 y el 14 de mayo.\n\nNo se conoce una causa concreta propuesta en la época. Una hilera de luces como ventanillas hace pensar en un vehículo o en maquinaria trabajando de noche, pero eso no encaja con la subida que describieron los choferes. Queda por conocerse lo que averiguó la Armada, que según Sánchez Moreno seguía estos casos desde 1952. Nueve días después, sus propios aviadores informaron de luces cerca de la base, un episodio que se cuenta en el caso de Bahía Blanca [[bahia-blanca-1962]].",
+  "whyMatters_en": "The central account is firm on the basics: people who worked that road, identified by name, told essentially the same story in every version. They were all traveling together, so they amount to one testimony. The second group, the one in the car, is known only through statements by the officer at Puerto Belgrano.\n\nThe details change from one source to another. The time runs from 4:00 to 4:30, some accounts give the date as the 12th and the number of trucks is two or three. The gap between a patch two meters across and a field burned over a 60-meter radius shows how much the story may have grown in the newspapers. Uriondo, who worked mostly from press sources, gives the smaller figure.\n\nThe soil analysis points to nothing strange either. Calcium carbonate is what makes up tosca, the whitish crust that is very common in fields across the southern Pampas. The original study has not been published, so it is not known how much was sampled or whether it was compared with soil from elsewhere.\n\nThere were many other reports in Argentina that morning. People in several provinces saw lights cross the sky, and a note from the time put them down to a large meteor, as told in the San Juan case [[san-juan-fragmento-1962]]. In Banderaló, a town in Buenos Aires province, the object was also said to have split in two. A meteor can break up, but it does not sit still in a field or cross a road slowly. The general catalog of space objects, which lists known satellites and debris, shows no reentries between May 12 and 14.\n\nThere is no known specific cause proposed at the time. A row of lights like windows suggests a vehicle or machinery working at night, but that does not fit the climb the drivers described. What the Navy found out remains unknown; according to Sánchez Moreno it had followed such cases since 1952. Nine days later its own aviators reported lights near the base, an episode told in the Bahía Blanca case [[bahia-blanca-1962]].",
+  "evidence": [
+    "Testimonio de Gauro Tomassini, reproducido por Oscar Uriondo en un artículo que dice apoyarse sobre todo en la prensa: luz intermitente a unos 200 metros, hilera de luces que se eleva a los 70 u 80 metros, dos luces verdes, cruce de la ruta a 4 o 5 metros de altura, llamarada y división en dos partes. Tomassini concluyó que eran dos objetos, cada uno con una luz verde delante.",
+    "Huellas según Uriondo: un área de unos 2 metros de diámetro «como soplada», marcas a unos 20 metros una de otra y manchas grises húmedas.",
+    "Análisis atribuido a la Universidad del Sur: alto porcentaje de carbonato de calcio y un resto de carbonato de potasio, sin material radiactivo. El informe original no se conoce. El boletín de la APRO y el de la SBEDV mencionan también un análisis en la base de Puerto Belgrano, sin dar resultados.",
+    "Boletín de la SBEDV, grupo de Río de Janeiro, a partir de Última Hora del 25 de mayo de 1962: dos objetos parecidos a un vagón o un ómnibus y pasto chamuscado en un radio de 60 metros.",
+    "APRO Bulletin, julio de 1963: el capitán Sánchez Moreno declaró que la Marina argentina se ocupaba de estos fenómenos desde 1952 y que él mismo había visto objetos sin identificar. Según la entrevista que reproduce Ribera, fue en Mar del Plata en 1955.",
+    "Catálogo general de objetos espaciales (GCAT) de Jonathan McDowell: ninguna reentrada registrada entre el 12 y el 14 de mayo de 1962."
+  ],
+  "evidence_en": [
+    "Gauro Tomassini's testimony, reproduced by Oscar Uriondo in an article that says it relies mostly on press sources: flashing light about 200 meters away, row of lights that rises at 70 or 80 meters, two green lights, crossing of the road 4 or 5 meters up, flame and split into two parts. Tomassini concluded that it was two objects rather than one, each with a green light in front.",
+    "Traces according to Uriondo: an area about 2 meters in diameter \"as if blown,\" marks about 20 meters apart and damp gray stains.",
+    "Analysis attributed to the Universidad del Sur: a high percentage of calcium carbonate and a remainder of potassium carbonate, with no radioactive material. The original report is not known. The APRO and SBEDV newsletters also mention an analysis at the Puerto Belgrano base, without giving results.",
+    "Newsletter of SBEDV, a Rio de Janeiro group, based on the newspaper Última Hora of May 25, 1962: two objects resembling a railroad car or a bus, and grass scorched over a radius of 60 meters.",
+    "APRO Bulletin, July 1963: Captain Sánchez Moreno stated that the Argentine Navy had been concerned with these phenomena since 1952 and that he had seen unidentified objects himself. According to the interview reproduced by Ribera, that was in Mar del Plata in 1955.",
+    "Jonathan McDowell's General Catalog of Artificial Space Objects (GCAT): no reentry recorded between May 12 and 14, 1962."
+  ],
+  "sources": [
+    {
+      "name": "Oscar Uriondo, «La madrugada del 13 de mayo de 1962 en Argentina», Visión OVNI, 1 de diciembre de 2006",
+      "name_en": "Oscar Uriondo, \"La madrugada del 13 de mayo de 1962 en Argentina,\" Visión OVNI, December 1, 2006",
+      "url": "http://www.visionovni.com.ar/archivos/953",
+      "note": "Testimonio extenso de Tomassini, descripción de las huellas y resultado del análisis del suelo. Cita además otro relato de la ruta 35, del 9 de mayo, con un objeto luminoso que desprendió otros dos.",
+      "note_en": "In Spanish. Tomassini's full testimony, description of the traces and result of the soil analysis. It also cites another account from Route 35, on May 9, of a luminous object that released two more."
+    },
+    {
+      "name": "The A.P.R.O. Bulletin, julio de 1963",
+      "name_en": "The A.P.R.O. Bulletin, July 1963",
+      "url": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201963%2007%2000%20-%20July.pdf",
+      "note": "En inglés. Resume el caso y las declaraciones de la Marina.",
+      "note_en": "Summarizes the case and the Navy's statements."
+    },
+    {
+      "name": "Antonio Ribera, «Platillos volantes en Iberoamérica y España» (1969), pp. 81-84",
+      "name_en": "Antonio Ribera, \"Platillos volantes en Iberoamérica y España\" (1969), pp. 81-84",
+      "url": "https://archive.org/details/antonio-ribera-platillos-volantes-en-iberoamerica-y-espaa-pomaire-1969-pdf_compress",
+      "note": "Recoge la versión de un grupo de Bahía Blanca, que fecha el caso el día 12 y habla de dos camiones.",
+      "note_en": "In Spanish. Gives the version of a Bahía Blanca group, which dates the case to the 12th and speaks of two trucks."
+    },
+    {
+      "name": "SBEDV, boletín n.º 30, Río de Janeiro, 1963",
+      "name_en": "SBEDV, newsletter No. 30, Rio de Janeiro, 1963",
+      "url": "https://files.afu.se/Downloads/Magazines/Brazil/SBEDV/SBEDV%20-%20No%20030%20-%201963.pdf",
+      "note": "En portugués. Resume la noticia del diario Última Hora del 25 de mayo de 1962: pasto chamuscado e insectos carbonizados en un radio de 60 metros.",
+      "note_en": "In Portuguese. Summarizes the story in the newspaper Última Hora of May 25, 1962: scorched grass and charred insects over a radius of 60 meters."
+    },
+    {
+      "name": "La Nueva, 10 de junio de 2011",
+      "name_en": "La Nueva, June 10, 2011",
+      "url": "https://www.lanueva.com/nota/2011-6-10-9-0-0-obnis-objetos-bahienses-no-identificados",
+      "note": "El diario de Bahía Blanca repasa la oleada local de 1962.",
+      "note_en": "In Spanish. The Bahía Blanca newspaper looks back at the local wave of 1962."
+    },
+    {
+      "name": "GCAT, catálogo general de objetos espaciales, Jonathan McDowell",
+      "name_en": "GCAT, General Catalog of Artificial Space Objects, Jonathan McDowell",
+      "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
+      "note": "En inglés. Tabla con la fecha de caída de satélites y etapas de cohete.",
+      "note_en": "Table with the decay dates of satellites and rocket stages."
+    },
+    {
+      "name": "Santiago de Sessevalle, Universidad Católica Argentina, estudio sobre la tosca en el sudoeste de Buenos Aires",
+      "name_en": "Santiago de Sessevalle, Universidad Católica Argentina, study of tosca in southwestern Buenos Aires province",
+      "url": "https://repositorio.uca.edu.ar/handle/123456789/467",
+      "note": "Describe la tosca como carbonato de calcio cementado y documenta que es común en los campos de esa zona.",
+      "note_en": "In Spanish. Describes tosca as cemented calcium carbonate and documents how common it is in fields of that area."
+    },
+    {
+      "name": "AARO, informe anual de 2024, p. 3",
+      "name_en": "AARO, 2024 annual report, p. 3",
+      "url": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF",
+      "note": "En inglés. Todos los casos que la oficina cerró en ese período resultaron ser objetos convencionales; aquí se usa solo como tasa base.",
+      "note_en": "Every case the office closed in that period turned out to be a conventional object; used here only as a base rate."
+    }
+  ],
+  "classBasis": {
+    "es": "Ninguna de las fuentes consultadas propone una causa para el objeto de la ruta. El gran meteoro de esa madrugada se planteó para las luces vistas en el cielo y no explica un objeto lento y a ras del suelo. La clase se apoya en la tasa base: los casos parecidos que se resuelven resultan ser casi siempre objetos corrientes.",
+    "en": "None of the sources consulted proposes a cause for the object on the road. That morning's large meteor was suggested for the lights seen in the sky and does not explain a slow object near the ground. The class rests on the base rate: similar cases that do get resolved almost always turn out to be ordinary objects.",
+    "source": "Oscar Uriondo, Visión OVNI; APRO Bulletin, julio de 1963; AARO, informe anual de 2024, p. 3",
+    "source_en": "Oscar Uriondo, Visión OVNI; APRO Bulletin, July 1963; AARO, 2024 annual report, p. 3",
+    "url": "http://www.visionovni.com.ar/archivos/953"
+  },
+  "evidenceReviewed": "2027-01-02"
+}

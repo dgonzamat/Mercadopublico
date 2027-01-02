@@ -3139,6 +3139,36 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | santiago-1985 | omisión | MEDIA: Noel no vio los objetos ese día | no |
 | santiago-1985 | atribución | BAJA: los dos millones de testigos son de Huneeus, no del informe | no |
 | santiago-1985 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| yacanto-1960 | atribución | ALTA: a Robinson se le ponía en boca un argumento del pie de foto de UFO Press; él y Janosch hablan de engaño | no |
+| yacanto-1960 | atribución | ALTA: UFO Press 11 solo da el segundo informe de GSW, no los dos | no |
+| yacanto-1960 | omisión | ALTA: Roncoroni escribió que no había dado a GSW los datos del testigo; Ballester Olmos dice lo contrario | no |
+| yacanto-1960 | atribución | BAJA: The Black Vault publica un artículo basado en el de 1977, no otra versión | no |
+| yacanto-1960 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| jacinto-arauz-1962 | atribución | ALTA: Uriondo trabajó con fuentes de prensa; no consta que hablara con los testigos | no |
+| jacinto-arauz-1962 | atribución | ALTA: la idea del gran meteoro es de una nota de la época, no del observatorio de Córdoba | no |
+| jacinto-arauz-1962 | omisión | MEDIA: faltaban el análisis de Puerto Belgrano, que el capitán decía haber visto objetos y que Tomassini contó dos | no |
+| jacinto-arauz-1962 | fuente | MEDIA: el boletín de la SBEDV se citaba sin estar en las fuentes; la tosca tampoco tenía fuente | no |
+| jacinto-arauz-1962 | ausencia | BAJA: «nadie propuso» pasa a forma impersonal | sí |
+| jacinto-arauz-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| punta-arenas-1968 | clasificación | ALTA: tier A a B; los pilotos son un solo testimonio y el grupo de la carretera no consta que viera lo mismo | no |
+| punta-arenas-1968 | atribución | ALTA: quien dejó de mirar por el aterrizaje fue Tiviroli | no |
+| punta-arenas-1968 | cifra/hora | ALTA: Quezada vio un objeto y, 40 km después, otros dos; la altura de Sirio y la fecha del informe del agregado estaban mal por poco | no |
+| punta-arenas-1968 | omisión | MEDIA: Guardabassi descartó un astro y se declaró aficionado al tema; la APRO da otra altura | no |
+| punta-arenas-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| mendoza-1968 | omisión | ALTA: la prensa de agosto de 1968 dio la radiactividad por comprobada; el comunicado habla también de mitomanía | no |
+| mendoza-1968 | ausencia | ALTA: «nadie la acusó de mentir» no tenía fuente | no |
+| mendoza-1968 | cifra/hora | ALTA: las antenas ya están en el relato de 1968; el comunicado es anterior a la retractación de los empleados | no |
+| mendoza-1968 | atribución | MEDIA: la hipótesis del encierro es de la prensa; Banchs la recoge | no |
+| mendoza-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kadori-1954 | cifra/hora | ALTA: las 500 yardas eran la distancia al testigo, no la altura; el tamaño aparente salía mal | no |
+| kadori-1954 | omisión | MEDIA: los vecinos y el hombre santo de Mangalda también dijeron verlo | no |
+| kadori-1954 | atribución | MEDIA: Chatterjee contó la historia en persona en Calcuta, en viaje de negocios | no |
+| kadori-1954 | fuente | MEDIA: los errores de copias posteriores no tenían fuente; se cambió el enlace por la versión completa de la noticia | no |
+| kadori-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| shillong-1967 | cifra/hora | ALTA: la aldea es Laitkroh, no Laitkor; cambian nombre y coordenadas | no |
+| shillong-1967 | atribución | MEDIA: el ministro habló de un fenómeno meteorológico, sin decir remolino | no |
+| shillong-1967 | omisión | MEDIA: el objeto habría rondado media hora, dato que no favorece al remolino | no |
+| shillong-1967 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | roosevelt-rio-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | paraiba-do-sul-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | sao-sebastiao-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

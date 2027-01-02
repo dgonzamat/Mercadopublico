@@ -1,6 +1,6 @@
 {
  "id": "murmansk-globo-1990",
- "num": 1069,
+ "num": 1075,
  "name": "Múrmansk · el «OVNI» derribado era un globo con un telescopio",
  "name_en": "Murmansk · the downed “UFO” was a balloon carrying a telescope",
  "seoTitle": "Múrmansk 1990: el «OVNI» que derribó un caza soviético",
@@ -105,6 +105,20 @@
    "source_en": "UAP Codex drawing based on a photo by kallerna, Wikimedia Commons",
    "license": "CC BY-SA 3.0",
    "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_Murmansk_from_Omni_Hotel_Murmansk_edit.jpg"
+  },
+  {
+   "role": "documento",
+   "lead": false,
+   "src": "/pursue/murmansk-globo-1990-cia.pdf",
+   "type": "pdf",
+   "title": "«Las fuerzas de defensa aérea derriban un globo sobre Kola» (en inglés)",
+   "title_en": "“Air Defense Forces Shoot Down Balloon Over Kola”",
+   "description": "Traducción de la CIA del artículo del diario militar Krasnaya Zvezda del 6 de septiembre de 1990: la altura, la hora del derribo, el tamaño que dio el piloto y la carga que bajó en paracaídas.",
+   "description_en": "CIA translation of the September 6, 1990, article in the military newspaper Krasnaya Zvezda: the altitude, the time of the shootdown, the size the pilot gave and the payload that came down by parachute.",
+   "source": "CIA, FBIS, documento C00174870, desclasificado en 2010",
+   "source_en": "CIA, FBIS, document C00174870, released in 2010",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://documents2.theblackvault.com/documents/cia/ufos/C05516678.pdf"
   }
  ]
 }

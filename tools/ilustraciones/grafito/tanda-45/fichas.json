@@ -1,0 +1,38 @@
+{
+ "kadori-1954": {
+  "jpg": "kadori.jpg",
+  "title": "Recreación · El disco suelta humo sobre las aldeas de Kadori",
+  "title_en": "Recreation · The disc gives off smoke over the Kadori villages",
+  "description": "Los cerros y el arrozal salen de una foto de 2017 en Purulia, parte del antiguo distrito de Manbhum. El disco se dibuja más grande de lo que correspondería a la distancia del relato.",
+  "description_en": "The hills and the rice field come from a 2017 photo taken in Purulia, part of the former Manbhum district. The disc is drawn larger than the distance in the account would allow.",
+  "base": {
+   "autor": "Kinjal bose 78",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Ayodha_Hills.jpg"
+  }
+ },
+ "shillong-1967": {
+  "jpg": "shillong.jpg",
+  "title": "Recreación · El remolino levanta el agua en el valle de Dympep",
+  "title_en": "Recreation · The whirlwind lifts the water in the Dympep valley",
+  "description": "El valle sale de una foto de 2019 tomada en Mawkdok, en la zona del suceso. El remolino sigue la conclusión oficial.",
+  "description_en": "The valley comes from a 2019 photo taken at Mawkdok, in the area of the event. The whirlwind follows the official conclusion.",
+  "base": {
+   "autor": "Sanjibroy56",
+   "licencia": "CC BY-SA 4.0",
+   "file": "Mawkdok_Dympep_Valley_,Shillong-Cherrapunjee_Highway,_Cherrapunjee,_India.jpg"
+  }
+ },
+ "jacinto-arauz-1962": {
+  "jpg": "arauz.jpg",
+  "title": "Recreación · La hilera de luces cruza la ruta 35",
+  "title_en": "Recreation · The row of lights crosses Route 35",
+  "description": "La ruta sale de una foto de 2011 de la misma ruta 35, mucho más al norte, cerca de Santa Rosa. Las luces siguen el relato de Gauro Tomassini.",
+  "description_en": "The road comes from a 2011 photo of the same Route 35, much farther north, near Santa Rosa. The lights follow Gauro Tomassini's account.",
+  "base": {
+   "autor": "Dario Alpern",
+   "licencia": "CC BY-SA 4.0",
+   "file": "RN_35_en_el_Bajo_Giuliani,_La_Pampa.jpg"
+  }
+ }
+}
