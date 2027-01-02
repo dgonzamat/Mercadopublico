@@ -393,6 +393,14 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **CA933**: la relación con el lanzamiento del Kosmos-1658 es un cálculo propio con el GCAT, con un margen de uno o dos minutos y unos cientos de kilómetros; no se halló publicación que la haga.
 - **En reserva por falta de fuentes**: Chongqing, 28 mar 1990 (E8472), cuatro líneas de un cable de la DIA que citan al *Wen Wei Po*, sin testigos; Lanzhou, 27 dic 1980 (E7712), dos obreros, solo en *IUR* 7/6, p. 13; y Universidad Tsinghua, ago 1980 (E7637), un párrafo sin nombres ni día exacto en la misma página.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 49, Argentina y Brasil de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `rally-bahia-blanca-1978` (última hoja del memorando policial de Pedro Luro, fotografiada por Visión OVNI), `viedma-1976` (recorte de *Clarín*), `represa-funil-1970` y `pirassununga-1969` (papeles del SIOANI, Fuerza Aérea Brasileña). El archivo completo del cuestionario de Funil no se aloja: trae la dirección, el teléfono y datos de salud de la familia del testigo.
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `punta-medanos-1963` (el informe naval solo se leyó como texto extraído en academia.edu), `chascomus-teletransportacion-1968` (el afiche y las revistas tienen derechos), `villa-carlos-paz-1968`, `duas-pontes-1962`, `duque-de-caxias-1966` y `pratinha-sacramento-1971` (solo páginas de *Flying Saucer Review*, boletines de la SBEDV, la APRO y el NICAP, con derechos). El buscador de Commons no respondió ese día por límite de uso: no está agotado, solo sin consultar.
+- **Lecturas sin segunda fuente**: el informe naval de Punta Médanos (hora, posición y 25° a estribor) y los originales de la prensa brasileña, que se citan por las revistas que los reproducen.
+- **Pendiente de hallar**: el expediente policial 291/68 de Villa Carlos Paz. Si aparece, la ficha podría pasar de B a A.
+- **Erratas de las fuentes**: la luz de Duque de Caxias fue a las 0:40, no a las 10:40; el encuentro de Pirassununga fue el 6 de febrero de 1969, no el 7.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 47, países poco cubiertos de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `lituania-vuelo-831-1976` (informe de la CIA de una página, archive.org `CIAUFO`).

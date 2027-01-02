@@ -3314,3 +3314,79 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | san-benedetto-1978 | atribución | La idea de la bengala la da un artículo de 2019, no la tripulación | no |
 | san-benedetto-1978 | omisión | Hay dos versiones de lo que hicieron las luces de Pallesca | no |
 | san-benedetto-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| punta-medanos-1963 | cifra/hora | ALTA: el informe naval describe una oscilación que se amortigua desde 25° a estribor, no un desvío fijo | no |
+| punta-medanos-1963 | atribución | ALTA: la ficha daba por simultáneos el desvío y el avistamiento; el informe solo dice que la mayor desviación coincidió con el paso del objeto | no |
+| punta-medanos-1963 | atribución | Pagani era capitán de corbeta, no «capitán» | no |
+| punta-medanos-1963 | cifra/hora | La latitud leída por extracción automática es 43° 35' S, no 43 justos | no |
+| punta-medanos-1963 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| rally-bahia-blanca-1978 | omisión | ALTA: los tres primeros puestos de control no vieron pasar el auto, y Vera habló en 2023 de una grúa o un camión | no |
+| rally-bahia-blanca-1978 | omisión | Moya vio a Acevedo rígido al principio; la ficha decía que dejó de verlo | no |
+| rally-bahia-blanca-1978 | cifra/hora | La llegada a la estación va de las 4:47 a las 5:10 según la fuente | no |
+| rally-bahia-blanca-1978 | omisión | El encargado de la estación no dio importancia al episodio | no |
+| rally-bahia-blanca-1978 | cifra/hora | El tanque auxiliar es de 200 litros en Crónica y de 40 en UFO Press | no |
+| rally-bahia-blanca-1978 | atribución | El memorando empieza a las 5:00 sin decir que sea la hora de llegada | no |
+| rally-bahia-blanca-1978 | omisión | Las versiones tardías cambian la hora y el tanque que apareció vacío | no |
+| rally-bahia-blanca-1978 | omisión | Faltaba el corredor ecuatoriano al que le impresionaron la hora y el cuentakilómetros | no |
+| rally-bahia-blanca-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| viedma-1976 | cifra/hora | ALTA: las observaciones del aeropuerto muestran una baja de presión gradual, no brusca | no |
+| viedma-1976 | cifra/hora | A las 7 Júpiter seguía visible y el Sol salía a las 8:36; la hora del diario no encaja | no |
+| viedma-1976 | omisión | Según los meteorólogos, todas las luces tenían destellos rojos y verdes | no |
+| viedma-1976 | omisión | Uno de los objetos era mayor y los otros dos lo escoltaban | no |
+| viedma-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| chascomus-teletransportacion-1968 | atribución | Tres diarios se atribuyen la primicia; la ficha se la daba a La Razón | no |
+| chascomus-teletransportacion-1968 | omisión | El comisario dijo que gente sensata daba el hecho por cierto, sin hallar testigos | no |
+| chascomus-teletransportacion-1968 | omisión | Chionetti cuenta que Uset usó una agencia de noticias y el servicio de inteligencia | no |
+| chascomus-teletransportacion-1968 | cifra/hora | La confesión a Chionetti es de comienzos de los ochenta, no de los noventa | no |
+| chascomus-teletransportacion-1968 | atribución | La cita de Uset está publicada en inglés y no se puede dar como literal en español | no |
+| chascomus-teletransportacion-1968 | atribución | El cable es de Reuters; la que desmiente es la embajada | no |
+| chascomus-teletransportacion-1968 | léxico/voz | «La fuente del engaño» podía leerse como su autor | no |
+| chascomus-teletransportacion-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| villa-carlos-paz-1968 | léxico/voz | «Su padre» podía leerse como el de la joven; era el del investigador | no |
+| villa-carlos-paz-1968 | omisión | El jefe de la comisaría creía sincera a la testigo | no |
+| villa-carlos-paz-1968 | omisión | En la versión de 1968 el murmullo era ininteligible; en 1981 hablaba en español | no |
+| villa-carlos-paz-1968 | cifra/hora | La cabeza quedó a 20 o 25 cm del suelo | no |
+| villa-carlos-paz-1968 | omisión | Unos lugareños situaban dos luces rojas a las 22 de la víspera | no |
+| villa-carlos-paz-1968 | cifra/hora | El baldío lindaba con la casa de la vecina y con la zona de las luces | no |
+| villa-carlos-paz-1968 | atribución | La sospecha de fraude es una sola frase del artículo de 1986 | no |
+| villa-carlos-paz-1968 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| duas-pontes-1962 | atribución | El juez sospechaba que el padre inventó la historia con ayuda del niño, no el niño solo | no |
+| duas-pontes-1962 | cifra/hora | El área limpia de metro y medio es del día en que el niño volvió con las autoridades | no |
+| duas-pontes-1962 | omisión | La traducción del Diário de Minas da otras medidas y otra distancia | no |
+| duas-pontes-1962 | atribución | Lo de los asesinatos sin autor conocido es de un blog local | no |
+| duas-pontes-1962 | omisión | Chico Prata figura como amigo de Rivalino y como uno de los cazadores | no |
+| duas-pontes-1962 | omisión | La vecina no dio importancia al aviso al principio | no |
+| duas-pontes-1962 | omisión | Un análisis identificó las gotas como sangre humana | no |
+| duas-pontes-1962 | léxico/voz | Muletilla de prominencia en «Por qué importa» | no |
+| duas-pontes-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| represa-funil-1970 | omisión | ALTA: algunos médicos se inclinaban por un episodio alucinatorio | no |
+| represa-funil-1970 | atribución | Furnas negó la visita, pero el funcionario que recibió a la SBEDV fue amable | no |
+| represa-funil-1970 | omisión | La APRO dice que otros guardias vieron el objeto y que hubo un tercer disparo | no |
+| represa-funil-1970 | omisión | Una noticia fue desmentida después por los diarios | no |
+| represa-funil-1970 | omisión | O Dia ya mencionaba el círculo seco el 3 de septiembre | no |
+| represa-funil-1970 | omisión | Almiro declaró el 1 de septiembre en el ministerio | no |
+| represa-funil-1970 | omisión | El cuestionario marca personalidad «ostentativa» y deja «normal» sin marcar | no |
+| represa-funil-1970 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| duque-de-caxias-1966 | atribución | Fontes cita a uno de los presentes, no a varios | no |
+| duque-de-caxias-1966 | omisión | La orden era proteger la planta y combatir si hacía falta | no |
+| duque-de-caxias-1966 | atribución | Ninguna fuente prueba que las cronologías copien la errata de la hora | no |
+| duque-de-caxias-1966 | ausencia | «No hubo prensa» pasa a forma impersonal | no |
+| duque-de-caxias-1966 | ausencia | La falta de causa propuesta pasa a forma impersonal | no |
+| duque-de-caxias-1966 | atribución | El boletín de la APRO omite y cambia frases del texto de Fontes | no |
+| duque-de-caxias-1966 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| pirassununga-1969 | omisión | ALTA: hay dos versiones de quién halló a Machado desmayado | no |
+| pirassununga-1969 | omisión | ALTA: en 1973 un administrador de hacienda dijo haber visto la nave posada el mismo día | no |
+| pirassununga-1969 | omisión | Faltaba el testimonio de Fioco, recogido cuatro años después | no |
+| pirassununga-1969 | atribución | La SBEDV dice que el médico solo lo miró; la ficha oficial anota examen y diagnóstico | no |
+| pirassununga-1969 | omisión | Fue Machado quien descubrió los tres huecos | no |
+| pirassununga-1969 | cifra/hora | El relato de 1972 circula sin fecha en la fuente consultada | no |
+| pirassununga-1969 | atribución | La Fuerza Aérea dice guardar un relato personal sin membrete ni fecha | no |
+| pirassununga-1969 | ausencia | La falta de análisis de las huellas pasa a forma impersonal | no |
+| pirassununga-1969 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
+| pratinha-sacramento-1971 | cifra/hora | ALTA: la posición y los 50 minutos que faltaban dan 200 km/h o más según cómo se lea la noticia | no |
+| pratinha-sacramento-1971 | cifra/hora | ALTA: el cálculo propio de distancias no cuadraba con los 20 minutos | no |
+| pratinha-sacramento-1971 | léxico/voz | Ninguna fuente dice que las palanganas estuvieran unidas por el borde | no |
+| pratinha-sacramento-1971 | atribución | El Brazil Herald se publicaba en inglés: no es una traducción | no |
+| pratinha-sacramento-1971 | atribución | Ninguna fuente dice que fuera un avión de línea | no |
+| pratinha-sacramento-1971 | ausencia | La falta de causa propuesta se limita a las fuentes consultadas | no |
+| pratinha-sacramento-1971 | cifra/hora | De Pratinha a la represa hay 104 km, no los que daba la ficha | no |
+| pratinha-sacramento-1971 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa de los dos idiomas | no |
