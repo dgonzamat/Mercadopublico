@@ -383,6 +383,16 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **CA933**: la relación con el lanzamiento del Kosmos-1658 es un cálculo propio con el GCAT, con un margen de uno o dos minutos y unos cientos de kilómetros; no se halló publicación que la haga.
 - **En reserva por falta de fuentes**: Chongqing, 28 mar 1990 (E8472), cuatro líneas de un cable de la DIA que citan al *Wen Wei Po*, sin testigos; Lanzhou, 27 dic 1980 (E7712), dos obreros, solo en *IUR* 7/6, p. 13; y Universidad Tsinghua, ago 1980 (E7637), un párrafo sin nombres ni día exacto en la misma página.
 
+### Registro (NO re-buscar) · visuales y fuentes de Europa y Turquía de la cronología de Eberhart (2 ene 2027)
+
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `checoslovaquia-aerodromo-1959`, `lisboa-tap-1976`, `maastricht-swissair-1977`, `elmas-1977` y `san-benedetto-1978`. Lo que existe tiene derechos: el dibujo de los pilotos de la TAP (Douwe J. Bosga, en el blog de FOTOCAT) y las fotos del *Notiziario UFO*.
+- **Lisboa 1976** es la reentrada 1976-074C, la misma de `morocco-gendarmerie-1976`. La trayectoria de Harro Zimmer está en `satobs.org/seesat_ref/76074C/`. No se localizó el diario portugués de esos días ni el boletín *Insólito* n.º 20. La cronología lo repite con fecha 22 de septiembre en otro catálogo.
+- **Elmas 1977**: el artículo de portada de la revista *UFO* del CISU, «Elmas 1977. Elicotteri e UFO», no se pudo abrir (docplayer.it 18422311). Es la primera fuente que conviene buscar si se amplía la ficha; los seis partes del ministerio tampoco están en línea.
+- **San Benedetto 1978**: la cronología mezcla nombres; en las fuentes italianas el testigo del 8 de noviembre es Flaviano Mattiucci, del «Exodus». La pregunta de Accame está en las actas de la Cámara (sesión 367, 20 nov 1978); la respuesta de Ruffini solo se leyó en la web del Centro Ufologico Nazionale.
+- **Checoslovaquia 1959**: no se halló el número 26 de *Křídla vlasti* ni otra fuente checa; todo viene de *Flying Saucer Review* 6/4.
+- **Maastricht 1977**: Delpher no da resultados de prensa holandesa. El libro de Luc Bürgin (1999) no está en línea.
+- **En reserva por falta de fuentes**: Marmaris, 24 may 1982 (E7863): un párrafo en *IUR* 8/1, p. 10, a partir de una carta, con dos testigos sin nombre y unas fotos de turistas que no se publicaron. Las búsquedas en turco no dieron nada más, y el catálogo de satélites no tiene una caída clara a esa hora.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 46, Brasil y Rusia de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `murmansk-globo-1990` (traducción de la CIA del artículo de *Krasnaya Zvezda* sobre el derribo, C05516678).

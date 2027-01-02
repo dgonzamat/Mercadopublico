@@ -3228,3 +3228,30 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | cheliabinsk-l29-1989 | omisión | ALTA: Haines cambió de opinión sobre las microondas entre un artículo y otro | no |
 | cheliabinsk-l29-1989 | atribución | Ninguna fuente da horas de vuelo; solo años de experiencia | no |
 | murmansk-globo-1990 | visual | El orquestador preparó una recreación y E53 la frenó: había documento de la CIA; abre con un recorte de su relato | sí |
+| lisboa-tap-1976 | cifra/hora | ALTA: la hora del catálogo va al menos cuatro minutos por delante de la caída calculada, y la ficha decía que coincidía | no |
+| lisboa-tap-1976 | omisión | ALTA: el dibujo llena de luces las dos ventanillas; tampoco encaja el tamaño, no solo la distancia | no |
+| lisboa-tap-1976 | omisión | Weinstein habla de filas de luces rojas y blancas, y Molczan da otra hora de caída, la 01:29 | no |
+| lisboa-tap-1976 | ausencia | La carta de vuelo lleva dos firmas ilegibles; el informe del controlador está en los archivos de Bosga | no |
+| lisboa-tap-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| maastricht-swissair-1977 | atribución | ALTA: la velocidad la dio un radar militar, no los controladores, y ninguna fuente dice que la señal diera vueltas | no |
+| maastricht-swissair-1977 | omisión | ALTA: RR0 da las dos velocidades; la ficha las presentaba como versiones sucesivas | no |
+| maastricht-swissair-1977 | atribución | Los resúmenes del documental no dicen que Schmid fuera entrevistado | no |
+| maastricht-swissair-1977 | atribución | Solo el segundo destello lo vieron los tres tripulantes | no |
+| maastricht-swissair-1977 | léxico/voz | E52 frenó «eco» y «blanco» por jerga; quedó «señal» | sí |
+| maastricht-swissair-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| checoslovaquia-aerodromo-1959 | atribución | ALTA: el libro de Timothy Good citado era otro: Need to Know (2007), no Above Top Secret | no |
+| checoslovaquia-aerodromo-1959 | atribución | ALTA: el artículo no declara ironía; que el final sea una broma es una lectura | no |
+| checoslovaquia-aerodromo-1959 | omisión | La revista sostiene que la veracidad de los testigos excluye todo error | no |
+| checoslovaquia-aerodromo-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| elmas-1977 | omisión | ALTA: Gente añadió que aquella tarde no navegaba ningún portaaviones por la zona | no |
+| elmas-1977 | atribución | ALTA: el relato del posquemador no es un resumen acreditado del informe de Zoppi; no cita su fuente | no |
+| elmas-1977 | atribución | ALTA: las cartas a la prensa eran una campaña del propio Centro Ufologico Nazionale | no |
+| elmas-1977 | omisión | A Gente, Zoppi le habló de un efecto óptico, no de un reactor | no |
+| elmas-1977 | cifra/hora | La primera observación es a las 17:35 o a las 17:48 según la fuente | no |
+| elmas-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-benedetto-1978 | cifra/hora | ALTA: de los cinco tripulantes de la patrullera, uno iba en la sala de máquinas | no |
+| san-benedetto-1978 | atribución | ALTA: «slave» es eslavas: la interferencia se atribuyó a una estación yugoslava | no |
+| san-benedetto-1978 | omisión | ALTA: L'Espresso habla de cargas submarinas detonadas en la zona | no |
+| san-benedetto-1978 | atribución | La idea de la bengala la da un artículo de 2019, no la tripulación | no |
+| san-benedetto-1978 | omisión | Hay dos versiones de lo que hicieron las luces de Pallesca | no |
+| san-benedetto-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
