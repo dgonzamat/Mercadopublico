@@ -1,0 +1,86 @@
+{
+ "epsom-hotel-retreat-1965": {
+  "jpg": "epsom.jpg",
+  "title": "Recreación · La plataforma de focos, entre los árboles junto al hotel Retreat",
+  "title_en": "Recreation · The platform of spotlights, among the trees near the Retreat Hotel",
+  "description": "Las cinco hileras de focos y las tres patas siguen el informe de Tilse. El bosque es el de una foto de 2008 del centro costero de Queensland.",
+  "description_en": "The five rows of spotlights and the three legs follow Tilse's report. The woodland comes from a 2008 photo of coastal central Queensland.",
+  "base": {
+   "autor": "Ethel Aardvark",
+   "licencia": "CC BY 3.0",
+   "file": "Brigalow_tree.jpg"
+  }
+ },
+ "wonthaggi-1963": {
+  "jpg": "wonthaggi.jpg",
+  "title": "Recreación · Los niños del parque de juegos y la bola que se encendía y se apagaba",
+  "title_en": "Recreation · The children in the playground and the ball that flashed on and off",
+  "description": "Muestra el momento en que lanzó una llamarada. El mar es el de una foto de 2013 de Williamsons Beach, junto a Wonthaggi; no se conoce una imagen del parque.",
+  "description_en": "Shows the moment when flame shot out of it. The sea comes from a 2013 photo of Williamsons Beach, near Wonthaggi; there is no known image of the playground.",
+  "base": {
+   "autor": "Dalysporter",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Williamsons_Beach,_Wonthaggi_And_Dalyston.jpg"
+  }
+ },
+ "darling-downs-1969": {
+  "jpg": "darling.jpg",
+  "title": "Recreación · La burbuja transparente sobre la calle principal de Millmerran",
+  "title_en": "Recreation · The transparent bubble over the main street of Millmerran",
+  "description": "El hotel sale de una foto de 2011. El tamaño de la burbuja es el que sugieren los relatos; el piloto no pudo calcularlo.",
+  "description_en": "The hotel comes from a 2011 photo. The size of the bubble is what the accounts suggest; the pilot could not estimate it.",
+  "base": {
+   "autor": "Jan Smith",
+   "licencia": "CC BY 2.0",
+   "file": "Rams_Head_Hotel,_Millmerran.jpg"
+  }
+ },
+ "haiti-pan-am-440-1980": {
+  "jpg": "haiti.jpg",
+  "title": "Recreación · Las cinco luces en fila, vistas desde la cabina del vuelo 440",
+  "title_en": "Recreation · The five lights in a row, seen from the cockpit of flight 440",
+  "description": "Así las describió el capitán Garber. La cabina es la de un Boeing 747 de museo; la fuente no dice qué modelo era el avión.",
+  "description_en": "As Captain Garber described them. The cockpit is that of a museum Boeing 747; the source does not say what model the plane was.",
+  "base": {
+   "autor": "Felix Stember",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Cockpit_of_Boeing_747-200_(PH-BUK)_at_Aviodrome_Lelystad.JPG"
+  }
+ },
+ "groendal-1978": {
+  "jpg": "groendal.jpg",
+  "title": "Recreación · Las tres figuras plateadas suben junto a la cerca",
+  "title_en": "Recreation · The three silver figures climb beside the fence",
+  "description": "Sin brazos y con una maleta, como las dibujaron los muchachos. El cerro es el de una foto de 2016 del Baviaanskloof, otra zona del Cabo Oriental.",
+  "description_en": "Without arms and with a suitcase, as the boys drew them. The hill comes from a 2016 photo of the Baviaanskloof, another area of the Eastern Cape.",
+  "base": {
+   "autor": "Graeme Pienaar",
+   "licencia": "CC BY-SA 3.0",
+   "file": "Kouga_River_Baviaanskloof00.jpg"
+  }
+ },
+ "silverton-bronkhorstspruit-1965": {
+  "jpg": "silverton.jpg",
+  "title": "Recreación · El trompo de cobre se eleva de la ruta en llamas",
+  "title_en": "Recreation · The copper top rises from the burning road",
+  "description": "Los dos policías lo vieron desde el auto, a la luz de los faros; aquí están de pie. La ruta es la de una foto de 2013, en otro tramo de la N4.",
+  "description_en": "The two policemen saw it from the car, in the headlights; here they are standing. The road comes from a 2013 photo, on another stretch of the N4.",
+  "base": {
+   "autor": "Coolcaesar",
+   "licencia": "CC BY-SA 3.0",
+   "file": "N4roadeastboundnearmodderspruit.jpg"
+  }
+ },
+ "rosmead-1972": {
+  "jpg": "rosmead.jpg",
+  "title": "Recreación · El director encuentra la cancha rota y ve una luz vertical",
+  "title_en": "Recreation · The principal finds the broken court and sees a vertical light",
+  "description": "Cinco agujeros, dos en cada extremo y uno en el centro, con la ceniza a la vista. La cancha es la de una foto de 2011 tomada en Francia.",
+  "description_en": "Five holes, two at each end and one in the middle, with the ash bed exposed. The court comes from a 2011 photo taken in France.",
+  "base": {
+   "autor": "Mamiejeanjean",
+   "licencia": "CC BY-SA 3.0",
+   "file": "TennisAsphalt.JPG"
+  }
+ }
+}

@@ -393,6 +393,16 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **CA933**: la relación con el lanzamiento del Kosmos-1658 es un cálculo propio con el GCAT, con un margen de uno o dos minutos y unos cientos de kilómetros; no se halló publicación que la haga.
 - **En reserva por falta de fuentes**: Chongqing, 28 mar 1990 (E8472), cuatro líneas de un cable de la DIA que citan al *Wen Wei Po*, sin testigos; Lanzhou, 27 dic 1980 (E7712), dos obreros, solo en *IUR* 7/6, p. 13; y Universidad Tsinghua, ago 1980 (E7637), un párrafo sin nombres ni día exacto en la misma página.
 
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 10 de la cronología de Eberhart: Antártida, Australia, Haití y Sudáfrica (2 ene 2027)
+
+- **Con documento propio**: `hallett-1962` (expediente de Blue Book 8677677, seis páginas) y `kalgoorlie-1976` (Oficina de Meteorología de Australia, PP956/1, 45/38, págs. 180 a 182).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `epsom-hotel-retreat-1965`, `wonthaggi-1963`, `darling-downs-1969`, `haiti-pan-am-440-1980`, `groendal-1978`, `silverton-bronkhorstspruit-1965` y `rosmead-1972`. Lo que existe son recortes de prensa de 1963 a 1972 y páginas de *FSR*, *APRO Bulletin*, *MUFON UFO Journal* e *IUR*, con derechos.
+- **En reserva por falta de fuentes**: campo petrolero Arjuna, mar de Java, 10 mar 1977 (E6844): un solo párrafo en *IUR* 3/2, feb 1978, p. 2, que resume un aviso de J. Salatun (LAPAN). El libro de Salatun de 1979 y las webs indonesias consultadas tratan otro caso del mismo campo, el de la foto de Tony Hartono Rusman, no este.
+- **Hallett**: la cronología trae la luz del 7 de junio de 1962 (Júpiter); la ficha es del 7 de julio, tres luces que coinciden con la caída del satélite Corona 9037, y cuenta la de junio. No se localizó la foto de la cámara de auroras.
+- **Darling Downs**: la cronología lo fecha el 31 de agosto de 1969, que es la fecha de un periódico de Perth; el suceso fue el viernes 29. En el texto digital de los expedientes australianos no salen Kyogle, Millmerran ni McCormack.
+- **Silverton 1965**: no se conoce el resultado del análisis del CSIR. **Rosmead 1972**: no se localizó el informe del laboratorio de la policía; lo citan Cynthia Hind (*UFO Afrinews* 1, 1988) y el *Daily Maverick* (2021).
+- **Commons desde la nube**: la API de búsqueda no responde; sirven las categorías y los archivos enlazados en los artículos de Wikipedia, con reintentos cada pocos segundos.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 47, países poco cubiertos de la cronología de Eberhart (2 ene 2027)
 
 - **Con documento propio**: `lituania-vuelo-831-1976` (informe de la CIA de una página, archive.org `CIAUFO`).

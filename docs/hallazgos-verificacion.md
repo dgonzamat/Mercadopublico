@@ -3314,3 +3314,38 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | san-benedetto-1978 | atribución | La idea de la bengala la da un artículo de 2019, no la tripulación | no |
 | san-benedetto-1978 | omisión | Hay dos versiones de lo que hicieron las luces de Pallesca | no |
 | san-benedetto-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| hallett-1962 | omisión | MEDIA: los analistas de Blue Book echaban en falta la ruptura y los tonos rojos de una reentrada | no |
+| hallett-1962 | atribución | Sparks sugirió la reentrada y Molczan la incluye en una lista; la ficha decía «identifican» | no |
+| hallett-1962 | ausencia | «No tenía cómo saberlo»: un mensaje de junio de 1962 había desclasificado la correspondencia sobre el satélite | no |
+| hallett-1962 | clasificación | Tier S por las reglas 3 y 7: fotografía de la cámara de auroras de la base, con su operador científico (Gadsden) y el parte naval del mismo día | no |
+| epsom-hotel-retreat-1965 | cifra/hora | ALTA: el resumen lo fechaba el 23 de mayo; fue pasada la medianoche, el 24 | no |
+| epsom-hotel-retreat-1965 | omisión | ALTA: faltaba que la Fuerza Aérea dijo que nadie le había pedido investigar, en contra de NICAP | no |
+| epsom-hotel-retreat-1965 | atribución | El anillo lo midió la policía, no Norman; Tilse escribió que el suelo no estaba chamuscado | no |
+| epsom-hotel-retreat-1965 | ausencia | «Las pruebas nunca se analizaron» no tenía fuente | no |
+| wonthaggi-1963 | omisión | ALTA: faltaba la respuesta del Departamento del Aire a Norman, en el mismo expediente | no |
+| wonthaggi-1963 | atribución | Que no había globos ni aviones solo consta por Sylvia Sutton, no por una declaración oficial | no |
+| wonthaggi-1963 | cifra/hora | La Luna se puso a las 19:24, no estaba a punto de ponerse a las 18:45 | no |
+| kalgoorlie-1976 | atribución | Las 12:15 de una revista eran la hora de la medición, no la del objeto | no |
+| kalgoorlie-1976 | ausencia | «Nadie más vio los óvalos» pasa a «no se conoce otro testigo» | no |
+| darling-downs-1969 | atribución | ALTA: la aviación civil y la oficina meteorológica lo plantearon como posible, no lo afirmaron | no |
+| darling-downs-1969 | omisión | Brunt advirtió que un globo de Christchurch habría tenido que dar casi la vuelta al mundo | no |
+| haiti-pan-am-440-1980 | omisión | ALTA: las tres tripulaciones ponían la luz a su altura o por debajo, muy bajo para un meteoro | no |
+| haiti-pan-am-440-1980 | atribución | La revista habló con un tripulante de cada avión, no con las tres tripulaciones | no |
+| haiti-pan-am-440-1980 | clasificación | Tier A bajado a B: solo Garber tiene nombre y no hay documento oficial | no |
+| groendal-1978 | omisión | ALTA: tres trabajadores forestales estaban ese feriado a unos dos kilómetros | no |
+| groendal-1978 | atribución | ALTA: las ocho marcas son del sargento, las nueve del geólogo y los 200 metros de la madre | no |
+| groendal-1978 | cifra/hora | De las nueve huellas solo cuatro eran casi ovaladas | no |
+| silverton-bronkhorstspruit-1965 | omisión | Otros avisos de esa noche en la misma revista, entre ellos una «bola roja» hacia Pretoria | no |
+| silverton-bronkhorstspruit-1965 | atribución | El encaje de la gasolina con el color y los diez segundos era razonamiento sin fuente | no |
+| rosmead-1972 | ausencia | ALTA: «el resultado del análisis no se conoce» era falso; el laboratorio de la policía habló de marcas de pico | no |
+| rosmead-1972 | atribución | ALTA: ninguna fuente dice que Van Heerden no consiguiera imitar los agujeros con una pala | no |
+| rosmead-1972 | clasificación | ALTA: la clase pasa de fenómeno natural a posible fraude, con segundo paso de verificación | no |
+| hallett-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| epsom-hotel-retreat-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| wonthaggi-1963 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| kalgoorlie-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| darling-downs-1969 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| haiti-pan-am-440-1980 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| groendal-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| silverton-bronkhorstspruit-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
+| rosmead-1972 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera | no |
