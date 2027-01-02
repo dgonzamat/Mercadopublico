@@ -84,5 +84,18 @@
   "source_en": "Haines, International UFO Reporter 16/6 and 16/2 (1991) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/cheliabinsk-l29-1989-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · El L-29 de Kuzmin y el objeto en forma de cigarro",
+   "title_en": "Recreation · Kuzmin's L-29 and the cigar-shaped object",
+   "description": "Sigue el relato de Kuzmin; el objeto aparece más cerca de lo que él calculó.",
+   "description_en": "Follows Kuzmin's account; the object is drawn closer than he estimated.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
 }

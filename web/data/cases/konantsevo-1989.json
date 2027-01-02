@@ -89,5 +89,18 @@
   "source_en": "Vokrug Sveta · Flying Saucer Review 35/3 (1990) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/konantsevo-1989-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La bola abierta y la figura sin cabeza de Konantsevo",
+   "title_en": "Recreation · The opened ball and the headless figure of Konantsevo",
+   "description": "Sigue el relato de los niños. Las líneas eléctricas son las que describió la revista Vokrug Sveta.",
+   "description_en": "Follows the children's account. The power lines are those described by the magazine Vokrug Sveta.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
 }

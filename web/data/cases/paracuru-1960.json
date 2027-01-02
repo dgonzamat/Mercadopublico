@@ -96,5 +96,18 @@
   "source_en": "Fontes, APRO Bulletin (Sep 1960) · Gross, URECAT · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/paracuru-1960-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · El objeto detenido cerca de la iglesia de Paracuru",
+   "title_en": "Recreation · The object hovering near the church in Paracuru",
+   "description": "Sigue la descripción de los diarios; la iglesia y las casas son imaginarias.",
+   "description_en": "Follows the newspaper description; the church and the houses are imaginary.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
 }

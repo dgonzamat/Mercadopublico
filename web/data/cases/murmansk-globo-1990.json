@@ -91,5 +91,20 @@
   "source_en": "StratoCat, PIROG 5 (August 27, 1990) · CIA / FBIS C00174870",
   "url": "https://stratocat.com.ar/fichas-e/1990/KRN-19900827.htm"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/murmansk-globo-1990-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · El globo iluminado por el sol sobre Múrmansk",
+   "title_en": "Recreation · The sunlit balloon over Murmansk",
+   "description": "La ciudad sale de una foto de abril de 2010; el globo está agrandado.",
+   "description_en": "The city comes from a photo taken in April 2010; the balloon is enlarged.",
+   "source": "Dibujo de UAP Codex a partir de una foto de kallerna, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by kallerna, Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_Murmansk_from_Omni_Hotel_Murmansk_edit.jpg"
+  }
+ ]
 }

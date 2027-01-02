@@ -96,5 +96,18 @@
   "source_en": "SBEDV, Bulletin 22-23 (1961) · Flying Saucer Review (Nov-Dec 1957) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/sao-sebastiao-1956-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · El encuentro en la playa, según Guimarães",
+   "title_en": "Recreation · The meeting on the beach, as Guimarães told it",
+   "description": "Sigue el relato de Guimarães; la forma exacta del aparato no se conoce.",
+   "description_en": "Follows Guimarães's account; the exact shape of the craft is not known.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
 }

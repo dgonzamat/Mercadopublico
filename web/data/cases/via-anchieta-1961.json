@@ -76,5 +76,18 @@
   "source_en": "SBEDV, Bulletin no. 22-23 (1961), p. 11, on the Correio Paulistano of June 7, 1961",
   "url": "https://files.afu.se/Downloads/Magazines/Brazil/SBEDV/SBEDV%20-%20No%20022-23%20-%201961.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/via-anchieta-1961-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La luz junto al árbol, vista desde la Vía Anchieta",
+   "title_en": "Recreation · The light beside the tree, seen from the Via Anchieta",
+   "description": "Sigue lo que contaron los policías; el paisaje es imaginario.",
+   "description_en": "Follows what the police officers described; the landscape is imaginary.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
 }

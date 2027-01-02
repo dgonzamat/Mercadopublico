@@ -89,5 +89,20 @@
   "source_en": "Fontes to Mebane (1958), Journal of UFO History · CRIFO Orbit, case 59 · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/paraiba-do-sul-1954-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La formación de quince objetos bajo el avión de la Nacional",
+   "title_en": "Recreation · The formation of fifteen objects below the Nacional airliner",
+   "description": "El avión sale de una foto de un DC-3 sobre Estocolmo en 1989; la fuente solo dice que era un Douglas. Las distancias están reducidas para que quepa la formación.",
+   "description_en": "The plane comes from a photo of a DC-3 over Stockholm in 1989; the source says only that it was a Douglas. Distances are shortened so that the formation fits.",
+   "source": "Dibujo de UAP Codex a partir de una foto de Towpilot, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by Towpilot, Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3,_SE-CFP.jpg"
+  }
+ ]
 }

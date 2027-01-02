@@ -82,5 +82,20 @@
   "source_en": "Gross, UFOs: A History, 1956: May-July, p. 97 · NICAP · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/roosevelt-rio-1956-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · Los dos objetos que Leon Treadwell dijo haber visto desde el Roosevelt",
+   "title_en": "Recreation · The two objects Leon Treadwell said he saw from the Roosevelt",
+   "description": "El buque sale de una foto del 6 de junio de 1956 en Estados Unidos, siete semanas antes; los objetos y la bola de fuego siguen la carta de Treadwell de 1992.",
+   "description_en": "The ship comes from a photo taken on June 6, 1956, in the United States, seven weeks earlier; the objects and the fireball follow Treadwell's 1992 letter.",
+   "source": "Dibujo de UAP Codex a partir de una foto de U.S. Navy Bureau of Ships, Wikimedia Commons",
+   "source_en": "UAP Codex drawing based on a photo by U.S. Navy Bureau of Ships, Wikimedia Commons",
+   "license": "Dominio público",
+   "fallbackUrl": "https://commons.wikimedia.org/wiki/File:USS_Franklin_D._Roosevelt_(CVA-42)_in_June_1956.jpg"
+  }
+ ]
 }

@@ -82,5 +82,18 @@
   "source_en": "Galíndez, Flying Saucer Review 14/2 (1968), p. 22 · APRO Bulletin (Jul-Aug 1967) · AARO, Fiscal Year 2024 Consolidated Annual Report on UAP (November 14, 2024), p. 3, base rate",
   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/naviero-1967-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · El cuerpo luminoso junto al carguero Naviero",
+   "title_en": "Recreation · The glowing body beside the freighter Naviero",
+   "description": "Sigue el relato del capitán Ardanza; el carguero es un buque de tipo Liberty simplificado.",
+   "description_en": "Follows Captain Ardanza's account; the freighter is a simplified Liberty-type ship.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
 }

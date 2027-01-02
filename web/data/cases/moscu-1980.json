@@ -84,5 +84,18 @@
   "source_en": "Oberg, Fate (January 1983) · GCAT, 1980-050",
   "url": "https://debunker.com/texts/giant_ufo.html"
  },
- "evidenceReviewed": "2027-01-02"
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "src": "/pursue/moscu-1980-recreacion.webp",
+   "type": "image",
+   "role": "contexto",
+   "title": "Recreación · La media luna rojiza sobre los edificios de Moscú",
+   "title_en": "Recreation · The reddish crescent over the apartment blocks of Moscow",
+   "description": "Sigue la descripción de los testigos; los edificios son imaginarios.",
+   "description_en": "Follows the witnesses' description; the buildings are imaginary.",
+   "source": "Dibujo de UAP Codex",
+   "source_en": "UAP Codex drawing"
+  }
+ ]
 }
