@@ -1,0 +1,103 @@
+{
+  "id": "ramstein-1962",
+  "num": 1117,
+  "name": "Ramstein · un piloto de F-105 se cruza con un objeto plateado",
+  "name_en": "Ramstein · an F-105 pilot crosses paths with a silver object",
+  "seoTitle": "Ramstein 1962: el objeto plateado que vio un piloto de F-105",
+  "seoTitle_en": "Ramstein 1962: the silver object seen by an F-105 pilot",
+  "seoDescription": "El 26 de marzo de 1962, el capitán Lowery se cruzó cerca de Ramstein con un objeto plateado del tamaño de un misil. Blue Book lo dejó como no identificado.",
+  "seoDescription_en": "On March 26, 1962, Captain Lowery crossed paths near Ramstein with a silver object the size of a missile. Blue Book left it as unidentified.",
+  "year_start": 1962,
+  "country": "DE",
+  "country_name": "Alemania",
+  "flag": "🇩🇪",
+  "location": {
+    "lat": 49.7,
+    "lng": 7.83,
+    "place": "Cerca de la base aérea de Ramstein, Alemania",
+    "place_en": "Near Ramstein Air Base, Germany",
+    "precision": "approx"
+  },
+  "tier": "A",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "aeronave",
+  "posterior": {
+    "mundano_natural": 0.82,
+    "humana_clasificada": 0.05,
+    "adversaria": 0.02,
+    "nohumano_encubierto": 0.01,
+    "nohumano_abierto": 0.01,
+    "indet": 0.09
+  },
+  "probability": 11,
+  "summary": "A primera hora de la tarde del 26 de marzo de 1962, el capitán John M. Lowery volaba un caza F-105 cerca de la base de Ramstein cuando un objeto plateado del tamaño de un misil pequeño pasó en sentido contrario, más abajo. Lo vio entre cinco y ocho segundos. Su unidad envió el parte en pocas horas. El Proyecto Blue Book pensó en un blanco remolcado de los que se usan para practicar tiro, pero no consta que se comprobara y el caso quedó como no identificado.",
+  "summary_en": "In the early afternoon of March 26, 1962, Captain John M. Lowery was flying an F-105 fighter near Ramstein Air Base when a silver object the size of a small missile passed below him in the opposite direction. He had it in view for five to eight seconds. His unit sent in the report within hours. Project Blue Book thought of a towed target of the kind used for gunnery practice, but there is no record that anyone checked, and the case was left as unidentified.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "El capitán John M. Lowery pertenecía al Ala de Caza Táctica 36 de la Fuerza Aérea de Estados Unidos, con base en Bitburg, en el oeste de Alemania. El 26 de marzo de 1962, a las 13:35 hora local, volaba en un F-105D a 35.000 pies (10.700 metros), hacia el oeste-noroeste, a 0,93 veces la velocidad del sonido. El cielo estaba despejado a su altura y había una capa continua de nubes por debajo, con techo a 25.000 pies.\n\nAlgo brilló adelante y a la derecha. Fueron dos destellos del Sol sobre lo que le pareció una aleta vertical, en un objeto que venía en sentido contrario. Según el parte, al acercarse recordaba a un caza pequeño de ala en delta. Cuando lo tuvo justo al costado, parecía más bien un misil Sidewinder: el tercio delantero era oscuro, como un hocico, y los otros dos tercios tenían superficies aerodinámicas. Al alejarse le dio la impresión de convertirse en un «dart target», un blanco con forma de dardo que los aviones remolcaban para practicar tiro.\n\nEl objeto era plateado y del tamaño de ese misil, de unos tres metros. Volaba recto y nivelado a unos 31.000 pies, más de un kilómetro por debajo del caza, hacia el este-sureste. Lowery no vio llama ni estela. Calculó la velocidad en 2,7 veces la del sonido. Entre cinco y ocho segundos después lo había perdido de vista.\n\nLa oficina de inteligencia del ala envió el mensaje ese mismo día, a las 17:00 hora local. Describe al testigo como fiable y da por desconocido el tráfico aéreo de la zona. No menciona ningún radar. El oficial de inteligencia que figura al final, el mayor W. D. Brown, no propuso ninguna causa: escribió solo «sin comentarios».",
+  "whatHappened_en": "Captain John M. Lowery belonged to the U.S. Air Force's 36th Tactical Fighter Wing, based at Bitburg in western Germany. At 1:35 p.m. local time on March 26, 1962, he was flying an F-105D at 35,000 feet (10,700 meters), heading west-northwest at 0.93 times the speed of sound. The sky was clear at his height, with an unbroken layer of cloud below that topped out at 25,000 feet.\n\nSomething flashed ahead and to the right. It was the Sun glinting twice off what looked to him like a vertical fin, on an object coming the other way. According to the report, as it drew closer it resembled a small delta-wing fighter. When it was directly abeam, it looked more like a Sidewinder missile: the front third was dark, like a snout, and the other two thirds had aerodynamic surfaces. As it moved away, it gave him the impression of turning into a \"dart target,\" a dart-shaped target that aircraft towed for gunnery practice.\n\nThe object was silver and the size of that missile, which is about three meters long. It flew straight and level at about 31,000 feet, more than a kilometer below the fighter, toward the east-southeast. Lowery saw no flame or trail. He estimated its speed at 2.7 times that of sound. Five to eight seconds later he had lost sight of it.\n\nThe wing's intelligence office sent the message that same day, at 5 p.m. local time. It describes the witness as reliable and gives the air traffic in the area as unknown. It does not mention radar at all. The intelligence officer named at the end, Major W. D. Brown, proposed no cause: he wrote only \"no comment.\"",
+  "whyMatters": "Blue Book, el proyecto de la Fuerza Aérea que investigaba estos avisos, dejó en blanco la respuesta. La tarjeta que resume el caso descarta un misil perdido: según su razonamiento, uno guiado por radar o por calor pasó lo bastante cerca como para desviarse hacia el caza. Añade que el piloto conocía bien los aviones y debía conocer los modelos sin tripulación en uso. Después dice que es «muy posible» que fuera un blanco de tipo dardo, añade que eso debió comprobarse en la base que envió el parte y termina: «No se llegó a ninguna conclusión y el caso figura como no identificado».\n\nLa explicación del blanco remolcado tiene a favor la forma, que al propio Lowery le recordó a un dardo cuando el objeto se alejaba; el tamaño lo comparó con el de un misil. En contra está que el mensaje habla de un solo objeto, sin avión que lo llevara. Un blanco suelto no necesita remolque, pero caería, y este volaba recto y nivelado. La velocidad estimada es una objeción más débil: el mensaje no dice a qué distancia pasó el objeto, y sin ese dato es una impresión. Como los dos se cruzaban, además, el propio caza sumaba casi una vez la velocidad del sonido al movimiento aparente.\n\nLa luz ayuda a entender el relato. A esa hora el Sol estaba al sur, a unos 41 grados de altura, justo a la espalda del piloto cuando miró al costado derecho, según un cálculo hecho para este caso con la hora y las coordenadas del mensaje. El objeto estaba entonces iluminado de frente. Eso concuerda con lo que dice el parte, que en ese momento lo vio con el Sol a la espalda. El cambio de luz pudo influir en que la forma le pareciera otra.\n\nEl parte tiene una ventaja poco común: se escribió en horas, pasó por un oficial de inteligencia y recoge las dudas del testigo sobre la forma en vez de elegir una. Su límite es que nadie más vio el objeto y que los datos que habrían servido para resolverlo, los vuelos de tiro de ese día y el registro del radar, no están en el expediente.\n\nLa tarjeta no coincide en todo con el mensaje enviado ese día: da al caza un rumbo sureste y al objeto una velocidad de dos veces la del sonido.",
+  "whyMatters_en": "Blue Book, the Air Force project that investigated these reports, left the answer blank. The card that sums up the case rules out a stray missile: by its reasoning, a radar-guided or heat-seeking one was close enough to veer toward the fighter. It adds that the pilot was familiar with aircraft and should have known the drones then in use. It then says it is \"quite possible\" that the object was a dart-type target, adds that this should have been checked at the base that sent the report, and ends: \"No conclusion reached and case is listed as Unidentified.\"\n\nIn favor of the towed-target explanation is the shape, which reminded Lowery himself of a dart as the object moved away; for size he compared it to a missile. Against it, the message speaks of a single object, with no aircraft towing it. A target that has come loose needs no tow, but it would fall, and this one flew straight and level. The estimated speed is a weaker objection: the message does not say how far away the object passed, and without that figure it is an impression. Because the two were crossing, moreover, the fighter itself added almost the speed of sound to the apparent motion.\n\nThe light helps make sense of the account. At that hour the Sun was in the south, about 41 degrees high, directly behind the pilot as he looked out to his right, by a calculation made for this case from the time and coordinates in the message. The object was then fully lit from the front. That agrees with the report, which says he then saw it with the Sun at his back. The change in lighting may have played a part in why the shape looked different to him.\n\nThe message has an uncommon advantage: it was written within hours, went through an intelligence officer, and records the witness's doubts about the shape instead of choosing one. Its limit is that nobody else saw the object, and that the data that could have settled the matter, that day's gunnery flights and the radar record, are not in the file.\n\nThe card does not match the message sent that day on every point: it gives the fighter a southeasterly heading and the object a speed of twice that of sound.",
+  "evidence": [
+    "Mensaje del Ala de Caza Táctica 36, 26 de marzo de 1962, 16:00 GMT: objeto plateado del tamaño de un misil GAR-8, a 31.000 pies, visto de cinco a ocho segundos; velocidad estimada, 2,7 veces la del sonido.",
+    "Avión del testigo: F-105D número 60-492, a 35.000 pies y rumbo 290 grados. Posición: 49° 42′ N, 7° 50′ E.",
+    "El mensaje dice que el objeto parecía cambiar de forma según el ángulo: caza en delta, misil Sidewinder y blanco con forma de dardo.",
+    "Tarjeta de Blue Book: descarta un misil, considera «muy posible» un blanco de tipo dardo, dice que eso debió comprobarse en la base y deja el caso sin conclusión, como no identificado.",
+    "El mensaje no menciona ningún radar y da por desconocido el tráfico aéreo de la zona."
+  ],
+  "evidence_en": [
+    "Message from the 36th Tactical Fighter Wing, March 26, 1962, 16:00 GMT: a silver object the size of a GAR-8 missile, at 31,000 feet, in view for five to eight seconds; estimated speed, 2.7 times that of sound.",
+    "The witness's aircraft: F-105D number 60-492, at 35,000 feet on a heading of 290 degrees. Position: 49° 42′ N, 7° 50′ E.",
+    "The message says the object seemed to change shape with the viewing angle: delta-wing fighter, Sidewinder missile and dart target.",
+    "Blue Book card: it rules out a missile, calls a dart-type target \"quite possible,\" says this should have been checked at the base, and leaves the case without a conclusion, as unidentified.",
+    "The message does not mention radar and gives the air traffic in the area as unknown."
+  ],
+  "sources": [
+    {
+      "name": "Proyecto Blue Book — expediente 1962-03-8646350, «Ramstein AB, Germany» (4 págs.), espejo en archive.org",
+      "name_en": "Project Blue Book — file 1962-03-8646350, \"Ramstein AB, Germany\" (4 pp.), archive.org mirror",
+      "url": "https://archive.org/download/1962-03-8646350-RamsteinABGermany/1962-03-8646350-RamsteinABGermany.pdf"
+    },
+    {
+      "name": "NICAP — índice del caso Ramstein, 26 de marzo de 1962",
+      "name_en": "NICAP — Ramstein case directory, March 26, 1962",
+      "url": "http://www.nicap.org/620326ramstein_dir.htm"
+    }
+  ],
+  "classBasis": {
+    "es": "La tarjeta de Blue Book considera «muy posible» que fuera un blanco con forma de dardo para prácticas de tiro. Añade que debió comprobarse en la base; el caso quedó sin conclusión, como no identificado. La velocidad que estimó el piloto no encaja con un blanco remolcado.",
+    "en": "The Blue Book card calls it \"quite possible\" that the object was a dart-shaped gunnery target. It adds that this should have been checked at the base; the case was left without a conclusion, as unidentified. The speed the pilot estimated does not fit a towed target.",
+    "source": "Proyecto Blue Book — expediente 1962-03-8646350, «Ramstein AB, Germany» (4 págs.), espejo en archive.org",
+    "source_en": "Project Blue Book — file 1962-03-8646350, \"Ramstein AB, Germany\" (4 pp.), archive.org mirror",
+    "url": "https://archive.org/download/1962-03-8646350-RamsteinABGermany/1962-03-8646350-RamsteinABGermany.pdf"
+  },
+  "evidenceReviewed": "2027-01-02",
+  "documents": [
+    {
+      "src": "/pursue/ramstein-1962-portada.jpg",
+      "type": "image",
+      "role": "documento",
+      "lead": true,
+      "title": "La descripción del objeto en el mensaje del 26 de marzo (en inglés)",
+      "title_en": "The description of the object in the March 26 message",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/1962-03-8646350-RamsteinABGermany/1962-03-8646350-RamsteinABGermany.pdf"
+    },
+    {
+      "src": "/pursue/blue-book-ramstein-1962.pdf",
+      "type": "pdf",
+      "role": "documento",
+      "title": "Expediente de Blue Book sobre Ramstein (en inglés)",
+      "title_en": "Blue Book file on Ramstein",
+      "description": "Cuatro páginas: la tarjeta con la conclusión y el mensaje que envió la unidad del piloto el mismo día.",
+      "description_en": "Four pages: the card with the conclusion and the message the pilot's unit sent the same day.",
+      "source": "Proyecto Blue Book (NARA), vía archive.org",
+      "source_en": "Project Blue Book (NARA), via archive.org",
+      "license": "Dominio público · obra del Gobierno de EE. UU.",
+      "fallbackUrl": "https://archive.org/download/1962-03-8646350-RamsteinABGermany/1962-03-8646350-RamsteinABGermany.pdf"
+    }
+  ]
+}

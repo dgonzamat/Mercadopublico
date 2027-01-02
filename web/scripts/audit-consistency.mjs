@@ -518,6 +518,10 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "essen-1943": "el relato está en revistas de BUFORA y del ACUFO, con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
+  "gesten-1957": "el dibujo y el relato están en revistas con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
+  "matosinhos-1965": "las fuentes son prensa y revistas con derechos; no se conoce foto del objeto (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
+  "backsjon-1999": "las fotos de la búsqueda y los dibujos de los testigos son de UFO-Sverige o de prensa, con derechos (docs/registros.md, Alemania, Escandinavia y Portugal, 2 ene 2027)",
   "nemuro-radar-1978": "la única fuente es una nota de IUR, con derechos y sin imagen; no se conoce foto de la pantalla (docs/registros.md, Asia y Yemen, 2 ene 2027)",
   "korat-1954": "el relato está en un boletín privado de 1955, sin licencia comprobada y sin imagen (docs/registros.md, Asia y Yemen, 2 ene 2027)",
   "al-mukalla-1974": "la única fuente es la traducción de FSR, con derechos; no se conoce foto del lugar ni de las huellas (docs/registros.md, Asia y Yemen, 2 ene 2027)",

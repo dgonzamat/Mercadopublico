@@ -400,6 +400,16 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **En reserva por falta de fuentes**: Islandia, 18 dic 1976 (E6770), un párrafo en *International UFO Reporter* de marzo de 1977: el radar de un avión de Flugfélag Íslands capta un eco sobre Mælifell, sin contacto visual. El original es la contraportada de *Morgunblaðið* del 23 dic 1976, «Glófaxi mætti furðuhlut á 8000 km hraða yfir landinu», en timarit.is, que pide una comprobación de navegador y no abre desde la nube. Las velocidades no coinciden (3.600 millas por hora frente a 8.000 km/h). Con esa página leída se puede redactar.
 - **Búsquedas sin resultado**: texto completo de archive.org para Salomón e Illimani 1973, Maiquetía 1976 y Chortiatis 1981; no aparecen los originales de *La Nueva Provincia*, *El Nacional*, *Mesimvrini* ni *Vradyni*.
 - **Lago Qarun 1977**: el catálogo GCAT no anota ninguna caída la noche del 8 al 9 de marzo; las tres del 7 de marzo (1976-044A, 1973-013B y 1969-045B) no encajan por fecha ni por rumbo.
+### Registro (NO re-buscar) · visuales y fuentes de Alemania, Escandinavia y Portugal de la cronología de Eberhart (2 ene 2027)
+
+- **Con documento propio**: `haselbach-1950`, `bergen-1959` y `norrtalje-1960` (notas de prensa traducidas por la CIA) y `ramstein-1962` (expediente de Blue Book, en gris). En archive.org están en la colección `CIAUFO`.
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `essen-1943`, `gesten-1957`, `matosinhos-1965` y `backsjon-1999`. Lo que existe son revistas, prensa y fotos de UFO-Sverige con derechos.
+- **Essen 1943**: la cronología da el 26 de mayo; la única incursión sobre Essen de esos días es la del 27 al 28. El avión y la tripulación no se identificaron con un registro del escuadrón.
+- **Matosinhos 1965**: la cronología y las revistas dan el 12 de julio, pero la prensa de ese mismo día ya lo contaba; es el 10. Los relojes detenidos pertenecen a otro caso, el de la isla de Santa María (Azores), del 9 de julio. No se vieron los originales del *Diário Popular* ni de *O Século*.
+- **Norrtälje 1960**: no se vio el original del *Dagens Nyheter* del 8 de marzo ni se conocen los negativos de Jansson; la foto que publicó el diario solo se conoce descrita.
+- **Bergen 1959**: no se vio el original del *Aftenposten* del 16 de marzo; la traducción de la CIA es completa.
+- **Haselbach 1950**: no se conoce copia de la declaración jurada de Linke; el expediente de Blue Book ya no la tenía en 1980.
+
 ### Registro (NO re-buscar) · visuales y fuentes de Europa y Turquía de la cronología de Eberhart (2 ene 2027)
 
 - **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `checoslovaquia-aerodromo-1959`, `lisboa-tap-1976`, `maastricht-swissair-1977`, `elmas-1977` y `san-benedetto-1978`. Lo que existe tiene derechos: el dibujo de los pilotos de la TAP (Douwe J. Bosga, en el blog de FOTOCAT) y las fotos del *Notiziario UFO*.

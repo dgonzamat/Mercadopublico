@@ -1,8 +1,8 @@
 id,pais,prioridad_en_el_pais,tanda,fecha,lugar,pagina_pdf,fuente,enlace,estado,ficha_relacionada,nota
 E3284,Afganistán,1,6,24 ene 1956,"Takala, Baghlan",378,Blue Book,https://archive.org/details/1956-01-7340421-Afghanistan/page/n2/mode/1up,con ficha,takala-1956,tanda Asia y Yemen
-E1958,Alemania,1,8,17 jun 1950,"Haselbach, Turingia",224,Journal of UFO History,https://files.afu.se/Downloads/Magazines/United%20States/Journal%20of%20UFO%20History%20%28Richard%20Hall%29/Journal%20of%20UFO%20History%20-%20Vol%202%20No%203.pdf,sin ficha,,
-E872,Alemania,2,8,26 may 1943,Cerca de Essen,108,BUFORA,https://www.bufora.org.uk/_files/ugd/4719c2_2550d9d953ee4167b9a7d714644511db.pdf,sin ficha,,
-E4429,Alemania,3,8,26 mar 1962,Base de Ramstein,518,"documento oficial, Black Vault",https://www.theblackvault.com/documentarchive/project-blue-book-ramstein-air-force-base-ufo-encounter-march-26-1962-unidentified/,sin ficha,,
+E1958,Alemania,1,8,17 jun 1950,"Haselbach, Turingia",224,Journal of UFO History,https://files.afu.se/Downloads/Magazines/United%20States/Journal%20of%20UFO%20History%20%28Richard%20Hall%29/Journal%20of%20UFO%20History%20-%20Vol%202%20No%203.pdf,con ficha,haselbach-1950,tanda 8
+E872,Alemania,2,8,26 may 1943,Cerca de Essen,108,BUFORA,https://www.bufora.org.uk/_files/ugd/4719c2_2550d9d953ee4167b9a7d714644511db.pdf,con ficha,essen-1943,tanda 8; la incursión fue la noche del 27 al 28 de mayo
+E4429,Alemania,3,8,26 mar 1962,Base de Ramstein,518,"documento oficial, Black Vault",https://www.theblackvault.com/documentarchive/project-blue-book-ramstein-air-force-base-ufo-encounter-march-26-1962-unidentified/,con ficha,ramstein-1962,tanda 8
 E525,Alemania,4,,13 mar 1913,lugar sin extraer,69,airminded.org,https://airminded.org/2013/03/14/friday-14-march-1913/,sin ficha,,
 E5179,Alemania,5,,26 ene 1967,"Heidelberg, Germany",619,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201967%2005%2000%20-%20May-June.pdf,sin ficha,,
 E7936,Alemania,6,,26–27 abr 1983,the Nuremberg Observatory,977,JUFOF,https://files.afu.se/Downloads/Magazines/Germany/JUFOF%20%28GEP%29/JUFOF%20-%20Issue%20027%20-%201983%2003.pdf,sin ficha,,
@@ -333,7 +333,7 @@ E2313,Corea del Sur,2,6,6 jun 1952,"Base de Kimpo, Seúl",265,documentos en NICA
 E384,Costa de Marfil,1,,28 oct 1902,the North Atlantic,52,paperspast.natlib.govt.nz,https://paperspast.natlib.govt.nz/newspapers/ST19030107.2.35,sin ficha,,
 E7008,Costa Rica,1,,20 oct 1977,"San José, Costa Rica",861,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%202%20No.%2012%20Dec.%201977.pdf,sin ficha,,
 E3973,Cuba,1,,sep o oct 1958,"Guantanamo Bay Naval Base, Cuba",466,documentos en NICAP,https://www.nicap.org/reports/58XXXXacc_fdr_rep.htm,sin ficha,,
-E3806,Dinamarca,1,8,21 nov 1957,Gesten,446,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/29.FSR.pdf,sin ficha,,
+E3806,Dinamarca,1,8,21 nov 1957,Gesten,446,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/29.FSR.pdf,con ficha,gesten-1957,tanda 8
 E6672,Dinamarca,2,,21 jun 1976,"Ringsted, Zealand, Denmark",821,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2034%20No.%201.pdf,sin ficha,,
 E6494,Dinamarca,3,,19 feb 1975,lugar sin extraer,796,MUFON UFO Journal,https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1976_08.pdf,sin ficha,,
 E8791,Dinamarca,5,,29 sep 1995,lugar sin extraer,1089,UFO Investigator,https://files.afu.se/Downloads/Magazines/Denmark/UFO%20Nyt%20%28SUFOI%29/1996/UFO%20Nyt%20-%20No%201%201996.pdf,sin ficha,,
@@ -499,7 +499,7 @@ E7151,México,6,,15 may 1978,lugar sin extraer,879,IUR,https://cufos.org/PDFs/IU
 E9194,México,7,,28 ago 2004,"Tapachula, Chiapas, Mexico",1138,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2029%20No.%201%20Spring%202004.pdf,sin ficha,,
 E1012,Micronesia,1,,3 may 1945,Micronesia,122,United States,https://files.afu.se/Downloads/Magazines/0%20-%20Articles/United%20States/American%20Legion/1945%2012%2000_American%20Legion_Chamberlin.pdf,sin ficha,,
 E7797,Nepal,1,,26 sep 1981,the Himalayas,961,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%207%20No.%201%20Jan.%201982.pdf,sin ficha,,
-E4048,Noruega,1,8,12 mar 1959,Bergen,475,archivos de la CIA,https://archive.org/download/CIAUFO/UfosObservedOverNorwayDoc_0005516086.pdf,sin ficha,,
+E4048,Noruega,1,8,12 mar 1959,Bergen,475,archivos de la CIA,https://archive.org/download/CIAUFO/UfosObservedOverNorwayDoc_0005516086.pdf,con ficha,bergen-1959,tanda 8
 E3028,Noruega,3,,30 jun 1954,lugar sin extraer,350,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/6.FSR.pdf,sin ficha,,
 E7023,Noruega,4,,1 nov 1977,"Nybygda, Ringerike, Norway",862,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201977%2012%2000%20-%20Vol%2026%20No%206.pdf,sin ficha,,
 E5933,Noruega,5,,29 oct 1970,"Helleland, Rogaland, Norway",716,Scandinavian Newsletter,https://files.afu.se/Downloads/Magazines/Sweden/Scandinavian%20Newsletter%20%28Anders%20Liljegren%29/Scandinavian%20Newsletter%20-%20No%201-2%20-%201971.pdf,sin ficha,,
@@ -552,7 +552,7 @@ E10429,Polonia,3,,finales sep 2025,NATO Falcon Autumn,1303,united24media.com,htt
 E7489,Polonia,4,,5 sep 1979,"Sztum, Poland",921,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/151.FSR.pdf,sin ficha,,
 E6814,Polonia,5,,2 feb 1977,"Gostyń, Poland",838,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%202%20No.%209%20Sept.%201977.pdf,sin ficha,,
 E6729,Portugal,1,5,19 sep 1976,Aeropuerto de Lisboa,828,"prensa, UFO Newsclipping Service",https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201976%2011-12%20-%20no%2091-92.pdf,con ficha,lisboa-tap-1976,"Europa y Turquía, 2 ene 2027"
-E4823,Portugal,2,8,12 jul 1965,Portugal,570,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201965%2009%2000%20-%20September-October.pdf,sin ficha,,
+E4823,Portugal,2,8,12 jul 1965,Portugal,570,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201965%2009%2000%20-%20September-October.pdf,con ficha,matosinhos-1965,"tanda 8; la prensa de la época lleva al 10 de julio, no al 12; los relojes detenidos son del caso de las Azores"
 E7896,Portugal,3,,2 nov 1982,"Serra de Montejunto and Torres Vedras, Portugal",972,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2033%20No.%203.pdf,dudoso,,descartado el 4 dic 2026 por falta de fuente; la cronología aporta una
 E6337,Portugal,4,,26 ene 1974,"Lisbon, Portugal",773,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201974%2003%2000%20-%20March-April.pdf,sin ficha,,
 E4821,Portugal,5,,9 jul 1965,Santa Maria Island,570,APRO Bulletin,https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201965%2009%2000%20-%20September-October.pdf,sin ficha,,
@@ -722,8 +722,8 @@ E8768,Sudáfrica,9,,10 abr 1995,"Merweville, South Africa",1085,Afrinews,https:/
 E6066,Sudáfrica,10,,11 jul 1972,"Cyrildene, Johannesburg, South Africa",734,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/106.FSR.pdf,sin ficha,,
 E4618,Sudáfrica,11,,14 dic 1963,"Parys, South Africa",541,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/59.FSR.pdf,sin ficha,,
 E6391,Sudáfrica,12,,14 jun 1974,"Hattingspruit, KwaZulu-Natal, South Africa",780,MUFON UFO Journal,https://archive.org/download/MUFON_UFO_Journal_-_Skylook/1974_09.pdf,sin ficha,,
-E4189,Suecia,1,8,6 mar 1960,Norrtälje,491,Weltraumbote,https://files.afu.se/Downloads/Magazines/Switzerland/Weltraumbote/Weltraumbote%20-%20No%2060-61%20-%201961.pdf,sin ficha,,
-E9015,Suecia,2,8,27 jul 1999,"Lago Backsjön, Värmland",1118,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2025%20No.%203%20Fall%202000.pdf,sin ficha,,
+E4189,Suecia,1,8,6 mar 1960,Norrtälje,491,Weltraumbote,https://files.afu.se/Downloads/Magazines/Switzerland/Weltraumbote/Weltraumbote%20-%20No%2060-61%20-%201961.pdf,con ficha,norrtalje-1960,tanda 8
+E9015,Suecia,2,8,27 jul 1999,"Lago Backsjön, Värmland",1118,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2025%20No.%203%20Fall%202000.pdf,con ficha,backsjon-1999,tanda 8
 E9023,Suecia,3,,11 nov 1999,"Tomelilla, Skåne, Sweden",1119,IUR,https://cufos.org/PDFs/IUR%20issues/IUR%20Vol.%2025%20No.%203%20Fall%202000.pdf,sin ficha,,
 E9873,Suecia,4,,17 ene 2022,"Forsmark, Sweden",1226,bbc.com,https://www.bbc.com/news/world-europe-60035446,sin ficha,,
 E5896,Suecia,5,,29–30 abr 1970,"Lake Anten, Västra Götaland, Sweden",711,Flying Saucer Review,https://archive.org/download/the-flying-saucer-review-ultimate-collection/96.FSR.pdf,sin ficha,,
