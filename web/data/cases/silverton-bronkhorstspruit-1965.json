@@ -1,0 +1,111 @@
+{
+  "id": "silverton-bronkhorstspruit-1965",
+  "num": 1140,
+  "name": "Silverton · dos policías ven arder la ruta bajo un objeto",
+  "name_en": "Silverton · two policemen see the road burn under an object",
+  "seoTitle": "Silverton 1965: dos policías y el asfalto quemado",
+  "seoTitle_en": "Silverton 1965: two policemen and the burnt asphalt",
+  "seoDescription": "En septiembre de 1965, dos policías sudafricanos contaron que un objeto despegó de la ruta entre llamas. Los científicos hablaron de gasolina.",
+  "seoDescription_en": "In September 1965, two South African policemen said an object took off from the road amid flames. Scientists pointed to gasoline.",
+  "year_start": 1965,
+  "country": "ZA",
+  "country_name": "Sudáfrica",
+  "flag": "🇿🇦",
+  "location": {
+    "lat": -25.735,
+    "lng": 28.35,
+    "place": "Ruta Pretoria–Bronkhorstspruit, cerca de Silverton",
+    "place_en": "Pretoria–Bronkhorstspruit road, near Silverton",
+    "precision": "approx"
+  },
+  "tier": "B",
+  "epistemicStatus": "documented",
+  "mundanoType": "misid",
+  "misidSubtype": "luces_tierra",
+  "posterior": {
+    "mundano_natural": 0.68,
+    "humana_clasificada": 0.02,
+    "adversaria": 0.01,
+    "nohumano_encubierto": 0.02,
+    "nohumano_abierto": 0.05,
+    "indet": 0.22
+  },
+  "probability": 29,
+  "summary": "Poco después de la medianoche del 16 de septiembre de 1965, los agentes John Lockem y Koos de Klerk volvían en patrulla a Silverton, cerca de Pretoria, cuando vieron la ruta en llamas. Dijeron que en medio había un objeto de color cobre, con forma de trompo y unos nueve metros de ancho, que se elevó a una velocidad tremenda. Quedó un parche de asfalto quemado de casi dos metros. Los científicos que lo examinaron ese día creyeron lo más probable que alguien hubiera derramado gasolina. Los policías lo negaron.",
+  "summary_en": "Shortly after midnight on September 16, 1965, Constables John Lockem and Koos de Klerk were driving back to Silverton, near Pretoria, when they saw the road on fire. They said that in the middle stood a copper-colored object, shaped like a top and about 30 feet wide, which rose at tremendous speed. It left a patch of burnt asphalt some six feet across. The scientists who examined it that day thought it most likely that someone had poured gasoline on the road. The policemen denied it.",
+  "patterns": [],
+  "category": "incident",
+  "whatHappened": "John Lockem y Koos de Klerk eran agentes de la comisaría de Silverton, en las afueras de Pretoria. La noche del miércoles 15 de septiembre de 1965 fueron a una granja por una investigación. Una llamada de la comisaría los hizo volver. Tomaron la ruta nacional que une Bronkhorstspruit con Pretoria, la misma por la que habían pasado unos cinco minutos antes.\n\nYa era jueves cuando, a unos cinco kilómetros de Silverton, «de repente vimos un mar de llamas en el centro de la ruta», contó Lockem. Frenaron. Durante unos diez segundos, a la luz del fuego y de sus propios faros, vieron un objeto que ocupaba toda la calzada.\n\nBrillaba con un tono cobrizo. De Klerk dijo que tenía la forma típica de un platillo y que se parecía a un trompo gigante. Calcularon unos nueve metros de diámetro. No distinguieron ventanas ni señales de vida. Luego subió, «más rápido que nada que haya visto en mi vida», según Lockem, y se perdió hacia el noroeste. En el aire le vieron salir fuego por dos aberturas de la parte inferior. No oyeron ningún ruido.\n\nEl asfalto siguió ardiendo, con llamas de casi un metro. Los dos se quedaron mirando, aturdidos. «Siempre pensé que los informes de platillos voladores eran tonterías, pero después de esto seré el primero en reconocer que son reales», dijo Lockem, que dibujó un trompo para el diario Die Vaderland.\n\nVolvieron temprano por la mañana. Solo quedaba una mancha negra de unos dos metros en medio de la ruta. La pintura de la línea central estaba carbonizada, y un periodista soltó piedras del asfalto con los dedos.\n\nEl teniente coronel J. B. Britz, jefe de policía del distrito, calificó lo ocurrido de «muy misterioso». Tres científicos del CSIR, el consejo de investigación del Gobierno, tomaron muestras ese mismo jueves. Cientos de autos se detuvieron a mirar y hubo atascos.",
+  "whatHappened_en": "John Lockem and Koos de Klerk were constables at the police station in Silverton, on the outskirts of Pretoria. On the night of Wednesday, September 15, 1965, they went to a farm on an investigation. A call from the station summoned them back. They took the national road that links Bronkhorstspruit with Pretoria, the same one they had driven along about five minutes earlier.\n\nIt was already Thursday when, about three miles from Silverton, \"we all of a sudden saw a sea of flame in the centre of the tar road ahead of us,\" Lockem said. They stopped. For about ten seconds, by the light of the fire and of their own headlights, they saw an object that blocked the whole road.\n\nIt had a coppery shine. De Klerk said it was typically saucer-shaped and resembled a gigantic spinning top. They put it at about 30 feet in diameter. They made out no portholes and no sign of life. Then it rose, \"faster than I had ever seen in my life,\" according to Lockem, and was lost toward the northwest. Once it was in the air they saw fire pouring from two openings underneath. They heard no sound.\n\nThe asphalt went on burning, with flames three feet high. The two men just stared, stunned. \"I have always considered reports of flying saucers as stuff and nonsense, but after this I shall be the first to acknowledge that these things are real,\" said Lockem, who sketched a top for the newspaper Die Vaderland.\n\nThey went back early in the morning. All that remained was a black patch about six feet across in the middle of the road. The paint of the center line was charred, and a reporter pulled stones out of the asphalt with his fingers.\n\nLieutenant Colonel J. B. Britz, the district police commander, called the incident \"highly mysterious.\" Three scientists from the CSIR, the government research council, took samples that same Thursday. Hundreds of cars stopped for a look and caused traffic jams.",
+  "whyMatters": "El mismo jueves por la noche hubo una respuesta. Douglas Maude, portavoz del CSIR, dijo que los científicos creían más probable que alguien hubiera vertido gasolina u otro líquido parecido en la ruta, por accidente o a propósito. Al encenderse habría formado una bola de fuego que sube de golpe y deja humo y un círculo de asfalto ardiendo.\n\nLa explicación encaja con parte del relato: las llamas a ras de suelo, el ascenso repentino y el silencio. Explica peor que los dos agentes dijeran haber visto el objeto quieto unos diez segundos, a la luz de sus faros. La mancha, en cambio, medía unos dos metros, no los nueve que los agentes atribuían al objeto. Lo que no aparece es quién derramó el combustible ni quién lo encendió en los cinco minutos transcurridos entre los dos pasos de la patrulla.\n\nLos policías se indignaron. Por radio, la noche del jueves, Lockem contó algo que la prensa había omitido: el motor del auto se había apagado al acercarse. Tres semanas después insistían en que no habían alucinado y en que el asfalto no se había quemado con gasolina.\n\nOtros los apoyaron. Un obrero con muchos años en la reparación de caminos provinciales, citado por Die Vaderland, dijo que la gasolina no podía causar tanto daño. Peter Grobler, de Pretoria, escribió al representante de la revista británica Flying Saucer Review que, según alguien presente en la inspección, allí cerca quemaron gasolina sin dañar el firme. Es un dato de segunda mano, sin el nombre de ese testigo ni medidas. No se conoce una publicación del análisis de las muestras, que habría podido decidir la cuestión.\n\nLa noticia tuvo consecuencias. Según la misma revista, la gente de Pretoria llamó durante semanas para avisar de objetos en el cielo. Pero quienes vivían a pocos cientos de metros de la mancha no habían visto ni oído nada parecido a una nave espacial, según el Rand Daily Mail, y los radares de los aeropuertos tampoco registraron nada sospechoso.",
+  "whyMatters_en": "There was an answer that same Thursday night. Douglas Maude, the CSIR spokesman, said the scientists thought it most likely that someone had poured gasoline or a similar liquid on the road, by accident or on purpose. When it ignited it would have formed a fireball that shot upward and left smoke and a circle of burning asphalt.\n\nThe explanation fits part of the account: the flames at ground level, the sudden rise and the silence. It does less to explain why both constables said they saw the object standing still for about ten seconds in their headlights. The patch, however, measured about six feet, not the 30 the constables gave the object. What is missing is who spilled the fuel and who lit it in the five minutes between the patrol's two passes.\n\nThe policemen were angry. On the radio, on Thursday night, Lockem told something the press had left out: the car's engine had stalled as they approached. Three weeks later they still insisted that they had not been hallucinating and that the asphalt had not been charred by gasoline.\n\nOthers supported them. A worker with many years in the provincial roads department, quoted by Die Vaderland, said gasoline could not cause such extensive damage. Peter Grobler, of Pretoria, wrote to the representative of the British magazine Flying Saucer Review that, according to someone present at the inspection, gasoline was burned nearby without harming the road surface. It is a secondhand claim, without that witness's name or any measurements. The analysis of the samples, which might have settled the matter, is not known to have been published.\n\nThe news had consequences. According to the same magazine, people in Pretoria telephoned for weeks to report objects in the sky. But those who lived a few hundred yards from the patch had seen and heard nothing like a spacecraft, according to the Rand Daily Mail, and the airport radars had not recorded anything suspicious either.",
+  "evidence": [
+    "Die Vaderland (Johannesburgo), traducido en Flying Saucer Review: declaraciones de Lockem y De Klerk, dibujo del objeto y fotografía de la mancha. Según el teniente coronel Britz, se hacía una investigación secreta «desde un alto nivel».",
+    "Rand Daily Mail: conclusión del CSIR, con tres científicos en el lugar, entre ellos E. G. Halliday, jefe de la división de contaminación del aire.",
+    "Mancha de unos seis pies (1,8 metros) de diámetro, pintura carbonizada y grava que se soltaba con los dedos.",
+    "APRO Bulletin, enero-febrero de 1966: el pasto de los dos lados de la ruta estaba algo chamuscado, y un técnico de Obras Públicas descartaba la gasolina.",
+    "NICAP, The UFO Investigator, agosto-septiembre de 1965: afirma que la ruta se había hundido, como por un gran peso. Die Vaderland no habla de un hundimiento. Dice que no había otras marcas, que el asfalto derretido las habría borrado y que el calor lo había deformado todo.",
+    "Aviación Civil de Pretoria: los radares de los principales aeropuertos de la zona no informaron de nada sospechoso. La prensa sí recogió otros avisos de esa noche: hacia las doce, varias personas de la zona de Boksburg vieron con binoculares una «bola roja» que iba hacia Pretoria, y a la una otras tres hablaron de una luz intensa y rápida."
+  ],
+  "evidence_en": [
+    "Die Vaderland (Johannesburg), translated in Flying Saucer Review: statements by Lockem and De Klerk, sketch of the object and photograph of the patch. According to Lieutenant Colonel Britz, a secret investigation was being conducted \"from a high level.\"",
+    "Rand Daily Mail: the CSIR's conclusion, with three scientists at the scene, among them E. G. Halliday, head of the air pollution division.",
+    "Patch about six feet (1.8 meters) in diameter, charred paint and gravel that came loose with the fingers.",
+    "APRO Bulletin, January-February 1966: the grass on both sides of the road was slightly scorched, and a Public Works technician ruled out gasoline.",
+    "NICAP, The UFO Investigator, August-September 1965: claims the road had caved in, as if from a heavy weight. Die Vaderland does not speak of a cave-in. It says there were no other marks, that the melted tar would have erased them and that the heat had buckled everything.",
+    "Civil Aviation in Pretoria: radars at the main airports in the area reported nothing suspicious. The press did carry other reports from that night: around midnight, several people in the Boksburg area watched through binoculars a \"red ball\" heading toward Pretoria, and at 1 a.m. three others spoke of a bright, fast light."
+  ],
+  "sources": [
+    {
+      "name": "Flying Saucer Review, noviembre-diciembre de 1965, págs. 9-11",
+      "name_en": "Flying Saucer Review, November-December 1965, pp. 9-11",
+      "url": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/66.FSR.pdf",
+      "note": "Traducción de Die Vaderland y texto del Rand Daily Mail, por Philipp Human.",
+      "note_en": "Translation from Die Vaderland and Rand Daily Mail text, by Philipp Human."
+    },
+    {
+      "name": "Flying Saucer Review, enero-febrero de 1966",
+      "name_en": "Flying Saucer Review, January-February 1966",
+      "url": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/67.FSR.pdf",
+      "note": "Los agentes mantienen su versión en octubre.",
+      "note_en": "The constables stand by their account in October."
+    },
+    {
+      "name": "NICAP, The UFO Investigator, agosto-septiembre de 1965, pág. 5",
+      "name_en": "NICAP, The UFO Investigator, August-September 1965, p. 5",
+      "url": "https://cufos.org/PDFs/UFOI_and_Selected_Documents/UFOI/028%20AUG-SEPT%201965.pdf",
+      "note": "Versión estadounidense del caso.",
+      "note_en": "U.S. version of the case."
+    },
+    {
+      "name": "APRO Bulletin, enero-febrero de 1966, pág. 1",
+      "name_en": "APRO Bulletin, January-February 1966, p. 1",
+      "url": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201966%2001%2000%20-%20January-February.pdf",
+      "note": "Opinión del técnico de Obras Públicas.",
+      "note_en": "Opinion of the Public Works technician."
+    }
+  ],
+  "classBasis": {
+    "es": "El CSIR, tras examinar la ruta con tres científicos, consideró lo más probable que ardiera gasolina derramada, con una bola de fuego que subió de golpe. La causa es discutida. En contra: los dos policías describieron un cuerpo de nueve metros, un obrero de caminos y un técnico negaron que la gasolina hiciera ese daño, y no se conoce el resultado del análisis ni quién la vertió.",
+    "en": "After examining the road with three scientists, the CSIR thought it most likely that spilled gasoline had burned, with a fireball that shot upward. The cause is disputed. Against it: the two policemen described a body 30 feet wide, a road worker and a technician denied that gasoline could do that damage, and neither the result of the analysis nor the identity of whoever poured it is known.",
+    "source": "Rand Daily Mail, 17 de septiembre de 1965, en Flying Saucer Review, nov-dic de 1965, pág. 10",
+    "source_en": "Rand Daily Mail, September 17, 1965, in Flying Saucer Review, Nov-Dec 1965, p. 10",
+    "url": "https://archive.org/download/the-flying-saucer-review-ultimate-collection/66.FSR.pdf"
+  },
+  "evidenceReviewed": "2027-01-02",
+  "documents": [
+    {
+      "src": "/pursue/silverton-bronkhorstspruit-1965-recreacion.webp",
+      "type": "image",
+      "role": "contexto",
+      "title": "Recreación · El trompo de cobre se eleva de la ruta en llamas",
+      "title_en": "Recreation · The copper top rises from the burning road",
+      "description": "Los dos policías lo vieron desde el auto, a la luz de los faros; aquí están de pie. La ruta es la de una foto de 2013, en otro tramo de la N4.",
+      "description_en": "The two policemen saw it from the car, in the headlights; here they are standing. The road comes from a 2013 photo, on another stretch of the N4.",
+      "source": "Dibujo de UAP Codex a partir de una foto de Coolcaesar, Wikimedia Commons",
+      "source_en": "UAP Codex drawing based on a photo by Coolcaesar, Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "fallbackUrl": "https://commons.wikimedia.org/wiki/File:N4roadeastboundnearmodderspruit.jpg"
+    }
+  ]
+}
