@@ -1,0 +1,99 @@
+{
+ "id": "tsushima-radar-1952",
+ "num": 1101,
+ "name": "Tsushima · el radar muestra ecos que siguen a los aviones",
+ "name_en": "Tsushima · radar shows echoes trailing behind aircraft",
+ "seoTitle": "Tsushima 1952: los ecos que seguían a los aviones",
+ "seoTitle_en": "Tsushima 1952: the echoes that trailed the planes",
+ "seoDescription": "En septiembre de 1952, un radar de la isla de Tsushima mostró ecos detrás de aviones corrientes, siempre en la misma zona. Se atribuyó a un efecto del aire.",
+ "seoDescription_en": "In September 1952, a radar on Tsushima Island showed echoes behind ordinary aircraft, always in the same area. It was put down to an effect of the air.",
+ "year_start": 1952,
+ "country": "JP",
+ "country_name": "Japón",
+ "flag": "🇯🇵",
+ "location": {
+  "lat": 34.11,
+  "lng": 129.18,
+  "place": "Tsutsu Saki, extremo sur de la isla de Tsushima, Japón",
+  "place_en": "Tsutsu Saki, southern tip of Tsushima Island, Japan",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "instrumento",
+ "posterior": {
+  "mundano_natural": 0.96,
+  "humana_clasificada": 0.01,
+  "adversaria": 0.01,
+  "nohumano_encubierto": 0,
+  "nohumano_abierto": 0,
+  "indet": 0.02
+ },
+ "probability": 2,
+ "summary": "La noche del 28 de septiembre de 1952, un radar estadounidense en la isla japonesa de Tsushima mostró varias veces grupos de ecos detrás de aviones corrientes que salían de la base de Itazuke. Aparecían siempre en la misma franja, a dos o tres millas por detrás del avión, y se borraban a los pocos barridos de la antena. Dos operadores lo declararon por escrito. La inteligencia de la Fuerza Aérea lo atribuyó a cambios en el aire que producen ecos falsos, y el Proyecto Blue Book lo cerró como efecto de una inversión de temperatura.",
+ "summary_en": "On the night of September 28, 1952, a U.S. radar on the Japanese island of Tsushima repeatedly showed groups of echoes behind ordinary aircraft leaving Itazuke air base. They always appeared in the same sector, two or three miles behind the plane, and faded after a few sweeps of the antenna. Two operators put it in writing. Air Force intelligence blamed changes in the air that produce false echoes, and Project Blue Book closed the case as the effect of a temperature inversion.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "Tsushima es una isla japonesa a medio camino entre Japón y Corea. En septiembre de 1952, con la guerra de Corea en marcha, un destacamento de la Fuerza Aérea de Estados Unidos vigilaba desde su extremo sur, Tsutsu Saki, los aviones que cruzaban el estrecho. Los de esa noche salían de Itazuke, una base en el norte de la isla de Kyushu, a unos 130 kilómetros.\n\nEl 28 de septiembre, a las 20:35, el soldado Carlton L. Hall estaba frente a la pantalla del radar. Siguió a un avión que se alejaba de Itazuke y, cuando entró en una franja situada al noreste y al este de la estación, vio aparecer detrás de él una serie de puntos. Tenían el aspecto de los que deja un avión normal, aunque más redondos, e iban dos o tres millas por detrás.\n\nA las 20:41 ocurrió lo mismo con otro avión. Hall llamó a su compañero Warren D. Grovenstein para que lo viera. A las 20:52, los dos miraban la pantalla cuando tres ecos surgieron detrás de un tercer avión. Hall dejó a Grovenstein a cargo y fue a avisar al jefe del destacamento y al centro de control. El efecto volvió a verse a las 21:56 y a las 22:09.\n\nLos dos hombres declararon que el aparato funcionaba con normalidad, con las pocas manchas que suele dejar el mar. Y añadieron un dato importante: entre una ocasión y otra, varios aviones cruzaron la misma zona sin que apareciera nada detrás. Las fuentes no coinciden en cuánto duraban los ecos. El informe dice que entre dos y cuatro vueltas de la antena; Grovenstein contó unas diez en el caso de las 20:52.\n\nEl informe lo preparó el 11 de octubre el capitán Alonzo N. Sloan Jr., oficial de inteligencia del grupo de radares del que dependía la estación. Aclaró que lo enviaba solo como información, sin evaluarlo. Los ecos no mostraban un rumbo ni una velocidad propios. No hubo cazas enviados a buscar nada, el tiempo era bueno y esa noche habían usado la ruta cinco aviones distintos.",
+ "whatHappened_en": "Tsushima is a Japanese island halfway between Japan and Korea. In September 1952, with the Korean War under way, a U.S. Air Force detachment at its southern tip, Tsutsu Saki, kept watch on the aircraft crossing the strait. Those in this case came from Itazuke, a base in the north of Kyushu, about 130 kilometers away.\n\nOn September 28, at 8:35 p.m., Airman Carlton L. Hall was at the radar screen. He was following a plane outbound from Itazuke and, when it entered a sector to the northeast and east of the station, he saw a series of dots appear behind it. They looked like those left by a normal aircraft, only rounder, and trailed two or three miles behind.\n\nAt 8:41 p.m. the same thing happened with another plane. Hall called his fellow airman Warren D. Grovenstein over to see it. At 8:52 p.m. both were watching the screen when three echoes sprang up behind a third plane. Hall left Grovenstein in charge and went to tell the detachment commander and the control center. The effect was seen again at 9:56 p.m. and 10:09 p.m.\n\nBoth men stated that the set was working normally, with only the light clutter the sea usually leaves. And they added an important detail: between one occurrence and the next, several planes crossed the same area with nothing appearing behind them. The sources differ on how long the echoes lasted. The report says two to four turns of the antenna; Grovenstein counted about ten in the 8:52 p.m. case.\n\nThe report was prepared on October 11 by Captain Alonzo N. Sloan Jr., intelligence officer of the radar group that ran the station. He made clear that he was sending it for information only, without evaluating it. The echoes showed no course or speed of their own. No fighters were sent to look for anything, the weather was good, and five different aircraft had used the route that night.",
+ "whyMatters": "Este caso muestra un radar que funciona bien y aun así enseña cosas que no están donde parecen. Los ecos nunca salieron solos: iban pegados a un avión real, siempre en la misma parte del cielo, y se borraban tras unas cuantas vueltas de la antena. Eso apunta al lugar y al aire, no a unos objetos que persiguieran a los aviones.\n\nLa inteligencia de la Fuerza Aérea del Lejano Oriente lo entendió así. Su comentario dice que las señales parecen deberse a cambios de la atmósfera que el propio avión causaba al pasar por esa zona, con «ionización y ecos ajenos». El Proyecto Blue Book, el programa de estudio de ovnis, prefirió otra versión del mismo argumento: una inversión de temperatura, que es una capa de aire cálido sobre otra más fría que desvía el haz del radar.\n\nLas dos respuestas no son idénticas, y ninguna vino con mediciones. La del avión que ioniza el aire es difícil de sostener, porque los aviones de entonces no dejaban un rastro así; la de la capa de aire es habitual sobre el mar en noches despejadas. Otra causa posible es un rebote: parte de la señal va del avión a la costa o al agua antes de volver a la antena, llega un poco más tarde y la pantalla la dibuja más lejos. Pero eso solo encaja si los puntos quedaban más lejos del radar que el avión, y el informe no lo aclara.\n\nEn 1952 los avisos de radar eran uno de los argumentos más fuertes a favor de los ovnis, sobre todo tras las señales de julio en la capital estadounidense: [[washington-dc-1952]]. Aquí dos operadores de bajo rango, sin adornos, anotaron las horas, la franja y los aviones que no lo producían. Gracias a esos detalles se pudo cerrar el caso sin recurrir a nada extraño.",
+ "whyMatters_en": "This case shows a radar that works properly and still displays things that are not where they seem to be. The echoes never turned up alone: they were attached to a real aircraft, always in the same part of the sky, and faded after a few turns of the antenna. That points to the place and the air, not to objects chasing the planes.\n\nFar East Air Forces intelligence saw it that way. Its comment says the signals appear to be due to changes in the atmosphere that the plane itself caused on passing through that area, with \"ionization and extraneous echoes.\" Project Blue Book, the UFO study program, preferred another version of the same argument: a temperature inversion, meaning a layer of warm air over a cooler one that bends the radar beam.\n\nThe two answers are not identical, and neither came with measurements. The one about a plane ionizing the air is hard to sustain, because aircraft of the time left no such trail; the layer of air is common over the sea on clear nights. Another possible cause is a bounce: part of the signal goes from the plane to the coast or the water before returning to the antenna, arrives slightly later, and the screen draws it farther away. But that only fits if the dots were farther from the radar than the plane, and the report does not say.\n\nIn 1952, radar reports were among the strongest arguments in favor of UFOs, above all after the July signals over the U.S. capital: [[washington-dc-1952]]. Here two low-ranking operators, without embellishment, wrote down the times, the sector and the planes that did not produce the effect. Those details made it possible to close the case without resorting to anything strange.",
+ "evidence": [
+  "Informe de inteligencia IR-5-52, 11 de octubre de 1952, capitán Alonzo N. Sloan Jr., 527.º Grupo de control y alerta: series de ecos detrás de los aviones entre los azimuts 050° y 070° desde Tsutsu Saki; radar TPS-1B.",
+  "Horas del informe: 20:35, 20:41, 20:50, 20:52, 21:56 y 22:09, «each for a duration of two to four sweeps», sin indicación de rumbo ni de velocidad. Según Grovenstein, a las 20:50 lo llamaron a la sala del radar; las declaraciones no describen ecos a esa hora.",
+  "Declaración de Carlton L. Hall: a las 20:35 estaba a cargo de la pantalla; otros dos aviones cruzaron la misma zona «and did not show this condition».",
+  "Declaración de Warren D. Grovenstein: a las 20:52, tres ecos detrás de un avión a 055°, durante unas diez vueltas de la antena; pantalla normal con poco ruido de mar.",
+  "Comentario de inteligencia de la Fuerza Aérea del Lejano Oriente: «atmospheric changes caused by passage of the target aircraft through this particular area, resulting in ionization and extraneous echoes».",
+  "Tarjeta del Proyecto Blue Book: «Temp inversion - weather phenomena»."
+ ],
+ "evidence_en": [
+  "Intelligence report IR-5-52, October 11, 1952, Captain Alonzo N. Sloan Jr., 527th Aircraft Control and Warning Group: series of echoes behind aircraft between azimuths 050° and 070° from Tsutsu Saki; TPS-1B radar.",
+  "Times in the report: 2035, 2041, 2050, 2052, 2156 and 2209, \"each for a duration of two to four sweeps,\" with no indication of course or speed. According to Grovenstein, 2050 is when he was called to the radar room; the statements describe no echoes at that time.",
+  "Statement of Carlton L. Hall: he was the scope operator at 2035; two other tracks went through the same area \"and did not show this condition.\"",
+  "Statement of Warren D. Grovenstein: at 2052, three echoes behind a plane at 055°, for about ten sweeps; normal screen with minor sea clutter.",
+  "Far East Air Forces intelligence comment: \"atmospheric changes caused by passage of the target aircraft through this particular area, resulting in ionization and extraneous echoes.\"",
+  "Project Blue Book record card: \"Temp inversion - weather phenomena.\""
+ ],
+ "sources": [
+  {
+   "name": "Proyecto Blue Book — expediente 1952-09-6383597, «TsuShima, Japan» (tarjeta, informe IR-5-52 y declaraciones, 4 págs.), NARA, espejo en archive.org",
+   "name_en": "Project Blue Book — file 1952-09-6383597, \"TsuShima, Japan\" (record card, report IR-5-52 and statements, 4 pp.), NARA, archive.org mirror",
+   "url": "https://archive.org/details/1952-09-6383597-TsuShima-Japan"
+  }
+ ],
+ "classBasis": {
+  "es": "La tarjeta de Blue Book concluye «Temp inversion - weather phenomena», y la inteligencia de la Fuerza Aérea del Lejano Oriente, «ionization and extraneous echoes». Las dos tratan los puntos como ecos falsos del radar, no como objetos. Lo respalda que solo aparecieran detrás de aviones reales y siempre en la misma franja. No hubo mediciones del aire, y varios aviones cruzaron la zona sin producir el efecto.",
+  "en": "The Blue Book card concludes \"Temp inversion - weather phenomena,\" and Far East Air Forces intelligence, \"ionization and extraneous echoes.\" Both treat the dots as false radar echoes, not objects. This is supported by the fact that they appeared only behind real aircraft and always in the same sector. No measurements of the air were made, and several planes crossed the area without producing the effect.",
+  "source": "Proyecto Blue Book — expediente 1952-09-6383597, Tsushima, Japón",
+  "source_en": "Project Blue Book — file 1952-09-6383597, Tsushima, Japan",
+  "url": "https://archive.org/details/1952-09-6383597-TsuShima-Japan"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/tsushima-radar-1952-portada.jpg",
+   "type": "image",
+   "title": "Declaración del operador de radar Carlton L. Hall (en inglés)",
+   "title_en": "Statement of radar operator Carlton L. Hall",
+   "source": "Proyecto Blue Book (NARA), vía archive.org",
+   "source_en": "Project Blue Book (NARA), via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1952-09-6383597-TsuShima-Japan"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/blue-book-tsushima-1952.pdf",
+   "type": "pdf",
+   "title": "Expediente de Blue Book de Tsushima, 28 de septiembre de 1952 (en inglés)",
+   "title_en": "Blue Book file on Tsushima, September 28, 1952",
+   "description": "Cuatro páginas: la tarjeta, el informe IR-5-52, las declaraciones de los dos operadores y el comentario de inteligencia. Los números de servicio de los operadores están tapados en esta copia.",
+   "description_en": "Four pages: the record card, report IR-5-52, the two operators' statements and the intelligence comment. The operators' service numbers are blacked out in this copy.",
+   "source": "Proyecto Blue Book (NARA), vía archive.org",
+   "source_en": "Project Blue Book (NARA), via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1952-09-6383597-TsuShima-Japan"
+  }
+ ]
+}

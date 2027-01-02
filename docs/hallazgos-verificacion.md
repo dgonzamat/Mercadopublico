@@ -3253,3 +3253,64 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | chortiatis-1981 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | lituania-vuelo-831-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
 | maiquetia-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| pork-chop-delta-1953 | atribución | ALTA: el expediente de Blue Book trata solo de los objetos del radar; el objeto blanco no aparece en él | no |
+| pork-chop-delta-1953 | atribución | ALTA: la descripción sale de extractos del informe de inteligencia que entregó un portavoz, no de una entrevista del corresponsal | no |
+| pork-chop-delta-1953 | atribución | ALTA: el 20 de abril preguntó el Mando de Defensa Aérea; la petición del centro de Blue Book es del 29 | no |
+| pork-chop-delta-1953 | ausencia | MEDIA: «nadie volvió a preguntarles» no lo dice ninguna fuente | no |
+| sinuiju-b29-1952 | atribución | ALTA: «sobre Antung» es del resumen del centro de inteligencia; los cables y el informe dan la misma cuadrícula | no |
+| sinuiju-b29-1952 | atribución | ALTA: el informe no dice que faltara tiempo para analizar las señales, sino que no se pudieron contrarrestar | no |
+| sinuiju-b29-1952 | atribución | MEDIA: ningún documento dice que el navegante estuviera deslumbrado | no |
+| sinuiju-b29-1952 | clasificación | El reparto daba demasiado peso a la causa corriente frente al misil que propone la fuente | no |
+| takala-1956 | cifra/hora | ALTA: el 26 de enero es la retransmisión desde Washington, no la salida del cable de Kabul | no |
+| takala-1956 | atribución | ALTA: la nota de Bakhtar la envió el agregado aéreo, no la embajada | no |
+| kimpo-disco-1952 | atribución | MEDIA: el informe no dice quién dibujó los croquis | no |
+| kimpo-disco-1952 | omisión | MEDIA: faltaban el avance contra el viento y el cambio de tamaño aparente, y dos de los cuatro croquis no están en la copia | no |
+| nemuro-radar-1978 | cifra/hora | ALTA: las tres salidas no acabaron igual; en la primera el objeto siguió en las pantallas de tierra | no |
+| nemuro-radar-1978 | atribución | MEDIA: la nota no dice si se buscó a simple vista, y cita a Takanashi como fuente, no como autor | no |
+| chitose-radar-1947 | omisión | MEDIA: se indicó que era más de un objeto, y el memorando apoya su conclusión en la pericia de los operadores | no |
+| chitose-radar-1947 | clasificación | El reparto daba demasiado peso a causas que ninguna fuente examinó | no |
+| tsushima-radar-1952 | omisión | MEDIA: el informe y uno de los operadores no coinciden en cuánto duraban los ecos | no |
+| tsushima-radar-1952 | atribución | MEDIA: el rebote era una explicación del redactor que solo vale con una geometría que el informe no da | no |
+| korat-1954 | ausencia | MEDIA: «llegaron muy pocos avisos» no lo dice ninguna fuente, y el boletín habla de un aumento | no |
+| saigon-1967 | atribución | MEDIA: Hynek no preguntó lo que decía la ficha, y el testigo no negó la estela ni las chispas: no las mencionó | no |
+| saigon-1967 | cifra/hora | MEDIA: la ventana horaria de dos restos espaciales incluye el suceso; lo que los descarta es la velocidad | no |
+| al-mukalla-1974 | cifra/hora | MEDIA: la Luna salió una hora y media después del ocaso, y el punto del mapa caía en el mar | no |
+| al-mukalla-1974 | léxico/voz | MEDIA: la contradicción de las medidas se afirmaba sin reserva; puede haber un triángulo en cada sitio | no |
+| takala-1956 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| sinuiju-b29-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| pork-chop-delta-1953 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| kimpo-disco-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| nemuro-radar-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| chitose-radar-1947 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| tsushima-radar-1952 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| korat-1954 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| saigon-1967 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| al-mukalla-1974 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| pork-chop-delta-1953 | visual | E53 frenó la recreación por el expediente del radar; se exime porque no trata del objeto que vieron los aviadores | sí |
+| lisboa-tap-1976 | cifra/hora | ALTA: la hora del catálogo va al menos cuatro minutos por delante de la caída calculada, y la ficha decía que coincidía | no |
+| lisboa-tap-1976 | omisión | ALTA: el dibujo llena de luces las dos ventanillas; tampoco encaja el tamaño, no solo la distancia | no |
+| lisboa-tap-1976 | omisión | Weinstein habla de filas de luces rojas y blancas, y Molczan da otra hora de caída, la 01:29 | no |
+| lisboa-tap-1976 | ausencia | La carta de vuelo lleva dos firmas ilegibles; el informe del controlador está en los archivos de Bosga | no |
+| lisboa-tap-1976 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| maastricht-swissair-1977 | atribución | ALTA: la velocidad la dio un radar militar, no los controladores, y ninguna fuente dice que la señal diera vueltas | no |
+| maastricht-swissair-1977 | omisión | ALTA: RR0 da las dos velocidades; la ficha las presentaba como versiones sucesivas | no |
+| maastricht-swissair-1977 | atribución | Los resúmenes del documental no dicen que Schmid fuera entrevistado | no |
+| maastricht-swissair-1977 | atribución | Solo el segundo destello lo vieron los tres tripulantes | no |
+| maastricht-swissair-1977 | léxico/voz | E52 frenó «eco» y «blanco» por jerga; quedó «señal» | sí |
+| maastricht-swissair-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| checoslovaquia-aerodromo-1959 | atribución | ALTA: el libro de Timothy Good citado era otro: Need to Know (2007), no Above Top Secret | no |
+| checoslovaquia-aerodromo-1959 | atribución | ALTA: el artículo no declara ironía; que el final sea una broma es una lectura | no |
+| checoslovaquia-aerodromo-1959 | omisión | La revista sostiene que la veracidad de los testigos excluye todo error | no |
+| checoslovaquia-aerodromo-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| elmas-1977 | omisión | ALTA: Gente añadió que aquella tarde no navegaba ningún portaaviones por la zona | no |
+| elmas-1977 | atribución | ALTA: el relato del posquemador no es un resumen acreditado del informe de Zoppi; no cita su fuente | no |
+| elmas-1977 | atribución | ALTA: las cartas a la prensa eran una campaña del propio Centro Ufologico Nazionale | no |
+| elmas-1977 | omisión | A Gente, Zoppi le habló de un efecto óptico, no de un reactor | no |
+| elmas-1977 | cifra/hora | La primera observación es a las 17:35 o a las 17:48 según la fuente | no |
+| elmas-1977 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| san-benedetto-1978 | cifra/hora | ALTA: de los cinco tripulantes de la patrullera, uno iba en la sala de máquinas | no |
+| san-benedetto-1978 | atribución | ALTA: «slave» es eslavas: la interferencia se atribuyó a una estación yugoslava | no |
+| san-benedetto-1978 | omisión | ALTA: L'Espresso habla de cargas submarinas detonadas en la zona | no |
+| san-benedetto-1978 | atribución | La idea de la bengala la da un artículo de 2019, no la tripulación | no |
+| san-benedetto-1978 | omisión | Hay dos versiones de lo que hicieron las luces de Pallesca | no |
+| san-benedetto-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |

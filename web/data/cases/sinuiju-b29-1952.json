@@ -1,0 +1,106 @@
+{
+ "id": "sinuiju-b29-1952",
+ "num": 1096,
+ "name": "Sinuiju · un objeto azul sube hacia un bombardero y se desvía",
+ "name_en": "Sinuiju · a blue object climbs toward a bomber and turns away",
+ "seoTitle": "Sinuiju 1952: el objeto azul que siguió a un B-29",
+ "seoTitle_en": "Sinuiju 1952: the blue object that chased a B-29",
+ "seoDescription": "En febrero de 1952, el navegante de un B-29 vio subir un objeto azul con cola pulsante sobre Corea del Norte. La inteligencia de EE. UU. pensó en un misil soviético.",
+ "seoDescription_en": "In February 1952, the navigator of a B-29 saw a blue object with a pulsing tail climb over North Korea. U.S. intelligence suspected a Soviet missile.",
+ "year_start": 1952,
+ "country": "KP",
+ "country_name": "Corea del Norte",
+ "flag": "🇰🇵",
+ "location": {
+  "lat": 40.09,
+  "lng": 124.51,
+  "place": "Al sureste de Sinuiju, Corea del Norte",
+  "place_en": "Southeast of Sinuiju, North Korea",
+  "precision": "approx"
+ },
+ "tier": "A",
+ "epistemicStatus": "documented",
+ "mundanoType": "sin_propuesta",
+ "posterior": {
+  "mundano_natural": 0.35,
+  "humana_clasificada": 0.02,
+  "adversaria": 0.4,
+  "nohumano_encubierto": 0.01,
+  "nohumano_abierto": 0.01,
+  "indet": 0.21
+ },
+ "probability": 23,
+ "summary": "La noche del 23 de febrero de 1952, durante la guerra de Corea, el navegante de un bombardero B-29 que lanzaba folletos cerca de Sinuiju vio subir desde tierra un objeto azulado. Según contó, tenía forma de cilindro y una cola que latía, se niveló, giró, se acercó al avión durante unos 15 segundos y pasó por debajo. Fue el único de la tripulación que lo vio. La inteligencia de la Fuerza Aérea pensó en un misil antiaéreo guiado, quizá soviético, pero el caso se archivó como de identidad desconocida.",
+ "summary_en": "On the night of February 23, 1952, during the Korean War, the navigator of a B-29 bomber dropping leaflets near Sinuiju saw a bluish object climb from the ground. By his account it was shaped like a cylinder with a pulsing tail, leveled off, turned, closed on the plane for about 15 seconds and passed underneath. He was the only crew member to see it. Air Force intelligence suspected a guided antiaircraft missile, perhaps Soviet, but the case was filed as of unknown identity.",
+ "patterns": [],
+ "category": "incident",
+ "whatHappened": "La noche del 23 de febrero de 1952, un bombardero B-29 de la 98.ª Ala de la Fuerza Aérea de Estados Unidos volaba al sureste de Sinuiju, en la orilla norcoreana del río Yalu, frente a China. No llevaba bombas, sino folletos de propaganda. Iba a 22.000 pies (6.700 metros), su velocímetro marcaba unos 370 km/h y el cielo estaba despejado.\n\nA las 23:15 lo alcanzaron los reflectores antiaéreos. Unos 45 segundos después, el navegante vio a la izquierda y por detrás un objeto que subía desde tierra en un ángulo de 45 grados. No notó ningún fogonazo de lanzamiento. Primero le pareció redondo y de un azul brillante; al acercarse, vio un cilindro con una cola que latía deprisa, unas tres veces más larga que el propio objeto.\n\nA unos 4.000 pies (1.200 metros) del avión, el objeto dejó de subir y giró a la izquierda, como si corrigiera el rumbo para alcanzarlo. Se acercó a gran velocidad durante unos 15 segundos. Luego bajó en un ángulo suave, pasó por debajo del bombardero y su llama se hizo más corta y más brillante. El navegante calculó que lo tuvo a 3.000 pies (900 metros) como mínimo y que parecía del tamaño de un automóvil. En total lo vio unos 45 segundos.\n\nNadie más de la tripulación lo vio. El operador de contramedidas electrónicas captó durante un rato unas señales débiles, pero no pudo interferirlas. El piloto hizo eses y un picado suave para escapar de los reflectores, que los iluminaron unos cuatro minutos; el fuego antiaéreo fue escaso e impreciso.\n\nEl navegante era un veterano de la Segunda Guerra Mundial con 15 misiones sobre Corea. Aseguró que no había visto un reflejo ni otro avión y opinó que era un cohete. Quien lo interrogó, el capitán I. O. Mitchell, oficial de inteligencia antiaérea, tituló su informe «Misil tierra-aire, posiblemente guiado». A su juicio, la llama azul apuntaba a un motor de alcohol y oxígeno líquido, y los cambios de rumbo, a un guiado electrónico.\n\nEl informe se firmó el 27 de febrero, cuatro días después. Los primeros cables fechaban el suceso el 24, pero el informe del interrogatorio dice 23, y en la tarjeta y en un resumen alguien corrigió a mano la fecha. Sobre el lugar coinciden: dan la misma cuadrícula para el objeto, junto a Sinuiju y el Yalu. El resumen del centro de inteligencia técnica lo sitúa sobre Antung, la ciudad china de la otra orilla, hoy Dandong.",
+ "whatHappened_en": "On the night of February 23, 1952, a B-29 bomber of the U.S. Air Force's 98th Bomb Wing was flying southeast of Sinuiju, on the North Korean bank of the Yalu River, across from China. It was carrying propaganda leaflets, not bombs. It was at 22,000 feet (6,700 meters), its airspeed indicator read about 230 mph, and the sky was clear.\n\nAt 11:15 p.m. antiaircraft searchlights caught the plane. About 45 seconds later, the navigator saw an object behind and to the left, climbing from the ground at a 45-degree angle. He noticed no launch flash. At first it looked round and bright blue; as it came closer he saw a cylinder with a rapidly pulsing tail, about three times as long as the object itself.\n\nSome 4,000 feet (1,200 meters) from the plane, the object stopped climbing and turned left, as if correcting its course to intercept. It closed at high speed for about 15 seconds. Then it dropped at a shallow angle and passed under the bomber, its flame growing shorter and brighter. The navigator judged that it came no closer than 3,000 feet (900 meters) and looked the size of an automobile. He had it in view for about 45 seconds.\n\nNo one else in the crew saw it. The electronic countermeasures operator picked up weak signals for a short while but was unable to jam them. The pilot flew S-curves and a shallow dive to shake the searchlights, which held them for about four minutes; the antiaircraft fire was light and inaccurate.\n\nThe navigator was a World War II veteran with 15 missions over Korea. He was certain he had not seen a reflection or another aircraft, and he believed it was a rocket. The man who questioned him, Captain I. O. Mitchell, an antiaircraft intelligence officer, titled his report \"Ground to Air Missile, Possibly Guided.\" In his view, the blue flame suggested an engine burning alcohol and liquid oxygen, and the changes of course suggested electronic guidance.\n\nThe report was signed on February 27, four days later. The first cables dated the event to the 24th, but the interrogation report says the 23rd, and on the record card and one summary someone corrected the date by hand. On the place they agree: they give the same grid square for the object, next to Sinuiju and the Yalu. The technical intelligence center's summary puts it over Antung, the Chinese city on the far bank, now Dandong.",
+ "whyMatters": "Si el navegante vio un misil guiado, era una noticia de primer orden: no había pruebas de que el bando comunista tuviera uno en servicio en Corea. Por eso el aviso corrió deprisa. El teniente Edward Ruppelt, jefe del proyecto de la Fuerza Aérea que estudiaba los ovnis, pidió más datos a Tokio y respondió que el objeto podía ser un misil antiaéreo subsónico, tal vez parecido al Schmetterling, un proyecto alemán de la Segunda Guerra Mundial.\n\nUna nota interna del 29 de febrero muestra el límite de esa idea. Se atribuía a los soviéticos la capacidad de tener un arma así, pero ninguna información de inteligencia probaba que la tuvieran. El caso estaba ya en manos del grupo de misiles guiados del centro de inteligencia técnica. Su tarjeta final quedó en un punto intermedio: «posible cohete con dispositivo electrónico de guiado», pero «se desconoce la identidad exacta».\n\nLa explicación del misil encaja con lo que se contó: salió de tierra, en una zona defendida, mientras los reflectores iluminaban el avión, y corrigió el rumbo hacia él. En contra está que nadie vio el lanzamiento, que ningún documento menciona una explosión y que todo lo que se sabe de su movimiento viene de un solo hombre, de noche y en un avión iluminado por los focos. En esas condiciones, un proyectil corriente o un cohete sin guiado puede parecer que gira cuando el que maniobra es el avión.\n\nUn mes antes, otras dos tripulaciones de B-29 habían contado el encuentro con una esfera naranja, también sobre Corea del Norte y también de noche: [[wonsan-sunchon-1952]]. En los dos casos, la inteligencia militar se preguntó primero por un arma enemiga. Queda por ver si los archivos soviéticos o chinos guardan alguna prueba de cohetes antiaéreos en Sinuiju en esas fechas.",
+ "whyMatters_en": "If the navigator saw a guided missile, it was major news: there was no evidence that the Communist side had one in service in Korea. So the notice moved fast. Lieutenant Edward Ruppelt, head of the Air Force project that studied UFOs, asked Tokyo for more details and replied that the object might be a subsonic antiaircraft missile, possibly similar to the Schmetterling, a German project from World War II.\n\nAn internal note of February 29 shows the limit of that idea. The Soviets were credited with the ability to field such a weapon, but no intelligence proved that they had done so. The case was already with the guided missiles group at the technical intelligence center. Its final card settled on a middle ground: \"possible rocket with electronic guiding device,\" but \"the exact identity is unknown.\"\n\nThe missile explanation fits what was reported: the object rose from the ground in a defended area while searchlights held the plane, and it corrected its course toward it. Against it, no one saw a launch, no document mentions an explosion, and everything known about its motion comes from one man, at night, in a plane lit up by searchlights. In those conditions an ordinary shell or an unguided rocket can seem to turn when it is the plane that is maneuvering.\n\nA month earlier, two other B-29 crews had reported an orange sphere, also over North Korea and also at night: [[wonsan-sunchon-1952]]. In both cases, military intelligence first asked about an enemy weapon. It remains to be seen whether Soviet or Chinese archives hold any evidence of antiaircraft rockets at Sinuiju in those weeks.",
+ "evidence": [
+  "Informe de inteligencia IR-1-52 del mando de bombarderos de la Fuerza Aérea del Lejano Oriente, 27 de febrero de 1952, «Ground to Air Missile, Possibly Guided»: suceso del 23 de febrero; fuente, el capitán R. W. Smith, del 345.º Escuadrón de la 98.ª Ala; evaluación B-3.",
+  "El mismo informe: objeto redondo azul brillante y luego cilíndrico, con cola pulsante; visto unos 45 segundos; distancia mínima, unos 3.000 pies. El navegante fue el único tripulante que lo vio.",
+  "Cable A2671 de la Fuerza Aérea del Lejano Oriente, 26 de febrero de 1952: avión a 22.000 pies y 200 nudos, rumbo 30°; señales electrónicas débiles que el operador no pudo contrarrestar; cielo despejado; sin datos para decidir si era un avión o un misil.",
+  "Mensaje del teniente E. J. Ruppelt, 28 de febrero de 1952: «Preliminary analysis indicates the object may be a subsonic surface-to-air missile possibly similar to German Schmetterling design».",
+  "Nota a C. F. Zimmerman, 29 de febrero de 1952: se reconoce a los soviéticos la capacidad, «although until this time there has been no intelligence on which to credit the Soviets with more than a capability».",
+  "Tarjeta del caso: casilla «Unknown»; «Possible rocket with electronic guiding device, however, the exact identity is unknown». Añade que el objeto se desvaneció («disappearing by fading out»), un final que el informe del interrogatorio no recoge."
+ ],
+ "evidence_en": [
+  "Intelligence report IR-1-52 of Far East Air Forces Bomber Command, February 27, 1952, \"Ground to Air Missile, Possibly Guided\": event of February 23; source, Captain R. W. Smith, 345th Squadron, 98th Wing; evaluation B-3.",
+  "Same report: object round and bright blue, then cylindrical, with a pulsing tail; in view about 45 seconds; closest distance about 3,000 feet. The navigator was the only crew member to see it.",
+  "Far East Air Forces cable A2671, February 26, 1952: plane at 22,000 feet and 200 knots, heading 30°; weak electronic signals the operator was unable to counter; clear sky; no information to determine whether it was an aircraft or a missile.",
+  "Message from Lieutenant E. J. Ruppelt, February 28, 1952: \"Preliminary analysis indicates the object may be a subsonic surface-to-air missile possibly similar to German Schmetterling design.\"",
+  "Note to C. F. Zimmerman, February 29, 1952: the Soviets are credited with the capability, \"although until this time there has been no intelligence on which to credit the Soviets with more than a capability.\"",
+  "Record card: \"Unknown\" box checked; \"Possible rocket with electronic guiding device, however, the exact identity is unknown.\" It adds that the object vanished (\"disappearing by fading out\"), an ending the interrogation report does not give."
+ ],
+ "sources": [
+  {
+   "name": "Proyecto Blue Book — expediente 1952-02-6309767, Corea del Norte (tarjeta, cables e informe IR-1-52, 9 págs.), NARA, espejo en archive.org",
+   "name_en": "Project Blue Book — file 1952-02-6309767, North Korea (record card, cables and report IR-1-52, 9 pp.), NARA, archive.org mirror",
+   "url": "https://archive.org/details/1952-02-6309767-NORTHKOREA"
+  },
+  {
+   "name": "AARO — informe anual consolidado sobre fenómenos anómalos no identificados, ejercicio 2024 (p. 3)",
+   "name_en": "AARO — Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena (p. 3)",
+   "url": "https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+   "note": "Tasa base: la AARO resolvió 118 casos en el período y cerró otros 174 antes de publicar el informe, todos como objetos corrientes; muchos otros siguen sin resolver.",
+   "note_en": "Base rate: AARO resolved 118 cases in the period and closed another 174 before publishing the report, all as ordinary objects; many others remain unresolved."
+  }
+ ],
+ "classBasis": {
+  "es": "La fuente no propone una causa ordinaria, sino un arma enemiga: el informe IR-1-52 lo titula «misil tierra-aire, posiblemente guiado», y el centro de inteligencia técnica pensó en un misil subsónico «possibly similar to German Schmetterling design». La misma oficina reconoció que no había inteligencia que probara que los soviéticos lo tuvieran, y la tarjeta concluye que se desconoce la identidad exacta. La parte que queda en causas corrientes cubre un proyectil o un cohete sin guiado, o un error de apreciación de un solo testigo, de noche y con el avión bajo los reflectores.",
+  "en": "The source proposes not an ordinary cause but an enemy weapon: report IR-1-52 is titled \"Ground to Air Missile, Possibly Guided,\" and the technical intelligence center suspected a subsonic missile \"possibly similar to German Schmetterling design.\" The same office acknowledged that no intelligence proved the Soviets had it, and the card concludes that the exact identity is unknown. The share left to ordinary causes covers a shell or an unguided rocket, or a misjudgment by a single witness, at night, with the plane held in searchlights.",
+  "source": "Proyecto Blue Book — expediente 1952-02-6309767, Corea del Norte",
+  "source_en": "Project Blue Book — file 1952-02-6309767, North Korea",
+  "url": "https://archive.org/details/1952-02-6309767-NORTHKOREA"
+ },
+ "evidenceReviewed": "2027-01-02",
+ "documents": [
+  {
+   "role": "documento",
+   "lead": true,
+   "src": "/pursue/sinuiju-b29-1952-portada.jpg",
+   "type": "image",
+   "title": "El relato del navegante en el informe del 27 de febrero de 1952 (en inglés)",
+   "title_en": "The navigator's account in the report of February 27, 1952",
+   "source": "Proyecto Blue Book (NARA), vía archive.org",
+   "source_en": "Project Blue Book (NARA), via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1952-02-6309767-NORTHKOREA"
+  },
+  {
+   "role": "documento",
+   "src": "/pursue/blue-book-sinuiju-b29-1952.pdf",
+   "type": "pdf",
+   "title": "Expediente de Blue Book de Corea del Norte, febrero de 1952 (en inglés)",
+   "title_en": "Blue Book file on North Korea, February 1952",
+   "description": "Nueve páginas: la tarjeta, los cables, las notas sobre un posible misil guiado y el informe IR-1-52 con el interrogatorio del navegante.",
+   "description_en": "Nine pages: the record card, the cables, the notes on a possible guided missile and report IR-1-52 with the navigator's interrogation.",
+   "source": "Proyecto Blue Book (NARA), vía archive.org",
+   "source_en": "Project Blue Book (NARA), via archive.org",
+   "license": "Dominio público · obra del Gobierno de EE. UU.",
+   "fallbackUrl": "https://archive.org/details/1952-02-6309767-NORTHKOREA"
+  }
+ ]
+}

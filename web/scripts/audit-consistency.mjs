@@ -518,6 +518,9 @@ const hasVisualAsset = (c) =>
 // Mismo patrón que NOT_DEAD en check-links.mjs: separar «no lo tenemos» de
 // «no se puede tener». (sep 2026)
 const VISUAL_CERRADO_POR_LICENCIA = {
+  "nemuro-radar-1978": "la única fuente es una nota de IUR, con derechos y sin imagen; no se conoce foto de la pantalla (docs/registros.md, Asia y Yemen, 2 ene 2027)",
+  "korat-1954": "el relato está en un boletín privado de 1955, sin licencia comprobada y sin imagen (docs/registros.md, Asia y Yemen, 2 ene 2027)",
+  "al-mukalla-1974": "la única fuente es la traducción de FSR, con derechos; no se conoce foto del lugar ni de las huellas (docs/registros.md, Asia y Yemen, 2 ene 2027)",
   "burkes-flat-1966": "los recortes y croquis tienen derechos; no se conoce foto libre de las luces ni de la huella (docs/registros.md, Australia y China, 2 ene 2027)",
   "ca933-mongolia-interior-1985": "no se conoce foto del anillo; solo hay noticias y un libro con derechos (docs/registros.md, Australia y China, 2 ene 2027)",
   "barbados-1984": "el cable solo se conoce transcrito, sin facsímil (docs/registros.md, tanda 47, 2 ene 2027)",
@@ -539,6 +542,11 @@ const VISUAL_CERRADO_POR_LICENCIA = {
   "via-anchieta-1961": "no se conoce imagen del suceso; los boletines tienen derechos (docs/registros.md, tanda 46, 2 ene 2027)",
   "cheliabinsk-l29-1989": "los dibujos de Haines en IUR tienen derechos (docs/registros.md, tanda 46, 2 ene 2027)",
   "konantsevo-1989": "los dibujos de los niños, en Vokrug Sveta y la Flying Saucer Review, tienen derechos (docs/registros.md, tanda 46, 2 ene 2027)",
+  "checoslovaquia-aerodromo-1959": "no se conoce imagen del suceso; la revista y su traducción tienen derechos (docs/registros.md, Europa y Turquía, 2 ene 2027)",
+  "lisboa-tap-1976": "los dibujos de los pilotos tienen derechos (docs/registros.md, Europa y Turquía, 2 ene 2027)",
+  "maastricht-swissair-1977": "no se conoce imagen del suceso (docs/registros.md, Europa y Turquía, 2 ene 2027)",
+  "elmas-1977": "las fotos de prensa de los pilotos tienen derechos y no se conoce foto del círculo (docs/registros.md, Europa y Turquía, 2 ene 2027)",
+  "san-benedetto-1978": "las fotos y el dibujo del Notiziario UFO tienen derechos y no se conoce foto libre de las luces (docs/registros.md, Europa y Turquía, 2 ene 2027)",
   "moscu-1980": "no se conoce foto de la media luna; los dibujos publicados tienen derechos (docs/registros.md, tanda 46, 2 ene 2027)",
   "kadori-1954": "no se conoce imagen del suceso ni facsímil libre de la noticia (docs/registros.md, tanda 45, 2 ene 2027)",
   "shillong-1967": "no se conoce imagen del suceso ni facsímil libre de la noticia (docs/registros.md, tanda 45, 2 ene 2027)",
@@ -2499,6 +2507,7 @@ const HYPE_REVIEWED = new Set(["lakenheath-bentwaters-1956", "morocco-gendarmeri
   // alojado del que sacar una página (`<id>-portada.jpg`). Las excepciones llevan
   // su porqué; si la ficha gana imagen o pierde el dibujo, se sacan de aquí.
   const DIBUJO_CON_DOCUMENTO = {
+    "pork-chop-delta-1953": "el expediente trata de los objetos del radar y no nombra el objeto blanco que vieron los aviadores",
     "martinica-1965": "el documento es la gráfica de vientos de esa noche: no muestra la luz ni cuenta el suceso",
     "granada-gairy-1975": "el acta de la ONU solo dice que vio un ovni; lo que vio lo contó después a la prensa",
   "kwajalein-1973": "el extracto de Bell Labs trata de los ensayos del atolón y no nombra el caso (1 ene 2027)",
