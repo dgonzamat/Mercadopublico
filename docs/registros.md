@@ -374,6 +374,15 @@ Ocho pasan a abrir con recreación en grafito porque no se halló foto libre del
 - **Isla Mosquito 2007** (`autillo-mosquito-island-2007`): el informe no trae foto de las muestras y no se localizó un análisis posterior.
 - **Con documento propio**: `turcas-caicos-tres-aviones-2024` (partes de la FAA), `snaefell-antena-2001` y `jersey-luz-carpa-1993` (Ministerio de Defensa británico; en Jersey, solo la copia DEFE 24/1964, porque la otra deja iniciales sin tachar), `sirena-suduroy-1670` (Debes) y `manati-santa-elena-1691` (Dampier).
 - **Ascensión y Tristán de Acuña** van dentro de Santa Elena (ISO SH); no se buscó un caso propio para cada una. Commons limitó parte de las consultas.
+### Registro (NO re-buscar) · visuales y fuentes de la tanda 45, Argentina e India de la cronología de Eberhart (2 ene 2027)
+
+- **Con imagen propia**: `yacanto-1960` (la foto de Niotti, *UFO Press* 11), `punta-arenas-1968` (recorte de *La Razón* en los papeles de la DIA, archive.org `dia-e-ufo`, pp. 85-88) y `mendoza-1968` (foto de *Los Andes*, 16 ago 1968). Las fotos publicadas en Argentina en esos años son de dominio público allí (Ley 11.723, art. 34).
+- **Sin imagen libre del suceso** (exentas en E21 y E63; abren con recreación en grafito): `jacinto-arauz-1962`, `kadori-1954` y `shillong-1967`. No se halló facsímil de *The Times of India*; solo transcripciones.
+- **Ya estaba en el sitio**: la base Espora, 22 may 1962 (E4448), dentro de `bahia-blanca-1962`.
+- **En reserva por falta de fuentes**: San Justo, 13 feb 1978 (E7093), un solo recorte de *Crónica*, que un catálogo de aterrizajes da por no evaluable; y Santa Rosa, 3 abr 1981 (E7745), un solo recorte de *La Razón* sin testigos con nombre.
+- **Punta Arenas 1968** figuraba como Argentina en la cronología; el suceso es de Chile.
+- El croquis que la enfermera de Mendoza hizo en 1970 tiene derechos. La página original de Banchs en Visión OVNI no responde; hay copia en un foro.
+
 ### Registro (NO re-buscar) · visuales y fuentes de la tanda 44, candidatos a tier S de la cronología de Eberhart (1 ene 2027)
 
 - **Con documento propio**: `madrid-f104-1968` (expediente del Ejército del Aire, Biblioteca Virtual de Defensa), `ciampino-1954` y `orly-1956` (Blue Book, archive.org).
