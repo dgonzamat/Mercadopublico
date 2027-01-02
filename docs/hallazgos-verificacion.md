@@ -3314,6 +3314,7 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | san-benedetto-1978 | atribución | La idea de la bengala la da un artículo de 2019, no la tripulación | no |
 | san-benedetto-1978 | omisión | Hay dos versiones de lo que hicieron las luces de Pallesca | no |
 | san-benedetto-1978 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+<<<<<<< HEAD
 | goose-bay-2016 | atribución | El título unía los tres avisos a una luz giratoria; Lufthansa solo vio «algo» | no |
 | goose-bay-2016 | ausencia | «Ninguna fuerza aérea reconoció tener un avión allí» pasó a forma impersonal | no |
 | goose-bay-2016 | omisión | El registro oficial advierte que sus datos son preliminares | no |
@@ -3357,3 +3358,46 @@ Regla: solo cambia lo que se repite en al menos 3 de las 10 fichas. Notas de los
 | silpho-1957 | atribución | Las altas temperaturas las descartó un metalúrgico, no el laboratorio de Manchester | no |
 | silpho-1957 | ausencia | «La única parte cuyo paradero se conoce» pasó a forma impersonal | no |
 | silpho-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+=======
+| haselbach-1950 | atribución | ALTA: la declaración jurada solo se conoce por la prensa; el expediente de Blue Book no guarda copia | no |
+| haselbach-1950 | cifra/hora | La edad y los hijos de Linke venían de la prensa: tenía 49 años recién cumplidos y cuatro hijos en 1950 | no |
+| haselbach-1950 | omisión | Bloecher cuenta el viaje al revés y 25 minutos de observación; «sartén» era un calentador de cama | no |
+| haselbach-1950 | atribución | El parecido con Spitzbergen lo notó antes Loren Gross; Bloecher lo dio por auténtico, no solo por sincero | no |
+| haselbach-1950 | atribución | Lo dicho por Kevin Randle no tenía su fuente en la lista | no |
+| haselbach-1950 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| essen-1943 | atribución | ALTA: Cockcroft era piloto con nivel de instructor enviado a observar una técnica, no un alumno | no |
+| essen-1943 | atribución | Los reflectores y el humo no estaban en la carta | no |
+| essen-1943 | omisión | Dudaba del número de aberturas y de si había otra fila; un Ju 88 los atacó | no |
+| essen-1943 | cifra/hora | La fecha de la incursión, del 27 al 28 de mayo, no tenía fuente en la lista | no |
+| essen-1943 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| ramstein-1962 | ausencia | ALTA: «el radar no aportó datos»: el mensaje no menciona ningún radar | no |
+| ramstein-1962 | atribución | ALTA: Lowery comparó el tamaño con el de un misil, no con el de un dardo | no |
+| ramstein-1962 | atribución | La tarjeta dice que debió comprobarse en la base, no que nadie lo comprobara | no |
+| ramstein-1962 | atribución | La tarjeta descarta también los misiles guiados por radar | no |
+| ramstein-1962 | cifra/hora | «Al mediodía» eran las 13:35 | no |
+| ramstein-1962 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| gesten-1957 | omisión | ALTA: Flying Saucer Review habla de seres dentro del objeto de Jordrup | no |
+| gesten-1957 | atribución | ALTA: el cruce del camino y la posible parada solo están en una de las dos versiones | no |
+| gesten-1957 | cifra/hora | El 21 de noviembre fue jueves, y choca con «no habló hasta el jueves» | no |
+| gesten-1957 | atribución | «Poco común entre los avisos daneses» no lo decía ninguna fuente | no |
+| gesten-1957 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| bergen-1959 | cifra/hora | «Cinco veces en media hora»: la noticia no da la duración total | no |
+| bergen-1959 | atribución | El apellido tomado del lugar era una suposición | no |
+| bergen-1959 | cifra/hora | Un paso de satélite por lo alto dura unos siete minutos; los rumbos del Sputnik 3 estaban mal dichos | no |
+| bergen-1959 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| matosinhos-1965 | omisión | La testigo dijo que venía del mar, pero señaló al noreste, cerca de donde brillaba Júpiter | no |
+| matosinhos-1965 | omisión | En la versión de Associated Press el objeto está a bastante altura, no sobre los árboles | no |
+| matosinhos-1965 | atribución | La radio hizo un ruido fuerte, no un zumbido; la testigo se impresionó, no se asustó | no |
+| matosinhos-1965 | atribución | Ninguna fuente dice que la coincidencia con las Azores causara la difusión | no |
+| matosinhos-1965 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| norrtalje-1960 | atribución | ALTA: las fotos conocidas se describen como manchas y discos con cúpula, no como puntos de luz | no |
+| norrtalje-1960 | atribución | «Muchos aficionados» buscando el satélite: ninguna fuente lo dice | no |
+| norrtalje-1960 | omisión | Esa noche seguían en órbita el Sputnik 3 y el Discoverer 8 | no |
+| norrtalje-1960 | atribución | «1960 Alpha» no consta como nombre provisional | no |
+| norrtalje-1960 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+| backsjon-1999 | atribución | ALTA: Jansson confirmó las entrevistas y la búsqueda, no las versiones falsas | no |
+| backsjon-1999 | omisión | El testigo que cruzó en bote, la aerolínea que dudaba del hielo y el fondo que pudo ocultar el objeto | no |
+| backsjon-1999 | atribución | El blanco de ejercicios perdido no lo propone ninguna fuente | no |
+| backsjon-1999 | cifra/hora | La búsqueda empieza el 12 o el 13 de septiembre según la fuente | no |
+| backsjon-1999 | lectura | El lector ciego no corre en la nube (falta sesión); el orquestador releyó la prosa entera en los dos idiomas | no |
+>>>>>>> origin/claude/project-thread-seb31m
